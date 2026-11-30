@@ -9,11 +9,25 @@
       "competition": "Serie A"
     },
     {
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "date": "2026-12-02",
+      "time": "18:00",
+      "competition": "La Liga"
+    },
+    {
       "home": "Newcastle",
       "away": "Manchester United",
       "date": "2026-12-02",
       "time": "20:15",
       "competition": "Premier League"
+    },
+    {
+      "home": "Barcelona",
+      "away": "Atlético Madrid",
+      "date": "2026-12-02",
+      "time": "20:30",
+      "competition": "La Liga"
     },
     {
       "home": "Bayern München",
@@ -227,6 +241,18 @@
           "away": "Getafe",
           "date": "2026-11-30",
           "time": "20:00"
+        },
+        {
+          "home": "Real Sociedad",
+          "away": "Real Madrid",
+          "date": "2026-12-02",
+          "time": "18:00"
+        },
+        {
+          "home": "Barcelona",
+          "away": "Atlético Madrid",
+          "date": "2026-12-02",
+          "time": "20:30"
         },
         {
           "home": "Alavés",
