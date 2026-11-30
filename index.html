@@ -42,7 +42,6 @@
             <a href="manutd.html">Manchester United</a>
             <a href="bayern.html">Bayern</a>
             <a href="arsenal.html">Arsenal</a>
-            <a href="chelsea.html">Chelsea</a>
           </div>
         </div>
         <a href="#bars-owners" data-i18n="navOwners">Got a bar?</a>
@@ -269,7 +268,7 @@
     }
 
     function resetMarkersToDefault() {
-      allMarkers.forEach(marker => marker.setIcon(grayIcon));
+      allMarkers.forEach(marker => marker.setIcon(new L.Icon.Default()));
     }
 
     const greenIcon = L.icon({

@@ -1,0 +1,74 @@
+# CLAUDE.md — Match & Bars
+
+Directorio de bares deportivos y peñas (www.matchandbars.com). Web estática desplegada en **Vercel** desde **GitHub** (rama `main`). Cada push a `main` publica en producción.
+
+## Reglas estrictas
+
+### 1. Stack: HTML5 + CSS3 + JavaScript vanilla
+- Sin frameworks (React, Vue, Tailwind, etc.), sin bundlers, sin build step.
+- **No instalar paquetes npm** ni crear `package.json`, `node_modules` o lockfiles.
+- Las librerías externas ya existentes se cargan por CDN con versión fija (Leaflet `1.9.4` desde unpkg, Google Fonts). No añadir nuevas sin pedirlo.
+- `vercel.json` solo contiene `{"cleanUrls":true}`: las URLs públicas no llevan `.html` (p. ej. `/barcelona`), pero los enlaces internos existentes usan `barcelona.html` y ambos funcionan.
+- `api/fixtures.js` es una función serverless de Vercel (sin dependencias, usa `fetch` nativo). `api 2/` es una copia antigua: no editarla ni usarla como referencia salvo que se pida.
+
+### 2. Ediciones quirúrgicas
+- Cambiar solo las líneas necesarias con ediciones exactas (Edit), nunca reescribir un archivo entero para un cambio pequeño.
+- **Nunca truncar archivos** ni dejar marcadores como `// resto del código`, `<!-- ... -->`, `/* sin cambios */` o similares. Todo archivo tocado debe quedar completo y funcional.
+- `arsenal.html` pesa ~875 KB porque contiene una imagen en base64: no leerlo ni reescribirlo entero; editar solo el fragmento concreto.
+- Respetar el estilo existente (indentación de 2 espacios, comillas, estilos inline donde ya los hay).
+
+### 3. Rutas y enlaces
+- Recursos propios con rutas relativas o absolutas al sitio: `logo.jpg`, `/logo.jpg`, `styles.css`, `data/bars.json`, `images/…`.
+- Recursos externos siempre `https://`. **Nunca `http://`** (contenido mixto). Si un sitio externo no admite `https://`, quitar el enlace en lugar de usar `http://`.
+- Las rutas `fetch()` son relativas a la raíz (`data/bars.json`, `penyas.json`, `data/fixtures.json`).
+
+### 4. Lógica de colores del mapa (NO modificar)
+Leyenda en `index.html` (`#map-legend`) y lógica en `app.js` + script inline de `index.html`:
+- **Azul** (`#3388ff`, marcador por defecto de Leaflet): ningún partido seleccionado.
+- **Gris** (`grayIcon`): partido seleccionado en `#match-select`, el local no está confirmado.
+- **Verde** (`greenIcon`, `#2ecc40`): local confirmado → `venueData.isPena && teams.includes(venueData.team)`.
+
+Piezas implicadas que deben seguir funcionando juntas:
+- `app.js › syncMap()` crea los marcadores con `options.venueData` (`isPena`, `team`, `name`, `community`).
+- `app.js › render()` ordena primero los confirmados y añade el ✓ verde usando `window.currentMatchTeams`.
+- `index.html › recolorMarkersByTeams()`, `normalizeTeamName()`, `greenIcon`, `grayIcon`.
+- Los nombres de `team` en `data/bars.json` deben coincidir con los valores normalizados de `normalizeTeamName()` (p. ej. `"Atlético Madrid"`, `"Barcelona"`).
+
+- `resetMarkersToDefault()` vuelve a azul (`new L.Icon.Default()`) al deseleccionar el partido.
+- `syncMap()` vuelve a aplicar `recolorMarkersByTeams()` tras recrear marcadores, para que filtrar/buscar con un partido seleccionado no pierda los colores.
+
+No cambiar colores, iconos, condiciones ni la leyenda salvo petición explícita.
+
+### 5. Cabecera, navegación y pie consistentes
+Al modificar `<header class="top">`, `<nav>` o `<footer>`, aplicar el mismo cambio en **todos** los `.html` activos:
+- **Home y partidos:** `index.html`, `fixtures.html`
+- **Ciudades:** `barcelona`, `london`, `new-york`, `paris`, `madrid`, `dublin`, `berlin`, `rome`, `amsterdam`, `munich`, `lisbon`, `liverpool-city`, `manchester-city`
+- **Equipos:** `barca`, `realmadrid`, `boca`, `river`, `liverpool`, `manutd`, `bayern`, `arsenal`
+- **Guías:** `nfl-spain`, `nfl-france`, `laliga-china`, `india`, `sportcafes-amsterdam`
+
+**Ignorar plantillas antiguas:** `*base.html` (`amsterdambase`, `fixturesbase`, `madridbase`, `parisbase`) y `*patron.html` (`barcapatron`, `realmadridpatron`). Igualmente `data/barsbase.json`.
+
+Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`) difiere de la de las páginas de ciudad; varias páginas no tienen `<footer>`. Antes de un cambio global, revisar con `grep` qué variante usa cada archivo y adaptar sin romperla. Si se añade una página nueva, actualizar también `sitemap.xml` y los enlaces de `index.html` (secciones `#guides` / `#cities` / menú de equipos).
+
+## Mapa de archivos
+| Archivo | Función |
+|---|---|
+| `index.html` | Home: buscador, mapa Leaflet, selector de partido, directorio, guías, ciudades |
+| `styles.css` | Estilos globales compartidos |
+| `app.js` | Lógica de la home: i18n (en/es/zh), filtros, geolocalización, mapa, tarjetas |
+| `community.js` | Módulo de comunidad/admin (comentarios, amenities) cargado como `type="module"` |
+| `fixtures.js` | Lógica de partidos (`CONFIRMED_MATCHES`, filtros por liga/equipo) |
+| `fixtures.html` | Página de partidos (script inline propio) |
+| `data/bars.json` | Fuente principal de locales (`id`, `city`, `lat`, `lng`, `sports`, `isPena`, `team`, `community`…) |
+| `penyas.json` | Peñas por equipo (usadas por las páginas de equipo y el selector) |
+| `data/fixtures.json` | Partidos destacados y competiciones del selector (`fixtures.json` en raíz es copia) |
+| `api/fixtures.js` | Función serverless Vercel (TheSportsDB) |
+| `sitemap.xml`, `robots.txt` | SEO |
+
+## Datos
+- JSON válido siempre (sin comentarios ni comas finales); verificar con `python3 -m json.tool archivo.json`.
+- No inventar bares, horarios ni partidos confirmados: solo datos de fuentes públicas.
+- Cada bar necesita `id` único; con `lat`/`lng` aparece en el mapa. La ciudad debe existir en `CITY_CENTERS` de `app.js` para centrar el mapa.
+
+## Verificación
+No hay tests ni build. Para probar en local: `python3 -m http.server 8000` y abrir `http://localhost:8000` (solo para pruebas locales; nunca usar `http://` en el código).

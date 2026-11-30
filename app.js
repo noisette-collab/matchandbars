@@ -219,6 +219,8 @@ function syncMap(list) {
     m.bindPopup(`<strong>${b.name}</strong><br>${b.zone || ""} · ${b.city}<br>${(b.sports || []).join(", ")}`);
     markers.push(m);
   });
+  const selTeams = window.currentMatchTeams || [];
+  if (selTeams.length && typeof window.recolorMarkersByTeams === "function") window.recolorMarkersByTeams(selTeams);
   if (userLat != null && !city) {
     if (youMarker) map.removeLayer(youMarker);
     youMarker = L.circleMarker([userLat, userLng], {
