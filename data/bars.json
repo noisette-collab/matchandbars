@@ -8086,7 +8086,9 @@
     "bestFor": "Barça",
     "notes": "Penya activa a València. Instagram @penyabarcelonistacabanyal",
     "source": "Penya",
-    "web": "https://www.instagram.com/penyabarcelonistacabanyal"
+    "web": "https://www.instagram.com/penyabarcelonistacabanyal",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "bilbao-bizka",
@@ -8108,7 +8110,9 @@
     "bestFor": "Barça",
     "notes": "Única penya oficial de Bilbao. Instagram @penyabilbaofcb",
     "source": "Penya",
-    "web": "https://www.instagram.com/penyabilbaofcb"
+    "web": "https://www.instagram.com/penyabilbaofcb",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "palma-indi",
@@ -8130,7 +8134,9 @@
     "bestFor": "Barça",
     "notes": "Penya de Palma. Fundada 2002. Web pbsaindioteria.wixsite.com",
     "source": "Penya",
-    "web": "https://pbsaindioteria.wixsite.com"
+    "web": "https://pbsaindioteria.wixsite.com",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "sev-utrera",
@@ -8151,7 +8157,9 @@
     "club": "barca",
     "bestFor": "Barça",
     "notes": "Penya oficial a la província de Sevilla.",
-    "source": "Penya"
+    "source": "Penya",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "sev-almaden",
@@ -8172,7 +8180,9 @@
     "club": "barca",
     "bestFor": "Barça",
     "notes": "Penya oficial.",
-    "source": "Penya"
+    "source": "Penya",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "paris-penya-barca",
@@ -8194,7 +8204,9 @@
     "bestFor": "Barça",
     "notes": "Penya oficial del Barça a París. Es reuneixen a Corcoran's.",
     "source": "Penya Blaugrana de Paris",
-    "web": "https://parisblaugrana.fr"
+    "web": "https://parisblaugrana.fr",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "madrid-pena-nyc",
@@ -8510,7 +8522,9 @@
     "club": "barca",
     "bestFor": "Barça",
     "notes": "Penya a Castelldefels (àrea metropolitana).",
-    "source": "Penya"
+    "source": "Penya",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "bcn-viladecans",
@@ -8531,7 +8545,9 @@
     "club": "barca",
     "bestFor": "Barça",
     "notes": "Penya a Viladecans.",
-    "source": "Penya"
+    "source": "Penya",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "bcn-mataro",
@@ -8552,7 +8568,9 @@
     "club": "barca",
     "bestFor": "Barça",
     "notes": "Penya a Mataró.",
-    "source": "Penya"
+    "source": "Penya",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "bcn-premiadalt",
@@ -8573,7 +8591,9 @@
     "club": "barca",
     "bestFor": "Barça",
     "notes": "Penya a Premià de Dalt.",
-    "source": "Penya"
+    "source": "Penya",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "bcn-folgueroles",
@@ -8594,7 +8614,9 @@
     "club": "barca",
     "bestFor": "Barça",
     "notes": "Penya oficial a Folgueroles.",
-    "source": "Penya"
+    "source": "Penya",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "girona-pb",
@@ -8615,7 +8637,9 @@
     "club": "barca",
     "bestFor": "Barça",
     "notes": "Penya a Girona capital.",
-    "source": "Penya"
+    "source": "Penya",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "tarragona-pb",
@@ -8636,7 +8660,9 @@
     "club": "barca",
     "bestFor": "Barça",
     "notes": "Penya històrica a Tarragona.",
-    "source": "Penya"
+    "source": "Penya",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "lleida-pb",
@@ -8657,7 +8683,9 @@
     "club": "barca",
     "bestFor": "Barça",
     "notes": "Penya a Lleida capital.",
-    "source": "Penya"
+    "source": "Penya",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "lfc-brooklyn",
@@ -9397,7 +9425,9 @@
     "club": "barca",
     "bestFor": "Barça",
     "notes": "Penya / supporters club del Barça al Japó.",
-    "source": "Penya"
+    "source": "Penya",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "madrid-japan",
@@ -9765,7 +9795,7 @@
     "web": "https://www.instagram.com/penyabgm/",
     "club": "barca",
     "isPena": true,
-    "team": "FC Barcelona",
+    "team": "Barcelona",
     "community": true,
     "instagram": "@penyabgm"
   },
@@ -9789,7 +9819,9 @@
     "notes": "Official Barça penya #2413. Home bar for regular Barça watch parties. Instagram @penyablaugranaphx",
     "source": "Official penya",
     "web": "https://www.instagram.com/penyablaugranaphx/",
-    "club": "barca"
+    "club": "barca",
+    "isPena": true,
+    "team": "Barcelona"
   },
   {
     "id": "barca-baltimore",
@@ -10095,30 +10127,6 @@
     "lat": -26.2041,
     "lng": 28.0473,
     "maps": "https://maps.google.com/?q=Penya+Barcelonista+Johannesburg+Johannesburg",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-paris",
-    "name": "Penya Blaugrana Paris",
-    "city": "Paris",
-    "zone": "France",
-    "address": "Paris, France",
-    "sports": [
-      "football"
-    ],
-    "lat": 48.8566,
-    "lng": 2.3522,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+Paris+Paris",
     "tags": [
       "football",
       "peña",
@@ -11271,30 +11279,6 @@
     "community": false
   },
   {
-    "id": "barca-19",
-    "name": "Penya FC Barcelona Japan",
-    "city": "Tokyo",
-    "zone": "Tokyo, Japan",
-    "address": "Tokyo, Japan",
-    "sports": [
-      "football"
-    ],
-    "lat": 35.6762,
-    "lng": 139.6503,
-    "maps": "https://maps.google.com/?q=Penya+FC+Barcelona+Japan+Tokyo",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
     "id": "madrid-4",
     "name": "Madridistas Tampa Bay",
     "city": "Tampa Bay",
@@ -12248,7 +12232,7 @@
     "notes": "Official Peña Atlético de Madrid in Badajoz. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
-    "team": "Atlético de Madrid",
+    "team": "Atlético Madrid",
     "community": true
   },
   {
