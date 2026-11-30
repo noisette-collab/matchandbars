@@ -14893,5 +14893,30 @@
     "isPena": true,
     "team": "Manchester City",
     "community": false
+  },
+  {
+    "id": "realmadrid-brooklyn-mcmahons",
+    "name": "Peña Madridista Brooklyn (McMahon's)",
+    "city": "New York",
+    "zone": "Brooklyn",
+    "address": "McMahon's, 39 5th Ave, Brooklyn, NY 11217",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.682,
+    "lng": -73.979,
+    "maps": "https://maps.google.com/?q=39+5th+Ave+Brooklyn+NY+11217",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Real Madrid peña in Brooklyn (est. 2019). Watches matches at McMahon's, 39 5th Ave (poster for 2 Dec 2026). Confirm the fixture with the peña.",
+    "source": "Instagram @penamadridistabrooklyn",
+    "instagram": "@penamadridistabrooklyn",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false
   }
 ]
