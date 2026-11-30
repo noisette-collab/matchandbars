@@ -1156,11 +1156,11 @@
     "name": "The Brew Bistro & Lounge (Nairobi Toffees)",
     "city": "Nairobi",
     "zone": "Africa",
-    "address": "Piedmont Plaza, Ngong Road, Nairobi",
+    "address": "Piedmont Plaza, 671 Ngong Road, Nairobi (The Brew Bistro & Lounge)",
     "sports": ["football"],
-    "lat": -1.3005,
-    "lng": 36.7855,
-    "maps": "https://maps.google.com/?q=The+Brew+Bistro+Piedmont+Plaza+Ngong+Road+Nairobi",
+    "lat": -1.29925,
+    "lng": 36.765509,
+    "maps": "https://maps.google.com/?q=The+Brew+Bistro+%26+Lounge+Piedmont+Plaza+671+Ngong+Road+Nairobi",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Everton matches",
     "notes": "Reference venue in Nairobi for Premier League matches with big screens and a good football atmosphere.",
@@ -3658,11 +3658,11 @@
   "name": "Barcelona Toffees (Flaherty's Irish Pub)",
   "city": "Barcelona",
   "zone": "Spain",
-  "address": "Plaça Joaquim Xirau, Barcelona (Flaherty's Irish Pub)",
+  "address": "Plaça Joaquim Xirau, s/n, 08002 Barcelona (Flaherty's Irish Pub)",
   "sports": ["football"],
   "lat": 41.3773,
   "lng": 2.1761,
-  "maps": "https://maps.google.com/?q=Flaherty's+Plaça+Joaquim+Xirau+Barcelona",
+  "maps": "https://maps.google.com/?q=Flaherty's+Irish+Pub+Plaça+Joaquim+Xirau+s/n+08002+Barcelona",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Everton matches",
   "notes": "Another regular meeting point for Barcelona Toffees.",
@@ -4841,7 +4841,7 @@
     "name": "Flaherty's",
     "city": "Barcelona",
     "zone": "Drassanes",
-    "address": "Plaça Joaquim Xirau",
+    "address": "Plaça Joaquim Xirau, s/n, 08002 Barcelona",
     "sports": [
       "football",
       "rugby",
@@ -4849,7 +4849,7 @@
     ],
     "lat": 41.3773,
     "lng": 2.1761,
-    "maps": "https://maps.google.com/?q=Flaherty's+Plaça+Joaquim+Xirau+Barcelona",
+    "maps": "https://maps.google.com/?q=Flaherty's+Plaça+Joaquim+Xirau+s/n+08002+Barcelona",
     "tags": [
       "football",
       "rugby",
@@ -5682,14 +5682,14 @@
     "name": "Kilkenny Irish Pub",
     "city": "Berlin",
     "zone": "Mitte",
-    "address": "Am Kupfergraben",
+    "address": "Am Zwirngraben (S-Bahnhof Hackescher Markt), 10178 Berlin",
     "sports": [
       "football",
       "rugby"
     ],
     "lat": 52.521,
     "lng": 13.3955,
-    "maps": "https://maps.google.com/?q=Kilkenny+Irish+Pub+Am+Kupfergraben+Berlin",
+    "maps": "https://maps.google.com/?q=Kilkenny+Irish+Pub+Am+Zwirngraben+10178+Berlin",
     "tags": [
       "football",
       "rugby"
@@ -5703,14 +5703,14 @@
     "name": "Belushi's Alexanderplatz",
     "city": "Berlin",
     "zone": "Mitte",
-    "address": "Dircksenstraße",
+    "address": "Rosa-Luxemburg-Straße 41, 10178 Berlin",
     "sports": [
       "football",
       "nfl"
     ],
-    "lat": 52.5218,
-    "lng": 13.4115,
-    "maps": "https://maps.google.com/?q=Belushi's+Alexanderplatz+Dircksenstraße+Berlin",
+    "lat": 52.5268736,
+    "lng": 13.4106518,
+    "maps": "https://maps.google.com/?q=Belushi's+Alexanderplatz+Rosa-Luxemburg-Straße+41+10178+Berlin",
     "tags": [
       "football",
       "nfl"
@@ -5744,13 +5744,13 @@
     "name": "Blarney Pub",
     "city": "Berlin",
     "zone": "Kreuzberg",
-    "address": "Eisenbahnstraße",
+    "address": "Methfesselstraße 4, Berlin (Kreuzberg)",
     "sports": [
       "football"
     ],
     "lat": 52.4995,
     "lng": 13.43,
-    "maps": "https://maps.google.com/?q=Blarney+Pub+Eisenbahnstraße+Berlin",
+    "maps": "https://maps.google.com/?q=Blarney+Pub+Methfesselstraße+4+Berlin",
     "tags": [
       "football"
     ],
@@ -5763,14 +5763,14 @@
     "name": "The Irish Pub Berlin",
     "city": "Berlin",
     "zone": "Friedrichshain",
-    "address": "Karl-Liebknecht-Straße",
+    "address": "Europa-Center, Tauentzienstraße, 10789 Berlin",
     "sports": [
       "football",
       "nfl"
     ],
     "lat": 52.5205,
     "lng": 13.416,
-    "maps": "https://maps.google.com/?q=The+Irish+Pub+Berlin+Karl-Liebknecht-Straße+Berlin",
+    "maps": "https://maps.google.com/?q=The+Irish+Pub+Berlin+Europa-Center+Tauentzienstraße+10789+Berlin",
     "tags": [
       "football",
       "nfl"
@@ -5784,14 +5784,14 @@
     "name": "The Lir",
     "city": "Berlin",
     "zone": "Moabit",
-    "address": "Alt-Moabit",
+    "address": "Flensburger Straße 7, Berlin (Moabit)",
     "sports": [
       "football",
       "rugby"
     ],
     "lat": 52.524,
     "lng": 13.348,
-    "maps": "https://maps.google.com/?q=The+Lir+Alt-Moabit+Berlin",
+    "maps": "https://maps.google.com/?q=The+Lir+Flensburger+Straße+7+Berlin",
     "tags": [
       "football",
       "rugby"
@@ -5805,13 +5805,13 @@
     "name": "Country Cheers",
     "city": "Berlin",
     "zone": "Friedrichshain",
-    "address": "Strausberger Platz",
+    "address": "Karl-Marx-Allee 65, 10243 Berlin",
     "sports": [
       "football"
     ],
-    "lat": 52.5185,
-    "lng": 13.428,
-    "maps": "https://maps.google.com/?q=Country+Cheers+Strausberger+Platz+Berlin",
+    "lat": 52.51859,
+    "lng": 13.43207,
+    "maps": "https://maps.google.com/?q=Country+Cheers+Karl-Marx-Allee+65+10243+Berlin",
     "tags": [
       "football"
     ],
@@ -5824,14 +5824,14 @@
     "name": "Oscar Wilde Pub",
     "city": "Berlin",
     "zone": "Mitte",
-    "address": "Friedrichstraße",
+    "address": "Friedrichstraße 112A, 10117 Berlin",
     "sports": [
       "football",
       "rugby"
     ],
-    "lat": 52.52,
-    "lng": 13.3885,
-    "maps": "https://maps.google.com/?q=Oscar+Wilde+Pub+Friedrichstraße+Berlin",
+    "lat": 52.5254599,
+    "lng": 13.3876106,
+    "maps": "https://maps.google.com/?q=Oscar+Wilde+Pub+Friedrichstraße+112A+10117+Berlin",
     "tags": [
       "football",
       "rugby"
@@ -5921,7 +5921,7 @@
     "name": "Scholar's Lounge",
     "city": "Rome",
     "zone": "Centro",
-    "address": "Via del Plebiscito",
+    "address": "Via del Plebiscito, 101B, Roma",
     "sports": [
       "football",
       "rugby",
@@ -5929,7 +5929,7 @@
     ],
     "lat": 41.8962,
     "lng": 12.4805,
-    "maps": "https://maps.google.com/?q=Scholar's+Lounge+Via+del+Plebiscito+Rome",
+    "maps": "https://maps.google.com/?q=Scholar's+Lounge+Via+del+Plebiscito+101B+Roma",
     "tags": [
       "football",
       "rugby",
@@ -5944,14 +5944,14 @@
     "name": "The Druid's Den",
     "city": "Rome",
     "zone": "Monti",
-    "address": "Via San Martino ai Monti",
+    "address": "Via di San Martino ai Monti, 28, Roma",
     "sports": [
       "football",
       "rugby"
     ],
     "lat": 41.8955,
     "lng": 12.4985,
-    "maps": "https://maps.google.com/?q=The+Druid's+Den+Via+San+Martino+ai+Monti+Rome",
+    "maps": "https://maps.google.com/?q=The+Druid's+Den+Via+di+San+Martino+ai+Monti+28+Roma",
     "tags": [
       "football",
       "rugby"
@@ -5965,14 +5965,14 @@
     "name": "Fiddler's Elbow",
     "city": "Rome",
     "zone": "San Lorenzo",
-    "address": "Via dell'Olmata",
+    "address": "Via dell'Olmata, 43, Roma",
     "sports": [
       "football",
       "rugby"
     ],
     "lat": 41.8978,
     "lng": 12.498,
-    "maps": "https://maps.google.com/?q=Fiddler's+Elbow+Via+dell'Olmata+Rome",
+    "maps": "https://maps.google.com/?q=Fiddler's+Elbow+Via+dell'Olmata+43+Roma",
     "tags": [
       "football",
       "rugby"
@@ -5986,14 +5986,14 @@
     "name": "Trinity College",
     "city": "Rome",
     "zone": "Pantheon",
-    "address": "Via del Collegio Romano",
+    "address": "Via del Collegio Romano, 6, 00186 Roma",
     "sports": [
       "football",
       "nfl"
     ],
     "lat": 41.897,
     "lng": 12.4795,
-    "maps": "https://maps.google.com/?q=Trinity+College+Via+del+Collegio+Romano+Rome",
+    "maps": "https://maps.google.com/?q=Trinity+College+Via+del+Collegio+Romano+6+00186+Roma",
     "tags": [
       "football",
       "nfl"
@@ -6026,14 +6026,14 @@
     "name": "Finnegan Irish Pub",
     "city": "Rome",
     "zone": "Prati",
-    "address": "Via Mentana",
+    "address": "Via Leonina, 66, Roma",
     "sports": [
       "football",
       "rugby"
     ],
     "lat": 41.9105,
     "lng": 12.473,
-    "maps": "https://maps.google.com/?q=Finnegan+Irish+Pub+Via+Mentana+Rome",
+    "maps": "https://maps.google.com/?q=Finnegan+Irish+Pub+Via+Leonina+66+Roma",
     "tags": [
       "football",
       "rugby"
@@ -6047,13 +6047,13 @@
     "name": "The Abbey Theatre",
     "city": "Rome",
     "zone": "Navona",
-    "address": "Via del Governo Vecchio",
+    "address": "Via del Governo Vecchio, 51, Roma",
     "sports": [
       "football"
     ],
-    "lat": 41.898,
-    "lng": 12.4715,
-    "maps": "https://maps.google.com/?q=The+Abbey+Theatre+Via+del+Governo+Vecchio+Rome",
+    "lat": 41.898327,
+    "lng": 12.470451,
+    "maps": "https://maps.google.com/?q=The+Abbey+Theatre+Via+del+Governo+Vecchio+51+Roma",
     "tags": [
       "football"
     ],
@@ -6161,15 +6161,15 @@
     "name": "The Tara",
     "city": "Amsterdam",
     "zone": "Centrum",
-    "address": "Rokin",
+    "address": "Rokin 85-89, Amsterdam",
     "sports": [
       "football",
       "rugby",
       "nfl"
     ],
-    "lat": 52.3695,
-    "lng": 4.8922,
-    "maps": "https://maps.google.com/?q=The+Tara+Rokin+Amsterdam",
+    "lat": 52.3703263,
+    "lng": 4.8929286,
+    "maps": "https://maps.google.com/?q=The+Tara+Rokin+85-89+Amsterdam",
     "tags": [
       "football",
       "rugby",
@@ -6184,14 +6184,14 @@
     "name": "The Three Sisters",
     "city": "Amsterdam",
     "zone": "Rembrandtplein",
-    "address": "Rembrandtplein",
+    "address": "Rembrandtplein 19, 1017 CT Amsterdam",
     "sports": [
       "football",
       "nfl"
     ],
     "lat": 52.366,
     "lng": 4.8965,
-    "maps": "https://maps.google.com/?q=The+Three+Sisters+Rembrandtplein+Amsterdam",
+    "maps": "https://maps.google.com/?q=The+Three+Sisters+Rembrandtplein+19+1017+CT+Amsterdam",
     "tags": [
       "football",
       "nfl"
@@ -6306,13 +6306,13 @@
     "name": "Excalibur Café",
     "city": "Amsterdam",
     "zone": "Centrum",
-    "address": "Nieuwezijds Voorburgwal",
+    "address": "Oudezijds Achterburgwal 48, 1012 DP Amsterdam",
     "sports": [
       "football"
     ],
-    "lat": 52.373,
-    "lng": 4.891,
-    "maps": "https://maps.google.com/?q=Excalibur+Café+Nieuwezijds+Voorburgwal+Amsterdam",
+    "lat": 52.3740261,
+    "lng": 4.8993924,
+    "maps": "https://maps.google.com/?q=Excalibur+Café+Oudezijds+Achterburgwal+48+1012+DP+Amsterdam",
     "tags": [
       "football"
     ],
@@ -6344,13 +6344,13 @@
     "name": "The Old Sailor",
     "city": "Amsterdam",
     "zone": "De Wallen",
-    "address": "Warmoesstraat",
+    "address": "Oudezijds Achterburgwal 39A, 1012 BG Amsterdam",
     "sports": [
       "football"
     ],
-    "lat": 52.375,
-    "lng": 4.8975,
-    "maps": "https://maps.google.com/?q=The+Old+Sailor+Warmoesstraat+Amsterdam",
+    "lat": 52.3737128,
+    "lng": 4.8995805,
+    "maps": "https://maps.google.com/?q=The+Old+Sailor+Oudezijds+Achterburgwal+39A+1012+BG+Amsterdam",
     "tags": [
       "football"
     ],
@@ -6363,13 +6363,13 @@
     "name": "Bourbon Street",
     "city": "Amsterdam",
     "zone": "Leidseplein",
-    "address": "Leidsekruisstraat",
+    "address": "Leidsekruisstraat 6-8, 1017 RH Amsterdam",
     "sports": [
       "football"
     ],
     "lat": 52.3635,
     "lng": 4.8838,
-    "maps": "https://maps.google.com/?q=Bourbon+Street+Leidsekruisstraat+Amsterdam",
+    "maps": "https://maps.google.com/?q=Bourbon+Street+Leidsekruisstraat+6-8+1017+RH+Amsterdam",
     "tags": [
       "football"
     ],
@@ -6382,13 +6382,13 @@
     "name": "Café Gollem",
     "city": "Amsterdam",
     "zone": "Centrum",
-    "address": "Raamsteeg",
+    "address": "Raamsteeg 4, 1012 VZ Amsterdam",
     "sports": [
       "football"
     ],
     "lat": 52.3688,
     "lng": 4.8895,
-    "maps": "https://maps.google.com/?q=Café+Gollem+Raamsteeg+Amsterdam",
+    "maps": "https://maps.google.com/?q=Café+Gollem+Raamsteeg+4+1012+VZ+Amsterdam",
     "tags": [
       "football"
     ],
@@ -6426,7 +6426,7 @@
     "name": "River Bar",
     "city": "Dublin",
     "zone": "O'Connell Bridge",
-    "address": "Burgh Quay",
+    "address": "2-12 Aston Quay, Dublin",
     "sports": [
       "football",
       "rugby",
@@ -6435,7 +6435,7 @@
     ],
     "lat": 53.347,
     "lng": -6.2585,
-    "maps": "https://maps.google.com/?q=River+Bar+Burgh+Quay+Dublin",
+    "maps": "https://maps.google.com/?q=River+Bar+2-12+Aston+Quay+Dublin",
     "tags": [
       "football",
       "rugby",
@@ -6474,16 +6474,16 @@
     "name": "The SinBin",
     "city": "Dublin",
     "zone": "Merrion Square",
-    "address": "Merrion Street Lower",
+    "address": "12 Clare Street, Dublin 2, D02 AX56",
     "sports": [
       "football",
       "rugby",
       "cricket",
       "nfl"
     ],
-    "lat": 53.3395,
-    "lng": -6.2505,
-    "maps": "https://maps.google.com/?q=The+SinBin+Merrion+Street+Lower+Dublin",
+    "lat": 53.3413594,
+    "lng": -6.2508998,
+    "maps": "https://maps.google.com/?q=The+SinBin+12+Clare+Street+Dublin+2+D02+AX56",
     "tags": [
       "football",
       "rugby",
@@ -6499,13 +6499,13 @@
     "name": "Doyle's Corner",
     "city": "Dublin",
     "zone": "Phibsborough",
-    "address": "Phibsborough Road",
+    "address": "160-161 Phibsborough Road, Dublin 7",
     "sports": [
       "football"
     ],
     "lat": 53.36,
     "lng": -6.273,
-    "maps": "https://maps.google.com/?q=Doyle's+Corner+Phibsborough+Road+Dublin",
+    "maps": "https://maps.google.com/?q=Doyle's+Corner+160-161+Phibsborough+Road+Dublin+7",
     "tags": [
       "football"
     ],
@@ -6518,14 +6518,14 @@
     "name": "Slattery's",
     "city": "Dublin",
     "zone": "Capel Street",
-    "address": "Capel Street",
+    "address": "129 Capel Street, Dublin",
     "sports": [
       "football",
       "rugby"
     ],
     "lat": 53.3485,
     "lng": -6.2685,
-    "maps": "https://maps.google.com/?q=Slattery's+Capel+Street+Dublin",
+    "maps": "https://maps.google.com/?q=Slattery's+129+Capel+Street+Dublin",
     "tags": [
       "football",
       "rugby"
@@ -6581,13 +6581,13 @@
     "name": "The Palace Bar",
     "city": "Dublin",
     "zone": "Fleet Street",
-    "address": "Fleet Street",
+    "address": "21 Fleet Street, Dublin 2",
     "sports": [
       "football"
     ],
     "lat": 53.3458,
     "lng": -6.2598,
-    "maps": "https://maps.google.com/?q=The+Palace+Bar+Fleet+Street+Dublin",
+    "maps": "https://maps.google.com/?q=The+Palace+Bar+21+Fleet+Street+Dublin+2",
     "tags": [
       "football"
     ],
@@ -6600,13 +6600,13 @@
     "name": "Grogan's",
     "city": "Dublin",
     "zone": "South William",
-    "address": "South William Street",
+    "address": "15 South William Street, Dublin 2, D02 H336",
     "sports": [
       "football"
     ],
-    "lat": 53.3418,
-    "lng": -6.2628,
-    "maps": "https://maps.google.com/?q=Grogan's+South+William+Street+Dublin",
+    "lat": 53.34224,
+    "lng": -6.26262,
+    "maps": "https://maps.google.com/?q=Grogan's+15+South+William+Street+Dublin+2+D02+H336",
     "tags": [
       "football"
     ],
@@ -6619,14 +6619,14 @@
     "name": "Kehoe's",
     "city": "Dublin",
     "zone": "South Anne",
-    "address": "South Anne Street",
+    "address": "9 South Anne Street, Dublin 2, D02 NY88",
     "sports": [
       "football",
       "rugby"
     ],
-    "lat": 53.3415,
-    "lng": -6.2605,
-    "maps": "https://maps.google.com/?q=Kehoe's+South+Anne+Street+Dublin",
+    "lat": 53.3411639,
+    "lng": -6.2594277,
+    "maps": "https://maps.google.com/?q=Kehoe's+9+South+Anne+Street+Dublin+2+D02+NY88",
     "tags": [
       "football",
       "rugby"
@@ -6640,14 +6640,14 @@
     "name": "O'Donoghue's",
     "city": "Dublin",
     "zone": "Merrion Row",
-    "address": "Merrion Row",
+    "address": "15 Merrion Row, Dublin 2",
     "sports": [
       "football",
       "rugby"
     ],
-    "lat": 53.3388,
-    "lng": -6.2538,
-    "maps": "https://maps.google.com/?q=O'Donoghue's+Merrion+Row+Dublin",
+    "lat": 53.33819,
+    "lng": -6.25417,
+    "maps": "https://maps.google.com/?q=O'Donoghue's+15+Merrion+Row+Dublin+2",
     "tags": [
       "football",
       "rugby"
@@ -6661,7 +6661,7 @@
     "name": "Kilian's Irish Pub",
     "city": "Munich",
     "zone": "Altstadt",
-    "address": "Frauenplatz",
+    "address": "Frauenplatz 11, 80331 München",
     "sports": [
       "football",
       "rugby",
@@ -6669,7 +6669,7 @@
     ],
     "lat": 48.1386,
     "lng": 11.5738,
-    "maps": "https://maps.google.com/?q=Kilian's+Irish+Pub+Frauenplatz+Munich",
+    "maps": "https://maps.google.com/?q=Kilian's+Irish+Pub+Frauenplatz+11+80331+München",
     "tags": [
       "football",
       "rugby",
@@ -6684,13 +6684,13 @@
     "name": "Andechser am Dom",
     "city": "Munich",
     "zone": "Altstadt",
-    "address": "Weinstraße",
+    "address": "Frauenplatz 7, 80331 München",
     "sports": [
       "football"
     ],
     "lat": 48.1382,
     "lng": 11.5745,
-    "maps": "https://maps.google.com/?q=Andechser+am+Dom+Weinstraße+Munich",
+    "maps": "https://maps.google.com/?q=Andechser+am+Dom+Frauenplatz+7+80331+München",
     "tags": [
       "football"
     ],
@@ -6722,13 +6722,13 @@
     "name": "Hofbräukeller",
     "city": "Munich",
     "zone": "Haidhausen",
-    "address": "Innere Wiener Straße",
+    "address": "Innere Wiener Straße 19, 81667 München",
     "sports": [
       "football"
     ],
     "lat": 48.1318,
     "lng": 11.5955,
-    "maps": "https://maps.google.com/?q=Hofbräukeller+Innere+Wiener+Straße+Munich",
+    "maps": "https://maps.google.com/?q=Hofbräukeller+Innere+Wiener+Straße+19+81667+München",
     "tags": [
       "football"
     ],
@@ -6802,13 +6802,13 @@
     "name": "Holy Home",
     "city": "Munich",
     "zone": "Glockenbach",
-    "address": "Reichenbachstraße",
+    "address": "Reichenbachstraße 21, 80469 München",
     "sports": [
       "football"
     ],
     "lat": 48.1312,
     "lng": 11.5758,
-    "maps": "https://maps.google.com/?q=Holy+Home+Reichenbachstraße+Munich",
+    "maps": "https://maps.google.com/?q=Holy+Home+Reichenbachstraße+21+80469+München",
     "tags": [
       "football"
     ],
@@ -6880,13 +6880,13 @@
     "name": "Park Café",
     "city": "Munich",
     "zone": "Maxvorstadt",
-    "address": "Sophienstraße",
+    "address": "Sophienstraße 7, 80333 München",
     "sports": [
       "football"
     ],
     "lat": 48.1428,
     "lng": 11.5655,
-    "maps": "https://maps.google.com/?q=Park+Café+Sophienstraße+Munich",
+    "maps": "https://maps.google.com/?q=Park+Café+Sophienstraße+7+80333+München",
     "tags": [
       "football"
     ],
@@ -6899,7 +6899,7 @@
     "name": "The British Bar",
     "city": "Lisbon",
     "zone": "Cais do Sodré",
-    "address": "Rua Bernardino Costa",
+    "address": "Rua Bernardino Costa, 52-54, 1200-052 Lisboa",
     "sports": [
       "football",
       "rugby",
@@ -6907,7 +6907,7 @@
     ],
     "lat": 38.7068,
     "lng": -9.1455,
-    "maps": "https://maps.google.com/?q=The+British+Bar+Rua+Bernardino+Costa+Lisbon",
+    "maps": "https://maps.google.com/?q=The+British+Bar+Rua+Bernardino+Costa+52-54+1200-052+Lisboa",
     "tags": [
       "football",
       "rugby",
@@ -6983,14 +6983,14 @@
     "name": "Hennessy's Irish Pub",
     "city": "Lisbon",
     "zone": "Baixa",
-    "address": "Rua do Comércio",
+    "address": "Cais do Sodré, 32-38, Lisboa",
     "sports": [
       "football",
       "rugby"
     ],
     "lat": 38.7085,
     "lng": -9.1368,
-    "maps": "https://maps.google.com/?q=Hennessy's+Irish+Pub+Rua+do+Comércio+Lisbon",
+    "maps": "https://maps.google.com/?q=Hennessy's+Irish+Pub+Cais+do+Sodré+32-38+Lisboa",
     "tags": [
       "football",
       "rugby"
@@ -7004,13 +7004,13 @@
     "name": "O'Gilín's",
     "city": "Lisbon",
     "zone": "Santos",
-    "address": "Rua das Janelas Verdes",
+    "address": "Rua dos Remolares, 8, 1200-371 Lisboa",
     "sports": [
       "football"
     ],
-    "lat": 38.7055,
-    "lng": -9.157,
-    "maps": "https://maps.google.com/?q=O'Gilín's+Rua+das+Janelas+Verdes+Lisbon",
+    "lat": 38.70691,
+    "lng": -9.14389,
+    "maps": "https://maps.google.com/?q=O'Gilín's+Rua+dos+Remolares+8+1200-371+Lisboa",
     "tags": [
       "football"
     ],
@@ -7023,13 +7023,13 @@
     "name": "Casa Independente",
     "city": "Lisbon",
     "zone": "Intendente",
-    "address": "Largo do Intendente",
+    "address": "Largo do Intendente Pina Manique, 45, 1100-285 Lisboa",
     "sports": [
       "football"
     ],
     "lat": 38.7205,
     "lng": -9.135,
-    "maps": "https://maps.google.com/?q=Casa+Independente+Largo+do+Intendente+Lisbon",
+    "maps": "https://maps.google.com/?q=Casa+Independente+Largo+do+Intendente+Pina+Manique+45+1100-285+Lisboa",
     "tags": [
       "football"
     ],
@@ -7061,13 +7061,13 @@
     "name": "Park Bar",
     "city": "Lisbon",
     "zone": "Príncipe Real",
-    "address": "Calçada do Combro",
+    "address": "Calçada do Combro, 58, 1200-123 Lisboa",
     "sports": [
       "football"
     ],
     "lat": 38.7128,
     "lng": -9.1485,
-    "maps": "https://maps.google.com/?q=Park+Bar+Calçada+do+Combro+Lisbon",
+    "maps": "https://maps.google.com/?q=Park+Bar+Calçada+do+Combro+58+1200-123+Lisboa",
     "tags": [
       "football"
     ],
@@ -7080,13 +7080,13 @@
     "name": "Sky Bar Tivoli",
     "city": "Lisbon",
     "zone": "Avenida",
-    "address": "Av. da Liberdade",
+    "address": "Avenida da Liberdade, 185, 1269-050 Lisboa",
     "sports": [
       "football"
     ],
     "lat": 38.7208,
     "lng": -9.1458,
-    "maps": "https://maps.google.com/?q=Sky+Bar+Tivoli+Av.+da+Liberdade+Lisbon",
+    "maps": "https://maps.google.com/?q=Sky+Bar+Tivoli+Avenida+da+Liberdade+185+1269-050+Lisboa",
     "tags": [
       "football"
     ],
@@ -7099,13 +7099,13 @@
     "name": "Red Frog Speakeasy",
     "city": "Lisbon",
     "zone": "Avenida",
-    "address": "Praça da Alegria",
+    "address": "Praça da Alegria, 66, Lisboa",
     "sports": [
       "football"
     ],
     "lat": 38.7185,
     "lng": -9.144,
-    "maps": "https://maps.google.com/?q=Red+Frog+Speakeasy+Praça+da+Alegria+Lisbon",
+    "maps": "https://maps.google.com/?q=Red+Frog+Speakeasy+Praça+da+Alegria+66+Lisboa",
     "tags": [
       "football"
     ],
@@ -7118,13 +7118,13 @@
     "name": "Cervejaria Trindade",
     "city": "Lisbon",
     "zone": "Chiado",
-    "address": "Rua Nova da Trindade",
+    "address": "Rua Nova da Trindade, 20, 1200-303 Lisboa",
     "sports": [
       "football"
     ],
     "lat": 38.7112,
     "lng": -9.1428,
-    "maps": "https://maps.google.com/?q=Cervejaria+Trindade+Rua+Nova+da+Trindade+Lisbon",
+    "maps": "https://maps.google.com/?q=Cervejaria+Trindade+Rua+Nova+da+Trindade+20+1200-303+Lisboa",
     "tags": [
       "football"
     ],
@@ -7388,14 +7388,14 @@
     "name": "The Lord's Tavern",
     "city": "London",
     "zone": "St John's Wood",
-    "address": "St John's Wood Road",
+    "address": "Lord's Cricket Ground, St John's Wood Road, London NW8 8QP",
     "sports": [
       "cricket",
       "football"
     ],
     "lat": 51.5296,
     "lng": -0.1722,
-    "maps": "https://maps.google.com/?q=The+Lord's+Tavern+St+John's+Wood+Road+London",
+    "maps": "https://maps.google.com/?q=The+Lord's+Tavern+Lord's+Cricket+Ground+St+John's+Wood+Road+London+NW8+8QP",
     "tags": [
       "cricket",
       "football"
@@ -7453,14 +7453,14 @@
     "name": "BOX Piccadilly",
     "city": "London",
     "zone": "Piccadilly",
-    "address": "Piccadilly Circus",
+    "address": "Unit B, 21-23 Shaftesbury Avenue, London W1D 7ED",
     "sports": [
       "nfl",
       "football"
     ],
-    "lat": 51.5101,
-    "lng": -0.134,
-    "maps": "https://maps.google.com/?q=BOX+Piccadilly+Piccadilly+Circus+London",
+    "lat": 51.5105587,
+    "lng": -0.1343011,
+    "maps": "https://maps.google.com/?q=BOX+Piccadilly+Unit+B+21-23+Shaftesbury+Avenue+London+W1D+7ED",
     "tags": [
       "nfl",
       "football"
@@ -7735,13 +7735,13 @@
     "name": "Temple Bar Ferran",
     "city": "Barcelona",
     "zone": "El Gòtic",
-    "address": "Carrer de Ferran",
+    "address": "Carrer de Ferran, 6, 08002 Barcelona",
     "sports": [
       "football"
     ],
-    "lat": 41.3806,
-    "lng": 2.1754,
-    "maps": "https://maps.google.com/?q=Temple+Bar+Ferran+Barcelona",
+    "lat": 41.3804375,
+    "lng": 2.1745625,
+    "maps": "https://maps.google.com/?q=Temple+Bar+Ferran+Carrer+de+Ferran+6+08002+Barcelona",
     "tags": [
       "football"
     ],
@@ -10831,11 +10831,11 @@
   "name": "Arsenal Madrid",
   "city": "Madrid",
   "zone": "Spain",
-  "address": "The Irish Rover, Madrid",
+  "address": "Avenida de Brasil, 7, 28020 Madrid (The Irish Rover)",
   "sports": ["football"],
   "lat": 40.4168,
   "lng": -3.7038,
-  "maps": "https://maps.google.com/?q=The+Irish+Rover+Madrid",
+  "maps": "https://maps.google.com/?q=The+Irish+Rover+Avenida+de+Brasil+7+28020+Madrid",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Arsenal matches",
   "notes": "Part of Arsenal Spain Supporters Group. Meets at The Irish Rover.",
@@ -12011,14 +12011,14 @@
     "name": "The Currach",
     "city": "Palamós",
     "zone": "Costa Brava",
-    "address": "Carrer de les Notaries",
+    "address": "Carrer de les Notaries, 25, 17230 Palamós",
     "sports": [
       "football",
       "rugby"
     ],
     "lat": 41.846,
     "lng": 3.129,
-    "maps": "https://maps.google.com/?q=The+Currach+Carrer+de+les+Notaries+Palamós",
+    "maps": "https://maps.google.com/?q=The+Currach+Carrer+de+les+Notaries+25+17230+Palamós",
     "tags": [
       "football",
       "rugby",
@@ -13120,13 +13120,13 @@
     "name": "Bierkeller / Shooters",
     "city": "Liverpool",
     "zone": "City Centre",
-    "address": "Liverpool City Centre",
+    "address": "6 Thomas Steers Way, Liverpool L1 8LW",
     "sports": [
       "football"
     ],
-    "lat": 53.408,
-    "lng": -2.991,
-    "maps": "https://maps.google.com/?q=Bierkeller+Liverpool",
+    "lat": 53.40311,
+    "lng": -2.988455,
+    "maps": "https://maps.google.com/?q=Bierkeller+/+Shooters+6+Thomas+Steers+Way+Liverpool+L1+8LW",
     "notes": "Popular destination with many HD TVs. Strong for big matches in the city centre.",
     "source": "Public guides",
     "tags": [
@@ -13138,13 +13138,13 @@
     "name": "Punch Tarmey’s",
     "city": "Liverpool",
     "zone": "Baltic Triangle",
-    "address": "Baltic Triangle",
+    "address": "31 Grafton Street, Liverpool L8 5XJ",
     "sports": [
       "football"
     ],
-    "lat": 53.396,
-    "lng": -2.98,
-    "maps": "https://maps.google.com/?q=Punch+Tarmey's+Liverpool",
+    "lat": 53.3936,
+    "lng": -2.9781,
+    "maps": "https://maps.google.com/?q=Punch+Tarmey’s+31+Grafton+Street+Liverpool+L8+5XJ",
     "notes": "Large Irish bar with many screens. Good for big nights.",
     "source": "Public guides",
     "tags": [
@@ -13156,13 +13156,13 @@
     "name": "Einstein Bier Haus",
     "city": "Liverpool",
     "zone": "Concert Square",
-    "address": "Concert Square / Ropewalks",
+    "address": "26 Fleet Street (Concert Square), Liverpool L1 4AN",
     "sports": [
       "football"
     ],
-    "lat": 53.403,
-    "lng": -2.978,
-    "maps": "https://maps.google.com/?q=Einstein+Bier+Haus+Liverpool",
+    "lat": 53.4029136,
+    "lng": -2.9796653,
+    "maps": "https://maps.google.com/?q=Einstein+Bier+Haus+26+Fleet+Street+Liverpool+L1+4AN",
     "notes": "Massive venue popular on match days in Concert Square.",
     "source": "Public guides",
     "tags": [
@@ -13174,13 +13174,13 @@
     "name": "Gravity Max",
     "city": "Liverpool",
     "zone": "Liverpool ONE",
-    "address": "Liverpool ONE",
+    "address": "Liverpool ONE, Chavasse Park, Liverpool L1 3DF",
     "sports": [
       "football"
     ],
-    "lat": 53.404,
-    "lng": -2.987,
-    "maps": "https://maps.google.com/?q=Gravity+Max+Liverpool",
+    "lat": 53.4040183,
+    "lng": -2.9888953,
+    "maps": "https://maps.google.com/?q=Gravity+Max+Liverpool+ONE+Chavasse+Park+Liverpool+L1+3DF",
     "notes": "Rooftop terrace and large screens. Convenient central location.",
     "source": "Public guides",
     "tags": [
@@ -13192,13 +13192,13 @@
     "name": "Pogue Mahone",
     "city": "Liverpool",
     "zone": "Ropewalks",
-    "address": "Ropewalks",
+    "address": "77 Seel Street, Liverpool L1 4BB",
     "sports": [
       "football"
     ],
-    "lat": 53.402,
-    "lng": -2.979,
-    "maps": "https://maps.google.com/?q=Pogue+Mahone+Liverpool",
+    "lat": 53.4011,
+    "lng": -2.97638,
+    "maps": "https://maps.google.com/?q=Pogue+Mahone+77+Seel+Street+Liverpool+L1+4BB",
     "notes": "Irish pub style sports bar in Ropewalks.",
     "source": "Public guides",
     "tags": [
@@ -13210,13 +13210,13 @@
     "name": "The Albert",
     "city": "Liverpool",
     "zone": "Sefton Park",
-    "address": "Near Sefton Park",
+    "address": "66-68 Lark Lane, Aigburth, Liverpool L17 8UU",
     "sports": [
       "football"
     ],
-    "lat": 53.385,
-    "lng": -2.94,
-    "maps": "https://maps.google.com/?q=The+Albert+Liverpool",
+    "lat": 53.3817,
+    "lng": -2.9449,
+    "maps": "https://maps.google.com/?q=The+Albert+66-68+Lark+Lane+Aigburth+Liverpool+L17+8UU",
     "notes": "Traditional pub with screens and a good beer garden.",
     "source": "Public guides",
     "tags": [
@@ -13228,13 +13228,13 @@
     "name": "Hope & Anchor",
     "city": "Liverpool",
     "zone": "City Centre",
-    "address": "City Centre",
+    "address": "Maryland Street, Liverpool L1 9DE",
     "sports": [
       "football"
     ],
-    "lat": 53.407,
-    "lng": -2.992,
-    "maps": "https://maps.google.com/?q=Hope+and+Anchor+Liverpool",
+    "lat": 53.4023,
+    "lng": -2.97116,
+    "maps": "https://maps.google.com/?q=Hope+%26+Anchor+Maryland+Street+Liverpool+L1+9DE",
     "notes": "Reliable for sports with pool and good food.",
     "source": "Public guides",
     "tags": [
@@ -13246,13 +13246,13 @@
     "name": "McCooley’s",
     "city": "Liverpool",
     "zone": "Mathew Street",
-    "address": "Mathew Street / Concert Square",
+    "address": "46-50 Wood Street, Liverpool L1 4AQ",
     "sports": [
       "football"
     ],
-    "lat": 53.406,
-    "lng": -2.987,
-    "maps": "https://maps.google.com/?q=McCooley's+Liverpool",
+    "lat": 53.4036,
+    "lng": -2.98053,
+    "maps": "https://maps.google.com/?q=McCooley’s+46-50+Wood+Street+Liverpool+L1+4AQ",
     "notes": "Irish bars with multiple screens in central locations.",
     "source": "Public guides",
     "tags": [
@@ -13264,13 +13264,13 @@
     "name": "Rileys",
     "city": "Liverpool",
     "zone": "City Centre",
-    "address": "City Centre",
+    "address": "Grand Central, Bolton Street, Liverpool L3 5LX",
     "sports": [
       "football"
     ],
-    "lat": 53.408,
-    "lng": -2.989,
-    "maps": "https://maps.google.com/?q=Rileys+Liverpool",
+    "lat": 53.4061923,
+    "lng": -2.9773443,
+    "maps": "https://maps.google.com/?q=Rileys+Grand+Central+Bolton+Street+Liverpool+L3+5LX",
     "notes": "Sports-focused venue popular with fans.",
     "source": "Public guides",
     "tags": [
@@ -13282,13 +13282,13 @@
     "name": "The Cabbage Hall",
     "city": "Liverpool",
     "zone": "Near Anfield",
-    "address": "Near Anfield",
+    "address": "20 Breck Road, Anfield, Liverpool L4 2RB",
     "sports": [
       "football"
     ],
-    "lat": 53.43,
-    "lng": -2.961,
-    "maps": "https://maps.google.com/?q=The+Cabbage+Hall+Liverpool",
+    "lat": 53.4262,
+    "lng": -2.95242,
+    "maps": "https://maps.google.com/?q=The+Cabbage+Hall+20+Breck+Road+Anfield+Liverpool+L4+2RB",
     "notes": "Classic local pub close to Anfield, strong matchday atmosphere.",
     "source": "Public guides",
     "tags": [
@@ -13412,13 +13412,13 @@
     "name": "Mulligans",
     "city": "Manchester",
     "zone": "City Centre",
-    "address": "City Centre",
+    "address": "12 Southgate, Manchester M3 3RB",
     "sports": [
       "football"
     ],
-    "lat": 53.48,
-    "lng": -2.245,
-    "maps": "https://maps.google.com/?q=Mulligans+Manchester",
+    "lat": 53.4855393,
+    "lng": -2.2552584,
+    "maps": "https://maps.google.com/?q=Mulligans+12+Southgate+Manchester+M3+3RB",
     "notes": "Classic Irish pub with screens and excellent atmosphere.",
     "source": "Public guides",
     "tags": [
@@ -13430,13 +13430,13 @@
     "name": "Directors Box",
     "city": "Manchester",
     "zone": "City Centre",
-    "address": "Booth Street",
+    "address": "37 Booth Street, Manchester M2 4AA",
     "sports": [
       "football"
     ],
-    "lat": 53.476,
-    "lng": -2.241,
-    "maps": "https://maps.google.com/?q=Directors+Box+Manchester",
+    "lat": 53.47954,
+    "lng": -2.242193,
+    "maps": "https://maps.google.com/?q=Directors+Box+37+Booth+Street+Manchester+M2+4AA",
     "notes": "Modern sports bar with good coverage of football and other sports.",
     "source": "Public guides",
     "tags": [
@@ -13502,13 +13502,13 @@
     "name": "The Crafty Pig",
     "city": "Manchester",
     "zone": "Northern Quarter",
-    "address": "Northern Quarter",
+    "address": "4 Oldham Street, Manchester M1 1JQ",
     "sports": [
       "football"
     ],
-    "lat": 53.485,
-    "lng": -2.234,
-    "maps": "https://maps.google.com/?q=The+Crafty+Pig+Manchester",
+    "lat": 53.4819069,
+    "lng": -2.2360429,
+    "maps": "https://maps.google.com/?q=The+Crafty+Pig+4+Oldham+Street+Manchester+M1+1JQ",
     "notes": "Football-first pub with good drinks and screens.",
     "source": "Public guides",
     "tags": [
