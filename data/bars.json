@@ -3402,96 +3402,6 @@
   "community": true
 },
   {
-  "id": "mancity-philadelphia-mcfcphilly",
-  "name": "MCFC Philly (Tir Na Nog Irish Pub)",
-  "city": "Philadelphia",
-  "zone": "North America",
-  "address": "1600 Arch St, Philadelphia, PA 19103 (Tir Na Nog Irish Pub)",
-  "sports": ["football"],
-  "lat": 39.9545,
-  "lng": -75.1665,
-  "maps": "https://maps.google.com/?q=Tir+Na+Nog+1600+Arch+St+Philadelphia",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Manchester City matches",
-  "notes": "Official meeting point of MCFC Philly supporters club. Watch parties at Tir Na Nog Irish Pub.",
-  "source": "Match & Bars peñas",
-  "isPena": true,
-  "team": "Manchester City",
-  "community": true
-},
-  {
-  "id": "manutd-sacramento-zebra",
-  "name": "The Zebra Club (Manchester United)",
-  "city": "Sacramento",
-  "zone": "North America",
-  "address": "1900 P St, Sacramento, CA 95811 (The Zebra Club)",
-  "sports": ["football"],
-  "lat": 38.5710,
-  "lng": -121.4800,
-  "maps": "https://maps.google.com/?q=The+Zebra+Club+1900+P+St+Sacramento",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Manchester United matches",
-  "notes": "Known Premier League hub for Manchester United fans in Sacramento. Sports bar with multiple screens.",
-  "source": "Match & Bars peñas",
-  "isPena": true,
-  "team": "Manchester United",
-  "community": true
-},
-  {
-  "id": "leeds-losangeles-obriens",
-  "name": "Leeds United Los Angeles (O'Brien's Irish Pub)",
-  "city": "Santa Monica",
-  "zone": "North America",
-  "address": "2226 Wilshire Blvd, Santa Monica, CA 90403 (O'Brien's Irish Pub)",
-  "sports": ["football"],
-  "lat": 34.0332,
-  "lng": -118.4806,
-  "maps": "https://maps.google.com/?q=O'Brien's+Irish+Pub+2226+Wilshire+Blvd+Santa+Monica",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Leeds United matches",
-  "notes": "Official meeting point of Leeds United Supporters Club Los Angeles. Watch parties at O'Brien's Irish Pub.",
-  "source": "Match & Bars peñas",
-  "isPena": true,
-  "team": "Leeds United",
-  "community": true
-},
-  {
-  "id": "barca-palencia-palentina",
-  "name": "Peña Palentina del FC Barcelona",
-  "city": "Palencia",
-  "zone": "Spain",
-  "address": "C. Guzmán Ricis, 1, 34004 Palencia",
-  "sports": ["football"],
-  "lat": 42.0090,
-  "lng": -4.5350,
-  "maps": "https://maps.google.com/?q=Peña+Palentina+FC+Barcelona+C+Guzmán+Ricis+1+Palencia",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Barcelona matches",
-  "notes": "Official Peña Palentina del FC Barcelona. Private venue for members.",
-  "source": "Match & Bars peñas",
-  "isPena": true,
-  "team": "Barcelona",
-  "community": true
-},
-  {
-  "id": "mancity-nashville-foggstreet",
-  "name": "MCFC Nashville (Fogg Street Lawn Club)",
-  "city": "Nashville",
-  "zone": "North America",
-  "address": "648 Fogg Street, Nashville, TN (Fogg Street Lawn Club)",
-  "sports": ["football"],
-  "lat": 36.1720,
-  "lng": -86.7680,
-  "maps": "https://maps.google.com/?q=Fogg+Street+Lawn+Club+648+Fogg+Street+Nashville",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Manchester City matches",
-  "notes": "Official meeting point of MCFC Nashville supporters group. Watch parties at Fogg Street Lawn Club.",
-  "source": "Match & Bars peñas",
-  "isPena": true,
-  "team": "Manchester City",
-  "community": true
-},
-  {
   "id": "chelsea-lasvegas-hennesseys",
   "name": "Vegas Blues (Hennessey's Tavern)",
   "city": "Las Vegas",
@@ -3504,24 +3414,6 @@
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Chelsea matches",
   "notes": "Official meeting point of Vegas Blues (Chelsea in America). Watch parties at Hennessey's Tavern on Fremont Street.",
-  "source": "Match & Bars peñas",
-  "isPena": true,
-  "team": "Chelsea",
-  "community": true
-},
-  {
-  "id": "chelsea-sfbay-maddog",
-  "name": "SF Bay Area Blues (Mad Dog in the Fog)",
-  "city": "San Francisco",
-  "zone": "North America",
-  "address": "1568 Haight St, San Francisco, CA 94117 (Mad Dog in the Fog)",
-  "sports": ["football"],
-  "lat": 37.7698,
-  "lng": -122.4475,
-  "maps": "https://maps.google.com/?q=Mad+Dog+in+the+Fog+1568+Haight+St+San+Francisco",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Chelsea matches",
-  "notes": "Official meeting point of SF Bay Area Blues (Chelsea in America). Watch parties at Mad Dog in the Fog.",
   "source": "Match & Bars peñas",
   "isPena": true,
   "team": "Chelsea",
@@ -5142,31 +5034,6 @@
     "web": "https://www.walkaboutbars.co.uk"
   },
   {
-    "id": "lon-sports-bar",
-    "name": "The Sports Bar & Grill",
-    "city": "London",
-    "zone": "King's Cross",
-    "address": "Unit 3, King's Boulevard",
-    "sports": [
-      "football",
-      "rugby",
-      "cricket",
-      "nfl"
-    ],
-    "lat": 51.532,
-    "lng": -0.124,
-    "maps": "https://maps.google.com/?q=The+Sports+Bar+&+Grill+Unit+3,+King's+Boulevard+London",
-    "tags": [
-      "football",
-      "rugby",
-      "cricket",
-      "nfl"
-    ],
-    "bestFor": "football, rugby, cricket, nfl",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
     "id": "lon-draft",
     "name": "Draft House Tower Bridge",
     "city": "London",
@@ -5243,25 +5110,6 @@
     "lat": 51.5264,
     "lng": -0.0873,
     "maps": "https://maps.google.com/?q=The+Libertine+125+City+Road+London",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "lon-green-man",
-    "name": "The Green Man",
-    "city": "London",
-    "zone": "Soho",
-    "address": "57 Berwick Street",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.514,
-    "lng": -0.135,
-    "maps": "https://maps.google.com/?q=The+Green+Man+57+Berwick+Street+London",
     "tags": [
       "football"
     ],
@@ -5733,25 +5581,6 @@
     "source": "Public guides"
   },
   {
-    "id": "mad-finnegans",
-    "name": "Finnegan's",
-    "city": "Madrid",
-    "zone": "Huertas",
-    "address": "Plaza de las Cortes",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.4155,
-    "lng": -3.6965,
-    "maps": "https://maps.google.com/?q=Finnegan's+Plaza+de+las+Cortes+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
     "id": "mad-peacock",
     "name": "The Peacock",
     "city": "Madrid",
@@ -5763,25 +5592,6 @@
     "lat": 40.4218,
     "lng": -3.6985,
     "maps": "https://maps.google.com/?q=The+Peacock+C.+de+Barbieri+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-dubliners",
-    "name": "The Dubliners",
-    "city": "Madrid",
-    "zone": "Lavapiés",
-    "address": "C. de Lavapiés",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.4105,
-    "lng": -3.7028,
-    "maps": "https://maps.google.com/?q=The+Dubliners+C.+de+Lavapiés+Madrid",
     "tags": [
       "football"
     ],
@@ -7773,49 +7583,6 @@
     "club": "madrid"
   },
   {
-    "id": "mad-penya-mostoles",
-    "name": "Peña Barcelonista de Móstoles",
-    "city": "Madrid",
-    "zone": "Móstoles",
-    "address": "Calle Petunia, 21",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.3225,
-    "lng": -3.8648,
-    "maps": "https://maps.google.com/?q=Calle+Petunia+21+Mostoles",
-    "tags": [
-      "football",
-      "barca"
-    ],
-    "bestFor": "FC Barcelona",
-    "notes": "Penya oficial del Barça a Madrid (núm. 2053). Local amb pantalla. Confirma horari i si es pot entrar sense ser soci.",
-    "source": "Penya Barcelonista de Móstoles",
-    "web": "https://www.pbmostoles.com",
-    "club": "barca"
-  },
-  {
-    "id": "mad-penya-valdemoro",
-    "name": "Peña Barcelonista Valdemoro",
-    "city": "Madrid",
-    "zone": "Valdemoro",
-    "address": "Calle General Martitegui, 39",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.1907,
-    "lng": -3.6784,
-    "maps": "https://maps.google.com/?q=Calle+General+Martitegui+39+Valdemoro",
-    "tags": [
-      "football",
-      "barca"
-    ],
-    "bestFor": "FC Barcelona",
-    "notes": "Penya barcelonista a la Comunitat de Madrid. Solen veure el Barça. Confirma si el local és obert al públic.",
-    "source": "Public listing",
-    "club": "barca"
-  },
-  {
     "id": "mad-penya-brujo",
     "name": "Peña Madridista El Brujo",
     "city": "Madrid",
@@ -7835,134 +7602,6 @@
     "notes": "Penya oficial del Real Madrid al sud de Madrid. Solen veure el Madrid. Confirma accés el dia de partit.",
     "source": "Real Madrid penyes list",
     "club": "madrid"
-  },
-  {
-    "id": "bcn-penya-sants",
-    "name": "Penya Barcelonista Sants",
-    "city": "Barcelona",
-    "zone": "La Bordeta",
-    "address": "Carrer de Viladecans, 1-3",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.3689,
-    "lng": 2.1348,
-    "maps": "https://maps.google.com/?q=Carrer+de+Viladecans+1+Barcelona",
-    "tags": [
-      "football",
-      "barca"
-    ],
-    "bestFor": "FC Barcelona",
-    "notes": "Penya blaugrana. Solen veure el Barça. Confirma si el local és obert al públic el dia de partit.",
-    "source": "Guia Barcelona",
-    "club": "barca"
-  },
-  {
-    "id": "bcn-penya-ciutat",
-    "name": "Penya Blaugrana Ciutat Comtal",
-    "city": "Barcelona",
-    "zone": "Sants",
-    "address": "Carrer de Vilardell, 23",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.3742,
-    "lng": 2.1365,
-    "maps": "https://maps.google.com/?q=Carrer+de+Vilardell+23+Barcelona",
-    "tags": [
-      "football",
-      "barca"
-    ],
-    "bestFor": "FC Barcelona",
-    "notes": "Penya blaugrana. Solen veure el Barça. Confirma si el local és obert al públic el dia de partit.",
-    "source": "Guia Barcelona",
-    "club": "barca"
-  },
-  {
-    "id": "bcn-penya-congres",
-    "name": "Penya Barcelonista Congrés",
-    "city": "Barcelona",
-    "zone": "Congrés",
-    "address": "Carrer de Pardo, 6",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.4236,
-    "lng": 2.1812,
-    "maps": "https://maps.google.com/?q=Carrer+de+Pardo+6+Barcelona",
-    "tags": [
-      "football",
-      "barca"
-    ],
-    "bestFor": "FC Barcelona",
-    "notes": "Penya blaugrana. Solen veure el Barça. Confirma si el local és obert al públic el dia de partit.",
-    "source": "Guia Barcelona",
-    "club": "barca"
-  },
-  {
-    "id": "bcn-penya-andreu",
-    "name": "Penya Blanc i Blava de Sant Andreu",
-    "city": "Barcelona",
-    "zone": "Sant Andreu",
-    "address": "Carrer Gran de Sant Andreu, 56",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.4358,
-    "lng": 2.1914,
-    "maps": "https://maps.google.com/?q=Carrer+Gran+de+Sant+Andreu+56+Barcelona",
-    "tags": [
-      "football",
-      "barca"
-    ],
-    "bestFor": "FC Barcelona",
-    "notes": "Penya blaugrana. Solen veure el Barça. Confirma si el local és obert al públic el dia de partit.",
-    "source": "Guia Barcelona",
-    "club": "barca"
-  },
-  {
-    "id": "bcn-penya-bonpastor",
-    "name": "Peña Barcelonista Bon Pastor",
-    "city": "Barcelona",
-    "zone": "Bon Pastor",
-    "address": "Carrer de Flix, 29",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.4364,
-    "lng": 2.2016,
-    "maps": "https://maps.google.com/?q=Carrer+de+Flix+29+Barcelona",
-    "tags": [
-      "football",
-      "barca"
-    ],
-    "bestFor": "FC Barcelona",
-    "notes": "Penya blaugrana. Solen veure el Barça. Confirma si el local és obert al públic el dia de partit.",
-    "source": "Guia Barcelona",
-    "web": "https://www.pbbonpastor.com",
-    "club": "barca"
-  },
-  {
-    "id": "bcn-penya-poblenou",
-    "name": "Peña Barcelonista Poble Nou",
-    "city": "Barcelona",
-    "zone": "Poblenou",
-    "address": "Carrer de Venero, 16",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.3978,
-    "lng": 2.2034,
-    "maps": "https://maps.google.com/?q=Carrer+de+Venero+16+Barcelona",
-    "tags": [
-      "football",
-      "barca"
-    ],
-    "bestFor": "FC Barcelona",
-    "notes": "Penya blaugrana. Solen veure el Barça. Confirma si el local és obert al públic el dia de partit.",
-    "source": "Public listing",
-    "web": "https://pbpoblenou.wixsite.com/pb-poblenou",
-    "club": "barca"
   },
   {
     "id": "mad-penya-vallecana",
@@ -8386,27 +8025,6 @@
     "web": "https://sportsbarsitges.com"
   },
   {
-    "id": "lis-penya-barca",
-    "name": "Penya Barcelonista de Lisboa",
-    "city": "Lisbon",
-    "zone": "Príncipe Real",
-    "address": "Travessa do Salitre, 1",
-    "sports": [
-      "football"
-    ],
-    "lat": 38.7176,
-    "lng": -9.1468,
-    "maps": "https://maps.google.com/?q=Travessa+do+Salitre+1+Lisboa",
-    "tags": [
-      "football",
-      "barca"
-    ],
-    "bestFor": "FC Barcelona",
-    "club": "barca",
-    "notes": "Barcelonista supporters' club. Confirm it is open to the public on match day.",
-    "source": "Public listing"
-  },
-  {
     "id": "sitges-tresquarts",
     "name": "Tres Quarts Sitges Sports Bar",
     "city": "Sitges",
@@ -8447,28 +8065,6 @@
     "notes": "Bar a Gràcia (metro Vallcarca) que retransmet partits. Confirma l'horari i el partit.",
     "source": "Public listings",
     "web": "https://www.bentips.es"
-  },
-  {
-    "id": "nyc-penya-barca",
-    "name": "Penya Barcelonista Nova York (Smithfield Hall)",
-    "city": "New York",
-    "zone": "Chelsea",
-    "address": "138 West 25th Street",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.7445,
-    "lng": -73.9925,
-    "maps": "https://maps.google.com/?q=Smithfield+Hall+138+West+25th+Street+New+York",
-    "tags": [
-      "football",
-      "barca"
-    ],
-    "club": "barca",
-    "bestFor": "Barça",
-    "notes": "Penya oficial del Barça a Nova York. Es reuneixen al Smithfield Hall per veure els partits.",
-    "source": "Penya FC Barcelona NYC",
-    "web": "https://www.fcbarcelonanyc.com"
   },
   {
     "id": "val-cabanyal",
@@ -8812,48 +8408,6 @@
     "source": "Real Madrid"
   },
   {
-    "id": "mad-guadarrama",
-    "name": "Peña Madridista Guadarrama",
-    "city": "Madrid",
-    "zone": "Guadarrama",
-    "address": "C/ La Llama, 9",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.67,
-    "lng": -4.09,
-    "maps": "https://maps.google.com/?q=Guadarrama",
-    "tags": [
-      "football",
-      "madrid"
-    ],
-    "club": "madrid",
-    "bestFor": "Real Madrid",
-    "notes": "Peña a Guadarrama (Comunitat de Madrid).",
-    "source": "Real Madrid"
-  },
-  {
-    "id": "mad-sanse",
-    "name": "Peña Madridista San Sebastián de los Reyes",
-    "city": "Madrid",
-    "zone": "San Sebastián de los Reyes",
-    "address": "Calle Dos de Mayo, 2",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.55,
-    "lng": -3.62,
-    "maps": "https://maps.google.com/?q=San+Sebastian+de+los+Reyes",
-    "tags": [
-      "football",
-      "madrid"
-    ],
-    "club": "madrid",
-    "bestFor": "Real Madrid",
-    "notes": "Peña a San Sebastián de los Reyes.",
-    "source": "Real Madrid"
-  },
-  {
     "id": "mad-getafe",
     "name": "Peña Madridista Getafe",
     "city": "Madrid",
@@ -9106,28 +8660,6 @@
     "source": "Penya"
   },
   {
-    "id": "lfc-nyc",
-    "name": "OLSC New York",
-    "city": "New York",
-    "zone": "East Village",
-    "address": "11th Street Bar, 510 East 11th Street",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.728,
-    "lng": -73.981,
-    "maps": "https://maps.google.com/?q=510+East+11th+Street+New+York",
-    "tags": [
-      "football",
-      "liverpool"
-    ],
-    "club": "liverpool",
-    "bestFor": "Liverpool",
-    "notes": "Official LFC Supporters Club New York.",
-    "source": "Liverpool FC",
-    "web": "https://www.lfcny.org"
-  },
-  {
     "id": "lfc-brooklyn",
     "name": "OLSC Brooklyn",
     "city": "New York",
@@ -9171,27 +8703,6 @@
     "web": "https://www.liverpoolfrance.com"
   },
   {
-    "id": "lfc-madrid",
-    "name": "Madrid Reds",
-    "city": "Madrid",
-    "zone": "Malasaña",
-    "address": "Triskel Tavern",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.42,
-    "lng": -3.71,
-    "maps": "https://maps.google.com/?q=Triskel+Tavern+Madrid",
-    "tags": [
-      "football",
-      "liverpool"
-    ],
-    "club": "liverpool",
-    "bestFor": "Liverpool",
-    "notes": "Official LFC Supporters Club Madrid.",
-    "source": "Liverpool FC"
-  },
-  {
     "id": "lfc-barcelona",
     "name": "OLSC Barcelona",
     "city": "Barcelona",
@@ -9211,28 +8722,6 @@
     "bestFor": "Liverpool",
     "notes": "Official LFC Supporters Club Barcelona.",
     "source": "Liverpool FC"
-  },
-  {
-    "id": "mu-nyc",
-    "name": "New York Reds (Man United)",
-    "city": "New York",
-    "zone": "Chelsea",
-    "address": "Smithfield Hall, 138 W 25th St",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.7445,
-    "lng": -73.9925,
-    "maps": "https://maps.google.com/?q=Smithfield+Hall+New+York",
-    "tags": [
-      "football",
-      "manutd"
-    ],
-    "club": "manutd",
-    "bestFor": "Manchester United",
-    "notes": "Official Manchester United supporters club in NYC.",
-    "source": "Man United",
-    "web": "https://manutdusa.com"
   },
   {
     "id": "bayern-nyc",
@@ -9444,27 +8933,6 @@
     "club": "liverpool",
     "bestFor": "Liverpool",
     "notes": "Official LFC Supporters Club Amsterdam.",
-    "source": "Liverpool FC"
-  },
-  {
-    "id": "lfc-losangeles",
-    "name": "OLSC Los Angeles",
-    "city": "Los Angeles",
-    "zone": "Los Angeles",
-    "address": "Los Angeles",
-    "sports": [
-      "football"
-    ],
-    "lat": 34.05,
-    "lng": -118.24,
-    "maps": "https://maps.google.com/?q=Los+Angeles",
-    "tags": [
-      "football",
-      "liverpool"
-    ],
-    "club": "liverpool",
-    "bestFor": "Liverpool",
-    "notes": "Official LFC Supporters Club Los Angeles.",
     "source": "Liverpool FC"
   },
   {
@@ -11287,24 +10755,6 @@
   "instagram": "@bostongooners"
 },
   {
-  "id": "arsenal-chicago",
-  "name": "Chicago Gooners",
-  "city": "Chicago",
-  "zone": "USA",
-  "address": "1934 W Irving Park Rd, Chicago, IL 60613",
-  "sports": ["football"],
-  "lat": 41.9545,
-  "lng": -87.6778,
-  "maps": "https://maps.google.com/?q=The+Globe+Pub+1934+W+Irving+Park+Rd+Chicago",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Arsenal matches",
-  "notes": "Official Chicago Gooners. Main home is The Globe Pub (also meet at Ten Cat Tavern).",
-  "source": "Match & Bars peñas",
-  "isPena": true,
-  "team": "Arsenal",
-  "community": true
-},
-  {
   "id": "arsenal-seattle",
   "name": "Cascadia Gooners",
   "city": "Seattle",
@@ -11581,106 +11031,6 @@
     "community": false
   },
   {
-    "id": "barca-2",
-    "name": "Penya Blaugrana de Baltimore",
-    "city": "Baltimore",
-    "zone": "Baltimore, USA",
-    "address": "Baltimore, USA",
-    "sports": [
-      "football"
-    ],
-    "lat": 39.2904,
-    "lng": -76.6122,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+de+Baltimore+Baltimore",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": true,
-    "instagram": "@baltimoreblaugrana"
-  },
-  {
-    "id": "barca-3",
-    "name": "Penya Blaugrana de Talavera",
-    "city": "Talavera",
-    "zone": "Talavera de la Reina, Spain",
-    "address": "Talavera de la Reina, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 39.963,
-    "lng": -4.8306,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+de+Talavera+Talavera",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": true,
-    "instagram": "@pbt.1982"
-  },
-  {
-    "id": "barca-4",
-    "name": "Penya Blaugrana de Guadalajara",
-    "city": "Guadalajara",
-    "zone": "Guadalajara, Spain",
-    "address": "Guadalajara, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.6333,
-    "lng": -3.1667,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+de+Guadalajara+Guadalajara",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": true,
-    "instagram": "@PenyesFCBMadridyGuadalajara"
-  },
-  {
-    "id": "barca-5",
-    "name": "Penya Barcelonista de Cartagena",
-    "city": "Cartagena",
-    "zone": "Cartagena, Spain",
-    "address": "Cartagena, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 37.625,
-    "lng": -0.996,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+de+Cartagena+Cartagena",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": true,
-    "instagram": "@penabarcelonistadecartagena"
-  },
-  {
     "id": "barca-6",
     "name": "Penya Barcelonista Sants",
     "city": "Barcelona",
@@ -11873,30 +11223,6 @@
     "community": false
   },
   {
-    "id": "barca-14",
-    "name": "Penya Blaugrana de Madrid",
-    "city": "Madrid",
-    "zone": "Madrid",
-    "address": "Madrid",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.418452,
-    "lng": -3.700783,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+de+Madrid+Madrid",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
     "id": "barca-16",
     "name": "Penya Barcelonista de Lisboa",
     "city": "Lisbon",
@@ -11945,30 +11271,6 @@
     "community": false
   },
   {
-    "id": "barca-18",
-    "name": "Penya Blaugrana Shanghai",
-    "city": "Shanghai",
-    "zone": "Shanghai, China",
-    "address": "Shanghai, China",
-    "sports": [
-      "football"
-    ],
-    "lat": 31.2304,
-    "lng": 121.4737,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+Shanghai+Shanghai",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
     "id": "barca-19",
     "name": "Penya FC Barcelona Japan",
     "city": "Tokyo",
@@ -11991,367 +11293,6 @@
     "isPena": true,
     "team": "Barcelona",
     "community": false
-  },
-  {
-    "id": "barca-20",
-    "name": "Penya Barcelonista de Seúl",
-    "city": "Seoul",
-    "zone": "Seoul, South Korea",
-    "address": "Seoul, South Korea",
-    "sports": [
-      "football"
-    ],
-    "lat": 37.5665,
-    "lng": 126.978,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+de+Seúl+Seoul",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-21",
-    "name": "Penya Blaugrana Dubai",
-    "city": "Dubai",
-    "zone": "Dubai, UAE",
-    "address": "Dubai, UAE",
-    "sports": [
-      "football"
-    ],
-    "lat": 25.2048,
-    "lng": 55.2708,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+Dubai+Dubai",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-22",
-    "name": "Penya Barcelonista Mexico City",
-    "city": "Mexico City",
-    "zone": "Mexico City, Mexico",
-    "address": "Mexico City, Mexico",
-    "sports": [
-      "football"
-    ],
-    "lat": 19.4326,
-    "lng": -99.1332,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+Mexico+City+Mexico City",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-23",
-    "name": "Penya Barcelonista Buenos Aires",
-    "city": "Buenos Aires",
-    "zone": "Buenos Aires, Argentina",
-    "address": "Buenos Aires, Argentina",
-    "sports": [
-      "football"
-    ],
-    "lat": -34.6037,
-    "lng": -58.3816,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+Buenos+Aires+Buenos Aires",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-24",
-    "name": "Penya Barcelonista São Paulo",
-    "city": "São Paulo",
-    "zone": "São Paulo, Brazil",
-    "address": "São Paulo, Brazil",
-    "sports": [
-      "football"
-    ],
-    "lat": -23.5505,
-    "lng": -46.6333,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+São+Paulo+São Paulo",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-25",
-    "name": "Penya Blaugrana Sydney",
-    "city": "Sydney",
-    "zone": "Sydney, Australia",
-    "address": "Sydney, Australia",
-    "sports": [
-      "football"
-    ],
-    "lat": -33.8688,
-    "lng": 151.2093,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+Sydney+Sydney",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-26",
-    "name": "Penya Barcelonista Johannesburg",
-    "city": "Johannesburg",
-    "zone": "Johannesburg, South Africa",
-    "address": "Johannesburg, South Africa",
-    "sports": [
-      "football"
-    ],
-    "lat": -26.2041,
-    "lng": 28.0473,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+Johannesburg+Johannesburg",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-27",
-    "name": "Penya Blaugrana Paris",
-    "city": "Paris",
-    "zone": "Paris, France",
-    "address": "Paris, France",
-    "sports": [
-      "football"
-    ],
-    "lat": 48.8566,
-    "lng": 2.3522,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+Paris+Paris",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-28",
-    "name": "Penya Barcelonista Berlin",
-    "city": "Berlin",
-    "zone": "Berlin, Germany",
-    "address": "Berlin, Germany",
-    "sports": [
-      "football"
-    ],
-    "lat": 52.52,
-    "lng": 13.405,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+Berlin+Berlin",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-29",
-    "name": "Penya Blaugrana Miami",
-    "city": "Miami",
-    "zone": "Miami, USA",
-    "address": "Miami, USA",
-    "sports": [
-      "football"
-    ],
-    "lat": 25.7617,
-    "lng": -80.1918,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+Miami+Miami",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-30",
-    "name": "Penya Barcelonista Toronto",
-    "city": "Toronto",
-    "zone": "Toronto, Canada",
-    "address": "Toronto, Canada",
-    "sports": [
-      "football"
-    ],
-    "lat": 43.6532,
-    "lng": -79.3832,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+Toronto+Toronto",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-31",
-    "name": "Penya Blaugrana Singapore",
-    "city": "Singapore",
-    "zone": "Singapore",
-    "address": "Singapore",
-    "sports": [
-      "football"
-    ],
-    "lat": 1.3521,
-    "lng": 103.8198,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+Singapore+Singapore",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-32",
-    "name": "Penya Barcelonista Bangkok",
-    "city": "Bangkok",
-    "zone": "Bangkok, Thailand",
-    "address": "Bangkok, Thailand",
-    "sports": [
-      "football"
-    ],
-    "lat": 13.7563,
-    "lng": 100.5018,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+Bangkok+Bangkok",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-33",
-    "name": "Penya Blaugrana Cape Town",
-    "city": "Cape Town",
-    "zone": "Cape Town, South Africa",
-    "address": "Cape Town, South Africa",
-    "sports": [
-      "football"
-    ],
-    "lat": -33.9249,
-    "lng": 18.4241,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+Cape+Town+Cape Town",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "madrid-2",
-    "name": "Peña Madridista de Salta",
-    "city": "Salta",
-    "zone": "Salta, Argentina",
-    "address": "Salta, Argentina",
-    "sports": [
-      "football"
-    ],
-    "lat": -24.785,
-    "lng": -65.412,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+de+Salta+Salta",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": true,
-    "instagram": "@pena.madridista.salta.org"
   },
   {
     "id": "madrid-4",
@@ -18482,25 +17423,6 @@
     "lat": 40.41598,
     "lng": -3.697309,
     "maps": "https://maps.google.com/?q=La+Fontana+de+Oro+C.+de+la+Victoria,+1,+Centro,+28012+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-finnegans",
-    "name": "Finnegans",
-    "city": "Madrid",
-    "zone": "Chamberí",
-    "address": "Plaza de las Salesas, 9, 28004 Madrid",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.439953,
-    "lng": -3.698641,
-    "maps": "https://maps.google.com/?q=Finnegans+Plaza+de+las+Salesas,+9,+28004+Madrid",
     "tags": [
       "football"
     ],
