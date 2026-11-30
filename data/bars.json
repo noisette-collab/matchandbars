@@ -10140,30 +10140,6 @@
     "community": false
   },
   {
-    "id": "barca-paris",
-    "name": "Penya Blaugrana Paris",
-    "city": "Paris",
-    "zone": "France",
-    "address": "Paris, France",
-    "sports": [
-      "football"
-    ],
-    "lat": 48.8566,
-    "lng": 2.3522,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+Paris+Paris",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
     "id": "barca-berlin",
     "name": "Penya Barcelonista Berlin",
     "city": "Berlin",
@@ -11290,30 +11266,6 @@
     "lat": 40.7445,
     "lng": -73.9925,
     "maps": "https://maps.google.com/?q=Penya+Barcelonista+Nova+York+(Smithfield+Hall)+New York",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false
-  },
-  {
-    "id": "barca-19",
-    "name": "Penya FC Barcelona Japan",
-    "city": "Tokyo",
-    "zone": "Tokyo, Japan",
-    "address": "Tokyo, Japan",
-    "sports": [
-      "football"
-    ],
-    "lat": 35.6762,
-    "lng": 139.6503,
-    "maps": "https://maps.google.com/?q=Penya+FC+Barcelona+Japan+Tokyo",
     "tags": [
       "football",
       "peña",
