@@ -15045,5 +15045,30 @@
     "isPena": true,
     "team": "Manchester United",
     "community": false
+  },
+  {
+    "id": "fulham-austin-burnet-goto",
+    "name": "Fulham Texas – Travelling Whites (Burnet Go-To)",
+    "city": "Austin",
+    "zone": "North America",
+    "address": "Burnet Go-To, 6800 Burnet Rd Ste 2, Austin, TX 78757",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.34391,
+    "lng": -97.73841,
+    "maps": "https://maps.google.com/?q=Burnet+Go-To+6800+Burnet+Rd+Ste+2+Austin+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "Texas' original official Fulham FC supporters club (Travelling Whites). Watches matches at Burnet Go-To; Tottenham vs Fulham on Thu 3 Dec 2026, 2 PM CT.",
+    "source": "Instagram @fulhamtexas",
+    "instagram": "@fulhamtexas",
+    "isPena": true,
+    "team": "Fulham",
+    "community": false
   }
 ]
