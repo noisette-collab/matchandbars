@@ -7,6 +7,8 @@ const I18N = {
     disclaimer: "Not an official TV schedule. Rights change; not every bar shows every sport.",
     dirTitle: "Directory", count: (n) => `${n} venues`, all: "All sports",
     maps: "Open in Maps", source: "Public source", nearBtn: "Use my location",
+    matchLabel: "Which match do you want to watch?", matchPh: "— Select a match —",
+    whereLabel: "Where?", nearOpt: "Near me", topCities: "Top cities", allCities: "All cities",
     ownTitle: "Do you run a bar?", ownLead: "Email us. Phase 2 will let venues claim their listing.",
     ownLabel: "Bar name", ownPh: "Name, city, WhatsApp", ownBtn: "Send",
     footer: "Public-source listings. Always check with the venue.",
@@ -19,6 +21,8 @@ const I18N = {
     disclaimer: "No es una programación oficial. Los derechos cambian.",
     dirTitle: "Directorio", count: (n) => `${n} locales`, all: "Todos los deportes",
     maps: "Abrir en Maps", source: "Fuente pública", nearBtn: "Usar mi ubicación",
+    matchLabel: "¿Qué partido quieres ver?", matchPh: "— Elige un partido —",
+    whereLabel: "¿Dónde?", nearOpt: "Cerca de mí", topCities: "Ciudades principales", allCities: "Todas las ciudades",
     ownTitle: "¿Tienes un bar?", ownLead: "Escríbenos. En la fase 2 el local podrá validar su ficha.",
     ownLabel: "Nombre del bar", ownPh: "Nombre, ciudad, WhatsApp", ownBtn: "Enviar",
     footer: "Datos de fuentes públicas. Verifica con el local.",
@@ -31,6 +35,8 @@ const I18N = {
     disclaimer: "非官方转播表。版权会变。",
     dirTitle: "目录", count: (n) => `${n} 家`, all: "全部运动",
     maps: "打开地图", source: "公开来源", nearBtn: "使用我的位置",
+    matchLabel: "你想看哪场比赛？", matchPh: "— 选择比赛 —",
+    whereLabel: "在哪里？", nearOpt: "我附近", topCities: "热门城市", allCities: "全部城市",
     ownTitle: "你开酒吧吗？", ownLead: "先发邮件。第二阶段店家可以认领页面。",
     ownLabel: "店名", ownPh: "店名、城市、WhatsApp", ownBtn: "发送",
     footer: "公开来源。请向店家核实。",
@@ -69,6 +75,7 @@ let userLng = null;
 let youMarker = null;
 let lang = localStorage.getItem("mab-lang") || "en";
 let map, markers = [];
+let needsFit = true;
 
 const $ = (id) => document.getElementById(id);
 const t = () => I18N[lang] || I18N.en;
@@ -86,18 +93,28 @@ function applyStatic() {
 }
 
 function cities() {
-  return [...new Set(bars.map((b) => b.city))].sort();
+  return [...new Set(bars.map((b) => b.city))].sort((a, b) => a.localeCompare(b));
+}
+
+function topCities() {
+  const counts = {};
+  bars.forEach((b) => { counts[b.city] = (counts[b.city] || 0) + 1; });
+  return Object.keys(counts).filter((c) => counts[c] >= 15).sort((a, b) => counts[b] - counts[a]);
 }
 
 function fillSelects() {
   const cityEl = $("city");
   const sportEl = $("sport");
-  cityEl.innerHTML = `<option value="">Near me</option>` + cities().map((c) => `<option value="${c}">${c}</option>`).join("");
-  cityEl.value = nearMode && !params.get("city") ? "" : city;
-  if (!cityEl.value && !nearMode) cityEl.value = city;
-  const sports = [...new Set(bars.flatMap((b) => b.sports || []))];
-  sportEl.innerHTML = `<option value="">${t().all}</option>` + sports.map((s) => `<option value="${s}">${s}</option>`).join("");
-  sportEl.value = sport;
+  const opt = (c) => `<option value="${c}">${c}</option>`;
+  cityEl.innerHTML = `<option value="">${t().nearOpt}</option>`
+    + `<optgroup label="${t().topCities}">${topCities().map(opt).join("")}</optgroup>`
+    + `<optgroup label="${t().allCities}">${cities().map(opt).join("")}</optgroup>`;
+  cityEl.value = city;
+  if (sportEl) {
+    const sports = [...new Set(bars.flatMap((b) => b.sports || []))];
+    sportEl.innerHTML = `<option value="">${t().all}</option>` + sports.map((s) => `<option value="${s}">${s}</option>`).join("");
+    sportEl.value = sport;
+  }
 }
 
 function km(aLat, aLng, bLat, bLng) {
@@ -221,18 +238,33 @@ function syncMap(list) {
   });
   const selTeams = window.currentMatchTeams || [];
   if (selTeams.length && typeof window.recolorMarkersByTeams === "function") window.recolorMarkersByTeams(selTeams);
+  if (youMarker && (userLat == null || city)) { map.removeLayer(youMarker); youMarker = null; }
   if (userLat != null && !city) {
     if (youMarker) map.removeLayer(youMarker);
     youMarker = L.circleMarker([userLat, userLng], {
       radius: 8, color: "#c8f54a", fillColor: "#c8f54a", fillOpacity: 0.9,
     }).addTo(map).bindPopup("You");
-    map.invalidateSize();
-    map.setView([userLat, userLng], 13, { animate: true });
-  } else if (city && CITY_CENTERS[city]) {
-    map.invalidateSize();
-    map.setView(CITY_CENTERS[city], 12, { animate: true });
   }
+  if (needsFit) fitView(list, toShow);
   setTimeout(() => map.invalidateSize(), 300);
+}
+
+function fitView(list, toShow) {
+  map.invalidateSize();
+  if (userLat != null && !city) {
+    // You + the 5 nearest venues, so the map is useful even if the nearest bar is far away.
+    const near = list.filter((b) => b.lat != null).slice(0, 5).map((b) => [b.lat, b.lng]);
+    if (near.length) map.fitBounds(L.latLngBounds([[userLat, userLng], ...near]), { padding: [30, 30], maxZoom: 14 });
+    else map.setView([userLat, userLng], 13);
+  } else if (city) {
+    // Centre on the city's own markers, so every city in bars.json works, not only those in CITY_CENTERS.
+    const pts = toShow.map((b) => [b.lat, b.lng]);
+    if (pts.length) map.fitBounds(L.latLngBounds(pts), { padding: [30, 30], maxZoom: 13 });
+    else if (CITY_CENTERS[city]) map.setView(CITY_CENTERS[city], 12);
+  } else {
+    map.setView([40, 0], 2);
+  }
+  needsFit = false;
 }
 
 function locate() {
@@ -248,10 +280,12 @@ function locate() {
     city = "";
     const cityEl = $("city");
     if (cityEl) cityEl.value = "";
-    setStatus("Showing nearest bars for this sport.");
+    setStatus("Showing the nearest bars.");
+    needsFit = true;
     render();
   }, (err) => {
-    setStatus("Location blocked. Click “Use my location” or pick a city. (" + (err && err.message ? err.message : "denied") + ")");
+    setStatus("Location blocked. Pick a city or click “Use my location” again. (" + (err && err.message ? err.message : "denied") + ")");
+    needsFit = true;
     render();
   }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 0 });
 }
@@ -277,10 +311,13 @@ async function load() {
 
 $("city").addEventListener("change", () => {
   city = $("city").value;
-  if (city) { userLat = null; userLng = null; }
+  needsFit = true;
+  if (!city) { locate(); return; }
+  userLat = null; userLng = null;
+  setStatus("");
   render();
 });
-$("sport").addEventListener("change", () => { sport = $("sport").value; render(); });
+if ($("sport")) $("sport").addEventListener("change", () => { sport = $("sport").value; render(); });
 $("search-form").addEventListener("submit", (e) => { e.preventDefault(); render(); });
 $("q").addEventListener("input", render);
 $("near-btn").addEventListener("click", locate);
