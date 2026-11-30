@@ -14969,5 +14969,31 @@
     "isPena": true,
     "team": "Real Madrid",
     "community": false
+  },
+  {
+    "id": "arsenal-la-fox-and-hounds",
+    "name": "Arsenal Los Angeles (The Fox and Hounds)",
+    "city": "Los Angeles",
+    "zone": "Studio City",
+    "address": "The Fox and Hounds, 11100 Ventura Blvd, Studio City, Los Angeles, CA 91604",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.14111,
+    "lng": -118.37218,
+    "maps": "https://maps.google.com/?q=The+Fox+and+Hounds+11100+Ventura+Blvd+Studio+City",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Official Arsenal FC Supporters Club in Los Angeles. All matchdays (Premier League & Champions League) at The Fox and Hounds, open for 4am kickoffs.",
+    "source": "Instagram @arsenallosangeles",
+    "instagram": "@arsenallosangeles",
+    "web": "https://linktr.ee/arsenalla",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
   }
 ]
