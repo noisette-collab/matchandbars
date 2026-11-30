@@ -14944,5 +14944,30 @@
     "isPena": true,
     "team": "Barcelona",
     "community": false
+  },
+  {
+    "id": "realmadrid-toronto-gabbys",
+    "name": "Peña Madridista Toronto (Gabby's Grill & Bar)",
+    "city": "Toronto",
+    "zone": "Entertainment District",
+    "address": "Gabby's Grill & Bar, 309 King St W, Toronto, ON",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.6462,
+    "lng": -79.3914,
+    "maps": "https://maps.google.com/?q=Gabby's+Grill+%26+Bar+309+King+St+W+Toronto",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Real Madrid peña in Toronto. Watches LaLiga matches at Gabby's Grill & Bar (poster for Real Madrid vs Athletic Club, Sun 6 Dec 2026, 10:15am). Confirm the fixture with the peña.",
+    "source": "Instagram @pena.madridista.toronto",
+    "instagram": "@pena.madridista.toronto",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false
   }
 ]
