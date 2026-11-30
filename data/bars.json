@@ -10189,16 +10189,16 @@
   },
   {
     "id": "barca-toronto",
-    "name": "Penya Barcelonista Toronto",
+    "name": "Penya Blaugrana de Toronto (The Pint Public House)",
     "city": "Toronto",
-    "zone": "Canada",
-    "address": "Toronto, Canada",
+    "zone": "Entertainment District",
+    "address": "The Pint Public House, 277 Front St W, Toronto, ON",
     "sports": [
       "football"
     ],
-    "lat": 43.6532,
-    "lng": -79.3832,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+Toronto+Toronto",
+    "lat": 43.6434,
+    "lng": -79.3893,
+    "maps": "https://maps.google.com/?q=The+Pint+Public+House+277+Front+St+W+Toronto",
     "tags": [
       "football",
       "peña",
@@ -10206,7 +10206,7 @@
     ],
     "bestFor": "Barcelona matches",
     "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
+    "source": "https://barcablog.com/where-to-watch-find-a-penya",
     "isPena": true,
     "team": "Barcelona",
     "community": false
@@ -14853,6 +14853,30 @@
     "notes": "Official FC Barcelona penya (Penya Blaugrana London of Great Britain). Its official premises are the Bar&Co boat at Temple Pier. Confirm the fixture with the penya.",
     "source": "https://pblondon.org/pblpremises",
     "web": "https://pblondon.org/",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
+    "id": "barca-hoboken-gardenstate",
+    "name": "Garden State Blaugrana Penya (Mulligan's Pub)",
+    "city": "Hoboken",
+    "zone": "New Jersey",
+    "address": "Mulligan's Pub, 159 1st St, Hoboken, NJ",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.7372,
+    "lng": -74.0322,
+    "maps": "https://maps.google.com/?q=Mulligan%27s+Pub+159+1st+St+Hoboken+NJ",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Official FC Barcelona penya (Garden State Blaugrana Penya). Watches matches at Mulligan's Pub. Confirm the fixture with the penya.",
+    "source": "https://barcablog.com/where-to-watch-find-a-penya",
     "isPena": true,
     "team": "Barcelona",
     "community": false
