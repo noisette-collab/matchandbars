@@ -15020,5 +15020,30 @@
     "isPena": true,
     "team": "Chelsea",
     "community": false
+  },
+  {
+    "id": "manutd-minsk-backdoor",
+    "name": "United Belarus (BackDoor Sports Lounge Bar)",
+    "city": "Minsk",
+    "zone": "Europe",
+    "address": "BackDoor Bar, ul. Oktyabrskaya 16/4, Minsk 220006, Belarus",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.8902,
+    "lng": 27.5691,
+    "maps": "https://maps.google.com/?q=BackDoor+Bar+Oktyabrskaya+16/4+Minsk",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Manchester United supporters club in Belarus. Matches shown at BackDoor sports lounge bar; free entry, 20% discount with fan card (10% without). Newcastle vs Man United on Wed 2 Dec 2026, 23:15 Minsk time.",
+    "source": "Instagram @united_belarus",
+    "instagram": "@united_belarus",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false
   }
 ]
