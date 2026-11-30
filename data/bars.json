@@ -14843,5 +14843,30 @@
     "isPena": true,
     "team": "Barcelona",
     "community": false
+  },
+  {
+    "id": "leeds-nashville-marble-fox",
+    "name": "Leeds United Nashville (Marble Fox Brewing)",
+    "city": "Nashville",
+    "zone": "Woodbine",
+    "address": "Marble Fox Brewing Company, 410 Woodbine St, Nashville, TN 37211",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.1228,
+    "lng": -86.7547,
+    "maps": "https://maps.google.com/?q=Marble+Fox+Brewing+Company+410+Woodbine+St+Nashville",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United supporters club in Nashville. Watch parties at Marble Fox Brewing Company (posters for 2 and 5 Dec 2026). Confirm the fixture with the club.",
+    "source": "Instagram @lufcnashville",
+    "instagram": "@lufcnashville",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false
   }
 ]
