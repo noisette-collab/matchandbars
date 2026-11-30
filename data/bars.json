@@ -3564,24 +3564,6 @@
   "community": true
 },
   {
-  "id": "barca-denver-tavernblake",
-  "name": "Penya Barça Denver (The Tavern on Blake)",
-  "city": "Denver",
-  "zone": "North America",
-  "address": "2301 Blake Street #200, Denver, CO 80205 (The Tavern on Blake)",
-  "sports": ["football"],
-  "lat": 39.7545,
-  "lng": -104.9920,
-  "maps": "https://maps.google.com/?q=The+Tavern+on+Blake+2301+Blake+Street+Denver",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "FC Barcelona matches",
-  "notes": "Official meeting point of Penya Barça Denver. Watch parties at The Tavern on Blake.",
-  "source": "Match & Bars peñas",
-  "isPena": true,
-  "team": "Barcelona",
-  "community": true
-},
-  {
   "id": "everton-oliva",
   "name": "The Oliva Everton Supporters Club (The Irish Brewery)",
   "city": "Oliva",
@@ -9824,31 +9806,6 @@
     "team": "Barcelona"
   },
   {
-    "id": "barca-baltimore",
-    "name": "Penya Blaugrana de Baltimore",
-    "city": "Baltimore",
-    "zone": "USA",
-    "address": "Baltimore, USA",
-    "sports": [
-      "football"
-    ],
-    "lat": 39.2904,
-    "lng": -76.6122,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+de+Baltimore+Baltimore",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": true,
-    "instagram": "@baltimoreblaugrana"
-  },
-  {
     "id": "barca-talavera",
     "name": "Penya Blaugrana de Talavera",
     "city": "Talavera",
@@ -11895,31 +11852,6 @@
     "community": true
   },
   {
-    "id": "barca-elpaso-mexa",
-    "name": "Mexa Cantaritos",
-    "city": "El Paso",
-    "zone": "Texas",
-    "address": "226 Cincinnati Avenue, El Paso, Texas",
-    "sports": [
-      "football"
-    ],
-    "lat": 31.7587,
-    "lng": -106.4869,
-    "maps": "https://maps.google.com/?q=Mexa+Cantaritos+226+Cincinnati+Avenue+El+Paso",
-    "tags": [
-      "football",
-      "peña",
-      "fan club",
-      "barcelona"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Penya Barcelonista El Paso. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": true
-  },
-  {
     "id": "athletic-retiro-madrid",
     "name": "Peña Athletic Club Retiro",
     "city": "Madrid",
@@ -12393,7 +12325,8 @@
     "isPena": true,
     "team": "Barcelona",
     "community": true,
-    "web": "https://www.baltimoreblaugrana.com/"
+    "web": "https://www.baltimoreblaugrana.com/",
+    "instagram": "@baltimoreblaugrana"
   },
   {
     "id": "barca-talavera-la-real",
@@ -14661,6 +14594,154 @@
     "bestFor": "Barcelona matches",
     "notes": "Official FC Barcelona penya (Garden State Blaugrana Penya). Watches matches at Mulligan's Pub. Confirm the fixture with the penya.",
     "source": "https://barcablog.com/where-to-watch-find-a-penya",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
+    "id": "barca-dc-elephant-castle",
+    "name": "Penya Barcelonista Washington DC (Elephant & Castle)",
+    "city": "Washington DC",
+    "zone": "Penn Quarter",
+    "address": "Elephant & Castle, 1201 Pennsylvania Ave NW, Washington, DC",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.896,
+    "lng": -77.0287,
+    "maps": "https://maps.google.com/?q=Elephant+%26+Castle+1201+Pennsylvania+Ave+NW+Washington+DC",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Official FC Barcelona penya. Elephant & Castle is its host location for every match. Confirm the fixture with the penya.",
+    "source": "https://fcbarcelonadc.com/penyas-mission-policies-and-practices/",
+    "web": "https://fcbarcelonadc.com/",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
+    "id": "barca-sf-mad-dog",
+    "name": "Penya Barcelonista San Francisco (Mad Dog in the Fog)",
+    "city": "San Francisco",
+    "zone": "Haight-Ashbury",
+    "address": "Mad Dog in the Fog, 1568 Haight St, San Francisco, CA 94117",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.7699,
+    "lng": -122.4473,
+    "maps": "https://maps.google.com/?q=Mad+Dog+in+the+Fog+1568+Haight+St+San+Francisco",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Official FC Barcelona penya. Mad Dog in the Fog is its home pub. Confirm the fixture with the penya.",
+    "source": "https://www.fcbarcelonasf.com/about",
+    "web": "https://www.fcbarcelonasf.com/",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
+    "id": "barca-miami-taberna-giralda",
+    "name": "Penya Barcelonista de Miami-Dade (La Taberna Giralda)",
+    "city": "Miami",
+    "zone": "Coral Gables",
+    "address": "La Taberna Giralda, 254 Giralda Ave, Coral Gables, FL",
+    "sports": [
+      "football"
+    ],
+    "lat": 25.751,
+    "lng": -80.2602,
+    "maps": "https://maps.google.com/?q=La+Taberna+Giralda+254+Giralda+Ave+Coral+Gables",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Official FC Barcelona penya. Its watch parties are at La Taberna Giralda, \"the home of Barça in Miami\". Confirm the fixture with the penya.",
+    "source": "https://pbdmd.wildapricot.org/Blog/13565046",
+    "web": "https://pbdmd.wildapricot.org/",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
+    "id": "barca-dallas-lifes-good",
+    "name": "Penya Barça Dallas (Life's Good Bar & Grill)",
+    "city": "Dallas",
+    "zone": "Lower Greenville",
+    "address": "Life's Good Bar & Grill, 3619 Greenville Ave, Dallas, TX 75206",
+    "sports": [
+      "football"
+    ],
+    "lat": 32.8236,
+    "lng": -96.7699,
+    "maps": "https://maps.google.com/?q=Life%27s+Good+Bar+%26+Grill+3619+Greenville+Ave+Dallas",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Official FC Barcelona penya. Life's Good Bar & Grill is its home bar for every Barça match. Confirm the fixture with the penya.",
+    "source": "https://www.penyabarcadallas.com/about",
+    "web": "https://www.penyabarcadallas.com/",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
+    "id": "barca-austin-lous",
+    "name": "Penya Barça Austin (Lou's Barton Springs)",
+    "city": "Austin",
+    "zone": "Barton Springs",
+    "address": "Lou's Barton Springs, 1608 Barton Springs Rd, Austin, TX 78704",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.2626,
+    "lng": -97.7613,
+    "maps": "https://maps.google.com/?q=Lou%27s+Barton+Springs+1608+Barton+Springs+Rd+Austin",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Official FC Barcelona penya. Holds its 2026 match gatherings at Lou's Barton Springs. Confirm the fixture with the penya.",
+    "source": "https://mycurlyadventures.com/best-soccer-bars-texas/",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
+    "id": "barca-la-underdogs",
+    "name": "Penya Blaugrana Los Angeles (Underdogs Glendale)",
+    "city": "Los Angeles",
+    "zone": "Glendale",
+    "address": "Underdogs, 156 S Brand Blvd, Glendale, CA 91204",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.1442,
+    "lng": -118.2551,
+    "maps": "https://maps.google.com/?q=Underdogs+156+S+Brand+Blvd+Glendale+CA",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Official FC Barcelona penya. Meets at Underdogs in Glendale. Confirm the fixture with the penya.",
+    "source": "https://pitchparty.app/blog/los-angeles-soccer-bars-guide/",
     "isPena": true,
     "team": "Barcelona",
     "community": false
