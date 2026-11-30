@@ -14831,5 +14831,30 @@
     "bestFor": "football",
     "notes": "Reliable sports bar. Confirm the fixture with the venue.",
     "source": "Public guides"
+  },
+  {
+    "id": "barca-london-pbl",
+    "name": "Penya Blaugrana London (Bar&Co)",
+    "city": "London",
+    "zone": "Temple",
+    "address": "Bar&Co, Temple Pier, Victoria Embankment, London WC2R 2PN",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.5108,
+    "lng": -0.1137,
+    "maps": "https://maps.google.com/?q=Bar%26Co+Temple+Pier+Victoria+Embankment+London+WC2R+2PN",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Official FC Barcelona penya (Penya Blaugrana London of Great Britain). Its official premises are the Bar&Co boat at Temple Pier. Confirm the fixture with the penya.",
+    "source": "https://pblondon.org/pblpremises",
+    "web": "https://pblondon.org/",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
   }
 ]
