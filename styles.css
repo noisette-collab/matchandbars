@@ -43,6 +43,17 @@ h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -0.
   padding: 14px 16px; border-radius: 12px; font: inherit; min-width: 150px;
 }
 .near { margin: 12px 0 0; }
+.hero-compact { padding: 36px 0 24px; }
+.hero-compact h1 { margin-bottom: 10px; }
+.finder { margin-top: 22px; display: grid; grid-template-columns: 2fr 1fr; gap: 10px; max-width: 860px; }
+.finder-field { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: .95rem; }
+.finder-field select {
+  background: var(--card); border: 1px solid var(--line); color: var(--text);
+  padding: 14px 16px; border-radius: 12px; font: inherit; font-weight: 500; width: 100%; min-width: 0;
+}
+.finder-match select { border: 2px solid var(--accent-2); font-size: 1.05rem; }
+#directori .search { margin-top: 0; margin-bottom: 4px; }
+#directori .disclaimer { margin: 6px 0 16px; }
 .near button {
   background: transparent; border: 1px solid var(--line); color: var(--accent);
   border-radius: 999px; padding: 8px 14px; cursor: pointer; font: inherit;
@@ -148,6 +159,7 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; color: var(--m
 @media (max-width: 720px) {
   .owners-inner { grid-template-columns: 1fr; }
   .search { flex-direction: column; }
+  .finder { grid-template-columns: 1fr; }
   .fx { grid-template-columns: 1fr; }
 }
 
