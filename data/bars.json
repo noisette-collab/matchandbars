@@ -14868,5 +14868,30 @@
     "isPena": true,
     "team": "Leeds United",
     "community": false
+  },
+  {
+    "id": "mancity-tallahassee-7thhill",
+    "name": "Tallahassee Cityzens (7th Hill Taproom)",
+    "city": "Tallahassee",
+    "zone": "Florida",
+    "address": "7th Hill Taproom, 2475 Apalachee Pkwy, Tallahassee, FL",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.4325,
+    "lng": -84.2465,
+    "maps": "https://maps.google.com/?q=7th+Hill+Taproom+2475+Apalachee+Pkwy+Tallahassee",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Manchester City supporters club in Tallahassee. Watch parties at 7th Hill Taproom (poster for 2 Dec 2026). Confirm the fixture with the club.",
+    "source": "Instagram @mcfctallahassee",
+    "instagram": "@mcfctallahassee",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false
   }
 ]
