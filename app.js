@@ -246,7 +246,7 @@ function render() {
     <article class="card">
       <h3>${b.club === "barca" ? '<span class="crest barca" title="Barça">FCB</span>' : ""}${b.club === "madrid" ? '<span class="crest madrid" title="Real Madrid">RMA</span>' : ""}${b.name}${tick}</h3>
       <div class="meta">${b.distance != null ? b.distance.toFixed(1) + " km · " : ""}${b.city} · ${b.zone} · ${b.address}</div>
-      <div class="tags">${(b.sports || []).map((s) => `<span class="tag">${s}</span>`).join("")}</div>
+      <div class="tags">${(b.sports || []).map((s) => `<span class="tag${b.followsUs ? "" : " tag-plain"}">${s}</span>`).join("")}</div>
       <p class="notes">${b.notes || ""}</p>
       ${ownerLine}
       ${amenity(b)}

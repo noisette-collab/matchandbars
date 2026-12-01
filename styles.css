@@ -137,6 +137,7 @@ h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -0.
 .meta { color: var(--muted); font-size: .92rem; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag { background: #24302b; color: var(--accent-2); font-size: .75rem; padding: 3px 8px; border-radius: 999px; }
+.tag.tag-plain { background: #e4e7e5; color: #5f6b66; }
 .notes { color: #c9d6cf; font-size: .9rem; line-height: 1.45; flex: 1; }
 .source { font-size: .75rem; color: var(--muted); }
 .card a.maps { color: var(--accent); font-weight: 600; text-decoration: none; font-size: .92rem; }
