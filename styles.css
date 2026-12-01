@@ -178,4 +178,10 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; color: var(--m
 .amenity.on { border-color: #c8f54a; color: #c8f54a; }
 .amenity.off { opacity: .55; }
 .amenity input { accent-color: #c8f54a; }
-
+.nav a.nav-bars { background: var(--accent); color: #111; border-radius: 999px; padding: 6px 12px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.bars-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 16px; max-width: 860px; padding: 14px 16px; border: 2px solid #2ecc40; border-radius: 14px; background: #effbe9; color: var(--text); text-decoration: none; }
+.bars-cta:hover { background: #e2f7d6; }
+.bars-cta-go { margin-left: auto; background: #2ecc40; color: #fff; border-radius: 999px; padding: 8px 14px; font-weight: 700; white-space: nowrap; text-decoration: none; }
+.bars-cta-go.big { display: inline-block; margin: 0; background: var(--accent); color: #111; font-size: 1.1rem; padding: 14px 22px; }
+.owner-mail { margin: 10px 0 0; font-size: .9rem; }
+.owner-mail a { color: var(--accent); }

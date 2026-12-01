@@ -9,8 +9,8 @@ const I18N = {
     maps: "Open in Maps", source: "Public source", nearBtn: "Use my location",
     matchLabel: "Which match do you want to watch?", matchPh: "— Select a match —",
     whereLabel: "Where?", nearOpt: "Near me", topCities: "Top cities", allCities: "All cities",
-    ownTitle: "Do you run a bar?", ownLead: "Email us. Phase 2 will let venues claim their listing.",
-    ownLabel: "Bar name", ownPh: "Name, city, WhatsApp", ownBtn: "Send",
+    ownTitle: "Do you run a bar or a peña?", ownLead: "Tell us your screens and favourite teams, and confirm this week's matches: you will show in green on the map.",
+    ownLabel: "Bar name", ownPh: "Name, city, WhatsApp", ownBtn: "Send", ownForm: "Confirm your matches →", ctaTitle: "Got a bar or a peña?", ctaText: "Confirm the matches you show and appear in green on the map. Free.", ownMail: "Questions?",
     footer: "Public-source listings. Always check with the venue.",
   },
   es: {
@@ -23,8 +23,8 @@ const I18N = {
     maps: "Abrir en Maps", source: "Fuente pública", nearBtn: "Usar mi ubicación",
     matchLabel: "¿Qué partido quieres ver?", matchPh: "— Elige un partido —",
     whereLabel: "¿Dónde?", nearOpt: "Cerca de mí", topCities: "Ciudades principales", allCities: "Todas las ciudades",
-    ownTitle: "¿Tienes un bar?", ownLead: "Escríbenos. En la fase 2 el local podrá validar su ficha.",
-    ownLabel: "Nombre del bar", ownPh: "Nombre, ciudad, WhatsApp", ownBtn: "Enviar",
+    ownTitle: "¿Tienes un bar o una peña?", ownLead: "Indica tus pantallas y equipos y confirma los partidos de la semana: tu bar saldrá en verde en el mapa.",
+    ownLabel: "Nombre del bar", ownPh: "Nombre, ciudad, WhatsApp", ownBtn: "Enviar", ownForm: "Confirma tus partidos →", ctaTitle: "¿Tienes un bar o una peña?", ctaText: "Confirma los partidos que pones y sal en verde en el mapa. Gratis.", ownMail: "¿Dudas?",
     footer: "Datos de fuentes públicas. Verifica con el local.",
   },
   zh: {
@@ -37,8 +37,8 @@ const I18N = {
     maps: "打开地图", source: "公开来源", nearBtn: "使用我的位置",
     matchLabel: "你想看哪场比赛？", matchPh: "— 选择比赛 —",
     whereLabel: "在哪里？", nearOpt: "我附近", topCities: "热门城市", allCities: "全部城市",
-    ownTitle: "你开酒吧吗？", ownLead: "先发邮件。第二阶段店家可以认领页面。",
-    ownLabel: "店名", ownPh: "店名、城市、WhatsApp", ownBtn: "发送",
+    ownTitle: "你开酒吧吗？", ownLead: "填写屏幕数量和喜欢的球队，确认本周比赛，你的酒吧会在地图上显示为绿色。",
+    ownLabel: "店名", ownPh: "店名、城市、WhatsApp", ownBtn: "发送", ownForm: "确认你播放的比赛 →", ctaTitle: "你有酒吧或球迷会吗？", ctaText: "确认你播放的比赛，在地图上显示为绿色。免费。", ownMail: "有问题？",
     footer: "公开来源。请向店家核实。",
   },
 };
@@ -162,14 +162,74 @@ function amenity(b) {
   return `<div class="amenities">${box("terrace_screen", "Screen on terrace")}${box("big_screen", "Big screen")}${box("multi_screen", "More than one screen")}</div>`;
 }
 
+function esc(v) {
+  return String(v == null ? "" : v).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function safeLink(v) {
+  const s = String(v || "").trim();
+  if (/^https:\/\//i.test(s)) return s;
+  if (/^\+?[0-9 ()-]{6,}$/.test(s)) return "tel:" + s.replace(/[^0-9+]/g, "");
+  return "";
+}
+
+function barInfo(b, detail, isConfirmed) {
+  const o = window.mabBarProfile ? window.mabBarProfile(b.id) : null;
+  if (!o && !isConfirmed) return "";
+  const lines = [];
+  if (isConfirmed) {
+    lines.push(detail
+      ? '<span style="color:#2ea56a;font-weight:700;">✓ Confirmed by the bar</span>'
+      : '<span style="color:#2ea56a;font-weight:700;">✓ Match & Bars data</span>');
+  }
+  if (detail) {
+    const bits = [detail.sound === false ? "🔇 No sound" : "🔊 Sound on"];
+    if (detail.crowd) bits.push({ home: "Home fans", away: "Away fans", both: "Mixed fans" }[detail.crowd] || "");
+    if (detail.offer) bits.push("🎁 " + esc(detail.offer));
+    if (detail.min_spend) bits.push("Min. " + esc(detail.min_spend));
+    const book = safeLink(detail.booking_url || (o && o.booking_url));
+    if (book) bits.push(`<a href="${esc(book)}" target="_blank" rel="noopener">Book</a>`);
+    lines.push(bits.filter(Boolean).join(" · "));
+  }
+  if (o) {
+    const feats = [`📺 ${o.screens} screen${o.screens === 1 ? "" : "s"}`];
+    if (o.projector) feats.push("Giant screen");
+    if (o.terrace_screen) feats.push("Terrace screen");
+    if (o.capacity) feats.push(`~${o.capacity} people`);
+    if (o.food) feats.push("Food");
+    if (o.early_opening) feats.push("Opens early");
+    if (o.accessible) feats.push("♿");
+    if (o.kids) feats.push("Kids OK");
+    if (o.dogs) feats.push("Dogs OK");
+    lines.push(feats.join(" · "));
+    const more = [];
+    if ((o.favorite_teams || []).length) more.push("❤️ " + o.favorite_teams.map(esc).join(", "));
+    if ((o.platforms || []).length) more.push("TV: " + o.platforms.map(esc).join(", "));
+    if ((o.other_sports || []).length) more.push("Also: " + o.other_sports.map(esc).join(", "));
+    if ((o.languages || []).length) more.push("🗣 " + o.languages.map(esc).join(", "));
+    if (o.supporters_club) more.push("Peña: " + esc(o.supporters_club));
+    if (o.opening_hours) more.push("🕒 " + esc(o.opening_hours));
+    if (more.length) lines.push(more.join(" · "));
+    const links = [];
+    const ig = String(o.instagram || "").trim().replace(/^@/, "").replace(/^https:\/\/(www\.)?instagram\.com\//i, "").replace(/\/.*$/, "");
+    if (/^[A-Za-z0-9._]{1,30}$/.test(ig)) links.push(`<a href="https://www.instagram.com/${ig}/" target="_blank" rel="noopener">Instagram</a>`);
+    if (safeLink(o.website).startsWith("https://")) links.push(`<a href="${esc(o.website)}" target="_blank" rel="noopener">Bar website</a>`);
+    if (links.length) lines.push(links.join(" · "));
+  }
+  return lines.map((l) => `<div class="meta">${l}</div>`).join("");
+}
+
 function render() {
   let list = filtered();
 
   const teams = window.currentMatchTeams || [];
 
+  const matchKey = window.currentMatchKey || "";
+  const barConfirmed = (b) => !!(teams.length && window.mabBarConfirmed && window.mabBarConfirmed(b.id, matchKey));
+
   list.sort((a, b) => {
-    const aConfirmed = a.isPena && teams.includes(a.team);
-    const bConfirmed = b.isPena && teams.includes(b.team);
+    const aConfirmed = (a.isPena && teams.includes(a.team)) || barConfirmed(a);
+    const bConfirmed = (b.isPena && teams.includes(b.team)) || barConfirmed(b);
     if (aConfirmed && !bConfirmed) return -1;
     if (!aConfirmed && bConfirmed) return 1;
     return 0;
@@ -179,14 +239,16 @@ function render() {
   $("dir-title").textContent = userLat != null ? (sport ? `Nearest · ${sport}` : "Nearest") : (city || "Directory");
 
   $("grid").innerHTML = list.map((b) => {
-    const isConfirmed = b.isPena && teams.includes(b.team);
+    const isConfirmed = (b.isPena && teams.includes(b.team)) || barConfirmed(b);
     const tick = isConfirmed ? ' <span style="color:#2ecc40;font-weight:bold;">✓</span>' : '';
+    const ownerLine = barInfo(b, barConfirmed(b) ? window.mabBarMatchDetail(b.id, matchKey) : null, isConfirmed);
     return `
     <article class="card">
       <h3>${b.club === "barca" ? '<span class="crest barca" title="Barça">FCB</span>' : ""}${b.club === "madrid" ? '<span class="crest madrid" title="Real Madrid">RMA</span>' : ""}${b.name}${tick}</h3>
       <div class="meta">${b.distance != null ? b.distance.toFixed(1) + " km · " : ""}${b.city} · ${b.zone} · ${b.address}</div>
       <div class="tags">${(b.sports || []).map((s) => `<span class="tag">${s}</span>`).join("")}</div>
       <p class="notes">${b.notes || ""}</p>
+      ${ownerLine}
       ${amenity(b)}
       <div class="source">${t().source}: ${b.source || ""}</div>
       <a class="maps" href="${b.maps}" target="_blank" rel="noopener">${t().maps}</a>
@@ -227,6 +289,7 @@ function syncMap(list) {
   toShow.forEach((b) => {
     const m = L.marker([b.lat, b.lng], {
       venueData: {
+        id: b.id,
         isPena: !!b.isPena,
         team: b.team || null,
         name: b.name,

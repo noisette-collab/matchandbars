@@ -8,7 +8,7 @@ const sb = createClient(
 let session = null;
 
 function esc(s) {
-  return String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&", "<": "<", ">": ">", '"': """ }[c]));
+  return String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
 
 const ADMINS = new Set(["alvaro.nocete@gmail.com"]);
@@ -24,6 +24,25 @@ async function loadFeatures() {
   features = {};
   (data || []).forEach((row) => { features[row.bar_id] = row; });
 }
+
+let barConfirmations = {};
+let barProfiles = {};
+
+async function loadBarConfirmations() {
+  const [c, p] = await Promise.all([
+    sb.from("match_confirmations").select("bar_id,match_key,sound,booking_url,min_spend,offer,crowd"),
+    sb.from("bar_profiles").select("bar_id,screens,favorite_teams,projector,terrace_screen,capacity,food,platforms,other_sports,languages,accessible,kids,dogs,opening_hours,early_opening,booking_url,instagram,website,supporters_club").eq("approved", true),
+  ]);
+  barConfirmations = {};
+  (c.data || []).forEach((row) => { (barConfirmations[row.match_key] = barConfirmations[row.match_key] || new Map()).set(row.bar_id, row); });
+  barProfiles = {};
+  (p.data || []).forEach((row) => { barProfiles[row.bar_id] = row; });
+  if (window.mabRerender) window.mabRerender();
+}
+
+window.mabBarConfirmed = (barId, matchKey) => !!(matchKey && barConfirmations[matchKey] && barConfirmations[matchKey].has(barId));
+window.mabBarMatchDetail = (barId, matchKey) => (matchKey && barConfirmations[matchKey] && barConfirmations[matchKey].get(barId)) || null;
+window.mabBarProfile = (barId) => barProfiles[barId] || null;
 
 window.mabFeature = (id, key) => !!(features[id] && features[id][key]);
 window.mabIsAdmin = isAdmin;
@@ -110,3 +129,4 @@ window.mabRefreshComments = async function () {
 
 sb.auth.onAuthStateChange(async () => { await refreshAuth(); await loadFeatures(); if (window.mabRerender) window.mabRerender(); });
 refreshAuth().then(loadFeatures);
+loadBarConfirmations();

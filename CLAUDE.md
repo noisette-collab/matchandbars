@@ -27,6 +27,7 @@ Leyenda en `index.html` (`#map-legend`) y lógica en `app.js` + script inline de
 - **Azul** (`#3388ff`, marcador por defecto de Leaflet): ningún partido seleccionado.
 - **Gris** (`grayIcon`): partido seleccionado en `#match-select`, el local no está confirmado.
 - **Verde** (`greenIcon`, `#2ecc40`): local confirmado → `venueData.isPena && teams.includes(venueData.team)`.
+  - O bien el propio bar lo ha confirmado desde `for-bars.html` → `window.mabBarConfirmed(venueData.id, window.currentMatchKey)` (Supabase `match_confirmations`, solo fichas aprobadas en `bar_profiles`; clave `fecha|local|visitante`). Esquema en `supabase/bar-owners.sql`.
 
 Piezas implicadas que deben seguir funcionando juntas:
 - `app.js › syncMap()` crea los marcadores con `options.venueData` (`isPena`, `team`, `name`, `community`).
@@ -56,6 +57,7 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 | `index.html` | Home: buscador, mapa Leaflet, selector de partido, directorio, guías, ciudades |
 | `styles.css` | Estilos globales compartidos |
 | `app.js` | Lógica de la home: i18n (en/es/zh), filtros, geolocalización, mapa, tarjetas |
+| `for-bars.html` + `bar-owners.js` | Formulario para bares: pantallas, equipos preferidos y partidos de la semana confirmados (Supabase); panel de aprobación para el admin |
 | `community.js` | Módulo de comunidad/admin (comentarios, amenities) cargado como `type="module"` |
 | `fixtures.js` | Lógica de partidos (`CONFIRMED_MATCHES`, filtros por liga/equipo) |
 | `fixtures.html` | Página de partidos (script inline propio) |

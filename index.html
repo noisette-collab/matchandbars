@@ -45,7 +45,7 @@
             <a href="arsenal.html">Arsenal</a>
           </div>
         </div>
-        <a href="#bars-owners" data-i18n="navOwners">Got a bar?</a>
+        <a class="nav-bars" href="for-bars.html" data-i18n="navOwners">Got a bar?</a>
         <span id="auth-box"><button type="button" id="open-auth">Log in</button></span>
         <div class="langs" role="navigation" aria-label="Language">
           <button type="button" data-lang="en">EN</button>
@@ -73,6 +73,7 @@
         </label>
       </div>
       <p class="near"><button type="button" id="near-btn" data-i18n="nearBtn">Use my location</button> <span id="geo-status"></span></p>
+      <a class="bars-cta" href="for-bars.html"><strong data-i18n="ctaTitle">Got a bar or a peña?</strong> <span data-i18n="ctaText">Confirm the matches you show and appear in green on the map. Free.</span> <span class="bars-cta-go" data-i18n="ownForm">Confirm your matches →</span></a>
     </div>
   </section>
 
@@ -139,11 +140,10 @@
         <h2 data-i18n="ownTitle">Do you run a bar that shows football?</h2>
         <p data-i18n="ownLead">Join for free. When the dashboard is ready you can list which matches you show and fans will find you on match day.</p>
       </div>
-      <form class="owner-form" action="mailto:hola@matchandbars.com" method="get" enctype="text/plain">
-        <input name="subject" type="hidden" value="Match and Bars — add a venue" />
-        <label><span data-i18n="ownLabel">Bar name</span> <input name="body" data-i18n-placeholder="ownPh" placeholder="Name, neighbourhood, WhatsApp" required /></label>
-        <button type="submit" data-i18n="ownBtn">Send interest</button>
-      </form>
+      <div class="owner-form">
+        <a class="bars-cta-go big" href="for-bars.html" data-i18n="ownForm">Confirm your matches →</a>
+        <p class="owner-mail"><span data-i18n="ownMail">Questions?</span> <a href="mailto:hola@matchandbars.com">hola@matchandbars.com</a></p>
+      </div>
     </div>
   </section>
 
@@ -198,7 +198,7 @@
           group.label = comp.name;
           comp.matches.forEach(match => {
             const opt = document.createElement('option');
-            opt.value = JSON.stringify({ home: match.home, away: match.away });
+            opt.value = JSON.stringify({ home: match.home, away: match.away, date: match.date });
             opt.textContent = match.home + ' vs ' + match.away;
             group.appendChild(opt);
           });
@@ -208,13 +208,16 @@
         select.addEventListener('change', function() {
           const hasValue = !!this.value;
           let teams = [];
+          let matchKey = '';
           if (hasValue) {
             try {
               const selected = JSON.parse(this.value);
               teams = [selected.home, selected.away].map(normalizeTeamName);
+              matchKey = selected.date + '|' + selected.home + '|' + selected.away;
             } catch (e) {}
           }
           window.currentMatchTeams = teams;
+          window.currentMatchKey = matchKey;
           if (typeof render === 'function') render();
           setTimeout(() => {
             if (hasValue) recolorMarkersByTeams(teams);
@@ -266,7 +269,8 @@
       }
       allMarkers.forEach(marker => {
         const data = marker.options.venueData || {};
-        const isConfirmed = data.isPena && teams.includes(data.team);
+        const barConfirmed = !!(window.mabBarConfirmed && window.mabBarConfirmed(data.id, window.currentMatchKey));
+        const isConfirmed = (data.isPena && teams.includes(data.team)) || barConfirmed;
         marker.setIcon(isConfirmed ? greenIcon : grayIcon);
       });
     }

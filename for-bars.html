@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For bars: confirm the matches you show | Match & Bars</title>
+  <meta name="description" content="Run a sports bar or peña? Tell fans how many screens you have, your favourite teams and confirm this week's matches so you show in green on the Match & Bars map." />
+  <link rel="canonical" href="https://www.matchandbars.com/for-bars" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZQZB8737SY');
+  </script>
+  <style>
+    .fb-box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin: 0 0 20px; }
+    .fb-box h2 { margin: 0 0 6px; font-size: 1.3rem; }
+    .fb-box p.muted, .fb-muted { color: var(--muted); margin: 0 0 12px; }
+    .fb-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0; }
+    .fb-row label { display: flex; flex-direction: column; gap: 4px; font-weight: 600; font-size: .92rem; flex: 1 1 220px; }
+    .fb-box input[type=text], .fb-box input[type=email], .fb-box input[type=password], .fb-box input[type=number], .fb-box input[type=search] {
+      background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; font: inherit; font-weight: 500; width: 100%;
+    }
+    .fb-btn { background: #c8f54a; border: 0; color: #111; border-radius: 999px; padding: 10px 18px; cursor: pointer; font: inherit; font-weight: 700; }
+    .fb-btn.ghost { background: transparent; border: 1px solid var(--line); }
+    .fb-results { max-height: 220px; overflow: auto; border: 1px solid var(--line); border-radius: 10px; background: #fff; margin-top: 6px; }
+    .fb-results button { display: block; width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); padding: 8px 12px; font: inherit; cursor: pointer; }
+    .fb-results button:hover { background: #f0f7e0; }
+    .fb-picked { font-weight: 700; margin: 8px 0 0; }
+    .fb-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .fb-chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 7px 12px; font: inherit; font-size: .9rem; cursor: pointer; }
+    .fb-chip.on { background: #2ecc40; border-color: #2ecc40; color: #fff; font-weight: 700; }
+    .fb-match { display: flex; justify-content: space-between; gap: 10px; width: 100%; text-align: left; border: 1px solid var(--line); background: #fff; border-radius: 12px; padding: 10px 14px; font: inherit; cursor: pointer; margin: 0 0 8px; }
+    .fb-match.on { background: #2ecc40; border-color: #2ecc40; color: #fff; font-weight: 700; }
+    .fb-match small { opacity: .8; white-space: nowrap; }
+    .fb-comp { margin: 14px 0 6px; font-size: 1rem; }
+    .fb-status { font-weight: 600; margin: 10px 0 0; }
+    .fb-badge { display: inline-block; border-radius: 999px; padding: 3px 10px; font-size: .8rem; font-weight: 700; }
+    .fb-badge.ok { background: #2ecc40; color: #fff; }
+    .fb-badge.wait { background: #f3e2a6; color: #5a4500; }
+    .fb-checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px 16px; }
+    .fb-checks label { font-weight: 500; }
+    .fb-detail { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: -4px 0 10px; padding: 10px 12px; border: 1px solid #2ecc40; border-radius: 12px; background: #effbe9; font-size: .88rem; }
+    .fb-detail input[type=text], .fb-detail select { border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; font: inherit; flex: 1 1 140px; min-width: 0; }
+    .fb-admin-row { border-top: 1px solid var(--line); padding: 10px 0; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="logo" href="/">
+        <img src="logo.jpg" alt="Match & Bars" width="40" height="56" />
+        <span class="word">Match<span class="amp">&</span>Bars</span>
+      </a>
+      <nav>
+        <a class="nav-bars" href="for-bars.html">Got a bar?</a>
+        <a href="/">Directory</a>
+        <a href="fixtures.html">Fixtures</a>
+        <a href="barcelona.html">Barcelona</a>
+        <a href="london.html">London</a>
+        <a href="new-york.html">New York</a>
+        <a href="paris.html">Paris</a>
+        <a href="dublin.html">Dublin</a>
+        <a href="madrid.html">Madrid</a>
+        <a href="berlin.html">Berlin</a>
+        <a href="rome.html">Rome</a>
+        <a href="amsterdam.html">Amsterdam</a>
+        <a href="munich.html">Munich</a>
+        <a href="lisbon.html">Lisbon</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero hero-compact">
+    <div class="wrap">
+      <p class="kicker">For bars · Para bares</p>
+      <h1>Confirm the matches you show</h1>
+      <p class="lead">Tell fans how many screens you have and which teams you follow, then tap this week's matches. Confirmed matches show your bar in green on the map. / Indica tus pantallas y equipos, y toca los partidos de esta semana: tu bar saldrá en verde en el mapa.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="for-bars">
+    <div class="fb-box" id="fb-auth">
+      <h2>1. Log in · Entra</h2>
+      <p class="muted">Use your bar's email. A new email creates an account. / Un email nuevo crea la cuenta.</p>
+      <form id="fb-login">
+        <div class="fb-row">
+          <label>Email <input type="email" name="email" autocomplete="email" required /></label>
+          <label>Password · Contraseña <input type="password" name="password" minlength="6" autocomplete="current-password" required /></label>
+        </div>
+        <button type="submit" class="fb-btn">Log in / Sign up</button>
+      </form>
+      <p class="fb-status" id="fb-auth-status"></p>
+    </div>
+
+    <form id="fb-form" hidden>
+      <div class="fb-box">
+        <h2>2. Your bar · Tu bar</h2>
+        <p class="muted" id="fb-approval"></p>
+        <label class="fb-row" style="display:block;font-weight:600;">Find your bar in the directory · Busca tu bar
+          <input type="search" id="fb-bar-q" placeholder="Name or city · Nombre o ciudad" autocomplete="off" />
+        </label>
+        <div class="fb-results" id="fb-bar-results" hidden></div>
+        <p class="fb-picked" id="fb-bar-picked"></p>
+        <p class="fb-muted"><label><input type="checkbox" id="fb-new-bar" /> My bar is not listed · Mi bar no aparece</label></p>
+        <div class="fb-row" id="fb-new-fields" hidden>
+          <label>Bar name · Nombre <input type="text" name="bar_name" maxlength="120" /></label>
+          <label>City · Ciudad <input type="text" name="city" maxlength="80" /></label>
+          <label>Address · Dirección <input type="text" name="address" maxlength="200" /></label>
+        </div>
+        <div class="fb-row">
+          <label>Screens · Pantallas <input type="number" name="screens" min="0" max="100" value="1" required /></label>
+          <label>Approx. capacity · Aforo aprox. <input type="number" name="capacity" min="0" max="5000" /></label>
+          <label>Contact (phone / WhatsApp) · Contacto <input type="text" name="contact" maxlength="120" /></label>
+        </div>
+      </div>
+
+      <div class="fb-box">
+        <h2>3. Your venue · Tu local</h2>
+        <div class="fb-checks">
+          <label><input type="checkbox" name="projector" /> Projector or giant screen · Proyector o pantalla gigante</label>
+          <label><input type="checkbox" name="terrace_screen" /> Screen on the terrace · Pantalla en la terraza</label>
+          <label><input type="checkbox" name="food" /> Kitchen open during matches · Cocina abierta en los partidos</label>
+          <label><input type="checkbox" name="early_opening" /> Opens early for early kickoffs · Abre temprano para partidos de madrugada</label>
+          <label><input type="checkbox" name="accessible" /> Wheelchair access · Acceso en silla de ruedas</label>
+          <label><input type="checkbox" name="kids" /> Children welcome · Se admiten niños</label>
+          <label><input type="checkbox" name="dogs" /> Dogs welcome · Se admiten perros</label>
+        </div>
+        <p class="fb-muted" style="margin-top:12px;font-weight:600;">TV platforms · Plataformas</p>
+        <div class="fb-chips" id="fb-platforms"></div>
+        <p class="fb-muted" style="margin-top:12px;font-weight:600;">Other sports · Otros deportes</p>
+        <div class="fb-chips" id="fb-sports"></div>
+        <div class="fb-row">
+          <label>Staff languages (comma separated) · Idiomas del personal <input type="text" name="languages" maxlength="120" placeholder="Español, English" /></label>
+          <label>Usual opening hours · Horario habitual <input type="text" name="opening_hours" maxlength="120" placeholder="Mon–Sun 12:00–02:00" /></label>
+        </div>
+      </div>
+
+      <div class="fb-box">
+        <h2>4. Links and trust · Enlaces y confianza</h2>
+        <div class="fb-row">
+          <label>Instagram <input type="text" name="instagram" maxlength="120" placeholder="@yourbar" /></label>
+          <label>Website · Web <input type="text" name="website" maxlength="200" placeholder="https://" /></label>
+          <label>Booking link or phone · Reservas <input type="text" name="booking_url" maxlength="200" placeholder="https:// or +34…" /></label>
+        </div>
+        <div class="fb-row">
+          <label>Photo of the venue and screens (link) · Foto del local y pantallas (enlace) <input type="text" name="photo_url" maxlength="300" placeholder="https://" /></label>
+          <label>Supporters club that meets here · Peña que se reúne aquí <input type="text" name="supporters_club" maxlength="120" /></label>
+        </div>
+        <div class="fb-row">
+          <label>How can we check you run this bar? (email on the bar's domain, photo of the licence…) · ¿Cómo comprobamos que el bar es tuyo? (email del dominio del bar, foto de la licencia…) <input type="text" name="verification" maxlength="300" /></label>
+        </div>
+      </div>
+
+      <div class="fb-box">
+        <h2>5. Favourite teams · Equipos preferidos</h2>
+        <p class="muted">Tap to select. / Toca para elegir.</p>
+        <div class="fb-chips" id="fb-teams"></div>
+        <div class="fb-row">
+          <label>Other teams (comma separated) · Otros equipos (separados por comas) <input type="text" name="other_teams" maxlength="200" /></label>
+        </div>
+      </div>
+
+      <div class="fb-box">
+        <h2>6. This week's matches · Partidos de la semana</h2>
+        <p class="muted">Tap a match to confirm you show it (green), then add sound, offers or booking if you like. Tap again to remove it. Confirmations expire once the match is played. / Toca un partido para confirmarlo (verde) y añade, si quieres, sonido, ofertas o reservas. Vuelve a tocar para quitarlo. La confirmación caduca cuando se juega el partido.</p>
+        <p class="fb-muted"><label><input type="checkbox" id="fb-my-teams" /> Only my favourite teams · Solo mis equipos</label></p>
+        <div id="fb-matches"></div>
+      </div>
+
+      <button type="submit" class="fb-btn">Save · Guardar</button>
+      <button type="button" class="fb-btn ghost" id="fb-logout">Log out</button>
+      <p class="fb-status" id="fb-save-status"></p>
+    </form>
+
+    <div class="fb-box" id="fb-admin" hidden>
+      <h2>Admin · Bars to review</h2>
+      <div id="fb-admin-list"></div>
+    </div>
+  </section>
+
+  <footer><div class="wrap foot"><span>© 2026 Match & Bars</span></div></footer>
+
+  <script type="module" src="bar-owners.js"></script>
+</body>
+</html>
