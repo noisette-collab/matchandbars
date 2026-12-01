@@ -15494,5 +15494,30 @@
     "isPena": true,
     "team": "Manchester United",
     "community": false
+  },
+  {
+    "id": "boca-valencia-saints-scholars",
+    "name": "Bosteros en Valencia (Saints and Scholars)",
+    "city": "Valencia",
+    "zone": "Algirós",
+    "address": "Carrer de Ramon Llull, 43, Algirós, Valencia (Saints and Scholars)",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.4771,
+    "lng": -0.3465,
+    "maps": "https://maps.google.com/?q=Saints+and+Scholars+Carrer+de+Ramon+Llull+43+Valencia",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Boca Juniors matches",
+    "notes": "Bosteros en Valencia, Boca Juniors supporters group. Copa Argentina final Boca vs Platense on Wed 2 Dec 2026, 23:59 Spain time, at Saints and Scholars. Pin at street level (Carrer de Ramon Llull).",
+    "source": "Instagram @bosterosenvalencia",
+    "instagram": "@bosterosenvalencia",
+    "isPena": true,
+    "team": "Boca Juniors",
+    "community": false
   }
 ]
