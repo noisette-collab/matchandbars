@@ -1,12 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Boca Juniors Peñas & Consulados — Match & Bars</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Where to Watch Boca Juniors — Supporters Clubs & Bars | Match & Bars</title>
+  <meta name="description" content="Boca Juniors peñas and consulados around the world where xeneizes meet to watch every match. Map, addresses and next fixtures." />
   <link rel="canonical" href="https://www.matchandbars.com/boca" />
-  <link rel="stylesheet" href="styles.css">
-  <!-- Assume shared CSS from the site -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Where to Watch Boca Juniors — Supporters Clubs &amp; Bars | Match &amp; Bars" />
+  <meta property="og:description" content="Boca Juniors peñas and consulados around the world where xeneizes meet to watch every match. Map, addresses and next fixtures." />
+  <meta property="og:url" content="https://www.matchandbars.com/boca" />
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg/1280px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -19,12 +30,12 @@
   <header class="top">
     <div class="wrap nav">
       <a class="logo" href="/">
-        <img src="logo.jpg" alt="Match & Bars" width="40" height="56">
+        <img src="logo.jpg" alt="Match & Bars" width="40" height="56" />
         <span class="word">Match<span class="amp">&</span>Bars</span>
       </a>
       <nav>
         <a class="nav-bars" href="for-bars.html">Got a bar?</a>
-        <a href="index.html">Directory</a>
+        <a href="/">Directory</a>
         <a href="fixtures.html">Fixtures</a>
         <div class="team-drop">
           <button type="button" class="team-btn">Cities ▾</button>
@@ -60,53 +71,53 @@
             <a href="arsenal.html">Arsenal</a>
           </div>
         </div>
-        <div class="langs">
-          <button type="button" data-lang="en" class="on">EN</button>
-          <button type="button" data-lang="es">ES</button>
-        </div>
       </nav>
     </div>
   </header>
-
-  <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg/1280px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg'); background-size: cover; background-position: center; min-height: 340px; display: flex; align-items: center;">
+  <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg/1280px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg'); background-size: cover; background-position: center; min-height: 300px; display: flex; align-items: center;">
     <div class="wrap" style="color: #fff;">
-      <h1 style="color: #fff; margin: 0 0 8px;">Boca Juniors <span class="crest boca">CABJ</span></h1>
+      <p class="kicker" style="color:#eee;">Your Team · Boca Juniors</p>
+      <h1 style="color: #fff; margin: 0 0 8px;">Where to watch Boca Juniors</h1>
       <p class="lead" style="color: #eee; font-size: 1.15rem;">Peñas, consulados and bars where you can watch every Boca match. The Superclásico has no borders.</p>
-      <p class="near"><button type="button" id="near-btn" style="background:#c9f31d; color:#000; border:none; padding:10px 18px; border-radius:8px; font-weight:600; cursor:pointer;">Use my location</button> <span id="geo-status" style="color:#ccc;"></span></p>
     </div>
   </section>
-
   <section class="wrap">
-    <h2>What is a peña / consulado?</h2>
-    <p>A peña (or Consulado outside Argentina) is an official Boca Juniors supporters club. Fans meet at a fixed bar or venue to watch matches, travel to games and keep the xeneize spirit alive. There are dozens of active consulados in Europe and the US. Below are the main ones currently listed on Match & Bars.</p>
-  </section>
-
-  <section class="wrap">
-    <div class="section-head"><h2>Peñas & Consulados</h2><p id="count">8</p></div>
-    <!-- Map would go here like other pages, or list -->
-    <div class="list">
-      <article class="fx">
-        <div><strong>Consulado Boca Juniors Barcelona</strong><br>Barcelona · Peñas / Consulado oficial<br>Se reúne en El Raval y otros locales. Instagram: @consuladobocajuniorsbarcelona</div>
-        <a href="index.html?sport=football&near=1">Bars near me</a>
-      </article>
-      <article class="fx">
-        <div><strong>Consulado Boca Juniors Madrid</strong><br>Madrid · Representación oficial<br>Activo desde 2015. Instagram: @bocajuniorsmadrid</div>
-        <a href="index.html?sport=football&near=1">Bars near me</a>
-      </article>
-      <article class="fx">
-        <div><strong>Consulado Boca Juniors Miami</strong><br>Miami · Florida<br>Una de las más activas en EE.UU. Ideal para el Superclásico.</div>
-        <a href="index.html?sport=football&near=1">Bars near me</a>
-      </article>
-      <article class="fx">
-        <div><strong>Consulado Oficial de Boca en New York</strong><br>New York · Manhattan / Brooklyn<br>Se reúnen para ver partidos. Facebook: Consulado Oficial de Boca en New York</div>
-        <a href="index.html?sport=football&near=1">Bars near me</a>
-      </article>
-      <!-- Add more as needed -->
+    <div class="intro">
+      <h2>What is a peña / consulado?</h2>
+      <p>A peña (or Consulado outside Argentina) is an official Boca Juniors supporters club. Fans meet at a fixed bar or venue to watch matches, travel to games and keep the xeneize spirit alive. There are dozens of active consulados in Europe and the US. Below are the main ones currently listed on Match &amp; Bars.</p>
+      <p>Green cards with ✓ = supporters clubs that are already part of the Match &amp; Bars Instagram community. Always confirm the match with the club or the venue before you go. Want your club listed? <a href="for-bars.html">Add it here</a>.</p>
     </div>
   </section>
-
-  <footer>
-    <p>© 2026 Match & Bars. Listings from public guides. Always confirm with the venue.</p>
-  </footer>
+  <section class="wrap" id="mab-places" data-team="Boca Juniors" data-label="Boca Juniors"><p>Loading supporters clubs…</p></section>
+  <footer><div class="wrap foot"><span>© 2026 Match &amp; Bars</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    // Clubs not yet in data/bars.json (shown only for cities bars.json does not cover)
+    window.mabExtraClubs = [
+      {
+        "name": "Consulado Boca Juniors Barcelona",
+        "city": "Barcelona",
+        "notes": "Official consulado. Meets in El Raval and other venues.",
+        "instagram": "@consuladobocajuniorsbarcelona"
+      },
+      {
+        "name": "Consulado Boca Juniors Madrid",
+        "city": "Madrid",
+        "notes": "Official representation, active since 2015.",
+        "instagram": "@bocajuniorsmadrid"
+      },
+      {
+        "name": "Consulado Boca Juniors Miami",
+        "city": "Miami",
+        "notes": "One of the most active in the US. Ideal for the Superclásico."
+      },
+      {
+        "name": "Consulado Oficial de Boca en New York",
+        "city": "New York",
+        "notes": "Meets to watch matches. Facebook: Consulado Oficial de Boca en New York"
+      }
+    ];
+  </script>
+  <script src="places.js"></script>
 </body>
 </html>

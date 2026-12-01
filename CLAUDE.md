@@ -14,7 +14,7 @@ Directorio de bares deportivos y peñas (www.matchandbars.com). Web estática de
 ### 2. Ediciones quirúrgicas
 - Cambiar solo las líneas necesarias con ediciones exactas (Edit), nunca reescribir un archivo entero para un cambio pequeño.
 - **Nunca truncar archivos** ni dejar marcadores como `// resto del código`, `<!-- ... -->`, `/* sin cambios */` o similares. Todo archivo tocado debe quedar completo y funcional.
-- `arsenal.html` pesa ~875 KB porque contiene una imagen en base64: no leerlo ni reescribirlo entero; editar solo el fragmento concreto.
+- Las páginas de equipo comparten el mismo patrón: cabecera, intro propia y `<section id="mab-places" data-team="…">` que `places.js` rellena desde `data/bars.json` (más `window.mabExtraClubs` para clubes aún no incluidos en los datos).
 - Respetar el estilo existente (indentación de 2 espacios, comillas, estilos inline donde ya los hay).
 
 ### 3. Rutas y enlaces
