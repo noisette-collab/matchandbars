@@ -156,7 +156,7 @@
     const map = L.map(el);
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap" }).addTo(map);
     const icons = isGreen ? { green: pin("green"), grey: pin("grey") } : null;
-    const markers = pts.map(b => L.marker([b.lat, b.lng], icons ? { icon: isGreen(b) ? icons.green : icons.grey } : {}).addTo(map).bindPopup(`<strong>${esc(b.name)}</strong><br>${esc(b.address || b.city)}`));
+    const markers = pts.map(b => L.marker([b.lat, b.lng], icons ? { icon: isGreen(b) ? icons.green : icons.grey, zIndexOffset: isGreen(b) ? 1000 : 0 } : {}).addTo(map).bindPopup(`<strong>${esc(b.name)}</strong><br>${esc(b.address || b.city)}`));
     map.fitBounds(L.featureGroup(markers).getBounds().pad(0.15), { maxZoom: 14 });
     setTimeout(() => map.invalidateSize(), 200);
     return map;
