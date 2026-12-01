@@ -15519,5 +15519,30 @@
     "isPena": true,
     "team": "Boca Juniors",
     "community": false
+  },
+  {
+    "id": "boca-panama-la-hermandad",
+    "name": "Consulado Boca Juniors Panamá (La Bombonera at La Hermandad)",
+    "city": "Panama City",
+    "zone": "Carrasquilla",
+    "address": "La Hermandad, Carrasquilla, Ciudad de Panamá (sede \"La Bombonera\")",
+    "sports": [
+      "football"
+    ],
+    "lat": 9.0011,
+    "lng": -79.5137,
+    "maps": "https://maps.google.com/?q=La+Hermandad+Carrasquilla+Panama",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Boca Juniors matches",
+    "notes": "Consulado Boca Juniors Panamá, sede La Bombonera at La Hermandad. Copa Argentina final Boca vs Platense on Wed 2 Dec 2026: meet from 5 PM, kick-off 6 PM Panama time. Approximate pin (Carrasquilla neighbourhood).",
+    "source": "Instagram @consuladobocajuniorspanama",
+    "instagram": "@consuladobocajuniorspanama",
+    "isPena": true,
+    "team": "Boca Juniors",
+    "community": false
   }
 ]
