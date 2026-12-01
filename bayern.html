@@ -64,6 +64,7 @@
   </section>
   <footer><div class="wrap foot"><span>© 2026 Match & Bars</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="places.js"></script>
   <script>
     const all = [
       {name:"FC Bayern NYC", city:"New York", address:"Smithfield Hall, 138 W 25th St", lat:40.7445, lng:-73.9925, notes:"Official FC Bayern Munich fan club in NYC.", web:"https://www.instagram.com/fcbayernnyc", team:"bayern"},
@@ -91,7 +92,7 @@
     }
     map=L.map("map").setView([40.7,-73.98],4);
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"&copy; OpenStreetMap"}).addTo(map);
-    render(clubs);
+    mabLoadTeam("Bayern", clubs).then(() => render(clubs));
     document.getElementById("near-btn").onclick=()=>{
       if(!navigator.geolocation)return;
       navigator.geolocation.getCurrentPosition(pos=>{

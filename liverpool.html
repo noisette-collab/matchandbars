@@ -98,6 +98,7 @@
   <footer><div class="wrap foot"><span>© 2026 Match & Bars</span></div></footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="places.js"></script>
   <script>
     const penas = [
       {name:"OLSC New York", city:"New York", address:"510 E 11th St", lat:40.7283, lng:-73.9816, community:true},
@@ -176,7 +177,7 @@
     }
     map=L.map("map").setView([53.4,-2.9],4);
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"&copy; OpenStreetMap"}).addTo(map);
-    render(penas);
+    mabLoadTeam("Liverpool", penas).then(() => render(penas));
     document.getElementById("near-btn").onclick=()=>{
       if(!navigator.geolocation)return;
       navigator.geolocation.getCurrentPosition(pos=>{
