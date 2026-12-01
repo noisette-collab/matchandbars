@@ -15544,5 +15544,54 @@
     "isPena": true,
     "team": "Boca Juniors",
     "community": false
+  },
+  {
+    "id": "chelsea-bekasi-kopi-tjan",
+    "name": "CISC Bekasi (Kedai Kopi Tjan)",
+    "city": "Bekasi",
+    "zone": "Jatiasih",
+    "address": "Kedai Kopi Tjan, Jatiasih, Bekasi, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.3055,
+    "lng": 106.9523,
+    "maps": "https://maps.google.com/?q=Kedai+Kopi+Tjan+Jatiasih+Bekasi",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Chelsea Indonesia Supporters Club Bekasi. Nonton bareng Chelsea v Liverpool on Sat 5 Dec 2026, gates open 18:45 WIB, with Bigreds Bekasi. Approximate pin (Jatiasih district).",
+    "source": "Instagram @cisc.bekasi",
+    "instagram": "@cisc.bekasi",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false
+  },
+  {
+    "id": "liverpool-bekasi-kopi-tjan",
+    "name": "Bigreds Bekasi (Kedai Kopi Tjan)",
+    "city": "Bekasi",
+    "zone": "Jatiasih",
+    "address": "Kedai Kopi Tjan, Jatiasih, Bekasi, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.3055,
+    "lng": 106.9523,
+    "maps": "https://maps.google.com/?q=Kedai+Kopi+Tjan+Jatiasih+Bekasi",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Bigreds Bekasi, Liverpool supporters. Nonton bareng Chelsea v Liverpool on Sat 5 Dec 2026, gates open 18:45 WIB, with CISC Bekasi. Approximate pin (Jatiasih district).",
+    "source": "Instagram @cisc.bekasi",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false
   }
 ]
