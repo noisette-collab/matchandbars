@@ -15593,5 +15593,30 @@
     "isPena": true,
     "team": "Liverpool",
     "community": false
+  },
+  {
+    "id": "realmadrid-austin-walters",
+    "name": "Peña Madridista Austin (Walter's Tavern)",
+    "city": "Austin",
+    "zone": "South Congress",
+    "address": "2336 S Congress Ave, Austin, TX 78704 (Walter's Tavern)",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.23921,
+    "lng": -97.7536,
+    "maps": "https://maps.google.com/?q=Walter's+Tavern+2336+S+Congress+Ave+Austin",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista Austin watch parties at Walter's Tavern. Real Sociedad vs Real Madrid on Wed 2 Dec 2026, 12:00 PM Austin time.",
+    "source": "Instagram @pm.atx",
+    "instagram": "@pm.atx",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false
   }
 ]
