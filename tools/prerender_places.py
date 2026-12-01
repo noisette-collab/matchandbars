@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Writes the bar and supporters-club lists into the HTML of city and team pages.
+
+places.js still renders the live version (map, matches, location button) in the
+browser; this static copy is what search engines and visitors without JavaScript see.
+
+Run it from the repo root after changing data/bars.json:
+    python3 tools/prerender_places.py
+"""
+import html
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+TEAM_PAGES = {
+    "Barcelona": "barca.html", "Atlético Madrid": "atletico.html", "Real Madrid": "realmadrid.html",
+    "Boca Juniors": "boca.html", "River Plate": "river.html", "Liverpool": "liverpool.html",
+    "Manchester United": "manutd.html", "Bayern": "bayern.html", "Arsenal": "arsenal.html",
+    "Everton": "everton.html", "Manchester City": "mancity.html",
+}
+
+SECTION = re.compile(r'(<section class="wrap" id="mab-places" (data-[^>]*)>)(.*?)(</section>)', re.S)
+
+
+def esc(s):
+    return html.escape(str(s if s is not None else ""), quote=True)
+
+
+def has_coords(b):
+    return isinstance(b.get("lat"), (int, float)) and isinstance(b.get("lng"), (int, float))
+
+
+def maps_url(b):
+    if str(b.get("maps", "")).startswith("https://"):
+        return b["maps"]
+    from urllib.parse import quote
+    return "https://maps.google.com/?q=" + quote(f'{b.get("name", "")} {b.get("address", "")} {b.get("city", "")}')
+
+
+def card(b, city_page):
+    green = ' style="background:#c9f31d; color:#111; border:2px solid #111;"' if b.get("community") else ""
+    tick = ' <span style="color:#111; font-weight:800;">✓</span>' if b.get("community") else ""
+    meta = esc(b.get("city")) + (" · " + esc(b["address"]) if b.get("address") else "")
+    if city_page and b.get("isPena") and b.get("team"):
+        page = TEAM_PAGES.get(b["team"])
+        label = esc(b["team"]) + " supporters club"
+        extra = f'<p><a href="{page}">{label}</a></p>' if page else f"<p>{label}</p>"
+    elif city_page and b.get("bestFor"):
+        extra = f'<p>{esc(b["bestFor"])}</p>'
+    elif not city_page and b.get("notes"):
+        extra = f'<p>{esc(b["notes"])}</p>'
+    else:
+        extra = ""
+    ig = ""
+    if b.get("instagram"):
+        handle = str(b["instagram"]).replace("@", "")
+        ig = f'<p style="margin:4px 0;"><a href="https://instagram.com/{esc(handle)}" target="_blank" rel="noopener">{esc(b["instagram"])}</a></p>'
+    return (f'\n    <article class="card"{green}>\n      <h3>{esc(b.get("name"))}{tick}</h3>\n'
+            f'      <p class="meta">{meta}</p>\n      {extra}{ig}\n'
+            f'      <a class="maps" href="{esc(maps_url(b))}" target="_blank" rel="noopener">Map</a>\n    </article>')
+
+
+def json_ld(name, items):
+    data = {
+        "@context": "https://schema.org", "@type": "ItemList", "name": name, "numberOfItems": len(items),
+        "itemListElement": [{
+            "@type": "ListItem", "position": i + 1,
+            "item": {k: v for k, v in {
+                "@type": "BarOrPub", "name": b.get("name"),
+                "address": {"@type": "PostalAddress", "streetAddress": b.get("address", ""), "addressLocality": b.get("city")},
+                "geo": {"@type": "GeoCoordinates", "latitude": b["lat"], "longitude": b["lng"]} if has_coords(b) else None,
+            }.items() if v is not None}
+        } for i, b in enumerate(items[:100])],
+    }
+    return '\n    <script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def main():
+    bars = json.loads((ROOT / "data" / "bars.json").read_text(encoding="utf-8"))
+    for page in sorted(ROOT.glob("*.html")):
+        if "base" in page.name or "patron" in page.name:
+            continue
+        text = page.read_text(encoding="utf-8")
+        m = SECTION.search(text)
+        if not m:
+            continue
+        attrs = dict(re.findall(r'data-([a-z]+)="([^"]*)"', m.group(2)))
+        if "city" in attrs:
+            city = html.unescape(attrs["city"])
+            items = sorted([b for b in bars if b.get("city") == city],
+                           key=lambda b: (not b.get("community"), not b.get("isPena")))
+            title = f"All sports bars and peñas in {esc(city)}"
+            ld_name, city_page = f"Sports bars in {city}", True
+        elif "team" in attrs:
+            team = html.unescape(attrs["team"])
+            label = html.unescape(attrs.get("label", team))
+            items = sorted([b for b in bars if b.get("isPena") and b.get("team") == team],
+                           key=lambda b: (not b.get("community"), str(b.get("city"))))
+            title = f"{esc(label)} supporters clubs"
+            ld_name, city_page = f"{label} supporters clubs", False
+        else:
+            continue
+        if not items:
+            continue
+        inner = (f'\n    <div class="section-head"><h2>{title}</h2><p>{len(items)}</p></div>'
+                 f'\n    <div class="grid">' + "".join(card(b, city_page) for b in items) + "\n    </div>"
+                 + json_ld(ld_name, items) + "\n  ")
+        new = text[:m.start(3)] + inner + text[m.end(3):]
+        if new != text:
+            page.write_text(new, encoding="utf-8")
+            print(f"{page.name}: {len(items)}")
+
+
+if __name__ == "__main__":
+    main()
