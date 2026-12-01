@@ -15070,5 +15070,30 @@
     "isPena": true,
     "team": "Fulham",
     "community": false
+  },
+  {
+    "id": "manutd-chicago-theory",
+    "name": "MUFC Chicago (Theory)",
+    "city": "Chicago",
+    "zone": "River North",
+    "address": "Theory, 9 W Hubbard St, Chicago, IL 60654",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.88991,
+    "lng": -87.62852,
+    "maps": "https://maps.google.com/?q=Theory+9+W+Hubbard+St+Chicago",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Official Manchester United Supporters' Club of Chicago (est. 2007). Home bar: Theory, River North.",
+    "source": "Instagram @mufchicago",
+    "instagram": "@mufchicago",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false
   }
 ]
