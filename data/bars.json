@@ -15743,5 +15743,30 @@
     "isPena": true,
     "team": "Tottenham",
     "community": false
+  },
+  {
+    "id": "broncos-cdmx-sports-chips",
+    "name": "Broncos MX Club Oficial (Sports & Chips)",
+    "city": "Mexico City",
+    "zone": "Coyoacán",
+    "address": "Av. Miguel Ángel de Quevedo 1144, Col. San Andrés, Coyoacán, CDMX (Sports & Chips)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 19.34321,
+    "lng": -99.14666,
+    "maps": "https://maps.google.com/?q=Sports+%26+Chips+Miguel+Ángel+de+Quevedo+1144+Coyoacán",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Denver Broncos games",
+    "notes": "Broncos MX Club Oficial, Denver Broncos fan club in Mexico City. Watch parties at Sports & Chips, Coyoacán.",
+    "source": "Instagram @fanclubbroncosmx",
+    "instagram": "@fanclubbroncosmx",
+    "isPena": true,
+    "team": "Denver Broncos",
+    "community": false
   }
 ]
