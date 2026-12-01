@@ -15841,5 +15841,80 @@
     "source": "Instagram @laplazacolorado",
     "instagram": "@laplazacolorado",
     "team": "Denver Broncos"
+  },
+  {
+    "id": "mancity-greenville-pickle-yard",
+    "name": "Greenville Cityzens (The Pickle Yard)",
+    "city": "Mauldin",
+    "zone": "South Carolina",
+    "address": "15 Jenkins Ct, Mauldin, SC 29662 (The Pickle Yard)",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.78197,
+    "lng": -82.30977,
+    "maps": "https://maps.google.com/?q=The+Pickle+Yard+15+Jenkins+Ct+Mauldin+SC",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Greenville Cityzens, official Manchester City supporters club (Greenville, SC). Watch party Man City v Leeds on Wed 2 Dec 2026, 2:30 PM ET, at The Pickle Yard (food, drink specials, multiple TVs with sound).",
+    "source": "Instagram @greenvillecityzens",
+    "instagram": "@greenvillecityzens",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false
+  },
+  {
+    "id": "boca-quito-leblon-sport",
+    "name": "Consulado Boca Juniors Quito (Leblon Sport)",
+    "city": "Quito",
+    "zone": "Iñaquito",
+    "address": "Isla Floreana y E4-148, Iñaquito, Quito, Ecuador (Leblon Sport)",
+    "sports": [
+      "football"
+    ],
+    "lat": -0.16741,
+    "lng": -78.48352,
+    "maps": "https://maps.google.com/?q=Leblon+Sport+Isla+Floreana+Quito",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Boca Juniors matches",
+    "notes": "Consulado Boca Juniors Quito, Ecuador. Copa Argentina final Boca vs Platense on Wed 2 Dec 2026, 18:00 Ecuador time, at Leblon Sport.",
+    "source": "Instagram @consuladobocajuniorsecuador",
+    "instagram": "@consuladobocajuniorsecuador",
+    "isPena": true,
+    "team": "Boca Juniors",
+    "community": false
+  },
+  {
+    "id": "leeds-chicago-embassy",
+    "name": "LUFC Chicago (The Embassy)",
+    "city": "Chicago",
+    "zone": "Little Italy",
+    "address": "1435 W Taylor St, Chicago, IL 60607 (The Embassy)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.86914,
+    "lng": -87.66302,
+    "maps": "https://maps.google.com/?q=The+Embassy+1435+W+Taylor+St+Chicago",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Leeds United matches",
+    "notes": "LUFC Chicago, Leeds United supporters club. Taylor Street matchday at The Embassy; Man City v Leeds on Wed 2 Dec 2026.",
+    "source": "Instagram @lufcchicago",
+    "instagram": "@lufcchicago",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false
   }
 ]
