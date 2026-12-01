@@ -15095,5 +15095,30 @@
     "isPena": true,
     "team": "Manchester United",
     "community": false
+  },
+  {
+    "id": "arsenal-houston-northside-thistle",
+    "name": "Northside Gunners HTX (Thistle Draft Shop)",
+    "city": "Houston",
+    "zone": "Spring",
+    "address": "Thistle Draft Shop, 5210 FM 2920 Ste 100, Spring, TX 77388",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.07457,
+    "lng": -95.49908,
+    "maps": "https://maps.google.com/?q=Thistle+Draft+Shop+5210+FM+2920+Spring+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Northside Gunners, the north Houston branch of the Houston Arsenal supporters (@htowngooners). Watches matches at Thistle Draft Shop in Spring; Brentford vs Arsenal on Wed 2 Dec 2026, 2:15 PM CT.",
+    "source": "Instagram @northsidegunnershtx",
+    "instagram": "@northsidegunnershtx",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
   }
 ]
