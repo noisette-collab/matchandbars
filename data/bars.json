@@ -15916,5 +15916,31 @@
     "isPena": true,
     "team": "Leeds United",
     "community": false
+  },
+  {
+    "id": "athletic-illescas-sede",
+    "name": "Peña Athletic Club Bilbao Illescas",
+    "city": "Illescas",
+    "zone": "Toledo",
+    "address": "Calle Cardenal Cisneros 9, 45200 Illescas, Toledo",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.12547,
+    "lng": -3.84989,
+    "maps": "https://maps.google.com/?q=Calle+Cardenal+Cisneros+9+Illescas",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "athletic"
+    ],
+    "bestFor": "Athletic Club matches with the peña at their sede",
+    "notes": "Peña Athletic Club Bilbao Illescas watches Athletic matches at its sede. Pin is street-level (Calle Cardenal Cisneros), not the exact number. Next: Deportivo vs Athletic Club, 13 Dec 2026, 16:15 (sede opens 16:00).",
+    "source": "Instagram @athleticclubdebilbao_illescas",
+    "instagram": "@athleticclubdebilbao_illescas",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
   }
 ]
