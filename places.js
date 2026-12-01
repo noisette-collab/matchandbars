@@ -181,12 +181,12 @@
       const matches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21).slice(0, 5);
       const cities = [...new Set(list.map(b => b.city))].filter(c => CITY_PAGES[c]);
       box.innerHTML = `
+        ${teamCityChips(teamCity, team, label)}
         ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, "fixtures.html")}` : ""}
         <div class="section-head"><h2>${esc(label)} supporters clubs</h2><p>${list.length}</p></div>
         <p><button type="button" id="mab-near" style="background:#c9f31d; color:#000; border:none; padding:10px 18px; border-radius:8px; font-weight:600; cursor:pointer;">Use my location</button> <span id="mab-geo" style="color:#555;"></span></p>
         <div id="mab-map" class="map"></div>
         <div class="grid" id="mab-grid">${list.map(b => card(b, false)).join("")}</div>
-        ${teamCityLinks(teamCity, team, label)}
         ${cities.length ? `<p>City guides: ${cities.map(c => `<a href="${CITY_PAGES[c]}">${esc(c)}</a>`).join(" · ")}</p>` : ""}`;
       const map = drawMap(document.getElementById("mab-map"), list);
       addJsonLd(label + " supporters clubs", list);
@@ -205,6 +205,13 @@
         }
       });
     }).catch(() => {});
+  }
+
+  function teamCityChips(teamCity, team, label) {
+    const pages = teamCity.filter(x => x.team === team);
+    if (!pages.length) return "";
+    return `<h2>Where to watch ${esc(label)} in your city</h2>
+        <div class="filters">${pages.map(x => `<a class="chip" href="${x.page}">${esc(x.city)}</a>`).join("")}</div>`;
   }
 
   function teamCityLinks(teamCity, team, label) {

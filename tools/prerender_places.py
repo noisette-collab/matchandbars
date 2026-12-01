@@ -113,6 +113,7 @@ def main():
             title = f"All sports bars and peñas in {esc(city)}"
             ld_name, city_page = f"Sports bars in {city}", True
             links = [x for x in team_city if x["city"] == city]
+            top_html = ""
             links_html = (f'\n    <p>Where to watch your team in {esc(city)}: '
                           + " · ".join(f'<a href="{x["page"]}">{esc(x["team"])}</a>' for x in links) + "</p>") if links else ""
         elif "team" in attrs:
@@ -123,13 +124,15 @@ def main():
             title = f"{esc(label)} supporters clubs"
             ld_name, city_page = f"{label} supporters clubs", False
             links = [x for x in team_city if x["team"] == team]
-            links_html = (f'\n    <p>Where to watch {esc(label)} in: '
-                          + " · ".join(f'<a href="{x["page"]}">{esc(x["city"])}</a>' for x in links) + "</p>") if links else ""
+            links_html = ""
+            top_html = (f'\n    <h2>Where to watch {esc(label)} in your city</h2>'
+                        f'\n    <div class="filters">'
+                        + "".join(f'<a class="chip" href="{x["page"]}">{esc(x["city"])}</a>' for x in links) + "</div>") if links else ""
         else:
             continue
         if not items:
             continue
-        inner = (f'\n    <div class="section-head"><h2>{title}</h2><p>{len(items)}</p></div>'
+        inner = (top_html + f'\n    <div class="section-head"><h2>{title}</h2><p>{len(items)}</p></div>'
                  f'\n    <div class="grid">' + "".join(card(b, city_page) for b in items) + "\n    </div>"
                  + links_html + json_ld(ld_name, items) + "\n  ")
         new = text[:m.start(3)] + inner + text[m.end(3):]
