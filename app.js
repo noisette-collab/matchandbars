@@ -9,8 +9,8 @@ const I18N = {
     maps: "Open in Maps", source: "Public source", nearBtn: "Use my location",
     matchLabel: "Which match do you want to watch?", matchPh: "— Select a match —",
     whereLabel: "Where?", nearOpt: "Near me", topCities: "Top cities", allCities: "All cities",
-    ownTitle: "Do you run a bar?", ownLead: "Tell us your screens and favourite teams, and confirm this week's matches: you will show in green on the map.",
-    ownLabel: "Bar name", ownPh: "Name, city, WhatsApp", ownBtn: "Send", ownForm: "Confirm your matches →",
+    ownTitle: "Do you run a bar or a peña?", ownLead: "Tell us your screens and favourite teams, and confirm this week's matches: you will show in green on the map.",
+    ownLabel: "Bar name", ownPh: "Name, city, WhatsApp", ownBtn: "Send", ownForm: "Confirm your matches →", ctaTitle: "Got a bar or a peña?", ctaText: "Confirm the matches you show and appear in green on the map. Free.", ownMail: "Questions?",
     footer: "Public-source listings. Always check with the venue.",
   },
   es: {
@@ -23,8 +23,8 @@ const I18N = {
     maps: "Abrir en Maps", source: "Fuente pública", nearBtn: "Usar mi ubicación",
     matchLabel: "¿Qué partido quieres ver?", matchPh: "— Elige un partido —",
     whereLabel: "¿Dónde?", nearOpt: "Cerca de mí", topCities: "Ciudades principales", allCities: "Todas las ciudades",
-    ownTitle: "¿Tienes un bar?", ownLead: "Indica tus pantallas y equipos y confirma los partidos de la semana: tu bar saldrá en verde en el mapa.",
-    ownLabel: "Nombre del bar", ownPh: "Nombre, ciudad, WhatsApp", ownBtn: "Enviar", ownForm: "Confirma tus partidos →",
+    ownTitle: "¿Tienes un bar o una peña?", ownLead: "Indica tus pantallas y equipos y confirma los partidos de la semana: tu bar saldrá en verde en el mapa.",
+    ownLabel: "Nombre del bar", ownPh: "Nombre, ciudad, WhatsApp", ownBtn: "Enviar", ownForm: "Confirma tus partidos →", ctaTitle: "¿Tienes un bar o una peña?", ctaText: "Confirma los partidos que pones y sal en verde en el mapa. Gratis.", ownMail: "¿Dudas?",
     footer: "Datos de fuentes públicas. Verifica con el local.",
   },
   zh: {
@@ -38,7 +38,7 @@ const I18N = {
     matchLabel: "你想看哪场比赛？", matchPh: "— 选择比赛 —",
     whereLabel: "在哪里？", nearOpt: "我附近", topCities: "热门城市", allCities: "全部城市",
     ownTitle: "你开酒吧吗？", ownLead: "填写屏幕数量和喜欢的球队，确认本周比赛，你的酒吧会在地图上显示为绿色。",
-    ownLabel: "店名", ownPh: "店名、城市、WhatsApp", ownBtn: "发送", ownForm: "确认你播放的比赛 →",
+    ownLabel: "店名", ownPh: "店名、城市、WhatsApp", ownBtn: "发送", ownForm: "确认你播放的比赛 →", ctaTitle: "你有酒吧或球迷会吗？", ctaText: "确认你播放的比赛，在地图上显示为绿色。免费。", ownMail: "有问题？",
     footer: "公开来源。请向店家核实。",
   },
 };
