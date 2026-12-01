@@ -15342,5 +15342,30 @@
     "bestFor": "Football with English commentary",
     "notes": "Pub with big screens for football and other live sport, some with English commentary. Pin at street level.",
     "source": "mallorca.com directory"
+  },
+  {
+    "id": "barca-lasvegas-pkwy",
+    "name": "Penya Blaugrana Las Vegas (PKWY Tavern Decatur)",
+    "city": "Las Vegas",
+    "zone": "North America",
+    "address": "PKWY Tavern Decatur, 4930 W Flamingo Rd, Las Vegas, NV 89103",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.11586,
+    "lng": -115.2085,
+    "maps": "https://maps.google.com/?q=PKWY+Tavern+4930+W+Flamingo+Rd+Las+Vegas",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Penya Blaugrana Las Vegas watch parties at PKWY Tavern Decatur. Barça vs Atlético de Madrid on Wed 2 Dec 2026, 12:30 PM PST.",
+    "source": "Instagram @fcbarcalv",
+    "instagram": "@fcbarcalv",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
   }
 ]
