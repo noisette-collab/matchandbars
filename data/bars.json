@@ -15394,5 +15394,30 @@
     "isPena": true,
     "team": "San Francisco 49ers",
     "community": false
+  },
+  {
+    "id": "barca-bogota-sombrillas",
+    "name": "Penya Gent Barcelonista de Bogotá (Sombrillas Bar)",
+    "city": "Bogotá",
+    "zone": "Chapinero",
+    "address": "Sombrillas Bar, Calle 47 #14A-22, Bogotá, Colombia",
+    "sports": [
+      "football"
+    ],
+    "lat": 4.6352,
+    "lng": -74.067,
+    "maps": "https://maps.google.com/?q=Sombrillas+Bar+Calle+47+14A-22+Bogotá",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "FC Barcelona matches",
+    "notes": "Penya Gent Barcelonista de Bogotá (PGBB). Watch party Barça vs Atlético on 2 Dec 2026, 3:30 PM Bogotá time, at Sombrillas Bar (@_sombrillas_bar). Approximate pin on Calle 47 near Carrera 14A.",
+    "source": "Instagram @penyagbb",
+    "instagram": "@penyagbb",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
   }
 ]
