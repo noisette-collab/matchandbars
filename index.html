@@ -253,6 +253,24 @@
             else resetMarkersToDefault();
           }, 500);
         });
+
+        // Preselect a match from the URL (?match=fecha|local|visitante), used by the "Where to watch" links on city and team pages
+        const wanted = new URLSearchParams(location.search).get('match');
+        if (wanted) {
+          const parts = wanted.split('|');
+          if (parts.length === 3) {
+            const value = JSON.stringify({ home: parts[1], away: parts[2], date: parts[0] });
+            let opt = Array.from(select.options).find(o => o.value === value);
+            if (!opt) {
+              opt = document.createElement('option');
+              opt.value = value;
+              opt.textContent = parts[1] + ' vs ' + parts[2];
+              select.appendChild(opt);
+            }
+            select.value = value;
+            select.dispatchEvent(new Event('change'));
+          }
+        }
       } catch (err) {
         console.error('Error loading selector:', err);
       }
