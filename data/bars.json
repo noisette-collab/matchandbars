@@ -15793,5 +15793,30 @@
     "isPena": true,
     "team": "Arsenal",
     "community": false
+  },
+  {
+    "id": "manutd-birmingham-al-crestwood",
+    "name": "MUFC Birmingham (Crestwood Tavern)",
+    "city": "Birmingham",
+    "zone": "Alabama",
+    "address": "5500 Crestwood Blvd, Birmingham, AL 35212 (Crestwood Tavern)",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.52887,
+    "lng": -86.74813,
+    "maps": "https://maps.google.com/?q=Crestwood+Tavern+5500+Crestwood+Blvd+Birmingham+AL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "MUFC Birmingham, Manchester United supporters club in Birmingham, Alabama. Watch party Newcastle vs Man United on Wed 2 Dec 2026, 2:15 PM Central, at Crestwood Tavern.",
+    "source": "Instagram @mufcbham",
+    "instagram": "@mufcbham",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false
   }
 ]
