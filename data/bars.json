@@ -2977,8 +2977,8 @@
   "zone": "Europe",
   "address": "Calle Gregal 3, Can Pastilla, 07610 Palma de Mallorca",
   "sports": ["football"],
-  "lat": 39.5300,
-  "lng": 2.7200,
+  "lat": 39.53533,
+  "lng": 2.72072,
   "maps": "https://maps.google.com/?q=The+Manchester+Pub+Calle+Gregal+Can+Pastilla+Mallorca",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Manchester City matches",
@@ -8101,7 +8101,7 @@
   {
     "id": "palma-indi",
     "name": "Penya Blaugrana Sa Indioteria",
-    "city": "Palma",
+    "city": "Palma de Mallorca",
     "zone": "Sa Indioteria",
     "address": "Sa Indioteria",
     "sports": [
@@ -15070,5 +15070,277 @@
     "isPena": true,
     "team": "Fulham",
     "community": false
+  },
+  {
+    "id": "manutd-chicago-theory",
+    "name": "MUFC Chicago (Theory)",
+    "city": "Chicago",
+    "zone": "River North",
+    "address": "Theory, 9 W Hubbard St, Chicago, IL 60654",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.88991,
+    "lng": -87.62852,
+    "maps": "https://maps.google.com/?q=Theory+9+W+Hubbard+St+Chicago",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Official Manchester United Supporters' Club of Chicago (est. 2007). Home bar: Theory, River North.",
+    "source": "Instagram @mufchicago",
+    "instagram": "@mufchicago",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false
+  },
+  {
+    "id": "arsenal-houston-northside-thistle",
+    "name": "Northside Gunners HTX (Thistle Draft Shop)",
+    "city": "Houston",
+    "zone": "Spring",
+    "address": "Thistle Draft Shop, 5210 FM 2920 Ste 100, Spring, TX 77388",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.07457,
+    "lng": -95.49908,
+    "maps": "https://maps.google.com/?q=Thistle+Draft+Shop+5210+FM+2920+Spring+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Northside Gunners, the north Houston branch of the Houston Arsenal supporters (@htowngooners). Watches matches at Thistle Draft Shop in Spring; Brentford vs Arsenal on Wed 2 Dec 2026, 2:15 PM CT.",
+    "source": "Instagram @northsidegunnershtx",
+    "instagram": "@northsidegunnershtx",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
+  },
+  {
+    "id": "palma-hogans",
+    "name": "Hogan's Live Music, Sports Bar & Restaurant",
+    "city": "Palma de Mallorca",
+    "zone": "Santa Catalina",
+    "address": "Carrer de Monsenyor Palmer 2, 07014 Palma",
+    "sports": [
+      "football",
+      "rugby",
+      "tennis",
+      "f1"
+    ],
+    "lat": 39.56918,
+    "lng": 2.63471,
+    "maps": "https://maps.google.com/?q=Hogan%27s+Live+Music%2C+Sports+Bar+%26+Restaurant+Carrer+de+Monsenyor+Palmer+2%2C+07014+Palma",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Premier League, LaLiga & Champions League",
+    "notes": "Irish sports bar with 14 Full HD screens; football, rugby, tennis and F1, live music after matches.",
+    "source": "Palma Weekly (palmaweekly.com/best-sports-bars-palma) / seemallorca.com",
+    "web": "https://hoganspalma.com/"
+  },
+  {
+    "id": "palma-corner-bar",
+    "name": "The Corner Bar Palma",
+    "city": "Palma de Mallorca",
+    "zone": "La Llotja",
+    "address": "Plaça de la Drassana 9, 07012 Palma",
+    "sports": [
+      "football",
+      "rugby",
+      "tennis",
+      "golf",
+      "f1"
+    ],
+    "lat": 39.56953,
+    "lng": 2.64355,
+    "maps": "https://maps.google.com/?q=The+Corner+Bar+Palma+Pla%C3%A7a+de+la+Drassana+9%2C+07012+Palma",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Football and rugby",
+    "notes": "Sports bar in La Llotja with terrace; football, rugby, tennis, golf and F1, weekly listings on Facebook.",
+    "source": "Palma Weekly (palmaweekly.com/best-sports-bars-palma) / seemallorca.com",
+    "web": "https://www.thecornerbarpalma.com/"
+  },
+  {
+    "id": "palma-lennox",
+    "name": "Lennox The Pub Palma",
+    "city": "Palma de Mallorca",
+    "zone": "Old Town",
+    "address": "Avinguda d'Antoni Maura 22, 07012 Palma",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.56797,
+    "lng": 2.64571,
+    "maps": "https://maps.google.com/?q=Lennox+The+Pub+Palma+Avinguda+d%27Antoni+Maura+22%2C+07012+Palma",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Football",
+    "notes": "Sports pub near the Old Town with outdoor tables for match-day afternoons.",
+    "source": "Palma Weekly (palmaweekly.com/best-sports-bars-palma)",
+    "web": "https://lennox-thepub.com/"
+  },
+  {
+    "id": "palma-shelbys",
+    "name": "Shelby's Sports Bar",
+    "city": "Palma de Mallorca",
+    "zone": "El Terreno",
+    "address": "Plaça de Francesc Rosselló Pintor 4, 07014 Palma",
+    "sports": [
+      "football",
+      "darts"
+    ],
+    "lat": 39.56535,
+    "lng": 2.62691,
+    "maps": "https://maps.google.com/?q=Shelby%27s+Sports+Bar+Pla%C3%A7a+de+Francesc+Rossell%C3%B3+Pintor+4%2C+07014+Palma",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Big football nights",
+    "notes": "Sports bar with darts and pool.",
+    "source": "Palma Weekly (palmaweekly.com/best-sports-bars-palma)",
+    "instagram": "@shelbysportsbar"
+  },
+  {
+    "id": "palma-punt-de-joc",
+    "name": "Sport Bar Cafeteria Punt de Joc (Rubén Darío)",
+    "city": "Palma de Mallorca",
+    "zone": "Plaça dels Patins",
+    "address": "Carrer de Santiago Rusiñol 22, 07003 Palma",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.57559,
+    "lng": 2.64533,
+    "maps": "https://maps.google.com/?q=Sport+Bar+Cafeteria+Punt+de+Joc+Carrer+de+Santiago+Rusi%C3%B1ol+22%2C+07003+Palma",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Football",
+    "notes": "Café-style sports bar with live matches and betting screens.",
+    "source": "Palma Weekly (palmaweekly.com/best-sports-bars-palma)",
+    "web": "https://puntdejoc.com/"
+  },
+  {
+    "id": "mallorca-jjs-torrenova",
+    "name": "JJ's Sports Lounge",
+    "city": "Mallorca",
+    "zone": "Torrenova (Calvià)",
+    "address": "Carrer Martín Ros García, Torrenova, 07181 Calvià",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.5126,
+    "lng": 2.54062,
+    "maps": "https://maps.google.com/?q=JJ%27s+Sports+Lounge+Carrer+Mart%C3%ADn+Ros+Garc%C3%ADa%2C+Torrenova%2C+07181+Calvi%C3%A0",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Football",
+    "notes": "Sports lounge with screens and cocktails in Torrenova, Palmanova/Magaluf area.",
+    "source": "Palma Weekly (palmaweekly.com/best-sports-bars-palma); location from OpenStreetMap",
+    "web": "https://www.jjsmallorca.com/"
+  },
+  {
+    "id": "mallorca-linekers-magaluf",
+    "name": "Linekers Bar Magaluf",
+    "city": "Mallorca",
+    "zone": "Magaluf (Calvià)",
+    "address": "Carrer del Contraalmirall Ferragut 2, 07181 Magaluf",
+    "sports": [
+      "football",
+      "cricket",
+      "boxing",
+      "nfl"
+    ],
+    "lat": 39.507,
+    "lng": 2.53413,
+    "maps": "https://maps.google.com/?q=Linekers+Bar+Magaluf+Carrer+del+Contraalmirall+Ferragut+2%2C+07181+Magaluf",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Afternoon football",
+    "notes": "British sports bar showing football, cricket, boxing and NFL. Pin at street level.",
+    "source": "mallorca.com directory"
+  },
+  {
+    "id": "mallorca-orenes-santa-ponsa",
+    "name": "Orenes Sport Bar",
+    "city": "Mallorca",
+    "zone": "Santa Ponsa (Calvià)",
+    "address": "Gran Via Puig de Massanella 2, 07180 Santa Ponsa",
+    "sports": [
+      "football",
+      "basketball",
+      "nfl",
+      "ice hockey",
+      "boxing"
+    ],
+    "lat": 39.51425,
+    "lng": 2.4832,
+    "maps": "https://maps.google.com/?q=Orenes+Sport+Bar+Gran+Via+Puig+de+Massanella+2%2C+07180+Santa+Ponsa",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Live sport on many screens",
+    "notes": "Sport bar with a bank of screens (football, basketball, NFL, ice hockey, boxing) and gaming salon.",
+    "source": "mallorca.com directory"
+  },
+  {
+    "id": "mallorca-churchills-santa-ponsa",
+    "name": "Churchill's Sports Bar",
+    "city": "Mallorca",
+    "zone": "Santa Ponsa (Calvià)",
+    "address": "Via de Lisboa 2, Local 3, 07180 Santa Ponsa",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.51333,
+    "lng": 2.48001,
+    "maps": "https://maps.google.com/?q=Churchill%27s+Sports+Bar+Via+de+Lisboa+2%2C+Local+3%2C+07180+Santa+Ponsa",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "All sports",
+    "notes": "Sports bar in Santa Ponsa showing all sports.",
+    "source": "TripAligner; location from OpenStreetMap"
+  },
+  {
+    "id": "mallorca-toms-pub-costa-calma",
+    "name": "Tom's Pub",
+    "city": "Mallorca",
+    "zone": "Costa de la Calma (Calvià)",
+    "address": "Carrer de Ramon de Montcada 27, 07183 Costa de la Calma",
+    "sports": [
+      "football",
+      "tennis"
+    ],
+    "lat": 39.52121,
+    "lng": 2.48688,
+    "maps": "https://maps.google.com/?q=Tom%27s+Pub+Carrer+de+Ramon+de+Montcada+27%2C+07183+Costa+de+la+Calma",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Football with English commentary",
+    "notes": "Pub with big screens for football and other live sport, some with English commentary. Pin at street level.",
+    "source": "mallorca.com directory"
   }
 ]
