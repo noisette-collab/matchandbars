@@ -1,6 +1,7 @@
 // Match & Bars: city and team pages fed from data/bars.json and data/fixtures.json.
 // City page: <section id="mab-places" data-city="Madrid"></section>
 // Team page: <section id="mab-places" data-team="Everton" data-label="Everton"></section>
+// Team in a city: <section id="mab-places" data-team="Arsenal" data-label="Arsenal" data-city="London"></section> (pages listed in data/team-city.json)
 // Team pages can add clubs that are not in bars.json yet with window.mabExtraClubs = [...] (kept only for cities bars.json does not cover).
 (function () {
   const TEAM_PAGES = {
@@ -31,6 +32,13 @@
   function loadBars() {
     if (!barsPromise) barsPromise = fetch("data/bars.json").then(r => r.json());
     return barsPromise;
+  }
+
+  // Pages "Where to watch {team} in {city}": [{ team, city, page }]
+  let teamCityPromise = null;
+  function loadTeamCity() {
+    if (!teamCityPromise) teamCityPromise = fetch("data/team-city.json").then(r => r.json()).catch(() => []);
+    return teamCityPromise;
   }
 
   function esc(s) {
@@ -141,7 +149,7 @@
   }
 
   function renderCity(box, city) {
-    Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({}))]).then(([bars, fixtures]) => {
+    Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity()]).then(([bars, fixtures, teamCity]) => {
       const list = bars.filter(b => b.city === city)
         .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0) || (b.isPena ? 1 : 0) - (a.isPena ? 1 : 0));
       if (!list.length) return;
@@ -151,7 +159,11 @@
       box.innerHTML = `
         ${matches.length ? `<h2>Matches this week in ${esc(city)}</h2>${matchList(matches, cityLink)}` : ""}
         ${teams.length ? `<h2>Supporters clubs in ${esc(city)}</h2>
-          <p>${teams.map(t => TEAM_PAGES[t] ? `<a href="${TEAM_PAGES[t]}">${esc(t)}</a>` : esc(t)).join(" · ")}</p>` : ""}
+          <p>${teams.map(t => {
+            const tc = teamCity.find(x => x.team === t && x.city === city);
+            const href = tc ? tc.page : TEAM_PAGES[t];
+            return href ? `<a href="${href}">${esc(t)}</a>` : esc(t);
+          }).join(" · ")}</p>` : ""}
         <div class="section-head"><h2>All sports bars and peñas in ${esc(city)}</h2><p>${list.length}</p></div>
         <div id="mab-map" class="map"></div>
         <div class="grid">${list.map(b => card(b, true)).join("")}</div>
@@ -162,13 +174,14 @@
   }
 
   function renderTeam(box, team, label) {
-    Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({}))]).then(([bars, fixtures]) => {
+    Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity()]).then(([bars, fixtures, teamCity]) => {
       const list = mergeClubs(bars.filter(b => b.isPena && b.team === team), window.mabExtraClubs)
         .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0) || String(a.city).localeCompare(String(b.city)));
       const names = FIXTURE_NAMES[team] || [team];
       const matches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21).slice(0, 5);
       const cities = [...new Set(list.map(b => b.city))].filter(c => CITY_PAGES[c]);
       box.innerHTML = `
+        ${teamCityChips(teamCity, team, label)}
         ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, "fixtures.html")}` : ""}
         <div class="section-head"><h2>${esc(label)} supporters clubs</h2><p>${list.length}</p></div>
         <p><button type="button" id="mab-near" style="background:#c9f31d; color:#000; border:none; padding:10px 18px; border-radius:8px; font-weight:600; cursor:pointer;">Use my location</button> <span id="mab-geo" style="color:#555;"></span></p>
@@ -194,10 +207,47 @@
     }).catch(() => {});
   }
 
+  function teamCityChips(teamCity, team, label) {
+    const pages = teamCity.filter(x => x.team === team);
+    if (!pages.length) return "";
+    return `<h2>Where to watch ${esc(label)} in your city</h2>
+        <div class="filters">${pages.map(x => `<a class="chip" href="${x.page}">${esc(x.city)}</a>`).join("")}</div>`;
+  }
+
+  function teamCityLinks(teamCity, team, label) {
+    const pages = teamCity.filter(x => x.team === team);
+    if (!pages.length) return "";
+    return `<p>Where to watch ${esc(label)} in: ${pages.map(x => `<a href="${x.page}">${esc(x.city)}</a>`).join(" · ")}</p>`;
+  }
+
+  function renderTeamCity(box, team, label, city) {
+    Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity()]).then(([bars, fixtures, teamCity]) => {
+      const clubs = bars.filter(b => b.isPena && b.team === team && b.city === city)
+        .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0));
+      const others = bars.filter(b => b.city === city && !(b.isPena && b.team === team))
+        .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0) || (a.isPena ? 1 : 0) - (b.isPena ? 1 : 0));
+      const names = FIXTURE_NAMES[team] || [team];
+      const matches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21).slice(0, 5);
+      const teamPage = TEAM_PAGES[team], cityPage = CITY_PAGES[city];
+      box.innerHTML = `
+        ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, "fixtures.html")}` : ""}
+        <div class="section-head"><h2>${esc(label)} supporters clubs in ${esc(city)}</h2><p>${clubs.length}</p></div>
+        <div id="mab-map" class="map"></div>
+        <div class="grid">${clubs.map(b => card(b, false)).join("")}</div>
+        ${others.length ? `<div class="section-head"><h2>Other sports bars in ${esc(city)}</h2><p>${others.length}</p></div>
+        <div class="grid">${others.map(b => card(b, true)).join("")}</div>` : ""}
+        <p>${teamPage ? `<a href="${teamPage}">All ${esc(label)} supporters clubs</a>` : ""}${teamPage && cityPage ? " · " : ""}${cityPage ? `<a href="${cityPage}">Sports bars in ${esc(city)}</a>` : ""}</p>
+        ${teamCityLinks(teamCity.filter(x => x.city !== city), team, label)}`;
+      drawMap(document.getElementById("mab-map"), clubs.concat(others));
+      addJsonLd(label + " supporters clubs in " + city, clubs.concat(others));
+    }).catch(() => {});
+  }
+
   function init() {
     const box = document.getElementById("mab-places");
     if (!box) return;
-    if (box.dataset.city) renderCity(box, box.dataset.city);
+    if (box.dataset.city && box.dataset.team) renderTeamCity(box, box.dataset.team, box.dataset.label || box.dataset.team, box.dataset.city);
+    else if (box.dataset.city) renderCity(box, box.dataset.city);
     else if (box.dataset.team) renderTeam(box, box.dataset.team, box.dataset.label || box.dataset.team);
   }
 
