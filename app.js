@@ -9,8 +9,8 @@ const I18N = {
     maps: "Open in Maps", source: "Public source", nearBtn: "Use my location",
     matchLabel: "Which match do you want to watch?", matchPh: "— Select a match —",
     whereLabel: "Where?", nearOpt: "Near me", topCities: "Top cities", allCities: "All cities",
-    ownTitle: "Do you run a bar?", ownLead: "Email us. Phase 2 will let venues claim their listing.",
-    ownLabel: "Bar name", ownPh: "Name, city, WhatsApp", ownBtn: "Send",
+    ownTitle: "Do you run a bar?", ownLead: "Tell us your screens and favourite teams, and confirm this week's matches: you will show in green on the map.",
+    ownLabel: "Bar name", ownPh: "Name, city, WhatsApp", ownBtn: "Send", ownForm: "Confirm your matches →",
     footer: "Public-source listings. Always check with the venue.",
   },
   es: {
@@ -23,8 +23,8 @@ const I18N = {
     maps: "Abrir en Maps", source: "Fuente pública", nearBtn: "Usar mi ubicación",
     matchLabel: "¿Qué partido quieres ver?", matchPh: "— Elige un partido —",
     whereLabel: "¿Dónde?", nearOpt: "Cerca de mí", topCities: "Ciudades principales", allCities: "Todas las ciudades",
-    ownTitle: "¿Tienes un bar?", ownLead: "Escríbenos. En la fase 2 el local podrá validar su ficha.",
-    ownLabel: "Nombre del bar", ownPh: "Nombre, ciudad, WhatsApp", ownBtn: "Enviar",
+    ownTitle: "¿Tienes un bar?", ownLead: "Indica tus pantallas y equipos y confirma los partidos de la semana: tu bar saldrá en verde en el mapa.",
+    ownLabel: "Nombre del bar", ownPh: "Nombre, ciudad, WhatsApp", ownBtn: "Enviar", ownForm: "Confirma tus partidos →",
     footer: "Datos de fuentes públicas. Verifica con el local.",
   },
   zh: {
@@ -37,8 +37,8 @@ const I18N = {
     maps: "打开地图", source: "公开来源", nearBtn: "使用我的位置",
     matchLabel: "你想看哪场比赛？", matchPh: "— 选择比赛 —",
     whereLabel: "在哪里？", nearOpt: "我附近", topCities: "热门城市", allCities: "全部城市",
-    ownTitle: "你开酒吧吗？", ownLead: "先发邮件。第二阶段店家可以认领页面。",
-    ownLabel: "店名", ownPh: "店名、城市、WhatsApp", ownBtn: "发送",
+    ownTitle: "你开酒吧吗？", ownLead: "填写屏幕数量和喜欢的球队，确认本周比赛，你的酒吧会在地图上显示为绿色。",
+    ownLabel: "店名", ownPh: "店名、城市、WhatsApp", ownBtn: "发送", ownForm: "确认你播放的比赛 →",
     footer: "公开来源。请向店家核实。",
   },
 };
@@ -167,9 +167,12 @@ function render() {
 
   const teams = window.currentMatchTeams || [];
 
+  const matchKey = window.currentMatchKey || "";
+  const barConfirmed = (b) => !!(teams.length && window.mabBarConfirmed && window.mabBarConfirmed(b.id, matchKey));
+
   list.sort((a, b) => {
-    const aConfirmed = a.isPena && teams.includes(a.team);
-    const bConfirmed = b.isPena && teams.includes(b.team);
+    const aConfirmed = (a.isPena && teams.includes(a.team)) || barConfirmed(a);
+    const bConfirmed = (b.isPena && teams.includes(b.team)) || barConfirmed(b);
     if (aConfirmed && !bConfirmed) return -1;
     if (!aConfirmed && bConfirmed) return 1;
     return 0;
@@ -179,14 +182,17 @@ function render() {
   $("dir-title").textContent = userLat != null ? (sport ? `Nearest · ${sport}` : "Nearest") : (city || "Directory");
 
   $("grid").innerHTML = list.map((b) => {
-    const isConfirmed = b.isPena && teams.includes(b.team);
+    const isConfirmed = (b.isPena && teams.includes(b.team)) || barConfirmed(b);
     const tick = isConfirmed ? ' <span style="color:#2ecc40;font-weight:bold;">✓</span>' : '';
+    const owner = window.mabBarProfile ? window.mabBarProfile(b.id) : null;
+    const ownerLine = owner ? `<div class="meta">📺 ${owner.screens} screen${owner.screens === 1 ? "" : "s"}${(owner.favorite_teams || []).length ? " · ❤️ " + owner.favorite_teams.join(", ") : ""} · <span style="color:#2ea56a;font-weight:600;">Info from the bar</span></div>` : "";
     return `
     <article class="card">
       <h3>${b.club === "barca" ? '<span class="crest barca" title="Barça">FCB</span>' : ""}${b.club === "madrid" ? '<span class="crest madrid" title="Real Madrid">RMA</span>' : ""}${b.name}${tick}</h3>
       <div class="meta">${b.distance != null ? b.distance.toFixed(1) + " km · " : ""}${b.city} · ${b.zone} · ${b.address}</div>
       <div class="tags">${(b.sports || []).map((s) => `<span class="tag">${s}</span>`).join("")}</div>
       <p class="notes">${b.notes || ""}</p>
+      ${ownerLine}
       ${amenity(b)}
       <div class="source">${t().source}: ${b.source || ""}</div>
       <a class="maps" href="${b.maps}" target="_blank" rel="noopener">${t().maps}</a>
@@ -227,6 +233,7 @@ function syncMap(list) {
   toShow.forEach((b) => {
     const m = L.marker([b.lat, b.lng], {
       venueData: {
+        id: b.id,
         isPena: !!b.isPena,
         team: b.team || null,
         name: b.name,

@@ -138,6 +138,7 @@
       <div>
         <h2 data-i18n="ownTitle">Do you run a bar that shows football?</h2>
         <p data-i18n="ownLead">Join for free. When the dashboard is ready you can list which matches you show and fans will find you on match day.</p>
+        <p><a class="chip" href="for-bars.html" style="text-decoration:none;display:inline-block;background:#c8f54a;color:#111;font-weight:700;" data-i18n="ownForm">Confirm your matches →</a></p>
       </div>
       <form class="owner-form" action="mailto:hola@matchandbars.com" method="get" enctype="text/plain">
         <input name="subject" type="hidden" value="Match and Bars — add a venue" />
@@ -198,7 +199,7 @@
           group.label = comp.name;
           comp.matches.forEach(match => {
             const opt = document.createElement('option');
-            opt.value = JSON.stringify({ home: match.home, away: match.away });
+            opt.value = JSON.stringify({ home: match.home, away: match.away, date: match.date });
             opt.textContent = match.home + ' vs ' + match.away;
             group.appendChild(opt);
           });
@@ -208,13 +209,16 @@
         select.addEventListener('change', function() {
           const hasValue = !!this.value;
           let teams = [];
+          let matchKey = '';
           if (hasValue) {
             try {
               const selected = JSON.parse(this.value);
               teams = [selected.home, selected.away].map(normalizeTeamName);
+              matchKey = selected.date + '|' + selected.home + '|' + selected.away;
             } catch (e) {}
           }
           window.currentMatchTeams = teams;
+          window.currentMatchKey = matchKey;
           if (typeof render === 'function') render();
           setTimeout(() => {
             if (hasValue) recolorMarkersByTeams(teams);
@@ -266,7 +270,8 @@
       }
       allMarkers.forEach(marker => {
         const data = marker.options.venueData || {};
-        const isConfirmed = data.isPena && teams.includes(data.team);
+        const barConfirmed = !!(window.mabBarConfirmed && window.mabBarConfirmed(data.id, window.currentMatchKey));
+        const isConfirmed = (data.isPena && teams.includes(data.team)) || barConfirmed;
         marker.setIcon(isConfirmed ? greenIcon : grayIcon);
       });
     }

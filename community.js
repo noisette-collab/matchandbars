@@ -8,7 +8,7 @@ const sb = createClient(
 let session = null;
 
 function esc(s) {
-  return String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&", "<": "<", ">": ">", '"': """ }[c]));
+  return String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
 
 const ADMINS = new Set(["alvaro.nocete@gmail.com"]);
@@ -24,6 +24,24 @@ async function loadFeatures() {
   features = {};
   (data || []).forEach((row) => { features[row.bar_id] = row; });
 }
+
+let barConfirmations = {};
+let barProfiles = {};
+
+async function loadBarConfirmations() {
+  const [c, p] = await Promise.all([
+    sb.from("match_confirmations").select("bar_id,match_key"),
+    sb.from("bar_profiles").select("bar_id,screens,favorite_teams").eq("approved", true),
+  ]);
+  barConfirmations = {};
+  (c.data || []).forEach((row) => { (barConfirmations[row.match_key] = barConfirmations[row.match_key] || new Set()).add(row.bar_id); });
+  barProfiles = {};
+  (p.data || []).forEach((row) => { barProfiles[row.bar_id] = row; });
+  if (window.mabRerender) window.mabRerender();
+}
+
+window.mabBarConfirmed = (barId, matchKey) => !!(matchKey && barConfirmations[matchKey] && barConfirmations[matchKey].has(barId));
+window.mabBarProfile = (barId) => barProfiles[barId] || null;
 
 window.mabFeature = (id, key) => !!(features[id] && features[id][key]);
 window.mabIsAdmin = isAdmin;
@@ -110,3 +128,4 @@ window.mabRefreshComments = async function () {
 
 sb.auth.onAuthStateChange(async () => { await refreshAuth(); await loadFeatures(); if (window.mabRerender) window.mabRerender(); });
 refreshAuth().then(loadFeatures);
+loadBarConfirmations();
