@@ -101,6 +101,7 @@
   <footer><div class="wrap foot"><span>© 2026 Match & Bars</span></div></footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="places.js"></script>
   <script>
     const penas = [
       {name:"New York Reds (Smithfield Hall)", city:"New York", address:"138 W 25th St", lat:40.7447, lng:-73.9935, community:true},
@@ -183,7 +184,7 @@
     }
     map=L.map("map").setView([53.48,-2.24],4);
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"&copy; OpenStreetMap"}).addTo(map);
-    render(penas);
+    mabLoadTeam("Manchester United", penas).then(() => render(penas));
     document.getElementById("near-btn").onclick=()=>{
       if(!navigator.geolocation)return;
       navigator.geolocation.getCurrentPosition(pos=>{

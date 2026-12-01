@@ -105,6 +105,7 @@
   <footer><div class="wrap foot"><span>© 2026 Match & Bars</span></div></footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="places.js"></script>
   <script>
     const I18N = {
       en: { navDir:"Directory", navFix:"Fixtures", lead:"Supporters Clubs and bars where you can watch every Real Madrid match.", near:"Use my location", what:"What is a supporters club?", whatP:"An Arsenal supporters club (or branch of Arsenal America, etc.) is a group of Gooners who meet at a fixed bar or venue to watch matches, sing and keep the Arsenal spirit alive. There are hundreds of official and unofficial clubs worldwide. Below are some currently listed on Match & Bars.", list:"Supporters Clubs", geo:"Showing nearest supporters clubs" },
@@ -163,8 +164,7 @@
 
     map = L.map("map").setView([40.42,-3.70], 5);
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"&copy; OpenStreetMap"}).addTo(map);
-    const initial = [...penas].sort((a,b) => (b.community||0) - (a.community||0));
-    render(initial);
+    mabLoadTeam("Arsenal", penas).then(() => render(penas));
 
     document.getElementById("near-btn").onclick = () => {
       if(!navigator.geolocation) return;
