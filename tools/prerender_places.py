@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the bar and supporters-club lists into the HTML of city and team pages.
+"""Writes the bar and supporters-club lists into the HTML of city, team and team-in-city pages.
 
 places.js still renders the live version (map, matches, location button) in the
 browser; this static copy is what search engines and visitors without JavaScript see.
@@ -79,6 +79,8 @@ def json_ld(name, items):
 
 def main():
     bars = json.loads((ROOT / "data" / "bars.json").read_text(encoding="utf-8"))
+    tc_file = ROOT / "data" / "team-city.json"
+    team_city = json.loads(tc_file.read_text(encoding="utf-8")) if tc_file.exists() else []
     for page in sorted(ROOT.glob("*.html")):
         if "base" in page.name or "patron" in page.name:
             continue
@@ -87,12 +89,32 @@ def main():
         if not m:
             continue
         attrs = dict(re.findall(r'data-([a-z]+)="([^"]*)"', m.group(2)))
+        if "city" in attrs and "team" in attrs:
+            city, team = html.unescape(attrs["city"]), html.unescape(attrs["team"])
+            label = html.unescape(attrs.get("label", team))
+            clubs = sorted([b for b in bars if b.get("isPena") and b.get("team") == team and b.get("city") == city],
+                           key=lambda b: not b.get("community"))
+            others = sorted([b for b in bars if b.get("city") == city and not (b.get("isPena") and b.get("team") == team)],
+                            key=lambda b: (not b.get("community"), bool(b.get("isPena"))))
+            inner = (f'\n    <div class="section-head"><h2>{esc(label)} supporters clubs in {esc(city)}</h2><p>{len(clubs)}</p></div>'
+                     f'\n    <div class="grid">' + "".join(card(b, False) for b in clubs) + "\n    </div>"
+                     + (f'\n    <div class="section-head"><h2>Other sports bars in {esc(city)}</h2><p>{len(others)}</p></div>'
+                        f'\n    <div class="grid">' + "".join(card(b, True) for b in others) + "\n    </div>" if others else "")
+                     + json_ld(f"{label} supporters clubs in {city}", clubs + others) + "\n  ")
+            new = text[:m.start(3)] + inner + text[m.end(3):]
+            if new != text:
+                page.write_text(new, encoding="utf-8")
+                print(f"{page.name}: {len(clubs)} + {len(others)}")
+            continue
         if "city" in attrs:
             city = html.unescape(attrs["city"])
             items = sorted([b for b in bars if b.get("city") == city],
                            key=lambda b: (not b.get("community"), not b.get("isPena")))
             title = f"All sports bars and peñas in {esc(city)}"
             ld_name, city_page = f"Sports bars in {city}", True
+            links = [x for x in team_city if x["city"] == city]
+            links_html = (f'\n    <p>Where to watch your team in {esc(city)}: '
+                          + " · ".join(f'<a href="{x["page"]}">{esc(x["team"])}</a>' for x in links) + "</p>") if links else ""
         elif "team" in attrs:
             team = html.unescape(attrs["team"])
             label = html.unescape(attrs.get("label", team))
@@ -100,13 +122,16 @@ def main():
                            key=lambda b: (not b.get("community"), str(b.get("city"))))
             title = f"{esc(label)} supporters clubs"
             ld_name, city_page = f"{label} supporters clubs", False
+            links = [x for x in team_city if x["team"] == team]
+            links_html = (f'\n    <p>Where to watch {esc(label)} in: '
+                          + " · ".join(f'<a href="{x["page"]}">{esc(x["city"])}</a>' for x in links) + "</p>") if links else ""
         else:
             continue
         if not items:
             continue
         inner = (f'\n    <div class="section-head"><h2>{title}</h2><p>{len(items)}</p></div>'
                  f'\n    <div class="grid">' + "".join(card(b, city_page) for b in items) + "\n    </div>"
-                 + json_ld(ld_name, items) + "\n  ")
+                 + links_html + json_ld(ld_name, items) + "\n  ")
         new = text[:m.start(3)] + inner + text[m.end(3):]
         if new != text:
             page.write_text(new, encoding="utf-8")

@@ -71,7 +71,7 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 - JSON válido siempre (sin comentarios ni comas finales); verificar con `python3 -m json.tool archivo.json`.
 - No inventar bares, horarios ni partidos confirmados: solo datos de fuentes públicas.
 - Cada bar necesita `id` único; con `lat`/`lng` aparece en el mapa. La ciudad debe existir en `CITY_CENTERS` de `app.js` para centrar el mapa.
-- Tras cambiar `data/bars.json`, ejecutar `python3 tools/prerender_places.py`: reescribe dentro de `#mab-places` (páginas de ciudad y de equipo) la lista estática de bares/peñas y su JSON-LD, que es lo que ve Google sin JavaScript. `places.js` la sustituye por la versión con mapa al cargar.
+- Tras cambiar `data/bars.json`, ejecutar `python3 tools/generate_team_city.py && python3 tools/prerender_places.py`. El primero crea/actualiza las páginas `{equipo}-in-{ciudad}.html` (equipos con página y al menos 3 peñas en la misma ciudad), `data/team-city.json` y el sitemap. El segundo reescribe dentro de `#mab-places` (páginas de ciudad y de equipo) la lista estática de bares/peñas y su JSON-LD, que es lo que ve Google sin JavaScript. `places.js` la sustituye por la versión con mapa al cargar.
 
 ## Verificación
 No hay tests ni build. Para probar en local: `python3 -m http.server 8000` y abrir `http://localhost:8000` (solo para pruebas locales; nunca usar `http://` en el código).
