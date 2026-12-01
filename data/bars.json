@@ -15768,5 +15768,30 @@
     "isPena": true,
     "team": "Denver Broncos",
     "community": false
+  },
+  {
+    "id": "arsenal-dallas-londoner",
+    "name": "Dallas Gooner Society (The Londoner Pub)",
+    "city": "Addison",
+    "zone": "Texas",
+    "address": "14930 Midway Rd, Addison, TX 75001 (The Londoner Pub)",
+    "sports": [
+      "football"
+    ],
+    "lat": 32.95246,
+    "lng": -96.83841,
+    "maps": "https://maps.google.com/?q=The+Londoner+Pub+14930+Midway+Rd+Addison",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Dallas Gooner Society, Arsenal supporters club (since 2006). Home pub The Londoner in Addison; they also screen at AM/FM and The Thirsty Growler. Spurs vs Arsenal on Sun 6 Dec 2026 (10:30 AM) is a backyard watch party at AM/FM. Check their Instagram before each match.",
+    "source": "Instagram @dallasgoonersociety; First Touch",
+    "instagram": "@dallasgoonersociety",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
   }
 ]
