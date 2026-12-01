@@ -44,6 +44,10 @@
     .fb-badge { display: inline-block; border-radius: 999px; padding: 3px 10px; font-size: .8rem; font-weight: 700; }
     .fb-badge.ok { background: #2ecc40; color: #fff; }
     .fb-badge.wait { background: #f3e2a6; color: #5a4500; }
+    .fb-checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px 16px; }
+    .fb-checks label { font-weight: 500; }
+    .fb-detail { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: -4px 0 10px; padding: 10px 12px; border: 1px solid #2ecc40; border-radius: 12px; background: #effbe9; font-size: .88rem; }
+    .fb-detail input[type=text], .fb-detail select { border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; font: inherit; flex: 1 1 140px; min-width: 0; }
     .fb-admin-row { border-top: 1px solid var(--line); padding: 10px 0; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; }
   </style>
 </head>
@@ -111,12 +115,50 @@
         </div>
         <div class="fb-row">
           <label>Screens · Pantallas <input type="number" name="screens" min="0" max="100" value="1" required /></label>
-          <label>Contact (phone / Instagram) · Contacto <input type="text" name="contact" maxlength="120" /></label>
+          <label>Approx. capacity · Aforo aprox. <input type="number" name="capacity" min="0" max="5000" /></label>
+          <label>Contact (phone / WhatsApp) · Contacto <input type="text" name="contact" maxlength="120" /></label>
         </div>
       </div>
 
       <div class="fb-box">
-        <h2>3. Favourite teams · Equipos preferidos</h2>
+        <h2>3. Your venue · Tu local</h2>
+        <div class="fb-checks">
+          <label><input type="checkbox" name="projector" /> Projector or giant screen · Proyector o pantalla gigante</label>
+          <label><input type="checkbox" name="terrace_screen" /> Screen on the terrace · Pantalla en la terraza</label>
+          <label><input type="checkbox" name="food" /> Kitchen open during matches · Cocina abierta en los partidos</label>
+          <label><input type="checkbox" name="early_opening" /> Opens early for early kickoffs · Abre temprano para partidos de madrugada</label>
+          <label><input type="checkbox" name="accessible" /> Wheelchair access · Acceso en silla de ruedas</label>
+          <label><input type="checkbox" name="kids" /> Children welcome · Se admiten niños</label>
+          <label><input type="checkbox" name="dogs" /> Dogs welcome · Se admiten perros</label>
+        </div>
+        <p class="fb-muted" style="margin-top:12px;font-weight:600;">TV platforms · Plataformas</p>
+        <div class="fb-chips" id="fb-platforms"></div>
+        <p class="fb-muted" style="margin-top:12px;font-weight:600;">Other sports · Otros deportes</p>
+        <div class="fb-chips" id="fb-sports"></div>
+        <div class="fb-row">
+          <label>Staff languages (comma separated) · Idiomas del personal <input type="text" name="languages" maxlength="120" placeholder="Español, English" /></label>
+          <label>Usual opening hours · Horario habitual <input type="text" name="opening_hours" maxlength="120" placeholder="Mon–Sun 12:00–02:00" /></label>
+        </div>
+      </div>
+
+      <div class="fb-box">
+        <h2>4. Links and trust · Enlaces y confianza</h2>
+        <div class="fb-row">
+          <label>Instagram <input type="text" name="instagram" maxlength="120" placeholder="@yourbar" /></label>
+          <label>Website · Web <input type="text" name="website" maxlength="200" placeholder="https://" /></label>
+          <label>Booking link or phone · Reservas <input type="text" name="booking_url" maxlength="200" placeholder="https:// or +34…" /></label>
+        </div>
+        <div class="fb-row">
+          <label>Photo of the venue and screens (link) · Foto del local y pantallas (enlace) <input type="text" name="photo_url" maxlength="300" placeholder="https://" /></label>
+          <label>Supporters club that meets here · Peña que se reúne aquí <input type="text" name="supporters_club" maxlength="120" /></label>
+        </div>
+        <div class="fb-row">
+          <label>How can we check you run this bar? (email on the bar's domain, photo of the licence…) · ¿Cómo comprobamos que el bar es tuyo? (email del dominio del bar, foto de la licencia…) <input type="text" name="verification" maxlength="300" /></label>
+        </div>
+      </div>
+
+      <div class="fb-box">
+        <h2>5. Favourite teams · Equipos preferidos</h2>
         <p class="muted">Tap to select. / Toca para elegir.</p>
         <div class="fb-chips" id="fb-teams"></div>
         <div class="fb-row">
@@ -125,8 +167,9 @@
       </div>
 
       <div class="fb-box">
-        <h2>4. This week's matches · Partidos de la semana</h2>
-        <p class="muted">Tap a match to confirm you show it (green). Tap again to remove it. / Toca un partido para confirmarlo (verde); vuelve a tocar para quitarlo.</p>
+        <h2>6. This week's matches · Partidos de la semana</h2>
+        <p class="muted">Tap a match to confirm you show it (green), then add sound, offers or booking if you like. Tap again to remove it. Confirmations expire once the match is played. / Toca un partido para confirmarlo (verde) y añade, si quieres, sonido, ofertas o reservas. Vuelve a tocar para quitarlo. La confirmación caduca cuando se juega el partido.</p>
+        <p class="fb-muted"><label><input type="checkbox" id="fb-my-teams" /> Only my favourite teams · Solo mis equipos</label></p>
         <div id="fb-matches"></div>
       </div>
 

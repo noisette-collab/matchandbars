@@ -162,6 +162,63 @@ function amenity(b) {
   return `<div class="amenities">${box("terrace_screen", "Screen on terrace")}${box("big_screen", "Big screen")}${box("multi_screen", "More than one screen")}</div>`;
 }
 
+function esc(v) {
+  return String(v == null ? "" : v).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function safeLink(v) {
+  const s = String(v || "").trim();
+  if (/^https:\/\//i.test(s)) return s;
+  if (/^\+?[0-9 ()-]{6,}$/.test(s)) return "tel:" + s.replace(/[^0-9+]/g, "");
+  return "";
+}
+
+function barInfo(b, detail, isConfirmed) {
+  const o = window.mabBarProfile ? window.mabBarProfile(b.id) : null;
+  if (!o && !isConfirmed) return "";
+  const lines = [];
+  if (isConfirmed) {
+    lines.push(detail
+      ? '<span style="color:#2ea56a;font-weight:700;">✓ Confirmed by the bar</span>'
+      : '<span style="color:#2ea56a;font-weight:700;">✓ Match & Bars data</span>');
+  }
+  if (detail) {
+    const bits = [detail.sound === false ? "🔇 No sound" : "🔊 Sound on"];
+    if (detail.crowd) bits.push({ home: "Home fans", away: "Away fans", both: "Mixed fans" }[detail.crowd] || "");
+    if (detail.offer) bits.push("🎁 " + esc(detail.offer));
+    if (detail.min_spend) bits.push("Min. " + esc(detail.min_spend));
+    const book = safeLink(detail.booking_url || (o && o.booking_url));
+    if (book) bits.push(`<a href="${esc(book)}" target="_blank" rel="noopener">Book</a>`);
+    lines.push(bits.filter(Boolean).join(" · "));
+  }
+  if (o) {
+    const feats = [`📺 ${o.screens} screen${o.screens === 1 ? "" : "s"}`];
+    if (o.projector) feats.push("Giant screen");
+    if (o.terrace_screen) feats.push("Terrace screen");
+    if (o.capacity) feats.push(`~${o.capacity} people`);
+    if (o.food) feats.push("Food");
+    if (o.early_opening) feats.push("Opens early");
+    if (o.accessible) feats.push("♿");
+    if (o.kids) feats.push("Kids OK");
+    if (o.dogs) feats.push("Dogs OK");
+    lines.push(feats.join(" · "));
+    const more = [];
+    if ((o.favorite_teams || []).length) more.push("❤️ " + o.favorite_teams.map(esc).join(", "));
+    if ((o.platforms || []).length) more.push("TV: " + o.platforms.map(esc).join(", "));
+    if ((o.other_sports || []).length) more.push("Also: " + o.other_sports.map(esc).join(", "));
+    if ((o.languages || []).length) more.push("🗣 " + o.languages.map(esc).join(", "));
+    if (o.supporters_club) more.push("Peña: " + esc(o.supporters_club));
+    if (o.opening_hours) more.push("🕒 " + esc(o.opening_hours));
+    if (more.length) lines.push(more.join(" · "));
+    const links = [];
+    const ig = String(o.instagram || "").trim().replace(/^@/, "").replace(/^https:\/\/(www\.)?instagram\.com\//i, "").replace(/\/.*$/, "");
+    if (/^[A-Za-z0-9._]{1,30}$/.test(ig)) links.push(`<a href="https://www.instagram.com/${ig}/" target="_blank" rel="noopener">Instagram</a>`);
+    if (safeLink(o.website).startsWith("https://")) links.push(`<a href="${esc(o.website)}" target="_blank" rel="noopener">Bar website</a>`);
+    if (links.length) lines.push(links.join(" · "));
+  }
+  return lines.map((l) => `<div class="meta">${l}</div>`).join("");
+}
+
 function render() {
   let list = filtered();
 
@@ -184,8 +241,7 @@ function render() {
   $("grid").innerHTML = list.map((b) => {
     const isConfirmed = (b.isPena && teams.includes(b.team)) || barConfirmed(b);
     const tick = isConfirmed ? ' <span style="color:#2ecc40;font-weight:bold;">✓</span>' : '';
-    const owner = window.mabBarProfile ? window.mabBarProfile(b.id) : null;
-    const ownerLine = owner ? `<div class="meta">📺 ${owner.screens} screen${owner.screens === 1 ? "" : "s"}${(owner.favorite_teams || []).length ? " · ❤️ " + owner.favorite_teams.join(", ") : ""} · <span style="color:#2ea56a;font-weight:600;">Info from the bar</span></div>` : "";
+    const ownerLine = barInfo(b, barConfirmed(b) ? window.mabBarMatchDetail(b.id, matchKey) : null, isConfirmed);
     return `
     <article class="card">
       <h3>${b.club === "barca" ? '<span class="crest barca" title="Barça">FCB</span>' : ""}${b.club === "madrid" ? '<span class="crest madrid" title="Real Madrid">RMA</span>' : ""}${b.name}${tick}</h3>

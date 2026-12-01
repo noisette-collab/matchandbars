@@ -89,3 +89,36 @@ create policy "confirmations insert own" on public.match_confirmations for inser
 drop policy if exists "confirmations delete own" on public.match_confirmations;
 create policy "confirmations delete own" on public.match_confirmations for delete
   using (user_id = auth.uid() or public.mab_is_admin());
+
+-- Campos extra del local (idempotente: se puede volver a ejecutar).
+alter table public.bar_profiles
+  add column if not exists projector boolean not null default false,
+  add column if not exists terrace_screen boolean not null default false,
+  add column if not exists capacity int check (capacity is null or capacity between 0 and 5000),
+  add column if not exists food boolean not null default false,
+  add column if not exists platforms text[] not null default '{}',
+  add column if not exists other_sports text[] not null default '{}',
+  add column if not exists languages text[] not null default '{}',
+  add column if not exists accessible boolean not null default false,
+  add column if not exists kids boolean not null default false,
+  add column if not exists dogs boolean not null default false,
+  add column if not exists opening_hours text,
+  add column if not exists early_opening boolean not null default false,
+  add column if not exists booking_url text,
+  add column if not exists instagram text,
+  add column if not exists website text,
+  add column if not exists photo_url text,
+  add column if not exists supporters_club text,
+  add column if not exists verification text;
+
+-- Detalles por partido confirmado.
+alter table public.match_confirmations
+  add column if not exists sound boolean not null default true,
+  add column if not exists booking_url text,
+  add column if not exists min_spend text,
+  add column if not exists offer text,
+  add column if not exists crowd text check (crowd is null or crowd in ('home', 'away', 'both'));
+
+drop policy if exists "confirmations update own" on public.match_confirmations;
+create policy "confirmations update own" on public.match_confirmations for update
+  using (user_id = auth.uid());

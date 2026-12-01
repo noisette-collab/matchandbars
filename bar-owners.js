@@ -14,6 +14,13 @@ const TEAMS = [
   "Boca Juniors", "River Plate", "Pittsburgh Steelers", "Cincinnati Bengals"
 ];
 
+const PLATFORMS = ["DAZN", "Movistar Plus+", "Sky Sports", "TNT Sports", "beIN Sports", "Canal+", "ESPN", "Amazon Prime Video", "NFL Game Pass", "Other · Otra"];
+const SPORTS = ["NFL", "Rugby", "F1", "NBA", "MotoGP", "Tennis", "Cricket", "GAA", "UFC / Boxing"];
+const TEAM_ALIASES = { "Bayern": ["Bayern München", "Bayern Munich"], "Paris Saint-Germain": ["PSG", "Paris SG"], "Inter": ["Inter", "Internazionale"], "Manchester United": ["Man United", "Manchester United"], "Manchester City": ["Man City", "Manchester City"] };
+const PROFILE_FLAGS = ["projector", "terrace_screen", "food", "early_opening", "accessible", "kids", "dogs"];
+const PROFILE_TEXT = ["contact", "opening_hours", "booking_url", "instagram", "website", "photo_url", "supporters_club", "verification"];
+const DETAIL_DEFAULT = { sound: true, booking_url: "", min_spend: "", offer: "", crowd: "" };
+
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const matchKey = (m) => `${m.date}|${m.home}|${m.away}`;
@@ -24,8 +31,10 @@ let weekMatches = [];
 let profile = null;
 let pickedBar = null;
 let selectedTeams = new Set();
-let confirmed = new Set();
-let savedConfirmed = new Set();
+let selectedPlatforms = new Set();
+let selectedSports = new Set();
+let confirmed = new Map();
+let savedConfirmed = new Map();
 
 function isAdmin() {
   return !!(session && ADMINS.has((session.user.email || "").toLowerCase()));
@@ -54,17 +63,48 @@ async function loadData() {
   });
 }
 
-function renderTeams() {
-  $("fb-teams").innerHTML = TEAMS.map((t) =>
-    `<button type="button" class="fb-chip ${selectedTeams.has(t) ? "on" : ""}" data-team="${esc(t)}">${esc(t)}</button>`
+function renderChips(boxId, options, selected, onChange) {
+  $(boxId).innerHTML = options.map((t) =>
+    `<button type="button" class="fb-chip ${selected.has(t) ? "on" : ""}" data-chip="${esc(t)}">${esc(t)}</button>`
   ).join("");
-  $("fb-teams").querySelectorAll("[data-team]").forEach((btn) => {
+  $(boxId).querySelectorAll("[data-chip]").forEach((btn) => {
     btn.onclick = () => {
-      const t = btn.dataset.team;
-      if (selectedTeams.has(t)) selectedTeams.delete(t); else selectedTeams.add(t);
+      const t = btn.dataset.chip;
+      if (selected.has(t)) selected.delete(t); else selected.add(t);
       btn.classList.toggle("on");
+      if (onChange) onChange();
     };
   });
+}
+
+function renderTeams() {
+  renderChips("fb-teams", TEAMS, selectedTeams, () => { if ($("fb-my-teams").checked) renderMatches(); });
+  renderChips("fb-platforms", PLATFORMS, selectedPlatforms);
+  renderChips("fb-sports", SPORTS, selectedSports);
+}
+
+function isMyTeamMatch(m) {
+  const names = [m.home, m.away].map((x) => String(x).toLowerCase());
+  const others = $("fb-form").other_teams.value.split(",").map((t) => t.trim()).filter(Boolean);
+  return [...selectedTeams, ...others].some((t) =>
+    [t, ...(TEAM_ALIASES[t] || [])].some((a) => names.some((n) => n === a.toLowerCase() || n.includes(a.toLowerCase())))
+  );
+}
+
+function detailRow(k) {
+  const d = confirmed.get(k);
+  return `<div class="fb-detail" data-detail="${esc(k)}">
+    <label><input type="checkbox" data-f="sound" ${d.sound ? "checked" : ""} /> 🔊 Sound on · Con sonido</label>
+    <select data-f="crowd">
+      <option value="" ${!d.crowd ? "selected" : ""}>Fans: any · Afición: cualquiera</option>
+      <option value="home" ${d.crowd === "home" ? "selected" : ""}>Home fans · Afición local</option>
+      <option value="away" ${d.crowd === "away" ? "selected" : ""}>Away fans · Afición visitante</option>
+      <option value="both" ${d.crowd === "both" ? "selected" : ""}>Mixed · Mixta</option>
+    </select>
+    <input type="text" data-f="offer" maxlength="120" value="${esc(d.offer)}" placeholder="Matchday offer · Oferta del partido" />
+    <input type="text" data-f="min_spend" maxlength="60" value="${esc(d.min_spend)}" placeholder="Min. spend / cover · Consumición mínima" />
+    <input type="text" data-f="booking_url" maxlength="200" value="${esc(d.booking_url)}" placeholder="Booking link or phone · Reservas" />
+  </div>`;
 }
 
 function renderMatches() {
@@ -72,22 +112,37 @@ function renderMatches() {
     $("fb-matches").innerHTML = `<p class="fb-muted">No matches loaded for the next 7 days. / No hay partidos cargados para los próximos 7 días.</p>`;
     return;
   }
+  const onlyMine = $("fb-my-teams").checked;
+  const list = weekMatches.filter((m) => !onlyMine || confirmed.has(matchKey(m)) || isMyTeamMatch(m));
+  if (!list.length) {
+    $("fb-matches").innerHTML = `<p class="fb-muted">No matches of your teams this week. / Esta semana no juegan tus equipos.</p>`;
+    return;
+  }
   const byComp = {};
-  weekMatches.forEach((m) => { (byComp[m.competition] = byComp[m.competition] || []).push(m); });
+  list.forEach((m) => { (byComp[m.competition] = byComp[m.competition] || []).push(m); });
   $("fb-matches").innerHTML = Object.keys(byComp).map((comp) => `
     <h3 class="fb-comp">${esc(comp)}</h3>
     ${byComp[comp].map((m) => {
       const k = matchKey(m);
       return `<button type="button" class="fb-match ${confirmed.has(k) ? "on" : ""}" data-key="${esc(k)}">
         <span>${confirmed.has(k) ? "✓ " : ""}${esc(m.home)} vs ${esc(m.away)}</span><small>${esc(m.date)} · ${esc(m.time || "")}</small>
-      </button>`;
+      </button>${confirmed.has(k) ? detailRow(k) : ""}`;
     }).join("")}`).join("");
   $("fb-matches").querySelectorAll("[data-key]").forEach((btn) => {
     btn.onclick = () => {
       const k = btn.dataset.key;
-      if (confirmed.has(k)) confirmed.delete(k); else confirmed.add(k);
+      if (confirmed.has(k)) confirmed.delete(k);
+      else confirmed.set(k, { ...DETAIL_DEFAULT, booking_url: $("fb-form").booking_url.value.trim() });
       renderMatches();
     };
+  });
+  $("fb-matches").querySelectorAll("[data-detail]").forEach((row) => {
+    const d = confirmed.get(row.dataset.detail);
+    row.querySelectorAll("[data-f]").forEach((input) => {
+      const update = () => { d[input.dataset.f] = input.type === "checkbox" ? input.checked : input.value.trim(); };
+      input.oninput = update;
+      input.onchange = update;
+    });
   });
 }
 
@@ -132,7 +187,9 @@ async function loadProfile() {
   profile = data || null;
   pickedBar = null;
   selectedTeams = new Set();
-  confirmed = new Set();
+  selectedPlatforms = new Set();
+  selectedSports = new Set();
+  confirmed = new Map();
   const form = $("fb-form");
   if (profile) {
     pickedBar = bars.find((b) => b.id === profile.bar_id) || null;
@@ -141,17 +198,35 @@ async function loadProfile() {
     form.city.value = pickedBar ? "" : (profile.city || "");
     form.address.value = pickedBar ? "" : (profile.address || "");
     form.screens.value = profile.screens;
-    form.contact.value = profile.contact || "";
+    form.capacity.value = profile.capacity == null ? "" : profile.capacity;
+    PROFILE_FLAGS.forEach((f) => { form[f].checked = !!profile[f]; });
+    PROFILE_TEXT.forEach((f) => { form[f].value = profile[f] || ""; });
+    form.languages.value = (profile.languages || []).join(", ");
+    (profile.platforms || []).forEach((t) => selectedPlatforms.add(t));
+    (profile.other_sports || []).forEach((t) => selectedSports.add(t));
     (profile.favorite_teams || []).forEach((t) => selectedTeams.add(t));
     form.other_teams.value = (profile.favorite_teams || []).filter((t) => !TEAMS.includes(t)).join(", ");
-    const c = await sb.from("match_confirmations").select("match_key").eq("user_id", uid).eq("bar_id", profile.bar_id);
-    (c.data || []).forEach((r) => confirmed.add(r.match_key));
+    const c = await sb.from("match_confirmations").select("match_key,sound,booking_url,min_spend,offer,crowd").eq("user_id", uid).eq("bar_id", profile.bar_id);
+    (c.data || []).forEach((r) => confirmed.set(r.match_key, {
+      sound: r.sound !== false, booking_url: r.booking_url || "", min_spend: r.min_spend || "", offer: r.offer || "", crowd: r.crowd || "",
+    }));
   }
-  savedConfirmed = new Set(confirmed);
+  savedConfirmed = snapshot();
   renderPicked();
   renderTeams();
   renderMatches();
   renderApproval();
+}
+
+function snapshot() {
+  return new Map([...confirmed].map(([k, d]) => [k, JSON.stringify(d)]));
+}
+
+function cleanUrl(v) {
+  const s = String(v || "").trim();
+  if (!s) return "";
+  if (/^http:\/\//i.test(s)) return "https://" + s.slice(7);
+  return s;
 }
 
 async function save(e) {
@@ -173,30 +248,40 @@ async function save(e) {
     bar_name: isNew ? form.bar_name.value.trim() : pickedBar.name,
     city: isNew ? form.city.value.trim() : pickedBar.city,
     address: isNew ? form.address.value.trim() : (pickedBar.address || ""),
-    contact: form.contact.value.trim(),
     screens: Math.max(0, Math.min(100, parseInt(form.screens.value, 10) || 0)),
+    capacity: form.capacity.value === "" ? null : Math.max(0, Math.min(5000, parseInt(form.capacity.value, 10) || 0)),
     favorite_teams: teams,
+    platforms: [...selectedPlatforms],
+    other_sports: [...selectedSports],
+    languages: form.languages.value.split(",").map((t) => t.trim()).filter(Boolean).slice(0, 10),
   };
+  PROFILE_FLAGS.forEach((f) => { row[f] = form[f].checked; });
+  PROFILE_TEXT.forEach((f) => { row[f] = form[f].value.trim(); });
+  ["booking_url", "website", "photo_url"].forEach((f) => { row[f] = cleanUrl(row[f]); });
   status.textContent = "Saving… / Guardando…";
   const up = await sb.from("bar_profiles").upsert(row, { onConflict: "user_id" }).select().single();
   if (up.error) { status.textContent = up.error.message; return; }
   const barChanged = profile && profile.bar_id !== barId;
   if (barChanged) {
     await sb.from("match_confirmations").delete().eq("user_id", session.user.id).eq("bar_id", profile.bar_id);
-    savedConfirmed = new Set();
+    savedConfirmed = new Map();
   }
   profile = up.data;
-  const toAdd = [...confirmed].filter((k) => !savedConfirmed.has(k));
-  const toRemove = [...savedConfirmed].filter((k) => !confirmed.has(k));
+  const now = snapshot();
+  const toAdd = [...now.keys()].filter((k) => savedConfirmed.get(k) !== now.get(k));
+  const toRemove = [...savedConfirmed.keys()].filter((k) => !confirmed.has(k));
   if (toAdd.length) {
-    const ins = await sb.from("match_confirmations").upsert(toAdd.map((k) => ({ user_id: session.user.id, bar_id: barId, match_key: k })));
+    const ins = await sb.from("match_confirmations").upsert(toAdd.map((k) => {
+      const d = confirmed.get(k);
+      return { user_id: session.user.id, bar_id: barId, match_key: k, sound: d.sound, booking_url: cleanUrl(d.booking_url), min_spend: d.min_spend, offer: d.offer, crowd: d.crowd || null };
+    }));
     if (ins.error) { status.textContent = ins.error.message; return; }
   }
   if (toRemove.length) {
     const del = await sb.from("match_confirmations").delete().eq("user_id", session.user.id).eq("bar_id", barId).in("match_key", toRemove);
     if (del.error) { status.textContent = del.error.message; return; }
   }
-  savedConfirmed = new Set(confirmed);
+  savedConfirmed = now;
   renderApproval();
   status.textContent = `Saved ✓ ${confirmed.size} match(es) confirmed. / Guardado ✓ ${confirmed.size} partido(s) confirmado(s).`;
   if (isAdmin()) loadAdmin();
@@ -213,6 +298,7 @@ async function loadAdmin() {
     return `<div class="fb-admin-row">
       <div><strong>${esc(p.bar_name)}</strong> · ${esc(p.city || "")} · ${esc(p.address || "")}<br>
       <span class="fb-muted">${esc(p.contact || "")} · ${p.screens} screens · ${esc((p.favorite_teams || []).join(", "))}<br>
+      ${p.instagram ? "IG " + esc(p.instagram) + " · " : ""}${p.website ? esc(p.website) + " · " : ""}${/^https:\/\//i.test(p.photo_url || "") ? `<a href="${esc(p.photo_url)}" target="_blank" rel="noopener">photo</a> · ` : ""}check: ${esc(p.verification || "—")}<br>
       id: <code>${esc(p.bar_id)}</code>${inDir ? "" : " · not in bars.json yet"}</span></div>
       <button type="button" class="fb-btn ${p.approved ? "ghost" : ""}" data-approve="${esc(p.id)}" data-val="${p.approved ? "0" : "1"}">${p.approved ? "Unapprove" : "Approve"}</button>
     </div>`;
@@ -258,6 +344,7 @@ $("fb-login").onsubmit = async (e) => {
 $("fb-logout").onclick = async () => { await sb.auth.signOut(); location.reload(); };
 $("fb-bar-q").oninput = searchBars;
 $("fb-new-bar").onchange = renderPicked;
+$("fb-my-teams").onchange = renderMatches;
 $("fb-form").onsubmit = save;
 
 loadData().then(refresh);
