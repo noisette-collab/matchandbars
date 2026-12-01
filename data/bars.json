@@ -15618,5 +15618,30 @@
     "isPena": true,
     "team": "Real Madrid",
     "community": false
+  },
+  {
+    "id": "dortmund-lima-panaderia-alemana",
+    "name": "Borussia Dortmund Perú (Panadería Alemana)",
+    "city": "Lima",
+    "zone": "Santiago de Surco",
+    "address": "Av. Caminos del Inca 1697, Santiago de Surco, Lima (Panadería Alemana)",
+    "sports": [
+      "football"
+    ],
+    "lat": -12.1389,
+    "lng": -76.9844,
+    "maps": "https://maps.google.com/?q=Panadería+Alemana+Av+Caminos+del+Inca+1697+Surco+Lima",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Official Borussia Dortmund fan club in Peru. Revierderby watch party (Schalke vs Dortmund) on Sun 6 Dec 2026, 09:30 AM Lima time. Pin at street level (Av. Caminos del Inca).",
+    "source": "Instagram @dortmundperu",
+    "instagram": "@dortmundperu",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
   }
 ]
