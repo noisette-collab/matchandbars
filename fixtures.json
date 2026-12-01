@@ -26,7 +26,7 @@
       "home": "Barcelona",
       "away": "Atlético Madrid",
       "date": "2026-12-02",
-      "time": "20:30",
+      "time": "21:30",
       "competition": "La Liga"
     },
     {
@@ -230,6 +230,24 @@
           "away": "Arsenal",
           "date": "2026-12-06",
           "time": "16:30"
+        },
+        {
+          "home": "Fulham",
+          "away": "Brentford",
+          "date": "2026-12-12",
+          "time": "15:00"
+        },
+        {
+          "home": "Leeds",
+          "away": "Fulham",
+          "date": "2026-12-19",
+          "time": "15:00"
+        },
+        {
+          "home": "Fulham",
+          "away": "Brighton",
+          "date": "2026-12-26",
+          "time": "15:00"
         }
       ]
     },
@@ -252,7 +270,7 @@
           "home": "Barcelona",
           "away": "Atlético Madrid",
           "date": "2026-12-02",
-          "time": "20:30"
+          "time": "21:30"
         },
         {
           "home": "Alavés",
@@ -716,6 +734,28 @@
           "away": "Lille",
           "date": "2026-12-09",
           "time": "20:00"
+        }
+      ]
+    },
+    {
+      "name": "Copa Argentina",
+      "matches": [
+        {
+          "home": "Boca Juniors",
+          "away": "Platense",
+          "date": "2026-12-03",
+          "time": "00:00"
+        }
+      ]
+    },
+    {
+      "name": "Copa do Brasil",
+      "matches": [
+        {
+          "home": "Grêmio",
+          "away": "Palmeiras",
+          "date": "2026-12-06",
+          "time": "19:00"
         }
       ]
     }
