@@ -319,11 +319,13 @@
         const barConfirmed = !!(window.mabBarConfirmed && window.mabBarConfirmed(data.id, window.currentMatchKey));
         const isConfirmed = (data.isPena && teams.includes(data.team)) || barConfirmed;
         marker.setIcon(isConfirmed ? greenIcon : grayIcon);
+        // Same venue can host several teams' peñas (one entry per team, same coordinates): keep confirmed pins on top
+        marker.setZIndexOffset(isConfirmed ? 1000 : 0);
       });
     }
 
     function resetMarkersToDefault() {
-      allMarkers.forEach(marker => marker.setIcon(new L.Icon.Default()));
+      allMarkers.forEach(marker => { marker.setIcon(new L.Icon.Default()); marker.setZIndexOffset(0); });
     }
 
     const greenIcon = L.icon({
