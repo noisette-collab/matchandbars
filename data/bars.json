@@ -15693,5 +15693,30 @@
     "isPena": true,
     "team": "Arsenal",
     "community": false
+  },
+  {
+    "id": "manutd-vancouver-blarney-stone",
+    "name": "Vancity Reds (The Blarney Stone)",
+    "city": "Vancouver",
+    "zone": "Gastown",
+    "address": "216 Carrall St, Gastown, Vancouver, BC (The Blarney Stone)",
+    "sports": [
+      "football"
+    ],
+    "lat": 49.28279,
+    "lng": -123.10415,
+    "maps": "https://maps.google.com/?q=The+Blarney+Stone+216+Carrall+St+Vancouver",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Vancity Reds, Manchester United supporters club in Vancouver. Match days at The Blarney Stone, Gastown.",
+    "source": "Instagram @vancityreds",
+    "instagram": "@vancityreds",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false
   }
 ]
