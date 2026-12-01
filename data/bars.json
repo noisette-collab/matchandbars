@@ -15419,5 +15419,55 @@
     "isPena": true,
     "team": "Barcelona",
     "community": false
+  },
+  {
+    "id": "palmeiras-chicago-ajhudsons",
+    "name": "Palmeiras Chicago (A.J. Hudson's Public House)",
+    "city": "Chicago",
+    "zone": "USA",
+    "address": "3801 N Ashland Ave, Chicago, IL 60613 (A.J. Hudson's Public House)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.9508,
+    "lng": -87.6687,
+    "maps": "https://maps.google.com/?q=A.J.+Hudson's+Public+House+3801+N+Ashland+Ave+Chicago",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Palmeiras matches",
+    "notes": "Palmeiras supporters club in Chicago. Watch party for the Copa do Brasil final (Grêmio vs Palmeiras) on Sun 6 Dec 2026, 12 PM Chicago time.",
+    "source": "Instagram @palmeiras.chicago",
+    "instagram": "@palmeiras.chicago",
+    "isPena": true,
+    "team": "Palmeiras",
+    "community": false
+  },
+  {
+    "id": "boca-barcelona-sonora",
+    "name": "Consulado Boca Juniors Barcelona (Sonora Sport Tavern)",
+    "city": "Barcelona",
+    "zone": "Poblenou",
+    "address": "Carrer de Pamplona, 96, Sant Martí, 08018 Barcelona (Sonora Sport Tavern)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.39789,
+    "lng": 2.18997,
+    "maps": "https://maps.google.com/?q=Sonora+Sport+Tavern+Carrer+de+Pamplona+96+Barcelona",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Boca Juniors matches",
+    "notes": "Consulado Boca Juniors Barcelona. Copa Argentina final Boca vs Platense: doors 23:00 Wed 2 Dec, kick-off 00:00 Thu 3 Dec 2026 (Madrid time). Tickets via the consulado; no minors.",
+    "source": "Instagram @consuladobocajuniorsbarcelona",
+    "instagram": "@consuladobocajuniorsbarcelona",
+    "isPena": true,
+    "team": "Boca Juniors",
+    "community": false
   }
 ]
