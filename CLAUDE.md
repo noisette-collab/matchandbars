@@ -8,7 +8,7 @@ Directorio de bares deportivos y peñas (www.matchandbars.com). Web estática de
 - Sin frameworks (React, Vue, Tailwind, etc.), sin bundlers, sin build step.
 - **No instalar paquetes npm** ni crear `package.json`, `node_modules` o lockfiles.
 - Las librerías externas ya existentes se cargan por CDN con versión fija (Leaflet `1.9.4` desde unpkg, Google Fonts). No añadir nuevas sin pedirlo.
-- `vercel.json` solo contiene `{"cleanUrls":true}`: las URLs públicas no llevan `.html` (p. ej. `/barcelona`), pero los enlaces internos existentes usan `barcelona.html` y ambos funcionan.
+- `vercel.json` contiene `cleanUrls: true` y una redirección permanente `/sportcafes-amsterdam` → `/amsterdam` (la guía se fusionó en la página de ciudad). Las URLs públicas no llevan `.html` (p. ej. `/barcelona`), pero los enlaces internos existentes usan `barcelona.html` y ambos funcionan.
 - `api/fixtures.js` es una función serverless de Vercel (sin dependencias, usa `fetch` nativo). `api 2/` es una copia antigua: no editarla ni usarla como referencia salvo que se pida.
 
 ### 2. Ediciones quirúrgicas
@@ -45,7 +45,7 @@ Al modificar `<header class="top">`, `<nav>` o `<footer>`, aplicar el mismo camb
 - **Home y partidos:** `index.html`, `fixtures.html`
 - **Ciudades:** `barcelona`, `london`, `new-york`, `paris`, `madrid`, `dublin`, `berlin`, `rome`, `amsterdam`, `munich`, `lisbon`, `liverpool-city`, `manchester-city`
 - **Equipos:** `barca`, `realmadrid`, `boca`, `river`, `liverpool`, `manutd`, `bayern`, `arsenal`
-- **Guías:** `nfl-spain`, `nfl-france`, `laliga-china`, `india`, `sportcafes-amsterdam`
+- **Guías:** `nfl-spain`, `nfl-france`, `laliga-china`, `india`
 
 **Ignorar plantillas antiguas:** `*base.html` (`amsterdambase`, `fixturesbase`, `madridbase`, `parisbase`) y `*patron.html` (`barcapatron`, `realmadridpatron`). Igualmente `data/barsbase.json`.
 
