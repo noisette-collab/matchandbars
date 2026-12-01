@@ -15367,5 +15367,30 @@
     "isPena": true,
     "team": "Barcelona",
     "community": false
+  },
+  {
+    "id": "49ers-panama-taberna-max",
+    "name": "49ers Panamá (La Taberna de Max)",
+    "city": "Panama City",
+    "zone": "San Francisco",
+    "address": "La Taberna de Max (Sports & Drinks), Calle 70, San Francisco, Ciudad de Panamá (near Habibi's)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 8.99807,
+    "lng": -79.51439,
+    "maps": "https://maps.google.com/?q=La+Taberna+de+Max+Calle+70+San+Francisco+Panama",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "San Francisco 49ers games",
+    "notes": "San Francisco 49ers fan club in Panama. Watch party 49ers vs Giants on Sun 6 Dec 2026, 12:30 PM Panama time. Pin at street level (Calle 70, San Francisco).",
+    "source": "Instagram @49erspanama",
+    "instagram": "@49erspanama",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false
   }
 ]
