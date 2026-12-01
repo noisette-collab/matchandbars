@@ -91,12 +91,16 @@
     return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
   }
 
-  function matchList(list, link) {
+  function matchLink(m, city) {
+    return "/?" + (city ? "city=" + encodeURIComponent(city) + "&" : "") + "match=" + encodeURIComponent(m.date + "|" + m.home + "|" + m.away);
+  }
+
+  function matchList(list, city) {
     if (!list.length) return "";
     return `<div style="margin:0 0 32px; border-top:1px solid #ddd;">` + list.map(m => `
       <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid #ddd;">
         <div><strong>${esc(m.home)} vs ${esc(m.away)}</strong><br><span style="color:#555; font-size:0.9rem;">${esc(m.competition || "")} · ${esc(niceDate(m.date))}${m.time ? " · " + esc(m.time) : ""}</span></div>
-        <a href="${link}" style="color:#111; font-weight:600; white-space:nowrap;">Where to watch</a>
+        <a href="${matchLink(m, city)}" style="color:#111; font-weight:600; white-space:nowrap;">Where to watch</a>
       </div>`).join("") + `</div>`;
   }
 
@@ -136,13 +140,23 @@
     document.head.appendChild(s);
   }
 
-  function drawMap(el, list) {
+  // Same marker images as the home map: green = shows this team, grey = other bars
+  function pin(color) {
+    return L.icon({
+      iconUrl: "https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-2x-" + color + ".png",
+      shadowUrl: "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-shadow.png",
+      iconSize: [25, 41], iconAnchor: [12, 41], popupAnchor: [1, -34], shadowSize: [41, 41]
+    });
+  }
+
+  function drawMap(el, list, isGreen) {
     if (typeof L === "undefined" || !el) return null;
     const pts = list.filter(hasCoords);
     if (!pts.length) { el.style.display = "none"; return null; }
     const map = L.map(el);
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap" }).addTo(map);
-    const markers = pts.map(b => L.marker([b.lat, b.lng]).addTo(map).bindPopup(`<strong>${esc(b.name)}</strong><br>${esc(b.address || b.city)}`));
+    const icons = isGreen ? { green: pin("green"), grey: pin("grey") } : null;
+    const markers = pts.map(b => L.marker([b.lat, b.lng], icons ? { icon: isGreen(b) ? icons.green : icons.grey } : {}).addTo(map).bindPopup(`<strong>${esc(b.name)}</strong><br>${esc(b.address || b.city)}`));
     map.fitBounds(L.featureGroup(markers).getBounds().pad(0.15), { maxZoom: 14 });
     setTimeout(() => map.invalidateSize(), 200);
     return map;
@@ -157,7 +171,7 @@
       const matches = upcoming(fixtures, m => m.highlight || teams.includes(m.home) || teams.includes(m.away), 7).slice(0, 8);
       const cityLink = "/?city=" + encodeURIComponent(city);
       box.innerHTML = `
-        ${matches.length ? `<h2>Matches this week in ${esc(city)}</h2>${matchList(matches, cityLink)}` : ""}
+        ${matches.length ? `<h2>Matches this week in ${esc(city)}</h2>${matchList(matches, city)}` : ""}
         ${teams.length ? `<h2>Supporters clubs in ${esc(city)}</h2>
           <p>${teams.map(t => {
             const tc = teamCity.find(x => x.team === t && x.city === city);
@@ -182,13 +196,13 @@
       const cities = [...new Set(list.map(b => b.city))].filter(c => CITY_PAGES[c]);
       box.innerHTML = `
         ${teamCityChips(teamCity, team, label)}
-        ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, "fixtures.html")}` : ""}
+        ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, "")}` : ""}
         <div class="section-head"><h2>${esc(label)} supporters clubs</h2><p>${list.length}</p></div>
         <p><button type="button" id="mab-near" style="background:#c9f31d; color:#000; border:none; padding:10px 18px; border-radius:8px; font-weight:600; cursor:pointer;">Use my location</button> <span id="mab-geo" style="color:#555;"></span></p>
         <div id="mab-map" class="map"></div>
         <div class="grid" id="mab-grid">${list.map(b => card(b, false)).join("")}</div>
         ${cities.length ? `<p>City guides: ${cities.map(c => `<a href="${CITY_PAGES[c]}">${esc(c)}</a>`).join(" · ")}</p>` : ""}`;
-      const map = drawMap(document.getElementById("mab-map"), list);
+      const map = drawMap(document.getElementById("mab-map"), list, () => true);
       addJsonLd(label + " supporters clubs", list);
       const near = document.getElementById("mab-near");
       if (!navigator.geolocation) near.style.display = "none";
@@ -230,7 +244,7 @@
       const matches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21).slice(0, 5);
       const teamPage = TEAM_PAGES[team], cityPage = CITY_PAGES[city];
       box.innerHTML = `
-        ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, "fixtures.html")}` : ""}
+        ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, city)}` : ""}
         <div class="section-head"><h2>${esc(label)} supporters clubs in ${esc(city)}</h2><p>${clubs.length}</p></div>
         <div id="mab-map" class="map"></div>
         <div class="grid">${clubs.map(b => card(b, false)).join("")}</div>
@@ -238,7 +252,7 @@
         <div class="grid">${others.map(b => card(b, true)).join("")}</div>` : ""}
         <p>${teamPage ? `<a href="${teamPage}">All ${esc(label)} supporters clubs</a>` : ""}${teamPage && cityPage ? " · " : ""}${cityPage ? `<a href="${cityPage}">Sports bars in ${esc(city)}</a>` : ""}</p>
         ${teamCityLinks(teamCity.filter(x => x.city !== city), team, label)}`;
-      drawMap(document.getElementById("mab-map"), clubs.concat(others));
+      drawMap(document.getElementById("mab-map"), clubs.concat(others), b => b.isPena && b.team === team);
       addJsonLd(label + " supporters clubs in " + city, clubs.concat(others));
     }).catch(() => {});
   }
