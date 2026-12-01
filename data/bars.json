@@ -15469,5 +15469,30 @@
     "isPena": true,
     "team": "Boca Juniors",
     "community": false
+  },
+  {
+    "id": "manutd-lasvegas-irishspot",
+    "name": "Sin City Devils – MUFC Las Vegas (The Irish Spot)",
+    "city": "Las Vegas",
+    "zone": "Nevada",
+    "address": "1350 E. Tropicana Ave, Las Vegas, NV 89119 (The Irish Spot)",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.10104,
+    "lng": -115.13466,
+    "maps": "https://maps.google.com/?q=The+Irish+Spot+1350+E+Tropicana+Ave+Las+Vegas",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Sin City Devils, Manchester United supporters club in Las Vegas. Watch party Newcastle vs Man United on Wed 2 Dec 2026, 12:15 PM Las Vegas time, at The Irish Spot.",
+    "source": "Instagram @mufclasvegas",
+    "instagram": "@mufclasvegas",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false
   }
 ]
