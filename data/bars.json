@@ -15668,5 +15668,30 @@
     "isPena": true,
     "team": "Chelsea",
     "community": false
+  },
+  {
+    "id": "arsenal-amherst-harp",
+    "name": "Pioneer Valley Armoury (The Harp)",
+    "city": "Amherst",
+    "zone": "Massachusetts",
+    "address": "163 Sunderland Rd, Amherst, MA 01002 (The Harp)",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.41566,
+    "lng": -72.5328,
+    "maps": "https://maps.google.com/?q=The+Harp+163+Sunderland+Rd+Amherst+MA",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Pioneer Valley Armoury, Arsenal supporters club in western Massachusetts. Watched Arsenal v Man City (29 Nov 2026) at The Harp, Amherst; venue may vary, check their Instagram before each match.",
+    "source": "Instagram @pvarmoury",
+    "instagram": "@pvarmoury",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
   }
 ]
