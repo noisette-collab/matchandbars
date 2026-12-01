@@ -25,6 +25,11 @@
     .top { height: 80px; }
     .city-index { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 32px; }
     .city-index a.chip { text-decoration: none; }
+    .bar-card.has-img { display: grid; grid-template-columns: 180px 1fr; gap: 16px; align-items: start; }
+    .bar-photo { margin: 0; }
+    .bar-photo img { width: 100%; height: 140px; object-fit: cover; border-radius: 12px; display: block; }
+    .bar-photo figcaption { font-size: 0.7rem; color: #777; margin-top: 4px; line-height: 1.3; }
+    @media (max-width: 640px) { .bar-card.has-img { grid-template-columns: 1fr; } .bar-photo img { height: 180px; } }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
@@ -176,11 +181,17 @@
       <p>Small, friendly bar near Piazza Navona that shows both NFL and college football, and the Super Bowl.</p>
       <a class="maps" href="https://maps.google.com/?q=La+Botticella+Via+di+Tor+Millina+32+00186+Roma" target="_blank" rel="noopener">Map</a>
     </article>
-    <article class="card bar-card">
-      <h3>The Drunken Ship</h3>
-      <p class="meta">Campo de' Fiori · Campo de' Fiori, 00186 Roma</p>
-      <p>Lively bar on Campo de' Fiori with a strong American fan base, popular for the Super Bowl.</p>
-      <a class="maps" href="https://maps.google.com/?q=The+Drunken+Ship+Campo+de'+Fiori+Roma" target="_blank" rel="noopener">Map</a>
+    <article class="card bar-card has-img">
+      <figure class="bar-photo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Drunken_Ship%2C_Rome%2C_Italy.jpg/500px-Drunken_Ship%2C_Rome%2C_Italy.jpg" alt="Inside The Drunken Ship, Campo de&#x27; Fiori, Rome" loading="lazy" />
+        <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Drunken_Ship,_Rome,_Italy.jpg" target="_blank" rel="noopener">Archeologo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption>
+      </figure>
+      <div>
+        <h3>The Drunken Ship</h3>
+        <p class="meta">Campo de' Fiori · Campo de' Fiori, 00186 Roma</p>
+        <p>Lively bar on Campo de' Fiori with a strong American fan base, popular for the Super Bowl.</p>
+        <a class="maps" href="https://maps.google.com/?q=The+Drunken+Ship+Campo+de'+Fiori+Roma" target="_blank" rel="noopener">Map</a>
+      </div>
     </article>
     <article class="card bar-card">
       <h3>Trinity College</h3>

@@ -25,6 +25,11 @@
     .top { height: 80px; }
     .city-index { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 32px; }
     .city-index a.chip { text-decoration: none; }
+    .bar-card.has-img { display: grid; grid-template-columns: 180px 1fr; gap: 16px; align-items: start; }
+    .bar-photo { margin: 0; }
+    .bar-photo img { width: 100%; height: 140px; object-fit: cover; border-radius: 12px; display: block; }
+    .bar-photo figcaption { font-size: 0.7rem; color: #777; margin-top: 4px; line-height: 1.3; }
+    @media (max-width: 640px) { .bar-card.has-img { grid-template-columns: 1fr; } .bar-photo img { height: 180px; } }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
@@ -168,11 +173,17 @@
       <a class="maps" href="https://maps.google.com/?q=The+Moose+16+Rue+des+Quatre-Vents+75006+Paris" target="_blank" rel="noopener">Map</a>
       <a class="maps" href="https://www.mooseparis.com/" target="_blank" rel="noopener">Website</a>
     </article>
-    <article class="card bar-card">
-      <h3>The Great Canadian Pub</h3>
-      <p class="meta">Saint-Michel (6e) · 25 Quai des Grands-Augustins, 75006 Paris</p>
-      <p>Sports bar on the Seine quays whose screens regularly show football, rugby, ice hockey, NFL, NBA and Formula 1. A classic for North American sports in Paris.</p>
-      <a class="maps" href="https://maps.google.com/?q=The+Great+Canadian+Pub+25+Quai+des+Grands-Augustins+75006+Paris" target="_blank" rel="noopener">Map</a>
+    <article class="card bar-card has-img">
+      <figure class="bar-photo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/The_Great_Canadian%2C_25_Quai_des_Grands_Augustins%2C_75006_Paris%2C_June_2015.jpg/500px-The_Great_Canadian%2C_25_Quai_des_Grands_Augustins%2C_75006_Paris%2C_June_2015.jpg" alt="The Great Canadian, 25 Quai des Grands-Augustins, Paris" loading="lazy" />
+        <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Great_Canadian,_25_Quai_des_Grands_Augustins,_75006_Paris,_June_2015.jpg" target="_blank" rel="noopener">Douglas O&#x27;Brien</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a></figcaption>
+      </figure>
+      <div>
+        <h3>The Great Canadian Pub</h3>
+        <p class="meta">Saint-Michel (6e) · 25 Quai des Grands-Augustins, 75006 Paris</p>
+        <p>Sports bar on the Seine quays whose screens regularly show football, rugby, ice hockey, NFL, NBA and Formula 1. A classic for North American sports in Paris.</p>
+        <a class="maps" href="https://maps.google.com/?q=The+Great+Canadian+Pub+25+Quai+des+Grands-Augustins+75006+Paris" target="_blank" rel="noopener">Map</a>
+      </div>
     </article>
     <article class="card bar-card">
       <h3>O'Sullivans Bastille</h3>

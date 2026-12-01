@@ -25,6 +25,11 @@
     .top { height: 80px; }
     .city-index { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 32px; }
     .city-index a.chip { text-decoration: none; }
+    .bar-card.has-img { display: grid; grid-template-columns: 180px 1fr; gap: 16px; align-items: start; }
+    .bar-photo { margin: 0; }
+    .bar-photo img { width: 100%; height: 140px; object-fit: cover; border-radius: 12px; display: block; }
+    .bar-photo figcaption { font-size: 0.7rem; color: #777; margin-top: 4px; line-height: 1.3; }
+    @media (max-width: 640px) { .bar-card.has-img { grid-template-columns: 1fr; } .bar-photo img { height: 180px; } }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
@@ -175,18 +180,30 @@
       <a class="maps" href="https://maps.google.com/?q=Belushi's+Ziegelstraße+28+10117+Berlin" target="_blank" rel="noopener">Map</a>
       <a class="maps" href="https://belushis.com/berlin-mitte-ziegelstrase" target="_blank" rel="noopener">Website</a>
     </article>
-    <article class="card bar-card">
-      <h3>FC Magnet Bar</h3>
-      <p class="meta">Mitte · Veteranenstraße 26, 10119 Berlin</p>
-      <p>Football bar with table football that throws a big Super Bowl party every year. No reservations, so arrive early.</p>
-      <a class="maps" href="https://maps.google.com/?q=FC+Magnet+Bar+Veteranenstraße+26+10119+Berlin" target="_blank" rel="noopener">Map</a>
+    <article class="card bar-card has-img">
+      <figure class="bar-photo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/FC_Magnet_Bar_Berlin.jpg" alt="Stadium seats inside FC Magnet Bar, Berlin" loading="lazy" />
+        <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:FC_Magnet_Bar_Berlin.jpg" target="_blank" rel="noopener">Thomas Angermann</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a></figcaption>
+      </figure>
+      <div>
+        <h3>FC Magnet Bar</h3>
+        <p class="meta">Mitte · Veteranenstraße 26, 10119 Berlin</p>
+        <p>Football bar with table football that throws a big Super Bowl party every year. No reservations, so arrive early.</p>
+        <a class="maps" href="https://maps.google.com/?q=FC+Magnet+Bar+Veteranenstraße+26+10119+Berlin" target="_blank" rel="noopener">Map</a>
+      </div>
     </article>
-    <article class="card bar-card">
-      <h3>Hofbräu Wirtshaus Berlin</h3>
-      <p class="meta">Mitte · Karl-Liebknecht-Straße 30, 10178 Berlin</p>
-      <p>Huge Bavarian beer hall near Alexanderplatz with a giant screen and many TVs for the Super Bowl, usually with an American buffet ticket.</p>
-      <a class="maps" href="https://maps.google.com/?q=Hofbräu+Wirtshaus+Karl-Liebknecht-Straße+30+10178+Berlin" target="_blank" rel="noopener">Map</a>
-      <a class="maps" href="https://www.hofbraeu-wirtshaus.de/berlin/" target="_blank" rel="noopener">Website</a>
+    <article class="card bar-card has-img">
+      <figure class="bar-photo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Berlin_Mitte_Hofbr%C3%A4u_Berlin.JPG/500px-Berlin_Mitte_Hofbr%C3%A4u_Berlin.JPG" alt="Hofbräu Wirtshaus Berlin on Karl-Liebknecht-Straße" loading="lazy" />
+        <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Berlin_Mitte_Hofbr%C3%A4u_Berlin.JPG" target="_blank" rel="noopener">Kvikk</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption>
+      </figure>
+      <div>
+        <h3>Hofbräu Wirtshaus Berlin</h3>
+        <p class="meta">Mitte · Karl-Liebknecht-Straße 30, 10178 Berlin</p>
+        <p>Huge Bavarian beer hall near Alexanderplatz with a giant screen and many TVs for the Super Bowl, usually with an American buffet ticket.</p>
+        <a class="maps" href="https://maps.google.com/?q=Hofbräu+Wirtshaus+Karl-Liebknecht-Straße+30+10178+Berlin" target="_blank" rel="noopener">Map</a>
+        <a class="maps" href="https://www.hofbraeu-wirtshaus.de/berlin/" target="_blank" rel="noopener">Website</a>
+      </div>
     </article>
     <article class="card bar-card">
       <h3>Play Off Marzahn</h3>
@@ -209,12 +226,18 @@
       <p>American sports bar inside the Marriott with burgers, wings and live US sports, including the Super Bowl.</p>
       <a class="maps" href="https://maps.google.com/?q=Champions+Munich+Marriott+Berliner+Straße+93+80805+München" target="_blank" rel="noopener">Map</a>
     </article>
-    <article class="card bar-card">
-      <h3>Hard Rock Cafe Munich</h3>
-      <p class="meta">Altstadt · Platzl 1, 80331 München</p>
-      <p>Opposite the Hofbräuhaus. Runs a Big Game party for the Super Bowl with an American buffet and the German TV broadcast on its screens.</p>
-      <a class="maps" href="https://maps.google.com/?q=Hard+Rock+Cafe+Platzl+1+80331+München" target="_blank" rel="noopener">Map</a>
-      <a class="maps" href="https://cafe.hardrock.com/munich/" target="_blank" rel="noopener">Website</a>
+    <article class="card bar-card has-img">
+      <figure class="bar-photo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Hard_Rock_cafe_Munchen.JPG/500px-Hard_Rock_cafe_Munchen.JPG" alt="Hard Rock Cafe Munich at Platzl 1" loading="lazy" />
+        <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Hard_Rock_cafe_Munchen.JPG" target="_blank" rel="noopener">Dickelbers</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption>
+      </figure>
+      <div>
+        <h3>Hard Rock Cafe Munich</h3>
+        <p class="meta">Altstadt · Platzl 1, 80331 München</p>
+        <p>Opposite the Hofbräuhaus. Runs a Big Game party for the Super Bowl with an American buffet and the German TV broadcast on its screens.</p>
+        <a class="maps" href="https://maps.google.com/?q=Hard+Rock+Cafe+Platzl+1+80331+München" target="_blank" rel="noopener">Map</a>
+        <a class="maps" href="https://cafe.hardrock.com/munich/" target="_blank" rel="noopener">Website</a>
+      </div>
     </article>
 
     <h2 id="frankfurt">Frankfurt</h2>
