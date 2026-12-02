@@ -16451,6 +16451,31 @@
     "community": false
   },
   {
+    "id": "arsenal-fort-worth-cowtown",
+    "name": "Cowtown Gooners (Cowtown Brewing Co)",
+    "city": "Fort Worth",
+    "zone": "Texas",
+    "address": "1301 E Belknap St, Fort Worth, TX 76102 (Cowtown Brewing Co)",
+    "sports": [
+      "football"
+    ],
+    "lat": 32.76188,
+    "lng": -97.32413,
+    "maps": "https://maps.google.com/?q=Cowtown+Brewing+1301+E+Belknap+St+Fort+Worth+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Cowtown Gooners, Arsenal supporters club in Fort Worth. Brentford vs Arsenal on Wed 2 Dec 2026, 2:15 PM (Central time), at Cowtown Brewing Co.",
+    "source": "Instagram @cowtowngooners",
+    "instagram": "@cowtowngooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
+  },
+  {
     "id": "boca-quito-leblon-sport",
     "name": "Consulado Boca Juniors Quito (Leblon Sport)",
     "city": "Quito",
