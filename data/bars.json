@@ -2394,6 +2394,26 @@
   "community": true
 },
   {
+  "id": "bvb-chicago-graystone",
+  "name": "BVB Chicago (The Graystone Tavern)",
+  "city": "Chicago",
+  "zone": "Wrigleyville",
+  "address": "3441 N Sheffield Ave, Chicago, IL 60657 (The Graystone Tavern)",
+  "sports": ["football"],
+  "lat": 41.9442,
+  "lng": -87.6540,
+  "maps": "https://maps.google.com/?q=The+Graystone+Tavern+3441+N+Sheffield+Ave+Chicago",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Borussia Dortmund matches",
+  "notes": "BVB Chicago, Borussia Dortmund fan club (est. 2023). Revierderby watch party: Schalke vs Borussia Dortmund on Sun 6 Dec 2026, 8:30 AM (Chicago time), at The Graystone Tavern. Approximate pin.",
+  "source": "Instagram @bvbchicago",
+  "instagram": "@bvbchicago",
+  "isPena": true,
+  "team": "Borussia Dortmund",
+  "community": false,
+  "confirmedMatches": ["2026-12-06|Schalke|Borussia Dortmund"]
+},
+  {
   "id": "brentford-dallas-mcneals",
   "name": "Brentford FC Dallas (McNeal’s Tavern)",
   "city": "Plano",
@@ -2465,6 +2485,34 @@
   "team": "Manchester City",
   "community": true
 },
+  {
+    "id": "chelsea-gurugram-beerlin",
+    "name": "Chelsea India Supporters Club – Delhi (Beerlin)",
+    "city": "Gurugram",
+    "zone": "Golf Course Road",
+    "address": "Beerlin, Unit 312-A, 3rd Floor, South Point Mall, Golf Course Road, DLF Phase 5, Sector 53, Gurugram",
+    "sports": [
+      "football"
+    ],
+    "lat": 28.44756,
+    "lng": 77.09948,
+    "maps": "https://maps.google.com/?q=Beerlin+South+Point+Mall+Golf+Course+Road+Gurugram",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Official Supporters Club Chelsea India – Delhi (@cisc_delhi) matchday fan meetup with WTF! WhatheFootball and Fanball Meet. Chelsea vs Liverpool (Premier League) on Sat 5 Dec 2026 at Beerlin, Gurugram, from 5 PM IST (kick-off 6 PM IST / 12:30 UK); registration on WTF.",
+    "source": "Instagram @wtfofficial.in / @cisc_delhi",
+    "instagram": "@cisc_delhi",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-05|Chelsea|Liverpool"
+    ]
+  },
   {
   "id": "realmadrid-atlanta-hudson",
   "name": "Peña Madridista Atlanta (Hudson Grille Sandy Springs)",
@@ -5499,11 +5547,12 @@
       "football"
     ],
     "bestFor": "LaLiga, tapas and cocktails",
-    "notes": "Tapas, cocktail and sport bar with giant HD screens. Real Sociedad vs Real Madrid live on Wed 2 Dec 2026, 19:00 (Madrid time), announced by the bar; table booking recommended.",
+    "notes": "Tapas, cocktail and sport bar with giant HD screens. Real Sociedad vs Real Madrid (19:00) and Barcelona vs Atlético Madrid (21:30, LaLiga matchday 23) live on Wed 2 Dec 2026 (Madrid time), announced by the bar; table booking recommended.",
     "source": "Instagram @nexo27sportbar",
     "instagram": "@nexo27sportbar",
     "confirmedMatches": [
-      "2026-12-02|Real Sociedad|Real Madrid"
+      "2026-12-02|Real Sociedad|Real Madrid",
+      "2026-12-02|Barcelona|Atlético Madrid"
     ]
   },
   {
@@ -8080,6 +8129,34 @@
     "web": "https://www.tresquartsbar.com"
   },
   {
+    "id": "barca-sitges-nou-xampu",
+    "name": "Penya Barcelonista Sitges (Bar Nou Xampú)",
+    "city": "Sitges",
+    "zone": "Oasis",
+    "address": "Passeig de Vilanova, 6, 1a planta, 08870 Sitges (Bar Nou Xampú)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.2381,
+    "lng": 1.80625,
+    "maps": "https://maps.google.com/?q=Bar+Nou+Xampu+Passeig+de+Vilanova+6+Sitges",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barça matches",
+    "notes": "Penya Barcelonista Sitges (founded 1976, 50th anniversary in 2026). All Barça matches on a big screen at Bar Nou Xampú (1st floor). Barcelona vs Atlético Madrid on Wed 2 Dec 2026, 21:30 (LaLiga matchday 23), announced by the penya.",
+    "source": "Instagram @pbsitges",
+    "instagram": "@pbsitges",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-02|Barcelona|Atlético Madrid"
+    ]
+  },
+  {
     "id": "bcn-bentips",
     "name": "Ben Tips",
     "city": "Barcelona",
@@ -10478,7 +10555,8 @@
   "isPena": true,
   "team": "Arsenal",
   "community": true,
-  "web": "https://thegunnerspub.co.uk"
+  "web": "https://thegunnerspub.co.uk",
+  "instagram": "@thegunnerspubofficial"
 },
 {
   "id": "lon-the-twelve-pins",
@@ -15075,6 +15153,34 @@
     "community": false
   },
   {
+    "id": "chelsea-hyderabad-happy-yard",
+    "name": "Chelsea India Supporters Club – Hyderabad (The Happy Yard)",
+    "city": "Hyderabad",
+    "zone": "Jubilee Hills",
+    "address": "The Happy Yard Bar & Kitchen, Plot 879, CBI Colony, Road 45, Jubilee Hills, Hyderabad",
+    "sports": [
+      "football"
+    ],
+    "lat": 17.42974,
+    "lng": 78.40344,
+    "maps": "https://maps.google.com/?q=The+Happy+Yard+Bar+%26+Kitchen+Road+45+Jubilee+Hills+Hyderabad",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Chelsea India Supporters Club (official CFC supporters club) screening with the Star Sports Select Fan Club. Chelsea vs Liverpool (Premier League) on Sat 5 Dec 2026 at The Happy Yard, Jubilee Hills, from 5 PM IST (kick-off 6 PM IST / 12:30 UK).",
+    "source": "Instagram @chelseaindiaofficial",
+    "instagram": "@chelseaindiaofficial",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-05|Chelsea|Liverpool"
+    ]
+  },
+  {
     "id": "manutd-minsk-backdoor",
     "name": "United Belarus (BackDoor Sports Lounge Bar)",
     "city": "Minsk",
@@ -15629,20 +15735,20 @@
     "name": "CISC Bekasi (Kedai Kopi Tjan)",
     "city": "Bekasi",
     "zone": "Jatiasih",
-    "address": "Kedai Kopi Tjan, Jatiasih, Bekasi, West Java, Indonesia",
+    "address": "Kedai Kopi Tjan, Jl. Dr. Ratna No. 28A, Jatikramat, Jatiasih, Bekasi, West Java 17421, Indonesia",
     "sports": [
       "football"
     ],
-    "lat": -6.3055,
-    "lng": 106.9523,
-    "maps": "https://maps.google.com/?q=Kedai+Kopi+Tjan+Jatiasih+Bekasi",
+    "lat": -6.28533,
+    "lng": 106.949582,
+    "maps": "https://maps.google.com/?q=Kedai+Kopi+Tjan+Jl.+Dr.+Ratna+No.+28A+Jatiasih+Bekasi",
     "tags": [
       "football",
       "peña",
       "fan club"
     ],
     "bestFor": "Chelsea matches",
-    "notes": "Chelsea Indonesia Supporters Club Bekasi. Nonton bareng Chelsea v Liverpool on Sat 5 Dec 2026, gates open 18:45 WIB, with Bigreds Bekasi. Approximate pin (Jatiasih district).",
+    "notes": "Chelsea Indonesia Supporters Club Bekasi. Joint nonton bareng with Big Reds Bekasi: Chelsea v Liverpool (Premier League) on Sat 5 Dec 2026, open gate 18:00, kick-off 19:30 WIB. Entry 25K IDR presale (members), 30K on the spot.",
     "source": "Instagram @cisc.bekasi",
     "instagram": "@cisc.bekasi",
     "isPena": true,
@@ -15654,21 +15760,22 @@
     "name": "Bigreds Bekasi (Kedai Kopi Tjan)",
     "city": "Bekasi",
     "zone": "Jatiasih",
-    "address": "Kedai Kopi Tjan, Jatiasih, Bekasi, West Java, Indonesia",
+    "address": "Kedai Kopi Tjan, Jl. Dr. Ratna No. 28A, Jatikramat, Jatiasih, Bekasi, West Java 17421, Indonesia",
     "sports": [
       "football"
     ],
-    "lat": -6.3055,
-    "lng": 106.9523,
-    "maps": "https://maps.google.com/?q=Kedai+Kopi+Tjan+Jatiasih+Bekasi",
+    "lat": -6.28533,
+    "lng": 106.949582,
+    "maps": "https://maps.google.com/?q=Kedai+Kopi+Tjan+Jl.+Dr.+Ratna+No.+28A+Jatiasih+Bekasi",
     "tags": [
       "football",
       "peña",
       "fan club"
     ],
     "bestFor": "Liverpool matches",
-    "notes": "Bigreds Bekasi, Liverpool supporters. Nonton bareng Chelsea v Liverpool on Sat 5 Dec 2026, gates open 18:45 WIB, with CISC Bekasi. Approximate pin (Jatiasih district).",
-    "source": "Instagram @cisc.bekasi",
+    "notes": "Big Reds Bekasi, Liverpool supporters. Joint nonton bareng with CISC Bekasi: Chelsea v Liverpool (Premier League) on Sat 5 Dec 2026, open gate 18:00, kick-off 19:30 WIB. Entry 25K IDR presale (members), 30K on the spot.",
+    "source": "Instagram @bigredsbekasi, @cisc.bekasi",
+    "instagram": "@bigredsbekasi",
     "isPena": true,
     "team": "Liverpool",
     "community": false
@@ -15824,6 +15931,34 @@
     "community": false
   },
   {
+    "id": "tottenham-port-chester-haven",
+    "name": "Port Chester Spurs (Haven)",
+    "city": "Port Chester",
+    "zone": "Westchester County, NY",
+    "address": "125 N Main St, Port Chester, NY 10573 (Haven)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.00248,
+    "lng": -73.66157,
+    "maps": "https://maps.google.com/?q=Haven+125+N+Main+St+Port+Chester+NY",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Port Chester Spurs, Tottenham Hotspur supporters club (est. 2023). Watch party Spurs vs Fulham (Premier League) on Thu 3 Dec 2026, 3:00 PM ET, at Haven.",
+    "source": "Instagram @portchesterspurs",
+    "instagram": "@portchesterspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|Tottenham|Fulham"
+    ]
+  },
+  {
     "id": "broncos-cdmx-sports-chips",
     "name": "Broncos MX Club Oficial (Sports & Chips)",
     "city": "Mexico City",
@@ -15896,6 +16031,31 @@
     "instagram": "@mufcbham",
     "isPena": true,
     "team": "Manchester United",
+    "community": false
+  },
+  {
+    "id": "tottenham-birmingham-al-harrington",
+    "name": "Central Alabama Spurs (The Harrington Pub)",
+    "city": "Birmingham",
+    "zone": "Alabama",
+    "address": "212 29th St S, Birmingham, AL 35233 (The Harrington Pub, Pepper Place)",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.5166,
+    "lng": -86.79091,
+    "maps": "https://maps.google.com/?q=The+Harrington+Pub+212+29th+St+S+Birmingham+AL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Central Alabama Tottenham Hotspur Supporters Club. Matchday meetup for the North London derby Tottenham vs Arsenal on Sun 6 Dec 2026, 10:30 AM Central, at The Harrington Pub (Pepper Place). All are welcome.",
+    "source": "Instagram @centralalabamahotspur",
+    "instagram": "@centralalabamahotspur",
+    "isPena": true,
+    "team": "Tottenham",
     "community": false
   },
   {
@@ -16682,5 +16842,33 @@
     "isPena": true,
     "team": "Athletic Club",
     "community": false
+  },
+  {
+    "id": "tottenham-hartford-upstate-lounge",
+    "name": "Hartford Spurs (Upstate Lounge & Cafe)",
+    "city": "Hartford",
+    "zone": "Parkville, Hartford, CT",
+    "address": "537 Farmington Ave, Hartford, CT 06105 (Upstate Lounge & Cafe)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.76602,
+    "lng": -72.70999,
+    "maps": "https://maps.google.com/?q=Upstate+Lounge+Cafe+537+Farmington+Ave+Hartford+CT",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Hartford Spurs Supporters Club, Tottenham Hotspur supporters club (est. 2026). Watch party Spurs vs Fulham (Premier League) on Thu 3 Dec 2026, 3:00 PM ET, at Upstate Lounge & Cafe.",
+    "source": "Instagram @hartfordspurs",
+    "instagram": "@hartfordspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|Tottenham|Fulham"
+    ]
   }
 ]
