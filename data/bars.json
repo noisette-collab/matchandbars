@@ -2576,6 +2576,25 @@
   "community": true
 },
   {
+  "id": "arsenal-blueridge-villagegrill",
+  "name": "Blue Ridge Gooners (The Village Grill)",
+  "city": "Roanoke",
+  "zone": "North America",
+  "address": "1802 Memorial Ave SW, Roanoke, VA 24015 (The Village Grill, Grandin Village)",
+  "sports": ["football"],
+  "lat": 37.26602,
+  "lng": -79.97458,
+  "maps": "https://maps.google.com/?q=The+Village+Grill+1802+Memorial+Ave+SW+Roanoke+VA",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Arsenal matches",
+  "notes": "Blue Ridge Gooners, Arsenal supporters club in Roanoke (Virginia). Match days at The Village Grill Restaurant & Tavern in Grandin Village.",
+  "source": "Instagram @blueridgegooners; WDBJ7 (June 2026)",
+  "instagram": "@blueridgegooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true
+},
+  {
   "id": "roma-toronto-bishop",
   "name": "Roma Club Toronto (The Bishop and Belcher)",
   "city": "Toronto",
