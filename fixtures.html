@@ -305,6 +305,39 @@
         const time = d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit', hour12: false });
         el.innerHTML = day + '<br>' + time;
       });
+
+      // schema.org SportsEvent for every listed match (start time from data-utc)
+      const seen = new Set();
+      const events = [];
+      document.querySelectorAll('.fixture').forEach(a => {
+        const date = a.querySelector('.date[data-utc]');
+        const name = a.querySelector('.match strong');
+        const comp = a.querySelector('.comp');
+        if (!date || !name) return;
+        const teams = name.textContent.split(' vs ');
+        const key = date.getAttribute('data-utc') + '|' + name.textContent;
+        if (teams.length !== 2 || seen.has(key)) return;
+        seen.add(key);
+        const competition = comp ? comp.textContent.trim() : '';
+        events.push({
+          '@type': 'SportsEvent',
+          'name': name.textContent.trim(),
+          'startDate': date.getAttribute('data-utc'),
+          'eventStatus': 'https://schema.org/EventScheduled',
+          'sport': competition === 'NFL' ? 'American football' : 'Football',
+          'description': (competition ? competition + ': ' : '') + name.textContent.trim(),
+          'url': new URL(a.getAttribute('href'), location.origin).href,
+          'homeTeam': { '@type': 'SportsTeam', 'name': teams[0].trim() },
+          'awayTeam': { '@type': 'SportsTeam', 'name': teams[1].trim() },
+          'competitor': [{ '@type': 'SportsTeam', 'name': teams[0].trim() }, { '@type': 'SportsTeam', 'name': teams[1].trim() }]
+        });
+      });
+      if (events.length) {
+        const ld = document.createElement('script');
+        ld.type = 'application/ld+json';
+        ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': events });
+        document.head.appendChild(ld);
+      }
     })();
   </script>
 </body>

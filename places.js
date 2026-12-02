@@ -117,6 +117,16 @@
       </article>`;
   }
 
+  // SportsEvent for a match a venue has announced ("date|home|away" in confirmedMatches)
+  function matchEvent(key) {
+    const [day, home, away] = String(key).split("|");
+    return {
+      "@type": "SportsEvent", "name": home + " vs " + away, "startDate": day,
+      "eventStatus": "https://schema.org/EventScheduled",
+      "homeTeam": { "@type": "SportsTeam", "name": home }, "awayTeam": { "@type": "SportsTeam", "name": away }
+    };
+  }
+
   function addJsonLd(name, list) {
     const data = {
       "@context": "https://schema.org",
@@ -130,8 +140,36 @@
           "@type": "BarOrPub",
           "name": b.name,
           "address": { "@type": "PostalAddress", "streetAddress": b.address || "", "addressLocality": b.city },
-          "geo": hasCoords(b) ? { "@type": "GeoCoordinates", "latitude": b.lat, "longitude": b.lng } : undefined
+          "geo": hasCoords(b) ? { "@type": "GeoCoordinates", "latitude": b.lat, "longitude": b.lng } : undefined,
+          "url": /^https:\/\//.test(b.web || "") ? b.web : undefined,
+          "hasMap": mapsUrl(b),
+          "sameAs": b.instagram ? igUrl(b.instagram) : undefined,
+          "event": (b.confirmedMatches || []).length ? b.confirmedMatches.map(matchEvent) : undefined
         }
+      }))
+    };
+    const s = document.createElement("script");
+    s.type = "application/ld+json";
+    s.textContent = JSON.stringify(data);
+    document.head.appendChild(s);
+  }
+
+  // schema.org SportsEvent for the matches listed on the page. data/fixtures.json has no time zone,
+  // so startDate is the match day only.
+  function addEventsJsonLd(matches) {
+    if (!matches.length) return;
+    const data = {
+      "@context": "https://schema.org",
+      "@graph": matches.map(m => ({
+        "@type": "SportsEvent",
+        "name": m.home + " vs " + m.away,
+        "startDate": m.date,
+        "eventStatus": "https://schema.org/EventScheduled",
+        "sport": m.competition === "NFL" ? "American football" : "Football",
+        "description": (m.competition ? m.competition + ": " : "") + m.home + " vs " + m.away,
+        "homeTeam": { "@type": "SportsTeam", "name": m.home },
+        "awayTeam": { "@type": "SportsTeam", "name": m.away },
+        "competitor": [{ "@type": "SportsTeam", "name": m.home }, { "@type": "SportsTeam", "name": m.away }]
       }))
     };
     const s = document.createElement("script");
@@ -184,6 +222,7 @@
         <p><a href="${cityLink}">Open ${esc(city)} on the full map</a></p>`;
       drawMap(document.getElementById("mab-map"), list);
       addJsonLd("Sports bars in " + city, list);
+      addEventsJsonLd(matches);
     }).catch(() => {});
   }
 
@@ -204,6 +243,7 @@
         ${cities.length ? `<p>City guides: ${cities.map(c => `<a href="${CITY_PAGES[c]}">${esc(c)}</a>`).join(" · ")}</p>` : ""}`;
       const map = drawMap(document.getElementById("mab-map"), list, () => true);
       addJsonLd(label + " supporters clubs", list);
+      addEventsJsonLd(matches);
       const near = document.getElementById("mab-near");
       if (!navigator.geolocation) near.style.display = "none";
       near.onclick = () => navigator.geolocation.getCurrentPosition(pos => {
@@ -254,6 +294,7 @@
         ${teamCityLinks(teamCity.filter(x => x.city !== city), team, label)}`;
       drawMap(document.getElementById("mab-map"), clubs.concat(others), b => b.isPena && b.team === team);
       addJsonLd(label + " supporters clubs in " + city, clubs.concat(others));
+      addEventsJsonLd(matches);
     }).catch(() => {});
   }
 

@@ -62,6 +62,14 @@ def card(b, city_page):
             f'      <a class="maps" href="{esc(maps_url(b))}" target="_blank" rel="noopener">Map</a>\n    </article>')
 
 
+def match_event(key):
+    """SportsEvent for a match the venue has announced ("date|home|away")."""
+    day, home, away = key.split("|")
+    return {"@type": "SportsEvent", "name": f"{home} vs {away}", "startDate": day,
+            "eventStatus": "https://schema.org/EventScheduled",
+            "homeTeam": {"@type": "SportsTeam", "name": home}, "awayTeam": {"@type": "SportsTeam", "name": away}}
+
+
 def json_ld(name, items):
     data = {
         "@context": "https://schema.org", "@type": "ItemList", "name": name, "numberOfItems": len(items),
@@ -71,6 +79,10 @@ def json_ld(name, items):
                 "@type": "BarOrPub", "name": b.get("name"),
                 "address": {"@type": "PostalAddress", "streetAddress": b.get("address", ""), "addressLocality": b.get("city")},
                 "geo": {"@type": "GeoCoordinates", "latitude": b["lat"], "longitude": b["lng"]} if has_coords(b) else None,
+                "url": b["web"] if str(b.get("web", "")).startswith("https://") else None,
+                "hasMap": maps_url(b),
+                "sameAs": "https://instagram.com/" + str(b["instagram"]).replace("@", "") if b.get("instagram") else None,
+                "event": [match_event(k) for k in b["confirmedMatches"]] if b.get("confirmedMatches") else None,
             }.items() if v is not None}
         } for i, b in enumerate(items[:100])],
     }

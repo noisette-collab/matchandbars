@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Creates the "Where to watch {team} in {city}" pages for every team with a team page
-and at least MIN_CLUBS supporters clubs in the same city in data/bars.json.
+and at least MIN_CLUBS supporters clubs (peñas or meeting-point bars) in the same city in data/bars.json.
+
+A page is indexable when its city has at least MIN_CITY_BARS bars on the site. Pages below that
+threshold are only kept if they already exist (or CREATE_NOINDEX is True): they get
+<meta name="robots" content="noindex, follow"> and stay out of the sitemap.
 
 Writes {team}-in-{city}.html, data/team-city.json (used by places.js for links) and the
 sitemap entries. Run from the repo root after changing data/bars.json, then run
@@ -12,11 +16,14 @@ import json
 import re
 import unicodedata
 from collections import Counter
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
-MIN_CLUBS = 3
+MIN_CLUBS = 1
+MIN_CITY_BARS = 10
+CREATE_NOINDEX = False
 
 # team in bars.json -> (team page, label used on the pages)
 TEAMS = {
@@ -28,6 +35,27 @@ TEAMS = {
     "Manchester City": ("mancity", "Manchester City"),
 }
 
+# Where each team plays: (country, time zone, typical kick-off used in the example sentence)
+HOME = {
+    "Barcelona": ("Spain", "Europe/Madrid", "21:00"), "Atlético Madrid": ("Spain", "Europe/Madrid", "21:00"),
+    "Real Madrid": ("Spain", "Europe/Madrid", "21:00"), "Boca Juniors": ("Argentina", "America/Argentina/Buenos_Aires", "21:00"),
+    "River Plate": ("Argentina", "America/Argentina/Buenos_Aires", "21:00"), "Liverpool": ("England", "Europe/London", "15:00"),
+    "Manchester United": ("England", "Europe/London", "15:00"), "Bayern": ("Germany", "Europe/Berlin", "15:30"),
+    "Arsenal": ("England", "Europe/London", "15:00"), "Everton": ("England", "Europe/London", "15:00"),
+    "Manchester City": ("England", "Europe/London", "15:00"),
+}
+
+CITY_TZ = {
+    "Madrid": "Europe/Madrid", "Barcelona": "Europe/Madrid", "Málaga": "Europe/Madrid", "London": "Europe/London",
+    "Liverpool": "Europe/London", "Manchester": "Europe/London", "Dublin": "Europe/Dublin", "Lisbon": "Europe/Lisbon",
+    "Paris": "Europe/Paris", "Berlin": "Europe/Berlin", "Munich": "Europe/Berlin", "Frankfurt": "Europe/Berlin",
+    "Düsseldorf": "Europe/Berlin", "Rome": "Europe/Rome", "Milan": "Europe/Rome", "Amsterdam": "Europe/Amsterdam",
+    "Vienna": "Europe/Vienna", "New York": "America/New_York", "Chicago": "America/Chicago",
+}
+
+# zone values in bars.json that do not name a neighbourhood
+VAGUE_ZONES = {"europe", "usa", "spain", "north america", "germany", "central", "centro", "uk", "south america"}
+
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -35,7 +63,7 @@ TEMPLATE = """<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <meta name="description" content="{desc}" />
-  <link rel="canonical" href="https://www.matchandbars.com/{slug}" />
+  <link rel="canonical" href="https://www.matchandbars.com/{slug}" />{robots}
   <meta property="og:type" content="website" />
   <meta property="og:title" content="{title}" />
   <meta property="og:description" content="{desc}" />
@@ -68,7 +96,7 @@ TEMPLATE = """<!DOCTYPE html>
   <section class="wrap">
     <div class="intro">
       <h2>{label} fans in {city}</h2>
-      <p>{city} has {n} {label} supporters clubs listed on Match &amp; Bars{others_text}. Supporters clubs meet at a fixed bar or venue to watch every match together, so they are a good place to find fellow fans and a real matchday atmosphere.</p>
+      <p>{intro}</p>
       <p>Below you will find their meeting venues on the map, the next {label} matches and other sports bars in {city}. Always confirm the match with the club or the venue before you go. Want your club listed? <a href="for-bars.html">Add it here</a>.</p>
     </div>
   </section>
@@ -86,6 +114,51 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+def area(b, city):
+    """Neighbourhood or street of a venue, from its zone or its address."""
+    zone = str(b.get("zone") or "").strip()
+    if zone and zone.lower() not in VAGUE_ZONES and not re.search(r"\d|,", zone) and zone.lower() != city.lower():
+        return "in " + zone
+    street = str(b.get("address") or "").split(",")[0].strip()
+    if street and street.lower() != city.lower() and city.lower() not in street.lower():
+        return "at " + street
+    return ""
+
+
+def time_sentence(team, city):
+    country, home_tz, kickoff = HOME[team]
+    if city not in CITY_TZ:
+        return ""
+    now = datetime.now()
+    diff = (now.astimezone(ZoneInfo(CITY_TZ[city])).utcoffset() - now.astimezone(ZoneInfo(home_tz)).utcoffset()).total_seconds() / 3600
+    if diff == 0:
+        return f" {city} is on the same clock as {country}, so {{label}} kick-off times need no conversion."
+    h, m = map(int, kickoff.split(":"))
+    local = (h * 60 + m + int(diff * 60)) % (24 * 60)
+    hours = abs(int(diff))
+    return (f" {city} is usually {hours} hour{'s' if hours != 1 else ''} {'ahead of' if diff > 0 else 'behind'} {country},"
+            f" so a {kickoff} kick-off there is at {local // 60:02d}:{local % 60:02d} in {city}.")
+
+
+def intro_text(team, city, label, clubs, others):
+    n = len(clubs)
+    places = []
+    for b in clubs[:3]:
+        where = area(b, city)
+        places.append(html.escape(b["name"]) + (" " + html.escape(where) if where else ""))
+    if n > 3:
+        places.append(f"{n - 3} more")
+    listed = places[0] if len(places) == 1 else ", ".join(places[:-1]) + " and " + places[-1]
+    first = (f"{label} fans in {city} meet at {listed}." if n == 1 else
+             f"{city} has {n} {label} supporters clubs and meeting points: {listed}.")
+    text = first + time_sentence(team, city).replace("{label}", label)
+    if others:
+        names = [html.escape(b["name"]) for b in others if not b.get("isPena")][:2]
+        text += (f" If you can't make it, {city} has {len(others)} other sports bars on the map"
+                 + (f", such as {' and '.join(names)}." if names else "."))
+    return text
+
+
 def main():
     bars = json.loads((ROOT / "data" / "bars.json").read_text(encoding="utf-8"))
     pairs = Counter((b["team"], b["city"]) for b in bars if b.get("isPena") and b.get("team") in TEAMS)
@@ -98,28 +171,42 @@ def main():
             continue
         team_page, label = TEAMS[team]
         slug = f"{team_page}-in-{slugify(city)}"
+        indexable = city_count[city] >= MIN_CITY_BARS
+        if not indexable and not CREATE_NOINDEX and not (ROOT / f"{slug}.html").exists():
+            continue
         src = (ROOT / f"{team_page}.html").read_text(encoding="utf-8")
         hero = re.search(r'<section class="hero" style="([^"]*)"', src).group(1)
         og = re.search(r'<meta property="og:image" content="([^"]*)"', src)
         title = f"Where to Watch {label} in {city} | Match & Bars"
         if len(title) > 65:
             title = f"Where to Watch {label} in {city}"
-        others = city_count[city] - n
-        desc = f"{n} {label} supporters clubs in {city} where fans meet to watch every match, plus other sports bars. Map, addresses and next fixtures."
+        clubs = sorted([b for b in bars if b.get("isPena") and b.get("team") == team and b.get("city") == city],
+                       key=lambda b: not b.get("community"))
+        others = sorted([b for b in bars if b.get("city") == city and not (b.get("isPena") and b.get("team") == team)],
+                        key=lambda b: (not b.get("community"), bool(b.get("isPena"))))
+        what = f"{n} {label} supporters clubs" if n > 1 else f"The {label} supporters club"
+        desc = f"{what} in {city} where fans meet to watch every match, plus other sports bars. Map, addresses and next fixtures."
         out = TEMPLATE.format(
             title=html.escape(title), desc=html.escape(desc), slug=slug, header=header, hero_style=hero,
             og_image=og.group(1) if og else "https://www.matchandbars.com/logo.jpg",
-            label=html.escape(label), city=html.escape(city), team=html.escape(team), n=n,
-            others_text=f", plus {others} other sports bars" if others > 0 else "")
+            label=html.escape(label), city=html.escape(city), team=html.escape(team),
+            intro=intro_text(team, city, html.escape(label), clubs, others),
+            robots="" if indexable else '\n  <meta name="robots" content="noindex, follow" />')
         (ROOT / f"{slug}.html").write_text(out, encoding="utf-8")
-        pages.append({"team": team, "city": city, "page": f"{slug}.html", "clubs": n})
-        print(f"{slug}.html ({n})")
+        entry = {"team": team, "city": city, "page": f"{slug}.html", "clubs": n}
+        if not indexable:
+            entry["noindex"] = True
+        pages.append(entry)
+        print(f"{slug}.html ({n}){'' if indexable else ' noindex'}")
     (ROOT / "data" / "team-city.json").write_text(json.dumps(pages, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
     today = date.today().isoformat()
     for p in pages:
         loc = f"https://www.matchandbars.com/{p['page'][:-5]}"
+        if p.get("noindex"):
+            sitemap = re.sub(r"  <url>\n    <loc>" + re.escape(loc) + r"</loc>\n.*?</url>\n", "", sitemap, flags=re.S)
+            continue
         if f"<loc>{loc}</loc>" not in sitemap:
             sitemap = sitemap.replace("</urlset>", f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.7</priority>\n  </url>\n</urlset>")
     (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
