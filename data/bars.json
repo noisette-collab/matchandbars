@@ -17096,5 +17096,53 @@
     "confirmedMatches": [
       "2026-12-03|Tottenham|Fulham"
     ]
+  },
+  {
+    "id": "bend-commonwealth-pub",
+    "name": "The Commonwealth Pub",
+    "city": "Bend",
+    "zone": "Oregon",
+    "address": "30 SW Century Dr #100, Bend, OR 97702, USA",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.05122,
+    "lng": -121.33156,
+    "maps": "https://maps.google.com/?q=The+Commonwealth+Pub+30+SW+Century+Dr+Bend+OR",
+    "tags": [
+      "football",
+      "sports bar",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Soccer pub in Bend that shows every Premier League game on 14 big TV screens, with its own soccer club. Opens early on matchdays (e.g. 12:00 PM Pacific on Wed 2 Dec 2026). Check @thecommonwealthpub for the day's schedule.",
+    "source": "Instagram @thecommonwealthpub",
+    "instagram": "@thecommonwealthpub",
+    "isPena": false
+  },
+  {
+    "id": "liverpool-bend-commonwealth-pub",
+    "name": "Bend LFC Supporters (The Commonwealth Pub)",
+    "city": "Bend",
+    "zone": "Oregon",
+    "address": "30 SW Century Dr #100, Bend, OR 97702, USA",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.05122,
+    "lng": -121.33156,
+    "maps": "https://maps.google.com/?q=The+Commonwealth+Pub+30+SW+Century+Dr+Bend+OR",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Liverpool supporters club in Bend, Oregon. Watches Liverpool games at The Commonwealth Pub (joint matchday posts with the pub). Check @bendlfcsupporters for the next match.",
+    "source": "Instagram @bendlfcsupporters, @thecommonwealthpub",
+    "instagram": "@bendlfcsupporters",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false
   }
 ]
