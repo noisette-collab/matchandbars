@@ -16227,6 +16227,34 @@
     "community": false
   },
   {
+    "id": "roma-miami-lostboy",
+    "name": "Roma Club Miami (Lost Boy Dry Goods)",
+    "city": "Miami",
+    "zone": "Downtown",
+    "address": "157 E Flagler St, Miami, FL 33131 (Lost Boy Dry Goods)",
+    "sports": [
+      "football"
+    ],
+    "lat": 25.77428,
+    "lng": -80.19052,
+    "maps": "https://maps.google.com/?q=Lost+Boy+Dry+Goods+157+E+Flagler+St+Miami+FL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "AS Roma matches",
+    "notes": "Roma Club Miami, affiliated with UTR (Unione Tifosi Romanisti). Serie A matchday 14 Bologna vs Roma on Fri 4 Dec 2026, 2:45 PM (Eastern time), at Lost Boy Dry Goods.",
+    "source": "Instagram @asromaclubmiami",
+    "instagram": "@asromaclubmiami",
+    "isPena": true,
+    "team": "AS Roma",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-04|Bologna|Roma"
+    ]
+  },
+  {
     "id": "rm-salou-pms",
     "name": "Peña Madridista Salou",
     "city": "Salou",
