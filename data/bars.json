@@ -8147,6 +8147,34 @@
     "web": "https://www.tresquartsbar.com"
   },
   {
+    "id": "barca-sitges-nou-xampu",
+    "name": "Penya Barcelonista Sitges (Bar Nou Xampú)",
+    "city": "Sitges",
+    "zone": "Oasis",
+    "address": "Passeig de Vilanova, 6, 1a planta, 08870 Sitges (Bar Nou Xampú)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.2381,
+    "lng": 1.80625,
+    "maps": "https://maps.google.com/?q=Bar+Nou+Xampu+Passeig+de+Vilanova+6+Sitges",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barça matches",
+    "notes": "Penya Barcelonista Sitges (founded 1976, 50th anniversary in 2026). All Barça matches on a big screen at Bar Nou Xampú (1st floor). Barcelona vs Atlético Madrid on Wed 2 Dec 2026, 21:30 (LaLiga matchday 23), announced by the penya.",
+    "source": "Instagram @pbsitges",
+    "instagram": "@pbsitges",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-02|Barcelona|Atlético Madrid"
+    ]
+  },
+  {
     "id": "bcn-bentips",
     "name": "Ben Tips",
     "city": "Barcelona",
@@ -10545,7 +10573,8 @@
   "isPena": true,
   "team": "Arsenal",
   "community": true,
-  "web": "https://thegunnerspub.co.uk"
+  "web": "https://thegunnerspub.co.uk",
+  "instagram": "@thegunnerspubofficial"
 },
 {
   "id": "lon-the-twelve-pins",
