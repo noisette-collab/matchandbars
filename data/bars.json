@@ -16476,6 +16476,31 @@
     "community": false
   },
   {
+    "id": "leeds-virginia-superfly",
+    "name": "Leeds United Virginia (SuperFly Brewing Co)",
+    "city": "Charlottesville",
+    "zone": "Virginia",
+    "address": "943 Preston Ave, Charlottesville, VA 22902 (SuperFly Brewing Co)",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.03907,
+    "lng": -78.49057,
+    "maps": "https://maps.google.com/?q=SuperFly+Brewing+943+Preston+Ave+Charlottesville+VA",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United Virginia supporters club. Man City vs Leeds on Wed 2 Dec 2026, 2:30 PM (Eastern time), at SuperFly Brewing Co.",
+    "source": "Instagram @leeds_united_virginia",
+    "instagram": "@leeds_united_virginia",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false
+  },
+  {
     "id": "boca-quito-leblon-sport",
     "name": "Consulado Boca Juniors Quito (Leblon Sport)",
     "city": "Quito",
