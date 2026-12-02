@@ -2477,7 +2477,7 @@
   "maps": "https://maps.google.com/?q=Hudson+Grille+6317+Roswell+Rd+NE+Sandy+Springs",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Real Madrid matches",
-  "notes": "Official meeting point of Peña Madridista Atlanta. Watch parties at Hudson Grille Sandy Springs.",
+  "notes": "Official meeting point of Peña Madridista Atlanta. Watch parties at Hudson Grille Sandy Springs. Real Sociedad vs Real Madrid on Wed 2 Dec 2026, 1:00 PM (Eastern time); Christmas toy drive celebration on 6 Dec.",
   "source": "Match & Bars peñas",
   "isPena": true,
   "team": "Real Madrid",
@@ -12447,7 +12447,7 @@
     "maps": "https://maps.google.com/?q=11th+Street+Bar+510+E+11th+St+New+York",
     "isPena": true,
     "team": "Liverpool",
-    "notes": "Official Liverpool Supporters Club New York. Home base for matchdays.",
+    "notes": "Official Liverpool Supporters Club New York. Home base for matchdays. Liverpool vs Sunderland on Wed 2 Dec 2026, 2:30 PM (Eastern time); doors 2:00 PM.",
     "source": "Official OLSC",
     "tags": [
       "football",
@@ -15759,7 +15759,7 @@
       "fan club"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "Vancity Reds, Manchester United supporters club in Vancouver. Match days at The Blarney Stone, Gastown.",
+    "notes": "Vancity Reds, Manchester United supporters club in Vancouver. Match days at The Blarney Stone, Gastown. Newcastle vs Man Utd on Wed 2 Dec 2026, 1:15 PM (Pacific time).",
     "source": "Instagram @vancityreds",
     "instagram": "@vancityreds",
     "isPena": true,
@@ -16082,6 +16082,372 @@
     "instagram": "@detroitreddevils",
     "isPena": true,
     "team": "Manchester United",
+    "community": false
+  },
+  {
+    "id": "mu-ny-long-acre",
+    "name": "The Long Acre (One United USA)",
+    "city": "New York",
+    "zone": "Times Square",
+    "address": "146 W 47th St, New York, NY 10036 (The Long Acre)",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.75872,
+    "lng": -73.98337,
+    "maps": "https://maps.google.com/?q=The+Long+Acre+146+W+47th+St+New+York",
+    "tags": [
+      "football"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Times Square bar, Manchester United watch parties with One United USA. Newcastle vs Man Utd live on Wed 2 Dec 2026, 3:15 PM (Eastern time), with signed-merch raffles.",
+    "source": "Instagram @longacrenyc",
+    "instagram": "@longacrenyc",
+    "confirmedMatches": [
+      "2026-12-02|Newcastle|Manchester United"
+    ]
+  },
+  {
+    "id": "lafc-tsg-biergarten-la",
+    "name": "LAFC The Tigers Group (Biergarten LA)",
+    "city": "Los Angeles",
+    "zone": "Koreatown",
+    "address": "206 N Western Ave, Los Angeles, CA 90004 (Biergarten)",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.07484,
+    "lng": -118.30916,
+    "maps": "https://maps.google.com/?q=Biergarten+206+N+Western+Ave+Los+Angeles",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "LAFC matches",
+    "notes": "The Tigers Group, LAFC supporters group. MLS Cup playoff watch party St. Louis vs LAFC on Wed 2 Dec 2026, kick-off 5:30 PM (Pacific time), at Biergarten.",
+    "source": "Instagram @lafc_tsg",
+    "instagram": "@lafc_tsg",
+    "isPena": true,
+    "team": "LAFC",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|St. Louis City|LAFC"
+    ]
+  },
+  {
+    "id": "mu-bengaluru-church-street-social",
+    "name": "MUSC Bengaluru (Church Street Social)",
+    "city": "Bengaluru",
+    "zone": "Church Street",
+    "address": "46/1 Church Street, Bengaluru 560001 (Church Street Social)",
+    "sports": [
+      "football"
+    ],
+    "lat": 12.97556,
+    "lng": 77.60389,
+    "maps": "https://maps.google.com/?q=Church+Street+Social+Bengaluru",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Manchester United Supporters Club Bengaluru. Man Utd vs Coventry City screening on Sat 5 Dec 2026, 8:30 PM (India time), at Social, Church Street; free entry, RSVP mandatory.",
+    "source": "Instagram @muscbengaluru",
+    "instagram": "@muscbengaluru",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false
+  },
+  {
+    "id": "niners-dfw-dave-busters-arlington",
+    "name": "DFW Niner Empire (Dave & Buster's Arlington)",
+    "city": "Arlington",
+    "zone": "Texas",
+    "address": "425 Curtis Mathes Way, Arlington, TX 76018 (Dave & Buster's)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 32.68054,
+    "lng": -97.10551,
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster%27s+425+Curtis+Mathes+Way+Arlington+TX",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "49ers games",
+    "notes": "DFW Niner Empire, San Francisco 49ers fan club in Dallas–Fort Worth. Watch parties at Dave & Buster's Arlington (e.g. 49ers vs Vikings, 22 Nov 2026).",
+    "source": "Instagram @theninerempire",
+    "instagram": "@theninerempire",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false
+  },
+  {
+    "id": "arsenal-bangalore-dave-busters",
+    "name": "Arsenal Bangalore (Dave & Buster's Koramangala)",
+    "city": "Bengaluru",
+    "zone": "Koramangala",
+    "address": "1st Floor, Mantri Avenue, KHB Games Village, Koramangala, Bengaluru (Dave & Buster's)",
+    "sports": [
+      "football"
+    ],
+    "lat": 12.94536,
+    "lng": 77.61987,
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster%27s+KHB+Games+Village+Koramangala+Bengaluru",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Bangalore supporters. North London derby Tottenham vs Arsenal on Sun 6 Dec 2026, from 9 PM (kick-off 10 PM India time), at Dave & Buster's Koramangala.",
+    "source": "Instagram @arsenalbangalore",
+    "instagram": "@arsenalbangalore",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
+  },
+  {
+    "id": "liverpool-bigreds-serang-coffee-rider",
+    "name": "Bigreds Serang (Coffee Rider)",
+    "city": "Serang",
+    "zone": "Banten",
+    "address": "Coffee Rider, Serang, Banten, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.12,
+    "lng": 106.1503,
+    "maps": "https://maps.google.com/?q=Coffee+Rider+Serang",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Bigreds Serang, Liverpool fan club. Nobar (watch parties) at Coffee Rider, e.g. Liverpool vs Man Utd on 22 Nov 2026 (23:30 WIB). Approximate pin (Serang city centre).",
+    "source": "Instagram @bigredsserang",
+    "instagram": "@bigredsserang",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false
+  },
+  {
+    "id": "lfc-ny-grafton",
+    "name": "OLSC New York (The Grafton)",
+    "city": "New York",
+    "zone": "East Village",
+    "address": "126 1st Ave, New York, NY 10009 (The Grafton)",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.72725,
+    "lng": -73.98533,
+    "maps": "https://maps.google.com/?q=The+Grafton+126+1st+Ave+New+York",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "OLSC New York partner bar (Liverpool FC Official Supporters Club New York). Liverpool vs Sunderland on Wed 2 Dec 2026, kick-off 2:30 PM (Eastern time); doors 2:00 PM.",
+    "source": "lfcny.org; Instagram @olscny",
+    "instagram": "@olscny",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-02|Liverpool|Sunderland"
+    ]
+  },
+  {
+    "id": "lfc-ny-prost-garden-city",
+    "name": "OLSC New York (Prost Beer & Garten)",
+    "city": "Garden City",
+    "zone": "Long Island",
+    "address": "652 Franklin Ave, Garden City, NY (Prost Beer & Garten)",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.72462,
+    "lng": -73.63407,
+    "maps": "https://maps.google.com/?q=Prost+652+Franklin+Ave+Garden+City+NY",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "OLSC New York partner bar (Liverpool FC Official Supporters Club New York). Liverpool vs Sunderland on Wed 2 Dec 2026, kick-off 2:30 PM (Eastern time); doors 12:15 PM.",
+    "source": "lfcny.org; Instagram @olscny",
+    "instagram": "@olscny",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-02|Liverpool|Sunderland"
+    ]
+  },
+  {
+    "id": "lfc-ny-pub-178-teaneck",
+    "name": "OLSC New York (Pub 178)",
+    "city": "Teaneck",
+    "zone": "New Jersey",
+    "address": "178 Cedar Ln, Teaneck, NJ (Pub 178, former Cottage Bar)",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.88584,
+    "lng": -74.0125,
+    "maps": "https://maps.google.com/?q=Pub+178+Cedar+Ln+Teaneck+NJ",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "OLSC New York partner bar (Liverpool FC Official Supporters Club New York). Liverpool vs Sunderland on Wed 2 Dec 2026, kick-off 2:30 PM (Eastern time); doors 12:00 PM.",
+    "source": "lfcny.org; Instagram @olscny",
+    "instagram": "@olscny",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-02|Liverpool|Sunderland"
+    ]
+  },
+  {
+    "id": "lfc-ny-nottingham-tavern",
+    "name": "OLSC New York (The Nottingham Tavern)",
+    "city": "Hamilton",
+    "zone": "New Jersey",
+    "address": "9 Mercer St, Hamilton Township, NJ 08690 (The Nottingham Tavern)",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.23032,
+    "lng": -74.66126,
+    "maps": "https://maps.google.com/?q=Nottingham+Tavern+9+Mercer+St+Hamilton+NJ",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "OLSC New York partner bar (Liverpool FC Official Supporters Club New York). Liverpool vs Sunderland on Wed 2 Dec 2026, kick-off 2:30 PM (Eastern time); doors 1:00 PM.",
+    "source": "lfcny.org; Instagram @olscny",
+    "instagram": "@olscny",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-02|Liverpool|Sunderland"
+    ]
+  },
+  {
+    "id": "lfc-ny-1840-tavern",
+    "name": "OLSC New York (1840 Tavern)",
+    "city": "West Nyack",
+    "zone": "Rockland County",
+    "address": "1 Strawtown Rd, West Nyack, NY 10994 (1840 Tavern)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.09411,
+    "lng": -73.97262,
+    "maps": "https://maps.google.com/?q=1840+Tavern+1+Strawtown+Rd+West+Nyack+NY",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "OLSC New York partner bar (Liverpool FC Official Supporters Club New York). Liverpool vs Sunderland on Wed 2 Dec 2026, kick-off 2:30 PM (Eastern time); doors 12:00 PM.",
+    "source": "lfcny.org; Instagram @olscny",
+    "instagram": "@olscny",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-02|Liverpool|Sunderland"
+    ]
+  },
+  {
+    "id": "lfc-fort-lauderdale-galway-shawl",
+    "name": "OLSC Fort Lauderdale (The Galway Shawl)",
+    "city": "Fort Lauderdale",
+    "zone": "Florida",
+    "address": "2948 E Commercial Blvd, Fort Lauderdale, FL 33308 (The Galway Shawl)",
+    "sports": [
+      "football"
+    ],
+    "lat": 26.18944,
+    "lng": -80.10727,
+    "maps": "https://maps.google.com/?q=The+Galway+Shawl+2948+E+Commercial+Blvd+Fort+Lauderdale",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "LFC Official Supporters Club Fort Lauderdale. Liverpool vs Sunderland on Wed 2 Dec 2026, 2:30 PM (Eastern time), at The Galway Shawl.",
+    "source": "Instagram @fort_lauderdale_olsc",
+    "instagram": "@fort_lauderdale_olsc",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false
+  },
+  {
+    "id": "forest-south-florida-waxys",
+    "name": "Nottingham Forest South Florida SC (Waxy's Irish Pub)",
+    "city": "Fort Lauderdale",
+    "zone": "Florida",
+    "address": "1095 SE 17th St, Fort Lauderdale, FL 33316 (Waxy's Irish Pub)",
+    "sports": [
+      "football"
+    ],
+    "lat": 26.10061,
+    "lng": -80.13198,
+    "maps": "https://maps.google.com/?q=Waxy%27s+Irish+Pub+1095+SE+17th+St+Fort+Lauderdale",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Nottingham Forest matches",
+    "notes": "Nottingham Forest South Florida Supporters Club. Hull City vs Nottingham Forest on Wed 2 Dec 2026, kick-off 2:30 PM (Eastern time), from 1:30 PM at Waxy's; free pint for Forest fans from the match-day sponsor.",
+    "source": "Instagram @forest_south_florida",
+    "instagram": "@forest_south_florida",
+    "isPena": true,
+    "team": "Nottingham Forest",
+    "community": false
+  },
+  {
+    "id": "barca-pune-aufside",
+    "name": "FCB Pune (Aufside, Millennium Club)",
+    "city": "Pune",
+    "zone": "Wakad",
+    "address": "6th floor, Phoenix Millennium Club, Shankar Kalat Nagar, Wakad, Pune (Aufside)",
+    "sports": [
+      "football"
+    ],
+    "lat": 18.59967,
+    "lng": 73.7581,
+    "maps": "https://maps.google.com/?q=Aufside+Phoenix+Millennium+Club+Wakad+Pune",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barça matches",
+    "notes": "FC Barcelona fan club Pune (Puneri Culers). Champions League Barcelona vs Man City screening on Tue 8 Dec 2026, 11:30 PM onwards (India time), at Aufside.",
+    "source": "Instagram @fcbpune",
+    "instagram": "@fcbpune",
+    "isPena": true,
+    "team": "Barcelona",
     "community": false
   },
   {
