@@ -2432,6 +2432,25 @@
   "community": true
 },
   {
+  "id": "brentford-nyc-bees-red-lion",
+  "name": "NYC Bees (The Red Lion)",
+  "city": "New York",
+  "zone": "Greenwich Village",
+  "address": "151 Bleecker St, New York, NY 10012 (The Red Lion)",
+  "sports": ["football"],
+  "lat": 40.72823,
+  "lng": -73.99948,
+  "maps": "https://maps.google.com/?q=The+Red+Lion+151+Bleecker+St+New+York",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Brentford FC matches",
+  "notes": "NYC Bees, the Brentford FC supporters club in New York (est. 2021). Match days at The Red Lion on Bleecker Street, as announced on the club's Instagram.",
+  "source": "Instagram @brentfordfcnyc",
+  "instagram": "@brentfordfcnyc",
+  "isPena": true,
+  "team": "Brentford",
+  "community": true
+},
+  {
   "id": "chelsea-sf-maddog",
   "name": "SF Bay Area Blues (Mad Dog in the Fog)",
   "city": "San Francisco",
