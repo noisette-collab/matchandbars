@@ -15621,6 +15621,34 @@
     "community": false
   },
   {
+    "id": "palmeiras-toronto-bola",
+    "name": "Porcos in Toronto (Bola Sports Bar)",
+    "city": "Toronto",
+    "zone": "Bloor West / Dufferin",
+    "address": "1026 Bloor St W, Toronto, ON (Bola Sports Bar)",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.6598,
+    "lng": -79.4329,
+    "maps": "https://maps.google.com/?q=Bola+Sports+Bar+1026+Bloor+St+W+Toronto",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Palmeiras matches",
+    "notes": "Porcos in Toronto, Palmeiras supporters club in Toronto since 2021. Brasileirão 2026 Palmeiras vs Coritiba on Wed 2 Dec 2026, 7:30 PM Toronto time (01:30 Madrid time, 3 Dec), at Bola Sports Bar, shown on Premiere.",
+    "source": "Instagram @porcosintoronto",
+    "instagram": "@porcosintoronto",
+    "isPena": true,
+    "team": "Palmeiras",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|Palmeiras|Coritiba"
+    ]
+  },
+  {
     "id": "boca-barcelona-sonora",
     "name": "Consulado Boca Juniors Barcelona (Sonora Sport Tavern)",
     "city": "Barcelona",
@@ -16243,6 +16271,34 @@
     "isPena": true,
     "team": "AS Roma",
     "community": false
+  },
+  {
+    "id": "roma-miami-lostboy",
+    "name": "Roma Club Miami (Lost Boy Dry Goods)",
+    "city": "Miami",
+    "zone": "Downtown",
+    "address": "157 E Flagler St, Miami, FL 33131 (Lost Boy Dry Goods)",
+    "sports": [
+      "football"
+    ],
+    "lat": 25.77428,
+    "lng": -80.19052,
+    "maps": "https://maps.google.com/?q=Lost+Boy+Dry+Goods+157+E+Flagler+St+Miami+FL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "AS Roma matches",
+    "notes": "Roma Club Miami, affiliated with UTR (Unione Tifosi Romanisti). Serie A matchday 14 Bologna vs Roma on Fri 4 Dec 2026, 2:45 PM (Eastern time), at Lost Boy Dry Goods.",
+    "source": "Instagram @asromaclubmiami",
+    "instagram": "@asromaclubmiami",
+    "isPena": true,
+    "team": "AS Roma",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-04|Bologna|Roma"
+    ]
   },
   {
     "id": "rm-salou-pms",
