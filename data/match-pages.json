@@ -1,5 +1,39 @@
 [
   {
+    "match": "2026-12-02|Real Sociedad|Real Madrid",
+    "home": "Real Sociedad",
+    "away": "Real Madrid",
+    "teams": [
+      "Real Sociedad",
+      "Real Madrid"
+    ],
+    "date": "2026-12-02",
+    "time": "19:00",
+    "competition": "La Liga",
+    "city": "Madrid",
+    "page": "real-sociedad-vs-real-madrid-in-madrid.html",
+    "venues": 3,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-02|Real Sociedad|Real Madrid",
+    "home": "Real Sociedad",
+    "away": "Real Madrid",
+    "teams": [
+      "Real Sociedad",
+      "Real Madrid"
+    ],
+    "date": "2026-12-02",
+    "time": "19:00",
+    "competition": "La Liga",
+    "city": "New York",
+    "page": "real-sociedad-vs-real-madrid-in-new-york.html",
+    "venues": 3,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
     "match": "2026-12-02|Liverpool|Sunderland",
     "home": "Liverpool",
     "away": "Sunderland",
