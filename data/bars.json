@@ -11648,6 +11648,32 @@
     "community": false
   },
   {
+    "id": "arsenal-buenos-aires-sullivans",
+    "name": "Arsenal Argentina (Irish Sullivan's, Palermo)",
+    "city": "Buenos Aires",
+    "zone": "Palermo Soho",
+    "address": "Sullivan's Irish Pub, Jorge Luis Borges 1702 (esq. El Salvador), Palermo, C1414 CABA, Argentina",
+    "sports": [
+      "football"
+    ],
+    "lat": -34.5878,
+    "lng": -58.4297,
+    "maps": "https://maps.google.com/?q=Sullivan's+Irish+Pub+Jorge+Luis+Borges+1702+Buenos+Aires",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "irish pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Argentina, the Buenos Aires Gooners. Premier League screenings at Sullivan's Irish Pub in Palermo Soho, e.g. Arsenal vs Manchester City on Sun 29 Nov 2026 (13:00 local time). Check @arsenalargentina for the next screening. Approximate pin.",
+    "source": "Instagram @arsenalargentina",
+    "instagram": "@arsenalargentina",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
+  },
+  {
     "id": "madrid-21",
     "name": "Peña Madridista de São Paulo",
     "city": "São Paulo",
@@ -16020,6 +16046,31 @@
     "notes": "Chelsea Indonesia Supporters Club Regional Bogor. Match screenings at Kopi Nako Bogor Selatan (members 5K, non-members 10K IDR).",
     "source": "Instagram @ciscbgr",
     "instagram": "@ciscbgr",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false
+  },
+  {
+    "id": "chelsea-solo-kopinan-24",
+    "name": "CISC Solo (Kopinan 24 Solo)",
+    "city": "Solo",
+    "zone": "Surakarta, Central Java",
+    "address": "Kopinan 24 Solo (Kopi Klotok 24 Jam), Surakarta, Central Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.5695,
+    "lng": 110.8254,
+    "maps": "https://maps.google.com/?q=Kopinan+24+Solo+Surakarta",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Chelsea Indonesia Supporters Club Solo (@ciscsolo). Nonton bareng (watch parties) at Kopinan 24 Solo (@kopinan24.solo), a 24-hour coffee shop; entry: just order. E.g. Chelsea vs Leeds on 21 Nov 2026 (22:00 WIB). Approximate pin (Solo city centre).",
+    "source": "Instagram @ciscsolo / @kopinan24.solo",
+    "instagram": "@ciscsolo",
     "isPena": true,
     "team": "Chelsea",
     "community": false
