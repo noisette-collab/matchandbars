@@ -15497,6 +15497,34 @@
     "community": false
   },
   {
+    "id": "palmeiras-toronto-bola",
+    "name": "Porcos in Toronto (Bola Sports Bar)",
+    "city": "Toronto",
+    "zone": "Bloor West / Dufferin",
+    "address": "1026 Bloor St W, Toronto, ON (Bola Sports Bar)",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.6598,
+    "lng": -79.4329,
+    "maps": "https://maps.google.com/?q=Bola+Sports+Bar+1026+Bloor+St+W+Toronto",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Palmeiras matches",
+    "notes": "Porcos in Toronto, Palmeiras supporters club in Toronto since 2021. Brasileirão 2026 Palmeiras vs Coritiba on Wed 2 Dec 2026, 7:30 PM Toronto time (01:30 Madrid time, 3 Dec), at Bola Sports Bar, shown on Premiere.",
+    "source": "Instagram @porcosintoronto",
+    "instagram": "@porcosintoronto",
+    "isPena": true,
+    "team": "Palmeiras",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|Palmeiras|Coritiba"
+    ]
+  },
+  {
     "id": "boca-barcelona-sonora",
     "name": "Consulado Boca Juniors Barcelona (Sonora Sport Tavern)",
     "city": "Barcelona",
