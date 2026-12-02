@@ -5517,11 +5517,12 @@
       "football"
     ],
     "bestFor": "LaLiga, tapas and cocktails",
-    "notes": "Tapas, cocktail and sport bar with giant HD screens. Real Sociedad vs Real Madrid live on Wed 2 Dec 2026, 19:00 (Madrid time), announced by the bar; table booking recommended.",
+    "notes": "Tapas, cocktail and sport bar with giant HD screens. Real Sociedad vs Real Madrid (19:00) and Barcelona vs Atlético Madrid (21:30, LaLiga matchday 23) live on Wed 2 Dec 2026 (Madrid time), announced by the bar; table booking recommended.",
     "source": "Instagram @nexo27sportbar",
     "instagram": "@nexo27sportbar",
     "confirmedMatches": [
-      "2026-12-02|Real Sociedad|Real Madrid"
+      "2026-12-02|Real Sociedad|Real Madrid",
+      "2026-12-02|Barcelona|Atlético Madrid"
     ]
   },
   {
@@ -15093,6 +15094,34 @@
     "community": false
   },
   {
+    "id": "chelsea-hyderabad-happy-yard",
+    "name": "Chelsea India Supporters Club – Hyderabad (The Happy Yard)",
+    "city": "Hyderabad",
+    "zone": "Jubilee Hills",
+    "address": "The Happy Yard Bar & Kitchen, Plot 879, CBI Colony, Road 45, Jubilee Hills, Hyderabad",
+    "sports": [
+      "football"
+    ],
+    "lat": 17.42974,
+    "lng": 78.40344,
+    "maps": "https://maps.google.com/?q=The+Happy+Yard+Bar+%26+Kitchen+Road+45+Jubilee+Hills+Hyderabad",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Chelsea India Supporters Club (official CFC supporters club) screening with the Star Sports Select Fan Club. Chelsea vs Liverpool (Premier League) on Sat 5 Dec 2026 at The Happy Yard, Jubilee Hills, from 5 PM IST (kick-off 6 PM IST / 12:30 UK).",
+    "source": "Instagram @chelseaindiaofficial",
+    "instagram": "@chelseaindiaofficial",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-05|Chelsea|Liverpool"
+    ]
+  },
+  {
     "id": "manutd-minsk-backdoor",
     "name": "United Belarus (BackDoor Sports Lounge Bar)",
     "city": "Minsk",
@@ -15842,6 +15871,34 @@
     "community": false
   },
   {
+    "id": "tottenham-port-chester-haven",
+    "name": "Port Chester Spurs (Haven)",
+    "city": "Port Chester",
+    "zone": "Westchester County, NY",
+    "address": "125 N Main St, Port Chester, NY 10573 (Haven)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.00248,
+    "lng": -73.66157,
+    "maps": "https://maps.google.com/?q=Haven+125+N+Main+St+Port+Chester+NY",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Port Chester Spurs, Tottenham Hotspur supporters club (est. 2023). Watch party Spurs vs Fulham (Premier League) on Thu 3 Dec 2026, 3:00 PM ET, at Haven.",
+    "source": "Instagram @portchesterspurs",
+    "instagram": "@portchesterspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|Tottenham|Fulham"
+    ]
+  },
+  {
     "id": "broncos-cdmx-sports-chips",
     "name": "Broncos MX Club Oficial (Sports & Chips)",
     "city": "Mexico City",
@@ -15914,6 +15971,31 @@
     "instagram": "@mufcbham",
     "isPena": true,
     "team": "Manchester United",
+    "community": false
+  },
+  {
+    "id": "tottenham-birmingham-al-harrington",
+    "name": "Central Alabama Spurs (The Harrington Pub)",
+    "city": "Birmingham",
+    "zone": "Alabama",
+    "address": "212 29th St S, Birmingham, AL 35233 (The Harrington Pub, Pepper Place)",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.5166,
+    "lng": -86.79091,
+    "maps": "https://maps.google.com/?q=The+Harrington+Pub+212+29th+St+S+Birmingham+AL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Central Alabama Tottenham Hotspur Supporters Club. Matchday meetup for the North London derby Tottenham vs Arsenal on Sun 6 Dec 2026, 10:30 AM Central, at The Harrington Pub (Pepper Place). All are welcome.",
+    "source": "Instagram @centralalabamahotspur",
+    "instagram": "@centralalabamahotspur",
+    "isPena": true,
+    "team": "Tottenham",
     "community": false
   },
   {
@@ -16675,5 +16757,33 @@
     "isPena": true,
     "team": "Athletic Club",
     "community": false
+  },
+  {
+    "id": "tottenham-hartford-upstate-lounge",
+    "name": "Hartford Spurs (Upstate Lounge & Cafe)",
+    "city": "Hartford",
+    "zone": "Parkville, Hartford, CT",
+    "address": "537 Farmington Ave, Hartford, CT 06105 (Upstate Lounge & Cafe)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.76602,
+    "lng": -72.70999,
+    "maps": "https://maps.google.com/?q=Upstate+Lounge+Cafe+537+Farmington+Ave+Hartford+CT",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Hartford Spurs Supporters Club, Tottenham Hotspur supporters club (est. 2026). Watch party Spurs vs Fulham (Premier League) on Thu 3 Dec 2026, 3:00 PM ET, at Upstate Lounge & Cafe.",
+    "source": "Instagram @hartfordspurs",
+    "instagram": "@hartfordspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|Tottenham|Fulham"
+    ]
   }
 ]
