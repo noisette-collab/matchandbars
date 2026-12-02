@@ -3636,6 +3636,24 @@
   "community": true
 },
   {
+  "id": "bears-puebla-chilis-angelopolis",
+  "name": "Chicago Bears Puebla (Chili's Angelópolis)",
+  "city": "Puebla",
+  "zone": "Angelópolis",
+  "address": "Blvd. del Niño Poblano 2510, Concepción de la Cruz, 72450 Puebla, Pue., Mexico (Chili's, Centro Comercial Angelópolis)",
+  "sports": ["nfl"],
+  "lat": 19.0122,
+  "lng": -98.2254,
+  "maps": "https://maps.google.com/?q=Chilis+Angelopolis+Blvd+del+Nino+Poblano+2510+Puebla",
+  "tags": ["nfl", "peña", "fan club"],
+  "bestFor": "Chicago Bears games",
+  "notes": "Chicago Bears Puebla, Bears fan club in Puebla. Week 13 Bears vs Jaguars on Sun 6 Dec 2026, 12:00 (Puebla time), at Chili's Angelópolis.",
+  "source": "Instagram @comunidadnflmxesto",
+  "isPena": true,
+  "team": "Chicago Bears",
+  "community": false
+},
+  {
   "id": "everton-oliva",
   "name": "The Oliva Everton Supporters Club (The Irish Brewery)",
   "city": "Oliva",
@@ -15603,6 +15621,34 @@
     "community": false
   },
   {
+    "id": "palmeiras-toronto-bola",
+    "name": "Porcos in Toronto (Bola Sports Bar)",
+    "city": "Toronto",
+    "zone": "Bloor West / Dufferin",
+    "address": "1026 Bloor St W, Toronto, ON (Bola Sports Bar)",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.6598,
+    "lng": -79.4329,
+    "maps": "https://maps.google.com/?q=Bola+Sports+Bar+1026+Bloor+St+W+Toronto",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Palmeiras matches",
+    "notes": "Porcos in Toronto, Palmeiras supporters club in Toronto since 2021. Brasileirão 2026 Palmeiras vs Coritiba on Wed 2 Dec 2026, 7:30 PM Toronto time (01:30 Madrid time, 3 Dec), at Bola Sports Bar, shown on Premiere.",
+    "source": "Instagram @porcosintoronto",
+    "instagram": "@porcosintoronto",
+    "isPena": true,
+    "team": "Palmeiras",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|Palmeiras|Coritiba"
+    ]
+  },
+  {
     "id": "boca-barcelona-sonora",
     "name": "Consulado Boca Juniors Barcelona (Sonora Sport Tavern)",
     "city": "Barcelona",
@@ -16219,12 +16265,44 @@
       "fan club"
     ],
     "bestFor": "AS Roma matches",
-    "notes": "Roma Club Philadelphia (est. 2014). Meetup of the month: Derby della Capitale Lazio vs Roma on Sun 13 Dec 2026, 6:30 AM (Eastern time), at Gran Caffè L'Aquila; complimentary caffè e cornetti for active members.",
+    "notes": "Roma Club Philadelphia (est. 2014). Meetup of the month: Derby della Capitale Lazio vs Roma on Sun 13 Dec 2026, 6:30 AM (Eastern time), at Gran Caffè L'Aquila; complimentary caffè e cornetti for active members. Christmas party on Sat 19 Dec 2026: 1:00 PM at Alice Pizza (pizza complimentary for active members, cash bar), then Roma vs Juventus at 2:45 PM (Eastern time) at Gran Caffè L'Aquila.",
     "source": "Instagram @romaclubphiladelphia",
     "instagram": "@romaclubphiladelphia",
     "isPena": true,
     "team": "AS Roma",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-13|Lazio|Roma",
+      "2026-12-19|Roma|Juventus"
+    ]
+  },
+  {
+    "id": "roma-miami-lostboy",
+    "name": "Roma Club Miami (Lost Boy Dry Goods)",
+    "city": "Miami",
+    "zone": "Downtown",
+    "address": "157 E Flagler St, Miami, FL 33131 (Lost Boy Dry Goods)",
+    "sports": [
+      "football"
+    ],
+    "lat": 25.77428,
+    "lng": -80.19052,
+    "maps": "https://maps.google.com/?q=Lost+Boy+Dry+Goods+157+E+Flagler+St+Miami+FL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "AS Roma matches",
+    "notes": "Roma Club Miami, affiliated with UTR (Unione Tifosi Romanisti). Serie A matchday 14 Bologna vs Roma on Fri 4 Dec 2026, 2:45 PM (Eastern time), at Lost Boy Dry Goods.",
+    "source": "Instagram @asromaclubmiami",
+    "instagram": "@asromaclubmiami",
+    "isPena": true,
+    "team": "AS Roma",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-04|Bologna|Roma"
+    ]
   },
   {
     "id": "rm-salou-pms",
