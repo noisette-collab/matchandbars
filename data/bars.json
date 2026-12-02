@@ -12633,20 +12633,21 @@
   },
   {
     "id": "lfc-miami",
-    "name": "OLSC Miami",
+    "name": "OLSC Miami (Mickey Burkes)",
     "city": "Miami",
-    "zone": "Central",
-    "address": "Miami",
+    "zone": "Miami Beach",
+    "address": "1265 Washington Ave, Miami Beach, FL 33139 (Mickey Burkes)",
     "sports": [
       "football"
     ],
-    "lat": 25.761,
-    "lng": -80.191,
-    "maps": "https://maps.google.com/?q=OLSC+Miami",
+    "lat": 25.78408,
+    "lng": -80.1319,
+    "maps": "https://maps.google.com/?q=Mickey+Burkes+1265+Washington+Ave+Miami+Beach+FL",
     "isPena": true,
     "team": "Liverpool",
-    "notes": "Official OLSC Miami.",
-    "source": "Official OLSC",
+    "notes": "Official LFC Supporters Club Miami. Liverpool vs Sunderland on Wed 2 Dec 2026, 2:30 PM (Eastern time), at Mickey Burkes.",
+    "source": "Official OLSC; Instagram @lfcmiami",
+    "instagram": "@lfcmiami",
     "tags": [
       "football",
       "liverpool",
@@ -15911,6 +15912,176 @@
     "instagram": "@greenvillecityzens",
     "isPena": true,
     "team": "Manchester City",
+    "community": false
+  },
+  {
+    "id": "gvl-new-realm",
+    "name": "New Realm Brewing Co. (Greenville)",
+    "city": "Greenville",
+    "zone": "South Carolina",
+    "address": "912 S Main St, Greenville, SC 29601",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.84387,
+    "lng": -82.40764,
+    "maps": "https://maps.google.com/?q=New+Realm+Brewing+912+S+Main+St+Greenville+SC",
+    "tags": [
+      "football"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 1 Dec 2026: Liverpool vs Sunderland Wed 2 Dec 2:30 PM and Chelsea vs Liverpool Sat 5 Dec 7:30 AM (Eastern time).",
+    "source": "Instagram @gvlfanatix",
+    "instagram": "@gvlfanatix",
+    "confirmedMatches": [
+      "2026-12-02|Liverpool|Sunderland",
+      "2026-12-05|Chelsea|Liverpool"
+    ]
+  },
+  {
+    "id": "gvl-bullwinkles",
+    "name": "Bullwinkle's Tavern",
+    "city": "Simpsonville",
+    "zone": "South Carolina",
+    "address": "2613 Woodruff Rd, Simpsonville, SC 29681",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.80662,
+    "lng": -82.22786,
+    "maps": "https://maps.google.com/?q=Bullwinkle%27s+Tavern+2613+Woodruff+Rd+Simpsonville+SC",
+    "tags": [
+      "football"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 1 Dec 2026: Newcastle vs Man Utd Wed 2 Dec 3:15 PM and Man Utd vs Coventry Sat 5 Dec 10:00 AM (Eastern time).",
+    "source": "Instagram @gvlfanatix",
+    "instagram": "@gvlfanatix",
+    "confirmedMatches": [
+      "2026-12-02|Newcastle|Manchester United",
+      "2026-12-05|Manchester United|Coventry"
+    ]
+  },
+  {
+    "id": "gvl-bridgeway",
+    "name": "BridgeWay Brewing Co.",
+    "city": "Mauldin",
+    "zone": "South Carolina",
+    "address": "610 Bridgeway Blvd, Mauldin, SC 29681 (BridgeWay Station)",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.79537,
+    "lng": -82.27768,
+    "maps": "https://maps.google.com/?q=BridgeWay+Brewing+610+Bridgeway+Blvd+Mauldin+SC",
+    "tags": [
+      "football"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 1 Dec 2026: Tottenham vs Fulham Thu 3 Dec 3:00 PM and Tottenham vs Arsenal Sun 6 Dec 11:30 AM (Eastern time).",
+    "source": "Instagram @gvlfanatix",
+    "instagram": "@gvlfanatix",
+    "confirmedMatches": [
+      "2026-12-03|Tottenham|Fulham",
+      "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
+    "id": "gvl-smileys-roxx",
+    "name": "Smiley's on the Roxx",
+    "city": "Greenville",
+    "zone": "South Carolina",
+    "address": "S Main St, West End, Greenville, SC 29601",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.84435,
+    "lng": -82.40548,
+    "maps": "https://maps.google.com/?q=Smiley%27s+on+the+Roxx+Greenville+SC",
+    "tags": [
+      "football"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 1 Dec 2026: Aston Villa vs Crystal Palace Sat 5 Dec 10:00 AM (Eastern time).",
+    "source": "Instagram @gvlfanatix",
+    "instagram": "@gvlfanatix",
+    "confirmedMatches": [
+      "2026-12-05|Aston Villa|Crystal Palace"
+    ]
+  },
+  {
+    "id": "roma-philadelphia-aquila",
+    "name": "Roma Club Philadelphia (Gran Caffè L'Aquila)",
+    "city": "Philadelphia",
+    "zone": "Center City",
+    "address": "1716 Chestnut St, Philadelphia, PA 19103 (Gran Caffè L'Aquila)",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.95146,
+    "lng": -75.16947,
+    "maps": "https://maps.google.com/?q=Gran+Caffe+L%27Aquila+1716+Chestnut+St+Philadelphia",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "AS Roma matches",
+    "notes": "Roma Club Philadelphia (est. 2014). Meetup of the month: Derby della Capitale Lazio vs Roma on Sun 13 Dec 2026, 6:30 AM (Eastern time), at Gran Caffè L'Aquila; complimentary caffè e cornetti for active members.",
+    "source": "Instagram @romaclubphiladelphia",
+    "instagram": "@romaclubphiladelphia",
+    "isPena": true,
+    "team": "AS Roma",
+    "community": false
+  },
+  {
+    "id": "rm-salou-pms",
+    "name": "Peña Madridista Salou",
+    "city": "Salou",
+    "zone": "Tarragona",
+    "address": "Carrer de Guillem de Montcada, 12, 43840 Salou, Tarragona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.07763,
+    "lng": 1.12702,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Madridista+Salou+Carrer+Guillem+de+Montcada+12+Salou",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista Salou, sede in Salou. Real Sociedad vs Real Madrid on Wed 2 Dec 2026, 19:00; the sede opens one hour before.",
+    "source": "Instagram @pmsalou",
+    "instagram": "@pmsalou",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false
+  },
+  {
+    "id": "mu-detroit-sidecar-ferndale",
+    "name": "Detroit Red Devils (Sidecar Slider Bar)",
+    "city": "Ferndale",
+    "zone": "Michigan",
+    "address": "241 W Nine Mile Rd, Ferndale, MI 48220 (Sidecar Slider Bar)",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.45985,
+    "lng": -83.1378,
+    "maps": "https://maps.google.com/?q=Sidecar+Slider+Bar+241+W+Nine+Mile+Rd+Ferndale+MI",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Detroit Red Devils, Manchester United supporters club. Newcastle vs Man Utd watch party on Wed 2 Dec 2026, 3:15 PM (Eastern time), at Sidecar Slider Bar. Approximate pin on W Nine Mile Rd.",
+    "source": "Instagram @detroitreddevils",
+    "instagram": "@detroitreddevils",
+    "isPena": true,
+    "team": "Manchester United",
     "community": false
   },
   {
