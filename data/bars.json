@@ -11629,6 +11629,32 @@
     "community": false
   },
   {
+    "id": "arsenal-buenos-aires-sullivans",
+    "name": "Arsenal Argentina (Irish Sullivan's, Palermo)",
+    "city": "Buenos Aires",
+    "zone": "Palermo Soho",
+    "address": "Sullivan's Irish Pub, Jorge Luis Borges 1702 (esq. El Salvador), Palermo, C1414 CABA, Argentina",
+    "sports": [
+      "football"
+    ],
+    "lat": -34.5878,
+    "lng": -58.4297,
+    "maps": "https://maps.google.com/?q=Sullivan's+Irish+Pub+Jorge+Luis+Borges+1702+Buenos+Aires",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "irish pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Argentina, the Buenos Aires Gooners. Premier League screenings at Sullivan's Irish Pub in Palermo Soho, e.g. Arsenal vs Manchester City on Sun 29 Nov 2026 (13:00 local time). Check @arsenalargentina for the next screening. Approximate pin.",
+    "source": "Instagram @arsenalargentina",
+    "instagram": "@arsenalargentina",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
+  },
+  {
     "id": "madrid-21",
     "name": "Peña Madridista de São Paulo",
     "city": "São Paulo",
