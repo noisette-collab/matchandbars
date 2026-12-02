@@ -41,7 +41,7 @@ Piezas implicadas que deben seguir funcionando juntas:
 
 No cambiar colores, iconos, condiciones ni la leyenda salvo petición explícita.
 
-Otros usos de los mismos colores: `index.html` preselecciona el partido si la URL lleva `?match=fecha|local|visitante` (enlaces "Where to watch" de `places.js`, con `city=` en páginas de ciudad y equipo-en-ciudad). En `places.js › drawMap()` las páginas `{equipo}-in-{ciudad}` pintan en verde las peñas del equipo y en gris el resto de bares; las páginas de equipo, todo en verde.
+Otros usos de los mismos colores: `index.html` preselecciona el partido si la URL lleva `?match=fecha|local|visitante` (enlaces "Where to watch" de `places.js`, con `city=` en páginas de ciudad y equipo-en-ciudad). En `places.js › drawMap()` las páginas `{equipo}-in-{ciudad}` pintan en verde las peñas del equipo y en gris el resto de bares; las páginas de equipo, todo en verde. En las páginas de partido grande (`{local}-vs-{visitante}-in-{ciudad}`, `places.js › renderMatch()`) van en verde los bares que han anunciado el partido y las peñas de ambos equipos, y en gris el resto.
 
 ### 5. Cabecera, navegación y pie consistentes
 Al modificar `<header class="top">`, `<nav>` o `<footer>`, aplicar el mismo cambio en **todos** los `.html` activos:
@@ -66,6 +66,7 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 | `fixtures.html` | Página de partidos (script inline propio) |
 | `data/bars.json` | Fuente principal de locales (`id`, `city`, `lat`, `lng`, `sports`, `isPena`, `team`, `community`…) |
 | `penyas.json` | Peñas por equipo (usadas por las páginas de equipo y el selector) |
+| `data/match-pages.json` | Páginas de partido grande vigentes (las genera `tools/generate_match_pages.py`) |
 | `data/fixtures.json` | Partidos destacados y competiciones del selector (`fixtures.json` en raíz es copia) |
 | `api/fixtures.js` | Función serverless Vercel (TheSportsDB) |
 | `sitemap.xml`, `robots.txt` | SEO |
@@ -74,7 +75,7 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 - JSON válido siempre (sin comentarios ni comas finales); verificar con `python3 -m json.tool archivo.json`.
 - No inventar bares, horarios ni partidos confirmados: solo datos de fuentes públicas.
 - Cada bar necesita `id` único; con `lat`/`lng` aparece en el mapa. La ciudad debe existir en `CITY_CENTERS` de `app.js` para centrar el mapa.
-- Tras cambiar `data/bars.json`, ejecutar `python3 tools/generate_team_city.py && python3 tools/prerender_places.py`. El primero crea/actualiza las páginas `{equipo}-in-{ciudad}.html` (equipos con página y al menos 3 peñas en la misma ciudad), `data/team-city.json` y el sitemap. El segundo reescribe dentro de `#mab-places` (páginas de ciudad y de equipo) la lista estática de bares/peñas y su JSON-LD, que es lo que ve Google sin JavaScript. `places.js` la sustituye por la versión con mapa al cargar.
+- Tras cambiar `data/bars.json` o `data/fixtures.json`, ejecutar `python3 tools/generate_team_city.py && python3 tools/generate_match_pages.py && python3 tools/prerender_places.py`. El primero crea/actualiza las páginas `{equipo}-in-{ciudad}.html` (equipos con página y al menos 3 peñas en la misma ciudad), `data/team-city.json` y el sitemap. `generate_match_pages.py` crea las páginas `{local}-vs-{visitante}-in-{ciudad}.html` de los partidos grandes de los próximos 4 días (ambos equipos top, derbis, Champions con un top o ≥2 bares que lo anuncian), una por ciudad con ≥2 locales relevantes (bares con `confirmedMatches` + peñas de ambos equipos); indexables con ≥3 y hasta que se juega, si no `noindex`; las borra 7 días después del partido y actualiza `data/match-pages.json` y el sitemap. Conviene ejecutarlo también cada pocos días aunque no cambien los datos, para crear las nuevas y retirar las jugadas. `prerender_places.py` reescribe dentro de `#mab-places` (páginas de ciudad y de equipo) la lista estática de bares/peñas y su JSON-LD, que es lo que ve Google sin JavaScript. `places.js` la sustituye por la versión con mapa al cargar.
 
 ## Verificación
 No hay tests ni build. Para probar en local: `python3 -m http.server 8000` y abrir `http://localhost:8000` (solo para pruebas locales; nunca usar `http://` en el código).

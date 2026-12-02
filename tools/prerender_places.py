@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Writes the bar and supporters-club lists into the HTML of city, team and team-in-city pages.
+"""Writes the bar and supporters-club lists into the HTML of city, team and team-in-city pages,
+with links to the upcoming big-match pages (data/match-pages.json, from tools/generate_match_pages.py).
+Big-match pages ({home}-vs-{away}-in-{city}.html) are written whole by their own script and skipped here.
 
 places.js still renders the live version (map, matches, location button) in the
 browser; this static copy is what search engines and visitors without JavaScript see.
@@ -89,10 +91,24 @@ def json_ld(name, items):
     return '\n    <script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 
+def match_links(pages, keep, with_city):
+    """Chips to the upcoming, indexable big-match pages that pass keep()."""
+    from datetime import date
+    today = date.today().isoformat()
+    items = [x for x in pages if not x.get("noindex") and x["date"] >= today and keep(x)]
+    if not items:
+        return ""
+    return ('\n    <h2>Big matches: where to watch</h2>\n    <div class="filters">'
+            + "".join(f'<a class="chip" href="{x["page"]}">{esc(x["home"])} vs {esc(x["away"])}'
+                      + (f" · {esc(x['city'])}" if with_city else "") + "</a>" for x in items) + "</div>")
+
+
 def main():
     bars = json.loads((ROOT / "data" / "bars.json").read_text(encoding="utf-8"))
     tc_file = ROOT / "data" / "team-city.json"
     team_city = json.loads(tc_file.read_text(encoding="utf-8")) if tc_file.exists() else []
+    mp_file = ROOT / "data" / "match-pages.json"
+    match_pages = json.loads(mp_file.read_text(encoding="utf-8")) if mp_file.exists() else []
     for page in sorted(ROOT.glob("*.html")):
         if "base" in page.name or "patron" in page.name:
             continue
@@ -101,6 +117,8 @@ def main():
         if not m:
             continue
         attrs = dict(re.findall(r'data-([a-z]+)="([^"]*)"', m.group(2)))
+        if "match" in attrs:
+            continue
         if "city" in attrs and "team" in attrs:
             city, team = html.unescape(attrs["city"]), html.unescape(attrs["team"])
             label = html.unescape(attrs.get("label", team))
@@ -108,7 +126,8 @@ def main():
                            key=lambda b: not b.get("community"))
             others = sorted([b for b in bars if b.get("city") == city and not (b.get("isPena") and b.get("team") == team)],
                             key=lambda b: (not b.get("community"), bool(b.get("isPena"))))
-            inner = (f'\n    <div class="section-head"><h2>{esc(label)} supporters clubs in {esc(city)}</h2><p>{len(clubs)}</p></div>'
+            inner = (match_links(match_pages, lambda x: x["city"] == city and team in x["teams"], False)
+                     + f'\n    <div class="section-head"><h2>{esc(label)} supporters clubs in {esc(city)}</h2><p>{len(clubs)}</p></div>'
                      f'\n    <div class="grid">' + "".join(card(b, False) for b in clubs) + "\n    </div>"
                      + (f'\n    <div class="section-head"><h2>Other sports bars in {esc(city)}</h2><p>{len(others)}</p></div>'
                         f'\n    <div class="grid">' + "".join(card(b, True) for b in others) + "\n    </div>" if others else "")
@@ -125,7 +144,7 @@ def main():
             title = f"All sports bars and peñas in {esc(city)}"
             ld_name, city_page = f"Sports bars in {city}", True
             links = [x for x in team_city if x["city"] == city]
-            top_html = ""
+            top_html = match_links(match_pages, lambda x: x["city"] == city, False)
             links_html = (f'\n    <p>Where to watch your team in {esc(city)}: '
                           + " · ".join(f'<a href="{x["page"]}">{esc(x["team"])}</a>' for x in links) + "</p>") if links else ""
         elif "team" in attrs:
@@ -140,6 +159,7 @@ def main():
             top_html = (f'\n    <h2>Where to watch {esc(label)} in your city</h2>'
                         f'\n    <div class="filters">'
                         + "".join(f'<a class="chip" href="{x["page"]}">{esc(x["city"])}</a>' for x in links) + "</div>") if links else ""
+            top_html += match_links(match_pages, lambda x: team in x["teams"], True)
         else:
             continue
         if not items:

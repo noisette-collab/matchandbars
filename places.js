@@ -2,6 +2,7 @@
 // City page: <section id="mab-places" data-city="Madrid"></section>
 // Team page: <section id="mab-places" data-team="Everton" data-label="Everton"></section>
 // Team in a city: <section id="mab-places" data-team="Arsenal" data-label="Arsenal" data-city="London"></section> (pages listed in data/team-city.json)
+// Big match in a city: <section id="mab-places" data-match="2026-12-02|Barcelona|Atlético Madrid" data-city="Madrid">…</section> (written by tools/generate_match_pages.py, listed in data/match-pages.json); here only the map is added
 // Team pages can add clubs that are not in bars.json yet with window.mabExtraClubs = [...] (kept only for cities bars.json does not cover).
 (function () {
   const TEAM_PAGES = {
@@ -39,6 +40,22 @@
   function loadTeamCity() {
     if (!teamCityPromise) teamCityPromise = fetch("data/team-city.json").then(r => r.json()).catch(() => []);
     return teamCityPromise;
+  }
+
+  // Pages "Where to watch {home} vs {away} in {city}": [{ match, home, away, teams, date, city, page, noindex? }]
+  let matchPagesPromise = null;
+  function loadMatchPages() {
+    if (!matchPagesPromise) matchPagesPromise = fetch("data/match-pages.json").then(r => r.json()).catch(() => []);
+    return matchPagesPromise;
+  }
+
+  // Links to the upcoming big-match pages that pass the filter
+  function matchPageChips(pages, filter, withCity) {
+    const today = new Date().toISOString().slice(0, 10);
+    const list = pages.filter(x => !x.noindex && x.date >= today && filter(x));
+    if (!list.length) return "";
+    return `<h2>Big matches: where to watch</h2>
+        <div class="filters">${list.map(x => `<a class="chip" href="${x.page}">${esc(x.home)} vs ${esc(x.away)}${withCity ? " · " + esc(x.city) : ""}</a>`).join("")}</div>`;
   }
 
   function esc(s) {
@@ -201,7 +218,7 @@
   }
 
   function renderCity(box, city) {
-    Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity()]).then(([bars, fixtures, teamCity]) => {
+    Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity(), loadMatchPages()]).then(([bars, fixtures, teamCity, matchPages]) => {
       const list = bars.filter(b => b.city === city)
         .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0) || (b.isPena ? 1 : 0) - (a.isPena ? 1 : 0));
       if (!list.length) return;
@@ -209,6 +226,7 @@
       const matches = upcoming(fixtures, m => m.highlight || teams.includes(m.home) || teams.includes(m.away), 7).slice(0, 8);
       const cityLink = "/?city=" + encodeURIComponent(city);
       box.innerHTML = `
+        ${matchPageChips(matchPages, x => x.city === city, false)}
         ${matches.length ? `<h2>Matches this week in ${esc(city)}</h2>${matchList(matches, city)}` : ""}
         ${teams.length ? `<h2>Supporters clubs in ${esc(city)}</h2>
           <p>${teams.map(t => {
@@ -227,7 +245,7 @@
   }
 
   function renderTeam(box, team, label) {
-    Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity()]).then(([bars, fixtures, teamCity]) => {
+    Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity(), loadMatchPages()]).then(([bars, fixtures, teamCity, matchPages]) => {
       const list = mergeClubs(bars.filter(b => b.isPena && b.team === team), window.mabExtraClubs)
         .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0) || String(a.city).localeCompare(String(b.city)));
       const names = FIXTURE_NAMES[team] || [team];
@@ -235,6 +253,7 @@
       const cities = [...new Set(list.map(b => b.city))].filter(c => CITY_PAGES[c]);
       box.innerHTML = `
         ${teamCityChips(teamCity, team, label)}
+        ${matchPageChips(matchPages, x => (x.teams || []).includes(team), true)}
         ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, "")}` : ""}
         <div class="section-head"><h2>${esc(label)} supporters clubs</h2><p>${list.length}</p></div>
         <p><button type="button" id="mab-near" style="background:#c9f31d; color:#000; border:none; padding:10px 18px; border-radius:8px; font-weight:600; cursor:pointer;">Use my location</button> <span id="mab-geo" style="color:#555;"></span></p>
@@ -275,7 +294,7 @@
   }
 
   function renderTeamCity(box, team, label, city) {
-    Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity()]).then(([bars, fixtures, teamCity]) => {
+    Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity(), loadMatchPages()]).then(([bars, fixtures, teamCity, matchPages]) => {
       const clubs = bars.filter(b => b.isPena && b.team === team && b.city === city)
         .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0));
       const others = bars.filter(b => b.city === city && !(b.isPena && b.team === team))
@@ -284,6 +303,7 @@
       const matches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21).slice(0, 5);
       const teamPage = TEAM_PAGES[team], cityPage = CITY_PAGES[city];
       box.innerHTML = `
+        ${matchPageChips(matchPages, x => x.city === city && (x.teams || []).includes(team), false)}
         ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, city)}` : ""}
         <div class="section-head"><h2>${esc(label)} supporters clubs in ${esc(city)}</h2><p>${clubs.length}</p></div>
         <div id="mab-map" class="map"></div>
@@ -298,10 +318,22 @@
     }).catch(() => {});
   }
 
+  // Big-match page: the lists are already in the HTML, add the map (green = announced the match or supporters club of either team)
+  function renderMatch(box, key, city) {
+    Promise.all([loadBars(), loadMatchPages()]).then(([bars, matchPages]) => {
+      const info = matchPages.find(x => x.match === key && x.city === city);
+      const teams = info ? info.teams : key.split("|").slice(1);
+      const showsIt = b => (b.confirmedMatches || []).includes(key) || (b.isPena && teams.includes(b.team));
+      const list = bars.filter(b => b.city === city);
+      drawMap(document.getElementById("mab-map"), list.filter(showsIt).concat(list.filter(b => !showsIt(b)).sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0) || (a.isPena ? 1 : 0) - (b.isPena ? 1 : 0)).slice(0, 12)), showsIt);
+    }).catch(() => {});
+  }
+
   function init() {
     const box = document.getElementById("mab-places");
     if (!box) return;
-    if (box.dataset.city && box.dataset.team) renderTeamCity(box, box.dataset.team, box.dataset.label || box.dataset.team, box.dataset.city);
+    if (box.dataset.match && box.dataset.city) renderMatch(box, box.dataset.match, box.dataset.city);
+    else if (box.dataset.city && box.dataset.team) renderTeamCity(box, box.dataset.team, box.dataset.label || box.dataset.team, box.dataset.city);
     else if (box.dataset.city) renderCity(box, box.dataset.city);
     else if (box.dataset.team) renderTeam(box, box.dataset.team, box.dataset.label || box.dataset.team);
   }
