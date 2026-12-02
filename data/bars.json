@@ -2624,6 +2624,25 @@
   "community": true
 },
   {
+  "id": "arsenal-blueridge-villagegrill",
+  "name": "Blue Ridge Gooners (The Village Grill)",
+  "city": "Roanoke",
+  "zone": "North America",
+  "address": "1802 Memorial Ave SW, Roanoke, VA 24015 (The Village Grill, Grandin Village)",
+  "sports": ["football"],
+  "lat": 37.26602,
+  "lng": -79.97458,
+  "maps": "https://maps.google.com/?q=The+Village+Grill+1802+Memorial+Ave+SW+Roanoke+VA",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Arsenal matches",
+  "notes": "Blue Ridge Gooners, Arsenal supporters club in Roanoke (Virginia). Match days at The Village Grill Restaurant & Tavern in Grandin Village.",
+  "source": "Instagram @blueridgegooners; WDBJ7 (June 2026)",
+  "instagram": "@blueridgegooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true
+},
+  {
   "id": "roma-toronto-bishop",
   "name": "Roma Club Toronto (The Bishop and Belcher)",
   "city": "Toronto",
@@ -3634,6 +3653,24 @@
   "isPena": true,
   "team": "Pittsburgh Steelers",
   "community": true
+},
+  {
+  "id": "bears-puebla-chilis-angelopolis",
+  "name": "Chicago Bears Puebla (Chili's Angelópolis)",
+  "city": "Puebla",
+  "zone": "Angelópolis",
+  "address": "Blvd. del Niño Poblano 2510, Concepción de la Cruz, 72450 Puebla, Pue., Mexico (Chili's, Centro Comercial Angelópolis)",
+  "sports": ["nfl"],
+  "lat": 19.0122,
+  "lng": -98.2254,
+  "maps": "https://maps.google.com/?q=Chilis+Angelopolis+Blvd+del+Nino+Poblano+2510+Puebla",
+  "tags": ["nfl", "peña", "fan club"],
+  "bestFor": "Chicago Bears games",
+  "notes": "Chicago Bears Puebla, Bears fan club in Puebla. Week 13 Bears vs Jaguars on Sun 6 Dec 2026, 12:00 (Puebla time), at Chili's Angelópolis.",
+  "source": "Instagram @comunidadnflmxesto",
+  "isPena": true,
+  "team": "Chicago Bears",
+  "community": false
 },
   {
   "id": "everton-oliva",
@@ -16304,12 +16341,16 @@
       "fan club"
     ],
     "bestFor": "AS Roma matches",
-    "notes": "Roma Club Philadelphia (est. 2014). Meetup of the month: Derby della Capitale Lazio vs Roma on Sun 13 Dec 2026, 6:30 AM (Eastern time), at Gran Caffè L'Aquila; complimentary caffè e cornetti for active members.",
+    "notes": "Roma Club Philadelphia (est. 2014). Meetup of the month: Derby della Capitale Lazio vs Roma on Sun 13 Dec 2026, 6:30 AM (Eastern time), at Gran Caffè L'Aquila; complimentary caffè e cornetti for active members. Christmas party on Sat 19 Dec 2026: 1:00 PM at Alice Pizza (pizza complimentary for active members, cash bar), then Roma vs Juventus at 2:45 PM (Eastern time) at Gran Caffè L'Aquila.",
     "source": "Instagram @romaclubphiladelphia",
     "instagram": "@romaclubphiladelphia",
     "isPena": true,
     "team": "AS Roma",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-13|Lazio|Roma",
+      "2026-12-19|Roma|Juventus"
+    ]
   },
   {
     "id": "roma-miami-lostboy",
