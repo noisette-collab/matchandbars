@@ -40,7 +40,7 @@ async function loadBarConfirmations() {
   if (window.mabRerender) window.mabRerender();
 }
 
-window.mabBarConfirmed = (barId, matchKey) => !!(matchKey && barConfirmations[matchKey] && barConfirmations[matchKey].has(barId));
+window.mabBarConfirmed = (barId, matchKey) => !!(matchKey && ((barConfirmations[matchKey] && barConfirmations[matchKey].has(barId)) || (window.mabStaticConfirmed && window.mabStaticConfirmed(barId, matchKey))));
 window.mabBarMatchDetail = (barId, matchKey) => (matchKey && barConfirmations[matchKey] && barConfirmations[matchKey].get(barId)) || null;
 window.mabBarProfile = (barId) => barProfiles[barId] || null;
 

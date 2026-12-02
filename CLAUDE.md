@@ -28,6 +28,7 @@ Leyenda en `index.html` (`#map-legend`) y lógica en `app.js` + script inline de
 - **Gris** (`grayIcon`): partido seleccionado en `#match-select`, el local no está confirmado.
 - **Verde** (`greenIcon`, `#2ecc40`): local confirmado → `venueData.isPena && teams.includes(venueData.team)`.
   - O bien el propio bar lo ha confirmado desde `for-bars.html` → `window.mabBarConfirmed(venueData.id, window.currentMatchKey)` (Supabase `match_confirmations`, solo fichas aprobadas en `bar_profiles`; clave `fecha|local|visitante`). Esquema en `supabase/bar-owners.sql`.
+  - O bien el bar lo ha anunciado públicamente (flyer, Instagram) → campo `"confirmedMatches": ["fecha|local|visitante"]` en `data/bars.json`; `app.js` crea `window.mabStaticConfirmed` y `community.js › mabBarConfirmed()` lo consulta.
 
 Piezas implicadas que deben seguir funcionando juntas:
 - `app.js › syncMap()` crea los marcadores con `options.venueData` (`isPena`, `team`, `name`, `community`).

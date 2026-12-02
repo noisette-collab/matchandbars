@@ -365,6 +365,10 @@ function nearestCity(lat, lng) {
 async function load() {
   const hasCityParam = new URLSearchParams(location.search).has("city");
   bars = await (await fetch("data/bars.json")).json();
+  // Matches a bar has announced itself (flyer, Instagram): "confirmedMatches": ["fecha|local|visitante"] in bars.json
+  const staticConfirmed = {};
+  bars.forEach(b => (b.confirmedMatches || []).forEach(k => { (staticConfirmed[k] = staticConfirmed[k] || new Set()).add(b.id); }));
+  window.mabStaticConfirmed = (barId, matchKey) => !!(matchKey && staticConfirmed[matchKey] && staticConfirmed[matchKey].has(barId));
   applyStatic();
   fillSelects();
   initMap();
