@@ -15603,6 +15603,34 @@
     "community": false
   },
   {
+    "id": "palmeiras-toronto-bola",
+    "name": "Porcos in Toronto (Bola Sports Bar)",
+    "city": "Toronto",
+    "zone": "Bloor West / Dufferin",
+    "address": "1026 Bloor St W, Toronto, ON (Bola Sports Bar)",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.6598,
+    "lng": -79.4329,
+    "maps": "https://maps.google.com/?q=Bola+Sports+Bar+1026+Bloor+St+W+Toronto",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Palmeiras matches",
+    "notes": "Porcos in Toronto, Palmeiras supporters club in Toronto since 2021. Brasileirão 2026 Palmeiras vs Coritiba on Wed 2 Dec 2026, 7:30 PM Toronto time (01:30 Madrid time, 3 Dec), at Bola Sports Bar, shown on Premiere.",
+    "source": "Instagram @porcosintoronto",
+    "instagram": "@porcosintoronto",
+    "isPena": true,
+    "team": "Palmeiras",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|Palmeiras|Coritiba"
+    ]
+  },
+  {
     "id": "boca-barcelona-sonora",
     "name": "Consulado Boca Juniors Barcelona (Sonora Sport Tavern)",
     "city": "Barcelona",
@@ -16219,12 +16247,16 @@
       "fan club"
     ],
     "bestFor": "AS Roma matches",
-    "notes": "Roma Club Philadelphia (est. 2014). Meetup of the month: Derby della Capitale Lazio vs Roma on Sun 13 Dec 2026, 6:30 AM (Eastern time), at Gran Caffè L'Aquila; complimentary caffè e cornetti for active members.",
+    "notes": "Roma Club Philadelphia (est. 2014). Meetup of the month: Derby della Capitale Lazio vs Roma on Sun 13 Dec 2026, 6:30 AM (Eastern time), at Gran Caffè L'Aquila; complimentary caffè e cornetti for active members. Christmas party on Sat 19 Dec 2026: 1:00 PM at Alice Pizza (pizza complimentary for active members, cash bar), then Roma vs Juventus at 2:45 PM (Eastern time) at Gran Caffè L'Aquila.",
     "source": "Instagram @romaclubphiladelphia",
     "instagram": "@romaclubphiladelphia",
     "isPena": true,
     "team": "AS Roma",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-13|Lazio|Roma",
+      "2026-12-19|Roma|Juventus"
+    ]
   },
   {
     "id": "roma-miami-lostboy",
