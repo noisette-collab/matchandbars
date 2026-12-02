@@ -16975,6 +16975,36 @@
     "community": false
   },
   {
+    "id": "cowboys-monterrey-cachirules",
+    "name": "Cowboys México watch party (Cachirules Sports Bar & Kitchen)",
+    "city": "Monterrey",
+    "zone": "Contry",
+    "address": "Av. Alfonso Reyes 211, Col. Contry, Monterrey, Nuevo León, Mexico (Cachirules Sports Bar & Kitchen)",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 25.6355,
+    "lng": -100.283,
+    "maps": "https://maps.google.com/?q=Cachirules+Sports+Bar+Av.+Alfonso+Reyes+211+Contry+Monterrey",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "sports bar"
+    ],
+    "bestFor": "Dallas Cowboys games",
+    "notes": "Official Cowboys México (@somoscowboys / @cowboysproshop) watch party for Cowboys at Seahawks on Mon 7 Dec 2026: doors 5 PM, kickoff 7:15 PM (Monterrey time), free entry. Cachirules is the sports bar of ex-Tigres player Javier Aquino. Approximate pin.",
+    "source": "Instagram @somoscowboys, @cowboysproshop; El Financiero (address)",
+    "instagram": "@cachirules.mty",
+    "isPena": true,
+    "team": "Dallas Cowboys",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Seattle Seahawks|Dallas Cowboys"
+    ]
+  },
+  {
     "id": "boca-quito-leblon-sport",
     "name": "Consulado Boca Juniors Quito (Leblon Sport)",
     "city": "Quito",
