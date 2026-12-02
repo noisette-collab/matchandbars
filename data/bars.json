@@ -15853,6 +15853,34 @@
     "community": false
   },
   {
+    "id": "tottenham-port-chester-haven",
+    "name": "Port Chester Spurs (Haven)",
+    "city": "Port Chester",
+    "zone": "Westchester County, NY",
+    "address": "125 N Main St, Port Chester, NY 10573 (Haven)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.00248,
+    "lng": -73.66157,
+    "maps": "https://maps.google.com/?q=Haven+125+N+Main+St+Port+Chester+NY",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Port Chester Spurs, Tottenham Hotspur supporters club (est. 2023). Watch party Spurs vs Fulham (Premier League) on Thu 3 Dec 2026, 3:00 PM ET, at Haven.",
+    "source": "Instagram @portchesterspurs",
+    "instagram": "@portchesterspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|Tottenham|Fulham"
+    ]
+  },
+  {
     "id": "broncos-cdmx-sports-chips",
     "name": "Broncos MX Club Oficial (Sports & Chips)",
     "city": "Mexico City",
@@ -16739,5 +16767,33 @@
     "isPena": true,
     "team": "Athletic Club",
     "community": false
+  },
+  {
+    "id": "tottenham-hartford-upstate-lounge",
+    "name": "Hartford Spurs (Upstate Lounge & Cafe)",
+    "city": "Hartford",
+    "zone": "Parkville, Hartford, CT",
+    "address": "537 Farmington Ave, Hartford, CT 06105 (Upstate Lounge & Cafe)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.76602,
+    "lng": -72.70999,
+    "maps": "https://maps.google.com/?q=Upstate+Lounge+Cafe+537+Farmington+Ave+Hartford+CT",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Hartford Spurs Supporters Club, Tottenham Hotspur supporters club (est. 2026). Watch party Spurs vs Fulham (Premier League) on Thu 3 Dec 2026, 3:00 PM ET, at Upstate Lounge & Cafe.",
+    "source": "Instagram @hartfordspurs",
+    "instagram": "@hartfordspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|Tottenham|Fulham"
+    ]
   }
 ]
