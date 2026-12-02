@@ -420,6 +420,12 @@
           "away": "Roma",
           "date": "2026-12-13",
           "time": "11:30"
+        },
+        {
+          "home": "Roma",
+          "away": "Juventus",
+          "date": "2026-12-19",
+          "time": "19:45"
         }
       ]
     },
@@ -777,6 +783,17 @@
         {
           "home": "St. Louis City",
           "away": "LAFC",
+          "date": "2026-12-03",
+          "time": "01:30"
+        }
+      ]
+    },
+    {
+      "name": "Brasileirão",
+      "matches": [
+        {
+          "home": "Palmeiras",
+          "away": "Coritiba",
           "date": "2026-12-03",
           "time": "01:30"
         }
