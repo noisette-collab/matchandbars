@@ -16657,5 +16657,33 @@
     "isPena": true,
     "team": "Athletic Club",
     "community": false
+  },
+  {
+    "id": "tottenham-hartford-upstate-lounge",
+    "name": "Hartford Spurs (Upstate Lounge & Cafe)",
+    "city": "Hartford",
+    "zone": "Parkville, Hartford, CT",
+    "address": "537 Farmington Ave, Hartford, CT 06105 (Upstate Lounge & Cafe)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.76602,
+    "lng": -72.70999,
+    "maps": "https://maps.google.com/?q=Upstate+Lounge+Cafe+537+Farmington+Ave+Hartford+CT",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Hartford Spurs Supporters Club, Tottenham Hotspur supporters club (est. 2026). Watch party Spurs vs Fulham (Premier League) on Thu 3 Dec 2026, 3:00 PM ET, at Upstate Lounge & Cafe.",
+    "source": "Instagram @hartfordspurs",
+    "instagram": "@hartfordspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-03|Tottenham|Fulham"
+    ]
   }
 ]
