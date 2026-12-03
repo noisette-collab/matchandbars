@@ -557,6 +557,39 @@
     "noindex": true
   },
   {
+    "match": "2026-12-05|Brentford|Manchester City",
+    "home": "Brentford",
+    "away": "Manchester City",
+    "teams": [
+      "Brentford",
+      "Manchester City"
+    ],
+    "date": "2026-12-05",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Manchester",
+    "page": "brentford-vs-manchester-city-in-manchester.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-05|Brentford|Manchester City",
+    "home": "Brentford",
+    "away": "Manchester City",
+    "teams": [
+      "Brentford",
+      "Manchester City"
+    ],
+    "date": "2026-12-05",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Grand Rapids",
+    "page": "brentford-vs-manchester-city-in-grand-rapids.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
     "match": "2026-12-06|Tottenham|Arsenal",
     "home": "Tottenham",
     "away": "Arsenal",
