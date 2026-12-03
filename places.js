@@ -212,6 +212,7 @@
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap" }).addTo(map);
     const icons = isGreen ? { green: pin("green"), grey: pin("grey") } : null;
     const markers = pts.map(b => L.marker([b.lat, b.lng], icons ? { icon: isGreen(b) ? icons.green : icons.grey, zIndexOffset: isGreen(b) ? 1000 : 0 } : {}).addTo(map).bindPopup(`<strong>${esc(b.name)}</strong><br>${esc(b.address || b.city)}`));
+    map.mabMarkers = markers;
     map.fitBounds(L.featureGroup(markers).getBounds().pad(0.15), { maxZoom: 14 });
     setTimeout(() => map.invalidateSize(), 200);
     return map;
@@ -262,6 +263,7 @@
         ${cities.length ? `<p>City guides: ${cities.map(c => `<a href="${CITY_PAGES[c]}">${esc(c)}</a>`).join(" · ")}</p>` : ""}`;
       // No city chosen yet: default blue markers, as on the home map with no match selected
       const map = drawMap(document.getElementById("mab-map"), list);
+      cityView(map, bars, list, names, fixtures);
       addJsonLd(label + " supporters clubs", list);
       addEventsJsonLd(matches);
       const near = document.getElementById("mab-near");
@@ -279,6 +281,33 @@
         }
       });
     }).catch(() => {});
+  }
+
+  // Team page map zoomed into a city: same colours as {team}-in-{city} pages.
+  // Green = supporters club of the team or bar that has announced one of its upcoming matches; grey = every other bar in view. Zoomed out: default blue.
+  const CITY_ZOOM = 10;
+  function cityView(map, bars, clubs, names, fixtures) {
+    if (!map) return;
+    const teamKeys = new Set(upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21).map(m => m.date + "|" + m.home + "|" + m.away));
+    const announced = b => (b.confirmedMatches || []).some(k => teamKeys.has(k));
+    const clubNames = new Set(clubs.map(b => String(b.name).toLowerCase()));
+    const icons = { green: pin("green"), grey: pin("grey"), blue: new L.Icon.Default() };
+    let others = null, inCity = null;
+    const update = () => {
+      const zoomed = map.getZoom() >= CITY_ZOOM;
+      if (zoomed === inCity) return;
+      inCity = zoomed;
+      map.mabMarkers.forEach(m => m.setIcon(zoomed ? icons.green : icons.blue).setZIndexOffset(zoomed ? 1000 : 0));
+      if (!zoomed) { if (others) map.removeLayer(others); return; }
+      if (!others) {
+        others = L.layerGroup(bars.filter(b => hasCoords(b) && !clubNames.has(String(b.name).toLowerCase()))
+          .map(b => L.marker([b.lat, b.lng], { icon: announced(b) ? icons.green : icons.grey, zIndexOffset: announced(b) ? 1000 : 0 })
+            .bindPopup(`<strong>${esc(b.name)}</strong><br>${esc(b.address || b.city)}`)));
+      }
+      others.addTo(map);
+    };
+    map.on("zoomend", update);
+    update();
   }
 
   function teamCityChips(teamCity, team, label) {
