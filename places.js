@@ -212,6 +212,7 @@
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap" }).addTo(map);
     const icons = isGreen ? { green: pin("green"), grey: pin("grey") } : null;
     const markers = pts.map(b => L.marker([b.lat, b.lng], icons ? { icon: isGreen(b) ? icons.green : icons.grey, zIndexOffset: isGreen(b) ? 1000 : 0 } : {}).addTo(map).bindPopup(`<strong>${esc(b.name)}</strong><br>${esc(b.address || b.city)}`));
+    map.mabMarkers = markers;
     map.fitBounds(L.featureGroup(markers).getBounds().pad(0.15), { maxZoom: 14 });
     setTimeout(() => map.invalidateSize(), 200);
     return map;
@@ -260,7 +261,9 @@
         <div id="mab-map" class="map"></div>
         <div class="grid" id="mab-grid">${list.map(b => card(b, false)).join("")}</div>
         ${cities.length ? `<p>City guides: ${cities.map(c => `<a href="${CITY_PAGES[c]}">${esc(c)}</a>`).join(" · ")}</p>` : ""}`;
-      const map = drawMap(document.getElementById("mab-map"), list, () => true);
+      // No city chosen yet: default blue markers, as on the home map with no match selected
+      const map = drawMap(document.getElementById("mab-map"), list);
+      cityView(map, bars, list, names, fixtures);
       addJsonLd(label + " supporters clubs", list);
       addEventsJsonLd(matches);
       const near = document.getElementById("mab-near");
@@ -280,6 +283,33 @@
     }).catch(() => {});
   }
 
+  // Team page map zoomed into a city: same colours as {team}-in-{city} pages.
+  // Green = supporters club of the team or bar that has announced one of its upcoming matches; grey = every other bar in view. Zoomed out: default blue.
+  const CITY_ZOOM = 10;
+  function cityView(map, bars, clubs, names, fixtures) {
+    if (!map) return;
+    const teamKeys = new Set(upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21).map(m => m.date + "|" + m.home + "|" + m.away));
+    const announced = b => (b.confirmedMatches || []).some(k => teamKeys.has(k));
+    const clubNames = new Set(clubs.map(b => String(b.name).toLowerCase()));
+    const icons = { green: pin("green"), grey: pin("grey"), blue: new L.Icon.Default() };
+    let others = null, inCity = null;
+    const update = () => {
+      const zoomed = map.getZoom() >= CITY_ZOOM;
+      if (zoomed === inCity) return;
+      inCity = zoomed;
+      map.mabMarkers.forEach(m => m.setIcon(zoomed ? icons.green : icons.blue).setZIndexOffset(zoomed ? 1000 : 0));
+      if (!zoomed) { if (others) map.removeLayer(others); return; }
+      if (!others) {
+        others = L.layerGroup(bars.filter(b => hasCoords(b) && !clubNames.has(String(b.name).toLowerCase()))
+          .map(b => L.marker([b.lat, b.lng], { icon: announced(b) ? icons.green : icons.grey, zIndexOffset: announced(b) ? 1000 : 0 })
+            .bindPopup(`<strong>${esc(b.name)}</strong><br>${esc(b.address || b.city)}`)));
+      }
+      others.addTo(map);
+    };
+    map.on("zoomend", update);
+    update();
+  }
+
   function teamCityChips(teamCity, team, label) {
     const pages = teamCity.filter(x => x.team === team);
     if (!pages.length) return "";
@@ -297,10 +327,15 @@
     Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity(), loadMatchPages()]).then(([bars, fixtures, teamCity, matchPages]) => {
       const clubs = bars.filter(b => b.isPena && b.team === team && b.city === city)
         .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0));
-      const others = bars.filter(b => b.city === city && !(b.isPena && b.team === team))
-        .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0) || (a.isPena ? 1 : 0) - (b.isPena ? 1 : 0));
       const names = FIXTURE_NAMES[team] || [team];
-      const matches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21).slice(0, 5);
+      const teamMatches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21);
+      const matches = teamMatches.slice(0, 5);
+      // Green = supporters club of the team or bar that has announced one of its upcoming matches ("confirmedMatches"); grey = every other bar in the city
+      const teamKeys = new Set(teamMatches.map(m => m.date + "|" + m.home + "|" + m.away));
+      const announced = b => (b.confirmedMatches || []).some(k => teamKeys.has(k));
+      const showsTeam = b => (b.isPena && b.team === team) || announced(b);
+      const others = bars.filter(b => b.city === city && !(b.isPena && b.team === team))
+        .sort((a, b) => (announced(b) ? 1 : 0) - (announced(a) ? 1 : 0) || (b.community ? 1 : 0) - (a.community ? 1 : 0) || (a.isPena ? 1 : 0) - (b.isPena ? 1 : 0));
       const teamPage = TEAM_PAGES[team], cityPage = CITY_PAGES[city];
       box.innerHTML = `
         ${matchPageChips(matchPages, x => x.city === city && (x.teams || []).includes(team), false)}
@@ -312,7 +347,7 @@
         <div class="grid">${others.map(b => card(b, true)).join("")}</div>` : ""}
         <p>${teamPage ? `<a href="${teamPage}">All ${esc(label)} supporters clubs</a>` : ""}${teamPage && cityPage ? " · " : ""}${cityPage ? `<a href="${cityPage}">Sports bars in ${esc(city)}</a>` : ""}</p>
         ${teamCityLinks(teamCity.filter(x => x.city !== city), team, label)}`;
-      drawMap(document.getElementById("mab-map"), clubs.concat(others), b => b.isPena && b.team === team);
+      drawMap(document.getElementById("mab-map"), clubs.concat(others), showsTeam);
       addJsonLd(label + " supporters clubs in " + city, clubs.concat(others));
       addEventsJsonLd(matches);
     }).catch(() => {});

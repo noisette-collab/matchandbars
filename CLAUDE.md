@@ -41,7 +41,7 @@ Piezas implicadas que deben seguir funcionando juntas:
 
 No cambiar colores, iconos, condiciones ni la leyenda salvo petición explícita.
 
-Otros usos de los mismos colores: `index.html` preselecciona el partido si la URL lleva `?match=fecha|local|visitante` (enlaces "Where to watch" de `places.js`, con `city=` en páginas de ciudad y equipo-en-ciudad). En `places.js › drawMap()` las páginas `{equipo}-in-{ciudad}` pintan en verde las peñas del equipo y en gris el resto de bares; las páginas de equipo, todo en verde. En las páginas de partido grande (`{local}-vs-{visitante}-in-{ciudad}`, `places.js › renderMatch()`) van en verde los bares que han anunciado el partido y las peñas de ambos equipos, y en gris el resto.
+Otros usos de los mismos colores: `index.html` preselecciona el partido si la URL lleva `?match=fecha|local|visitante` (enlaces "Where to watch" de `places.js`, con `city=` en páginas de ciudad y equipo-en-ciudad). En `places.js › drawMap()` las páginas `{equipo}-in-{ciudad}` pintan en verde las peñas del equipo y los bares que han anunciado (`confirmedMatches`) alguno de sus próximos partidos, y en gris el resto de bares de la ciudad; las páginas de equipo usan el azul por defecto y, al acercar el mapa a una ciudad (zoom ≥ 10, `places.js › cityView()`), pasan a esos mismos colores: peñas y bares que anuncian un partido del equipo en verde, el resto de bares en gris. En las páginas de partido grande (`{local}-vs-{visitante}-in-{ciudad}`, `places.js › renderMatch()`) van en verde los bares que han anunciado el partido y las peñas de ambos equipos, y en gris el resto.
 
 ### 5. Cabecera, navegación y pie consistentes
 Al modificar `<header class="top">`, `<nav>` o `<footer>`, aplicar el mismo cambio en **todos** los `.html` activos:
