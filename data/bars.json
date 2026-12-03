@@ -17225,5 +17225,59 @@
     "isPena": true,
     "team": "Liverpool",
     "community": false
+  },
+  {
+    "id": "grand-rapids-logans-alley",
+    "name": "Logan's Alley",
+    "city": "Grand Rapids",
+    "zone": "Michigan",
+    "address": "916 Michigan St NE, Grand Rapids, MI 49503, USA",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.96987,
+    "lng": -85.64636,
+    "maps": "https://maps.google.com/?q=Logan's+Alley+916+Michigan+St+NE+Grand+Rapids+MI",
+    "tags": [
+      "football",
+      "bar",
+      "premier league"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Bar on Michigan Street NE, home of the Grand Rapids MCFC Official Supporters on matchdays. Showing Brentford vs Manchester City (Premier League) on Sat 5 Dec 2026 at 3:00 PM (Eastern time), as announced on the supporters club's Instagram.",
+    "source": "Instagram @mancitygrandrapids",
+    "instagram": "@mancitygrandrapids",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-05|Brentford|Manchester City"
+    ]
+  },
+  {
+    "id": "mancity-grand-rapids-logans-alley",
+    "name": "Grand Rapids MCFC Official Supporters (Logan's Alley)",
+    "city": "Grand Rapids",
+    "zone": "Michigan",
+    "address": "916 Michigan St NE, Grand Rapids, MI 49503, USA",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.96987,
+    "lng": -85.64636,
+    "maps": "https://maps.google.com/?q=Logan's+Alley+916+Michigan+St+NE+Grand+Rapids+MI",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Grand Rapids MCFC, the official Manchester City supporters club in Grand Rapids (est. 2018). Watches City games at Logan's Alley; Brentford vs Manchester City on Sat 5 Dec 2026, 3:00 PM (Eastern time).",
+    "source": "Instagram @mancitygrandrapids",
+    "instagram": "@mancitygrandrapids",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-05|Brentford|Manchester City"
+    ]
   }
 ]
