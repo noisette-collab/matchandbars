@@ -141,7 +141,7 @@ def main():
             city = html.unescape(attrs["city"])
             items = sorted([b for b in bars if b.get("city") == city],
                            key=lambda b: (not b.get("community"), not b.get("isPena")))
-            title = f"All sports bars and peñas in {esc(city)}"
+            title = f"All sports bars and supporters clubs in {esc(city)}"
             ld_name, city_page = f"Sports bars in {city}", True
             links = [x for x in team_city if x["city"] == city]
             top_html = match_links(match_pages, lambda x: x["city"] == city, False)
