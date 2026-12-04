@@ -9,8 +9,8 @@ const I18N = {
     maps: "Open in Maps", source: "Public source", nearBtn: "Use my location",
     matchLabel: "Which match do you want to watch?", matchPh: "— Select a match —",
     whereLabel: "Where?", nearOpt: "Near me", topCities: "Top cities", allCities: "All cities",
-    ownTitle: "Do you run a bar or a peña?", ownLead: "Tell us your screens and favourite teams, and confirm this week's matches: you will show in green on the map.",
-    ownLabel: "Bar name", ownPh: "Name, city, WhatsApp", ownBtn: "Send", ownForm: "Confirm your matches →", ctaTitle: "Got a bar or a peña?", ctaText: "Confirm the matches you show and appear in green on the map. Free.", ownMail: "Questions?",
+    ownTitle: "Do you run a bar or a supporters club?", ownLead: "Tell us your screens and favourite teams, and confirm this week's matches: you will show in green on the map.",
+    ownLabel: "Bar name", ownPh: "Name, city, WhatsApp", ownBtn: "Send", ownForm: "Confirm your matches →", ctaTitle: "Got a bar or a supporters club?", ctaText: "Confirm the matches you show and appear in green on the map. Free.", ownMail: "Questions?",
     footer: "Public-source listings. Always check with the venue.",
     footerAbout: "Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.",
   },
@@ -210,7 +210,7 @@ function barInfo(b, detail, isConfirmed) {
     if ((o.platforms || []).length) more.push("TV: " + o.platforms.map(esc).join(", "));
     if ((o.other_sports || []).length) more.push("Also: " + o.other_sports.map(esc).join(", "));
     if ((o.languages || []).length) more.push("🗣 " + o.languages.map(esc).join(", "));
-    if (o.supporters_club) more.push("Peña: " + esc(o.supporters_club));
+    if (o.supporters_club) more.push("Supporters club: " + esc(o.supporters_club));
     if (o.opening_hours) more.push("🕒 " + esc(o.opening_hours));
     if (more.length) lines.push(more.join(" · "));
     const links = [];

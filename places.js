@@ -235,7 +235,7 @@
             const href = tc ? tc.page : TEAM_PAGES[t];
             return href ? `<a href="${href}">${esc(t)}</a>` : esc(t);
           }).join(" · ")}</p>` : ""}
-        <div class="section-head"><h2>All sports bars and peñas in ${esc(city)}</h2><p>${list.length}</p></div>
+        <div class="section-head"><h2>All sports bars and supporters clubs in ${esc(city)}</h2><p>${list.length}</p></div>
         <div id="mab-map" class="map"></div>
         <div class="grid">${list.map(b => card(b, true)).join("")}</div>
         <p><a href="${cityLink}">Open ${esc(city)} on the full map</a></p>`;
