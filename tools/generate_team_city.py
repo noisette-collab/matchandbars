@@ -101,7 +101,7 @@ TEMPLATE = """<!DOCTYPE html>
     </div>
   </section>
   <section class="wrap" id="mab-places" data-team="{team}" data-label="{label}" data-city="{city}"></section>
-  <footer><div class="wrap foot"><span>© 2026 Match &amp; Bars</span></div></footer>
+  <footer><div class="wrap foot"><span>© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="places.js"></script>
 </body>
