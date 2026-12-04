@@ -12,6 +12,7 @@ const I18N = {
     ownTitle: "Do you run a bar or a peña?", ownLead: "Tell us your screens and favourite teams, and confirm this week's matches: you will show in green on the map.",
     ownLabel: "Bar name", ownPh: "Name, city, WhatsApp", ownBtn: "Send", ownForm: "Confirm your matches →", ctaTitle: "Got a bar or a peña?", ctaText: "Confirm the matches you show and appear in green on the map. Free.", ownMail: "Questions?",
     footer: "Public-source listings. Always check with the venue.",
+    footerAbout: "Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.",
   },
   es: {
     navDir: "Directorio", navFix: "Partidos", navOwners: "¿Tienes un bar?",
@@ -26,6 +27,7 @@ const I18N = {
     ownTitle: "¿Tienes un bar o una peña?", ownLead: "Indica tus pantallas y equipos y confirma los partidos de la semana: tu bar saldrá en verde en el mapa.",
     ownLabel: "Nombre del bar", ownPh: "Nombre, ciudad, WhatsApp", ownBtn: "Enviar", ownForm: "Confirma tus partidos →", ctaTitle: "¿Tienes un bar o una peña?", ctaText: "Confirma los partidos que pones y sal en verde en el mapa. Gratis.", ownMail: "¿Dudas?",
     footer: "Datos de fuentes públicas. Verifica con el local.",
+    footerAbout: "Creado en Barcelona en 2026 para ayudar a la gente a encontrar el mejor sitio para ver su partido y disfrutar del deporte en buena compañía.",
   },
   zh: {
     navDir: "目录", navFix: "赛程", navOwners: "我有酒吧",
@@ -40,6 +42,7 @@ const I18N = {
     ownTitle: "你开酒吧吗？", ownLead: "填写屏幕数量和喜欢的球队，确认本周比赛，你的酒吧会在地图上显示为绿色。",
     ownLabel: "店名", ownPh: "店名、城市、WhatsApp", ownBtn: "发送", ownForm: "确认你播放的比赛 →", ctaTitle: "你有酒吧或球迷会吗？", ctaText: "确认你播放的比赛，在地图上显示为绿色。免费。", ownMail: "有问题？",
     footer: "公开来源。请向店家核实。",
+    footerAbout: "2026年创立于巴塞罗那，帮助大家找到观看比赛的最佳去处，与朋友一起享受体育的乐趣。",
   },
 };
 
