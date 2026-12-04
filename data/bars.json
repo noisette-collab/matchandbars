@@ -12589,13 +12589,16 @@
       "barcelona"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona peña #2394 in Baltimore. Meet at The Worthington. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
+    "notes": "Official FC Barcelona peña #2394 in Baltimore. Meet at The Worthington. Barça vs Manchester City (Champions League) on Tue 8 Dec 2026, 3 PM (Eastern time).",
+    "source": "Match & Bars peñas; Instagram @baltimoreblaugrana, @the_worthington",
     "isPena": true,
     "team": "Barcelona",
     "community": true,
     "web": "https://www.baltimoreblaugrana.com/",
-    "instagram": "@baltimoreblaugrana"
+    "instagram": "@baltimoreblaugrana",
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   },
   {
     "id": "barca-talavera-la-real",
@@ -17278,6 +17281,118 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-05|Brentford|Manchester City"
+    ]
+  },
+  {
+    "id": "arsenal-cdmx-crown-hart",
+    "name": "North London Red México (Crown & Hart Public House)",
+    "city": "Mexico City",
+    "zone": "Roma Norte",
+    "address": "Crown & Hart Public House, Monterrey 147, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, Mexico",
+    "sports": [
+      "football"
+    ],
+    "lat": 19.4175,
+    "lng": -99.1642,
+    "maps": "https://maps.google.com/?q=Crown+%26+Hart+Public+House+Monterrey+147+Roma+Norte+CDMX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "North London Red México, Arsenal supporters in Mexico City. Watch parties at Crown & Hart Public House. Tottenham vs Arsenal (Premier League) on Sun 6 Dec 2026, 10:30 AM (Mexico City time).",
+    "source": "Instagram @crownandhartpub",
+    "instagram": "@crownandhartpub",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
+    "id": "realmadrid-seattle-george-dragon",
+    "name": "Peña Madridista Seattle (George & Dragon Pub)",
+    "city": "Seattle",
+    "zone": "Fremont",
+    "address": "The George & Dragon Pub, 206 N 36th St, Seattle, WA 98103 (Fremont)",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.65303,
+    "lng": -122.356147,
+    "maps": "https://maps.google.com/?q=George+and+Dragon+Pub+206+N+36th+St+Seattle",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista Seattle (@madridistas_seattle). Watch parties at The George & Dragon Pub in Fremont. Athletic Club vs Real Madrid (La Liga) on Sun 6 Dec 2026, 7:15 AM (Pacific time).",
+    "source": "Instagram @madridistas_seattle, @georgeanddragon1995",
+    "instagram": "@madridistas_seattle",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Athletic Club|Real Madrid"
+    ]
+  },
+  {
+    "id": "liverpool-bigreds-cirebon-slangit",
+    "name": "Bigreds Cirebon (Slangit Coffee)",
+    "city": "Cirebon",
+    "zone": "Kesambi",
+    "address": "Slangit Coffee, Area Stadion Bima, Sunyaragi, Kesambi, Cirebon, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.730624,
+    "lng": 108.53321,
+    "maps": "https://maps.google.com/?q=Slangit+Coffee+Stadion+Bima+Cirebon",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Big Reds Regional Cirebon, Liverpool supporters. Nonton bareng at Slangit Coffee (Stadion Bima area): Chelsea v Liverpool (Premier League) on Sat 5 Dec 2026, open gate 19:00 WIB. Entry 15K IDR.",
+    "source": "Instagram @bigredscirebon, @slangitcoffee",
+    "instagram": "@bigredscirebon",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-05|Chelsea|Liverpool"
+    ]
+  },
+  {
+    "id": "realmadrid-mumbai-3-wise-monkeys",
+    "name": "Official Bombay Peña (3 Wise Monkeys Khar)",
+    "city": "Mumbai",
+    "zone": "Khar West",
+    "address": "3 Wise Monkeys, 12/A Evergreen, 3rd Road, near Khar Station, Khar West, Mumbai",
+    "sports": [
+      "football"
+    ],
+    "lat": 19.07127,
+    "lng": 72.839786,
+    "maps": "https://maps.google.com/?q=3+Wise+Monkeys+3rd+Road+Khar+West+Mumbai",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Official Bombay Peña (Real Madrid supporters) match screening with WTF! WhatheFootball and Fanball Meet. Arsenal vs Real Madrid (Champions League) on the night of Wed 9 Dec 2026, from 11:59 PM IST; entry only until 1 AM, registration on WTF.",
+    "source": "Instagram @3wisemonkeys_in, @officialbombaypenia, @wtfofficial.in",
+    "instagram": "@officialbombaypenia",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
     ]
   }
 ]
