@@ -22,6 +22,7 @@ const PROFILE_TEXT = ["contact", "opening_hours", "booking_url", "instagram", "w
 const DETAIL_DEFAULT = { sound: true, booking_url: "", min_spend: "", offer: "", crowd: "" };
 
 const $ = (id) => document.getElementById(id);
+const track = (name, params) => { if (typeof window.gtag === "function") window.gtag("event", name, params || {}); };
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const matchKey = (m) => `${m.date}|${m.home}|${m.away}`;
 
@@ -266,6 +267,7 @@ async function save(e) {
     await sb.from("match_confirmations").delete().eq("user_id", session.user.id).eq("bar_id", profile.bar_id);
     savedConfirmed = new Map();
   }
+  const firstSave = !profile;
   profile = up.data;
   const now = snapshot();
   const toAdd = [...now.keys()].filter((k) => savedConfirmed.get(k) !== now.get(k));
@@ -282,6 +284,7 @@ async function save(e) {
     if (del.error) { status.textContent = del.error.message; return; }
   }
   savedConfirmed = now;
+  track("bar_profile_saved", { bar_id: barId, matches_confirmed: confirmed.size, first_save: firstSave });
   renderApproval();
   status.textContent = `Saved ✓ ${confirmed.size} match(es) confirmed. / Guardado ✓ ${confirmed.size} partido(s) confirmado(s).`;
   if (isAdmin()) loadAdmin();
@@ -332,9 +335,10 @@ $("fb-login").onsubmit = async (e) => {
   const st = $("fb-auth-status");
   st.textContent = "…";
   const { error } = await sb.auth.signInWithPassword({ email, password });
-  if (!error) { st.textContent = ""; await refresh(); return; }
+  if (!error) { track("login", { method: "email" }); st.textContent = ""; await refresh(); return; }
   const sign = await sb.auth.signUp({ email, password });
   if (sign.error) { st.textContent = sign.error.message; return; }
+  track("sign_up", { method: "email" });
   st.textContent = sign.data.session
     ? ""
     : "Account created. Check your email to confirm it, then log in. / Cuenta creada: confirma el email y vuelve a entrar.";
