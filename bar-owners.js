@@ -223,6 +223,16 @@ function snapshot() {
   return new Map([...confirmed].map(([k, d]) => [k, JSON.stringify(d)]));
 }
 
+// Locates bars that are not in data/bars.json (OpenStreetMap), so they can show on the map once approved
+async function geocode(q) {
+  try {
+    const r = await fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&q=" + encodeURIComponent(q));
+    const j = await r.json();
+    if (j && j[0]) return { lat: Number(j[0].lat), lng: Number(j[0].lon) };
+  } catch (err) { /* sin ubicación: el admin la ve como pendiente */ }
+  return null;
+}
+
 function cleanUrl(v) {
   const s = String(v || "").trim();
   if (!s) return "";
@@ -237,6 +247,7 @@ async function save(e) {
   const isNew = $("fb-new-bar").checked;
   if (!isNew && !pickedBar) { status.textContent = "Pick your bar or tick “My bar is not listed”. / Elige tu bar o marca “Mi bar no aparece”."; return; }
   if (isNew && !form.bar_name.value.trim()) { status.textContent = "Write the bar name. / Escribe el nombre del bar."; return; }
+  if (isNew && !form.city.value.trim()) { status.textContent = "Write the city. / Escribe la ciudad."; return; }
   const others = form.other_teams.value.split(",").map((t) => t.trim()).filter(Boolean);
   const teams = [...new Set([...[...selectedTeams].filter((t) => TEAMS.includes(t)), ...others])].slice(0, 20);
   let barId;
@@ -260,6 +271,17 @@ async function save(e) {
   PROFILE_TEXT.forEach((f) => { row[f] = form[f].value.trim(); });
   ["booking_url", "website", "photo_url"].forEach((f) => { row[f] = cleanUrl(row[f]); });
   status.textContent = "Saving… / Guardando…";
+  row.lat = null;
+  row.lng = null;
+  if (isNew) {
+    if (profile && profile.lat != null && profile.address === row.address && profile.city === row.city) {
+      row.lat = profile.lat;
+      row.lng = profile.lng;
+    } else {
+      const geo = (row.address && await geocode(row.address + ", " + row.city)) || await geocode(row.bar_name + ", " + row.city) || await geocode(row.city);
+      if (geo) { row.lat = geo.lat; row.lng = geo.lng; }
+    }
+  }
   const up = await sb.from("bar_profiles").upsert(row, { onConflict: "user_id" }).select().single();
   if (up.error) { status.textContent = up.error.message; return; }
   const barChanged = profile && profile.bar_id !== barId;
@@ -302,7 +324,7 @@ async function loadAdmin() {
       <div><strong>${esc(p.bar_name)}</strong> · ${esc(p.city || "")} · ${esc(p.address || "")}<br>
       <span class="fb-muted">${esc(p.contact || "")} · ${p.screens} screens · ${esc((p.favorite_teams || []).join(", "))}<br>
       ${p.instagram ? "IG " + esc(p.instagram) + " · " : ""}${p.website ? esc(p.website) + " · " : ""}${/^https:\/\//i.test(p.photo_url || "") ? `<a href="${esc(p.photo_url)}" target="_blank" rel="noopener">photo</a> · ` : ""}check: ${esc(p.verification || "—")}<br>
-      id: <code>${esc(p.bar_id)}</code>${inDir ? "" : " · not in bars.json yet"}</span></div>
+      id: <code>${esc(p.bar_id)}</code>${inDir ? "" : (p.lat != null ? ` · new bar, shows on the map at <a href="https://www.openstreetmap.org/?mlat=${Number(p.lat)}&mlon=${Number(p.lng)}#map=17/${Number(p.lat)}/${Number(p.lng)}" target="_blank" rel="noopener">this point</a> once approved` : " · new bar without location: add it to bars.json")}</span></div>
       <button type="button" class="fb-btn ${p.approved ? "ghost" : ""}" data-approve="${esc(p.id)}" data-val="${p.approved ? "0" : "1"}">${p.approved ? "Unapprove" : "Approve"}</button>
     </div>`;
   }).join("") || `<p class="fb-muted">No bars yet.</p>`;
@@ -336,14 +358,43 @@ $("fb-login").onsubmit = async (e) => {
   st.textContent = "…";
   const { error } = await sb.auth.signInWithPassword({ email, password });
   if (!error) { track("login", { method: "email" }); st.textContent = ""; await refresh(); return; }
-  const sign = await sb.auth.signUp({ email, password });
-  if (sign.error) { st.textContent = sign.error.message; return; }
+  const sign = await sb.auth.signUp({ email, password, options: { emailRedirectTo: location.origin + "/for-bars" } });
+  const taken = "This email already has an account: wrong password? Use “Forgot your password?”. / Este email ya tiene cuenta: ¿contraseña incorrecta? Usa “¿Has olvidado la contraseña?”.";
+  if (sign.error) { st.textContent = /already|registered/i.test(sign.error.message) ? taken : sign.error.message; return; }
+  if (sign.data.user && Array.isArray(sign.data.user.identities) && !sign.data.user.identities.length) { st.textContent = taken; return; }
   track("sign_up", { method: "email" });
   st.textContent = sign.data.session
     ? ""
     : "Account created. Check your email to confirm it, then log in. / Cuenta creada: confirma el email y vuelve a entrar.";
   await refresh();
 };
+
+$("fb-forgot").onclick = async () => {
+  const email = $("fb-login").email.value.trim();
+  const st = $("fb-auth-status");
+  if (!email) { st.textContent = "Write your email first. / Escribe primero tu email."; return; }
+  st.textContent = "…";
+  const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: location.origin + "/for-bars" });
+  st.textContent = error ? error.message : "Check your email for a link to choose a new password. / Te hemos enviado un enlace para elegir una contraseña nueva.";
+};
+
+$("fb-reset").onsubmit = async (e) => {
+  e.preventDefault();
+  const st = $("fb-reset-status");
+  st.textContent = "…";
+  const { error } = await sb.auth.updateUser({ password: e.target.password.value });
+  if (error) { st.textContent = error.message; return; }
+  st.textContent = "";
+  $("fb-reset-box").hidden = true;
+  await refresh();
+};
+
+sb.auth.onAuthStateChange((event) => {
+  if (event === "PASSWORD_RECOVERY" || /type=recovery/.test(location.hash)) {
+    $("fb-reset-box").hidden = false;
+    $("fb-reset-box").scrollIntoView({ behavior: "smooth" });
+  }
+});
 
 $("fb-logout").onclick = async () => { await sb.auth.signOut(); location.reload(); };
 $("fb-bar-q").oninput = searchBars;

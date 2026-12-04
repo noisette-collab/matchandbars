@@ -31,12 +31,29 @@ let barProfiles = {};
 async function loadBarConfirmations() {
   const [c, p] = await Promise.all([
     sb.from("match_confirmations").select("bar_id,match_key,sound,booking_url,min_spend,offer,crowd"),
-    sb.from("bar_profiles").select("bar_id,screens,favorite_teams,projector,terrace_screen,capacity,food,platforms,other_sports,languages,accessible,kids,dogs,opening_hours,early_opening,booking_url,instagram,website,supporters_club").eq("approved", true),
+    sb.from("bar_profiles").select("bar_id,bar_name,city,address,lat,lng,screens,favorite_teams,projector,terrace_screen,capacity,food,platforms,other_sports,languages,accessible,kids,dogs,opening_hours,early_opening,booking_url,instagram,website,supporters_club").eq("approved", true),
   ]);
   barConfirmations = {};
   (c.data || []).forEach((row) => { (barConfirmations[row.match_key] = barConfirmations[row.match_key] || new Map()).set(row.bar_id, row); });
   barProfiles = {};
   (p.data || []).forEach((row) => { barProfiles[row.bar_id] = row; });
+  // Approved bars that signed up on for-bars.html but are not in data/bars.json yet
+  const ownerBars = (p.data || []).filter((row) => row.lat != null && row.lng != null && row.city).map((row) => ({
+    id: row.bar_id,
+    name: esc(row.bar_name),
+    city: esc(row.city),
+    zone: "",
+    address: esc(row.address),
+    sports: ["football", ...(row.other_sports || []).map((s) => esc(s).toLowerCase())],
+    lat: Number(row.lat),
+    lng: Number(row.lng),
+    maps: "https://maps.google.com/?q=" + encodeURIComponent([row.bar_name, row.address, row.city].filter(Boolean).join(", ")),
+    tags: (row.favorite_teams || []).map(esc),
+    bestFor: esc((row.favorite_teams || []).join(", ")),
+    notes: "",
+    source: "Bar owner · Match &amp; Bars",
+  }));
+  if (window.mabAddOwnerBars) window.mabAddOwnerBars(ownerBars);
   if (window.mabRerender) window.mabRerender();
 }
 
