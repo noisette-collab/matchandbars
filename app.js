@@ -369,6 +369,13 @@ async function load() {
   const hasCityParam = new URLSearchParams(location.search).has("city");
   bars = await (await fetch("data/bars.json")).json();
   mergeOwnerBars();
+  // City chips (#cities): venue count per city, always from the data
+  const cityCounts = {};
+  bars.forEach(b => { if (b.city) cityCounts[b.city] = (cityCounts[b.city] || 0) + 1; });
+  document.querySelectorAll("#cities .chip[data-city]").forEach(a => {
+    const n = cityCounts[a.dataset.city];
+    if (n) a.textContent = `${a.dataset.city} · ${n}`;
+  });
   // Matches a bar has announced itself (flyer, Instagram): "confirmedMatches": ["fecha|local|visitante"] in bars.json
   const staticConfirmed = {};
   bars.forEach(b => (b.confirmedMatches || []).forEach(k => { (staticConfirmed[k] = staticConfirmed[k] || new Set()).add(b.id); }));
