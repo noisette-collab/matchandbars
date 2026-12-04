@@ -637,5 +637,154 @@
     "venues": 2,
     "confirmed": 0,
     "noindex": true
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Barcelona",
+    "page": "barcelona-vs-manchester-city-in-barcelona.html",
+    "venues": 11,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "London",
+    "page": "barcelona-vs-manchester-city-in-london.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Madrid",
+    "page": "barcelona-vs-manchester-city-in-madrid.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Manchester",
+    "page": "barcelona-vs-manchester-city-in-manchester.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Denver",
+    "page": "barcelona-vs-manchester-city-in-denver.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Palma de Mallorca",
+    "page": "barcelona-vs-manchester-city-in-palma-de-mallorca.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Paris",
+    "page": "barcelona-vs-manchester-city-in-paris.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Sevilla",
+    "page": "barcelona-vs-manchester-city-in-sevilla.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-08|Manchester United|RB Leipzig",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "teams": [
+      "Manchester United",
+      "RB Leipzig"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "New York",
+    "page": "manchester-united-vs-rb-leipzig-in-new-york.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
   }
 ]
