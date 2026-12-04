@@ -4903,6 +4903,28 @@
     "web": "https://thegeorgepayne.com"
   },
   {
+    "id": "bcn-braceria-italiana",
+    "name": "La Braceria Italiana",
+    "city": "Barcelona",
+    "zone": "Eixample",
+    "address": "Carrer de València, 153, 08011 Barcelona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.387818,
+    "lng": 2.156646,
+    "maps": "https://maps.google.com/?q=La+Braceria+Italiana+Carrer+de+Valencia+153+Barcelona",
+    "tags": [
+      "football",
+      "sports bar",
+      "italian food"
+    ],
+    "bestFor": "football",
+    "notes": "Sports bar with Italian food (burgers, grilled meat). Screened Barça vs Atlético Madrid on Wed 2 Dec 2026; reservations recommended for big matches (930 644 992).",
+    "source": "Instagram @la_braceria_italiana_barcelona",
+    "instagram": "@la_braceria_italiana_barcelona"
+  },
+  {
     "id": "bcn-belushi",
     "name": "Belushi's Barcelona",
     "city": "Barcelona",
