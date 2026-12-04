@@ -368,6 +368,7 @@ function nearestCity(lat, lng) {
 async function load() {
   const hasCityParam = new URLSearchParams(location.search).has("city");
   bars = await (await fetch("data/bars.json")).json();
+  mergeOwnerBars();
   // Matches a bar has announced itself (flyer, Instagram): "confirmedMatches": ["fecha|local|visitante"] in bars.json
   const staticConfirmed = {};
   bars.forEach(b => (b.confirmedMatches || []).forEach(k => { (staticConfirmed[k] = staticConfirmed[k] || new Set()).add(b.id); }));
@@ -402,5 +403,18 @@ document.querySelectorAll(".langs button").forEach((btn) => {
 });
 
 window.mabRerender = render;
+
+// Approved bars from for-bars.html that are not in data/bars.json (community.js sends them)
+let ownerBars = [];
+function mergeOwnerBars() {
+  const ids = new Set(bars.map((b) => b.id));
+  ownerBars.forEach((b) => { if (!ids.has(b.id)) bars.push(b); });
+}
+window.mabAddOwnerBars = (list) => {
+  ownerBars = list || [];
+  if (!bars.length) return;
+  mergeOwnerBars();
+  fillSelects();
+};
 
 load();
