@@ -344,7 +344,7 @@
       <a class="fixture" href="/?match=2026-12-07%7CRosario%20Central%7CBoca%20Juniors"><div class="date" data-utc="2026-12-07T01:00:00Z">Mon 7 Dec<br>02:00</div><div class="match"><strong>Rosario Central vs Boca Juniors</strong><div class="comp">Liga Profesional</div></div></a>
     </div>
 
-    <p style="margin-top:48px; font-size:0.9rem; color:#666;">Times convert automatically to your local timezone. Always confirm with the venue. Want a bar listed? Email hello@matchandbars.com</p>
+    <p style="margin-top:48px; font-size:0.9rem; color:#666;" id="fixtures-end">Times convert automatically to your local timezone. Always confirm with the venue. Want a bar listed? Email hello@matchandbars.com</p>
   </main>
 
   <footer><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
@@ -352,23 +352,40 @@
   <script>
     (function() {
       const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      const es = (localStorage.getItem('mab-lang') || (navigator.language || '')).slice(0, 2) === 'es';
       const note = document.getElementById('tz-note');
-      if (note) note.textContent = `Times shown in your local timezone (${tz}).`;
+      if (note) note.textContent = es ? `Horas en tu zona horaria local (${tz}).` : `Times shown in your local timezone (${tz}).`;
+      if (es) {
+        document.documentElement.lang = 'es';
+        const nav = document.querySelector('header.top nav');
+        const NAV_ES = { 'Got a bar?': '¿Tienes un bar?', 'Directory': 'Directorio', 'Fixtures': 'Partidos', 'Cities ▾': 'Ciudades ▾', 'Your team ▾': 'Tu equipo ▾',
+          'London': 'Londres', 'New York': 'Nueva York', 'Paris': 'París', 'Dublin': 'Dublín', 'Berlin': 'Berlín', 'Rome': 'Roma',
+          'Amsterdam': 'Ámsterdam', 'Munich': 'Múnich', 'Lisbon': 'Lisboa' };
+        if (nav) nav.querySelectorAll('a, button').forEach(el => { const k = el.textContent.trim(); if (NAV_ES[k]) el.textContent = NAV_ES[k]; });
+        const h1 = document.querySelector('main h1');
+        if (h1) h1.textContent = 'Partidos de la semana';
+        const intro = document.querySelector('main .intro');
+        if (intro) intro.textContent = 'Pulsa en un partido para ver los bares, peñas y consulados cercanos que lo ponen.';
+        const end = document.getElementById('fixtures-end');
+        if (end) end.textContent = 'Las horas se adaptan a tu zona horaria. Confirma siempre con el local. ¿Quieres que aparezca tu bar? Escribe a hello@matchandbars.com';
+        const foot = document.querySelectorAll('footer .foot span');
+        if (foot[0]) foot[0].textContent = '© 2026 Match & Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona';
+        if (foot[1]) foot[1].textContent = 'Creado en Barcelona en 2026 para ayudar a la gente a encontrar el mejor sitio para ver su partido y disfrutar del deporte en buena compañía.';
+      }
 
       const dates = document.querySelectorAll('.date[data-utc]');
       dates.forEach(el => {
         const utc = el.getAttribute('data-utc');
         if (!utc) return;
         const d = new Date(utc);
-        const day = d.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' });
-        const time = d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit', hour12: false });
+        const day = d.toLocaleDateString(es ? 'es-ES' : undefined, { weekday: 'short', day: 'numeric', month: 'short' });
+        const time = d.toLocaleTimeString(es ? 'es-ES' : undefined, { hour: '2-digit', minute: '2-digit', hour12: false });
         el.innerHTML = day + '<br>' + time;
       });
 
       // Competition selector: every section stays in the HTML (SEO); the select only hides the others
       const filter = document.getElementById('comp-filter');
       const select = document.getElementById('comp-select');
-      const es = (localStorage.getItem('mab-lang') || (navigator.language || '')).slice(0, 2) === 'es';
       const ES_TITLES = { 'Highlights': 'Destacados', 'More football': 'Más fútbol' };
       if (es) {
         document.getElementById('comp-label').textContent = 'Competición:';
@@ -381,6 +398,7 @@
         if (!h2 || !list || !list.classList.contains('fixtures')) return;
         const title = h2.textContent.trim();
         sections.push({ title, header, list });
+        if (es && ES_TITLES[title]) h2.textContent = ES_TITLES[title];
         const opt = document.createElement('option');
         opt.value = title;
         opt.textContent = (es && ES_TITLES[title] ? ES_TITLES[title] : title) + ' (' + list.querySelectorAll('.fixture').length + ')';
