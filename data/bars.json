@@ -2414,6 +2414,26 @@
   "confirmedMatches": ["2026-12-06|Schalke|Borussia Dortmund"]
 },
   {
+  "id": "chelsea-chicago-graystone",
+  "name": "Chelsea Chicago (The Graystone Tavern)",
+  "city": "Chicago",
+  "zone": "Wrigleyville",
+  "address": "3441 N Sheffield Ave, Chicago, IL 60657 (The Graystone Tavern)",
+  "sports": ["football"],
+  "lat": 41.94479,
+  "lng": -87.65402,
+  "maps": "https://maps.google.com/?q=The+Graystone+Tavern+3441+N+Sheffield+Ave+Chicago",
+  "tags": ["football", "peña", "fan club", "chelsea"],
+  "bestFor": "Chelsea matches",
+  "notes": "Chelsea Chicago, official Chelsea in America supporters club. Watch parties at The Graystone Tavern. Chelsea vs Liverpool on Sat 5 Dec 2026, 6:30 AM kick-off (doors 6 AM, Chicago time).",
+  "source": "Instagram @chelsea_chicago",
+  "instagram": "@chelsea_chicago",
+  "isPena": true,
+  "team": "Chelsea",
+  "community": true,
+  "confirmedMatches": ["2026-12-05|Chelsea|Liverpool"]
+},
+  {
   "id": "brentford-dallas-mcneals",
   "name": "Brentford FC Dallas (McNeal’s Tavern)",
   "city": "Plano",
@@ -15066,6 +15086,35 @@
     "isPena": true,
     "team": "Barcelona",
     "community": false
+  },
+  {
+    "id": "barca-sf-copacabana",
+    "name": "Penya Barcelonista San Francisco (Copacabana SF)",
+    "city": "San Francisco",
+    "zone": "Excelsior",
+    "address": "Copacabana SF, 358 Ocean Ave, San Francisco, CA 94112",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.72313,
+    "lng": -122.44415,
+    "maps": "https://maps.google.com/?q=Copacabana+SF+358+Ocean+Ave+San+Francisco",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "barcelona"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Penya Barcelonista San Francisco watch party at Copacabana SF (@copacabanasf). Barça vs Celta de Vigo on Sat 5 Dec 2026, 12:00 PM San Francisco time.",
+    "source": "Instagram @copacabanasf",
+    "instagram": "@copacabanasf",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-05|Barcelona|Celta"
+    ]
   },
   {
     "id": "barca-miami-taberna-giralda",

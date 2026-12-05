@@ -384,6 +384,23 @@
     "date": "2026-12-02",
     "time": "21:30",
     "competition": "La Liga",
+    "city": "San Francisco",
+    "page": "barcelona-vs-atletico-madrid-in-san-francisco.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-02|Barcelona|Atlético Madrid",
+    "home": "Barcelona",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Barcelona",
+      "Atlético Madrid"
+    ],
+    "date": "2026-12-02",
+    "time": "21:30",
+    "competition": "La Liga",
     "city": "Sevilla",
     "page": "barcelona-vs-atletico-madrid-in-sevilla.html",
     "venues": 2,
@@ -578,6 +595,38 @@
     "noindex": true
   },
   {
+    "match": "2026-12-05|Barcelona|Celta",
+    "home": "Barcelona",
+    "away": "Celta",
+    "teams": [
+      "Barcelona",
+      "Celta"
+    ],
+    "date": "2026-12-05",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Barcelona",
+    "page": "barcelona-vs-celta-in-barcelona.html",
+    "venues": 11,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-05|Barcelona|Celta",
+    "home": "Barcelona",
+    "away": "Celta",
+    "teams": [
+      "Barcelona",
+      "Celta"
+    ],
+    "date": "2026-12-05",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Madrid",
+    "page": "barcelona-vs-celta-in-madrid.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
     "match": "2026-12-05|Brentford|Manchester City",
     "home": "Brentford",
     "away": "Manchester City",
@@ -592,6 +641,57 @@
     "page": "brentford-vs-manchester-city-in-manchester.html",
     "venues": 3,
     "confirmed": 0
+  },
+  {
+    "match": "2026-12-05|Barcelona|Celta",
+    "home": "Barcelona",
+    "away": "Celta",
+    "teams": [
+      "Barcelona",
+      "Celta"
+    ],
+    "date": "2026-12-05",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "London",
+    "page": "barcelona-vs-celta-in-london.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-05|Barcelona|Celta",
+    "home": "Barcelona",
+    "away": "Celta",
+    "teams": [
+      "Barcelona",
+      "Celta"
+    ],
+    "date": "2026-12-05",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "San Francisco",
+    "page": "barcelona-vs-celta-in-san-francisco.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-05|Barcelona|Celta",
+    "home": "Barcelona",
+    "away": "Celta",
+    "teams": [
+      "Barcelona",
+      "Celta"
+    ],
+    "date": "2026-12-05",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Sevilla",
+    "page": "barcelona-vs-celta-in-sevilla.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-05|Brentford|Manchester City",
@@ -770,6 +870,23 @@
     "competition": "Champions League",
     "city": "Paris",
     "page": "barcelona-vs-manchester-city-in-paris.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "San Francisco",
+    "page": "barcelona-vs-manchester-city-in-san-francisco.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true
