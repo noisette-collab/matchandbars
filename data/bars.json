@@ -16392,6 +16392,35 @@
     "community": false
   },
   {
+    "id": "arsenal-bogor-kopi-nako",
+    "name": "AIS Regional Bogor (Kopi Nako Bogor Selatan)",
+    "city": "Bogor",
+    "zone": "Bogor Selatan",
+    "address": "Kopi Nako Bogor Selatan, Batu Tulis, Bogor Selatan, Bogor, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.62324,
+    "lng": 106.809,
+    "maps": "https://maps.google.com/?q=Kopi+Nako+Batu+Tulis+Bogor+Selatan",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Indonesia Supporters Regional Bogor. Match screenings at Kopi Nako Bogor Selatan. North London derby: Tottenham vs Arsenal on Sun 6 Dec 2026, 23:30 WIB. Entry 25K IDR including a soft drink.",
+    "source": "Instagram @aisbogor",
+    "instagram": "@aisbogor",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
     "id": "chelsea-solo-kopinan-24",
     "name": "CISC Solo (Kopinan 24 Solo)",
     "city": "Solo",
