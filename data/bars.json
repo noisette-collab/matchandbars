@@ -17860,5 +17860,112 @@
     "confirmedMatches": [
       "2026-12-09|Arsenal|Real Madrid"
     ]
+  },
+  {
+    "id": "miami-grails-wynwood",
+    "name": "Grails Miami",
+    "city": "Miami",
+    "zone": "Wynwood",
+    "address": "2800 N Miami Ave, Miami, FL 33127",
+    "sports": [
+      "football"
+    ],
+    "lat": 25.80317,
+    "lng": -80.19532,
+    "maps": "https://maps.google.com/?q=Grails+Miami+2800+N+Miami+Ave",
+    "tags": [
+      "football",
+      "watch party",
+      "champions league"
+    ],
+    "bestFor": "Champions League matches",
+    "notes": "Restaurant and sports bar in Wynwood. Barcelona vs Manchester City watch party on Tue 8 Dec 2026, 3 PM kick-off (Miami time).",
+    "source": "grailsmiami.com (event page)",
+    "isPena": false,
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "london-boxpark-shoreditch",
+    "name": "BOXPARK Shoreditch",
+    "city": "London",
+    "zone": "Shoreditch",
+    "address": "2-10 Bethnal Green Rd, London E1 6GY",
+    "sports": [
+      "football",
+      "premier league"
+    ],
+    "lat": 51.5235,
+    "lng": -0.07627,
+    "maps": "https://maps.google.com/?q=BOXPARK+Shoreditch+2-10+Bethnal+Green+Rd",
+    "tags": [
+      "football",
+      "big screens",
+      "food"
+    ],
+    "bestFor": "Big Champions League nights",
+    "notes": "Street-food and events venue with big screens. Live screening of Barcelona vs Manchester City on Tue 8 Dec 2026, 8 PM (UK time); tickets on Eventbrite.",
+    "source": "Eventbrite (BOXPARK Shoreditch)",
+    "isPena": false,
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "london-boxpark-wembley",
+    "name": "BOXPARK Wembley",
+    "city": "London",
+    "zone": "Wembley",
+    "address": "Olympic Way, Wembley, London HA9 0JT",
+    "sports": [
+      "football",
+      "premier league"
+    ],
+    "lat": 51.5606,
+    "lng": -0.2802,
+    "maps": "https://maps.google.com/?q=BOXPARK+Wembley+Olympic+Way",
+    "tags": [
+      "football",
+      "big screens",
+      "food"
+    ],
+    "bestFor": "Big Champions League nights",
+    "notes": "Street-food and events venue by Wembley Stadium with big screens. Live screening of Barcelona vs Manchester City on Tue 8 Dec 2026, 8 PM (UK time); tickets on Eventbrite.",
+    "source": "Eventbrite (BOXPARK Wembley)",
+    "isPena": false,
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "mancity-raleigh-seven-saturdays",
+    "name": "Manchester City FC Raleigh (R&D Brewing – Seven Saturdays Taproom)",
+    "city": "Raleigh",
+    "zone": "North America",
+    "address": "1399 Capital Blvd, Raleigh, NC 27603 (R&D Brewing – Seven Saturdays Taproom)",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.79992,
+    "lng": -78.63554,
+    "maps": "https://maps.google.com/?q=R%26D+Brewing+Seven+Saturdays+1399+Capital+Blvd+Raleigh",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Official Manchester City supporters club in Raleigh. Free watch party for Barcelona vs Manchester City on Tue 8 Dec 2026, 3 PM (Raleigh time), at R&D Brewing – Seven Saturdays Taproom.",
+    "source": "Oazis (Manchester City FC Raleigh Supporters Chapter)",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   }
 ]
