@@ -2454,6 +2454,26 @@
   "confirmedMatches": ["2026-12-06|Tottenham|Arsenal"]
 },
   {
+  "id": "barca-longbeach-port-city",
+  "name": "LB Culers (Port City Tavern)",
+  "city": "Long Beach",
+  "zone": "California",
+  "address": "Port City Tavern, 4306 E Anaheim St, Long Beach, CA 90804",
+  "sports": ["football"],
+  "lat": 33.78249,
+  "lng": -118.14247,
+  "maps": "https://maps.google.com/?q=Port+City+Tavern+4306+E+Anaheim+St+Long+Beach",
+  "tags": ["football", "peña", "fan club", "barcelona"],
+  "bestFor": "Barcelona matches",
+  "notes": "LB Culers, FC Barcelona supporters club in Long Beach. Watch parties at Port City Tavern (@portcitytavernlb), ages 21+. Barça vs Celta de Vigo on Sat 5 Dec 2026, 12:00 PM kick-off (doors 11:30 AM, Long Beach time).",
+  "source": "Instagram @lbculers",
+  "instagram": "@lbculers",
+  "isPena": true,
+  "team": "Barcelona",
+  "community": true,
+  "confirmedMatches": ["2026-12-05|Barcelona|Celta"]
+},
+  {
   "id": "brentford-dallas-mcneals",
   "name": "Brentford FC Dallas (McNeal’s Tavern)",
   "city": "Plano",
