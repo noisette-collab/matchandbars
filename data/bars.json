@@ -2434,6 +2434,26 @@
   "confirmedMatches": ["2026-12-05|Chelsea|Liverpool"]
 },
   {
+  "id": "spurs-la-greyhound",
+  "name": "LA Spurs (The Greyhound)",
+  "city": "Los Angeles",
+  "zone": "Highland Park",
+  "address": "5570 N Figueroa St, Los Angeles, CA 90042 (The Greyhound Bar & Grill)",
+  "sports": ["football"],
+  "lat": 34.10881,
+  "lng": -118.194,
+  "maps": "https://maps.google.com/?q=The+Greyhound+Bar+Grill+5570+N+Figueroa+St+Los+Angeles",
+  "tags": ["football", "peña", "fan club", "tottenham"],
+  "bestFor": "Tottenham Hotspur matches",
+  "notes": "LA Spurs, Tottenham Hotspur supporters club in Los Angeles. Watch parties at The Greyhound in Highland Park. North London derby: Tottenham vs Arsenal on Sun 6 Dec 2026, 8:30 AM (Los Angeles time).",
+  "source": "Instagram @laspurs",
+  "instagram": "@laspurs",
+  "isPena": true,
+  "team": "Tottenham",
+  "community": true,
+  "confirmedMatches": ["2026-12-06|Tottenham|Arsenal"]
+},
+  {
   "id": "brentford-dallas-mcneals",
   "name": "Brentford FC Dallas (McNeal’s Tavern)",
   "city": "Plano",
