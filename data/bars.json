@@ -2414,6 +2414,124 @@
   "confirmedMatches": ["2026-12-06|Schalke|Borussia Dortmund"]
 },
   {
+  "id": "chelsea-chicago-graystone",
+  "name": "Chelsea Chicago (The Graystone Tavern)",
+  "city": "Chicago",
+  "zone": "Wrigleyville",
+  "address": "3441 N Sheffield Ave, Chicago, IL 60657 (The Graystone Tavern)",
+  "sports": ["football"],
+  "lat": 41.94479,
+  "lng": -87.65402,
+  "maps": "https://maps.google.com/?q=The+Graystone+Tavern+3441+N+Sheffield+Ave+Chicago",
+  "tags": ["football", "peña", "fan club", "chelsea"],
+  "bestFor": "Chelsea matches",
+  "notes": "Chelsea Chicago, official Chelsea in America supporters club. Watch parties at The Graystone Tavern. Chelsea vs Liverpool on Sat 5 Dec 2026, 6:30 AM kick-off (doors 6 AM, Chicago time).",
+  "source": "Instagram @chelsea_chicago",
+  "instagram": "@chelsea_chicago",
+  "isPena": true,
+  "team": "Chelsea",
+  "community": true,
+  "confirmedMatches": ["2026-12-05|Chelsea|Liverpool"]
+},
+  {
+  "id": "chicago-utopian-tailgate",
+  "name": "Utopian Tailgate",
+  "city": "Chicago",
+  "zone": "Old Town",
+  "address": "1610 N Wells St, Chicago, IL 60614",
+  "sports": ["nfl"],
+  "lat": 41.91154,
+  "lng": -87.63483,
+  "maps": "https://maps.google.com/?q=Utopian+Tailgate+1610+N+Wells+St+Chicago",
+  "tags": ["nfl", "watch party", "food", "golf simulator"],
+  "bestFor": "Chicago Bears games",
+  "notes": "Sports bar in Old Town with game-day food, golf simulator and board games. Bears vs Jaguars watch party on Sun 6 Dec 2026, noon kick-off (Chicago time), hosted by Vic Lloyd and Hey Raychh, free entry.",
+  "source": "Instagram @viclloyd",
+  "isPena": false,
+  "community": true,
+  "confirmedMatches": ["2026-12-06|Chicago Bears|Jacksonville Jaguars"]
+},
+  {
+  "id": "spurs-la-greyhound",
+  "name": "LA Spurs (The Greyhound)",
+  "city": "Los Angeles",
+  "zone": "Highland Park",
+  "address": "5570 N Figueroa St, Los Angeles, CA 90042 (The Greyhound Bar & Grill)",
+  "sports": ["football"],
+  "lat": 34.10881,
+  "lng": -118.194,
+  "maps": "https://maps.google.com/?q=The+Greyhound+Bar+Grill+5570+N+Figueroa+St+Los+Angeles",
+  "tags": ["football", "peña", "fan club", "tottenham"],
+  "bestFor": "Tottenham Hotspur matches",
+  "notes": "LA Spurs, Tottenham Hotspur supporters club in Los Angeles. Watch parties at The Greyhound in Highland Park. North London derby: Tottenham vs Arsenal on Sun 6 Dec 2026, 8:30 AM (Los Angeles time).",
+  "source": "Instagram @laspurs",
+  "instagram": "@laspurs",
+  "isPena": true,
+  "team": "Tottenham",
+  "community": true,
+  "confirmedMatches": ["2026-12-06|Tottenham|Arsenal"]
+},
+  {
+  "id": "arsenal-baltimore-livs",
+  "name": "Charm City Gooners (Liv's Tavern)",
+  "city": "Baltimore",
+  "zone": "Federal Hill",
+  "address": "Liv's Tavern, 1113 S Charles St, Baltimore, MD 21230",
+  "sports": ["football"],
+  "lat": 39.27634,
+  "lng": -76.61419,
+  "maps": "https://maps.google.com/?q=Liv%27s+Tavern+1113+S+Charles+St+Baltimore",
+  "tags": ["football", "peña", "fan club", "arsenal"],
+  "bestFor": "Arsenal matches",
+  "notes": "Charm City Gooners, Arsenal supporters club in Baltimore. Watch parties at Liv's Tavern in Federal Hill. North London derby: Tottenham vs Arsenal on Sun 6 Dec 2026, 11:30 AM kick-off (Baltimore time).",
+  "source": "Instagram @charmcitygooners",
+  "instagram": "@charmcitygooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true,
+  "confirmedMatches": ["2026-12-06|Tottenham|Arsenal"]
+},
+  {
+  "id": "barca-longbeach-port-city",
+  "name": "LB Culers (Port City Tavern)",
+  "city": "Long Beach",
+  "zone": "California",
+  "address": "Port City Tavern, 4306 E Anaheim St, Long Beach, CA 90804",
+  "sports": ["football"],
+  "lat": 33.78249,
+  "lng": -118.14247,
+  "maps": "https://maps.google.com/?q=Port+City+Tavern+4306+E+Anaheim+St+Long+Beach",
+  "tags": ["football", "peña", "fan club", "barcelona"],
+  "bestFor": "Barcelona matches",
+  "notes": "LB Culers, FC Barcelona supporters club in Long Beach. Watch parties at Port City Tavern (@portcitytavernlb), ages 21+. Barça vs Celta de Vigo on Sat 5 Dec 2026, 12:00 PM kick-off (doors 11:30 AM, Long Beach time).",
+  "source": "Instagram @lbculers",
+  "instagram": "@lbculers",
+  "isPena": true,
+  "team": "Barcelona",
+  "community": true,
+  "confirmedMatches": ["2026-12-05|Barcelona|Celta"]
+},
+  {
+  "id": "mancity-milwaukee-puddlers",
+  "name": "Cream Cityzens (Puddler's Hall)",
+  "city": "Milwaukee",
+  "zone": "Bay View",
+  "address": "Puddler's Hall, 2461 S St Clair St, Milwaukee, WI 53207",
+  "sports": ["football"],
+  "lat": 42.99876,
+  "lng": -87.89304,
+  "maps": "https://maps.google.com/?q=Puddlers+Hall+2461+S+St+Clair+St+Milwaukee",
+  "tags": ["football", "peña", "fan club", "manchester city"],
+  "bestFor": "Manchester City matches",
+  "notes": "Cream Cityzens, official Manchester City supporters club in Milwaukee (est. 2018). Watch parties at Puddler's Hall (@puddlershall) in Bay View. Brentford vs Manchester City on Sat 5 Dec 2026, 2:00 PM kick-off (Milwaukee time).",
+  "source": "Instagram @creamcityzens",
+  "instagram": "@creamcityzens",
+  "isPena": true,
+  "team": "Manchester City",
+  "community": true,
+  "confirmedMatches": ["2026-12-05|Brentford|Manchester City"]
+},
+  {
   "id": "brentford-dallas-mcneals",
   "name": "Brentford FC Dallas (McNeal’s Tavern)",
   "city": "Plano",
@@ -15068,6 +15186,35 @@
     "community": false
   },
   {
+    "id": "barca-sf-copacabana",
+    "name": "Penya Barcelonista San Francisco (Copacabana SF)",
+    "city": "San Francisco",
+    "zone": "Excelsior",
+    "address": "Copacabana SF, 358 Ocean Ave, San Francisco, CA 94112",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.72313,
+    "lng": -122.44415,
+    "maps": "https://maps.google.com/?q=Copacabana+SF+358+Ocean+Ave+San+Francisco",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "barcelona"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Penya Barcelonista San Francisco watch party at Copacabana SF (@copacabanasf). Barça vs Celta de Vigo on Sat 5 Dec 2026, 12:00 PM San Francisco time.",
+    "source": "Instagram @copacabanasf",
+    "instagram": "@copacabanasf",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-05|Barcelona|Celta"
+    ]
+  },
+  {
     "id": "barca-miami-taberna-giralda",
     "name": "Penya Barcelonista de Miami-Dade (La Taberna Giralda)",
     "city": "Miami",
@@ -15557,12 +15704,15 @@
       "fan club"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Northside Gunners, the north Houston branch of the Houston Arsenal supporters (@htowngooners). Watches matches at Thistle Draft Shop in Spring; Brentford vs Arsenal on Wed 2 Dec 2026, 2:15 PM CT.",
+    "notes": "Northside Gunners, the north Houston branch of the Houston Arsenal supporters (@htowngooners). Watches matches at Thistle Draft Shop in Spring. North London derby: Tottenham vs Arsenal on Sun 6 Dec 2026, 10:30 AM CT.",
     "source": "Instagram @northsidegunnershtx",
     "instagram": "@northsidegunnershtx",
     "isPena": true,
     "team": "Arsenal",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
   },
   {
     "id": "palma-hogans",
@@ -16281,6 +16431,64 @@
     "isPena": true,
     "team": "Chelsea",
     "community": false
+  },
+  {
+    "id": "arsenal-bogor-kopi-nako",
+    "name": "AIS Regional Bogor (Kopi Nako Bogor Selatan)",
+    "city": "Bogor",
+    "zone": "Bogor Selatan",
+    "address": "Kopi Nako Bogor Selatan, Batu Tulis, Bogor Selatan, Bogor, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.62324,
+    "lng": 106.809,
+    "maps": "https://maps.google.com/?q=Kopi+Nako+Batu+Tulis+Bogor+Selatan",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Indonesia Supporters Regional Bogor. Match screenings at Kopi Nako Bogor Selatan. North London derby: Tottenham vs Arsenal on Sun 6 Dec 2026, 23:30 WIB. Entry 25K IDR including a soft drink.",
+    "source": "Instagram @aisbogor",
+    "instagram": "@aisbogor",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
+    "id": "arsenal-jakarta-gayo-agam-88",
+    "name": "Arsenal Indonesia Supporters Jakarta (Gayo Agam 88 Blok M)",
+    "city": "Jakarta",
+    "zone": "Kebayoran Baru",
+    "address": "Gayo Agam 88 Blok M, Jl. Barito II No. 45, RT.2/RW.5, Kramat Pela, Kebayoran Baru, Jakarta Selatan 12160, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.24953,
+    "lng": 106.79685,
+    "maps": "https://maps.google.com/?q=Gayo+Agam+88+Blok+M+Jl.+Barito+II+No.+45+Jakarta",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Indonesia Supporters Jakarta. Match screening at Gayo Agam 88 Blok M (@gayoagam88blokm, Gooners Corner): Tottenham vs Arsenal on Sun 6 Dec 2026, doors 22:30, kick-off 23:30 WIB. Entry 35K members / 40K non-members IDR including a drink.",
+    "source": "Instagram @ais_jkt",
+    "instagram": "@ais_jkt",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
   },
   {
     "id": "chelsea-solo-kopinan-24",
@@ -17100,6 +17308,35 @@
     "isPena": true,
     "team": "Nottingham Forest",
     "community": false
+  },
+  {
+    "id": "arsenal-pune-antisocial",
+    "name": "Arsenal Pune (antiSOCIAL, FC Road)",
+    "city": "Pune",
+    "zone": "Shivajinagar",
+    "address": "antiSOCIAL, Fergusson College Road, Shivajinagar, Pune, Maharashtra 411004",
+    "sports": [
+      "football"
+    ],
+    "lat": 18.5236,
+    "lng": 73.8412,
+    "maps": "https://maps.google.com/?q=antiSOCIAL+FC+Road+Pune",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Pune, official Arsenal supporters club. North London derby screening: Tottenham vs Arsenal on Sun 6 Dec 2026, entry from 9 PM IST, at antiSOCIAL on FC Road. Tickets at arsenalpune.com/tickets. Approximate pin.",
+    "source": "Instagram @arsenalpune",
+    "instagram": "@arsenalpune",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
   },
   {
     "id": "barca-pune-aufside",
