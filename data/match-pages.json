@@ -404,7 +404,8 @@
     "city": "Liverpool",
     "page": "chelsea-vs-liverpool-in-liverpool.html",
     "venues": 5,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-05|Chelsea|Liverpool",
@@ -420,7 +421,8 @@
     "city": "Paris",
     "page": "chelsea-vs-liverpool-in-paris.html",
     "venues": 4,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-05|Chelsea|Liverpool",
@@ -436,7 +438,8 @@
     "city": "London",
     "page": "chelsea-vs-liverpool-in-london.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-05|Chelsea|Liverpool",
@@ -452,7 +455,8 @@
     "city": "New York",
     "page": "chelsea-vs-liverpool-in-new-york.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-05|Chelsea|Liverpool",
@@ -536,7 +540,7 @@
     "city": "Las Vegas",
     "page": "chelsea-vs-liverpool-in-las-vegas.html",
     "venues": 2,
-    "confirmed": 0,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -552,6 +556,23 @@
     "competition": "Premier League",
     "city": "Rome",
     "page": "chelsea-vs-liverpool-in-rome.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-05|Manchester United|Coventry",
+    "home": "Manchester United",
+    "away": "Coventry",
+    "teams": [
+      "Manchester United",
+      "Coventry"
+    ],
+    "date": "2026-12-05",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "manchester-united-vs-coventry-in-new-york.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true
@@ -783,6 +804,536 @@
     "competition": "Champions League",
     "city": "New York",
     "page": "manchester-united-vs-rb-leipzig-in-new-york.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|PSV|Atlético Madrid",
+    "home": "PSV",
+    "away": "Atlético Madrid",
+    "teams": [
+      "PSV",
+      "Atlético Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "London",
+    "page": "psv-vs-atletico-madrid-in-london.html",
+    "venues": 7,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|PSV|Atlético Madrid",
+    "home": "PSV",
+    "away": "Atlético Madrid",
+    "teams": [
+      "PSV",
+      "Atlético Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Madrid",
+    "page": "psv-vs-atletico-madrid-in-madrid.html",
+    "venues": 6,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|PSV|Atlético Madrid",
+    "home": "PSV",
+    "away": "Atlético Madrid",
+    "teams": [
+      "PSV",
+      "Atlético Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Paris",
+    "page": "psv-vs-atletico-madrid-in-paris.html",
+    "venues": 6,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "London",
+    "page": "arsenal-vs-real-madrid-in-london.html",
+    "venues": 5,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|Liverpool|Porto",
+    "home": "Liverpool",
+    "away": "Porto",
+    "teams": [
+      "Liverpool",
+      "Porto"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Liverpool",
+    "page": "liverpool-vs-porto-in-liverpool.html",
+    "venues": 5,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "New York",
+    "page": "arsenal-vs-real-madrid-in-new-york.html",
+    "venues": 4,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|Liverpool|Porto",
+    "home": "Liverpool",
+    "away": "Porto",
+    "teams": [
+      "Liverpool",
+      "Porto"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Paris",
+    "page": "liverpool-vs-porto-in-paris.html",
+    "venues": 4,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Chicago",
+    "page": "arsenal-vs-real-madrid-in-chicago.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Madrid",
+    "page": "arsenal-vs-real-madrid-in-madrid.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|Liverpool|Porto",
+    "home": "Liverpool",
+    "away": "Porto",
+    "teams": [
+      "Liverpool",
+      "Porto"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "London",
+    "page": "liverpool-vs-porto-in-london.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|Liverpool|Porto",
+    "home": "Liverpool",
+    "away": "Porto",
+    "teams": [
+      "Liverpool",
+      "Porto"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "New York",
+    "page": "liverpool-vs-porto-in-new-york.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|PSV|Atlético Madrid",
+    "home": "PSV",
+    "away": "Atlético Madrid",
+    "teams": [
+      "PSV",
+      "Atlético Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Berlin",
+    "page": "psv-vs-atletico-madrid-in-berlin.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|PSV|Atlético Madrid",
+    "home": "PSV",
+    "away": "Atlético Madrid",
+    "teams": [
+      "PSV",
+      "Atlético Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Milan",
+    "page": "psv-vs-atletico-madrid-in-milan.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|PSV|Atlético Madrid",
+    "home": "PSV",
+    "away": "Atlético Madrid",
+    "teams": [
+      "PSV",
+      "Atlético Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Rome",
+    "page": "psv-vs-atletico-madrid-in-rome.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Austin",
+    "page": "arsenal-vs-real-madrid-in-austin.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Barcelona",
+    "page": "arsenal-vs-real-madrid-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Buenos Aires",
+    "page": "arsenal-vs-real-madrid-in-buenos-aires.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Los Angeles",
+    "page": "arsenal-vs-real-madrid-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Mexico City",
+    "page": "arsenal-vs-real-madrid-in-mexico-city.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Miami",
+    "page": "arsenal-vs-real-madrid-in-miami.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Paris",
+    "page": "arsenal-vs-real-madrid-in-paris.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Rome",
+    "page": "arsenal-vs-real-madrid-in-rome.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "San Francisco",
+    "page": "arsenal-vs-real-madrid-in-san-francisco.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Seattle",
+    "page": "arsenal-vs-real-madrid-in-seattle.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Liverpool|Porto",
+    "home": "Liverpool",
+    "away": "Porto",
+    "teams": [
+      "Liverpool",
+      "Porto"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Atlanta",
+    "page": "liverpool-vs-porto-in-atlanta.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Liverpool|Porto",
+    "home": "Liverpool",
+    "away": "Porto",
+    "teams": [
+      "Liverpool",
+      "Porto"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Cape Town",
+    "page": "liverpool-vs-porto-in-cape-town.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Liverpool|Porto",
+    "home": "Liverpool",
+    "away": "Porto",
+    "teams": [
+      "Liverpool",
+      "Porto"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Lagos",
+    "page": "liverpool-vs-porto-in-lagos.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Liverpool|Porto",
+    "home": "Liverpool",
+    "away": "Porto",
+    "teams": [
+      "Liverpool",
+      "Porto"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Rome",
+    "page": "liverpool-vs-porto-in-rome.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|PSV|Atlético Madrid",
+    "home": "PSV",
+    "away": "Atlético Madrid",
+    "teams": [
+      "PSV",
+      "Atlético Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Düsseldorf",
+    "page": "psv-vs-atletico-madrid-in-dusseldorf.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|PSV|Atlético Madrid",
+    "home": "PSV",
+    "away": "Atlético Madrid",
+    "teams": [
+      "PSV",
+      "Atlético Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Frankfurt",
+    "page": "psv-vs-atletico-madrid-in-frankfurt.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|PSV|Atlético Madrid",
+    "home": "PSV",
+    "away": "Atlético Madrid",
+    "teams": [
+      "PSV",
+      "Atlético Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Granada",
+    "page": "psv-vs-atletico-madrid-in-granada.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|PSV|Atlético Madrid",
+    "home": "PSV",
+    "away": "Atlético Madrid",
+    "teams": [
+      "PSV",
+      "Atlético Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Munich",
+    "page": "psv-vs-atletico-madrid-in-munich.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true
