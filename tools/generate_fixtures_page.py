@@ -51,7 +51,8 @@ def fixture_link(m, competition):
     label = local.strftime("%a ") + str(local.day) + local.strftime(" %b<br>%H:%M")
     name = f'{m["home"]} vs {m["away"]}'
     team = next((TEAM_PARAM[t] for t in (m["home"], m["away"]) if t in TEAM_PARAM), None)
-    href = "/?" + (f"team={team}&" if team else "") + "match=" + quote(ascii_fold(name), safe="/")
+    # Same key as the home match selector and places.js: ?match=fecha|local|visitante
+    href = "/?" + (f"team={team}&amp;" if team else "") + "match=" + quote(f'{m["date"]}|{m["home"]}|{m["away"]}', safe="")
     return (
         f'      <a class="fixture" href="{href}"><div class="date" data-utc="{utc.strftime("%Y-%m-%dT%H:%M:%SZ")}">'
         f'{label}</div><div class="match"><strong>{html.escape(name, quote=False)}</strong>'
