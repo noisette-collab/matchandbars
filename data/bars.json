@@ -2512,6 +2512,26 @@
   "confirmedMatches": ["2026-12-05|Barcelona|Celta"]
 },
   {
+  "id": "mancity-milwaukee-puddlers",
+  "name": "Cream Cityzens (Puddler's Hall)",
+  "city": "Milwaukee",
+  "zone": "Bay View",
+  "address": "Puddler's Hall, 2461 S St Clair St, Milwaukee, WI 53207",
+  "sports": ["football"],
+  "lat": 42.99876,
+  "lng": -87.89304,
+  "maps": "https://maps.google.com/?q=Puddlers+Hall+2461+S+St+Clair+St+Milwaukee",
+  "tags": ["football", "peña", "fan club", "manchester city"],
+  "bestFor": "Manchester City matches",
+  "notes": "Cream Cityzens, official Manchester City supporters club in Milwaukee (est. 2018). Watch parties at Puddler's Hall (@puddlershall) in Bay View. Brentford vs Manchester City on Sat 5 Dec 2026, 2:00 PM kick-off (Milwaukee time).",
+  "source": "Instagram @creamcityzens",
+  "instagram": "@creamcityzens",
+  "isPena": true,
+  "team": "Manchester City",
+  "community": true,
+  "confirmedMatches": ["2026-12-05|Brentford|Manchester City"]
+},
+  {
   "id": "brentford-dallas-mcneals",
   "name": "Brentford FC Dallas (McNeal’s Tavern)",
   "city": "Plano",
