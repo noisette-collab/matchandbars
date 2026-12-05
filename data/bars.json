@@ -9639,6 +9639,118 @@
     "source": "Real Madrid"
   },
   {
+    "id": "newcastle-tokyo-2nd-half",
+    "name": "Japan Mags (British Pub 2nd Half, Takadanobaba)",
+    "city": "Tokyo",
+    "zone": "Takadanobaba, Shinjuku",
+    "address": "British Pub 2nd Half, Domus Sani Yanagawa 3F, 3-2-13 Takadanobaba, Shinjuku-ku, Tokyo 169-0075, Japan",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.71436,
+    "lng": 139.70329,
+    "maps": "https://maps.google.com/?q=British+Pub+2ND+HALF+3-2-13+Takadanobaba+Shinjuku+Tokyo",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "british pub"
+    ],
+    "bestFor": "Newcastle United matches",
+    "notes": "Japan Mags, the Newcastle United supporters club in Japan. Official Tokyo watch party at British Pub 2nd Half (@2ndhalf_britishpub), 1 min from Takadanobaba station, for Newcastle vs Sunderland on Sun 6 Dec 2026, 23:00 JST.",
+    "source": "Instagram @japanmags",
+    "instagram": "@japanmags",
+    "isPena": true,
+    "team": "Newcastle",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Newcastle|Sunderland"
+    ]
+  },
+  {
+    "id": "newcastle-nagoya-hub-meieki",
+    "name": "Japan Mags (HUB Meieki 4-chome, Nagoya)",
+    "city": "Nagoya",
+    "zone": "Meieki, Nakamura",
+    "address": "HUB Meieki 4-chome, Cosmos Meieki East 1F, 4-5-15 Meieki, Nakamura-ku, Nagoya, Aichi 450-0002, Japan",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.17101,
+    "lng": 136.88615,
+    "maps": "https://maps.google.com/?q=HUB+Meieki+4-chome+4-5-15+Meieki+Nagoya",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "british pub"
+    ],
+    "bestFor": "Newcastle United matches",
+    "notes": "Japan Mags, the Newcastle United supporters club in Japan. Official Nagoya watch party at HUB Meieki 4-chome (@hub_nagoya), 2 min from Nagoya station, for Newcastle vs Sunderland on Sun 6 Dec 2026, 23:00 JST.",
+    "source": "Instagram @japanmags",
+    "instagram": "@japanmags",
+    "isPena": true,
+    "team": "Newcastle",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Newcastle|Sunderland"
+    ]
+  },
+  {
+    "id": "newcastle-kumamoto-bar-alegrias",
+    "name": "Japan Mags (Bar Alegrias, Kumamoto)",
+    "city": "Kumamoto",
+    "zone": "Shimotori, Chuo-ku",
+    "address": "Bar Alegrias, 3rd Moriyama Bldg 5F, 1-2-8 Shimotori, Chuo-ku, Kumamoto 860-0807, Japan",
+    "sports": [
+      "football"
+    ],
+    "lat": 32.80223,
+    "lng": 130.70819,
+    "maps": "https://maps.google.com/?q=Bar+Alegrias+1-2-8+Shimotori+Kumamoto",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "sports bar"
+    ],
+    "bestFor": "Newcastle United matches",
+    "notes": "Japan Mags, the Newcastle United supporters club in Japan. Official Kumamoto watch party at Bar Alegrias (@bar_alegrias), a football bar showing the Premier League, Serie A, LaLiga and Bundesliga, for Newcastle vs Sunderland on Sun 6 Dec 2026, 23:00 JST.",
+    "source": "Instagram @japanmags",
+    "instagram": "@japanmags",
+    "isPena": true,
+    "team": "Newcastle",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Newcastle|Sunderland"
+    ]
+  },
+  {
+    "id": "osaka-hub-dotonbori-nakaza",
+    "name": "HUB Dotonbori Nakaza Kuidaore",
+    "city": "Osaka",
+    "zone": "Dotonbori, Namba",
+    "address": "Nakaza Kuidaore Bldg 2F, 1-7-21 Dotonbori, Chuo-ku, Osaka 542-0071, Japan",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.66852,
+    "lng": 135.50255,
+    "maps": "https://maps.google.com/?q=HUB+Dotonbori+Nakaza+Kuidaore+1-7-21+Dotonbori+Osaka",
+    "tags": [
+      "football",
+      "british pub",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "British-style HUB pub in the Nakaza Kuidaore building on Dotonbori, 3 min from Namba station. Listed by Japan Mags (@japanmags) as showing Newcastle vs Sunderland on Sun 6 Dec 2026, 23:00 JST (not an official Japan Mags meetup).",
+    "source": "Instagram @japanmags",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Newcastle|Sunderland"
+    ]
+  },
+  {
     "id": "bcn-yuzu",
     "name": "Dahir al Yuzu Gastrobar",
     "city": "Barcelona",
