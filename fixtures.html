@@ -126,6 +126,12 @@
   <main class="wrap">
     <h1 style="font-size:2rem; margin-bottom:0.4rem;">This Week's Fixtures</h1>
     <p class="intro">Click any match to find bars and supporters clubs near you showing the game.</p>
+    <div id="comp-filter" hidden style="margin:0.8rem 0 0.4rem; align-items:center; gap:8px; flex-wrap:wrap;">
+      <label for="comp-select" id="comp-label" style="font-weight:600;">Competition:</label>
+      <select id="comp-select" style="padding:8px 12px; border:1px solid #ccc; border-radius:8px; font-size:1rem; background:#fff; max-width:100%;">
+        <option value="">All competitions</option>
+      </select>
+    </div>
     <div class="tz-note" id="tz-note">Times shown in your local timezone.</div>
 
     <div class="section-header highlights-header">
@@ -358,6 +364,47 @@
         const time = d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit', hour12: false });
         el.innerHTML = day + '<br>' + time;
       });
+
+      // Competition selector: every section stays in the HTML (SEO); the select only hides the others
+      const filter = document.getElementById('comp-filter');
+      const select = document.getElementById('comp-select');
+      const es = (localStorage.getItem('mab-lang') || (navigator.language || '')).slice(0, 2) === 'es';
+      const ES_TITLES = { 'Highlights': 'Destacados', 'More football': 'Más fútbol' };
+      if (es) {
+        document.getElementById('comp-label').textContent = 'Competición:';
+        select.options[0].textContent = 'Todas las competiciones';
+      }
+      const sections = [];
+      document.querySelectorAll('main .section-header').forEach(header => {
+        const list = header.nextElementSibling;
+        const h2 = header.querySelector('h2');
+        if (!h2 || !list || !list.classList.contains('fixtures')) return;
+        const title = h2.textContent.trim();
+        sections.push({ title, header, list });
+        const opt = document.createElement('option');
+        opt.value = title;
+        opt.textContent = (es && ES_TITLES[title] ? ES_TITLES[title] : title) + ' (' + list.querySelectorAll('.fixture').length + ')';
+        select.appendChild(opt);
+      });
+      function applyFilter() {
+        const chosen = select.value;
+        sections.forEach(s => {
+          const show = !chosen || s.title === chosen;
+          s.header.style.display = show ? '' : 'none';
+          s.list.style.display = show ? '' : 'none';
+        });
+        const url = new URL(location.href);
+        if (chosen) url.searchParams.set('comp', chosen); else url.searchParams.delete('comp');
+        history.replaceState(null, '', url);
+      }
+      if (sections.length > 1) {
+        filter.hidden = false;
+        filter.style.display = 'flex';
+        const wanted = new URLSearchParams(location.search).get('comp');
+        if (wanted && sections.some(s => s.title === wanted)) select.value = wanted;
+        select.addEventListener('change', applyFilter);
+        applyFilter();
+      }
 
       // schema.org SportsEvent for every listed match (start time from data-utc)
       const seen = new Set();
