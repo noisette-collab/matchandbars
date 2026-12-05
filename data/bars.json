@@ -17278,6 +17278,35 @@
     "community": false
   },
   {
+    "id": "arsenal-pune-antisocial",
+    "name": "Arsenal Pune (antiSOCIAL, FC Road)",
+    "city": "Pune",
+    "zone": "Shivajinagar",
+    "address": "antiSOCIAL, Fergusson College Road, Shivajinagar, Pune, Maharashtra 411004",
+    "sports": [
+      "football"
+    ],
+    "lat": 18.5236,
+    "lng": 73.8412,
+    "maps": "https://maps.google.com/?q=antiSOCIAL+FC+Road+Pune",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Pune, official Arsenal supporters club. North London derby screening: Tottenham vs Arsenal on Sun 6 Dec 2026, entry from 9 PM IST, at antiSOCIAL on FC Road. Tickets at arsenalpune.com/tickets. Approximate pin.",
+    "source": "Instagram @arsenalpune",
+    "instagram": "@arsenalpune",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
     "id": "barca-pune-aufside",
     "name": "FCB Pune (Aufside, Millennium Club)",
     "city": "Pune",
