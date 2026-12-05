@@ -540,7 +540,7 @@
     "city": "Las Vegas",
     "page": "chelsea-vs-liverpool-in-las-vegas.html",
     "venues": 2,
-    "confirmed": 0,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -556,6 +556,23 @@
     "competition": "Premier League",
     "city": "Rome",
     "page": "chelsea-vs-liverpool-in-rome.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-05|Manchester United|Coventry",
+    "home": "Manchester United",
+    "away": "Coventry",
+    "teams": [
+      "Manchester United",
+      "Coventry"
+    ],
+    "date": "2026-12-05",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "manchester-united-vs-coventry-in-new-york.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true

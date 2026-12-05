@@ -12234,13 +12234,13 @@
     "name": "Pine and Palm Brewing",
     "city": "Fresno",
     "zone": "California",
-    "address": "352 W Bredford Avenue, Fresno",
+    "address": "Pine and Palm Brewing, 352 W Bedford Ave #102, Fresno, CA 93711",
     "sports": [
       "football"
     ],
-    "lat": 36.7378,
-    "lng": -119.7871,
-    "maps": "https://maps.google.com/?q=Pine+and+Palm+Brewing+352+W+Bredford+Avenue+Fresno",
+    "lat": 36.84595,
+    "lng": -119.79766,
+    "maps": "https://maps.google.com/?q=Pine+and+Palm+Brewing+352+W+Bedford+Ave+Fresno",
     "tags": [
       "football",
       "peña",
@@ -12248,11 +12248,15 @@
       "barcelona"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Peña Futbol Club Barcelona in Fresno. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
+    "notes": "FCB Fresno, the FC Barcelona supporters club in Fresno. Official watch parties at Pine and Palm Brewing (@pineandpalmbrew). Barça vs Celta Vigo on Sat 5 Dec 2026, 12:00 PM Fresno time.",
+    "source": "Instagram @fcbfresno",
+    "instagram": "@fcbfresno",
     "isPena": true,
     "team": "Barcelona",
-    "community": true
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-05|Barcelona|Celta"
+    ]
   },
   {
     "id": "athletic-retiro-madrid",
@@ -12648,11 +12652,15 @@
       "chelsea"
     ],
     "bestFor": "Chelsea matches",
-    "notes": "Official Chelsea in America supporters club (Vegas Blues). Meets at The Irish Spot. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
+    "notes": "Vegas Blues, official Chelsea in America supporters club in Las Vegas. Meets at The Irish Spot (@the.irish.spot), formerly The Old Crown & Anchor Pub Tropicana. Chelsea vs Liverpool on Sat 5 Dec 2026, 4:30 AM Las Vegas time.",
+    "source": "Instagram @lv_blues",
+    "instagram": "@lv_blues",
     "isPena": true,
     "team": "Chelsea",
-    "community": true
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-05|Chelsea|Liverpool"
+    ]
   },
   {
     "id": "arsenal-pdx-gooners",
@@ -15983,6 +15991,93 @@
     "isPena": true,
     "team": "Manchester United",
     "community": false
+  },
+  {
+    "id": "arsenal-bozeman-pub-317",
+    "name": "Bozeman Gooners (Pub 317)",
+    "city": "Bozeman",
+    "zone": "Montana",
+    "address": "Pub 317 (317 Irish Pub), 321 E Main St, Bozeman, MT 59715",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.67957,
+    "lng": -111.03235,
+    "maps": "https://maps.google.com/?q=Pub+317+321+E+Main+St+Bozeman+MT",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "irish pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Bozeman Gooners, Arsenal supporters club in Bozeman. Watch parties at Pub 317 (@317irishpub), the Irish pub on Main Street. Arsenal vs Tottenham (at Tottenham) on Sun 6 Dec 2026, 9:30 AM Bozeman time.",
+    "source": "Instagram @arsenalbozeman",
+    "instagram": "@arsenalbozeman",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
+    "id": "mancity-huntsville-poppy-parliament",
+    "name": "Rocket Cityzens (The Poppy & Parliament)",
+    "city": "Huntsville",
+    "zone": "Alabama",
+    "address": "The Poppy & Parliament, 117 North Side Square, Huntsville, AL 35801",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.73092,
+    "lng": -86.58538,
+    "maps": "https://maps.google.com/?q=The+Poppy+and+Parliament+117+North+Side+Square+Huntsville+AL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "british pub"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Rocket Cityzens, Manchester City official supporters club in Huntsville. Watch parties at The Poppy & Parliament (@poppyandparliament), a British pub on the courthouse square. Brentford vs Manchester City on Sat 5 Dec 2026, 2:00 PM Huntsville time.",
+    "source": "Instagram @rocketcityzens",
+    "instagram": "@rocketcityzens",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-05|Brentford|Manchester City"
+    ]
+  },
+  {
+    "id": "manutd-pensacola-sir-richards",
+    "name": "MUFC Pensacola (Sir Richard's Public House)",
+    "city": "Pensacola",
+    "zone": "Florida",
+    "address": "Sir Richard's Public House, 2719 E Cervantes St, Pensacola, FL 32503",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.42546,
+    "lng": -87.18614,
+    "maps": "https://maps.google.com/?q=Sir+Richard's+Public+House+2719+E+Cervantes+St+Pensacola",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "british pub"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "MUFC Pensacola, Manchester United supporters group in Pensacola. Watch parties at Sir Richard's Public House (@sirrichardspublichouse), with big screens and drink specials during the match. Manchester United vs Coventry City on Sat 5 Dec 2026, 9:00 AM Pensacola time.",
+    "source": "Instagram @mufcpensacola",
+    "instagram": "@mufcpensacola",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-05|Manchester United|Coventry"
+    ]
   },
   {
     "id": "boca-valencia-saints-scholars",
