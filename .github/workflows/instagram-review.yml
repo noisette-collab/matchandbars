@@ -1,0 +1,92 @@
+# Daily Instagram review of peñas and bars (tools/instagram_review.py).
+# Opens or updates ONE pull request, branch "instagram-review", with the proposed
+# confirmedMatches. Nothing is published until Alvar merges it.
+# Needs: secret IG_ACCESS_TOKEN, variable IG_USER_ID, optional secret ANTHROPIC_API_KEY.
+name: Instagram review
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # 07:00 Madrid in winter, 08:00 in summer
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: instagram-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: instagram-review
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Claude SDK (only for this job, not part of the site)
+        run: pip install --quiet anthropic
+
+      - name: Find the review PR still open
+        id: open
+        run: |
+          pr=$(gh api "repos/${{ github.repository }}/pulls?state=open&head=${{ github.repository_owner }}:$BRANCH" --jq '.[0].number // empty')
+          echo "pr=$pr" >> "$GITHUB_OUTPUT"
+          if [ -n "$pr" ]; then
+            git fetch origin "$BRANCH"
+            git show "origin/$BRANCH:data/instagram-review/pending.json" > /tmp/old-pending.json || true
+            git show "origin/$BRANCH:data/bars.json" > /tmp/old-bars.json || true
+          fi
+
+      - name: Read Instagram and propose
+        id: review
+        env:
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          args="--apply"
+          if [ -s /tmp/old-pending.json ]; then args="$args --carry-json /tmp/old-pending.json --carry-bars /tmp/old-bars.json"; fi
+          python3 tools/instagram_review.py $args
+
+      - name: Regenerate pages
+        if: steps.review.outputs.applied != '0'
+        run: |
+          python3 -m json.tool data/bars.json > /dev/null
+          python3 tools/generate_team_city.py
+          python3 tools/generate_match_pages.py
+          python3 tools/prerender_places.py
+
+      - name: Open or update the pull request
+        if: steps.review.outputs.proposals != '0' || steps.review.outputs.manual != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add -A
+          git commit -m "Revisión de Instagram $(date -u +%F)"
+          git push --force origin "$BRANCH"
+          {
+            echo "Lista diaria de la revisión de Instagram. **Al hacer merge se publica en la web.** Si algo no es correcto, quítalo de \`data/bars.json\` en este PR antes del merge: la próxima revisión lo respetará."
+            echo
+            cat data/instagram-review/latest.md
+          } | head -c 60000 > /tmp/body.md
+          title="Revisión de Instagram: ${{ steps.review.outputs.applied }} partidos para aprobar ($(date -u +%F))"
+          if [ -n "${{ steps.open.outputs.pr }}" ]; then
+            gh api -X PATCH "repos/${{ github.repository }}/pulls/${{ steps.open.outputs.pr }}" -f title="$title" -F body=@/tmp/body.md > /dev/null
+          else
+            gh api "repos/${{ github.repository }}/pulls" -f head="$BRANCH" -f base=main -f title="$title" -F body=@/tmp/body.md > /dev/null
+          fi
+
+      - name: Close the review PR when nothing is left
+        if: steps.review.outputs.proposals == '0' && steps.review.outputs.manual == '0' && steps.open.outputs.pr != ''
+        run: gh api -X PATCH "repos/${{ github.repository }}/pulls/${{ steps.open.outputs.pr }}" -f state=closed > /dev/null
