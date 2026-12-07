@@ -55,7 +55,7 @@ h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -0.
 #directori .search { margin-top: 0; margin-bottom: 4px; }
 #directori .disclaimer { margin: 6px 0 16px; }
 .near button {
-  background: #000; border: 1px solid #000; color: #fff;
+  background: #000; border: 1px solid #000; color: var(--accent);
   border-radius: 999px; padding: 8px 14px; cursor: pointer; font: inherit; font-weight: 600;
 }
 .near button:hover, .near button:focus-visible { background: #222; }

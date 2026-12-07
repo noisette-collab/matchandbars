@@ -74,8 +74,9 @@ GENERIC_NOTES = re.compile(r"^(Listed in public( [A-Za-z]+)? sports-bar guides|R
 
 
 def card(b, city_page):
-    green = ' style="background:#c9f31d; color:#111; border:2px solid #111;"' if b.get("community") else ""
-    tick = ' <span style="color:#111; font-weight:800;">✓</span>' if b.get("community") else ""
+    # Only venues registered with Match & Bars ("featured": true in bars.json, none yet) are highlighted and listed first
+    green = ' style="background:#c9f31d; color:#111; border:2px solid #111;"' if b.get("featured") else ""
+    tick = ' <span style="color:#111; font-weight:800;">✓</span>' if b.get("featured") else ""
     meta = esc(b.get("city")) + (" · " + esc(b["address"]) if b.get("address") else "")
     if city_page and b.get("isPena") and b.get("team"):
         page = TEAM_PAGES.get(b["team"])
@@ -209,7 +210,7 @@ def faq_team(label, items, links, team=None):
 
 
 def city_table(city, items):
-    rows = sorted([b for b in items if b.get("address")], key=lambda b: (not b.get("community"), not b.get("isPena")))[:15]
+    rows = sorted([b for b in items if b.get("address")], key=lambda b: (not b.get("featured"), not b.get("isPena")))[:15]
     if not rows:
         return ""
     sport = lambda b: ", ".join((b.get("sports") or [])[:3])
@@ -329,7 +330,7 @@ def main():
             city, team = html.unescape(attrs["city"]), html.unescape(attrs["team"])
             label = html.unescape(attrs.get("label", team))
             clubs = sorted([b for b in bars if b.get("isPena") and b.get("team") == team and b.get("city") == city],
-                           key=lambda b: not b.get("community"))
+                           key=lambda b: not b.get("featured"))
             others = [b for b in bars if b.get("city") == city and not (b.get("isPena") and b.get("team") == team)]
             ref = next((b for b in clubs if has_coords(b)), None)
             near = lambda b: km(ref["lat"], ref["lng"], b["lat"], b["lng"]) if ref and has_coords(b) else 9999
@@ -351,7 +352,7 @@ def main():
         if "city" in attrs:
             city = html.unescape(attrs["city"])
             items = sorted([b for b in bars if b.get("city") == city],
-                           key=lambda b: (not b.get("community"), not b.get("isPena")))
+                           key=lambda b: (not b.get("featured"), not b.get("isPena")))
             title = f"All sports bars and supporters clubs in {esc(city)}"
             ld_name, city_page = f"Sports bars in {city}", True
             links = [x for x in team_city if x["city"] == city]
@@ -362,7 +363,7 @@ def main():
             team = html.unescape(attrs["team"])
             label = html.unescape(attrs.get("label", team))
             items = sorted([b for b in bars if b.get("isPena") and b.get("team") == team],
-                           key=lambda b: (not b.get("community"), str(b.get("city"))))
+                           key=lambda b: (not b.get("featured"), str(b.get("city"))))
             title = f"{esc(label)} {club_word(team)}"
             ld_name, city_page = f"{label} {club_word(team)}", False
             links = [x for x in team_city if x["team"] == team]
