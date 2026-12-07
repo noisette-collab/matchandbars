@@ -209,7 +209,7 @@
     "maps": "https://maps.google.com/?q=35+Polwarth+Crescent+Edinburgh",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Atlético Madrid matches",
-    "notes": "Official meeting point of Indios de Caledonia (Edinburgh Atlético peña).",
+    "notes": "Official meeting point of Indios de Caledonia (Edinburgh Atlético supporters club).",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Atlético Madrid",
@@ -1072,7 +1072,7 @@
   "maps": "https://maps.google.com/?q=Carrer+de+Maragall+18+Sant+Adrià+de+Besòs",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Barcelona matches",
-  "notes": "Official local social of the Penya Barcelonista de Sant Adrià de Besòs (founded 1985). Museum-like space with Barça memorabilia. Confirm matchday openings with the peña.",
+  "notes": "Official local social of the Penya Barcelonista de Sant Adrià de Besòs (founded 1985). Museum-like space with Barça memorabilia. Confirm matchday openings with the supporters club.",
   "source": "Match & Bars peñas",
   "isPena": true,
   "team": "Barcelona",
@@ -1289,7 +1289,7 @@
     "maps": "https://maps.google.com/?q=Westlands+Nairobi+Kop+Kenya",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Liverpool matches",
-    "notes": "Base of the official Kop Kenya peña. Coordinates watch parties in Westlands venues.",
+    "notes": "Base of the official Kop Kenya supporters club. Coordinates watch parties in Westlands venues.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Liverpool",
@@ -2297,7 +2297,7 @@
   "maps": "https://maps.google.com/?q=Hotel+Polanica+Resort+SPA+Górska+2+Polanica-Zdrój",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "FC Barcelona matches",
-  "notes": "Official Polish peña (Penya 1782). Venue for the Winter Gathering / Zimowy Zlot 8-10 January 2027. Not a permanent bar.",
+  "notes": "Official Polish supporters club (Penya 1782). Venue for the Winter Gathering / Zimowy Zlot 8-10 January 2027. Not a permanent bar.",
   "source": "Match & Bars peñas",
   "isPena": true,
   "team": "Barcelona",
@@ -2412,6 +2412,124 @@
   "team": "Borussia Dortmund",
   "community": false,
   "confirmedMatches": ["2026-12-06|Schalke|Borussia Dortmund"]
+},
+  {
+  "id": "chelsea-chicago-graystone",
+  "name": "Chelsea Chicago (The Graystone Tavern)",
+  "city": "Chicago",
+  "zone": "Wrigleyville",
+  "address": "3441 N Sheffield Ave, Chicago, IL 60657 (The Graystone Tavern)",
+  "sports": ["football"],
+  "lat": 41.94479,
+  "lng": -87.65402,
+  "maps": "https://maps.google.com/?q=The+Graystone+Tavern+3441+N+Sheffield+Ave+Chicago",
+  "tags": ["football", "peña", "fan club", "chelsea"],
+  "bestFor": "Chelsea matches",
+  "notes": "Chelsea Chicago, official Chelsea in America supporters club. Watch parties at The Graystone Tavern. Chelsea vs Liverpool on Sat 5 Dec 2026, 6:30 AM kick-off (doors 6 AM, Chicago time).",
+  "source": "Instagram @chelsea_chicago",
+  "instagram": "@chelsea_chicago",
+  "isPena": true,
+  "team": "Chelsea",
+  "community": true,
+  "confirmedMatches": ["2026-12-05|Chelsea|Liverpool"]
+},
+  {
+  "id": "chicago-utopian-tailgate",
+  "name": "Utopian Tailgate",
+  "city": "Chicago",
+  "zone": "Old Town",
+  "address": "1610 N Wells St, Chicago, IL 60614",
+  "sports": ["nfl"],
+  "lat": 41.91154,
+  "lng": -87.63483,
+  "maps": "https://maps.google.com/?q=Utopian+Tailgate+1610+N+Wells+St+Chicago",
+  "tags": ["nfl", "watch party", "food", "golf simulator"],
+  "bestFor": "Chicago Bears games",
+  "notes": "Sports bar in Old Town with game-day food, golf simulator and board games. Bears vs Jaguars watch party on Sun 6 Dec 2026, noon kick-off (Chicago time), hosted by Vic Lloyd and Hey Raychh, free entry.",
+  "source": "Instagram @viclloyd",
+  "isPena": false,
+  "community": true,
+  "confirmedMatches": ["2026-12-06|Chicago Bears|Jacksonville Jaguars"]
+},
+  {
+  "id": "spurs-la-greyhound",
+  "name": "LA Spurs (The Greyhound)",
+  "city": "Los Angeles",
+  "zone": "Highland Park",
+  "address": "5570 N Figueroa St, Los Angeles, CA 90042 (The Greyhound Bar & Grill)",
+  "sports": ["football"],
+  "lat": 34.10881,
+  "lng": -118.194,
+  "maps": "https://maps.google.com/?q=The+Greyhound+Bar+Grill+5570+N+Figueroa+St+Los+Angeles",
+  "tags": ["football", "peña", "fan club", "tottenham"],
+  "bestFor": "Tottenham Hotspur matches",
+  "notes": "LA Spurs, Tottenham Hotspur supporters club in Los Angeles. Watch parties at The Greyhound in Highland Park. North London derby: Tottenham vs Arsenal on Sun 6 Dec 2026, 8:30 AM (Los Angeles time).",
+  "source": "Instagram @laspurs",
+  "instagram": "@laspurs",
+  "isPena": true,
+  "team": "Tottenham",
+  "community": true,
+  "confirmedMatches": ["2026-12-06|Tottenham|Arsenal"]
+},
+  {
+  "id": "arsenal-baltimore-livs",
+  "name": "Charm City Gooners (Liv's Tavern)",
+  "city": "Baltimore",
+  "zone": "Federal Hill",
+  "address": "Liv's Tavern, 1113 S Charles St, Baltimore, MD 21230",
+  "sports": ["football"],
+  "lat": 39.27634,
+  "lng": -76.61419,
+  "maps": "https://maps.google.com/?q=Liv%27s+Tavern+1113+S+Charles+St+Baltimore",
+  "tags": ["football", "peña", "fan club", "arsenal"],
+  "bestFor": "Arsenal matches",
+  "notes": "Charm City Gooners, Arsenal supporters club in Baltimore. Watch parties at Liv's Tavern in Federal Hill. North London derby: Tottenham vs Arsenal on Sun 6 Dec 2026, 11:30 AM kick-off (Baltimore time).",
+  "source": "Instagram @charmcitygooners",
+  "instagram": "@charmcitygooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true,
+  "confirmedMatches": ["2026-12-06|Tottenham|Arsenal"]
+},
+  {
+  "id": "barca-longbeach-port-city",
+  "name": "LB Culers (Port City Tavern)",
+  "city": "Long Beach",
+  "zone": "California",
+  "address": "Port City Tavern, 4306 E Anaheim St, Long Beach, CA 90804",
+  "sports": ["football"],
+  "lat": 33.78249,
+  "lng": -118.14247,
+  "maps": "https://maps.google.com/?q=Port+City+Tavern+4306+E+Anaheim+St+Long+Beach",
+  "tags": ["football", "peña", "fan club", "barcelona"],
+  "bestFor": "Barcelona matches",
+  "notes": "LB Culers, FC Barcelona supporters club in Long Beach. Watch parties at Port City Tavern (@portcitytavernlb), ages 21+. Barça vs Celta de Vigo on Sat 5 Dec 2026, 12:00 PM kick-off (doors 11:30 AM, Long Beach time).",
+  "source": "Instagram @lbculers",
+  "instagram": "@lbculers",
+  "isPena": true,
+  "team": "Barcelona",
+  "community": true,
+  "confirmedMatches": ["2026-12-05|Barcelona|Celta"]
+},
+  {
+  "id": "mancity-milwaukee-puddlers",
+  "name": "Cream Cityzens (Puddler's Hall)",
+  "city": "Milwaukee",
+  "zone": "Bay View",
+  "address": "Puddler's Hall, 2461 S St Clair St, Milwaukee, WI 53207",
+  "sports": ["football"],
+  "lat": 42.99876,
+  "lng": -87.89304,
+  "maps": "https://maps.google.com/?q=Puddlers+Hall+2461+S+St+Clair+St+Milwaukee",
+  "tags": ["football", "peña", "fan club", "manchester city"],
+  "bestFor": "Manchester City matches",
+  "notes": "Cream Cityzens, official Manchester City supporters club in Milwaukee (est. 2018). Watch parties at Puddler's Hall (@puddlershall) in Bay View. Brentford vs Manchester City on Sat 5 Dec 2026, 2:00 PM kick-off (Milwaukee time).",
+  "source": "Instagram @creamcityzens",
+  "instagram": "@creamcityzens",
+  "isPena": true,
+  "team": "Manchester City",
+  "community": true,
+  "confirmedMatches": ["2026-12-05|Brentford|Manchester City"]
 },
   {
   "id": "brentford-dallas-mcneals",
@@ -3667,7 +3785,7 @@
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Pittsburgh Steelers matches",
   "notes": "Official meeting point of Stiller Gang MX (official Steelers fan club), at Burger Bar Joint Universidad, \"La casa de los Steelers México\" (Patio Universidad, 1st floor). Steelers vs Texans on Sun 6 Dec 2026, 7:20 PM (Mexico City time).",
-  "source": "Match & Bars peñas; Instagram @stillergangmx",
+  "source": "Match & Bars supporters clubs; Instagram @stillergangmx",
   "instagram": "@stillergangmx",
   "isPena": true,
   "team": "Pittsburgh Steelers",
@@ -4901,6 +5019,28 @@
     "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
     "source": "Public guides",
     "web": "https://thegeorgepayne.com"
+  },
+  {
+    "id": "bcn-braceria-italiana",
+    "name": "La Braceria Italiana",
+    "city": "Barcelona",
+    "zone": "Eixample",
+    "address": "Carrer de València, 153, 08011 Barcelona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.387818,
+    "lng": 2.156646,
+    "maps": "https://maps.google.com/?q=La+Braceria+Italiana+Carrer+de+Valencia+153+Barcelona",
+    "tags": [
+      "football",
+      "sports bar",
+      "italian food"
+    ],
+    "bestFor": "football",
+    "notes": "Sports bar with Italian food (burgers, grilled meat). Screened Barça vs Atlético Madrid on Wed 2 Dec 2026; reservations recommended for big matches (930 644 992).",
+    "source": "Instagram @la_braceria_italiana_barcelona",
+    "instagram": "@la_braceria_italiana_barcelona"
   },
   {
     "id": "bcn-belushi",
@@ -7738,7 +7878,7 @@
     ],
     "bestFor": "Real Madrid",
     "notes": "Penya oficial del Real Madrid al sud de Madrid. Solen veure el Madrid. Confirma accés el dia de partit.",
-    "source": "Real Madrid penyes list",
+    "source": "Real Madrid supporters clubs list",
     "club": "madrid"
   },
   {
@@ -7759,7 +7899,7 @@
     ],
     "bestFor": "Real Madrid",
     "notes": "Penya madridista. Solen veure el Madrid. Confirma si el local és obert al públic el dia de partit.",
-    "source": "Real Madrid penyes list",
+    "source": "Real Madrid supporters clubs list",
     "club": "madrid"
   },
   {
@@ -7802,7 +7942,7 @@
     ],
     "bestFor": "Real Madrid",
     "notes": "Penya madridista. Solen veure el Madrid. Confirma si el local és obert al públic el dia de partit.",
-    "source": "Real Madrid penyes list",
+    "source": "Real Madrid supporters clubs list",
     "club": "madrid"
   },
   {
@@ -7823,7 +7963,7 @@
     ],
     "bestFor": "Real Madrid",
     "notes": "Penya madridista. Solen veure el Madrid. Confirma si el local és obert al públic el dia de partit.",
-    "source": "Real Madrid penyes list",
+    "source": "Real Madrid supporters clubs list",
     "club": "madrid"
   },
   {
@@ -8202,7 +8342,7 @@
       "fan club"
     ],
     "bestFor": "Barça matches",
-    "notes": "Penya Barcelonista Sitges (founded 1976, 50th anniversary in 2026). All Barça matches on a big screen at Bar Nou Xampú (1st floor). Barcelona vs Atlético Madrid on Wed 2 Dec 2026, 21:30 (LaLiga matchday 23), announced by the penya.",
+    "notes": "Penya Barcelonista Sitges (founded 1976, 50th anniversary in 2026). All Barça matches on a big screen at Bar Nou Xampú (1st floor). Barcelona vs Atlético Madrid on Wed 2 Dec 2026, 21:30 (LaLiga matchday 23), announced by the supporters club.",
     "source": "Instagram @pbsitges",
     "instagram": "@pbsitges",
     "isPena": true,
@@ -9617,6 +9757,118 @@
     "source": "Real Madrid"
   },
   {
+    "id": "newcastle-tokyo-2nd-half",
+    "name": "Japan Mags (British Pub 2nd Half, Takadanobaba)",
+    "city": "Tokyo",
+    "zone": "Takadanobaba, Shinjuku",
+    "address": "British Pub 2nd Half, Domus Sani Yanagawa 3F, 3-2-13 Takadanobaba, Shinjuku-ku, Tokyo 169-0075, Japan",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.71436,
+    "lng": 139.70329,
+    "maps": "https://maps.google.com/?q=British+Pub+2ND+HALF+3-2-13+Takadanobaba+Shinjuku+Tokyo",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "british pub"
+    ],
+    "bestFor": "Newcastle United matches",
+    "notes": "Japan Mags, the Newcastle United supporters club in Japan. Official Tokyo watch party at British Pub 2nd Half (@2ndhalf_britishpub), 1 min from Takadanobaba station, for Newcastle vs Sunderland on Sun 6 Dec 2026, 23:00 JST.",
+    "source": "Instagram @japanmags",
+    "instagram": "@japanmags",
+    "isPena": true,
+    "team": "Newcastle",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Newcastle|Sunderland"
+    ]
+  },
+  {
+    "id": "newcastle-nagoya-hub-meieki",
+    "name": "Japan Mags (HUB Meieki 4-chome, Nagoya)",
+    "city": "Nagoya",
+    "zone": "Meieki, Nakamura",
+    "address": "HUB Meieki 4-chome, Cosmos Meieki East 1F, 4-5-15 Meieki, Nakamura-ku, Nagoya, Aichi 450-0002, Japan",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.17101,
+    "lng": 136.88615,
+    "maps": "https://maps.google.com/?q=HUB+Meieki+4-chome+4-5-15+Meieki+Nagoya",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "british pub"
+    ],
+    "bestFor": "Newcastle United matches",
+    "notes": "Japan Mags, the Newcastle United supporters club in Japan. Official Nagoya watch party at HUB Meieki 4-chome (@hub_nagoya), 2 min from Nagoya station, for Newcastle vs Sunderland on Sun 6 Dec 2026, 23:00 JST.",
+    "source": "Instagram @japanmags",
+    "instagram": "@japanmags",
+    "isPena": true,
+    "team": "Newcastle",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Newcastle|Sunderland"
+    ]
+  },
+  {
+    "id": "newcastle-kumamoto-bar-alegrias",
+    "name": "Japan Mags (Bar Alegrias, Kumamoto)",
+    "city": "Kumamoto",
+    "zone": "Shimotori, Chuo-ku",
+    "address": "Bar Alegrias, 3rd Moriyama Bldg 5F, 1-2-8 Shimotori, Chuo-ku, Kumamoto 860-0807, Japan",
+    "sports": [
+      "football"
+    ],
+    "lat": 32.80223,
+    "lng": 130.70819,
+    "maps": "https://maps.google.com/?q=Bar+Alegrias+1-2-8+Shimotori+Kumamoto",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "sports bar"
+    ],
+    "bestFor": "Newcastle United matches",
+    "notes": "Japan Mags, the Newcastle United supporters club in Japan. Official Kumamoto watch party at Bar Alegrias (@bar_alegrias), a football bar showing the Premier League, Serie A, LaLiga and Bundesliga, for Newcastle vs Sunderland on Sun 6 Dec 2026, 23:00 JST.",
+    "source": "Instagram @japanmags",
+    "instagram": "@japanmags",
+    "isPena": true,
+    "team": "Newcastle",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Newcastle|Sunderland"
+    ]
+  },
+  {
+    "id": "osaka-hub-dotonbori-nakaza",
+    "name": "HUB Dotonbori Nakaza Kuidaore",
+    "city": "Osaka",
+    "zone": "Dotonbori, Namba",
+    "address": "Nakaza Kuidaore Bldg 2F, 1-7-21 Dotonbori, Chuo-ku, Osaka 542-0071, Japan",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.66852,
+    "lng": 135.50255,
+    "maps": "https://maps.google.com/?q=HUB+Dotonbori+Nakaza+Kuidaore+1-7-21+Dotonbori+Osaka",
+    "tags": [
+      "football",
+      "british pub",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "British-style HUB pub in the Nakaza Kuidaore building on Dotonbori, 3 min from Namba station. Listed by Japan Mags (@japanmags) as showing Newcastle vs Sunderland on Sun 6 Dec 2026, 23:00 JST (not an official Japan Mags meetup).",
+    "source": "Instagram @japanmags",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Newcastle|Sunderland"
+    ]
+  },
+  {
     "id": "bcn-yuzu",
     "name": "Dahir al Yuzu Gastrobar",
     "city": "Barcelona",
@@ -9957,7 +10209,7 @@
     ],
     "bestFor": "Barcelona matches",
     "notes": "Official Penya Blaugrana de Marrakech (#2215). Meets at La Cueva sports bar (8 screens + giant screen). Instagram @penyabgm / @PenyaBGM. Website penyamarrakech.com",
-    "source": "Official penya + La Cueva",
+    "source": "Official supporters club + La Cueva",
     "web": "https://www.instagram.com/penyabgm/",
     "club": "barca",
     "isPena": true,
@@ -9982,7 +10234,7 @@
       "barca"
     ],
     "bestFor": "football, barca",
-    "notes": "Official Barça penya #2413. Home bar for regular Barça watch parties. Instagram @penyablaugranaphx",
+    "notes": "Official Barça supporters club #2413. Home bar for regular Barça watch parties. Instagram @penyablaugranaphx",
     "source": "Official penya",
     "web": "https://www.instagram.com/penyablaugranaphx/",
     "club": "barca",
@@ -10007,7 +10259,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -10032,7 +10284,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -10057,7 +10309,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -10082,7 +10334,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -10106,7 +10358,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -10130,7 +10382,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -10154,7 +10406,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -10178,7 +10430,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -10202,7 +10454,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Instagram @fcb_toronto",
     "instagram": "@fcb_toronto",
     "isPena": true,
@@ -10227,7 +10479,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -10252,7 +10504,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -10277,7 +10529,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -10302,7 +10554,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -10327,7 +10579,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -10872,7 +11124,7 @@
       "fan club"
     ],
     "bestFor": "Bayern matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Bayern",
@@ -10896,7 +11148,7 @@
       "fan club"
     ],
     "bestFor": "Boca Juniors matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Boca Juniors",
@@ -10920,7 +11172,7 @@
       "fan club"
     ],
     "bestFor": "Boca Juniors matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Boca Juniors",
@@ -10944,7 +11196,7 @@
       "fan club"
     ],
     "bestFor": "Liverpool matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Liverpool",
@@ -10968,7 +11220,7 @@
       "fan club"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Manchester United",
@@ -10992,7 +11244,7 @@
       "fan club"
     ],
     "bestFor": "River Plate matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "River Plate",
@@ -11016,7 +11268,7 @@
       "fan club"
     ],
     "bestFor": "River Plate matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "River Plate",
@@ -11040,7 +11292,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -11064,7 +11316,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -11088,7 +11340,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -11112,7 +11364,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -11136,7 +11388,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -11160,7 +11412,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -11184,7 +11436,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -11208,7 +11460,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -11232,7 +11484,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -11256,7 +11508,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Barcelona",
@@ -11280,7 +11532,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11305,7 +11557,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11329,7 +11581,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11353,7 +11605,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11377,7 +11629,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11401,7 +11653,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11425,7 +11677,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11449,7 +11701,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11473,7 +11725,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11497,7 +11749,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11521,7 +11773,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11545,7 +11797,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11569,7 +11821,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11593,7 +11845,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11617,7 +11869,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11641,7 +11893,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11691,7 +11943,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -11715,7 +11967,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
+    "notes": "Official Real Madrid supporters club. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -12063,7 +12315,7 @@
       "leeds"
     ],
     "bestFor": "Leeds United matches",
-    "notes": "Leeds United peña / supporters club in Vancouver. Confirm fixture with the venue.",
+    "notes": "Leeds United supporters club in Vancouver. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Leeds United",
@@ -12100,13 +12352,13 @@
     "name": "Pine and Palm Brewing",
     "city": "Fresno",
     "zone": "California",
-    "address": "352 W Bredford Avenue, Fresno",
+    "address": "Pine and Palm Brewing, 352 W Bedford Ave #102, Fresno, CA 93711",
     "sports": [
       "football"
     ],
-    "lat": 36.7378,
-    "lng": -119.7871,
-    "maps": "https://maps.google.com/?q=Pine+and+Palm+Brewing+352+W+Bredford+Avenue+Fresno",
+    "lat": 36.84595,
+    "lng": -119.79766,
+    "maps": "https://maps.google.com/?q=Pine+and+Palm+Brewing+352+W+Bedford+Ave+Fresno",
     "tags": [
       "football",
       "peña",
@@ -12114,11 +12366,15 @@
       "barcelona"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Peña Futbol Club Barcelona in Fresno. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
+    "notes": "FCB Fresno, the FC Barcelona supporters club in Fresno. Official watch parties at Pine and Palm Brewing (@pineandpalmbrew). Barça vs Celta Vigo on Sat 5 Dec 2026, 12:00 PM Fresno time.",
+    "source": "Instagram @fcbfresno",
+    "instagram": "@fcbfresno",
     "isPena": true,
     "team": "Barcelona",
-    "community": true
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-05|Barcelona|Celta"
+    ]
   },
   {
     "id": "athletic-retiro-madrid",
@@ -12514,11 +12770,15 @@
       "chelsea"
     ],
     "bestFor": "Chelsea matches",
-    "notes": "Official Chelsea in America supporters club (Vegas Blues). Meets at The Irish Spot. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
+    "notes": "Vegas Blues, official Chelsea in America supporters club in Las Vegas. Meets at The Irish Spot (@the.irish.spot), formerly The Old Crown & Anchor Pub Tropicana. Chelsea vs Liverpool on Sat 5 Dec 2026, 4:30 AM Las Vegas time.",
+    "source": "Instagram @lv_blues",
+    "instagram": "@lv_blues",
     "isPena": true,
     "team": "Chelsea",
-    "community": true
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-05|Chelsea|Liverpool"
+    ]
   },
   {
     "id": "arsenal-pdx-gooners",
@@ -12589,13 +12849,16 @@
       "barcelona"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona peña #2394 in Baltimore. Meet at The Worthington. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
+    "notes": "Official FC Barcelona supporters club #2394 in Baltimore. Meet at The Worthington. Barça vs Manchester City (Champions League) on Tue 8 Dec 2026, 3 PM (Eastern time).",
+    "source": "Match & Bars supporters clubs; Instagram @baltimoreblaugrana, @the_worthington",
     "isPena": true,
     "team": "Barcelona",
     "community": true,
     "web": "https://www.baltimoreblaugrana.com/",
-    "instagram": "@baltimoreblaugrana"
+    "instagram": "@baltimoreblaugrana",
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   },
   {
     "id": "barca-talavera-la-real",
@@ -14840,7 +15103,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya (Penya Blaugrana London of Great Britain). Watches Barça matches at the Bat & Ball, Covent Garden (match poster, 29 Nov 2026). Confirm the fixture with the penya.",
+    "notes": "Official FC Barcelona supporters club (Penya Blaugrana London of Great Britain). Watches Barça matches at the Bat & Ball, Covent Garden (match poster, 29 Nov 2026). Confirm the fixture with the supporters club.",
     "source": "Instagram @penyablaugranalondon",
     "web": "https://pblondon.org/",
     "instagram": "@penyablaugranalondon",
@@ -14866,7 +15129,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya (Garden State Blaugrana Penya). Watches matches at Mulligan's Pub. Confirm the fixture with the penya.",
+    "notes": "Official FC Barcelona supporters club (Garden State Blaugrana Penya). Watches matches at Mulligan's Pub. Confirm the fixture with the supporters club.",
     "source": "https://barcablog.com/where-to-watch-find-a-penya",
     "isPena": true,
     "team": "Barcelona",
@@ -14890,7 +15153,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya. Elephant & Castle is its host location for every match. Confirm the fixture with the penya.",
+    "notes": "Official FC Barcelona supporters club. Elephant & Castle is its host location for every match. Confirm the fixture with the supporters club.",
     "source": "https://fcbarcelonadc.com/penyas-mission-policies-and-practices/",
     "web": "https://fcbarcelonadc.com/",
     "isPena": true,
@@ -14915,12 +15178,41 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya. Mad Dog in the Fog is its home pub. Confirm the fixture with the penya.",
+    "notes": "Official FC Barcelona supporters club. Mad Dog in the Fog is its home pub. Confirm the fixture with the supporters club.",
     "source": "https://www.fcbarcelonasf.com/about",
     "web": "https://www.fcbarcelonasf.com/",
     "isPena": true,
     "team": "Barcelona",
     "community": false
+  },
+  {
+    "id": "barca-sf-copacabana",
+    "name": "Penya Barcelonista San Francisco (Copacabana SF)",
+    "city": "San Francisco",
+    "zone": "Excelsior",
+    "address": "Copacabana SF, 358 Ocean Ave, San Francisco, CA 94112",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.72313,
+    "lng": -122.44415,
+    "maps": "https://maps.google.com/?q=Copacabana+SF+358+Ocean+Ave+San+Francisco",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "barcelona"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Penya Barcelonista San Francisco watch party at Copacabana SF (@copacabanasf). Barça vs Celta de Vigo on Sat 5 Dec 2026, 12:00 PM San Francisco time.",
+    "source": "Instagram @copacabanasf",
+    "instagram": "@copacabanasf",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-05|Barcelona|Celta"
+    ]
   },
   {
     "id": "barca-miami-taberna-giralda",
@@ -14940,7 +15232,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya. Its watch parties are at La Taberna Giralda, \"the home of Barça in Miami\". Confirm the fixture with the penya.",
+    "notes": "Official FC Barcelona supporters club. Its watch parties are at La Taberna Giralda, \"the home of Barça in Miami\". Confirm the fixture with the supporters club.",
     "source": "https://pbdmd.wildapricot.org/Blog/13565046",
     "web": "https://pbdmd.wildapricot.org/",
     "instagram": "@barca305miami",
@@ -14966,7 +15258,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya. Life's Good Bar & Grill is its home bar for every Barça match. Confirm the fixture with the penya.",
+    "notes": "Official FC Barcelona supporters club. Life's Good Bar & Grill is its home bar for every Barça match. Confirm the fixture with the supporters club.",
     "source": "https://www.penyabarcadallas.com/about",
     "web": "https://www.penyabarcadallas.com/",
     "isPena": true,
@@ -14991,7 +15283,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya. Holds its 2026 match gatherings at Lou's Barton Springs. Confirm the fixture with the penya.",
+    "notes": "Official FC Barcelona supporters club. Holds its 2026 match gatherings at Lou's Barton Springs. Confirm the fixture with the supporters club.",
     "source": "https://mycurlyadventures.com/best-soccer-bars-texas/",
     "isPena": true,
     "team": "Barcelona",
@@ -15015,7 +15307,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya. Meets at Underdogs in Glendale. Confirm the fixture with the penya.",
+    "notes": "Official FC Barcelona supporters club. Meets at Underdogs in Glendale. Confirm the fixture with the supporters club.",
     "source": "https://pitchparty.app/blog/los-angeles-soccer-bars-guide/",
     "isPena": true,
     "team": "Barcelona",
@@ -15082,7 +15374,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya (Penya Blaugrana London of Great Britain). The Bar&Co boat at Temple Pier is its official premises. Confirm the fixture with the penya.",
+    "notes": "Official FC Barcelona supporters club (Penya Blaugrana London of Great Britain). The Bar&Co boat at Temple Pier is its official premises. Confirm the fixture with the supporters club.",
     "source": "https://pblondon.org/pblpremises",
     "web": "https://pblondon.org/",
     "instagram": "@penyablaugranalondon",
@@ -15108,7 +15400,7 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "FC Barcelona penya in Guatemala. Watches Barça matches at Carne en Vara Los Venezolanos (Barça–Atlético poster, 2 Dec 2026). Confirm the fixture with the penya.",
+    "notes": "FC Barcelona supporters club in Guatemala. Watches Barça matches at Carne en Vara Los Venezolanos (Barça–Atlético poster, 2 Dec 2026). Confirm the fixture with the supporters club.",
     "source": "Instagram @fcbpenyaguate",
     "instagram": "@fcbpenyaguate",
     "isPena": true,
@@ -15183,7 +15475,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Real Madrid peña in Brooklyn (est. 2019). Watches matches at McMahon's, 39 5th Ave (poster for 2 Dec 2026). Confirm the fixture with the peña.",
+    "notes": "Real Madrid supporters club in Brooklyn (est. 2019). Watches matches at McMahon's, 39 5th Ave (poster for 2 Dec 2026). Confirm the fixture with the supporters club.",
     "source": "Instagram @penamadridistabrooklyn",
     "instagram": "@penamadridistabrooklyn",
     "isPena": true,
@@ -15233,7 +15525,7 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Real Madrid peña in Toronto. Watches LaLiga matches at Gabby's Grill & Bar (poster for Real Madrid vs Athletic Club, Sun 6 Dec 2026, 10:15am). Confirm the fixture with the peña.",
+    "notes": "Real Madrid supporters club in Toronto. Watches LaLiga matches at Gabby's Grill & Bar (poster for Real Madrid vs Athletic Club, Sun 6 Dec 2026, 10:15am). Confirm the fixture with the supporters club.",
     "source": "Instagram @pena.madridista.toronto",
     "instagram": "@pena.madridista.toronto",
     "isPena": true,
@@ -15412,12 +15704,15 @@
       "fan club"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Northside Gunners, the north Houston branch of the Houston Arsenal supporters (@htowngooners). Watches matches at Thistle Draft Shop in Spring; Brentford vs Arsenal on Wed 2 Dec 2026, 2:15 PM CT.",
+    "notes": "Northside Gunners, the north Houston branch of the Houston Arsenal supporters (@htowngooners). Watches matches at Thistle Draft Shop in Spring. North London derby: Tottenham vs Arsenal on Sun 6 Dec 2026, 10:30 AM CT.",
     "source": "Instagram @northsidegunnershtx",
     "instagram": "@northsidegunnershtx",
     "isPena": true,
     "team": "Arsenal",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
   },
   {
     "id": "palma-hogans",
@@ -15848,6 +16143,93 @@
     "community": false
   },
   {
+    "id": "arsenal-bozeman-pub-317",
+    "name": "Bozeman Gooners (Pub 317)",
+    "city": "Bozeman",
+    "zone": "Montana",
+    "address": "Pub 317 (317 Irish Pub), 321 E Main St, Bozeman, MT 59715",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.67957,
+    "lng": -111.03235,
+    "maps": "https://maps.google.com/?q=Pub+317+321+E+Main+St+Bozeman+MT",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "irish pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Bozeman Gooners, Arsenal supporters club in Bozeman. Watch parties at Pub 317 (@317irishpub), the Irish pub on Main Street. Arsenal vs Tottenham (at Tottenham) on Sun 6 Dec 2026, 9:30 AM Bozeman time.",
+    "source": "Instagram @arsenalbozeman",
+    "instagram": "@arsenalbozeman",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
+    "id": "mancity-huntsville-poppy-parliament",
+    "name": "Rocket Cityzens (The Poppy & Parliament)",
+    "city": "Huntsville",
+    "zone": "Alabama",
+    "address": "The Poppy & Parliament, 117 North Side Square, Huntsville, AL 35801",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.73092,
+    "lng": -86.58538,
+    "maps": "https://maps.google.com/?q=The+Poppy+and+Parliament+117+North+Side+Square+Huntsville+AL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "british pub"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Rocket Cityzens, Manchester City official supporters club in Huntsville. Watch parties at The Poppy & Parliament (@poppyandparliament), a British pub on the courthouse square. Brentford vs Manchester City on Sat 5 Dec 2026, 2:00 PM Huntsville time.",
+    "source": "Instagram @rocketcityzens",
+    "instagram": "@rocketcityzens",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-05|Brentford|Manchester City"
+    ]
+  },
+  {
+    "id": "manutd-pensacola-sir-richards",
+    "name": "MUFC Pensacola (Sir Richard's Public House)",
+    "city": "Pensacola",
+    "zone": "Florida",
+    "address": "Sir Richard's Public House, 2719 E Cervantes St, Pensacola, FL 32503",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.42546,
+    "lng": -87.18614,
+    "maps": "https://maps.google.com/?q=Sir+Richard's+Public+House+2719+E+Cervantes+St+Pensacola",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "british pub"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "MUFC Pensacola, Manchester United supporters group in Pensacola. Watch parties at Sir Richard's Public House (@sirrichardspublichouse), with big screens and drink specials during the match. Manchester United vs Coventry City on Sat 5 Dec 2026, 9:00 AM Pensacola time.",
+    "source": "Instagram @mufcpensacola",
+    "instagram": "@mufcpensacola",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-05|Manchester United|Coventry"
+    ]
+  },
+  {
     "id": "boca-valencia-saints-scholars",
     "name": "Bosteros en Valencia (Saints and Scholars)",
     "city": "Valencia",
@@ -16049,6 +16431,64 @@
     "isPena": true,
     "team": "Chelsea",
     "community": false
+  },
+  {
+    "id": "arsenal-bogor-kopi-nako",
+    "name": "AIS Regional Bogor (Kopi Nako Bogor Selatan)",
+    "city": "Bogor",
+    "zone": "Bogor Selatan",
+    "address": "Kopi Nako Bogor Selatan, Batu Tulis, Bogor Selatan, Bogor, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.62324,
+    "lng": 106.809,
+    "maps": "https://maps.google.com/?q=Kopi+Nako+Batu+Tulis+Bogor+Selatan",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Indonesia Supporters Regional Bogor. Match screenings at Kopi Nako Bogor Selatan. North London derby: Tottenham vs Arsenal on Sun 6 Dec 2026, 23:30 WIB. Entry 25K IDR including a soft drink.",
+    "source": "Instagram @aisbogor",
+    "instagram": "@aisbogor",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
+    "id": "arsenal-jakarta-gayo-agam-88",
+    "name": "Arsenal Indonesia Supporters Jakarta (Gayo Agam 88 Blok M)",
+    "city": "Jakarta",
+    "zone": "Kebayoran Baru",
+    "address": "Gayo Agam 88 Blok M, Jl. Barito II No. 45, RT.2/RW.5, Kramat Pela, Kebayoran Baru, Jakarta Selatan 12160, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.24953,
+    "lng": 106.79685,
+    "maps": "https://maps.google.com/?q=Gayo+Agam+88+Blok+M+Jl.+Barito+II+No.+45+Jakarta",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Indonesia Supporters Jakarta. Match screening at Gayo Agam 88 Blok M (@gayoagam88blokm, Gooners Corner): Tottenham vs Arsenal on Sun 6 Dec 2026, doors 22:30, kick-off 23:30 WIB. Entry 35K members / 40K non-members IDR including a drink.",
+    "source": "Instagram @ais_jkt",
+    "instagram": "@ais_jkt",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
   },
   {
     "id": "chelsea-solo-kopinan-24",
@@ -16870,6 +17310,35 @@
     "community": false
   },
   {
+    "id": "arsenal-pune-antisocial",
+    "name": "Arsenal Pune (antiSOCIAL, FC Road)",
+    "city": "Pune",
+    "zone": "Shivajinagar",
+    "address": "antiSOCIAL, Fergusson College Road, Shivajinagar, Pune, Maharashtra 411004",
+    "sports": [
+      "football"
+    ],
+    "lat": 18.5236,
+    "lng": 73.8412,
+    "maps": "https://maps.google.com/?q=antiSOCIAL+FC+Road+Pune",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Pune, official Arsenal supporters club. North London derby screening: Tottenham vs Arsenal on Sun 6 Dec 2026, entry from 9 PM IST, at antiSOCIAL on FC Road. Tickets at arsenalpune.com/tickets. Approximate pin.",
+    "source": "Instagram @arsenalpune",
+    "instagram": "@arsenalpune",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
     "id": "barca-pune-aufside",
     "name": "FCB Pune (Aufside, Millennium Club)",
     "city": "Pune",
@@ -17142,7 +17611,7 @@
       "fan club",
       "athletic"
     ],
-    "bestFor": "Athletic Club matches with the peña at their sede",
+    "bestFor": "Athletic Club matches with the supporters club at their sede",
     "notes": "Peña Athletic Club Bilbao Illescas watches Athletic matches at its sede. Pin is street-level (Calle Cardenal Cisneros), not the exact number. Next: Deportivo vs Athletic Club, 13 Dec 2026, 16:15 (sede opens 16:00).",
     "source": "Instagram @athleticclubdebilbao_illescas",
     "instagram": "@athleticclubdebilbao_illescas",
@@ -17278,6 +17747,225 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-05|Brentford|Manchester City"
+    ]
+  },
+  {
+    "id": "arsenal-cdmx-crown-hart",
+    "name": "North London Red México (Crown & Hart Public House)",
+    "city": "Mexico City",
+    "zone": "Roma Norte",
+    "address": "Crown & Hart Public House, Monterrey 147, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, Mexico",
+    "sports": [
+      "football"
+    ],
+    "lat": 19.4175,
+    "lng": -99.1642,
+    "maps": "https://maps.google.com/?q=Crown+%26+Hart+Public+House+Monterrey+147+Roma+Norte+CDMX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "North London Red México, Arsenal supporters in Mexico City. Watch parties at Crown & Hart Public House. Tottenham vs Arsenal (Premier League) on Sun 6 Dec 2026, 10:30 AM (Mexico City time).",
+    "source": "Instagram @crownandhartpub",
+    "instagram": "@crownandhartpub",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
+    "id": "realmadrid-seattle-george-dragon",
+    "name": "Peña Madridista Seattle (George & Dragon Pub)",
+    "city": "Seattle",
+    "zone": "Fremont",
+    "address": "The George & Dragon Pub, 206 N 36th St, Seattle, WA 98103 (Fremont)",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.65303,
+    "lng": -122.356147,
+    "maps": "https://maps.google.com/?q=George+and+Dragon+Pub+206+N+36th+St+Seattle",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista Seattle (@madridistas_seattle). Watch parties at The George & Dragon Pub in Fremont. Athletic Club vs Real Madrid (La Liga) on Sun 6 Dec 2026, 7:15 AM (Pacific time).",
+    "source": "Instagram @madridistas_seattle, @georgeanddragon1995",
+    "instagram": "@madridistas_seattle",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-06|Athletic Club|Real Madrid"
+    ]
+  },
+  {
+    "id": "liverpool-bigreds-cirebon-slangit",
+    "name": "Bigreds Cirebon (Slangit Coffee)",
+    "city": "Cirebon",
+    "zone": "Kesambi",
+    "address": "Slangit Coffee, Area Stadion Bima, Sunyaragi, Kesambi, Cirebon, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.730624,
+    "lng": 108.53321,
+    "maps": "https://maps.google.com/?q=Slangit+Coffee+Stadion+Bima+Cirebon",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Big Reds Regional Cirebon, Liverpool supporters. Nonton bareng at Slangit Coffee (Stadion Bima area): Chelsea v Liverpool (Premier League) on Sat 5 Dec 2026, open gate 19:00 WIB. Entry 15K IDR.",
+    "source": "Instagram @bigredscirebon, @slangitcoffee",
+    "instagram": "@bigredscirebon",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-05|Chelsea|Liverpool"
+    ]
+  },
+  {
+    "id": "realmadrid-mumbai-3-wise-monkeys",
+    "name": "Official Bombay Peña (3 Wise Monkeys Khar)",
+    "city": "Mumbai",
+    "zone": "Khar West",
+    "address": "3 Wise Monkeys, 12/A Evergreen, 3rd Road, near Khar Station, Khar West, Mumbai",
+    "sports": [
+      "football"
+    ],
+    "lat": 19.07127,
+    "lng": 72.839786,
+    "maps": "https://maps.google.com/?q=3+Wise+Monkeys+3rd+Road+Khar+West+Mumbai",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Official Bombay Peña (Real Madrid supporters) match screening with WTF! WhatheFootball and Fanball Meet. Arsenal vs Real Madrid (Champions League) on the night of Wed 9 Dec 2026, from 11:59 PM IST; entry only until 1 AM, registration on WTF.",
+    "source": "Instagram @3wisemonkeys_in, @officialbombaypenia, @wtfofficial.in",
+    "instagram": "@officialbombaypenia",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "miami-grails-wynwood",
+    "name": "Grails Miami",
+    "city": "Miami",
+    "zone": "Wynwood",
+    "address": "2800 N Miami Ave, Miami, FL 33127",
+    "sports": [
+      "football"
+    ],
+    "lat": 25.80317,
+    "lng": -80.19532,
+    "maps": "https://maps.google.com/?q=Grails+Miami+2800+N+Miami+Ave",
+    "tags": [
+      "football",
+      "watch party",
+      "champions league"
+    ],
+    "bestFor": "Champions League matches",
+    "notes": "Restaurant and sports bar in Wynwood. Barcelona vs Manchester City watch party on Tue 8 Dec 2026, 3 PM kick-off (Miami time).",
+    "source": "grailsmiami.com (event page)",
+    "isPena": false,
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "london-boxpark-shoreditch",
+    "name": "BOXPARK Shoreditch",
+    "city": "London",
+    "zone": "Shoreditch",
+    "address": "2-10 Bethnal Green Rd, London E1 6GY",
+    "sports": [
+      "football",
+      "premier league"
+    ],
+    "lat": 51.5235,
+    "lng": -0.07627,
+    "maps": "https://maps.google.com/?q=BOXPARK+Shoreditch+2-10+Bethnal+Green+Rd",
+    "tags": [
+      "football",
+      "big screens",
+      "food"
+    ],
+    "bestFor": "Big Champions League nights",
+    "notes": "Street-food and events venue with big screens. Live screening of Barcelona vs Manchester City on Tue 8 Dec 2026, 8 PM (UK time); tickets on Eventbrite.",
+    "source": "Eventbrite (BOXPARK Shoreditch)",
+    "isPena": false,
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "london-boxpark-wembley",
+    "name": "BOXPARK Wembley",
+    "city": "London",
+    "zone": "Wembley",
+    "address": "Olympic Way, Wembley, London HA9 0JT",
+    "sports": [
+      "football",
+      "premier league"
+    ],
+    "lat": 51.5606,
+    "lng": -0.2802,
+    "maps": "https://maps.google.com/?q=BOXPARK+Wembley+Olympic+Way",
+    "tags": [
+      "football",
+      "big screens",
+      "food"
+    ],
+    "bestFor": "Big Champions League nights",
+    "notes": "Street-food and events venue by Wembley Stadium with big screens. Live screening of Barcelona vs Manchester City on Tue 8 Dec 2026, 8 PM (UK time); tickets on Eventbrite.",
+    "source": "Eventbrite (BOXPARK Wembley)",
+    "isPena": false,
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "mancity-raleigh-seven-saturdays",
+    "name": "Manchester City FC Raleigh (R&D Brewing – Seven Saturdays Taproom)",
+    "city": "Raleigh",
+    "zone": "North America",
+    "address": "1399 Capital Blvd, Raleigh, NC 27603 (R&D Brewing – Seven Saturdays Taproom)",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.79992,
+    "lng": -78.63554,
+    "maps": "https://maps.google.com/?q=R%26D+Brewing+Seven+Saturdays+1399+Capital+Blvd+Raleigh",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Official Manchester City supporters club in Raleigh. Free watch party for Barcelona vs Manchester City on Tue 8 Dec 2026, 3 PM (Raleigh time), at R&D Brewing – Seven Saturdays Taproom.",
+    "source": "Oazis (Manchester City FC Raleigh Supporters Chapter)",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
     ]
   }
 ]

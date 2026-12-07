@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>For bars: confirm the matches you show | Match & Bars</title>
-  <meta name="description" content="Run a sports bar or peña? Tell fans how many screens you have, your favourite teams and confirm this week's matches so you show in green on the Match & Bars map." />
+  <meta name="description" content="Run a sports bar or supporters club? Tell fans how many screens you have, your favourite teams and confirm this week's matches so you show in green on the Match & Bars map." />
   <link rel="canonical" href="https://www.matchandbars.com/for-bars" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="For bars: confirm the matches you show | Match &amp; Bars" />
-  <meta property="og:description" content="Run a sports bar or peña? Tell fans how many screens you have, your favourite teams and confirm this week's matches so you show in green on the Match &amp; Bars map." />
+  <meta property="og:description" content="Run a sports bar or supporters club? Tell fans how many screens you have, your favourite teams and confirm this week's matches so you show in green on the Match &amp; Bars map." />
   <meta property="og:url" content="https://www.matchandbars.com/for-bars" />
   <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/2018-07-07_The_Crown_Sheringham%2C_FIFA_World_Cup_Match%2C_Sweden_v_England_%281%29.JPG/1280px-2018-07-07_The_Crown_Sheringham%2C_FIFA_World_Cup_Match%2C_Sweden_v_England_%281%29.JPG" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,7 +22,7 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-ZQZB8737SY');
+    try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config', 'G-ZQZB8737SY');
   </script>
   <style>
     .fb-box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin: 0 0 20px; }
@@ -101,8 +101,20 @@
           <label>Password · Contraseña <input type="password" name="password" minlength="6" autocomplete="current-password" required /></label>
         </div>
         <button type="submit" class="fb-btn">Log in / Sign up</button>
+        <button type="button" class="fb-btn ghost" id="fb-forgot">Forgot your password? · ¿Has olvidado la contraseña?</button>
       </form>
       <p class="fb-status" id="fb-auth-status"></p>
+    </div>
+
+    <div class="fb-box" id="fb-reset-box" hidden>
+      <h2>New password · Contraseña nueva</h2>
+      <form id="fb-reset">
+        <div class="fb-row">
+          <label>New password · Contraseña nueva <input type="password" name="password" minlength="6" autocomplete="new-password" required /></label>
+        </div>
+        <button type="submit" class="fb-btn">Save password · Guardar contraseña</button>
+      </form>
+      <p class="fb-status" id="fb-reset-status"></p>
     </div>
 
     <form id="fb-form" hidden>
@@ -192,7 +204,7 @@
   </section>
 
   <p class="wrap photo-credit" style="font-size:.75rem; color:#888; margin-top:24px;">Sharing image: <a href="https://commons.wikimedia.org/wiki/File:2018-07-07_The_Crown_Sheringham,_FIFA_World_Cup_Match,_Sweden_v_England_(1).JPG" target="_blank" rel="noopener" style="color:inherit;">The Crown, Sheringham: Kolforn</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit;">CC BY-SA 4.0</a> · Wikimedia Commons</p>
-  <footer><div class="wrap foot"><span>© 2026 Match & Bars</span></div></footer>
+  <footer><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
 
   <script type="module" src="bar-owners.js"></script>
 </body>

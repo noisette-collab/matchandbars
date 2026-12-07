@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Where to Watch Football, Barça & Sports Bars Near Me | Match & Bars</title>
-  <meta name="description" content="Find sports bars near you to watch Barça, football, rugby, NFL and more. Live it like a local. Barcelona, London, New York and more cities. Confirm with the venue." />
+  <title>Where to Watch Football & Sports Near Me | Match & Bars</title>
+  <meta name="description" content="Find sports bars and supporters' clubs near you to watch football, rugby, NFL and more. Live it like a local in Barcelona, London, New York and more cities. Confirm with the venue." />
   <link rel="canonical" href="https://www.matchandbars.com/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Where to Watch Football, Barça &amp; Sports Bars Near Me | Match &amp; Bars" />
-  <meta property="og:description" content="Find sports bars near you to watch Barça, football, rugby, NFL and more. Live it like a local. Barcelona, London, New York and more cities. Confirm with the venue." />
+  <meta property="og:title" content="Where to Watch Football &amp; Sports Near Me | Match &amp; Bars" />
+  <meta property="og:description" content="Find sports bars and supporters' clubs near you to watch football, rugby, NFL and more. Live it like a local in Barcelona, London, New York and more cities. Confirm with the venue." />
   <meta property="og:url" content="https://www.matchandbars.com/" />
   <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/2018-07-07_The_Crown_Sheringham%2C_FIFA_World_Cup_Match%2C_Sweden_v_England_%281%29.JPG/1280px-2018-07-07_The_Crown_Sheringham%2C_FIFA_World_Cup_Match%2C_Sweden_v_England_%281%29.JPG" />
+  <meta property="og:site_name" content="Match &amp; Bars" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -24,7 +25,7 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-ZQZB8737SY');
+    try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config', 'G-ZQZB8737SY');
   </script>
 </head>
 <body>
@@ -38,25 +39,25 @@
         <a href="#directori" data-i18n="navDir">Directory</a>
         <a href="fixtures.html" data-i18n="navFix">Fixtures</a>
         <div class="team-drop">
-          <button type="button" class="team-btn">Cities ▾</button>
+          <button type="button" class="team-btn" data-i18n="navCities">Cities ▾</button>
           <div class="team-menu">
-            <a href="barcelona.html">Barcelona</a>
-            <a href="london.html">London</a>
-            <a href="new-york.html">New York</a>
-            <a href="paris.html">Paris</a>
-            <a href="madrid.html">Madrid</a>
-            <a href="dublin.html">Dublin</a>
-            <a href="berlin.html">Berlin</a>
-            <a href="rome.html">Rome</a>
-            <a href="amsterdam.html">Amsterdam</a>
-            <a href="munich.html">Munich</a>
-            <a href="lisbon.html">Lisbon</a>
-            <a href="liverpool-city.html">Liverpool</a>
-            <a href="manchester-city.html">Manchester</a>
+            <a href="barcelona.html" data-city="Barcelona">Barcelona</a>
+            <a href="london.html" data-city="London">London</a>
+            <a href="new-york.html" data-city="New York">New York</a>
+            <a href="paris.html" data-city="Paris">Paris</a>
+            <a href="madrid.html" data-city="Madrid">Madrid</a>
+            <a href="dublin.html" data-city="Dublin">Dublin</a>
+            <a href="berlin.html" data-city="Berlin">Berlin</a>
+            <a href="rome.html" data-city="Rome">Rome</a>
+            <a href="amsterdam.html" data-city="Amsterdam">Amsterdam</a>
+            <a href="munich.html" data-city="Munich">Munich</a>
+            <a href="lisbon.html" data-city="Lisbon">Lisbon</a>
+            <a href="liverpool-city.html" data-city="Liverpool">Liverpool</a>
+            <a href="manchester-city.html" data-city="Manchester">Manchester</a>
           </div>
         </div>
         <div class="team-drop">
-          <button type="button" class="team-btn">Your team ▾</button>
+          <button type="button" class="team-btn" data-i18n="navTeam">Your team ▾</button>
           <div class="team-menu">
             <a href="barca.html">Barça</a>
             <a href="atletico.html">Atlético Madrid</a>
@@ -72,11 +73,11 @@
           </div>
         </div>
         <a class="nav-bars" href="for-bars.html" data-i18n="navOwners">Got a bar?</a>
-        <span id="auth-box"><button type="button" id="open-auth">Log in</button></span>
+        <span id="auth-box" hidden><button type="button" id="open-auth">Log in</button></span>
         <div class="langs" role="navigation" aria-label="Language">
           <button type="button" data-lang="en">EN</button>
           <button type="button" data-lang="es">ES</button>
-          <button type="button" data-lang="zh">中文</button>
+          <button type="button" data-lang="zh" hidden>中文</button>
         </div>
       </nav>
     </div>
@@ -99,7 +100,7 @@
         </label>
       </div>
       <p class="near"><button type="button" id="near-btn" data-i18n="nearBtn">Use my location</button> <span id="geo-status"></span></p>
-      <a class="bars-cta" href="for-bars.html"><strong data-i18n="ctaTitle">Got a bar or a peña?</strong> <span data-i18n="ctaText">Confirm the matches you show and appear in green on the map. Free.</span> <span class="bars-cta-go" data-i18n="ownForm">Confirm your matches →</span></a>
+      <a class="bars-cta" href="for-bars.html"><strong data-i18n="ctaTitle">Got a bar or a supporters club?</strong> <span data-i18n="ctaText">Confirm the matches you show and appear in green on the map. Free.</span> <span class="bars-cta-go" data-i18n="ownForm">Confirm your matches →</span></a>
     </div>
   </section>
 
@@ -107,9 +108,9 @@
     <div id="map" class="map"></div>
 
     <div id="map-legend" style="margin: -8px 0 20px; font-size: 14px; line-height: 1.6; color: #333; display: flex; flex-wrap: wrap; gap: 4px 18px;">
-      <div><span style="display:inline-block;width:12px;height:12px;background:#3388ff;border-radius:50%;margin-right:6px;vertical-align:middle;"></span> Blue — no match selected (nearby venues)</div>
-      <div><span style="display:inline-block;width:12px;height:12px;background:#888;border-radius:50%;margin-right:6px;vertical-align:middle;"></span> Gray — match selected, not confirmed</div>
-      <div><span style="display:inline-block;width:12px;height:12px;background:#2ecc40;border-radius:50%;margin-right:6px;vertical-align:middle;"></span> Green — confirmed venue (shows the match)</div>
+      <div><span style="display:inline-block;width:12px;height:12px;background:#3388ff;border-radius:50%;margin-right:6px;vertical-align:middle;"></span> <span data-i18n="legendBlue">Blue — no match selected (nearby venues)</span></div>
+      <div><span style="display:inline-block;width:12px;height:12px;background:#888;border-radius:50%;margin-right:6px;vertical-align:middle;"></span> <span data-i18n="legendGray">Gray — match selected, not confirmed</span></div>
+      <div><span style="display:inline-block;width:12px;height:12px;background:#2ecc40;border-radius:50%;margin-right:6px;vertical-align:middle;"></span> <span data-i18n="legendGreen">Green — confirmed venue (shows the match)</span></div>
     </div>
 
     <div class="section-head">
@@ -127,38 +128,38 @@
 
   <section class="wrap" id="guides">
     <div class="section-head">
-      <h2>Sections</h2>
-      <p>Guides by sport and city. More coming soon.</p>
+      <h2 data-i18n="guidesTitle">Sections</h2>
+      <p data-i18n="guidesLead">Guides by sport and city. More coming soon.</p>
     </div>
     <div class="filters">
-      <a class="chip" href="nfl-spain.html">NFL in Spain</a>
-      <a class="chip" href="nfl-france.html">NFL in France</a>
-      <a class="chip" href="nfl-germany.html">NFL in Germany</a>
-      <a class="chip" href="nfl-italy.html">NFL in Italy</a>
-      <a class="chip" href="laliga-china.html">Watch La Liga in China</a>
-      <a class="chip" href="india.html">Football in India</a>
-      <a class="chip" href="amsterdam.html">Sportcafés in Amsterdam</a>
+      <a class="chip" href="nfl-spain.html" data-i18n="gNflSpain">NFL in Spain</a>
+      <a class="chip" href="nfl-france.html" data-i18n="gNflFrance">NFL in France</a>
+      <a class="chip" href="nfl-germany.html" data-i18n="gNflGermany">NFL in Germany</a>
+      <a class="chip" href="nfl-italy.html" data-i18n="gNflItaly">NFL in Italy</a>
+      <a class="chip" href="laliga-china.html" data-i18n="gChina">Watch La Liga in China</a>
+      <a class="chip" href="india.html" data-i18n="gIndia">Football in India</a>
+      <a class="chip" href="amsterdam.html" data-i18n="gAmsterdam">Sportcafés in Amsterdam</a>
     </div>
   </section>
 
   <section class="wrap" id="cities">
     <div class="section-head">
-      <h2>Sports bars by city</h2>
+      <h2 data-i18n="citiesTitle">Sports bars by city</h2>
     </div>
     <div class="filters">
-      <a class="chip" href="barcelona.html">Barcelona · 35</a>
-      <a class="chip" href="london.html">London · 16</a>
-      <a class="chip" href="new-york.html">New York · 14</a>
-      <a class="chip" href="paris.html">Paris · 13</a>
-      <a class="chip" href="madrid.html">Madrid · 12</a>
-      <a class="chip" href="dublin.html">Dublin · 13</a>
-      <a class="chip" href="berlin.html">Berlin · 12</a>
-      <a class="chip" href="rome.html">Rome · 12</a>
-      <a class="chip" href="amsterdam.html">Amsterdam · 12</a>
-      <a class="chip" href="munich.html">Munich · 12</a>
-      <a class="chip" href="lisbon.html">Lisbon · 12</a>
-      <a class="chip" href="liverpool-city.html">Liverpool · 12</a>
-      <a class="chip" href="manchester-city.html">Manchester · 12</a>
+      <a class="chip" href="barcelona.html" data-city="Barcelona">Barcelona · 54</a>
+      <a class="chip" href="london.html" data-city="London">London · 45</a>
+      <a class="chip" href="new-york.html" data-city="New York">New York · 33</a>
+      <a class="chip" href="paris.html" data-city="Paris">Paris · 34</a>
+      <a class="chip" href="madrid.html" data-city="Madrid">Madrid · 85</a>
+      <a class="chip" href="dublin.html" data-city="Dublin">Dublin · 19</a>
+      <a class="chip" href="berlin.html" data-city="Berlin">Berlin · 21</a>
+      <a class="chip" href="rome.html" data-city="Rome">Rome · 21</a>
+      <a class="chip" href="amsterdam.html" data-city="Amsterdam">Amsterdam · 14</a>
+      <a class="chip" href="munich.html" data-city="Munich">Munich · 17</a>
+      <a class="chip" href="lisbon.html" data-city="Lisbon">Lisbon · 14</a>
+      <a class="chip" href="liverpool-city.html" data-city="Liverpool">Liverpool · 23</a>
+      <a class="chip" href="manchester-city.html" data-city="Manchester">Manchester · 18</a>
     </div>
   </section>
 
@@ -198,15 +199,16 @@
       </div>
       <div class="owner-form">
         <a class="bars-cta-go big" href="for-bars.html" data-i18n="ownForm">Confirm your matches →</a>
-        <p class="owner-mail"><span data-i18n="ownMail">Questions?</span> <a href="mailto:hola@matchandbars.com">hola@matchandbars.com</a></p>
+        <p class="owner-mail"><span data-i18n="ownMail">Questions?</span> <a href="mailto:hello@matchandbars.com">hello@matchandbars.com</a></p>
       </div>
     </div>
   </section>
 
-  <p class="wrap photo-credit" style="font-size:.75rem; color:#888; margin-top:24px;">Sharing image: <a href="https://commons.wikimedia.org/wiki/File:2018-07-07_The_Crown_Sheringham,_FIFA_World_Cup_Match,_Sweden_v_England_(1).JPG" target="_blank" rel="noopener" style="color:inherit;">The Crown, Sheringham: Kolforn</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit;">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+  <p class="wrap photo-credit" style="font-size:.75rem; color:#888; margin-top:24px;"><span data-i18n="photoCredit">Sharing image:</span> <a href="https://commons.wikimedia.org/wiki/File:2018-07-07_The_Crown_Sheringham,_FIFA_World_Cup_Match,_Sweden_v_England_(1).JPG" target="_blank" rel="noopener" style="color:inherit;">The Crown, Sheringham: Kolforn</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit;">CC BY-SA 4.0</a> · Wikimedia Commons</p>
   <footer>
     <div class="wrap foot">
-      <span>© 2026 Match &amp; Bars · matchandbars</span>
+      <span data-i18n="copyright">© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span>
+      <span data-i18n="footerAbout">Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span>
       <span data-i18n="footer">Initial data compiled from public sources (Time Out, local guides). Always check with the venue.</span>
     </div>
   </footer>

@@ -63,7 +63,7 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 | `for-bars.html` + `bar-owners.js` | Formulario para bares: pantallas, equipos preferidos y partidos de la semana confirmados (Supabase); panel de aprobación para el admin |
 | `community.js` | Módulo de comunidad/admin (comentarios, amenities) cargado como `type="module"` |
 | `fixtures.js` | Lógica de partidos (`CONFIRMED_MATCHES`, filtros por liga/equipo) |
-| `fixtures.html` | Página de partidos (script inline propio) |
+| `fixtures.html` | Página de partidos (script inline propio); su lista estática la genera `tools/generate_fixtures_page.py` desde `data/fixtures.json` |
 | `data/bars.json` | Fuente principal de locales (`id`, `city`, `lat`, `lng`, `sports`, `isPena`, `team`, `community`…) |
 | `penyas.json` | Peñas por equipo (usadas por las páginas de equipo y el selector) |
 | `data/match-pages.json` | Páginas de partido grande vigentes (las genera `tools/generate_match_pages.py`) |
@@ -75,6 +75,7 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 - JSON válido siempre (sin comentarios ni comas finales); verificar con `python3 -m json.tool archivo.json`.
 - No inventar bares, horarios ni partidos confirmados: solo datos de fuentes públicas.
 - Cada bar necesita `id` único; con `lat`/`lng` aparece en el mapa. La ciudad debe existir en `CITY_CENTERS` de `app.js` para centrar el mapa.
+- Las horas de `data/fixtures.json` van en **UTC**. Tras cambiar `data/fixtures.json`, copiarlo a `fixtures.json` (raíz) y ejecutar `python3 tools/generate_fixtures_page.py`, que reescribe la lista de `fixtures.html`.
 - Tras cambiar `data/bars.json` o `data/fixtures.json`, ejecutar `python3 tools/generate_team_city.py && python3 tools/generate_match_pages.py && python3 tools/prerender_places.py`. El primero crea/actualiza las páginas `{equipo}-in-{ciudad}.html` (equipos con página y al menos 1 peña en la misma ciudad; indexables solo con ≥2 peñas en una ciudad con ≥10 locales, si no `noindex` y fuera del sitemap), `data/team-city.json` y el sitemap. `generate_match_pages.py` crea las páginas `{local}-vs-{visitante}-in-{ciudad}.html` de los partidos grandes de los próximos 4 días (ambos equipos top, derbis, Champions con un top o ≥2 bares que lo anuncian), una por ciudad con ≥2 locales relevantes (bares con `confirmedMatches` + peñas de ambos equipos); indexables con ≥3 y hasta que se juega, si no `noindex`; las borra 7 días después del partido y actualiza `data/match-pages.json` y el sitemap. Conviene ejecutarlo también cada pocos días aunque no cambien los datos, para crear las nuevas y retirar las jugadas. `prerender_places.py` reescribe dentro de `#mab-places` (páginas de ciudad y de equipo) la lista estática de bares/peñas y su JSON-LD, que es lo que ve Google sin JavaScript. `places.js` la sustituye por la versión con mapa al cargar.
 
 ## Verificación
