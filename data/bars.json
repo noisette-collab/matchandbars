@@ -1080,6 +1080,26 @@
   "instagram": "@pbsantadriabesos"
 },
   {
+    "id": "barca-pb-sant-joan-despi",
+    "name": "Penya Barcelonista Sant Joan Despí",
+    "city": "Sant Joan Despí",
+    "zone": "Europe",
+    "address": "Foment Cultural i Artístic, Carrer Major 54, 08970 Sant Joan Despí",
+    "sports": ["football"],
+    "lat": 41.3654,
+    "lng": 2.0564,
+    "maps": "https://maps.google.com/?q=Foment+Cultural+i+Artístic+Carrer+Major+54+Sant+Joan+Despí",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Barcelona matches",
+    "notes": "Penya Barcelonista Sant Joan Despí (founded 1983). Local inside the Foment Cultural i Artístic. Confirm matchday openings with the penya.",
+    "source": "Instagram @penyabarcelonistasjd",
+    "instagram": "@penyabarcelonistasjd",
+    "web": "https://www.facebook.com/PBSantJoanDespi",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
     "id": "everton-ferrymans-cape-town",
     "name": "Ferryman's Irish Tavern (Cape Town Toffees)",
     "city": "Cape Town",
@@ -10687,6 +10707,25 @@
   "community": true
 },
 {
+  "id": "arsenal-north-atlanta-westfield",
+  "name": "North Atlanta Arsenal (Westfield Tavern)",
+  "city": "Atlanta",
+  "zone": "North America",
+  "address": "4401 Shallowford Rd Ste 138, Roswell, GA 30075 (Westfield Tavern, East Cobb)",
+  "sports": ["football"],
+  "lat": 34.02852,
+  "lng": -84.42102,
+  "maps": "https://maps.google.com/?q=Westfield+Tavern+4401+Shallowford+Rd+Roswell+GA",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Arsenal Premier League matches",
+  "notes": "Official North Atlanta branch of Atlanta Gooners and Arsenal America. Always meets at Westfield Tavern in East Cobb, for now for Arsenal's Premier League games; UEFA and cup watch parties start next season.",
+  "source": "Instagram @northatlantaarsenal",
+  "instagram": "@northatlantaarsenal",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true
+},
+{
   "id": "arsenal-sf",
   "name": "Bay Area Gooners",
   "city": "San Francisco",
@@ -12921,6 +12960,34 @@
     "team": "Leeds United",
     "community": true,
     "instagram": "@NycLufc"
+  },
+  {
+    "id": "acmilan-club-nyc",
+    "name": "AC Milan Club New York City",
+    "city": "New York",
+    "zone": "Midtown / Koreatown",
+    "address": "Football Factory at Legends, 6 W 33rd St, New York, NY 10001",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.7479631,
+    "lng": -73.9857839,
+    "maps": "https://maps.google.com/?q=Football+Factory+at+Legends+6+W+33rd+St+New+York",
+    "tags": [
+      "football",
+      "ac milan",
+      "peña",
+      "fan club",
+      "supporters"
+    ],
+    "bestFor": "AC Milan matches",
+    "notes": "AC Milan Club New York City (founded 2008). Members watch every AC Milan match at the Football Factory (downstairs at Legends NYC), opposite the Empire State Building. Instagram: @acmilannyc. Confirm fixture with the venue.",
+    "source": "Official supporters club (Instagram @acmilannyc)",
+    "web": "https://www.acmilannyc.com",
+    "isPena": true,
+    "team": "AC Milan",
+    "community": true,
+    "instagram": "@acmilannyc"
   },
   {
     "id": "lfc-ny-11th",
@@ -17772,6 +17839,35 @@
     "community": false
   },
   {
+    "id": "patriots-tampa-sunset-rodeo",
+    "name": "Tampa New England Patriots Fan Club (Sunset Rodeo)",
+    "city": "Tampa",
+    "zone": "SoHo",
+    "address": "302 S Howard Ave, Tampa, FL 33606 (Sunset Rodeo)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 27.942,
+    "lng": -82.483,
+    "maps": "https://maps.google.com/?q=Sunset+Rodeo+302+S+Howard+Ave+Tampa",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "live music"
+    ],
+    "bestFor": "New England Patriots games",
+    "notes": "Tampa New England Patriots Fan Club watch party for Thursday Night Football, Patriots vs Vikings on Thu 10 Dec 2026, 8 PM (Tampa time), at Sunset Rodeo, a live music joint in SoHo. Hosted by DJ Joey Franchize. Approximate pin.",
+    "source": "Instagram @tampapatriotsfanclub; Creative Loafing Tampa (address)",
+    "instagram": "@tampapatriotsfanclub",
+    "isPena": true,
+    "team": "New England Patriots",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-11|New England Patriots|Minnesota Vikings"
+    ]
+  },
+  {
     "id": "cowboys-monterrey-cachirules",
     "name": "Cowboys México watch party (Cachirules Sports Bar & Kitchen)",
     "city": "Monterrey",
@@ -18090,6 +18186,31 @@
     "confirmedMatches": [
       "2026-12-05|Chelsea|Liverpool"
     ]
+  },
+  {
+    "id": "liverpool-bigreds-surabaya-dejavu",
+    "name": "Bigreds Surabaya (Dejavu Cafe & Eatery)",
+    "city": "Surabaya",
+    "zone": "Ngagel",
+    "address": "Dejavu Cafe & Eatery, Jl. Ngagel Jaya Selatan No. 33, Surabaya, East Java 60283, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.2925846,
+    "lng": 112.7512433,
+    "maps": "https://maps.google.com/?q=Dejavu+Cafe+Eatery+Jl.+Ngagel+Jaya+Selatan+No.+33+Surabaya",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Big Reds Surabaya, official Liverpool FC supporters club (Big Reds Indonesia). Nonton bareng of Liverpool matches at Dejavu Cafe & Eatery (@cafedejavu2012), e.g. Everton vs Liverpool and Chelsea vs Liverpool (Premier League), kick-off 19:00-19:30 WIB. Entry 20K IDR members, 25K non-members.",
+    "source": "Instagram @brsurabaya, @cafedejavu2012",
+    "instagram": "@brsurabaya",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false
   },
   {
     "id": "realmadrid-mumbai-3-wise-monkeys",
@@ -18443,6 +18564,34 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "galatasaray-toronto-bottom-line",
+    "name": "Galatasaray Association of Canada (The Bottom Line)",
+    "city": "Toronto",
+    "zone": "Financial District",
+    "address": "22 Front St W, Toronto, ON M5E 1X8 (The Bottom Line)",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.6467,
+    "lng": -79.3779,
+    "maps": "https://maps.google.com/?q=The+Bottom+Line+22+Front+St+W+Toronto",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Galatasaray matches",
+    "notes": "Galatasaray Association of Canada (Kanada Galatasaraylılar Derneği). Watch party for AEK Athens vs Galatasaray (Champions League, Tue 8 Dec 2026, 3 PM Toronto time) at The Bottom Line: free for members, $20 for non-members. RSVP by email to the association.",
+    "source": "Instagram @gsassociationcanada",
+    "instagram": "@gsassociationcanada",
+    "isPena": true,
+    "team": "Galatasaray",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|AEK Athens|Galatasaray"
     ]
   }
 ]
