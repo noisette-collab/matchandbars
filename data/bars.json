@@ -15874,6 +15874,34 @@
     ]
   },
   {
+    "id": "arsenal-phoenix-yucca",
+    "name": "Arizona Gooners (Yucca Tap Room)",
+    "city": "Phoenix",
+    "zone": "Tempe",
+    "address": "Yucca Tap Room, 29 W Southern Ave, Tempe, AZ 85282",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.39262,
+    "lng": -111.94062,
+    "maps": "https://maps.google.com/?q=Yucca+Tap+Room+29+W+Southern+Ave+Tempe+AZ",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arizona Gooners, Arsenal supporters club in the Phoenix area. Watch parties at Yucca Tap Room in Tempe. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 1:00 PM kick-off (Arizona time).",
+    "source": "Instagram @azgooners",
+    "instagram": "@azgooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
     "id": "palma-hogans",
     "name": "Hogan's Live Music, Sports Bar & Restaurant",
     "city": "Palma de Mallorca",
