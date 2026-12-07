@@ -263,23 +263,6 @@
     L.circleMarker([lat, lng], { radius: 8, color: "#111", fillColor: "#c9f31d", fillOpacity: 0.9 }).addTo(map).bindPopup("You");
   }
 
-  // City pages: the map goes right under the hero, above the city intro and the lists
-  function cityMapBox(box, count, city) {
-    let top = document.getElementById("mab-top-map");
-    if (!top) {
-      top = document.createElement("section");
-      top.className = "wrap";
-      top.id = "mab-top-map";
-      const hero = box.parentNode.querySelector("[class^='hero']");
-      const anchor = hero ? hero.nextElementSibling : box;
-      anchor.parentNode.insertBefore(top, anchor);
-    }
-    top.innerHTML = `<div class="section-head"><h2>Map of sports bars and supporters clubs in ${esc(city)}</h2><p>${count}</p></div>
-      ${NEAR_BTN}
-      <div id="mab-map" class="map"></div>`;
-    return document.getElementById("mab-map");
-  }
-
   function renderCity(box, city) {
     Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity(), loadMatchPages()]).then(([bars, fixtures, teamCity, matchPages]) => {
       const list = bars.filter(b => b.city === city)
@@ -288,7 +271,13 @@
       const teams = [...new Set(list.filter(b => b.isPena && b.team).map(b => b.team))];
       const matches = upcoming(fixtures, m => m.highlight || teams.includes(m.home) || teams.includes(m.away), 7).slice(0, 8);
       const cityLink = "/?city=" + encodeURIComponent(city);
+      // Order: map, every venue (nearest first once the location is shared), then this week's matches and the supporters clubs
       box.innerHTML = `
+        <div class="section-head"><h2>All sports bars and supporters clubs in ${esc(city)}</h2><p>${list.length}</p></div>
+        ${NEAR_BTN}
+        <div id="mab-map" class="map"></div>
+        <div class="grid" id="mab-grid">${list.map(b => card(b, true)).join("")}</div>
+        <p><a href="${cityLink}">Open ${esc(city)} on the full map</a></p>
         ${matchPageChips(matchPages, x => x.city === city, false)}
         ${matches.length ? `<h2>Matches this week in ${esc(city)}</h2>${matchList(matches, city)}` : ""}
         ${teams.length ? `<h2>Supporters clubs in ${esc(city)}</h2>
@@ -296,11 +285,8 @@
             const tc = teamCity.find(x => x.team === t && x.city === city);
             const href = tc ? tc.page : TEAM_PAGES[t];
             return href ? `<a href="${href}">${esc(t)}</a>` : esc(t);
-          }).join(" · ")}</p>` : ""}
-        <div class="section-head"><h2>All sports bars and supporters clubs in ${esc(city)}</h2><p>${list.length}</p></div>
-        <div class="grid" id="mab-grid">${list.map(b => card(b, true)).join("")}</div>
-        <p><a href="${cityLink}">Open ${esc(city)} on the full map</a></p>`;
-      const map = drawMap(cityMapBox(box, list.length, city), list);
+          }).join(" · ")}</p>` : ""}`;
+      const map = drawMap(document.getElementById("mab-map"), list);
       sortByLocation("mab-grid", list, true, (lat, lng) => { if (map) youMarker(map, lat, lng); });
       addJsonLd("Sports bars in " + city, list);
       addEventsJsonLd(matches);
@@ -422,7 +408,7 @@
       const teams = info ? info.teams : key.split("|").slice(1);
       const showsIt = b => (b.confirmedMatches || []).includes(key) || (b.isPena && teams.includes(b.team));
       const list = bars.filter(b => b.city === city);
-      drawMap(document.getElementById("mab-map"), list.filter(showsIt).concat(list.filter(b => !showsIt(b)).sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0) || (a.isPena ? 1 : 0) - (b.isPena ? 1 : 0)).slice(0, 12)), showsIt);
+      drawMap(document.getElementById("mab-map"), list.filter(showsIt).concat(list.filter(b => !showsIt(b)).sort((a, b) => byFeatured(a, b) || (a.isPena ? 1 : 0) - (b.isPena ? 1 : 0)).slice(0, 12)), showsIt);
     }).catch(() => {});
   }
 
@@ -431,7 +417,7 @@
     if (!box) return;
     if (box.dataset.match && box.dataset.city) renderMatch(box, box.dataset.match, box.dataset.city);
     else if (box.dataset.city && box.dataset.team) renderTeamCity(box, box.dataset.team, box.dataset.label || box.dataset.team, box.dataset.city);
-    else if (box.dataset.city) { cityMapBox(box, "", box.dataset.city); renderCity(box, box.dataset.city); }
+    else if (box.dataset.city) renderCity(box, box.dataset.city);
     else if (box.dataset.team) renderTeam(box, box.dataset.team, box.dataset.label || box.dataset.team);
   }
 
