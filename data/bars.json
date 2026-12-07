@@ -18153,5 +18153,61 @@
     "confirmedMatches": [
       "2026-12-08|Barcelona|Manchester City"
     ]
+  },
+  {
+    "id": "barca-suria-cal-catalan",
+    "name": "Penya Blaugrana de Súria (Cal Catalán)",
+    "city": "Súria",
+    "zone": "Bages",
+    "address": "Cal Catalán, Carrer González Solesio 32, 08260 Súria",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.83003,
+    "lng": 1.7528,
+    "maps": "https://maps.google.com/?q=Cal+Catal%C3%A1n+Carrer+Gonz%C3%A1lez+Solesio+32+S%C3%BAria",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "FC Barcelona matches",
+    "notes": "Penya Blaugrana de Súria; its home is Cal Catalán bar-restaurant. Barça vs Manchester City (Champions League) on Tue 8 Dec 2026 at 21:00, with bar service and dinners.",
+    "source": "Instagram @penyablaugranasuria_pbs",
+    "instagram": "@penyablaugranasuria_pbs",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "richmond-house-of-futbol",
+    "name": "House of Futbol Coffee Bar",
+    "city": "Richmond",
+    "zone": "Diamond District (inside SCOR)",
+    "address": "1365 Overbrook Rd, Richmond, VA 23220 (inside SCOR)",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.56367,
+    "lng": -77.45507,
+    "maps": "https://maps.google.com/?q=House+of+Futbol+Coffee+Bar+1365+Overbrook+Rd+Richmond",
+    "tags": [
+      "football",
+      "watch party",
+      "coffee",
+      "pizza"
+    ],
+    "bestFor": "Champions League matches",
+    "notes": "Football-themed coffee bar inside the SCOR sports campus. Champions League watch party Barça vs Man City on Tue 8 Dec 2026, 3 PM ET, on every screen; coffee, pizza and cold beer.",
+    "source": "Instagram @houseoffutbol_coffeebar",
+    "instagram": "@houseoffutbol_coffeebar",
+    "isPena": false,
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   }
 ]
