@@ -69,6 +69,7 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 | `data/match-pages.json` | Páginas de partido grande vigentes (las genera `tools/generate_match_pages.py`) |
 | `data/fixtures.json` | Partidos destacados y competiciones del selector (`fixtures.json` en raíz es copia) |
 | `api/fixtures.js` | Función serverless Vercel (TheSportsDB) |
+| `tools/instagram_review.py` + `.github/workflows/instagram-review.yml` | Revisión diaria de Instagram de peñas y bares (Graph API Business Discovery + Claude). Abre o actualiza un único PR `instagram-review` con los `confirmedMatches` propuestos; nada se publica sin merge. Secretos en GitHub: `IG_ACCESS_TOKEN`, `ANTHROPIC_API_KEY`; variable `IG_USER_ID` |
 | `sitemap.xml`, `robots.txt` | SEO |
 
 ## Datos
