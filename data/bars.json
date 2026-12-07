@@ -2883,11 +2883,14 @@
   "maps": "https://maps.google.com/?q=Whitlow's+on+U+Street+901+U+St+NW+Washington+DC",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Manchester City matches",
-  "notes": "Official meeting point of Capital City Blues. Watch parties at Whitlow's on U Street.",
+  "notes": "Official meeting point of Capital City Blues. Watch parties at Whitlow's on U Street. City vs Barcelona (Champions League) watch party on Tue 8 Dec 2026 at 3 PM ET (Instagram @capcityblues).",
   "source": "Match & Bars supporters clubs",
   "isPena": true,
   "team": "Manchester City",
-  "community": true
+  "community": true,
+  "confirmedMatches": [
+    "2026-12-08|Barcelona|Manchester City"
+  ]
 },
   {
   "id": "avfc-raleigh-lions",
@@ -15264,13 +15267,16 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya. Its watch parties are at La Taberna Giralda, \"the home of Barça in Miami\". Confirm the fixture with the penya.",
+    "notes": "Official FC Barcelona penya. Its watch parties are at La Taberna Giralda, \"the home of Barça in Miami\". Announced Barcelona vs Manchester City (Champions League, Tue 8 Dec 2026) at La Taberna Giralda at 3:00 PM on its Instagram (@barca305miami).",
     "source": "https://pbdmd.wildapricot.org/Blog/13565046",
     "web": "https://pbdmd.wildapricot.org/",
     "instagram": "@barca305miami",
     "isPena": true,
     "team": "Barcelona",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   },
   {
     "id": "barca-dallas-lifes-good",
@@ -17110,11 +17116,20 @@
       "football"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "Times Square bar, Manchester United watch parties with One United USA. Newcastle vs Man Utd live on Wed 2 Dec 2026, 3:15 PM (Eastern time), with signed-merch raffles.",
+    "notes": "Times Square bar, Manchester United watch parties with One United USA. Newcastle vs Man Utd live on Wed 2 Dec 2026, 3:15 PM (Eastern time), with signed-merch raffles. Showing every Champions League match on Tue 8 Dec 2026 (12:45 PM and 3:00 PM Eastern time), per its Instagram fixtures board.",
     "source": "Instagram @longacrenyc",
     "instagram": "@longacrenyc",
     "confirmedMatches": [
-      "2026-12-02|Newcastle|Manchester United"
+      "2026-12-02|Newcastle|Manchester United",
+      "2026-12-08|Viking|Feyenoord",
+      "2026-12-08|Villarreal|Sabah",
+      "2026-12-08|AEK Athens|Galatasaray",
+      "2026-12-08|Aston Villa|PSG",
+      "2026-12-08|Barcelona|Manchester City",
+      "2026-12-08|Bayern München|Slavia Praha",
+      "2026-12-08|Manchester United|RB Leipzig",
+      "2026-12-08|Napoli|Club Brugge",
+      "2026-12-08|Roma|Sporting CP"
     ]
   },
   {
@@ -18147,6 +18162,146 @@
     "notes": "Official FC Barcelona penya (Penya Blaugrana London). Change of venue for Barça vs Manchester City (Champions League, Tue 8 Dec 2026, 8 PM UK time): BOX Piccadilly, Piccadilly Circus. Confirm with the penya.",
     "source": "Instagram @penyablaugranalondon",
     "instagram": "@penyablaugranalondon",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "barca-suria-cal-catalan",
+    "name": "Penya Blaugrana de Súria (Cal Catalán)",
+    "city": "Súria",
+    "zone": "Bages",
+    "address": "Cal Catalán, Carrer González Solesio 32, 08260 Súria",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.83003,
+    "lng": 1.7528,
+    "maps": "https://maps.google.com/?q=Cal+Catal%C3%A1n+Carrer+Gonz%C3%A1lez+Solesio+32+S%C3%BAria",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "FC Barcelona matches",
+    "notes": "Penya Blaugrana de Súria; its home is Cal Catalán bar-restaurant. Barça vs Manchester City (Champions League) on Tue 8 Dec 2026 at 21:00, with bar service and dinners.",
+    "source": "Instagram @penyablaugranasuria_pbs",
+    "instagram": "@penyablaugranasuria_pbs",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "richmond-house-of-futbol",
+    "name": "House of Futbol Coffee Bar",
+    "city": "Richmond",
+    "zone": "Diamond District (inside SCOR)",
+    "address": "1365 Overbrook Rd, Richmond, VA 23220 (inside SCOR)",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.56367,
+    "lng": -77.45507,
+    "maps": "https://maps.google.com/?q=House+of+Futbol+Coffee+Bar+1365+Overbrook+Rd+Richmond",
+    "tags": [
+      "football",
+      "watch party",
+      "coffee",
+      "pizza"
+    ],
+    "bestFor": "Champions League matches",
+    "notes": "Football-themed coffee bar inside the SCOR sports campus. Champions League watch party Barça vs Man City on Tue 8 Dec 2026, 3 PM ET, on every screen; coffee, pizza and cold beer.",
+    "source": "Instagram @houseoffutbol_coffeebar",
+    "instagram": "@houseoffutbol_coffeebar",
+    "isPena": false,
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "barca-puerto-rico-kuerito",
+    "name": "Penya Blaugrana Puerto Rico (Kuerito Station)",
+    "city": "Guaynabo",
+    "zone": "Puerto Rico",
+    "address": "Kuerito Station, Calle Acuarela, Highland Gardens, Guaynabo, PR 00969",
+    "sports": [
+      "football"
+    ],
+    "lat": 18.37145,
+    "lng": -66.10826,
+    "maps": "https://maps.google.com/?q=Kuerito+Station+Guaynabo",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "FC Barcelona matches",
+    "notes": "Official FC Barcelona supporters club in Puerto Rico; Kuerito Station is its current home (some LaLiga matches at El Garden Cocktails & Kitchen, Guaynabo). Barça vs Manchester City (Champions League) on Tue 8 Dec 2026, 4:00 PM Puerto Rico time, at Kuerito Station.",
+    "source": "Instagram @penyablaugranapr",
+    "instagram": "@penyablaugranapr",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "mancity-bandung-ludo",
+    "name": "MCSCI Bandung (Ludo Sports Kitchen & Coffee)",
+    "city": "Bandung",
+    "zone": "Kiara Artha Park",
+    "address": "Ludo Sports Kitchen & Coffee, Jl. Kiara Artha No. C23, Blok F&B 4, Kiara Artha Park, Bandung",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.91646,
+    "lng": 107.64225,
+    "maps": "https://maps.google.com/?q=Ludo+Sports+Kitchen+Coffee+Kiara+Artha+Bandung",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Manchester City Supporters Club Indonesia, Bandung chapter (official supporters club). Barça vs Man City (Champions League) screening on Wed 9 Dec 2026, doors 01:00 WIB, at Ludo Sports Kitchen & Coffee; tickets pre-sale and on the door. Map pin at Kiara Artha Park.",
+    "source": "Instagram @mcsci_bandung",
+    "instagram": "@mcsci_bandung",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "barca-dublin-woolshed",
+    "name": "Penya Barcelonista Átha Cliath (The Woolshed)",
+    "city": "Dublin",
+    "zone": "Parnell Street",
+    "address": "198-200 Parnell St, Dublin 1, D01 K5N8 (The Woolshed)",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.35027,
+    "lng": -6.26747,
+    "maps": "https://maps.google.com/?q=The+Woolshed+198-200+Parnell+St+Dublin",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "FC Barcelona penya in Dublin. Announced Barcelona vs Manchester City (Champions League, Tue 8 Dec 2026, 8:00 PM) at The Woolshed on its Instagram.",
+    "source": "Instagram @penyabarcelonistaathacliath",
+    "instagram": "@penyabarcelonistaathacliath",
     "isPena": true,
     "team": "Barcelona",
     "community": false,
