@@ -10454,12 +10454,15 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official supporters club. Confirm fixture with the venue.",
+    "notes": "Official supporters club. Confirm fixture with the venue. Champions League Barça vs Manchester City on Tue 8 Dec 2026 (2 PM Toronto time): free, all-ages, first come first served (Instagram @fcb_toronto, 6 Dec).",
     "source": "Instagram @fcb_toronto",
     "instagram": "@fcb_toronto",
     "isPena": true,
     "team": "Barcelona",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   },
   {
     "id": "madrid-nyc",
@@ -15325,11 +15328,14 @@
   "maps": "https://maps.google.com/?q=The+Tavern+on+Blake+2301+Blake+Street+Denver",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "FC Barcelona matches",
-  "notes": "Official meeting point of Penya Barça Denver. Watch parties at The Tavern on Blake.",
+  "notes": "Official meeting point of Penya Barça Denver. Watch parties at The Tavern on Blake. Barça vs Manchester City on Tue 8 Dec 2026, 1 PM Denver time: joint watch party with Mile High Cityzens, the Man City supporters club (Instagram @milehighcityzens, 6 Dec).",
   "source": "Match & Bars peñas",
   "isPena": true,
   "team": "Barcelona",
-  "community": true
+  "community": true,
+  "confirmedMatches": [
+    "2026-12-08|Barcelona|Manchester City"
+  ]
 },
   {
     "id": "barca-elpaso-mexa",
@@ -15355,6 +15361,60 @@
     "isPena": true,
     "team": "Barcelona",
     "community": true
+  },
+  {
+    "id": "el-paso-district-pub-airway",
+    "name": "The District Pub & Kitchen (Airway)",
+    "city": "El Paso",
+    "zone": "Texas",
+    "address": "1160 Airway Blvd, Suite DA 3-4 (Airway Plaza), El Paso, TX 79925, USA",
+    "sports": [
+      "football"
+    ],
+    "lat": 31.78272,
+    "lng": -106.39301,
+    "maps": "https://maps.google.com/?q=The+District+Pub+%26+Kitchen+1160+Airway+Blvd+El+Paso+TX",
+    "tags": [
+      "football",
+      "bar",
+      "premier league"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Pub & kitchen in Airway Plaza, listed on the Premier League USA bar finder. Chuco Blues CFC hold their watch party here for Manchester City vs Chelsea (Premier League) on Sat 12 Dec 2026 at 10:30 AM (Mountain time), after their Adopt-a-Highway cleanup, as announced on the supporters club's Instagram.",
+    "source": "Instagram @chucoblues_cfc",
+    "instagram": "@chucoblues_cfc",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-12|Manchester City|Chelsea"
+    ]
+  },
+  {
+    "id": "chelsea-el-paso-chuco-blues",
+    "name": "Chuco Blues CFC (The District Pub & Kitchen)",
+    "city": "El Paso",
+    "zone": "Texas",
+    "address": "1160 Airway Blvd, Suite DA 3-4 (Airway Plaza), El Paso, TX 79925, USA",
+    "sports": [
+      "football"
+    ],
+    "lat": 31.78272,
+    "lng": -106.39301,
+    "maps": "https://maps.google.com/?q=The+District+Pub+%26+Kitchen+1160+Airway+Blvd+El+Paso+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Chuco Blues CFC, the Chelsea supporters club of El Paso (915). Watch party at The District Pub & Kitchen (Airway) for Manchester City vs Chelsea on Sat 12 Dec 2026, 10:30 AM (Mountain time), after their Adopt-a-Highway cleanup on Chelsea St.",
+    "source": "Instagram @chucoblues_cfc",
+    "instagram": "@chucoblues_cfc",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-12|Manchester City|Chelsea"
+    ]
   },
   {
     "id": "barca-london-pbl-barco",
@@ -15400,12 +15460,15 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "FC Barcelona supporters club in Guatemala. Watches Barça matches at Carne en Vara Los Venezolanos (Barça–Atlético poster, 2 Dec 2026). Confirm the fixture with the supporters club.",
+    "notes": "FC Barcelona supporters club in Guatemala. Watches Barça matches at Carne en Vara Los Venezolanos (Barça–Atlético poster, 2 Dec 2026). Confirm the fixture with the supporters club. Barça vs Manchester City on Tue 8 Dec 2026, 2 PM Guatemala time (Instagram @fcbpenyaguate, 6 Dec).",
     "source": "Instagram @fcbpenyaguate",
     "instagram": "@fcbpenyaguate",
     "isPena": true,
     "team": "Barcelona",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   },
   {
     "id": "leeds-nashville-marble-fox",
@@ -15500,12 +15563,15 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Penya Barcelonista founded in 1976. Opens its local for Barça matches with food and drinks; Barça vs Atlético de Madrid on Wed 2 Dec 2026 at 21:30 (doors 20:30).",
+    "notes": "Penya Barcelonista founded in 1976. Opens its local for Barça matches with food and drinks; Barça vs Atlético de Madrid on Wed 2 Dec 2026 at 21:30 (doors 20:30). Barça vs Manchester City on Tue 8 Dec 2026 at the penya, with a prediction game (Instagram @culerssantaperpetua, 6 Dec).",
     "source": "Instagram @culerssantaperpetua",
     "instagram": "@culerssantaperpetua",
     "isPena": true,
     "team": "Barcelona",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   },
   {
     "id": "realmadrid-toronto-gabbys",
@@ -16759,12 +16825,15 @@
       "fan club"
     ],
     "bestFor": "Manchester City matches",
-    "notes": "Greenville Cityzens, official Manchester City supporters club (Greenville, SC). Watch party Man City v Leeds on Wed 2 Dec 2026, 2:30 PM ET, at The Pickle Yard (food, drink specials, multiple TVs with sound).",
+    "notes": "Greenville Cityzens, official Manchester City supporters club (Greenville, SC). Watch party Man City v Leeds on Wed 2 Dec 2026, 2:30 PM ET, at The Pickle Yard (food, drink specials, multiple TVs with sound). Also announced for Barcelona vs Man City on Tue 8 Dec 2026 (\"See you Tuesday\", Instagram @greenvillecityzens, 6 Dec).",
     "source": "Instagram @greenvillecityzens",
     "instagram": "@greenvillecityzens",
     "isPena": true,
     "team": "Manchester City",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   },
   {
     "id": "gvl-new-realm",
@@ -17389,7 +17458,10 @@
     "instagram": "@fcbpune",
     "isPena": true,
     "team": "Barcelona",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   },
   {
     "id": "arsenal-fort-worth-cowtown",
@@ -17991,6 +18063,35 @@
     "source": "Oazis (Manchester City FC Raleigh Supporters Chapter)",
     "isPena": true,
     "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "barca-london-pbl-box-piccadilly",
+    "name": "Penya Blaugrana London (BOX Piccadilly)",
+    "city": "London",
+    "zone": "Soho",
+    "address": "BOX Piccadilly, 21-23 Shaftesbury Avenue, London W1D 7EF",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.5113,
+    "lng": -0.1325,
+    "maps": "https://maps.google.com/?q=BOX+Piccadilly+21-23+Shaftesbury+Avenue+London",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "big screens"
+    ],
+    "bestFor": "FC Barcelona matches",
+    "notes": "Official FC Barcelona supporters club (Penya Blaugrana London). Change of venue for Barça vs Manchester City (Champions League, Tue 8 Dec 2026, 8 PM UK time): BOX Piccadilly, Piccadilly Circus. Confirm with the supporters club.",
+    "source": "Instagram @penyablaugranalondon",
+    "instagram": "@penyablaugranalondon",
+    "isPena": true,
+    "team": "Barcelona",
     "community": false,
     "confirmedMatches": [
       "2026-12-08|Barcelona|Manchester City"

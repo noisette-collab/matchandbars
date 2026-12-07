@@ -74,6 +74,12 @@
   },
   {
     "team": "Barcelona",
+    "city": "London",
+    "page": "barca-in-london.html",
+    "clubs": 3
+  },
+  {
+    "team": "Barcelona",
     "city": "Madrid",
     "page": "barca-in-madrid.html",
     "clubs": 3
@@ -131,12 +137,6 @@
     "team": "Atlético Madrid",
     "city": "Munich",
     "page": "atletico-in-munich.html",
-    "clubs": 2
-  },
-  {
-    "team": "Barcelona",
-    "city": "London",
-    "page": "barca-in-london.html",
     "clubs": 2
   },
   {
