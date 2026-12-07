@@ -17271,6 +17271,35 @@
     ]
   },
   {
+    "id": "niner-empire-jalisco-s-sport-bar",
+    "name": "Niner Empire Jalisco (S Sport Bar)",
+    "city": "Guadalajara (Mexico)",
+    "zone": "Americana",
+    "address": "Av. Ignacio L. Vallarta 874, between Camarena and Escorza, Guadalajara, Jalisco, Mexico (S Sport Bar)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 20.6747,
+    "lng": -103.358,
+    "maps": "https://maps.google.com/?q=S+Sport+Bar+Av.+Vallarta+874+Guadalajara+Jalisco",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "sports bar"
+    ],
+    "bestFor": "San Francisco 49ers games",
+    "notes": "Niner Empire Jalisco, San Francisco 49ers fan club in Guadalajara. Week 14 Rams vs 49ers \"Blackout Night\" (bring your black jersey) on Sun 13 Dec 2026, 3:25 PM Guadalajara time, at S Sport Bar. Pin between Camarena and Escorza.",
+    "source": "Instagram @niner_empire_jalisco",
+    "instagram": "@niner_empire_jalisco",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-13|San Francisco 49ers|Los Angeles Rams"
+    ]
+  },
+  {
     "id": "arsenal-bangalore-dave-busters",
     "name": "Arsenal Bangalore (Dave & Buster's Koramangala)",
     "city": "Bengaluru",
