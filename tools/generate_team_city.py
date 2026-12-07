@@ -196,9 +196,9 @@ def main():
         if len(title) > 70:
             title = f"Where to Watch {label} in {city}"
         clubs = sorted([b for b in bars if b.get("isPena") and b.get("team") == team and b.get("city") == city],
-                       key=lambda b: not b.get("community"))
+                       key=lambda b: not b.get("featured"))
         others = sorted([b for b in bars if b.get("city") == city and not (b.get("isPena") and b.get("team") == team)],
-                        key=lambda b: (not b.get("community"), bool(b.get("isPena"))))
+                        key=lambda b: (not b.get("featured"), bool(b.get("isPena"))))
         if n == 1:
             where = area(clubs[0], city)
             desc = f"{label} fans in {city} meet at {clubs[0]['name']}{' ' + where if where else ''}."

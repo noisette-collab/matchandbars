@@ -408,7 +408,7 @@
       const teams = info ? info.teams : key.split("|").slice(1);
       const showsIt = b => (b.confirmedMatches || []).includes(key) || (b.isPena && teams.includes(b.team));
       const list = bars.filter(b => b.city === city);
-      drawMap(document.getElementById("mab-map"), list.filter(showsIt).concat(list.filter(b => !showsIt(b)).sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0) || (a.isPena ? 1 : 0) - (b.isPena ? 1 : 0)).slice(0, 12)), showsIt);
+      drawMap(document.getElementById("mab-map"), list.filter(showsIt).concat(list.filter(b => !showsIt(b)).sort((a, b) => byFeatured(a, b) || (a.isPena ? 1 : 0) - (b.isPena ? 1 : 0)).slice(0, 12)), showsIt);
     }).catch(() => {});
   }
 
