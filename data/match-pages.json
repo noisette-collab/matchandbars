@@ -216,6 +216,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-08|Manchester United|RB Leipzig",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "teams": [
+      "Manchester United",
+      "RB Leipzig"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Bandung",
+    "page": "manchester-united-vs-rb-leipzig-in-bandung.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
     "match": "2026-12-09|PSV|Atlético Madrid",
     "home": "PSV",
     "away": "Atlético Madrid",
