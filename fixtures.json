@@ -1,109 +1,88 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "highlights": [
     {
-      "home": "Cagliari",
-      "away": "AC Milan",
-      "date": "2026-11-30",
-      "time": "19:45",
-      "competition": "Serie A"
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "date": "2026-12-08",
+      "time": "20:00",
+      "competition": "Champions League"
     },
     {
-      "home": "Real Sociedad",
+      "home": "Arsenal",
       "away": "Real Madrid",
-      "date": "2026-12-02",
-      "time": "19:00",
-      "competition": "La Liga"
+      "date": "2026-12-09",
+      "time": "20:00",
+      "competition": "Champions League"
     },
     {
-      "home": "Newcastle",
-      "away": "Manchester United",
-      "date": "2026-12-02",
-      "time": "20:15",
+      "home": "Liverpool",
+      "away": "Porto",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "competition": "Champions League"
+    },
+    {
+      "home": "PSV",
+      "away": "Atlético Madrid",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "competition": "Champions League"
+    },
+    {
+      "home": "AC Milan",
+      "away": "Sunderland",
+      "date": "2026-12-10",
+      "time": "20:00",
+      "competition": "Europa League"
+    },
+    {
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "date": "2026-12-12",
+      "time": "17:30",
       "competition": "Premier League"
     },
     {
-      "home": "Barcelona",
-      "away": "Atlético Madrid",
-      "date": "2026-12-02",
-      "time": "21:30",
+      "home": "Málaga",
+      "away": "Barcelona",
+      "date": "2026-12-12",
+      "time": "17:30",
       "competition": "La Liga"
     },
     {
-      "home": "Bayern München",
-      "away": "Paderborn",
-      "date": "2026-12-04",
-      "time": "19:30",
-      "competition": "Bundesliga"
+      "home": "Atlético Madrid",
+      "away": "Valencia",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "competition": "La Liga"
     },
     {
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "date": "2026-12-05",
-      "time": "12:30",
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "date": "2026-12-13",
+      "time": "19:00",
       "competition": "Premier League"
     },
     {
       "home": "Napoli",
-      "away": "Lecce",
-      "date": "2026-12-05",
+      "away": "AC Milan",
+      "date": "2026-12-13",
       "time": "19:45",
       "competition": "Serie A"
     },
     {
-      "home": "Barcelona",
-      "away": "Celta",
-      "date": "2026-12-05",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "date": "2026-12-13",
       "time": "20:00",
       "competition": "La Liga"
     },
     {
-      "home": "Schalke",
-      "away": "Borussia Dortmund",
-      "date": "2026-12-06",
-      "time": "14:30",
-      "competition": "Bundesliga"
-    },
-    {
-      "home": "Athletic Club",
-      "away": "Real Madrid",
-      "date": "2026-12-06",
-      "time": "15:15",
-      "competition": "La Liga"
-    },
-    {
-      "home": "Tottenham",
-      "away": "Arsenal",
-      "date": "2026-12-06",
-      "time": "16:30",
-      "competition": "Premier League"
-    },
-    {
-      "home": "Juventus",
-      "away": "Udinese",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "competition": "Serie A"
-    },
-    {
-      "home": "Atlético Madrid",
-      "away": "Real Betis",
-      "date": "2026-12-06",
-      "time": "20:00",
-      "competition": "La Liga"
-    },
-    {
-      "home": "Pittsburgh Steelers",
-      "away": "Houston Texans",
-      "date": "2026-12-07",
+      "home": "Green Bay Packers",
+      "away": "Buffalo Bills",
+      "date": "2026-12-14",
       "time": "01:20",
-      "competition": "NFL"
-    },
-    {
-      "home": "Seattle Seahawks",
-      "away": "Dallas Cowboys",
-      "date": "2026-12-08",
-      "time": "01:15",
       "competition": "NFL"
     }
   ],
@@ -112,130 +91,64 @@
       "name": "Premier League",
       "matches": [
         {
-          "home": "Coventry",
-          "away": "Ipswich",
-          "date": "2026-12-01",
-          "time": "20:00"
-        },
-        {
-          "home": "Chelsea",
-          "away": "Crystal Palace",
-          "date": "2026-12-02",
-          "time": "19:30"
-        },
-        {
-          "home": "Hull",
-          "away": "Nottingham Forest",
-          "date": "2026-12-02",
-          "time": "19:30"
-        },
-        {
-          "home": "Liverpool",
-          "away": "Sunderland",
-          "date": "2026-12-02",
-          "time": "19:30"
-        },
-        {
-          "home": "Manchester City",
-          "away": "Leeds",
-          "date": "2026-12-02",
-          "time": "19:30"
-        },
-        {
-          "home": "Aston Villa",
-          "away": "Everton",
-          "date": "2026-12-02",
-          "time": "20:15"
-        },
-        {
-          "home": "Bournemouth",
-          "away": "Brighton",
-          "date": "2026-12-02",
-          "time": "20:15"
-        },
-        {
-          "home": "Brentford",
-          "away": "Arsenal",
-          "date": "2026-12-02",
-          "time": "20:15"
-        },
-        {
-          "home": "Newcastle",
-          "away": "Manchester United",
-          "date": "2026-12-02",
-          "time": "20:15"
-        },
-        {
-          "home": "Tottenham",
-          "away": "Fulham",
-          "date": "2026-12-03",
-          "time": "20:00"
-        },
-        {
-          "home": "Chelsea",
-          "away": "Liverpool",
-          "date": "2026-12-05",
-          "time": "12:30"
-        },
-        {
-          "home": "Aston Villa",
-          "away": "Crystal Palace",
-          "date": "2026-12-05",
-          "time": "15:00"
-        },
-        {
-          "home": "Bournemouth",
-          "away": "Hull",
-          "date": "2026-12-05",
-          "time": "15:00"
-        },
-        {
-          "home": "Leeds",
-          "away": "Ipswich",
-          "date": "2026-12-05",
-          "time": "15:00"
-        },
-        {
-          "home": "Manchester United",
-          "away": "Coventry",
-          "date": "2026-12-05",
-          "time": "15:00"
-        },
-        {
-          "home": "Nottingham Forest",
-          "away": "Brighton",
-          "date": "2026-12-05",
-          "time": "17:30"
-        },
-        {
-          "home": "Brentford",
-          "away": "Manchester City",
-          "date": "2026-12-05",
-          "time": "20:00"
-        },
-        {
-          "home": "Everton",
-          "away": "Fulham",
-          "date": "2026-12-06",
-          "time": "14:00"
-        },
-        {
-          "home": "Newcastle",
-          "away": "Sunderland",
-          "date": "2026-12-06",
-          "time": "14:00"
-        },
-        {
-          "home": "Tottenham",
-          "away": "Arsenal",
-          "date": "2026-12-06",
-          "time": "16:30"
-        },
-        {
           "home": "Fulham",
           "away": "Brentford",
           "date": "2026-12-12",
           "time": "15:00"
+        },
+        {
+          "home": "Ipswich",
+          "away": "Newcastle",
+          "date": "2026-12-12",
+          "time": "15:00"
+        },
+        {
+          "home": "Liverpool",
+          "away": "Leeds",
+          "date": "2026-12-12",
+          "time": "15:00"
+        },
+        {
+          "home": "Manchester City",
+          "away": "Chelsea",
+          "date": "2026-12-12",
+          "time": "17:30"
+        },
+        {
+          "home": "Arsenal",
+          "away": "Bournemouth",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "home": "Brighton",
+          "away": "Everton",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "home": "Sunderland",
+          "away": "Nottingham Forest",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "home": "Coventry",
+          "away": "Aston Villa",
+          "date": "2026-12-13",
+          "time": "16:30"
+        },
+        {
+          "home": "Crystal Palace",
+          "away": "Manchester United",
+          "date": "2026-12-13",
+          "time": "19:00"
+        },
+        {
+          "home": "Hull",
+          "away": "Tottenham",
+          "date": "2026-12-14",
+          "time": "20:00"
         },
         {
           "home": "Leeds",
@@ -255,154 +168,76 @@
       "name": "La Liga",
       "matches": [
         {
-          "home": "Espanyol",
-          "away": "Getafe",
-          "date": "2026-11-30",
-          "time": "20:00"
-        },
-        {
-          "home": "Real Sociedad",
-          "away": "Real Madrid",
-          "date": "2026-12-02",
-          "time": "19:00"
-        },
-        {
-          "home": "Barcelona",
-          "away": "Atlético Madrid",
-          "date": "2026-12-02",
-          "time": "21:30"
-        },
-        {
-          "home": "Alavés",
-          "away": "Espanyol",
-          "date": "2026-12-04",
-          "time": "20:00"
-        },
-        {
-          "home": "Racing Santander",
-          "away": "Deportivo",
-          "date": "2026-12-05",
-          "time": "13:00"
-        },
-        {
-          "home": "Rayo Vallecano",
-          "away": "Levante",
-          "date": "2026-12-05",
-          "time": "15:15"
-        },
-        {
-          "home": "Villarreal",
-          "away": "Real Sociedad",
-          "date": "2026-12-05",
-          "time": "17:30"
-        },
-        {
-          "home": "Barcelona",
-          "away": "Celta",
-          "date": "2026-12-05",
-          "time": "20:00"
-        },
-        {
-          "home": "Osasuna",
-          "away": "Elche",
-          "date": "2026-12-06",
-          "time": "13:00"
-        },
-        {
-          "home": "Athletic Club",
-          "away": "Real Madrid",
-          "date": "2026-12-06",
-          "time": "15:15"
-        },
-        {
-          "home": "Getafe",
-          "away": "Valencia",
-          "date": "2026-12-06",
-          "time": "17:30"
-        },
-        {
-          "home": "Atlético Madrid",
-          "away": "Real Betis",
-          "date": "2026-12-06",
-          "time": "20:00"
-        },
-        {
           "home": "Sevilla",
           "away": "Málaga",
           "date": "2026-12-07",
           "time": "20:00"
         },
         {
+          "home": "Elche",
+          "away": "Sevilla",
+          "date": "2026-12-11",
+          "time": "20:00"
+        },
+        {
+          "home": "Levante",
+          "away": "Alavés",
+          "date": "2026-12-12",
+          "time": "13:00"
+        },
+        {
+          "home": "Villarreal",
+          "away": "Rayo Vallecano",
+          "date": "2026-12-12",
+          "time": "15:15"
+        },
+        {
+          "home": "Málaga",
+          "away": "Barcelona",
+          "date": "2026-12-12",
+          "time": "17:30"
+        },
+        {
+          "home": "Real Betis",
+          "away": "Racing Santander",
+          "date": "2026-12-12",
+          "time": "20:00"
+        },
+        {
+          "home": "Atlético Madrid",
+          "away": "Valencia",
+          "date": "2026-12-13",
+          "time": "13:00"
+        },
+        {
           "home": "Deportivo",
           "away": "Athletic Club",
           "date": "2026-12-13",
-          "time": "16:15"
+          "time": "15:15"
+        },
+        {
+          "home": "Real Sociedad",
+          "away": "Getafe",
+          "date": "2026-12-13",
+          "time": "17:30"
+        },
+        {
+          "home": "Real Madrid",
+          "away": "Osasuna",
+          "date": "2026-12-13",
+          "time": "20:00"
+        },
+        {
+          "home": "Espanyol",
+          "away": "Celta",
+          "date": "2026-12-14",
+          "time": "20:00"
         }
       ]
     },
     {
       "name": "Serie A",
       "matches": [
-        {
-          "home": "Lecce",
-          "away": "Atalanta",
-          "date": "2026-11-30",
-          "time": "17:30"
-        },
-        {
-          "home": "Cagliari",
-          "away": "AC Milan",
-          "date": "2026-11-30",
-          "time": "19:45"
-        },
-        {
-          "home": "Bologna",
-          "away": "Roma",
-          "date": "2026-12-04",
-          "time": "19:45"
-        },
-        {
-          "home": "Monza",
-          "away": "Como",
-          "date": "2026-12-05",
-          "time": "14:00"
-        },
-        {
-          "home": "Frosinone",
-          "away": "Inter",
-          "date": "2026-12-05",
-          "time": "17:00"
-        },
-        {
-          "home": "Napoli",
-          "away": "Lecce",
-          "date": "2026-12-05",
-          "time": "19:45"
-        },
-        {
-          "home": "Genoa",
-          "away": "Torino",
-          "date": "2026-12-06",
-          "time": "11:30"
-        },
-        {
-          "home": "Lazio",
-          "away": "Atalanta",
-          "date": "2026-12-06",
-          "time": "14:00"
-        },
-        {
-          "home": "Juventus",
-          "away": "Udinese",
-          "date": "2026-12-06",
-          "time": "17:00"
-        },
-        {
-          "home": "AC Milan",
-          "away": "Parma",
-          "date": "2026-12-06",
-          "time": "19:45"
-        },
         {
           "home": "Venezia",
           "away": "Sassuolo",
@@ -416,10 +251,64 @@
           "time": "19:45"
         },
         {
+          "home": "Udinese",
+          "away": "Frosinone",
+          "date": "2026-12-11",
+          "time": "19:45"
+        },
+        {
+          "home": "Cagliari",
+          "away": "Venezia",
+          "date": "2026-12-12",
+          "time": "14:00"
+        },
+        {
+          "home": "Lecce",
+          "away": "Sassuolo",
+          "date": "2026-12-12",
+          "time": "17:00"
+        },
+        {
+          "home": "Como",
+          "away": "Bologna",
+          "date": "2026-12-12",
+          "time": "19:45"
+        },
+        {
           "home": "Lazio",
           "away": "Roma",
           "date": "2026-12-13",
           "time": "11:30"
+        },
+        {
+          "home": "Inter",
+          "away": "Torino",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "home": "Parma",
+          "away": "Fiorentina",
+          "date": "2026-12-13",
+          "time": "17:00"
+        },
+        {
+          "home": "Napoli",
+          "away": "AC Milan",
+          "date": "2026-12-13",
+          "time": "19:45"
+        },
+        {
+          "home": "Atalanta",
+          "away": "Genoa",
+          "date": "2026-12-14",
+          "time": "17:30"
+        },
+        {
+          "home": "Juventus",
+          "away": "Monza",
+          "date": "2026-12-14",
+          "time": "19:45"
         },
         {
           "home": "Roma",
@@ -433,57 +322,57 @@
       "name": "Ligue 1",
       "matches": [
         {
-          "home": "Toulouse",
-          "away": "PSG",
-          "date": "2026-12-04",
+          "home": "Auxerre",
+          "away": "Toulouse",
+          "date": "2026-12-11",
           "time": "19:45"
         },
         {
-          "home": "Lille",
-          "away": "Auxerre",
-          "date": "2026-12-05",
+          "home": "PSG",
+          "away": "Paris FC",
+          "date": "2026-12-12",
           "time": "16:15"
         },
         {
-          "home": "Lens",
-          "away": "Le Havre",
-          "date": "2026-12-05",
+          "home": "Angers",
+          "away": "Strasbourg",
+          "date": "2026-12-12",
           "time": "19:45"
         },
         {
-          "home": "Monaco",
-          "away": "Angers",
-          "date": "2026-12-05",
+          "home": "Brest",
+          "away": "Troyes",
+          "date": "2026-12-12",
           "time": "19:45"
         },
         {
-          "home": "Paris FC",
+          "home": "Le Havre",
           "away": "Le Mans",
-          "date": "2026-12-05",
+          "date": "2026-12-12",
           "time": "19:45"
         },
         {
-          "home": "Strasbourg",
-          "away": "Lorient",
-          "date": "2026-12-05",
+          "home": "Nice",
+          "away": "Lens",
+          "date": "2026-12-12",
           "time": "19:45"
         },
         {
-          "home": "Troyes",
-          "away": "Lyon",
-          "date": "2026-12-06",
+          "home": "Lorient",
+          "away": "Lille",
+          "date": "2026-12-13",
           "time": "14:00"
         },
         {
           "home": "Rennes",
-          "away": "Brest",
-          "date": "2026-12-06",
+          "away": "Monaco",
+          "date": "2026-12-13",
           "time": "16:15"
         },
         {
-          "home": "Marseille",
-          "away": "Nice",
-          "date": "2026-12-06",
+          "home": "Lyon",
+          "away": "Marseille",
+          "date": "2026-12-13",
           "time": "19:45"
         }
       ]
@@ -492,58 +381,58 @@
       "name": "Bundesliga",
       "matches": [
         {
-          "home": "Bayern München",
-          "away": "Paderborn",
-          "date": "2026-12-04",
+          "home": "Hamburger SV",
+          "away": "Schalke",
+          "date": "2026-12-11",
           "time": "19:30"
         },
         {
-          "home": "Augsburg",
-          "away": "Köln",
-          "date": "2026-12-05",
+          "home": "Borussia Dortmund",
+          "away": "Augsburg",
+          "date": "2026-12-12",
           "time": "14:30"
         },
         {
-          "home": "Bayer Leverkusen",
-          "away": "Borussia Mönchengladbach",
-          "date": "2026-12-05",
+          "home": "Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
           "time": "14:30"
         },
         {
-          "home": "Freiburg",
-          "away": "Hoffenheim",
-          "date": "2026-12-05",
+          "home": "Paderborn",
+          "away": "Elversberg",
+          "date": "2026-12-12",
           "time": "14:30"
         },
         {
-          "home": "RB Leipzig",
-          "away": "Mainz",
-          "date": "2026-12-05",
+          "home": "Stuttgart",
+          "away": "Union Berlin",
+          "date": "2026-12-12",
           "time": "14:30"
         },
         {
-          "home": "Union Berlin",
-          "away": "Hamburger SV",
-          "date": "2026-12-05",
-          "time": "14:30"
-        },
-        {
-          "home": "Eintracht Frankfurt",
-          "away": "Werder Bremen",
-          "date": "2026-12-05",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
           "time": "17:30"
         },
         {
-          "home": "Schalke",
-          "away": "Borussia Dortmund",
-          "date": "2026-12-06",
+          "home": "Mainz",
+          "away": "Freiburg",
+          "date": "2026-12-13",
           "time": "14:30"
         },
         {
-          "home": "Elversberg",
-          "away": "Stuttgart",
-          "date": "2026-12-06",
+          "home": "Hoffenheim",
+          "away": "Bayern München",
+          "date": "2026-12-13",
           "time": "16:30"
+        },
+        {
+          "home": "Werder Bremen",
+          "away": "Bayer Leverkusen",
+          "date": "2026-12-13",
+          "time": "18:30"
         }
       ]
     },
@@ -551,93 +440,99 @@
       "name": "NFL",
       "matches": [
         {
-          "home": "Tampa Bay Buccaneers",
-          "away": "Carolina Panthers",
-          "date": "2026-12-01",
+          "home": "Seattle Seahawks",
+          "away": "Dallas Cowboys",
+          "date": "2026-12-08",
           "time": "01:15"
         },
         {
-          "home": "Los Angeles Rams",
-          "away": "Kansas City Chiefs",
-          "date": "2026-12-04",
+          "home": "New England Patriots",
+          "away": "Minnesota Vikings",
+          "date": "2026-12-11",
           "time": "01:15"
         },
         {
-          "home": "Atlanta Falcons",
-          "away": "Detroit Lions",
-          "date": "2026-12-06",
+          "home": "Baltimore Ravens",
+          "away": "Tampa Bay Buccaneers",
+          "date": "2026-12-13",
           "time": "18:00"
         },
         {
-          "home": "Chicago Bears",
-          "away": "Jacksonville Jaguars",
-          "date": "2026-12-06",
+          "home": "Carolina Panthers",
+          "away": "New Orleans Saints",
+          "date": "2026-12-13",
+          "time": "18:00"
+        },
+        {
+          "home": "Cincinnati Bengals",
+          "away": "Kansas City Chiefs",
+          "date": "2026-12-13",
           "time": "18:00"
         },
         {
           "home": "Cleveland Browns",
-          "away": "Cincinnati Bengals",
-          "date": "2026-12-06",
+          "away": "Atlanta Falcons",
+          "date": "2026-12-13",
           "time": "18:00"
         },
         {
-          "home": "New Orleans Saints",
-          "away": "Green Bay Packers",
-          "date": "2026-12-06",
+          "home": "Detroit Lions",
+          "away": "Tennessee Titans",
+          "date": "2026-12-13",
           "time": "18:00"
         },
         {
-          "home": "New York Giants",
-          "away": "San Francisco 49ers",
-          "date": "2026-12-06",
+          "home": "Miami Dolphins",
+          "away": "Chicago Bears",
+          "date": "2026-12-13",
           "time": "18:00"
         },
         {
-          "home": "Tampa Bay Buccaneers",
-          "away": "Los Angeles Chargers",
-          "date": "2026-12-06",
+          "home": "New York Jets",
+          "away": "Denver Broncos",
+          "date": "2026-12-13",
           "time": "18:00"
         },
         {
-          "home": "Tennessee Titans",
-          "away": "Washington Commanders",
-          "date": "2026-12-06",
+          "home": "Philadelphia Eagles",
+          "away": "Indianapolis Colts",
+          "date": "2026-12-13",
           "time": "18:00"
         },
         {
-          "home": "Arizona Cardinals",
-          "away": "Philadelphia Eagles",
-          "date": "2026-12-06",
-          "time": "21:05"
-        },
-        {
-          "home": "Denver Broncos",
-          "away": "Miami Dolphins",
-          "date": "2026-12-06",
-          "time": "21:05"
-        },
-        {
-          "home": "Minnesota Vikings",
-          "away": "Carolina Panthers",
-          "date": "2026-12-06",
-          "time": "21:25"
-        },
-        {
-          "home": "New England Patriots",
-          "away": "Buffalo Bills",
-          "date": "2026-12-06",
-          "time": "21:25"
-        },
-        {
-          "home": "Pittsburgh Steelers",
+          "home": "Washington Commanders",
           "away": "Houston Texans",
-          "date": "2026-12-07",
-          "time": "01:20"
+          "date": "2026-12-13",
+          "time": "18:00"
+        },
+        {
+          "home": "Las Vegas Raiders",
+          "away": "Los Angeles Chargers",
+          "date": "2026-12-13",
+          "time": "21:05"
+        },
+        {
+          "home": "San Francisco 49ers",
+          "away": "Los Angeles Rams",
+          "date": "2026-12-13",
+          "time": "21:25"
         },
         {
           "home": "Seattle Seahawks",
-          "away": "Dallas Cowboys",
-          "date": "2026-12-08",
+          "away": "New York Giants",
+          "date": "2026-12-13",
+          "time": "21:25"
+        },
+        {
+          "home": "Green Bay Packers",
+          "away": "Buffalo Bills",
+          "date": "2026-12-14",
+          "time": "01:20"
+        },
+        {
+          "home": "Jacksonville Jaguars",
+          "away": "Pittsburgh Steelers",
+          "date": "2026-12-15",
           "time": "01:15"
         }
       ]
@@ -756,24 +651,115 @@
       ]
     },
     {
-      "name": "Copa Argentina",
+      "name": "Europa League",
       "matches": [
         {
-          "home": "Boca Juniors",
-          "away": "Platense",
-          "date": "2026-12-03",
-          "time": "00:00"
-        }
-      ]
-    },
-    {
-      "name": "Liga Profesional",
-      "matches": [
+          "home": "AZ Alkmaar",
+          "away": "Sturm Graz",
+          "date": "2026-12-10",
+          "time": "17:45"
+        },
         {
-          "home": "Rosario Central",
-          "away": "Boca Juniors",
-          "date": "2026-12-07",
-          "time": "01:00"
+          "home": "Anderlecht",
+          "away": "Hoffenheim",
+          "date": "2026-12-10",
+          "time": "17:45"
+        },
+        {
+          "home": "Ararat-Armenia",
+          "away": "NEC Nijmegen",
+          "date": "2026-12-10",
+          "time": "17:45"
+        },
+        {
+          "home": "Celje",
+          "away": "Olympiacos",
+          "date": "2026-12-10",
+          "time": "17:45"
+        },
+        {
+          "home": "Hapoel Beer-Sheva",
+          "away": "Juventus",
+          "date": "2026-12-10",
+          "time": "17:45"
+        },
+        {
+          "home": "Jagiellonia",
+          "away": "Crystal Palace",
+          "date": "2026-12-10",
+          "time": "17:45"
+        },
+        {
+          "home": "Marseille",
+          "away": "Celta",
+          "date": "2026-12-10",
+          "time": "17:45"
+        },
+        {
+          "home": "Omonia",
+          "away": "Celtic",
+          "date": "2026-12-10",
+          "time": "17:45"
+        },
+        {
+          "home": "Rennes",
+          "away": "Dinamo Zagreb",
+          "date": "2026-12-10",
+          "time": "17:45"
+        },
+        {
+          "home": "AC Milan",
+          "away": "Sunderland",
+          "date": "2026-12-10",
+          "time": "20:00"
+        },
+        {
+          "home": "Bayer Leverkusen",
+          "away": "Beşiktaş",
+          "date": "2026-12-10",
+          "time": "20:00"
+        },
+        {
+          "home": "Benfica",
+          "away": "OFI Crete",
+          "date": "2026-12-10",
+          "time": "20:00"
+        },
+        {
+          "home": "Bournemouth",
+          "away": "Viktoria Plzeň",
+          "date": "2026-12-10",
+          "time": "20:00"
+        },
+        {
+          "home": "Lech Poznań",
+          "away": "Ferencváros",
+          "date": "2026-12-10",
+          "time": "20:00"
+        },
+        {
+          "home": "Levski Sofia",
+          "away": "Lillestrøm",
+          "date": "2026-12-10",
+          "time": "20:00"
+        },
+        {
+          "home": "Lyon",
+          "away": "Union SG",
+          "date": "2026-12-10",
+          "time": "20:00"
+        },
+        {
+          "home": "Real Sociedad",
+          "away": "Torreense",
+          "date": "2026-12-10",
+          "time": "20:00"
+        },
+        {
+          "home": "Salzburg",
+          "away": "Sparta Praha",
+          "date": "2026-12-10",
+          "time": "20:00"
         }
       ]
     },
@@ -781,32 +767,16 @@
       "name": "MLS",
       "matches": [
         {
-          "home": "St. Louis City",
-          "away": "LAFC",
-          "date": "2026-12-03",
-          "time": "01:30"
-        }
-      ]
-    },
-    {
-      "name": "Brasileirão",
-      "matches": [
+          "home": "New England Revolution",
+          "away": "Charlotte FC",
+          "date": "2026-12-12",
+          "time": "23:30"
+        },
         {
-          "home": "Palmeiras",
-          "away": "Coritiba",
-          "date": "2026-12-03",
-          "time": "01:30"
-        }
-      ]
-    },
-    {
-      "name": "Copa do Brasil",
-      "matches": [
-        {
-          "home": "Grêmio",
-          "away": "Palmeiras",
-          "date": "2026-12-06",
-          "time": "19:00"
+          "home": "Vancouver Whitecaps",
+          "away": "St. Louis City",
+          "date": "2026-12-13",
+          "time": "02:00"
         }
       ]
     }
