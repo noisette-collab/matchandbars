@@ -10682,6 +10682,25 @@
   "community": true
 },
 {
+  "id": "arsenal-north-atlanta-westfield",
+  "name": "North Atlanta Arsenal (Westfield Tavern)",
+  "city": "Atlanta",
+  "zone": "North America",
+  "address": "4401 Shallowford Rd Ste 138, Roswell, GA 30075 (Westfield Tavern, East Cobb)",
+  "sports": ["football"],
+  "lat": 34.02852,
+  "lng": -84.42102,
+  "maps": "https://maps.google.com/?q=Westfield+Tavern+4401+Shallowford+Rd+Roswell+GA",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Arsenal Premier League matches",
+  "notes": "Official North Atlanta branch of Atlanta Gooners and Arsenal America. Always meets at Westfield Tavern in East Cobb, for now for Arsenal's Premier League games; UEFA and cup watch parties start next season.",
+  "source": "Instagram @northatlantaarsenal",
+  "instagram": "@northatlantaarsenal",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true
+},
+{
   "id": "arsenal-sf",
   "name": "Bay Area Gooners",
   "city": "San Francisco",
