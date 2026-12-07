@@ -377,9 +377,10 @@ def main():
             continue
         if not items:
             continue
-        inner = (top_html + f'\n    <div class="section-head"><h2>{title}</h2><p>{len(items)}</p></div>'
-                 f'\n    <div class="grid">' + "".join(card(b, city_page) for b in items) + "\n    </div>"
-                 + links_html + json_ld(ld_name, items) + "\n  ")
+        listing = (f'\n    <div class="section-head"><h2>{title}</h2><p>{len(items)}</p></div>'
+                   f'\n    <div class="grid">' + "".join(card(b, city_page) for b in items) + "\n    </div>")
+        # City pages: the list goes first (right under the map), then the match pages and team links
+        inner = ((listing + top_html) if city_page else (top_html + listing)) + links_html + json_ld(ld_name, items) + "\n  "
         new = text[:m.start(3)] + inner + text[m.end(3):]
         if city_page:
             new = with_faq(new, faq_city(city, items), city_table(city, items))
