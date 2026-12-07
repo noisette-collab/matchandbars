@@ -15930,6 +15930,62 @@
     ]
   },
   {
+    "id": "arsenal-oshawa-hardyjohns",
+    "name": "Durham Region Arsenal Supporters (Hardy John's)",
+    "city": "Oshawa",
+    "zone": "Durham Region",
+    "address": "Hardy John's Bar & Grill, 50 Taunton Rd E, Oshawa, ON L1G 7E5",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.93371,
+    "lng": -78.87742,
+    "maps": "https://maps.google.com/?q=Hardy+John%27s+Bar+%26+Grill+50+Taunton+Rd+E+Oshawa",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Durham Region Arsenal Supporters, Arsenal supporters club east of Toronto. Watch parties at Hardy John's Bar & Grill in Oshawa. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Toronto time); reservations by phone.",
+    "source": "Instagram @durhamregionarsenal",
+    "instagram": "@durhamregionarsenal",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "realmadrid-lasvegas-general-admission",
+    "name": "Peña Madridista of Las Vegas (General Admission)",
+    "city": "Las Vegas",
+    "zone": "Southwest (UnCommons)",
+    "address": "General Admission, 8548 Rozita Lee Ave Ste 105, Las Vegas, NV 89113",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.0648,
+    "lng": -115.27736,
+    "maps": "https://maps.google.com/?q=General+Admission+8548+Rozita+Lee+Ave+Las+Vegas",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club. Watch parties at General Admission (UnCommons, southwest Las Vegas). Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 12:00 PM kick-off (Las Vegas time).",
+    "source": "Instagram @madridismo_lasvegas",
+    "instagram": "@madridismo_lasvegas",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
     "id": "palma-hogans",
     "name": "Hogan's Live Music, Sports Bar & Restaurant",
     "city": "Palma de Mallorca",
