@@ -16782,12 +16782,14 @@
       "football"
     ],
     "bestFor": "Premier League",
-    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 1 Dec 2026: Liverpool vs Sunderland Wed 2 Dec 2:30 PM and Chelsea vs Liverpool Sat 5 Dec 7:30 AM (Eastern time).",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 7 Dec 2026: Liverpool vs Porto (Champions League) Wed 9 Dec 3:00 PM and Liverpool vs Leeds Sat 12 Dec 10:00 AM (Eastern time).",
     "source": "Instagram @gvlfanatix",
     "instagram": "@gvlfanatix",
     "confirmedMatches": [
       "2026-12-02|Liverpool|Sunderland",
-      "2026-12-05|Chelsea|Liverpool"
+      "2026-12-05|Chelsea|Liverpool",
+      "2026-12-09|Liverpool|Porto",
+      "2026-12-12|Liverpool|Leeds"
     ]
   },
   {
@@ -16806,12 +16808,14 @@
       "football"
     ],
     "bestFor": "Premier League",
-    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 1 Dec 2026: Newcastle vs Man Utd Wed 2 Dec 3:15 PM and Man Utd vs Coventry Sat 5 Dec 10:00 AM (Eastern time).",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 7 Dec 2026: Man Utd vs RB Leipzig (Champions League) Tue 8 Dec 3:00 PM and Crystal Palace vs Man Utd Sun 13 Dec 2:00 PM (Eastern time).",
     "source": "Instagram @gvlfanatix",
     "instagram": "@gvlfanatix",
     "confirmedMatches": [
       "2026-12-02|Newcastle|Manchester United",
-      "2026-12-05|Manchester United|Coventry"
+      "2026-12-05|Manchester United|Coventry",
+      "2026-12-08|Manchester United|RB Leipzig",
+      "2026-12-13|Crystal Palace|Manchester United"
     ]
   },
   {
@@ -16843,7 +16847,7 @@
     "name": "Smiley's on the Roxx",
     "city": "Greenville",
     "zone": "South Carolina",
-    "address": "S Main St, West End, Greenville, SC 29601",
+    "address": "734 S Main St, Greenville, SC 29601 (West End)",
     "sports": [
       "football"
     ],
@@ -16854,11 +16858,35 @@
       "football"
     ],
     "bestFor": "Premier League",
-    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 1 Dec 2026: Aston Villa vs Crystal Palace Sat 5 Dec 10:00 AM (Eastern time).",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 7 Dec 2026: Aston Villa vs PSG (Champions League) Tue 8 Dec 3:00 PM (Eastern time).",
     "source": "Instagram @gvlfanatix",
     "instagram": "@gvlfanatix",
     "confirmedMatches": [
-      "2026-12-05|Aston Villa|Crystal Palace"
+      "2026-12-05|Aston Villa|Crystal Palace",
+      "2026-12-08|Aston Villa|PSG"
+    ]
+  },
+  {
+    "id": "gvl-yee-haw",
+    "name": "Yee-Haw Brewing Co. (Greenville)",
+    "city": "Greenville",
+    "zone": "South Carolina",
+    "address": "307 E McBee Ave, Greenville, SC 29601",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.84915,
+    "lng": -82.39624,
+    "maps": "https://maps.google.com/?q=Yee-Haw+Brewing+307+E+McBee+Ave+Greenville+SC",
+    "tags": [
+      "football"
+    ],
+    "bestFor": "Champions League",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 7 Dec 2026: Arsenal vs Real Madrid (Champions League) Wed 9 Dec 3:00 PM (Eastern time).",
+    "source": "Instagram @gvlfanatix",
+    "instagram": "@gvlfanatix",
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
     ]
   },
   {
