@@ -288,7 +288,7 @@ def main():
         cities = sorted({b["city"] for b in confirmed_all}
                         | {b["city"] for b in bars if b.get("isPena") and b.get("team") in (h, a)})
         for city in cities:
-            confirmed = sorted([b for b in confirmed_all if b["city"] == city], key=lambda b: not b.get("community"))
+            confirmed = sorted([b for b in confirmed_all if b["city"] == city], key=lambda b: not b.get("featured"))
             ids = {b["id"] for b in confirmed}
             home_clubs = [b for b in bars if b["city"] == city and b.get("isPena") and b.get("team") == h and b["id"] not in ids]
             away_clubs = [b for b in bars if b["city"] == city and b.get("isPena") and b.get("team") == a and b["id"] not in ids]
@@ -297,7 +297,7 @@ def main():
                 continue
             used = ids | {b["id"] for b in home_clubs + away_clubs}
             others = sorted([b for b in bars if b["city"] == city and b["id"] not in used],
-                            key=lambda b: (not b.get("community"), bool(b.get("isPena"))))
+                            key=lambda b: (not b.get("featured"), bool(b.get("isPena"))))
             indexable = venues >= MIN_INDEX_VENUES and not played
             slug, out, venues = build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played, indexable)
             if slug in pages:  # same pairing twice in the window: keep the first one

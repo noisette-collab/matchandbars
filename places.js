@@ -136,12 +136,38 @@
   // Boilerplate notes shared by hundreds of venues: not shown, they only repeat the same sentence on every card
   const GENERIC_NOTES = /^(Listed in public( [A-Za-z]+)? sports-bar guides|Reliable sports bar)\. Confirm the fixture with the venue\.$/;
 
+  // Only venues that sign up with Match & Bars ("featured": true in bars.json, none yet) are highlighted and listed first;
+  // the rest are not framed and are ordered by distance to the visitor when the browser shares the location
+  function byFeatured(a, b) { return (b.featured ? 1 : 0) - (a.featured ? 1 : 0); }
+
+  function nearestFirst(list, lat, lng) {
+    const d = b => typeof b.distance === "number" ? b.distance : 1e9;
+    return list.map(b => hasCoords(b) ? { ...b, distance: km(lat, lng, b.lat, b.lng) } : b)
+      .sort((a, b) => byFeatured(a, b) || d(a) - d(b));
+  }
+
+  // Re-sorts a list grid by distance to the visitor (asked on load and again with the button)
+  function sortByLocation(gridId, list, showTeamLink, onPos) {
+    const grid = document.getElementById(gridId), btn = document.getElementById("mab-near"), note = document.getElementById("mab-geo");
+    if (!grid || !navigator.geolocation) { if (btn) btn.style.display = "none"; return; }
+    const ask = () => navigator.geolocation.getCurrentPosition(pos => {
+      const lat = pos.coords.latitude, lng = pos.coords.longitude;
+      grid.innerHTML = nearestFirst(list, lat, lng).map(b => card(b, showTeamLink)).join("");
+      if (note) note.textContent = "Nearest first";
+      if (onPos) onPos(lat, lng);
+    }, () => {}, { maximumAge: 600000, timeout: 15000 });
+    if (btn) btn.onclick = ask;
+    ask();
+  }
+
+  const NEAR_BTN = `<p><button type="button" id="mab-near" style="background:#000; color:#c8f54a; border:1px solid #000; padding:10px 18px; border-radius:999px; font: inherit; font-weight:600; cursor:pointer;">Use my location</button> <span id="mab-geo" style="color:#555;"></span></p>`;
+
   function card(b, showTeamLink) {
     const teamPage = b.isPena && b.team && TEAM_PAGES[b.team];
-    const green = b.community ? "background:#c9f31d; color:#111; border:2px solid #111;" : "";
+    const green = b.featured ? "background:#c9f31d; color:#111; border:2px solid #111;" : "";
     return `
       <article class="card" style="${green}">
-        <h3>${esc(b.name)}${b.community ? ' <span style="color:#111; font-weight:800;" title="Part of Match & Bars community">✓</span>' : ""}</h3>
+        <h3>${esc(b.name)}${b.featured ? ' <span style="color:#111; font-weight:800;" title="Registered with Match & Bars">✓</span>' : ""}</h3>
         <p class="meta">${esc(b.city)}${b.address ? " · " + esc(b.address) : ""}${typeof b.distance === "number" ? " · " + b.distance.toFixed(1) + " km" : ""}</p>
         ${showTeamLink ? (b.isPena && b.team ? `<p>${teamPage ? `<a href="${teamPage}">${esc(b.team)} ${clubWord(b.team, false)}</a>` : esc(b.team) + " " + clubWord(b.team, false)}</p>` : (b.bestFor ? `<p>${esc(b.bestFor)}</p>` : "")) : (b.notes && !GENERIC_NOTES.test(b.notes) ? `<p>${esc(b.notes)}</p>` : "")}
         ${b.instagram ? `<p style="margin:4px 0;"><a href="${igUrl(b.instagram)}" target="_blank" rel="noopener">${esc(b.instagram)}</a></p>` : ""}
@@ -233,10 +259,31 @@
     return map;
   }
 
+  function youMarker(map, lat, lng) {
+    L.circleMarker([lat, lng], { radius: 8, color: "#111", fillColor: "#c9f31d", fillOpacity: 0.9 }).addTo(map).bindPopup("You");
+  }
+
+  // City pages: the map goes right under the hero, above the city intro and the lists
+  function cityMapBox(box, count, city) {
+    let top = document.getElementById("mab-top-map");
+    if (!top) {
+      top = document.createElement("section");
+      top.className = "wrap";
+      top.id = "mab-top-map";
+      const hero = box.parentNode.querySelector("[class^='hero']");
+      const anchor = hero ? hero.nextElementSibling : box;
+      anchor.parentNode.insertBefore(top, anchor);
+    }
+    top.innerHTML = `<div class="section-head"><h2>Map of sports bars and supporters clubs in ${esc(city)}</h2><p>${count}</p></div>
+      ${NEAR_BTN}
+      <div id="mab-map" class="map"></div>`;
+    return document.getElementById("mab-map");
+  }
+
   function renderCity(box, city) {
     Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity(), loadMatchPages()]).then(([bars, fixtures, teamCity, matchPages]) => {
       const list = bars.filter(b => b.city === city)
-        .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0) || (b.isPena ? 1 : 0) - (a.isPena ? 1 : 0));
+        .sort((a, b) => byFeatured(a, b) || (b.isPena ? 1 : 0) - (a.isPena ? 1 : 0));
       if (!list.length) return;
       const teams = [...new Set(list.filter(b => b.isPena && b.team).map(b => b.team))];
       const matches = upcoming(fixtures, m => m.highlight || teams.includes(m.home) || teams.includes(m.away), 7).slice(0, 8);
@@ -251,10 +298,10 @@
             return href ? `<a href="${href}">${esc(t)}</a>` : esc(t);
           }).join(" · ")}</p>` : ""}
         <div class="section-head"><h2>All sports bars and supporters clubs in ${esc(city)}</h2><p>${list.length}</p></div>
-        <div id="mab-map" class="map"></div>
-        <div class="grid">${list.map(b => card(b, true)).join("")}</div>
+        <div class="grid" id="mab-grid">${list.map(b => card(b, true)).join("")}</div>
         <p><a href="${cityLink}">Open ${esc(city)} on the full map</a></p>`;
-      drawMap(document.getElementById("mab-map"), list);
+      const map = drawMap(cityMapBox(box, list.length, city), list);
+      sortByLocation("mab-grid", list, true, (lat, lng) => { if (map) youMarker(map, lat, lng); });
       addJsonLd("Sports bars in " + city, list);
       addEventsJsonLd(matches);
     }).catch(() => {});
@@ -263,7 +310,7 @@
   function renderTeam(box, team, label) {
     Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity(), loadMatchPages()]).then(([bars, fixtures, teamCity, matchPages]) => {
       const list = mergeClubs(bars.filter(b => b.isPena && b.team === team), window.mabExtraClubs)
-        .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0) || String(a.city).localeCompare(String(b.city)));
+        .sort((a, b) => byFeatured(a, b) || String(a.city).localeCompare(String(b.city)));
       const names = FIXTURE_NAMES[team] || [team];
       const matches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21).slice(0, 5);
       const cities = [...new Set(list.map(b => b.city))].filter(c => CITY_PAGES[c]);
@@ -272,7 +319,7 @@
         ${matchPageChips(matchPages, x => (x.teams || []).includes(team), true)}
         ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, "")}` : ""}
         <div class="section-head"><h2>${esc(label)} ${clubWord(team)}</h2><p>${list.length}</p></div>
-        <p><button type="button" id="mab-near" style="background:#c9f31d; color:#000; border:none; padding:10px 18px; border-radius:8px; font-weight:600; cursor:pointer;">Use my location</button> <span id="mab-geo" style="color:#555;"></span></p>
+        ${NEAR_BTN}
         <div id="mab-map" class="map"></div>
         <div class="grid" id="mab-grid">${list.map(b => card(b, false)).join("")}</div>
         ${cities.length ? `<p>City guides: ${cities.map(c => `<a href="${CITY_PAGES[c]}">${esc(c)}</a>`).join(" · ")}</p>` : ""}`;
@@ -281,17 +328,9 @@
       cityView(map, bars, list, names, fixtures);
       addJsonLd(label + " " + clubWord(team), list);
       addEventsJsonLd(matches);
-      const near = document.getElementById("mab-near");
-      if (!navigator.geolocation) near.style.display = "none";
-      near.onclick = () => navigator.geolocation.getCurrentPosition(pos => {
-        const lat = pos.coords.latitude, lng = pos.coords.longitude;
-        const sorted = list.filter(hasCoords).map(b => ({ ...b, distance: km(lat, lng, b.lat, b.lng) }))
-          .sort((a, b) => a.distance - b.distance)
-          .concat(list.filter(b => !hasCoords(b)));
-        document.getElementById("mab-grid").innerHTML = sorted.map(b => card(b, false)).join("");
-        document.getElementById("mab-geo").textContent = "Nearest first";
+      sortByLocation("mab-grid", list, false, (lat, lng) => {
         if (map) {
-          L.circleMarker([lat, lng], { radius: 8, color: "#111", fillColor: "#c9f31d", fillOpacity: 0.9 }).addTo(map).bindPopup("You");
+          youMarker(map, lat, lng);
           map.setView([lat, lng], 8);
         }
       });
@@ -341,7 +380,7 @@
   function renderTeamCity(box, team, label, city) {
     Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity(), loadMatchPages()]).then(([bars, fixtures, teamCity, matchPages]) => {
       const clubs = bars.filter(b => b.isPena && b.team === team && b.city === city)
-        .sort((a, b) => (b.community ? 1 : 0) - (a.community ? 1 : 0));
+        .sort(byFeatured);
       const names = FIXTURE_NAMES[team] || [team];
       const teamMatches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21);
       const matches = teamMatches.slice(0, 5);
@@ -350,7 +389,7 @@
       const announced = b => (b.confirmedMatches || []).some(k => teamKeys.has(k));
       const showsTeam = b => (b.isPena && b.team === team) || announced(b);
       const others = bars.filter(b => b.city === city && !(b.isPena && b.team === team))
-        .sort((a, b) => (announced(b) ? 1 : 0) - (announced(a) ? 1 : 0) || (b.community ? 1 : 0) - (a.community ? 1 : 0) || (a.isPena ? 1 : 0) - (b.isPena ? 1 : 0));
+        .sort((a, b) => (announced(b) ? 1 : 0) - (announced(a) ? 1 : 0) || byFeatured(a, b) || (a.isPena ? 1 : 0) - (b.isPena ? 1 : 0));
       const teamPage = TEAM_PAGES[team], cityPage = CITY_PAGES[city];
       // The list shows the OTHERS_SHOWN bars nearest to the club (announced ones first); the map keeps all of them
       const ref = clubs.find(hasCoords);
@@ -361,14 +400,16 @@
         ${matchPageChips(matchPages, x => x.city === city && (x.teams || []).includes(team), false)}
         ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, city)}` : ""}
         <div class="section-head"><h2>${esc(label)} ${clubWord(team)} in ${esc(city)}</h2><p>${clubs.length}</p></div>
+        ${clubs.length > 1 ? NEAR_BTN : ""}
         <div id="mab-map" class="map"></div>
-        <div class="grid">${clubs.map(b => card(b, false)).join("")}</div>
+        <div class="grid" id="mab-grid">${clubs.map(b => card(b, false)).join("")}</div>
         ${others.length ? `<div class="section-head"><h2>Sports bars near the ${esc(label)} clubs in ${esc(city)}</h2><p>${shown.length} of ${others.length}</p></div>
         <div class="grid">${shown.map(b => card(b, true)).join("")}</div>
         ${others.length > shown.length ? `<p><a href="${allLink}">See all ${others.length} sports bars in ${esc(city)}</a></p>` : ""}` : ""}
         <p>${teamPage ? `<a href="${teamPage}">All ${esc(label)} ${clubWord(team)}</a>` : ""}${teamPage && cityPage ? " · " : ""}${cityPage ? `<a href="${cityPage}">Sports bars in ${esc(city)}</a>` : ""}</p>
         ${teamCityLinks(teamCity.filter(x => x.city !== city), team, label)}`;
-      drawMap(document.getElementById("mab-map"), clubs.concat(others), showsTeam);
+      const map = drawMap(document.getElementById("mab-map"), clubs.concat(others), showsTeam);
+      if (clubs.length > 1) sortByLocation("mab-grid", clubs, false, (lat, lng) => { if (map) youMarker(map, lat, lng); });
       addJsonLd(label + " " + clubWord(team) + " in " + city, clubs.concat(shown));
       addEventsJsonLd(matches);
     }).catch(() => {});
@@ -390,7 +431,7 @@
     if (!box) return;
     if (box.dataset.match && box.dataset.city) renderMatch(box, box.dataset.match, box.dataset.city);
     else if (box.dataset.city && box.dataset.team) renderTeamCity(box, box.dataset.team, box.dataset.label || box.dataset.team, box.dataset.city);
-    else if (box.dataset.city) renderCity(box, box.dataset.city);
+    else if (box.dataset.city) { cityMapBox(box, "", box.dataset.city); renderCity(box, box.dataset.city); }
     else if (box.dataset.team) renderTeam(box, box.dataset.team, box.dataset.label || box.dataset.team);
   }
 
