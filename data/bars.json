@@ -15218,6 +15218,35 @@
     ]
   },
   {
+    "id": "sf-copacabana-sf",
+    "name": "Copacabana SF",
+    "city": "San Francisco",
+    "zone": "Excelsior",
+    "address": "358 Ocean Ave, San Francisco, CA 94112",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 37.72313,
+    "lng": -122.44415,
+    "maps": "https://maps.google.com/?q=Copacabana+SF+358+Ocean+Ave+San+Francisco",
+    "tags": [
+      "nfl",
+      "watch party",
+      "big screens",
+      "dj"
+    ],
+    "bestFor": "49ers games",
+    "notes": "Bar in the Excelsior with huge wall screens. 49ers vs Giants DJ watch party on Sun 6 Dec 2026, 10:00 AM San Francisco time: $5 cover, complimentary snacks, 21+. Also hosts Penya Barcelonista San Francisco watch parties.",
+    "source": "Instagram @copacabanasf",
+    "instagram": "@copacabanasf",
+    "isPena": false,
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-06|New York Giants|San Francisco 49ers"
+    ]
+  },
+  {
     "id": "barca-miami-taberna-giralda",
     "name": "Penya Barcelonista de Miami-Dade (La Taberna Giralda)",
     "city": "Miami",
