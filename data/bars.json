@@ -18447,5 +18447,33 @@
     "confirmedMatches": [
       "2026-12-08|Barcelona|Manchester City"
     ]
+  },
+  {
+    "id": "galatasaray-toronto-bottom-line",
+    "name": "Galatasaray Association of Canada (The Bottom Line)",
+    "city": "Toronto",
+    "zone": "Financial District",
+    "address": "22 Front St W, Toronto, ON M5E 1X8 (The Bottom Line)",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.6467,
+    "lng": -79.3779,
+    "maps": "https://maps.google.com/?q=The+Bottom+Line+22+Front+St+W+Toronto",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Galatasaray matches",
+    "notes": "Galatasaray Association of Canada (Kanada Galatasaraylılar Derneği). Watch party for AEK Athens vs Galatasaray (Champions League, Tue 8 Dec 2026, 3 PM Toronto time) at The Bottom Line: free for members, $20 for non-members. RSVP by email to the association.",
+    "source": "Instagram @gsassociationcanada",
+    "instagram": "@gsassociationcanada",
+    "isPena": true,
+    "team": "Galatasaray",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|AEK Athens|Galatasaray"
+    ]
   }
 ]
