@@ -5,7 +5,7 @@ const I18N = {
     lead: "Whenever, wherever. Find the best bar to watch your favourite sport and team. Live it with locals like a local. ⚽️🏀🏈🏏",
     searchPh: "Search by name or neighbourhood…", searchBtn: "Search",
     disclaimer: "Not an official TV schedule. Rights change; not every bar shows every sport.",
-    dirTitle: "Directory", count: (n) => `${n} venues`, all: "All sports",
+    dirTitle: "Directory", more: (n) => `Show more (${n} left)`, count: (n) => `${n} venues`, all: "All sports",
     maps: "Open in Maps", source: "Public source", nearBtn: "Use my location",
     matchLabel: "Which match do you want to watch?", matchPh: "— Select a match —",
     whereLabel: "Where?", nearOpt: "Near me", topCities: "Top cities", allCities: "All cities",
@@ -34,7 +34,7 @@ const I18N = {
     lead: "Cuando sea, donde sea. Encuentra el mejor bar para ver tu deporte y equipo favorito. Vívelo con los locales como un local (cuando estés fuera). ⚽️🏀🏈🏏",
     searchPh: "Busca por nombre o barrio…", searchBtn: "Buscar",
     disclaimer: "No es una programación oficial. Los derechos cambian.",
-    dirTitle: "Directorio", count: (n) => `${n} locales`, all: "Todos los deportes",
+    dirTitle: "Directorio", more: (n) => `Ver más (quedan ${n})`, count: (n) => `${n} locales`, all: "Todos los deportes",
     maps: "Abrir en Maps", source: "Fuente pública", nearBtn: "Usar mi ubicación",
     matchLabel: "¿Qué partido quieres ver?", matchPh: "— Elige un partido —",
     whereLabel: "¿Dónde?", nearOpt: "Cerca de mí", topCities: "Ciudades principales", allCities: "Todas las ciudades",
@@ -78,7 +78,7 @@ const I18N = {
     lead: "11 座城市的足球、橄榄球与板球酒吧。来自公开指南。请向店家确认当日赛事。",
     searchPh: "按店名或街区搜索…", searchBtn: "搜索",
     disclaimer: "非官方转播表。版权会变。",
-    dirTitle: "目录", count: (n) => `${n} 家`, all: "全部运动",
+    dirTitle: "目录", more: (n) => `显示更多（还有 ${n} 家）`, count: (n) => `${n} 家`, all: "全部运动",
     maps: "打开地图", source: "公开来源", nearBtn: "使用我的位置",
     matchLabel: "你想看哪场比赛？", matchPh: "— 选择比赛 —",
     whereLabel: "在哪里？", nearOpt: "我附近", topCities: "热门城市", allCities: "全部城市",
@@ -217,8 +217,9 @@ function amenity(b) {
   const val = (key) => window.mabFeature ? window.mabFeature(b.id, key) : false;
   const box = (key, label) => admin
     ? `<label class="amenity"><input type="checkbox" data-amenity="${key}" data-bar="${b.id}" ${val(key) ? "checked" : ""}> ${label}</label>`
-    : `<span class="amenity ${val(key) ? "on" : "off"}">${val(key) ? "✓" : "–"} ${label}</span>`;
-  return `<div class="amenities">${box("terrace_screen", t().amTerrace)}${box("big_screen", t().amBig)}${box("multi_screen", t().amMulti)}</div>`;
+    : (val(key) ? `<span class="amenity on">✓ ${label}</span>` : "");
+  const boxes = box("terrace_screen", t().amTerrace) + box("big_screen", t().amBig) + box("multi_screen", t().amMulti);
+  return boxes ? `<div class="amenities">${boxes}</div>` : "";
 }
 
 function esc(v) {
@@ -279,7 +280,15 @@ function barInfo(b, detail, isConfirmed) {
   return lines.map((l) => `<div class="meta">${l}</div>`).join("");
 }
 
-function render() {
+// Boilerplate notes shared by hundreds of venues: not shown, they only repeat the same sentence on every card
+// The directory shows DIR_PAGE cards at a time ("Show more" adds the next ones); the map always gets every venue
+const DIR_PAGE = 24;
+let dirLimit = DIR_PAGE;
+
+const GENERIC_NOTES = /^(Listed in public( [A-Za-z]+)? sports-bar guides|Reliable sports bar)\. Confirm the fixture with the venue\.$/;
+
+function render(keepPage) {
+  if (keepPage !== true) dirLimit = DIR_PAGE;
   let list = filtered();
 
   const teams = window.currentMatchTeams || [];
@@ -298,7 +307,7 @@ function render() {
   $("count").textContent = t().count(list.length);
   $("dir-title").textContent = userLat != null ? (sport ? `${t().nearest} · ${sportName(sport)}` : t().nearest) : (city ? cityName(city) : t().dirTitle);
 
-  $("grid").innerHTML = list.map((b) => {
+  $("grid").innerHTML = list.slice(0, dirLimit).map((b) => {
     const isConfirmed = (b.isPena && teams.includes(b.team)) || barConfirmed(b);
     const tick = isConfirmed ? ' <span style="color:#2ecc40;font-weight:bold;">✓</span>' : '';
     const ownerLine = barInfo(b, barConfirmed(b) ? window.mabBarMatchDetail(b.id, matchKey) : null, isConfirmed);
@@ -307,7 +316,7 @@ function render() {
       <h3>${b.club === "barca" ? '<span class="crest barca" title="Barça">FCB</span>' : ""}${b.club === "madrid" ? '<span class="crest madrid" title="Real Madrid">RMA</span>' : ""}${b.name}${tick}</h3>
       <div class="meta">${b.distance != null ? b.distance.toFixed(1) + " km · " : ""}${cityName(b.city)} · ${b.zone} · ${b.address}</div>
       <div class="tags">${(b.sports || []).map((s) => `<span class="tag">${sportName(s)}</span>`).join("")}</div>
-      <p class="notes">${b.notes || ""}</p>
+      ${b.notes && !GENERIC_NOTES.test(b.notes) ? `<p class="notes">${b.notes}</p>` : ""}
       ${ownerLine}
       ${amenity(b)}
       <div class="source">${t().source}: ${b.source || ""}</div>
@@ -316,6 +325,12 @@ function render() {
       <div class="community" data-bar="${b.id}"></div>
     </article>`;
   }).join("");
+
+  const more = $("dir-more");
+  if (more) {
+    more.hidden = list.length <= dirLimit;
+    more.textContent = t().more(list.length - dirLimit);
+  }
 
   syncMap(list);
   if (window.mabRefreshComments) window.mabRefreshComments();
@@ -463,7 +478,8 @@ document.querySelectorAll(".langs button").forEach((btn) => {
   });
 });
 
-window.mabRerender = render;
+window.mabRerender = () => render(true);
+if ($("dir-more")) $("dir-more").addEventListener("click", () => { dirLimit += DIR_PAGE; render(true); });
 
 // Approved bars from for-bars.html that are not in data/bars.json (community.js sends them)
 let ownerBars = [];
