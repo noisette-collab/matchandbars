@@ -56,6 +56,24 @@ const I18N = {
     food: "Comida", early: "Abre temprano", kids: "Apto para niños", dogs: "Se admiten perros", also: "También: ", supporters: "Peña/consulado: ", barWeb: "Web del bar",
     geoAsk: "Pidiendo tu ubicación… permítela en el navegador.", geoNo: "Este navegador no puede compartir la ubicación. Elige una ciudad.",
     geoOk: "Mostrando los bares más cercanos.", geoBlocked: "Ubicación bloqueada. Elige una ciudad o pulsa «Usar mi ubicación» de nuevo.",
+    docTitle: "Dónde ver el fútbol y el deporte cerca de ti | Match & Bars", langLabel: "Idioma", zoomIn: "Acercar", zoomOut: "Alejar",
+    // Notes and sources repeated on many venues (bars.json keeps them in English; one-off notes stay as written)
+    noteNames: {
+      "Official peña / supporters club. Confirm fixture with the venue.": "Peña oficial. Confirma el partido con el local.",
+      "Official peña madridista. Confirm fixture with the venue.": "Peña madridista oficial. Confirma el partido con el local.",
+      "Official consulado. Confirm fixture with the venue.": "Consulado oficial. Confirma el partido con el local.",
+      "Official supporters club. Confirm fixture with the venue.": "Peña oficial. Confirma el partido con el local.",
+      "Real Madrid peña. They usually watch Real Madrid matches. Check that the venue is open to the public": "Peña del Real Madrid. Suelen ver los partidos del Real Madrid. Comprueba que el local está abierto al público.",
+      "Sports bar with its own website. Confirm the fixture and the screen before you go.": "Bar deportivo con web propia. Confirma el partido y la pantalla antes de ir.",
+      "Listed by KOP Stadium as a football venue. Confirm the match. No confirmed website yet.": "KOP Stadium lo recoge como local de fútbol. Confirma el partido. Aún no tiene web confirmada.",
+      "Official Real Madrid supporters club (peña) in Madrid.": "Peña oficial del Real Madrid en Madrid.",
+      "Real Madrid supporters club (peña) in Madrid.": "Peña del Real Madrid en Madrid.",
+    },
+    sourceNames: {
+      "Public guides": "Guías públicas", "Match & Bars supporters clubs": "Peñas de Match & Bars", "Match & Bars peñas": "Peñas de Match & Bars",
+      "Match & Bars consulados": "Consulados de Match & Bars", "Real Madrid peñas list": "Lista de peñas del Real Madrid",
+      "Bar owner · Match &amp; Bars": "Dueño del bar · Match &amp; Bars",
+    },
     cityNames: {
       Amsterdam: "Ámsterdam", Athens: "Atenas", Baghdad: "Bagdad", Belgrade: "Belgrado", Berlin: "Berlín", Bordeaux: "Burdeos",
       "Cape Town": "Ciudad del Cabo", Copenhagen: "Copenhague", Corfu: "Corfú", Dublin: "Dublín", Edinburgh: "Edimburgo",
@@ -129,6 +147,9 @@ const $ = (id) => document.getElementById(id);
 const t = () => ({ ...I18N.en, ...(I18N[lang] || {}) });
 const cityName = (c) => (t().cityNames || {})[c] || c;
 const sportName = (s) => (t().sportNames || {})[s] || s;
+const noteText = (s) => (t().noteNames || {})[s] || s;
+const sourceName = (s) => (t().sourceNames || {})[s] || s;
+const DOC_TITLE = document.title;
 let cityCounts = {};
 
 function labelCities() {
@@ -148,7 +169,16 @@ function applyStatic() {
     if (d[el.dataset.i18nPlaceholder]) el.placeholder = d[el.dataset.i18nPlaceholder];
   });
   document.querySelectorAll(".langs button").forEach((b) => b.classList.toggle("active", b.dataset.lang === lang));
+  document.title = d.docTitle || DOC_TITLE;
+  document.querySelectorAll(".langs").forEach((el) => el.setAttribute("aria-label", d.langLabel || "Language"));
+  zoomTitles();
   labelCities();
+}
+
+function zoomTitles() {
+  const d = t();
+  document.querySelectorAll(".leaflet-control-zoom-in").forEach((el) => { el.title = d.zoomIn || "Zoom in"; el.setAttribute("aria-label", el.title); });
+  document.querySelectorAll(".leaflet-control-zoom-out").forEach((el) => { el.title = d.zoomOut || "Zoom out"; el.setAttribute("aria-label", el.title); });
 }
 
 function cities() {
@@ -316,10 +346,10 @@ function render(keepPage) {
       <h3>${b.club === "barca" ? '<span class="crest barca" title="Barça">FCB</span>' : ""}${b.club === "madrid" ? '<span class="crest madrid" title="Real Madrid">RMA</span>' : ""}${b.name}${tick}</h3>
       <div class="meta">${b.distance != null ? b.distance.toFixed(1) + " km · " : ""}${cityName(b.city)} · ${b.zone} · ${b.address}</div>
       <div class="tags">${(b.sports || []).map((s) => `<span class="tag">${sportName(s)}</span>`).join("")}</div>
-      ${b.notes && !GENERIC_NOTES.test(b.notes) ? `<p class="notes">${b.notes}</p>` : ""}
+      ${b.notes && !GENERIC_NOTES.test(b.notes) ? `<p class="notes">${noteText(b.notes)}</p>` : ""}
       ${ownerLine}
       ${amenity(b)}
-      <div class="source">${t().source}: ${b.source || ""}</div>
+      <div class="source">${t().source}: ${sourceName(b.source || "")}</div>
       <a class="maps" href="${b.maps}" target="_blank" rel="noopener">${t().maps}</a>
       ${b.web ? `<a class="maps" href="${b.web}" target="_blank" rel="noopener">${t().website}</a>` : ""}
       <div class="community" data-bar="${b.id}"></div>
@@ -347,6 +377,7 @@ function initMap() {
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution: "&copy; OpenStreetMap",
   }).addTo(map);
+  zoomTitles();
 }
 
 function syncMap(list) {
