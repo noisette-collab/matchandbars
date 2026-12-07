@@ -15902,6 +15902,34 @@
     ]
   },
   {
+    "id": "arsenal-tampa-coppertail",
+    "name": "Gulf Coast Gooners (Coppertail Brewing Co.)",
+    "city": "Tampa",
+    "zone": "Ybor City",
+    "address": "Coppertail Brewing Co., 2601 E 2nd Ave, Tampa, FL 33605",
+    "sports": [
+      "football"
+    ],
+    "lat": 27.95631,
+    "lng": -82.4302,
+    "maps": "https://maps.google.com/?q=Coppertail+Brewing+Co+2601+E+2nd+Ave+Tampa+FL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Gulf Coast Gooners, Arsenal supporters club in Tampa (est. 2010). Watch parties at Coppertail Brewing Co. near Ybor City. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Tampa time).",
+    "source": "Instagram @gulfcoastgooners",
+    "instagram": "@gulfcoastgooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
     "id": "palma-hogans",
     "name": "Hogan's Live Music, Sports Bar & Restaurant",
     "city": "Palma de Mallorca",
