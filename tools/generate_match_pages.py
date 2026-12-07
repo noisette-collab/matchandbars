@@ -21,6 +21,7 @@ import html
 import json
 import re
 import sys
+from urllib.parse import quote
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -73,6 +74,26 @@ CITY_PAGES = {
     "Liverpool": "liverpool-city.html", "Manchester": "manchester-city.html",
 }
 
+def redirect_gone(slug, city):
+    """A deleted match page may still be linked from Instagram or Facebook: 301 it to its city.
+    With city=None (the page is being written again) the redirect is removed."""
+    vf = ROOT / "vercel.json"
+    conf = json.loads(vf.read_text(encoding="utf-8"))
+    redirects = conf.setdefault("redirects", [])
+    if city is None:
+        # the page exists again: drop its redirect, which would otherwise hide it
+        kept = [r for r in redirects if r["source"] != f"/{slug}"]
+        if len(kept) != len(redirects):
+            conf["redirects"] = kept
+            vf.write_text(json.dumps(conf, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        return
+    if any(r["source"] == f"/{slug}" for r in redirects):
+        return
+    page = CITY_PAGES.get(city)
+    redirects.append({"source": f"/{slug}", "destination": f"/{page[:-5]}" if page else "/?city=" + quote(city), "permanent": True})
+    vf.write_text(json.dumps(conf, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -123,6 +144,7 @@ TEMPLATE = """<!DOCTYPE html>
   <footer><div class="wrap foot"><span>© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="places.js"></script>
+  <script src="/track.js" defer></script>
 </body>
 </html>
 """
@@ -281,6 +303,7 @@ def main():
             if slug in pages:  # same pairing twice in the window: keep the first one
                 continue
             (ROOT / f"{slug}.html").write_text(out, encoding="utf-8")
+            redirect_gone(slug, None)
             entry = {"match": m["key"], "home": m["home"], "away": m["away"], "teams": [h, a], "date": m["date"],
                      "time": m.get("time", ""), "competition": m.get("competition", ""), "city": city,
                      "page": f"{slug}.html", "venues": venues, "confirmed": len(confirmed)}
@@ -293,7 +316,8 @@ def main():
         slug = p["page"][:-5]
         if slug not in pages and (ROOT / p["page"]).exists():
             (ROOT / p["page"]).unlink()
-            print(f"deleted {p['page']}")
+            redirect_gone(slug, p["city"])
+            print(f"deleted {p['page']} (301 to its city)")
     result = sorted(pages.values(), key=lambda p: (p["date"], p["time"], -p["venues"]))
     mp_file.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

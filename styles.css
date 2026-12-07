@@ -150,6 +150,8 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; color: var(--m
 .foot-links { margin-bottom: 16px; line-height: 1.7; }
 .foot-links p { margin: 0 0 6px; }
 .foot-links a { color: inherit; }
+.glance { width: 100%; border-collapse: collapse; font-size: .9rem; margin-bottom: 24px; }
+.glance th, .glance td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .fx-list { display: flex; flex-direction: column; gap: 10px; padding-bottom: 64px; }
 .fx {
   background: var(--card); border: 1px solid var(--line); border-radius: 14px;

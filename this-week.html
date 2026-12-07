@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>This Week's Big Matches: Where to Watch Them | Match &amp; Bars</title>
+  <meta name="description" content="The big football matches of the next 7 days and the bars and supporters clubs showing them, city by city. Updated automatically." />
+  <link rel="canonical" href="https://www.matchandbars.com/this-week" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="This week's big matches: where to watch them" />
+  <meta property="og:description" content="The big matches of the next 7 days and the bars and supporters clubs showing them, city by city." />
+  <meta property="og:url" content="https://www.matchandbars.com/this-week" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZQZB8737SY');
+  </script>
+  <style>
+    .tw-day { margin: 28px 0 10px; font-size: 1.05rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+    .tw-match { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin-bottom: 14px; }
+    .tw-match.big { border: 2px solid #111; }
+    .tw-match h3 { margin: 4px 0 6px; font-size: 1.3rem; }
+    .tw-cities { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 8px; }
+    .tw-cities a { text-decoration: none; background: #c9f31d; color: #111; border: 2px solid #111; border-radius: 999px; padding: 6px 12px; font-weight: 600; font-size: .95rem; }
+    .tw-cities a small { font-weight: 500; }
+    .tw-more { font-size: .92rem; }
+    .tw-more a { color: #111; font-weight: 600; }
+    #tw-filter { margin: 8px 0 4px; }
+    #tw-filter .chip { cursor: pointer; font: inherit; }
+    #tw-filter .chip.on { background: #111; color: #fff; border-color: #111; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="logo" href="/">
+        <img src="logo.jpg" alt="Match & Bars" width="40" height="56" />
+        <span class="word">Match<span class="amp">&</span>Bars</span>
+      </a>
+      <nav>
+        <a class="nav-bars" href="for-bars.html">Got a bar?</a>
+        <a href="/">Directory</a>
+        <a href="fixtures.html">Fixtures</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Cities ▾</button>
+          <div class="team-menu">
+            <a href="barcelona.html">Barcelona</a>
+            <a href="london.html">London</a>
+            <a href="new-york.html">New York</a>
+            <a href="paris.html">Paris</a>
+            <a href="madrid.html">Madrid</a>
+            <a href="dublin.html">Dublin</a>
+            <a href="berlin.html">Berlin</a>
+            <a href="rome.html">Rome</a>
+            <a href="amsterdam.html">Amsterdam</a>
+            <a href="munich.html">Munich</a>
+            <a href="lisbon.html">Lisbon</a>
+            <a href="liverpool-city.html">Liverpool</a>
+            <a href="manchester-city.html">Manchester</a>
+          </div>
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Your team ▾</button>
+          <div class="team-menu">
+            <a href="barca.html">Barça</a>
+            <a href="atletico.html">Atlético Madrid</a>
+            <a href="realmadrid.html">Real Madrid</a>
+            <a href="boca.html">Boca Juniors</a>
+            <a href="river.html">River Plate</a>
+            <a href="liverpool.html">Liverpool</a>
+            <a href="everton.html">Everton</a>
+            <a href="manutd.html">Manchester United</a>
+            <a href="mancity.html">Manchester City</a>
+            <a href="bayern.html">Bayern</a>
+            <a href="arsenal.html">Arsenal</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <section class="hero" style="background: #111;">
+    <div class="wrap" style="color: #fff;">
+      <p class="kicker" style="color:#eee;">Next 7 days</p>
+      <h1 style="color: #fff; margin: 0 0 8px;">This week's big matches: where to watch them</h1>
+      <p class="lead" style="color: #eee; font-size: 1.15rem;">Pick your match and your city to see the bars and supporters clubs showing it.</p>
+    </div>
+  </section>
+  <section class="wrap" id="this-week">
+    <div class="filters" id="tw-filter" hidden></div>
+    <div id="tw-list">
+      <p class="meta">Loading this week's matches…</p>
+    </div>
+    <noscript><p>See all upcoming matches on the <a href="fixtures.html">fixtures page</a>.</p></noscript>
+    <p class="tw-more" style="margin: 28px 0 48px;">Times shown in your local time. Always confirm with the venue before you go. Showing a match? <a href="for-bars.html">Tell us here</a>. · <a href="fixtures.html">All fixtures</a> · <a href="/">Full map</a></p>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Sports bars by city:</strong> <a href="barcelona.html">Barcelona</a> · <a href="london.html">London</a> · <a href="new-york.html">New York</a> · <a href="paris.html">Paris</a> · <a href="madrid.html">Madrid</a> · <a href="dublin.html">Dublin</a> · <a href="berlin.html">Berlin</a> · <a href="rome.html">Rome</a> · <a href="amsterdam.html">Amsterdam</a> · <a href="munich.html">Munich</a> · <a href="lisbon.html">Lisbon</a> · <a href="liverpool-city.html">Liverpool</a> · <a href="manchester-city.html">Manchester</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="barca.html">FC Barcelona</a> · <a href="atletico.html">Atlético de Madrid</a> · <a href="realmadrid.html">Real Madrid</a> · <a href="boca.html">Boca Juniors</a> · <a href="river.html">River Plate</a> · <a href="liverpool.html">Liverpool FC</a> · <a href="manutd.html">Manchester United</a> · <a href="bayern.html">Bayern Munich</a> · <a href="arsenal.html">Arsenal</a> · <a href="everton.html">Everton</a> · <a href="mancity.html">Manchester City</a></p>
+      <p><strong>Where to watch your team:</strong> <a href="barca-in-barcelona.html">FC Barcelona in Barcelona</a> · <a href="atletico-in-london.html">Atlético de Madrid in London</a> · <a href="atletico-in-madrid.html">Atlético de Madrid in Madrid</a> · <a href="atletico-in-paris.html">Atlético de Madrid in Paris</a> · <a href="arsenal-in-london.html">Arsenal in London</a> · <a href="everton-in-liverpool.html">Everton in Liverpool</a> · <a href="liverpool-in-liverpool.html">Liverpool FC in Liverpool</a> · <a href="liverpool-in-paris.html">Liverpool FC in Paris</a> · <a href="arsenal-in-chicago.html">Arsenal in Chicago</a> · <a href="atletico-in-berlin.html">Atlético de Madrid in Berlin</a> · <a href="atletico-in-rome.html">Atlético de Madrid in Rome</a> · <a href="barca-in-london.html">FC Barcelona in London</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
+  <script>
+    // Next 7 days, grouped by match: big-match city pages from data/match-pages.json
+    // (written by tools/generate_match_pages.py) plus the highlights of data/fixtures.json.
+    // Fixture dates and times are UTC. Optional ?city=London shows only that city.
+    (function () {
+      const DAY = 86400000;
+      const list = document.getElementById('tw-list');
+      const filterBox = document.getElementById('tw-filter');
+      const params = new URLSearchParams(location.search);
+      let cityFilter = params.get('city') || '';
+
+      const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      const kickoff = m => new Date(m.date + 'T' + (m.time || '00:00') + ':00Z');
+      const sameDay = (a, b) => a.toDateString() === b.toDateString();
+      function dayLabel(d) {
+        const now = new Date();
+        if (sameDay(d, now)) return 'Today';
+        if (sameDay(d, new Date(now.getTime() + DAY))) return 'Tomorrow';
+        return d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+      }
+      const timeLabel = d => d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+      const mapLink = (key, city) => '/?' + (city ? 'city=' + encodeURIComponent(city) + '&' : '') + 'match=' + encodeURIComponent(key);
+
+      Promise.all([
+        fetch('data/match-pages.json?t=' + Date.now()).then(r => r.ok ? r.json() : []).catch(() => []),
+        fetch('data/fixtures.json?t=' + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+      ]).then(([pages, fixtures]) => {
+        const now = Date.now();
+        const inWindow = m => { const k = kickoff(m).getTime(); return k + 3 * 3600000 > now && k < now + 7 * DAY; };
+        const matches = new Map();
+        const add = (m, comp) => {
+          const key = m.date + '|' + m.home + '|' + m.away;
+          if (!matches.has(key)) matches.set(key, { key, home: m.home, away: m.away, date: m.date, time: m.time, competition: m.competition || comp || '', cities: [] });
+          return matches.get(key);
+        };
+        (pages || []).filter(inWindow).forEach(p => {
+          add(p).cities.push({ city: p.city, page: p.page, venues: p.venues || 0, confirmed: p.confirmed || 0 });
+        });
+        (fixtures.highlights || []).filter(inWindow).forEach(m => add(m));
+
+        const all = [...matches.values()].sort((a, b) => kickoff(a) - kickoff(b));
+        all.forEach(m => m.cities.sort((a, b) => b.venues - a.venues));
+
+        const cityNames = [...new Set(all.flatMap(m => m.cities.map(c => c.city)))].sort();
+        if (cityNames.length > 1) {
+          filterBox.hidden = false;
+          const draw = () => {
+            filterBox.innerHTML = ['', ...cityNames].map(c =>
+              `<button type="button" class="chip${c === cityFilter ? ' on' : ''}" data-city="${esc(c)}">${c ? esc(c) : 'All cities'}</button>`).join(' ');
+          };
+          filterBox.addEventListener('click', e => {
+            const b = e.target.closest('button[data-city]');
+            if (!b) return;
+            cityFilter = b.dataset.city;
+            const u = new URL(location.href);
+            if (cityFilter) u.searchParams.set('city', cityFilter); else u.searchParams.delete('city');
+            history.replaceState(null, '', u);
+            draw();
+            render();
+          });
+          draw();
+        }
+
+        function render() {
+          const shown = cityFilter ? all.filter(m => m.cities.some(c => c.city === cityFilter)) : all;
+          if (!shown.length) {
+            list.innerHTML = '<p>No big matches in the next 7 days' + (cityFilter ? ' with a page for ' + esc(cityFilter) : '') + ' yet. See all <a href="fixtures.html">fixtures</a>.</p>';
+            return;
+          }
+          let html = '', lastDay = '';
+          shown.forEach(m => {
+            const k = kickoff(m);
+            const day = dayLabel(k);
+            if (day !== lastDay) { html += `<h2 class="tw-day">${esc(day)}</h2>`; lastDay = day; }
+            const cities = cityFilter ? m.cities.filter(c => c.city === cityFilter) : m.cities;
+            const chips = cities.map(c =>
+              `<a href="${esc(c.page)}">${esc(c.city)} <small>· ${c.venues} venue${c.venues === 1 ? '' : 's'}${c.confirmed ? ' · ' + c.confirmed + ' confirmed' : ''}</small></a>`).join('');
+            const live = k.getTime() <= Date.now() ? ' · <strong>Live / just played</strong>' : '';
+            html += `<article class="tw-match${m.cities.length ? ' big' : ''}">
+              <p class="kicker" style="margin:0;">${esc(m.competition)} · ${esc(timeLabel(k))}${live}</p>
+              <h3>${esc(m.home)} vs ${esc(m.away)}</h3>
+              ${chips ? `<div class="tw-cities">${chips}</div>` : ''}
+              <p class="tw-more" style="margin:6px 0 0;"><a href="${esc(mapLink(m.key, cityFilter))}">${chips ? (cityFilter ? 'See it on the map' : 'Other cities on the map') : 'Find a bar on the map'} →</a></p>
+            </article>`;
+          });
+          list.innerHTML = html;
+        }
+        render();
+      });
+    })();
+  </script>
+</body>
+</html>

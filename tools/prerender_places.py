@@ -188,14 +188,45 @@ def faq_city(city, items):
     return qas
 
 
-def with_faq(text, qas):
+def faq_team(label, items, links, team=None):
+    qas = []
+    word = club_word(team)
+    cities = Counter(b.get("city") for b in items if b.get("city"))
+    qas.append((f"How many {label} {word} are on Match & Bars?",
+                f"Match & Bars lists {len(items)} {label} {word} and meeting bars in {len(cities)} cities."
+                " Each one is a group of fans that meets at a bar to watch the matches."))
+    top = [(c, n) for c, n in cities.most_common(5) if n >= 2]
+    if top:
+        qas.append((f"Which cities have the most {label} {word}?",
+                    "The cities with the most clubs are " + join_names([f"{c} ({n})" for c, n in top]) + "."))
+    good = [x for x in links if not x.get("noindex")][:5]
+    if good:
+        qas.append((f"Where can I watch {label} with other fans?",
+                    f"Match & Bars has a guide to the {label} {word} in "
+                    + join_names([x["city"] for x in good]) + ", with addresses, a map and the next matches."))
+    return qas
+
+
+def city_table(city, items):
+    rows = sorted([b for b in items if b.get("address")], key=lambda b: (not b.get("community"), not b.get("isPena")))[:15]
+    if not rows:
+        return ""
+    sport = lambda b: ", ".join((b.get("sports") or [])[:3])
+    club = lambda b: f'{b["team"]} {club_word(b["team"], False)}' if b.get("isPena") and b.get("team") else "Sports bar"
+    return (f'\n    <h2>{esc(city)} sports bars at a glance</h2>\n    <div style="overflow-x:auto;"><table class="glance">'
+            '<thead><tr><th>Venue</th><th>Address</th><th>Shows</th><th>Type</th></tr></thead><tbody>'
+            + "".join(f"<tr><td>{esc(b.get('name'))}</td><td>{esc(b.get('address'))}</td><td>{esc(sport(b))}</td><td>{esc(club(b))}</td></tr>" for b in rows)
+            + "</tbody></table></div>")
+
+
+def with_faq(text, qas, table=""):
     """Writes the FAQ section (visible questions + FAQPage JSON-LD) right after #mab-places."""
     text = FAQ.sub("", text)
     if not qas:
         return text
     data = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qas]}
-    block = ('\n  <section class="wrap" id="mab-faq">\n    <h2>Frequently asked questions</h2>'
+    block = ('\n  <section class="wrap" id="mab-faq">' + table + '\n    <h2>Frequently asked questions</h2>'
              + "".join(f"\n    <h3>{esc(q)}</h3>\n    <p>{esc(a)}</p>" for q, a in qas)
              + '\n    <script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>\n  </section>")
     end = SECTION.search(text).end()
@@ -301,7 +332,9 @@ def main():
                  + links_html + json_ld(ld_name, items) + "\n  ")
         new = text[:m.start(3)] + inner + text[m.end(3):]
         if city_page:
-            new = with_faq(new, faq_city(city, items))
+            new = with_faq(new, faq_city(city, items), city_table(city, items))
+        else:
+            new = with_faq(new, faq_team(label, items, links, team))
         if new != text:
             page.write_text(new, encoding="utf-8")
             print(f"{page.name}: {len(items)}")
