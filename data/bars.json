@@ -18922,5 +18922,256 @@
     "isPena": true,
     "team": "Liverpool",
     "community": false
+  },
+  {
+    "id": "leeds-denver-dnvr-bar",
+    "name": "Leeds United Colorado (DNVR Bar)",
+    "city": "Denver",
+    "zone": "Colorado",
+    "address": "2239 E Colfax Ave, Denver, CO 80206 (DNVR Bar, Colfax & York)",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.74019,
+    "lng": -104.95995,
+    "maps": "https://maps.google.com/?q=DNVR+Bar+2239+E+Colfax+Ave+Denver",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United Colorado, the Leeds United supporters club in Denver. Watch party at DNVR Bar (Colfax & York) for Liverpool vs Leeds United on Sat 12 Dec 2026, 8:00 AM (Mountain time).",
+    "source": "Instagram @leedsutdco",
+    "instagram": "@leedsutdco",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-12|Liverpool|Leeds"
+    ]
+  },
+  {
+    "id": "dortmund-buenosaires-locos-x-el-futbol",
+    "name": "Dortmund Argentina (Locos x el Fútbol)",
+    "city": "Buenos Aires",
+    "zone": "Recoleta",
+    "address": "Av. General Las Heras 2101, C1127 CABA, Argentina (Locos x el Fútbol bar)",
+    "sports": [
+      "football"
+    ],
+    "lat": -34.58917,
+    "lng": -58.39488,
+    "maps": "https://maps.google.com/?q=Locos+x+el+Futbol+Las+Heras+2101+Buenos+Aires",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Dortmund Argentina (@dortmundargentina) and Gente de Dortmund (@gentededortmund), Borussia Dortmund fans in Argentina. They meet at Locos x el Fútbol sports bar in Recoleta; end-of-year gathering for the Revierderby against Schalke 04 on Sun 6 Dec 2026, 11:30 AM (Buenos Aires time).",
+    "source": "Instagram @locosxelfutbolbar, @dortmundargentina",
+    "instagram": "@dortmundargentina",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Borussia Dortmund|Inter"
+    ]
+  },
+  {
+    "id": "kochi-matchdays",
+    "name": "Matchdays Kochi",
+    "city": "Kochi",
+    "zone": "Kerala, India",
+    "address": "Kochi, Kerala, India",
+    "sports": [
+      "football"
+    ],
+    "lat": 9.9816,
+    "lng": 76.2999,
+    "maps": "https://maps.app.goo.gl/LY8qFrKBGh37fxec7",
+    "tags": [
+      "football",
+      "live screening",
+      "premier league",
+      "champions league"
+    ],
+    "bestFor": "European football screenings",
+    "notes": "Sports fan community hosting live screenings in Kochi since 2023. Week of 9-14 Dec 2026 (India time): Barcelona vs Man City, Arsenal vs Real Madrid, Liverpool vs Leeds, Man City vs Chelsea, Arsenal vs Bournemouth and Crystal Palace vs Man United. Approximate pin (Kochi centre); check the venue on their Instagram.",
+    "source": "Instagram @matchdays.cochin",
+    "instagram": "@matchdays.cochin",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City",
+      "2026-12-09|Arsenal|Real Madrid",
+      "2026-12-12|Liverpool|Leeds",
+      "2026-12-12|Manchester City|Chelsea",
+      "2026-12-13|Arsenal|Bournemouth",
+      "2026-12-13|Crystal Palace|Manchester United"
+    ]
+  },
+  {
+    "id": "arsenal-deerfield-soflo-gunners",
+    "name": "SoFlo Gunners (Legends Tavern & Grille)",
+    "city": "Deerfield Beach",
+    "zone": "Florida",
+    "address": "1391 S Military Trl, Deerfield Beach, FL 33442, USA (Legends Tavern & Grille)",
+    "sports": [
+      "football"
+    ],
+    "lat": 26.3005,
+    "lng": -80.13503,
+    "maps": "https://maps.google.com/?q=Legends+Tavern+%26+Grille+1391+S+Military+Trl+Deerfield+Beach",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "SoFlo Gunners, the South Florida Arsenal supporters club. Watch parties at Legends Tavern & Grille in Deerfield Beach (North London Derby on Sun 6 Dec 2026, 11 AM Eastern time).",
+    "source": "Instagram @soflo_gunners",
+    "instagram": "@soflo_gunners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "ravens-monterrey-coltons-plaza-real",
+    "name": "Flock MTY – Ravens Monterrey (Colton's Plaza Real)",
+    "city": "Monterrey",
+    "zone": "Obispado",
+    "address": "Plaza Real, Obispado, 64050 Monterrey, N.L., Mexico (Colton's)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 25.6793,
+    "lng": -100.35029,
+    "maps": "https://maps.google.com/?q=Colton%27s+Plaza+Real+Monterrey",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Baltimore Ravens games",
+    "notes": "Ravens Monterrey | Flock MTY, Baltimore Ravens fan community. Watch parties and giveaways at Colton's Plaza Real. Buccaneers at Ravens on Sun 13 Dec 2026, 12 PM (Monterrey time). Approximate pin (Plaza Real).",
+    "source": "Instagram @ravensmonterrey",
+    "instagram": "@ravensmonterrey",
+    "isPena": true,
+    "team": "Baltimore Ravens",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-13|Baltimore Ravens|Tampa Bay Buccaneers"
+    ]
+  },
+  {
+    "id": "chelsea-milwaukee-highbury",
+    "name": "Milwaukee Blues (Highbury Pub)",
+    "city": "Milwaukee",
+    "zone": "Bay View",
+    "address": "2322 S Kinnickinnic Ave, Milwaukee, WI 53207, USA (Highbury Pub)",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.00254,
+    "lng": -87.90373,
+    "maps": "https://maps.google.com/?q=Highbury+Pub+2322+S+Kinnickinnic+Ave+Milwaukee",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Milwaukee Blues, Chelsea supporters group (Chelsea in America). Early-morning watch parties at the Highbury Pub in Bay View, a soccer pub listed on the Premier League USA bar finder.",
+    "source": "Instagram @mkeblues",
+    "instagram": "@mkeblues",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-12|Manchester City|Chelsea"
+    ]
+  },
+  {
+    "id": "liverpool-tasikmalaya-bigreds-warkopasnol",
+    "name": "Big Reds Tasikmalaya (Warkopasnol)",
+    "city": "Tasikmalaya",
+    "zone": "West Java, Indonesia",
+    "address": "Jl. Pancasila No. 26 (behind Terminal Pancasila), Kota Tasikmalaya, West Java, Indonesia (Warkopasnol)",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.3262,
+    "lng": 108.2201,
+    "maps": "https://maps.google.com/?q=Warkopasnol+Jl.+Pancasila+26+Tasikmalaya",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Big Reds Regional Tasikmalaya, official Liverpool supporters club (Big Reds Indonesia). Nonton bareng (watch parties) at Warkopasnol coffee shop, open 10:00-24:00 (e.g. Chelsea vs Liverpool on Sat 5 Dec 2026, 19:30 WIB). Approximate pin (Tasikmalaya centre).",
+    "source": "Instagram @bigreds.tasikmalaya, @warkopasnol",
+    "instagram": "@bigreds.tasikmalaya",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Liverpool|Porto"
+    ]
+  },
+  {
+    "id": "galatasaray-paramus-green-lounge",
+    "name": "Galatasaray USA (The Green Lounge)",
+    "city": "Paramus",
+    "zone": "New Jersey",
+    "address": "314 Paramus Rd, Paramus, NJ 07652, USA (The Green Lounge Mediterranean Bar & Grill)",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.9462,
+    "lng": -74.08827,
+    "maps": "https://maps.google.com/?q=The+Green+Lounge+314+Paramus+Rd+Paramus+NJ",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Galatasaray matches",
+    "notes": "Galatasaray USA, Galatasaray supporters in the US. Champions League watch party at The Green Lounge Mediterranean Bar & Grill: AEK Athens vs Galatasaray on Tue 8 Dec 2026, 3:00 PM (Eastern time), fixed-price lunch menu.",
+    "source": "Instagram @gsusaofficial",
+    "instagram": "@gsusaofficial",
+    "isPena": true,
+    "team": "Galatasaray",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|AEK Athens|Galatasaray"
+    ]
+  },
+  {
+    "id": "lanzarote-charlies-bar-puerto-del-carmen",
+    "name": "Charlie's Sports Bar & Restaurant",
+    "city": "Lanzarote",
+    "zone": "Puerto del Carmen",
+    "address": "Calle Guanapay / Avenida de las Playas, 35510 Puerto del Carmen (Tías), Lanzarote, Spain",
+    "sports": [
+      "football"
+    ],
+    "lat": 28.92085,
+    "lng": -13.66245,
+    "maps": "https://maps.google.com/?q=Charlie%27s+Bar+Puerto+del+Carmen+Lanzarote",
+    "tags": [
+      "football",
+      "sports bar",
+      "live music"
+    ],
+    "bestFor": "Live sports on holiday",
+    "notes": "Sports bar & restaurant in Puerto del Carmen showing all live sports, with live music and bingo days. Approximate pin (Calle Guanapay at Avenida de las Playas).",
+    "source": "Instagram @charliies_bar",
+    "instagram": "@charliies_bar",
+    "isPena": false
   }
 ]
