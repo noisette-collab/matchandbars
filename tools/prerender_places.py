@@ -15,6 +15,8 @@ from collections import Counter
 import math
 import re
 from pathlib import Path
+
+from club_terms import club_word
 from urllib.parse import quote
 
 from generate_team_city import CITY_TZ, HOME, TEAMS, VAGUE_ZONES, time_sentence
@@ -76,7 +78,7 @@ def card(b, city_page):
     meta = esc(b.get("city")) + (" · " + esc(b["address"]) if b.get("address") else "")
     if city_page and b.get("isPena") and b.get("team"):
         page = TEAM_PAGES.get(b["team"])
-        label = esc(b["team"]) + " supporters club"
+        label = esc(b["team"]) + " " + club_word(b["team"], False)
         extra = f'<p><a href="{page}">{label}</a></p>' if page else f"<p>{label}</p>"
     elif city_page and b.get("bestFor"):
         extra = f'<p>{esc(b["bestFor"])}</p>'
@@ -150,7 +152,7 @@ def faq_team_city(team, label, city, clubs, shown, others):
         names = [place(b) for b in clubs[:3]] + ([f"{len(clubs) - 3} more"] if len(clubs) > 3 else [])
         qas.append((f"Where do {label} fans watch matches in {city}?",
                     (f"{label} fans in {city} meet at {names[0]}." if len(clubs) == 1 else
-                     f"There are {len(clubs)} {label} supporters clubs in {city}: {join_names(names)}.")
+                     f"There are {len(clubs)} {label} {club_word(team)} in {city}: {join_names(names)}.")
                     + " Confirm the match with the club before you go."))
     if team in HOME and city in CITY_TZ:
         qas.append((f"What time are {label} matches in {city}?",
@@ -186,20 +188,21 @@ def faq_city(city, items):
     return qas
 
 
-def faq_team(label, items, links):
+def faq_team(label, items, links, team=None):
     qas = []
+    word = club_word(team)
     cities = Counter(b.get("city") for b in items if b.get("city"))
-    qas.append((f"How many {label} supporters clubs are on Match & Bars?",
-                f"Match & Bars lists {len(items)} {label} supporters clubs and meeting bars in {len(cities)} cities."
+    qas.append((f"How many {label} {word} are on Match & Bars?",
+                f"Match & Bars lists {len(items)} {label} {word} and meeting bars in {len(cities)} cities."
                 " Each one is a group of fans that meets at a bar to watch the matches."))
     top = [(c, n) for c, n in cities.most_common(5) if n >= 2]
     if top:
-        qas.append((f"Which cities have the most {label} supporters clubs?",
+        qas.append((f"Which cities have the most {label} {word}?",
                     "The cities with the most clubs are " + join_names([f"{c} ({n})" for c, n in top]) + "."))
     good = [x for x in links if not x.get("noindex")][:5]
     if good:
         qas.append((f"Where can I watch {label} with other fans?",
-                    f"Match & Bars has a guide to the {label} supporters clubs in "
+                    f"Match & Bars has a guide to the {label} {word} in "
                     + join_names([x["city"] for x in good]) + ", with addresses, a map and the next matches."))
     return qas
 
@@ -209,7 +212,7 @@ def city_table(city, items):
     if not rows:
         return ""
     sport = lambda b: ", ".join((b.get("sports") or [])[:3])
-    club = lambda b: f'{b["team"]} supporters club' if b.get("isPena") and b.get("team") else "Sports bar"
+    club = lambda b: f'{b["team"]} {club_word(b["team"], False)}' if b.get("isPena") and b.get("team") else "Sports bar"
     return (f'\n    <h2>{esc(city)} sports bars at a glance</h2>\n    <div style="overflow-x:auto;"><table class="glance">'
             '<thead><tr><th>Venue</th><th>Address</th><th>Shows</th><th>Type</th></tr></thead><tbody>'
             + "".join(f"<tr><td>{esc(b.get('name'))}</td><td>{esc(b.get('address'))}</td><td>{esc(sport(b))}</td><td>{esc(club(b))}</td></tr>" for b in rows)
@@ -285,13 +288,13 @@ def main():
             shown = sorted(others, key=lambda b: (not announced_team(b, match_pages, team), near(b)))[:OTHERS_SHOWN]
             all_link = CITY_PAGES.get(city) or "/?city=" + quote(city)
             inner = (match_links(match_pages, lambda x: x["city"] == city and team in x["teams"], False)
-                     + f'\n    <div class="section-head"><h2>{esc(label)} supporters clubs in {esc(city)}</h2><p>{len(clubs)}</p></div>'
+                     + f'\n    <div class="section-head"><h2>{esc(label)} {club_word(team)} in {esc(city)}</h2><p>{len(clubs)}</p></div>'
                      f'\n    <div class="grid">' + "".join(card(b, False) for b in clubs) + "\n    </div>"
                      + (f'\n    <div class="section-head"><h2>Sports bars near the {esc(label)} clubs in {esc(city)}</h2><p>{len(shown)} of {len(others)}</p></div>'
                         f'\n    <div class="grid">' + "".join(card(b, True) for b in shown) + "\n    </div>"
                         + (f'\n    <p><a href="{esc(all_link)}">See all {len(others)} sports bars in {esc(city)}</a></p>' if len(others) > len(shown) else "")
                         if others else "")
-                     + json_ld(f"{label} supporters clubs in {city}", clubs + shown) + "\n  ")
+                     + json_ld(f"{label} {club_word(team)} in {city}", clubs + shown) + "\n  ")
             new = with_faq(text[:m.start(3)] + inner + text[m.end(3):], faq_team_city(team, label, city, clubs, shown, others))
             if new != text:
                 page.write_text(new, encoding="utf-8")
@@ -312,8 +315,8 @@ def main():
             label = html.unescape(attrs.get("label", team))
             items = sorted([b for b in bars if b.get("isPena") and b.get("team") == team],
                            key=lambda b: (not b.get("community"), str(b.get("city"))))
-            title = f"{esc(label)} supporters clubs"
-            ld_name, city_page = f"{label} supporters clubs", False
+            title = f"{esc(label)} {club_word(team)}"
+            ld_name, city_page = f"{label} {club_word(team)}", False
             links = [x for x in team_city if x["team"] == team]
             links_html = ""
             top_html = (f'\n    <h2>Where to watch {esc(label)} in your city</h2>'
@@ -331,7 +334,7 @@ def main():
         if city_page:
             new = with_faq(new, faq_city(city, items), city_table(city, items))
         else:
-            new = with_faq(new, faq_team(label, items, links))
+            new = with_faq(new, faq_team(label, items, links, team))
         if new != text:
             page.write_text(new, encoding="utf-8")
             print(f"{page.name}: {len(items)}")

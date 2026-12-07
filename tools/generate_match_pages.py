@@ -29,6 +29,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from generate_team_city import CITY_TZ, TEAMS, slugify  # noqa: E402
 from prerender_places import card, esc, json_ld  # noqa: E402
+from club_terms import club_word  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DAYS_AHEAD = 4
@@ -196,7 +197,7 @@ def team_link(team, city, team_city):
     if tc:
         return f'<a href="{tc["page"]}">{esc(team)} fans in {esc(city)}</a>'
     if team in TEAMS:
-        return f'<a href="{TEAMS[team][0]}.html">{esc(TEAMS[team][1])} supporters clubs</a>'
+        return f'<a href="{TEAMS[team][0]}.html">{esc(TEAMS[team][1])} {club_word(team)}</a>'
     return ""
 
 
@@ -217,10 +218,10 @@ def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played,
         names = [esc(b["name"]) for b in confirmed[:3]]
         parts.append(f"{n_conf} bar{'s' if n_conf != 1 else ''} in {esc(city)} {'have' if n_conf != 1 else 'has'} announced "
                      f"{esc(home)} vs {esc(away)}: " + ", ".join(names) + (f" and {n_conf - 3} more" if n_conf > 3 else "") + ".")
-    for team, clubs in ((home, home_clubs), (away, away_clubs)):
+    for team, t, clubs in ((home, h, home_clubs), (away, a, away_clubs)):
         if clubs:
             names = [esc(b["name"]) for b in clubs[:2]]
-            parts.append(f"{esc(team)} fans meet at {len(clubs)} supporters club venue{'s' if len(clubs) != 1 else ''}"
+            parts.append(f"{esc(team)} fans meet at {len(clubs)} {club_word(t, False)} venue{'s' if len(clubs) != 1 else ''}"
                          f" ({' and '.join(names)}{' and more' if len(clubs) > 2 else ''}).")
     parts.append(f"Kick-off is {esc(local_when(m, city))}" + (f" ({esc(comp)})." if comp else "."))
     venues = n_conf + len(home_clubs) + len(away_clubs)
@@ -231,8 +232,8 @@ def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played,
     from urllib.parse import quote
     links.append(f'<a href="/?city={quote(city)}&amp;match={quote(m["key"])}">Open the match on the full map</a>')
     body = (section(f"Bars showing {esc(home)} vs {esc(away)}", confirmed, True)
-            + section(f"{esc(home)} supporters clubs in {esc(city)}", home_clubs, False)
-            + section(f"{esc(away)} supporters clubs in {esc(city)}", away_clubs, False)
+            + section(f"{esc(home)} {club_word(h)} in {esc(city)}", home_clubs, False)
+            + section(f"{esc(away)} {club_word(a)} in {esc(city)}", away_clubs, False)
             + '\n    <div id="mab-map" class="map"></div>'
             + section(f"Other sports bars in {esc(city)}", others[:MAX_OTHERS], True)
             + "\n    <p>" + " · ".join(links) + "</p>"
