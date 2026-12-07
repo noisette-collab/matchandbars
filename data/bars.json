@@ -18019,6 +18019,31 @@
     ]
   },
   {
+    "id": "realmadrid-pena-stuttgart",
+    "name": "Peña Real Madrid Stuttgart e.V.",
+    "city": "Stuttgart",
+    "zone": "Stuttgart-Süd",
+    "address": "Immenhofer Straße 23, 70180 Stuttgart",
+    "sports": [
+      "football"
+    ],
+    "lat": 48.76614,
+    "lng": 9.1759,
+    "maps": "https://maps.google.com/?q=Immenhofer+Straße+23+70180+Stuttgart",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Real Madrid peña since 1982, the oldest in Germany, with its own clubhouse serving Spanish food and tapas. Shows Real Madrid matches; reservations on +49 711 6490133.",
+    "source": "Instagram @pena.madridista.stuttgart",
+    "instagram": "@pena.madridista.stuttgart",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false
+  },
+  {
     "id": "miami-grails-wynwood",
     "name": "Grails Miami",
     "city": "Miami",
