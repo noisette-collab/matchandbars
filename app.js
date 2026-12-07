@@ -346,7 +346,7 @@ function render(keepPage) {
       <h3>${b.club === "barca" ? '<span class="crest barca" title="Barça">FCB</span>' : ""}${b.club === "madrid" ? '<span class="crest madrid" title="Real Madrid">RMA</span>' : ""}${b.name}${tick}</h3>
       <div class="meta">${b.distance != null ? b.distance.toFixed(1) + " km · " : ""}${cityName(b.city)} · ${b.zone} · ${b.address}</div>
       <div class="tags">${(b.sports || []).map((s) => `<span class="tag">${sportName(s)}</span>`).join("")}</div>
-      ${b.notes && !GENERIC_NOTES.test(b.notes) ? `<p class="notes">${noteText(b.notes)}</p>` : ""}
+      ${b.notes && !GENERIC_NOTES.test(b.notes) ? `<p class="notes">${lang === "es" && b.notesEs ? b.notesEs : noteText(b.notes)}</p>` : ""}
       ${ownerLine}
       ${amenity(b)}
       <div class="source">${t().source}: ${sourceName(b.source || "")}</div>
