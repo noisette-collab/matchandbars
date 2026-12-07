@@ -18240,5 +18240,33 @@
     "confirmedMatches": [
       "2026-12-08|Barcelona|Manchester City"
     ]
+  },
+  {
+    "id": "mancity-bandung-ludo",
+    "name": "MCSCI Bandung (Ludo Sports Kitchen & Coffee)",
+    "city": "Bandung",
+    "zone": "Kiara Artha Park",
+    "address": "Ludo Sports Kitchen & Coffee, Jl. Kiara Artha No. C23, Blok F&B 4, Kiara Artha Park, Bandung",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.91646,
+    "lng": 107.64225,
+    "maps": "https://maps.google.com/?q=Ludo+Sports+Kitchen+Coffee+Kiara+Artha+Bandung",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Manchester City Supporters Club Indonesia, Bandung chapter (official supporters club). Barça vs Man City (Champions League) screening on Wed 9 Dec 2026, doors 01:00 WIB, at Ludo Sports Kitchen & Coffee; tickets pre-sale and on the door. Map pin at Kiara Artha Park.",
+    "source": "Instagram @mcsci_bandung",
+    "instagram": "@mcsci_bandung",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   }
 ]
