@@ -18209,5 +18209,33 @@
     "confirmedMatches": [
       "2026-12-08|Barcelona|Manchester City"
     ]
+  },
+  {
+    "id": "barca-puerto-rico-kuerito",
+    "name": "Penya Blaugrana Puerto Rico (Kuerito Station)",
+    "city": "Guaynabo",
+    "zone": "Puerto Rico",
+    "address": "Kuerito Station, Calle Acuarela, Highland Gardens, Guaynabo, PR 00969",
+    "sports": [
+      "football"
+    ],
+    "lat": 18.37145,
+    "lng": -66.10826,
+    "maps": "https://maps.google.com/?q=Kuerito+Station+Guaynabo",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "FC Barcelona matches",
+    "notes": "Official FC Barcelona supporters club in Puerto Rico; Kuerito Station is its current home (some LaLiga matches at El Garden Cocktails & Kitchen, Guaynabo). Barça vs Manchester City (Champions League) on Tue 8 Dec 2026, 4:00 PM Puerto Rico time, at Kuerito Station.",
+    "source": "Instagram @penyablaugranapr",
+    "instagram": "@penyablaugranapr",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   }
 ]
