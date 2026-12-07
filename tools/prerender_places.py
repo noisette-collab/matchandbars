@@ -310,7 +310,8 @@ def main():
         if "base" in page.name or "patron" in page.name:
             continue
         text = page.read_text(encoding="utf-8")
-        linked = with_links(text, foot_html)
+        # The home already links every city, team and team-in-city page in its own sections: no footer block there
+        linked = LINKS.sub("", text) if page.name == "index.html" else with_links(text, foot_html)
         if linked != text:
             page.write_text(linked, encoding="utf-8")
             text = linked

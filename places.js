@@ -160,7 +160,7 @@
     ask();
   }
 
-  const NEAR_BTN = `<p><button type="button" id="mab-near" style="background:#000; color:#c8f54a; border:1px solid #000; padding:10px 18px; border-radius:999px; font-weight:600; cursor:pointer;">Use my location</button> <span id="mab-geo" style="color:#555;"></span></p>`;
+  const NEAR_BTN = `<p><button type="button" id="mab-near" style="background:#000; color:#c8f54a; border:1px solid #000; padding:10px 18px; border-radius:999px; font: inherit; font-weight:600; cursor:pointer;">Use my location</button> <span id="mab-geo" style="color:#555;"></span></p>`;
 
   function card(b, showTeamLink) {
     const teamPage = b.isPena && b.team && TEAM_PAGES[b.team];
@@ -263,6 +263,23 @@
     L.circleMarker([lat, lng], { radius: 8, color: "#111", fillColor: "#c9f31d", fillOpacity: 0.9 }).addTo(map).bindPopup("You");
   }
 
+  // City pages: the map goes right under the hero, above the city intro and the lists
+  function cityMapBox(box, count, city) {
+    let top = document.getElementById("mab-top-map");
+    if (!top) {
+      top = document.createElement("section");
+      top.className = "wrap";
+      top.id = "mab-top-map";
+      const hero = box.parentNode.querySelector("[class^='hero']");
+      const anchor = hero ? hero.nextElementSibling : box;
+      anchor.parentNode.insertBefore(top, anchor);
+    }
+    top.innerHTML = `<div class="section-head"><h2>Map of sports bars and supporters clubs in ${esc(city)}</h2><p>${count}</p></div>
+      ${NEAR_BTN}
+      <div id="mab-map" class="map"></div>`;
+    return document.getElementById("mab-map");
+  }
+
   function renderCity(box, city) {
     Promise.all([loadBars(), fetch("data/fixtures.json").then(r => r.json()).catch(() => ({})), loadTeamCity(), loadMatchPages()]).then(([bars, fixtures, teamCity, matchPages]) => {
       const list = bars.filter(b => b.city === city)
@@ -281,11 +298,9 @@
             return href ? `<a href="${href}">${esc(t)}</a>` : esc(t);
           }).join(" · ")}</p>` : ""}
         <div class="section-head"><h2>All sports bars and supporters clubs in ${esc(city)}</h2><p>${list.length}</p></div>
-        ${NEAR_BTN}
-        <div id="mab-map" class="map"></div>
         <div class="grid" id="mab-grid">${list.map(b => card(b, true)).join("")}</div>
         <p><a href="${cityLink}">Open ${esc(city)} on the full map</a></p>`;
-      const map = drawMap(document.getElementById("mab-map"), list);
+      const map = drawMap(cityMapBox(box, list.length, city), list);
       sortByLocation("mab-grid", list, true, (lat, lng) => { if (map) youMarker(map, lat, lng); });
       addJsonLd("Sports bars in " + city, list);
       addEventsJsonLd(matches);
@@ -416,7 +431,7 @@
     if (!box) return;
     if (box.dataset.match && box.dataset.city) renderMatch(box, box.dataset.match, box.dataset.city);
     else if (box.dataset.city && box.dataset.team) renderTeamCity(box, box.dataset.team, box.dataset.label || box.dataset.team, box.dataset.city);
-    else if (box.dataset.city) renderCity(box, box.dataset.city);
+    else if (box.dataset.city) { cityMapBox(box, "", box.dataset.city); renderCity(box, box.dataset.city); }
     else if (box.dataset.team) renderTeam(box, box.dataset.team, box.dataset.label || box.dataset.team);
   }
 
