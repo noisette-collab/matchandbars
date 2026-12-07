@@ -15817,6 +15817,35 @@
     ]
   },
   {
+    "id": "arsenal-houston-velvet-oak",
+    "name": "Houston Gooners (Velvet Oak Tavern)",
+    "city": "Houston",
+    "zone": "Upper Kirby",
+    "address": "Velvet Oak Tavern, 2221 W Alabama St, Houston, TX 77098",
+    "sports": [
+      "football"
+    ],
+    "lat": 29.73846,
+    "lng": -95.41338,
+    "maps": "https://maps.google.com/?q=Velvet+Oak+Tavern+2221+W+Alabama+St+Houston",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Houston Gooners, Arsenal supporters club in Houston. Watch parties at Velvet Oak Tavern in Upper Kirby. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 2:00 PM CST kick-off, with a toy drive (new, unwrapped toys).",
+    "source": "Instagram @htowngooners",
+    "instagram": "@htowngooners",
+    "web": "https://houstongooners.com",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
     "id": "palma-hogans",
     "name": "Hogan's Live Music, Sports Bar & Restaurant",
     "city": "Palma de Mallorca",
