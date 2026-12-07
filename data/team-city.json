@@ -158,6 +158,12 @@
     "clubs": 2
   },
   {
+    "team": "Everton",
+    "city": "Toronto",
+    "page": "everton-in-toronto.html",
+    "clubs": 2
+  },
+  {
     "team": "Liverpool",
     "city": "Rome",
     "page": "liverpool-in-rome.html",
@@ -277,6 +283,13 @@
     "team": "Barcelona",
     "city": "Paris",
     "page": "barca-in-paris.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Barcelona",
+    "city": "Toronto",
+    "page": "barca-in-toronto.html",
     "clubs": 1,
     "noindex": true
   },
@@ -473,6 +486,13 @@
     "team": "Real Madrid",
     "city": "Rome",
     "page": "realmadrid-in-rome.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
+    "city": "Toronto",
+    "page": "realmadrid-in-toronto.html",
     "clubs": 1,
     "noindex": true
   },

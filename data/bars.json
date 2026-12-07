@@ -1080,6 +1080,26 @@
   "instagram": "@pbsantadriabesos"
 },
   {
+    "id": "barca-pb-sant-joan-despi",
+    "name": "Penya Barcelonista Sant Joan Despí",
+    "city": "Sant Joan Despí",
+    "zone": "Europe",
+    "address": "Foment Cultural i Artístic, Carrer Major 54, 08970 Sant Joan Despí",
+    "sports": ["football"],
+    "lat": 41.3654,
+    "lng": 2.0564,
+    "maps": "https://maps.google.com/?q=Foment+Cultural+i+Artístic+Carrer+Major+54+Sant+Joan+Despí",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Barcelona matches",
+    "notes": "Penya Barcelonista Sant Joan Despí (founded 1983). Local inside the Foment Cultural i Artístic. Confirm matchday openings with the penya.",
+    "source": "Instagram @penyabarcelonistasjd",
+    "instagram": "@penyabarcelonistasjd",
+    "web": "https://www.facebook.com/PBSantJoanDespi",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
     "id": "everton-ferrymans-cape-town",
     "name": "Ferryman's Irish Tavern (Cape Town Toffees)",
     "city": "Cape Town",
@@ -12923,6 +12943,34 @@
     "instagram": "@NycLufc"
   },
   {
+    "id": "acmilan-club-nyc",
+    "name": "AC Milan Club New York City",
+    "city": "New York",
+    "zone": "Midtown / Koreatown",
+    "address": "Football Factory at Legends, 6 W 33rd St, New York, NY 10001",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.7479631,
+    "lng": -73.9857839,
+    "maps": "https://maps.google.com/?q=Football+Factory+at+Legends+6+W+33rd+St+New+York",
+    "tags": [
+      "football",
+      "ac milan",
+      "peña",
+      "fan club",
+      "supporters"
+    ],
+    "bestFor": "AC Milan matches",
+    "notes": "AC Milan Club New York City (founded 2008). Members watch every AC Milan match at the Football Factory (downstairs at Legends NYC), opposite the Empire State Building. Instagram: @acmilannyc. Confirm fixture with the venue.",
+    "source": "Official supporters club (Instagram @acmilannyc)",
+    "web": "https://www.acmilannyc.com",
+    "isPena": true,
+    "team": "AC Milan",
+    "community": true,
+    "instagram": "@acmilannyc"
+  },
+  {
     "id": "lfc-ny-11th",
     "name": "OLSC New York (11th Street Bar)",
     "city": "New York",
@@ -16566,6 +16614,31 @@
     "community": false
   },
   {
+    "id": "chelsea-yogyakarta-sahid-raya",
+    "name": "CISC Regional Jogja (Baron House, Sahid Raya Hotel)",
+    "city": "Yogyakarta",
+    "zone": "Babarsari",
+    "address": "Baron House, Sahid Raya Hotel & Convention, Jl. Babarsari No. 2, Caturtunggal, Depok, Sleman, Yogyakarta, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.77961,
+    "lng": 110.41301,
+    "maps": "https://maps.google.com/?q=Sahid+Raya+Hotel+Convention+Babarsari+Yogyakarta",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Chelsea Indonesia Supporters Club Regional Jogja. Nonton bareng (nobar) at Baron House, Sahid Raya Hotel & Convention; Chelsea vs Liverpool on Sat 5 Dec 2026, open gate 19:00, kick-off 19:30 WIB. Entry 18K IDR members, 20K non-members.",
+    "source": "Instagram @cisc_jogja",
+    "instagram": "@cisc_jogja",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false
+  },
+  {
     "id": "arsenal-bogor-kopi-nako",
     "name": "AIS Regional Bogor (Kopi Nako Bogor Selatan)",
     "city": "Bogor",
@@ -18070,6 +18143,31 @@
     ]
   },
   {
+    "id": "liverpool-bigreds-surabaya-dejavu",
+    "name": "Bigreds Surabaya (Dejavu Cafe & Eatery)",
+    "city": "Surabaya",
+    "zone": "Ngagel",
+    "address": "Dejavu Cafe & Eatery, Jl. Ngagel Jaya Selatan No. 33, Surabaya, East Java 60283, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.2925846,
+    "lng": 112.7512433,
+    "maps": "https://maps.google.com/?q=Dejavu+Cafe+Eatery+Jl.+Ngagel+Jaya+Selatan+No.+33+Surabaya",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Big Reds Surabaya, official Liverpool FC supporters club (Big Reds Indonesia). Nonton bareng of Liverpool matches at Dejavu Cafe & Eatery (@cafedejavu2012), e.g. Everton vs Liverpool and Chelsea vs Liverpool (Premier League), kick-off 19:00-19:30 WIB. Entry 20K IDR members, 25K non-members.",
+    "source": "Instagram @brsurabaya, @cafedejavu2012",
+    "instagram": "@brsurabaya",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false
+  },
+  {
     "id": "realmadrid-mumbai-3-wise-monkeys",
     "name": "Official Bombay Peña (3 Wise Monkeys Khar)",
     "city": "Mumbai",
@@ -18396,6 +18494,34 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "galatasaray-toronto-bottom-line",
+    "name": "Galatasaray Association of Canada (The Bottom Line)",
+    "city": "Toronto",
+    "zone": "Financial District",
+    "address": "22 Front St W, Toronto, ON M5E 1X8 (The Bottom Line)",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.6467,
+    "lng": -79.3779,
+    "maps": "https://maps.google.com/?q=The+Bottom+Line+22+Front+St+W+Toronto",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Galatasaray matches",
+    "notes": "Galatasaray Association of Canada (Kanada Galatasaraylılar Derneği). Watch party for AEK Athens vs Galatasaray (Champions League, Tue 8 Dec 2026, 3 PM Toronto time) at The Bottom Line: free for members, $20 for non-members. RSVP by email to the association.",
+    "source": "Instagram @gsassociationcanada",
+    "instagram": "@gsassociationcanada",
+    "isPena": true,
+    "team": "Galatasaray",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|AEK Athens|Galatasaray"
     ]
   }
 ]
