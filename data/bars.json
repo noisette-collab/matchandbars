@@ -3719,11 +3719,13 @@
   "maps": "https://maps.google.com/?q=Solace+Outpost+71+Potomac+Ave+SE+Washington+DC",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Manchester United matches",
-  "notes": "Official meeting point of Red Devils DC (Manchester United Supporters Club). Watch parties at Solace Outpost Navy Yard.",
-  "source": "Match & Bars supporters clubs",
+  "notes": "Official meeting point of Red Devils DC (Manchester United Supporters Club). Watch parties at Solace Outpost Navy Yard. Champions League: Manchester United vs RB Leipzig on Tue 8 Dec 2026, kickoff 3:00 PM (Washington time), doors open at noon.",
+  "source": "Match & Bars supporters clubs; Instagram @reddevilsdc",
+  "instagram": "@reddevilsdc",
   "isPena": true,
   "team": "Manchester United",
-  "community": true
+  "community": true,
+  "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig"]
 },
   {
   "id": "bengals-la-cantiki",
@@ -15623,6 +15625,32 @@
     "isPena": true,
     "team": "Manchester City",
     "community": false
+  },
+  {
+    "id": "manutd-tallahassee-7thhill",
+    "name": "Tallahassee United (7th Hill Taproom)",
+    "city": "Tallahassee",
+    "zone": "Florida",
+    "address": "7th Hill Taproom, 2475 Apalachee Pkwy, Tallahassee, FL",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.4274,
+    "lng": -84.23902,
+    "maps": "https://maps.google.com/?q=7th+Hill+Taproom+2475+Apalachee+Pkwy+Tallahassee",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Tallahassee United, official Manchester United supporters club. Champions League: Manchester United vs RB Leipzig on Tue 8 Dec 2026, 3:00 PM (Eastern time), at 7th Hill Taproom.",
+    "source": "Instagram @manunitedtally",
+    "instagram": "@manunitedtally",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig"]
   },
   {
     "id": "realmadrid-brooklyn-mcmahons",
