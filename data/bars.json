@@ -15357,6 +15357,60 @@
     "community": true
   },
   {
+    "id": "el-paso-district-pub-airway",
+    "name": "The District Pub & Kitchen (Airway)",
+    "city": "El Paso",
+    "zone": "Texas",
+    "address": "1160 Airway Blvd, Suite DA 3-4 (Airway Plaza), El Paso, TX 79925, USA",
+    "sports": [
+      "football"
+    ],
+    "lat": 31.78272,
+    "lng": -106.39301,
+    "maps": "https://maps.google.com/?q=The+District+Pub+%26+Kitchen+1160+Airway+Blvd+El+Paso+TX",
+    "tags": [
+      "football",
+      "bar",
+      "premier league"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Pub & kitchen in Airway Plaza, listed on the Premier League USA bar finder. Chuco Blues CFC hold their watch party here for Manchester City vs Chelsea (Premier League) on Sat 12 Dec 2026 at 10:30 AM (Mountain time), after their Adopt-a-Highway cleanup, as announced on the supporters club's Instagram.",
+    "source": "Instagram @chucoblues_cfc",
+    "instagram": "@chucoblues_cfc",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-12|Manchester City|Chelsea"
+    ]
+  },
+  {
+    "id": "chelsea-el-paso-chuco-blues",
+    "name": "Chuco Blues CFC (The District Pub & Kitchen)",
+    "city": "El Paso",
+    "zone": "Texas",
+    "address": "1160 Airway Blvd, Suite DA 3-4 (Airway Plaza), El Paso, TX 79925, USA",
+    "sports": [
+      "football"
+    ],
+    "lat": 31.78272,
+    "lng": -106.39301,
+    "maps": "https://maps.google.com/?q=The+District+Pub+%26+Kitchen+1160+Airway+Blvd+El+Paso+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Chuco Blues CFC, the Chelsea supporters club of El Paso (915). Watch party at The District Pub & Kitchen (Airway) for Manchester City vs Chelsea on Sat 12 Dec 2026, 10:30 AM (Mountain time), after their Adopt-a-Highway cleanup on Chelsea St.",
+    "source": "Instagram @chucoblues_cfc",
+    "instagram": "@chucoblues_cfc",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-12|Manchester City|Chelsea"
+    ]
+  },
+  {
     "id": "barca-london-pbl-barco",
     "name": "Penya Blaugrana London (Bar&Co, Temple Pier)",
     "city": "London",
