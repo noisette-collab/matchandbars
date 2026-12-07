@@ -97,7 +97,7 @@ TEMPLATE = """<!DOCTYPE html>
     window.dataLayer = window.dataLayer || [];
     function gtag(){{dataLayer.push(arguments);}}
     gtag('js', new Date());
-    gtag('config', 'G-ZQZB8737SY');
+    try{{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}}catch(e){{}}gtag('config', 'G-ZQZB8737SY');
   </script>
   <script type="application/ld+json">{event_ld}</script>
 </head>
@@ -119,7 +119,7 @@ TEMPLATE = """<!DOCTYPE html>
   </section>
   <section class="wrap" id="mab-places" data-match="{key}" data-city="{city}">{body}
   </section>
-  <footer><div class="wrap foot"><span>© 2026 Match &amp; Bars</span></div></footer>
+  <footer><div class="wrap foot"><span>© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="places.js"></script>
 </body>

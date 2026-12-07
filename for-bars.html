@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>For bars: confirm the matches you show | Match & Bars</title>
-  <meta name="description" content="Run a sports bar or peña? Tell fans how many screens you have, your favourite teams and confirm this week's matches so you show in green on the Match & Bars map." />
+  <meta name="description" content="Run a sports bar or supporters club? Tell fans how many screens you have, your favourite teams and confirm this week's matches so you show in green on the Match & Bars map." />
   <link rel="canonical" href="https://www.matchandbars.com/for-bars" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="For bars: confirm the matches you show | Match &amp; Bars" />
-  <meta property="og:description" content="Run a sports bar or peña? Tell fans how many screens you have, your favourite teams and confirm this week's matches so you show in green on the Match &amp; Bars map." />
+  <meta property="og:description" content="Run a sports bar or supporters club? Tell fans how many screens you have, your favourite teams and confirm this week's matches so you show in green on the Match &amp; Bars map." />
   <meta property="og:url" content="https://www.matchandbars.com/for-bars" />
   <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/2018-07-07_The_Crown_Sheringham%2C_FIFA_World_Cup_Match%2C_Sweden_v_England_%281%29.JPG/1280px-2018-07-07_The_Crown_Sheringham%2C_FIFA_World_Cup_Match%2C_Sweden_v_England_%281%29.JPG" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,7 +22,7 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-ZQZB8737SY');
+    try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config', 'G-ZQZB8737SY');
   </script>
   <style>
     .fb-box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin: 0 0 20px; }
@@ -101,8 +101,20 @@
           <label>Password · Contraseña <input type="password" name="password" minlength="6" autocomplete="current-password" required /></label>
         </div>
         <button type="submit" class="fb-btn">Log in / Sign up</button>
+        <button type="button" class="fb-btn ghost" id="fb-forgot">Forgot your password? · ¿Has olvidado la contraseña?</button>
       </form>
       <p class="fb-status" id="fb-auth-status"></p>
+    </div>
+
+    <div class="fb-box" id="fb-reset-box" hidden>
+      <h2>New password · Contraseña nueva</h2>
+      <form id="fb-reset">
+        <div class="fb-row">
+          <label>New password · Contraseña nueva <input type="password" name="password" minlength="6" autocomplete="new-password" required /></label>
+        </div>
+        <button type="submit" class="fb-btn">Save password · Guardar contraseña</button>
+      </form>
+      <p class="fb-status" id="fb-reset-status"></p>
     </div>
 
     <form id="fb-form" hidden>
@@ -192,7 +204,12 @@
   </section>
 
   <p class="wrap photo-credit" style="font-size:.75rem; color:#888; margin-top:24px;">Sharing image: <a href="https://commons.wikimedia.org/wiki/File:2018-07-07_The_Crown_Sheringham,_FIFA_World_Cup_Match,_Sweden_v_England_(1).JPG" target="_blank" rel="noopener" style="color:inherit;">The Crown, Sheringham: Kolforn</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit;">CC BY-SA 4.0</a> · Wikimedia Commons</p>
-  <footer><div class="wrap foot"><span>© 2026 Match & Bars</span></div></footer>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Sports bars by city:</strong> <a href="barcelona.html">Barcelona</a> · <a href="london.html">London</a> · <a href="new-york.html">New York</a> · <a href="paris.html">Paris</a> · <a href="madrid.html">Madrid</a> · <a href="dublin.html">Dublin</a> · <a href="berlin.html">Berlin</a> · <a href="rome.html">Rome</a> · <a href="amsterdam.html">Amsterdam</a> · <a href="munich.html">Munich</a> · <a href="lisbon.html">Lisbon</a> · <a href="liverpool-city.html">Liverpool</a> · <a href="manchester-city.html">Manchester</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="barca.html">FC Barcelona</a> · <a href="atletico.html">Atlético de Madrid</a> · <a href="realmadrid.html">Real Madrid</a> · <a href="boca.html">Boca Juniors</a> · <a href="river.html">River Plate</a> · <a href="liverpool.html">Liverpool FC</a> · <a href="manutd.html">Manchester United</a> · <a href="bayern.html">Bayern Munich</a> · <a href="arsenal.html">Arsenal</a> · <a href="everton.html">Everton</a> · <a href="mancity.html">Manchester City</a></p>
+      <p><strong>Where to watch your team:</strong> <a href="barca-in-barcelona.html">FC Barcelona in Barcelona</a> · <a href="atletico-in-london.html">Atlético de Madrid in London</a> · <a href="atletico-in-madrid.html">Atlético de Madrid in Madrid</a> · <a href="atletico-in-paris.html">Atlético de Madrid in Paris</a> · <a href="arsenal-in-london.html">Arsenal in London</a> · <a href="everton-in-liverpool.html">Everton in Liverpool</a> · <a href="liverpool-in-liverpool.html">Liverpool FC in Liverpool</a> · <a href="liverpool-in-paris.html">Liverpool FC in Paris</a> · <a href="arsenal-in-chicago.html">Arsenal in Chicago</a> · <a href="atletico-in-berlin.html">Atlético de Madrid in Berlin</a> · <a href="atletico-in-rome.html">Atlético de Madrid in Rome</a> · <a href="barca-in-london.html">FC Barcelona in London</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
 
   <script type="module" src="bar-owners.js"></script>
 </body>
