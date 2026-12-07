@@ -10726,9 +10726,15 @@
   "lat": 33.76524,
   "lng": -84.34884,
   "maps": "https://maps.google.com/?q=Brewhouse+Cafe+401+Moreland+Ave+Atlanta",
+  "tags": ["football", "peña", "fan club", "arsenal"],
+  "bestFor": "Arsenal matches",
+  "notes": "Atlanta Gooners, Arsenal supporters club in Atlanta. Watch parties at The Brewhouse Cafe in Little Five Points. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Atlanta time).",
+  "source": "Instagram @atlgooners",
+  "instagram": "@atlgooners",
   "isPena": true,
   "team": "Arsenal",
-  "community": true
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
 },
 {
   "id": "arsenal-north-atlanta-westfield",
@@ -15745,12 +15751,13 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Real Madrid peña in Toronto. Watches LaLiga matches at Gabby's Grill & Bar (poster for Real Madrid vs Athletic Club, Sun 6 Dec 2026, 10:15am). Confirm the fixture with the peña.",
+    "notes": "Real Madrid peña in Toronto. Watch parties at Gabby's Grill & Bar on King St W. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Toronto time).",
     "source": "Instagram @pena.madridista.toronto",
     "instagram": "@pena.madridista.toronto",
     "isPena": true,
     "team": "Real Madrid",
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
   },
   {
     "id": "arsenal-la-fox-and-hounds",
@@ -15932,6 +15939,175 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
+    "id": "arsenal-houston-velvet-oak",
+    "name": "Houston Gooners (Velvet Oak Tavern)",
+    "city": "Houston",
+    "zone": "Upper Kirby",
+    "address": "Velvet Oak Tavern, 2221 W Alabama St, Houston, TX 77098",
+    "sports": [
+      "football"
+    ],
+    "lat": 29.73846,
+    "lng": -95.41338,
+    "maps": "https://maps.google.com/?q=Velvet+Oak+Tavern+2221+W+Alabama+St+Houston",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Houston Gooners, Arsenal supporters club in Houston. Watch parties at Velvet Oak Tavern in Upper Kirby. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 2:00 PM CST kick-off, with a toy drive (new, unwrapped toys).",
+    "source": "Instagram @htowngooners",
+    "instagram": "@htowngooners",
+    "web": "https://houstongooners.com",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "arsenal-sanantonio-broadway5050",
+    "name": "Alamo City Arsenal (Broadway 5050)",
+    "city": "San Antonio",
+    "zone": "Alamo Heights",
+    "address": "Broadway 5050, 5050 Broadway, San Antonio, TX 78209",
+    "sports": [
+      "football"
+    ],
+    "lat": 29.4729,
+    "lng": -98.46246,
+    "maps": "https://maps.google.com/?q=Broadway+5050+5050+Broadway+San+Antonio+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Alamo City Arsenal, official Arsenal America branch in San Antonio. Watch parties at Broadway 5050 in Alamo Heights. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 2:00 PM kick-off (San Antonio time).",
+    "source": "Instagram @alamocityarsenal",
+    "instagram": "@alamocityarsenal",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "arsenal-phoenix-yucca",
+    "name": "Arizona Gooners (Yucca Tap Room)",
+    "city": "Phoenix",
+    "zone": "Tempe",
+    "address": "Yucca Tap Room, 29 W Southern Ave, Tempe, AZ 85282",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.39262,
+    "lng": -111.94062,
+    "maps": "https://maps.google.com/?q=Yucca+Tap+Room+29+W+Southern+Ave+Tempe+AZ",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arizona Gooners, Arsenal supporters club in the Phoenix area. Watch parties at Yucca Tap Room in Tempe. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 1:00 PM kick-off (Arizona time).",
+    "source": "Instagram @azgooners",
+    "instagram": "@azgooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "arsenal-tampa-coppertail",
+    "name": "Gulf Coast Gooners (Coppertail Brewing Co.)",
+    "city": "Tampa",
+    "zone": "Ybor City",
+    "address": "Coppertail Brewing Co., 2601 E 2nd Ave, Tampa, FL 33605",
+    "sports": [
+      "football"
+    ],
+    "lat": 27.95631,
+    "lng": -82.4302,
+    "maps": "https://maps.google.com/?q=Coppertail+Brewing+Co+2601+E+2nd+Ave+Tampa+FL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Gulf Coast Gooners, Arsenal supporters club in Tampa (est. 2010). Watch parties at Coppertail Brewing Co. near Ybor City. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Tampa time).",
+    "source": "Instagram @gulfcoastgooners",
+    "instagram": "@gulfcoastgooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "arsenal-oshawa-hardyjohns",
+    "name": "Durham Region Arsenal Supporters (Hardy John's)",
+    "city": "Oshawa",
+    "zone": "Durham Region",
+    "address": "Hardy John's Bar & Grill, 50 Taunton Rd E, Oshawa, ON L1G 7E5",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.93371,
+    "lng": -78.87742,
+    "maps": "https://maps.google.com/?q=Hardy+John%27s+Bar+%26+Grill+50+Taunton+Rd+E+Oshawa",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Durham Region Arsenal Supporters, Arsenal supporters club east of Toronto. Watch parties at Hardy John's Bar & Grill in Oshawa. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Toronto time); reservations by phone.",
+    "source": "Instagram @durhamregionarsenal",
+    "instagram": "@durhamregionarsenal",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "realmadrid-lasvegas-general-admission",
+    "name": "Peña Madridista of Las Vegas (General Admission)",
+    "city": "Las Vegas",
+    "zone": "Southwest (UnCommons)",
+    "address": "General Admission, 8548 Rozita Lee Ave Ste 105, Las Vegas, NV 89113",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.0648,
+    "lng": -115.27736,
+    "maps": "https://maps.google.com/?q=General+Admission+8548+Rozita+Lee+Ave+Las+Vegas",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club. Watch parties at General Admission (UnCommons, southwest Las Vegas). Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 12:00 PM kick-off (Las Vegas time).",
+    "source": "Instagram @madridismo_lasvegas",
+    "instagram": "@madridismo_lasvegas",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
     ]
   },
   {
