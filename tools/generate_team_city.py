@@ -20,6 +20,8 @@ from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from club_terms import club_word
+
 ROOT = Path(__file__).resolve().parent.parent
 MIN_CLUBS = 1
 MIN_CITY_BARS = 10
@@ -90,7 +92,7 @@ TEMPLATE = """<!DOCTYPE html>
     <div class="wrap" style="color: #fff;">
       <p class="kicker" style="color:#eee;">Your Team · {label} · {city}</p>
       <h1 style="color: #fff; margin: 0 0 8px;">Where to watch {label} in {city}</h1>
-      <p class="lead" style="color: #eee; font-size: 1.15rem;">{label} supporters clubs and sports bars in {city}.</p>
+      <p class="lead" style="color: #eee; font-size: 1.15rem;">{label} {clubs_word} and sports bars in {city}.</p>
     </div>
   </section>
   <section class="wrap">
@@ -150,7 +152,7 @@ def intro_text(team, city, label, clubs, others):
         places.append(f"{n - 3} more")
     listed = places[0] if len(places) == 1 else ", ".join(places[:-1]) + " and " + places[-1]
     first = (f"{label} fans in {city} meet at {listed}." if n == 1 else
-             f"{city} has {n} {label} supporters clubs and meeting points: {listed}.")
+             f"{city} has {n} {label} {club_word(team)} and meeting points: {listed}.")
     text = first + time_sentence(team, city).replace("{label}", label)
     if others:
         names = [html.escape(b["name"]) for b in others if not b.get("isPena")][:2]
@@ -184,12 +186,12 @@ def main():
                        key=lambda b: not b.get("community"))
         others = sorted([b for b in bars if b.get("city") == city and not (b.get("isPena") and b.get("team") == team)],
                         key=lambda b: (not b.get("community"), bool(b.get("isPena"))))
-        what = f"{n} {label} supporters clubs" if n > 1 else f"The {label} supporters club"
+        what = f"{n} {label} {club_word(team)}" if n > 1 else f"The {label} {club_word(team, False)}"
         desc = f"{what} in {city} where fans meet to watch every match, plus other sports bars. Map, addresses and next fixtures."
         out = TEMPLATE.format(
             title=html.escape(title), desc=html.escape(desc), slug=slug, header=header, hero_style=hero,
             og_image=og.group(1) if og else "https://www.matchandbars.com/logo.jpg",
-            label=html.escape(label), city=html.escape(city), team=html.escape(team),
+            label=html.escape(label), city=html.escape(city), team=html.escape(team), clubs_word=club_word(team),
             intro=intro_text(team, city, html.escape(label), clubs, others),
             robots="" if indexable else '\n  <meta name="robots" content="noindex, follow" />')
         (ROOT / f"{slug}.html").write_text(out, encoding="utf-8")

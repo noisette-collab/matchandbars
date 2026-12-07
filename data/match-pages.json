@@ -608,7 +608,8 @@
     "city": "Barcelona",
     "page": "barcelona-vs-celta-in-barcelona.html",
     "venues": 11,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-05|Barcelona|Celta",
@@ -624,7 +625,8 @@
     "city": "Madrid",
     "page": "barcelona-vs-celta-in-madrid.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-05|Brentford|Manchester City",
@@ -640,7 +642,8 @@
     "city": "Manchester",
     "page": "brentford-vs-manchester-city-in-manchester.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-05|Barcelona|Celta",
@@ -724,7 +727,8 @@
     "city": "London",
     "page": "tottenham-vs-arsenal-in-london.html",
     "venues": 5,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-06|Tottenham|Arsenal",
@@ -740,7 +744,8 @@
     "city": "Chicago",
     "page": "tottenham-vs-arsenal-in-chicago.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-06|Tottenham|Arsenal",
@@ -756,7 +761,8 @@
     "city": "Los Angeles",
     "page": "tottenham-vs-arsenal-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 1
+    "confirmed": 1,
+    "noindex": true
   },
   {
     "match": "2026-12-08|Barcelona|Manchester City",

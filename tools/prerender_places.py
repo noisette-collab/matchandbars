@@ -14,6 +14,8 @@ import json
 import re
 from pathlib import Path
 
+from club_terms import club_word
+
 ROOT = Path(__file__).resolve().parent.parent
 
 TEAM_PAGES = {
@@ -47,7 +49,7 @@ def card(b, city_page):
     meta = esc(b.get("city")) + (" · " + esc(b["address"]) if b.get("address") else "")
     if city_page and b.get("isPena") and b.get("team"):
         page = TEAM_PAGES.get(b["team"])
-        label = esc(b["team"]) + " supporters club"
+        label = esc(b["team"]) + " " + club_word(b["team"], False)
         extra = f'<p><a href="{page}">{label}</a></p>' if page else f"<p>{label}</p>"
     elif city_page and b.get("bestFor"):
         extra = f'<p>{esc(b["bestFor"])}</p>'
@@ -127,11 +129,11 @@ def main():
             others = sorted([b for b in bars if b.get("city") == city and not (b.get("isPena") and b.get("team") == team)],
                             key=lambda b: (not b.get("community"), bool(b.get("isPena"))))
             inner = (match_links(match_pages, lambda x: x["city"] == city and team in x["teams"], False)
-                     + f'\n    <div class="section-head"><h2>{esc(label)} supporters clubs in {esc(city)}</h2><p>{len(clubs)}</p></div>'
+                     + f'\n    <div class="section-head"><h2>{esc(label)} {club_word(team)} in {esc(city)}</h2><p>{len(clubs)}</p></div>'
                      f'\n    <div class="grid">' + "".join(card(b, False) for b in clubs) + "\n    </div>"
                      + (f'\n    <div class="section-head"><h2>Other sports bars in {esc(city)}</h2><p>{len(others)}</p></div>'
                         f'\n    <div class="grid">' + "".join(card(b, True) for b in others) + "\n    </div>" if others else "")
-                     + json_ld(f"{label} supporters clubs in {city}", clubs + others) + "\n  ")
+                     + json_ld(f"{label} {club_word(team)} in {city}", clubs + others) + "\n  ")
             new = text[:m.start(3)] + inner + text[m.end(3):]
             if new != text:
                 page.write_text(new, encoding="utf-8")
@@ -152,8 +154,8 @@ def main():
             label = html.unescape(attrs.get("label", team))
             items = sorted([b for b in bars if b.get("isPena") and b.get("team") == team],
                            key=lambda b: (not b.get("community"), str(b.get("city"))))
-            title = f"{esc(label)} supporters clubs"
-            ld_name, city_page = f"{label} supporters clubs", False
+            title = f"{esc(label)} {club_word(team)}"
+            ld_name, city_page = f"{label} {club_word(team)}", False
             links = [x for x in team_city if x["team"] == team]
             links_html = ""
             top_html = (f'\n    <h2>Where to watch {esc(label)} in your city</h2>'
