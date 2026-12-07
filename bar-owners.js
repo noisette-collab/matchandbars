@@ -307,6 +307,9 @@ async function save(e) {
   }
   savedConfirmed = now;
   track("bar_profile_saved", { bar_id: barId, matches_confirmed: confirmed.size, first_save: firstSave });
+  // Key events for GA4: a new bar listing sent for approval, and each match a bar confirms
+  if (firstSave) track("bar_listing_submitted", { bar_id: barId });
+  toAdd.forEach((k) => track("match_confirmed", { bar_id: barId, match_key: k }));
   renderApproval();
   status.textContent = `Saved ✓ ${confirmed.size} match(es) confirmed. / Guardado ✓ ${confirmed.size} partido(s) confirmado(s).`;
   if (isAdmin()) loadAdmin();

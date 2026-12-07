@@ -21,6 +21,7 @@ import html
 import json
 import re
 import sys
+from urllib.parse import quote
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -28,6 +29,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from generate_team_city import CITY_TZ, TEAMS, slugify  # noqa: E402
 from prerender_places import card, esc, json_ld  # noqa: E402
+from club_terms import club_word  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DAYS_AHEAD = 4
@@ -71,6 +73,26 @@ CITY_PAGES = {
     "Amsterdam": "amsterdam.html", "Munich": "munich.html", "Lisbon": "lisbon.html",
     "Liverpool": "liverpool-city.html", "Manchester": "manchester-city.html",
 }
+
+def redirect_gone(slug, city):
+    """A deleted match page may still be linked from Instagram or Facebook: 301 it to its city.
+    With city=None (the page is being written again) the redirect is removed."""
+    vf = ROOT / "vercel.json"
+    conf = json.loads(vf.read_text(encoding="utf-8"))
+    redirects = conf.setdefault("redirects", [])
+    if city is None:
+        # the page exists again: drop its redirect, which would otherwise hide it
+        kept = [r for r in redirects if r["source"] != f"/{slug}"]
+        if len(kept) != len(redirects):
+            conf["redirects"] = kept
+            vf.write_text(json.dumps(conf, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        return
+    if any(r["source"] == f"/{slug}" for r in redirects):
+        return
+    page = CITY_PAGES.get(city)
+    redirects.append({"source": f"/{slug}", "destination": f"/{page[:-5]}" if page else "/?city=" + quote(city), "permanent": True})
+    vf.write_text(json.dumps(conf, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
 
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en">
@@ -122,6 +144,7 @@ TEMPLATE = """<!DOCTYPE html>
   <footer><div class="wrap foot"><span>© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="places.js"></script>
+  <script src="/track.js" defer></script>
 </body>
 </html>
 """
@@ -174,7 +197,7 @@ def team_link(team, city, team_city):
     if tc:
         return f'<a href="{tc["page"]}">{esc(team)} fans in {esc(city)}</a>'
     if team in TEAMS:
-        return f'<a href="{TEAMS[team][0]}.html">{esc(TEAMS[team][1])} supporters clubs</a>'
+        return f'<a href="{TEAMS[team][0]}.html">{esc(TEAMS[team][1])} {club_word(team)}</a>'
     return ""
 
 
@@ -195,10 +218,10 @@ def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played,
         names = [esc(b["name"]) for b in confirmed[:3]]
         parts.append(f"{n_conf} bar{'s' if n_conf != 1 else ''} in {esc(city)} {'have' if n_conf != 1 else 'has'} announced "
                      f"{esc(home)} vs {esc(away)}: " + ", ".join(names) + (f" and {n_conf - 3} more" if n_conf > 3 else "") + ".")
-    for team, clubs in ((home, home_clubs), (away, away_clubs)):
+    for team, t, clubs in ((home, h, home_clubs), (away, a, away_clubs)):
         if clubs:
             names = [esc(b["name"]) for b in clubs[:2]]
-            parts.append(f"{esc(team)} fans meet at {len(clubs)} supporters club venue{'s' if len(clubs) != 1 else ''}"
+            parts.append(f"{esc(team)} fans meet at {len(clubs)} {club_word(t, False)} venue{'s' if len(clubs) != 1 else ''}"
                          f" ({' and '.join(names)}{' and more' if len(clubs) > 2 else ''}).")
     parts.append(f"Kick-off is {esc(local_when(m, city))}" + (f" ({esc(comp)})." if comp else "."))
     venues = n_conf + len(home_clubs) + len(away_clubs)
@@ -209,8 +232,8 @@ def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played,
     from urllib.parse import quote
     links.append(f'<a href="/?city={quote(city)}&amp;match={quote(m["key"])}">Open the match on the full map</a>')
     body = (section(f"Bars showing {esc(home)} vs {esc(away)}", confirmed, True)
-            + section(f"{esc(home)} supporters clubs in {esc(city)}", home_clubs, False)
-            + section(f"{esc(away)} supporters clubs in {esc(city)}", away_clubs, False)
+            + section(f"{esc(home)} {club_word(h)} in {esc(city)}", home_clubs, False)
+            + section(f"{esc(away)} {club_word(a)} in {esc(city)}", away_clubs, False)
             + '\n    <div id="mab-map" class="map"></div>'
             + section(f"Other sports bars in {esc(city)}", others[:MAX_OTHERS], True)
             + "\n    <p>" + " · ".join(links) + "</p>"
@@ -280,6 +303,7 @@ def main():
             if slug in pages:  # same pairing twice in the window: keep the first one
                 continue
             (ROOT / f"{slug}.html").write_text(out, encoding="utf-8")
+            redirect_gone(slug, None)
             entry = {"match": m["key"], "home": m["home"], "away": m["away"], "teams": [h, a], "date": m["date"],
                      "time": m.get("time", ""), "competition": m.get("competition", ""), "city": city,
                      "page": f"{slug}.html", "venues": venues, "confirmed": len(confirmed)}
@@ -292,7 +316,8 @@ def main():
         slug = p["page"][:-5]
         if slug not in pages and (ROOT / p["page"]).exists():
             (ROOT / p["page"]).unlink()
-            print(f"deleted {p['page']}")
+            redirect_gone(slug, p["city"])
+            print(f"deleted {p['page']} (301 to its city)")
     result = sorted(pages.values(), key=lambda p: (p["date"], p["time"], -p["venues"]))
     mp_file.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

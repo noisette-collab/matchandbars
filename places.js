@@ -22,6 +22,8 @@
   const FIXTURE_NAMES = {
     "Bayern": ["Bayern München", "Bayern"]
   };
+  // Other bars listed on a team-in-city page (the rest are on the city page)
+  const OTHERS_SHOWN = 8;
   const CITY_PAGES = {
     "Barcelona": "barcelona.html", "London": "london.html", "New York": "new-york.html", "Paris": "paris.html",
     "Madrid": "madrid.html", "Dublin": "dublin.html", "Berlin": "berlin.html", "Rome": "rome.html",
@@ -56,6 +58,16 @@
     if (!list.length) return "";
     return `<h2>Big matches: where to watch</h2>
         <div class="filters">${list.map(x => `<a class="chip" href="${x.page}">${esc(x.home)} vs ${esc(x.away)}${withCity ? " · " + esc(x.city) : ""}</a>`).join("")}</div>`;
+  }
+
+  // Word for a team's fan clubs (same in English and Spanish); keep in sync with tools/club_terms.py
+  const SPANISH_TEAMS = ["Barcelona", "Real Madrid", "Atlético Madrid", "Athletic Club", "Real Betis", "Real Sociedad", "Sevilla", "Valencia", "Villarreal"];
+  const ARGENTINE_TEAMS = ["Boca Juniors", "River Plate"];
+  function clubWord(team, plural = true) {
+    if (team === "Barcelona") return plural ? "penyes" : "penya";
+    if (SPANISH_TEAMS.includes(team)) return plural ? "peñas" : "peña";
+    if (ARGENTINE_TEAMS.includes(team)) return plural ? "consulados" : "consulado";
+    return plural ? "supporters clubs" : "supporters club";
   }
 
   function esc(s) {
@@ -121,6 +133,9 @@
       </div>`).join("") + `</div>`;
   }
 
+  // Boilerplate notes shared by hundreds of venues: not shown, they only repeat the same sentence on every card
+  const GENERIC_NOTES = /^(Listed in public( [A-Za-z]+)? sports-bar guides|Reliable sports bar)\. Confirm the fixture with the venue\.$/;
+
   function card(b, showTeamLink) {
     const teamPage = b.isPena && b.team && TEAM_PAGES[b.team];
     const green = b.community ? "background:#c9f31d; color:#111; border:2px solid #111;" : "";
@@ -128,7 +143,7 @@
       <article class="card" style="${green}">
         <h3>${esc(b.name)}${b.community ? ' <span style="color:#111; font-weight:800;" title="Part of Match & Bars community">✓</span>' : ""}</h3>
         <p class="meta">${esc(b.city)}${b.address ? " · " + esc(b.address) : ""}${typeof b.distance === "number" ? " · " + b.distance.toFixed(1) + " km" : ""}</p>
-        ${showTeamLink ? (b.isPena && b.team ? `<p>${teamPage ? `<a href="${teamPage}">${esc(b.team)} supporters club</a>` : esc(b.team) + " supporters club"}</p>` : (b.bestFor ? `<p>${esc(b.bestFor)}</p>` : "")) : (b.notes ? `<p>${esc(b.notes)}</p>` : "")}
+        ${showTeamLink ? (b.isPena && b.team ? `<p>${teamPage ? `<a href="${teamPage}">${esc(b.team)} ${clubWord(b.team, false)}</a>` : esc(b.team) + " " + clubWord(b.team, false)}</p>` : (b.bestFor ? `<p>${esc(b.bestFor)}</p>` : "")) : (b.notes && !GENERIC_NOTES.test(b.notes) ? `<p>${esc(b.notes)}</p>` : "")}
         ${b.instagram ? `<p style="margin:4px 0;"><a href="${igUrl(b.instagram)}" target="_blank" rel="noopener">${esc(b.instagram)}</a></p>` : ""}
         <a class="maps" href="${esc(mapsUrl(b))}" target="_blank" rel="noopener">Map</a>
       </article>`;
@@ -256,7 +271,7 @@
         ${teamCityChips(teamCity, team, label)}
         ${matchPageChips(matchPages, x => (x.teams || []).includes(team), true)}
         ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, "")}` : ""}
-        <div class="section-head"><h2>${esc(label)} supporters clubs</h2><p>${list.length}</p></div>
+        <div class="section-head"><h2>${esc(label)} ${clubWord(team)}</h2><p>${list.length}</p></div>
         <p><button type="button" id="mab-near" style="background:#c9f31d; color:#000; border:none; padding:10px 18px; border-radius:8px; font-weight:600; cursor:pointer;">Use my location</button> <span id="mab-geo" style="color:#555;"></span></p>
         <div id="mab-map" class="map"></div>
         <div class="grid" id="mab-grid">${list.map(b => card(b, false)).join("")}</div>
@@ -264,7 +279,7 @@
       // No city chosen yet: default blue markers, as on the home map with no match selected
       const map = drawMap(document.getElementById("mab-map"), list);
       cityView(map, bars, list, names, fixtures);
-      addJsonLd(label + " supporters clubs", list);
+      addJsonLd(label + " " + clubWord(team), list);
       addEventsJsonLd(matches);
       const near = document.getElementById("mab-near");
       if (!navigator.geolocation) near.style.display = "none";
@@ -337,18 +352,24 @@
       const others = bars.filter(b => b.city === city && !(b.isPena && b.team === team))
         .sort((a, b) => (announced(b) ? 1 : 0) - (announced(a) ? 1 : 0) || (b.community ? 1 : 0) - (a.community ? 1 : 0) || (a.isPena ? 1 : 0) - (b.isPena ? 1 : 0));
       const teamPage = TEAM_PAGES[team], cityPage = CITY_PAGES[city];
+      // The list shows the OTHERS_SHOWN bars nearest to the club (announced ones first); the map keeps all of them
+      const ref = clubs.find(hasCoords);
+      const near = b => ref && hasCoords(b) ? km(ref.lat, ref.lng, b.lat, b.lng) : 9999;
+      const shown = others.slice().sort((a, b) => (announced(b) ? 1 : 0) - (announced(a) ? 1 : 0) || near(a) - near(b)).slice(0, OTHERS_SHOWN);
+      const allLink = cityPage || "/?city=" + encodeURIComponent(city);
       box.innerHTML = `
         ${matchPageChips(matchPages, x => x.city === city && (x.teams || []).includes(team), false)}
         ${matches.length ? `<h2>Next ${esc(label)} matches</h2>${matchList(matches, city)}` : ""}
-        <div class="section-head"><h2>${esc(label)} supporters clubs in ${esc(city)}</h2><p>${clubs.length}</p></div>
+        <div class="section-head"><h2>${esc(label)} ${clubWord(team)} in ${esc(city)}</h2><p>${clubs.length}</p></div>
         <div id="mab-map" class="map"></div>
         <div class="grid">${clubs.map(b => card(b, false)).join("")}</div>
-        ${others.length ? `<div class="section-head"><h2>Other sports bars in ${esc(city)}</h2><p>${others.length}</p></div>
-        <div class="grid">${others.map(b => card(b, true)).join("")}</div>` : ""}
-        <p>${teamPage ? `<a href="${teamPage}">All ${esc(label)} supporters clubs</a>` : ""}${teamPage && cityPage ? " · " : ""}${cityPage ? `<a href="${cityPage}">Sports bars in ${esc(city)}</a>` : ""}</p>
+        ${others.length ? `<div class="section-head"><h2>Sports bars near the ${esc(label)} clubs in ${esc(city)}</h2><p>${shown.length} of ${others.length}</p></div>
+        <div class="grid">${shown.map(b => card(b, true)).join("")}</div>
+        ${others.length > shown.length ? `<p><a href="${allLink}">See all ${others.length} sports bars in ${esc(city)}</a></p>` : ""}` : ""}
+        <p>${teamPage ? `<a href="${teamPage}">All ${esc(label)} ${clubWord(team)}</a>` : ""}${teamPage && cityPage ? " · " : ""}${cityPage ? `<a href="${cityPage}">Sports bars in ${esc(city)}</a>` : ""}</p>
         ${teamCityLinks(teamCity.filter(x => x.city !== city), team, label)}`;
       drawMap(document.getElementById("mab-map"), clubs.concat(others), showsTeam);
-      addJsonLd(label + " supporters clubs in " + city, clubs.concat(others));
+      addJsonLd(label + " " + clubWord(team) + " in " + city, clubs.concat(shown));
       addEventsJsonLd(matches);
     }).catch(() => {});
   }

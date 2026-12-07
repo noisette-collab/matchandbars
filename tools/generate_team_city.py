@@ -2,8 +2,10 @@
 """Creates the "Where to watch {team} in {city}" pages for every team with a team page
 and at least MIN_CLUBS supporters clubs (peñas or meeting-point bars) in the same city in data/bars.json.
 
-A page is indexable when its city has at least MIN_CITY_BARS bars on the site. Pages below that
-threshold are only kept if they already exist (or CREATE_NOINDEX is True): they get
+A page is indexable when its city has at least MIN_CITY_BARS bars on the site and the team has at
+least MIN_INDEX_CLUBS clubs there (pages with a single club are near-duplicates of each other).
+Pages with too few clubs are still created; pages in small cities are only kept if they already
+exist (or CREATE_NOINDEX is True). Non-indexable pages get
 <meta name="robots" content="noindex, follow"> and stay out of the sitemap.
 
 Writes {team}-in-{city}.html, data/team-city.json (used by places.js for links) and the
@@ -20,8 +22,11 @@ from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from club_terms import club_word
+
 ROOT = Path(__file__).resolve().parent.parent
 MIN_CLUBS = 1
+MIN_INDEX_CLUBS = 2
 MIN_CITY_BARS = 10
 CREATE_NOINDEX = False
 
@@ -52,6 +57,9 @@ CITY_TZ = {
     "Düsseldorf": "Europe/Berlin", "Rome": "Europe/Rome", "Milan": "Europe/Rome", "Amsterdam": "Europe/Amsterdam",
     "Vienna": "Europe/Vienna", "New York": "America/New_York", "Chicago": "America/Chicago",
 }
+
+# short names people search with, added to the page title
+CITY_ALIAS = {"New York": "NYC"}
 
 # zone values in bars.json that do not name a neighbourhood
 VAGUE_ZONES = {"europe", "usa", "spain", "north america", "germany", "central", "centro", "uk", "south america"}
@@ -90,7 +98,7 @@ TEMPLATE = """<!DOCTYPE html>
     <div class="wrap" style="color: #fff;">
       <p class="kicker" style="color:#eee;">Your Team · {label} · {city}</p>
       <h1 style="color: #fff; margin: 0 0 8px;">Where to watch {label} in {city}</h1>
-      <p class="lead" style="color: #eee; font-size: 1.15rem;">{label} supporters clubs and sports bars in {city}.</p>
+      <p class="lead" style="color: #eee; font-size: 1.15rem;">{label} {clubs_word} and sports bars in {city}.</p>
     </div>
   </section>
   <section class="wrap">
@@ -104,6 +112,7 @@ TEMPLATE = """<!DOCTYPE html>
   <footer><div class="wrap foot"><span>© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="places.js"></script>
+  <script src="/track.js" defer></script>
 </body>
 </html>
 """
@@ -150,7 +159,7 @@ def intro_text(team, city, label, clubs, others):
         places.append(f"{n - 3} more")
     listed = places[0] if len(places) == 1 else ", ".join(places[:-1]) + " and " + places[-1]
     first = (f"{label} fans in {city} meet at {listed}." if n == 1 else
-             f"{city} has {n} {label} supporters clubs and meeting points: {listed}.")
+             f"{city} has {n} {label} {club_word(team)} and meeting points: {listed}.")
     text = first + time_sentence(team, city).replace("{label}", label)
     if others:
         names = [html.escape(b["name"]) for b in others if not b.get("isPena")][:2]
@@ -171,25 +180,38 @@ def main():
             continue
         team_page, label = TEAMS[team]
         slug = f"{team_page}-in-{slugify(city)}"
-        indexable = city_count[city] >= MIN_CITY_BARS
-        if not indexable and not CREATE_NOINDEX and not (ROOT / f"{slug}.html").exists():
+        big_city = city_count[city] >= MIN_CITY_BARS
+        indexable = big_city and n >= MIN_INDEX_CLUBS
+        if not big_city and not CREATE_NOINDEX and not (ROOT / f"{slug}.html").exists():
             continue
         src = (ROOT / f"{team_page}.html").read_text(encoding="utf-8")
         hero = re.search(r'<section class="hero" style="([^"]*)"', src).group(1)
         og = re.search(r'<meta property="og:image" content="([^"]*)"', src)
-        title = f"Where to Watch {label} in {city} | Match & Bars"
-        if len(title) > 65:
+        alias = f" ({CITY_ALIAS[city]})" if city in CITY_ALIAS else ""
+        title = f"{label} Bars in {city}{alias}: Where to Watch {label} | Match & Bars"
+        if len(title) > 70:
+            title = f"{label} Bars in {city}{alias}: Where to Watch {label}"
+        if len(title) > 70:
+            title = f"Where to Watch {label} in {city}{alias} | Match & Bars"
+        if len(title) > 70:
             title = f"Where to Watch {label} in {city}"
         clubs = sorted([b for b in bars if b.get("isPena") and b.get("team") == team and b.get("city") == city],
                        key=lambda b: not b.get("community"))
         others = sorted([b for b in bars if b.get("city") == city and not (b.get("isPena") and b.get("team") == team)],
                         key=lambda b: (not b.get("community"), bool(b.get("isPena"))))
-        what = f"{n} {label} supporters clubs" if n > 1 else f"The {label} supporters club"
-        desc = f"{what} in {city} where fans meet to watch every match, plus other sports bars. Map, addresses and next fixtures."
+        if n == 1:
+            where = area(clubs[0], city)
+            desc = f"{label} fans in {city} meet at {clubs[0]['name']}{' ' + where if where else ''}."
+        else:
+            names = " and ".join(b["name"] for b in clubs[:2])
+            if len(names) > 70:
+                names = clubs[0]["name"]
+            desc = f"{n} {label} {club_word(team)} in {city}, including {names}."
+        desc += f" Map, next fixtures and {len(others)} more sports bars." if others else " Map, addresses and next fixtures."
         out = TEMPLATE.format(
             title=html.escape(title), desc=html.escape(desc), slug=slug, header=header, hero_style=hero,
             og_image=og.group(1) if og else "https://www.matchandbars.com/logo.jpg",
-            label=html.escape(label), city=html.escape(city), team=html.escape(team),
+            label=html.escape(label), city=html.escape(city), team=html.escape(team), clubs_word=club_word(team),
             intro=intro_text(team, city, html.escape(label), clubs, others),
             robots="" if indexable else '\n  <meta name="robots" content="noindex, follow" />')
         (ROOT / f"{slug}.html").write_text(out, encoding="utf-8")
