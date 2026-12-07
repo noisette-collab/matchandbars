@@ -17116,11 +17116,20 @@
       "football"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "Times Square bar, Manchester United watch parties with One United USA. Newcastle vs Man Utd live on Wed 2 Dec 2026, 3:15 PM (Eastern time), with signed-merch raffles.",
+    "notes": "Times Square bar, Manchester United watch parties with One United USA. Newcastle vs Man Utd live on Wed 2 Dec 2026, 3:15 PM (Eastern time), with signed-merch raffles. Showing every Champions League match on Tue 8 Dec 2026 (12:45 PM and 3:00 PM Eastern time), per its Instagram fixtures board.",
     "source": "Instagram @longacrenyc",
     "instagram": "@longacrenyc",
     "confirmedMatches": [
-      "2026-12-02|Newcastle|Manchester United"
+      "2026-12-02|Newcastle|Manchester United",
+      "2026-12-08|Viking|Feyenoord",
+      "2026-12-08|Villarreal|Sabah",
+      "2026-12-08|AEK Athens|Galatasaray",
+      "2026-12-08|Aston Villa|PSG",
+      "2026-12-08|Barcelona|Manchester City",
+      "2026-12-08|Bayern München|Slavia Praha",
+      "2026-12-08|Manchester United|RB Leipzig",
+      "2026-12-08|Napoli|Club Brugge",
+      "2026-12-08|Roma|Sporting CP"
     ]
   },
   {
@@ -18267,6 +18276,34 @@
     "instagram": "@mcsci_bandung",
     "isPena": true,
     "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "barca-dublin-woolshed",
+    "name": "Penya Barcelonista Átha Cliath (The Woolshed)",
+    "city": "Dublin",
+    "zone": "Parnell Street",
+    "address": "198-200 Parnell St, Dublin 1, D01 K5N8 (The Woolshed)",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.35027,
+    "lng": -6.26747,
+    "maps": "https://maps.google.com/?q=The+Woolshed+198-200+Parnell+St+Dublin",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "FC Barcelona penya in Dublin. Announced Barcelona vs Manchester City (Champions League, Tue 8 Dec 2026, 8:00 PM) at The Woolshed on its Instagram.",
+    "source": "Instagram @penyabarcelonistaathacliath",
+    "instagram": "@penyabarcelonistaathacliath",
+    "isPena": true,
+    "team": "Barcelona",
     "community": false,
     "confirmedMatches": [
       "2026-12-08|Barcelona|Manchester City"
