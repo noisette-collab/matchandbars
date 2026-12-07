@@ -1080,6 +1080,26 @@
   "instagram": "@pbsantadriabesos"
 },
   {
+    "id": "barca-pb-sant-joan-despi",
+    "name": "Penya Barcelonista Sant Joan Despí",
+    "city": "Sant Joan Despí",
+    "zone": "Europe",
+    "address": "Foment Cultural i Artístic, Carrer Major 54, 08970 Sant Joan Despí",
+    "sports": ["football"],
+    "lat": 41.3654,
+    "lng": 2.0564,
+    "maps": "https://maps.google.com/?q=Foment+Cultural+i+Artístic+Carrer+Major+54+Sant+Joan+Despí",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Barcelona matches",
+    "notes": "Penya Barcelonista Sant Joan Despí (founded 1983). Local inside the Foment Cultural i Artístic. Confirm matchday openings with the penya.",
+    "source": "Instagram @penyabarcelonistasjd",
+    "instagram": "@penyabarcelonistasjd",
+    "web": "https://www.facebook.com/PBSantJoanDespi",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
     "id": "everton-ferrymans-cape-town",
     "name": "Ferryman's Irish Tavern (Cape Town Toffees)",
     "city": "Cape Town",
