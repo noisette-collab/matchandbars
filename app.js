@@ -282,7 +282,7 @@ function barInfo(b, detail, isConfirmed) {
 
 // Boilerplate notes shared by hundreds of venues: not shown, they only repeat the same sentence on every card
 // The directory shows DIR_PAGE cards at a time ("Show more" adds the next ones); the map always gets every venue
-const DIR_PAGE = 24;
+const DIR_PAGE = 18;
 let dirLimit = DIR_PAGE;
 
 const GENERIC_NOTES = /^(Listed in public( [A-Za-z]+)? sports-bar guides|Reliable sports bar)\. Confirm the fixture with the venue\.$/;

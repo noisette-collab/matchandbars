@@ -12,6 +12,7 @@ Run it from the repo root after changing data/bars.json:
 import html
 import json
 from collections import Counter
+from datetime import date
 import math
 import re
 from pathlib import Path
@@ -256,6 +257,47 @@ def with_links(text, links):
     return text if not m else text[:m.end()] + links + text[m.end():]
 
 
+HOME_GRID = re.compile(r'(<div class="grid" id="grid">)(.*?)(</div>\n    <p style="text-align:center; margin:-40px 0 48px;"><button type="button" id="dir-more")', re.S)
+HOME_LD = re.compile(r'\n    <script type="application/ld\+json" id="mab-home-ld">.*?</script>', re.S)
+# Featured venues on the home page (what Google sees without JavaScript): the best bar of each city page
+# plus the next biggest cities, HOME_FEATURED in all. app.js replaces them with the nearest venues on load.
+HOME_FEATURED = 18
+
+
+def home_featured(bars):
+    today = date.today().isoformat()
+    upcoming = lambda b: sum(1 for k in b.get("confirmedMatches") or [] if k[:10] >= today)
+    score = lambda b: (not upcoming(b), bool(b.get("isPena")), -upcoming(b), not str(b.get("web", "")).startswith("https://"), not b.get("instagram"),
+                       not (b.get("notes") and not GENERIC_NOTES.match(b["notes"])), str(b.get("id")))
+    counts = {}
+    for b in bars:
+        counts[b.get("city")] = counts.get(b.get("city"), 0) + 1
+    cities = list(CITY_PAGES) + [c for c, _ in sorted(counts.items(), key=lambda x: (-x[1], str(x[0]))) if c and c not in CITY_PAGES]
+    picked = []
+    for city in cities:
+        pool = sorted([b for b in bars if b.get("city") == city and b.get("name") and has_coords(b)], key=score)
+        if pool:
+            picked.append(pool[0])
+        if len(picked) >= HOME_FEATURED:
+            break
+    return picked
+
+
+def render_home(text, bars):
+    m = HOME_GRID.search(text)
+    if not m:
+        return text
+    items = home_featured(bars)
+    grid = "".join(card(b, True) for b in items) + "\n    "
+    text = text[:m.start(2)] + grid + text[m.end(2):]
+    ld = json_ld("Featured sports bars and supporters clubs", items).replace(
+        '<script type="application/ld+json">', '<script type="application/ld+json" id="mab-home-ld">', 1)
+    text = HOME_LD.sub("", text)
+    m = HOME_GRID.search(text)
+    end = text.index("</p>", m.end()) + len("</p>")
+    return text[:end] + ld + text[end:]
+
+
 def main():
     bars = json.loads((ROOT / "data" / "bars.json").read_text(encoding="utf-8"))
     tc_file = ROOT / "data" / "team-city.json"
@@ -271,6 +313,12 @@ def main():
         if linked != text:
             page.write_text(linked, encoding="utf-8")
             text = linked
+        if page.name == "index.html":
+            home = render_home(text, bars)
+            if home != text:
+                page.write_text(home, encoding="utf-8")
+                print("index.html: featured venues")
+            continue
         m = SECTION.search(text)
         if not m:
             continue
