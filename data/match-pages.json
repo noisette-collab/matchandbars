@@ -107,10 +107,27 @@
     "date": "2026-12-08",
     "time": "20:00",
     "competition": "Champions League",
+    "city": "Dublin",
+    "page": "barcelona-vs-manchester-city-in-dublin.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
     "city": "Miami",
     "page": "barcelona-vs-manchester-city-in-miami.html",
     "venues": 2,
-    "confirmed": 1,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -194,6 +211,23 @@
     "competition": "Champions League",
     "city": "Sevilla",
     "page": "barcelona-vs-manchester-city-in-sevilla.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-08|Manchester United|RB Leipzig",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "teams": [
+      "Manchester United",
+      "RB Leipzig"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Bandung",
+    "page": "manchester-united-vs-rb-leipzig-in-bandung.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true
@@ -433,6 +467,23 @@
     "date": "2026-12-09",
     "time": "20:00",
     "competition": "Champions League",
+    "city": "Atlanta",
+    "page": "arsenal-vs-real-madrid-in-atlanta.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
     "city": "Austin",
     "page": "arsenal-vs-real-madrid-in-austin.html",
     "venues": 2,
@@ -471,6 +522,23 @@
     "page": "arsenal-vs-real-madrid-in-buenos-aires.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Houston",
+    "page": "arsenal-vs-real-madrid-in-houston.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -590,6 +658,23 @@
     "page": "arsenal-vs-real-madrid-in-seattle.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Tampa",
+    "page": "arsenal-vs-real-madrid-in-tampa.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {

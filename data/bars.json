@@ -1080,6 +1080,26 @@
   "instagram": "@pbsantadriabesos"
 },
   {
+    "id": "barca-pb-sant-joan-despi",
+    "name": "Penya Barcelonista Sant Joan Despí",
+    "city": "Sant Joan Despí",
+    "zone": "Europe",
+    "address": "Foment Cultural i Artístic, Carrer Major 54, 08970 Sant Joan Despí",
+    "sports": ["football"],
+    "lat": 41.3654,
+    "lng": 2.0564,
+    "maps": "https://maps.google.com/?q=Foment+Cultural+i+Artístic+Carrer+Major+54+Sant+Joan+Despí",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Barcelona matches",
+    "notes": "Penya Barcelonista Sant Joan Despí (founded 1983). Local inside the Foment Cultural i Artístic. Confirm matchday openings with the penya.",
+    "source": "Instagram @penyabarcelonistasjd",
+    "instagram": "@penyabarcelonistasjd",
+    "web": "https://www.facebook.com/PBSantJoanDespi",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
     "id": "everton-ferrymans-cape-town",
     "name": "Ferryman's Irish Tavern (Cape Town Toffees)",
     "city": "Cape Town",
@@ -2735,11 +2755,13 @@
   "maps": "https://maps.google.com/?q=Maloney's+Local+1120+E+Kennedy+Blvd+Tampa",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Liverpool matches",
-  "notes": "Official meeting point of OLSC Tampa Bay (Liverpool). Watch parties at Maloney’s Local Downtown.",
-  "source": "Match & Bars supporters clubs",
+  "notes": "Official meeting point of OLSC Tampa Bay (Liverpool). Watch parties at Maloney’s Local Downtown. Liverpool vs FC Porto (Champions League) on Wed 9 Dec 2026, 3:00 PM kick-off (Tampa time).",
+  "source": "Instagram @olsctampabay",
+  "instagram": "@olsctampabay",
   "isPena": true,
   "team": "Liverpool",
-  "community": true
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Liverpool|Porto"]
 },
   {
   "id": "arsenal-svgooners-jacks",
@@ -2883,11 +2905,14 @@
   "maps": "https://maps.google.com/?q=Whitlow's+on+U+Street+901+U+St+NW+Washington+DC",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Manchester City matches",
-  "notes": "Official meeting point of Capital City Blues. Watch parties at Whitlow's on U Street.",
+  "notes": "Official meeting point of Capital City Blues. Watch parties at Whitlow's on U Street. City vs Barcelona (Champions League) watch party on Tue 8 Dec 2026 at 3 PM ET (Instagram @capcityblues).",
   "source": "Match & Bars supporters clubs",
   "isPena": true,
   "team": "Manchester City",
-  "community": true
+  "community": true,
+  "confirmedMatches": [
+    "2026-12-08|Barcelona|Manchester City"
+  ]
 },
   {
   "id": "avfc-raleigh-lions",
@@ -3694,11 +3719,13 @@
   "maps": "https://maps.google.com/?q=Solace+Outpost+71+Potomac+Ave+SE+Washington+DC",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Manchester United matches",
-  "notes": "Official meeting point of Red Devils DC (Manchester United Supporters Club). Watch parties at Solace Outpost Navy Yard.",
-  "source": "Match & Bars supporters clubs",
+  "notes": "Official meeting point of Red Devils DC (Manchester United Supporters Club). Watch parties at Solace Outpost Navy Yard. Champions League: Manchester United vs RB Leipzig on Tue 8 Dec 2026, kickoff 3:00 PM (Washington time), doors open at noon.",
+  "source": "Match & Bars supporters clubs; Instagram @reddevilsdc",
+  "instagram": "@reddevilsdc",
   "isPena": true,
   "team": "Manchester United",
-  "community": true
+  "community": true,
+  "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig"]
 },
   {
   "id": "bengals-la-cantiki",
@@ -9890,6 +9917,28 @@
     "web": ""
   },
   {
+    "id": "bcn-nap-baluard",
+    "name": "NAP (Neapolitan Authentic Pizza) Barceloneta",
+    "city": "Barcelona",
+    "zone": "Barceloneta",
+    "address": "Carrer del Baluard, 69, 08003 Barcelona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.37748,
+    "lng": 2.19001,
+    "maps": "https://maps.google.com/?q=NAP+Carrer+del+Baluard+69+Barcelona",
+    "tags": [
+      "football",
+      "food"
+    ],
+    "bestFor": "Champions League, LaLiga and Serie A",
+    "notes": "Neapolitan pizzeria with an exclusive football room and a 100-inch screen. Shows Champions League, LaLiga and Serie A matches live.",
+    "source": "Instagram @nap_official",
+    "instagram": "@nap_official",
+    "web": "https://www.instagram.com/nap_official/"
+  },
+  {
     "id": "stuttgart-sports",
     "name": "Sportsbar Stuttgart",
     "city": "Stuttgart",
@@ -10677,6 +10726,31 @@
   "lat": 33.76524,
   "lng": -84.34884,
   "maps": "https://maps.google.com/?q=Brewhouse+Cafe+401+Moreland+Ave+Atlanta",
+  "tags": ["football", "peña", "fan club", "arsenal"],
+  "bestFor": "Arsenal matches",
+  "notes": "Atlanta Gooners, Arsenal supporters club in Atlanta. Watch parties at The Brewhouse Cafe in Little Five Points. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Atlanta time).",
+  "source": "Instagram @atlgooners",
+  "instagram": "@atlgooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+{
+  "id": "arsenal-north-atlanta-westfield",
+  "name": "North Atlanta Arsenal (Westfield Tavern)",
+  "city": "Atlanta",
+  "zone": "North America",
+  "address": "4401 Shallowford Rd Ste 138, Roswell, GA 30075 (Westfield Tavern, East Cobb)",
+  "sports": ["football"],
+  "lat": 34.02852,
+  "lng": -84.42102,
+  "maps": "https://maps.google.com/?q=Westfield+Tavern+4401+Shallowford+Rd+Roswell+GA",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Arsenal Premier League matches",
+  "notes": "Official North Atlanta branch of Atlanta Gooners and Arsenal America. Always meets at Westfield Tavern in East Cobb, for now for Arsenal's Premier League games; UEFA and cup watch parties start next season.",
+  "source": "Instagram @northatlantaarsenal",
+  "instagram": "@northatlantaarsenal",
   "isPena": true,
   "team": "Arsenal",
   "community": true
@@ -12916,6 +12990,34 @@
     "team": "Leeds United",
     "community": true,
     "instagram": "@NycLufc"
+  },
+  {
+    "id": "acmilan-club-nyc",
+    "name": "AC Milan Club New York City",
+    "city": "New York",
+    "zone": "Midtown / Koreatown",
+    "address": "Football Factory at Legends, 6 W 33rd St, New York, NY 10001",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.7479631,
+    "lng": -73.9857839,
+    "maps": "https://maps.google.com/?q=Football+Factory+at+Legends+6+W+33rd+St+New+York",
+    "tags": [
+      "football",
+      "ac milan",
+      "peña",
+      "fan club",
+      "supporters"
+    ],
+    "bestFor": "AC Milan matches",
+    "notes": "AC Milan Club New York City (founded 2008). Members watch every AC Milan match at the Football Factory (downstairs at Legends NYC), opposite the Empire State Building. Instagram: @acmilannyc. Confirm fixture with the venue.",
+    "source": "Official supporters club (Instagram @acmilannyc)",
+    "web": "https://www.acmilannyc.com",
+    "isPena": true,
+    "team": "AC Milan",
+    "community": true,
+    "instagram": "@acmilannyc"
   },
   {
     "id": "lfc-ny-11th",
@@ -15264,13 +15366,16 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya. Its watch parties are at La Taberna Giralda, \"the home of Barça in Miami\". Confirm the fixture with the penya.",
+    "notes": "Official FC Barcelona penya. Its watch parties are at La Taberna Giralda, \"the home of Barça in Miami\". Announced Barcelona vs Manchester City (Champions League, Tue 8 Dec 2026) at La Taberna Giralda at 3:00 PM on its Instagram (@barca305miami).",
     "source": "https://pbdmd.wildapricot.org/Blog/13565046",
     "web": "https://pbdmd.wildapricot.org/",
     "instagram": "@barca305miami",
     "isPena": true,
     "team": "Barcelona",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
   },
   {
     "id": "barca-dallas-lifes-good",
@@ -15550,6 +15655,32 @@
     "community": false
   },
   {
+    "id": "manutd-tallahassee-7thhill",
+    "name": "Tallahassee United (7th Hill Taproom)",
+    "city": "Tallahassee",
+    "zone": "Florida",
+    "address": "7th Hill Taproom, 2475 Apalachee Pkwy, Tallahassee, FL",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.4274,
+    "lng": -84.23902,
+    "maps": "https://maps.google.com/?q=7th+Hill+Taproom+2475+Apalachee+Pkwy+Tallahassee",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Tallahassee United, official Manchester United supporters club. Champions League: Manchester United vs RB Leipzig on Tue 8 Dec 2026, 3:00 PM (Eastern time), at 7th Hill Taproom.",
+    "source": "Instagram @manunitedtally",
+    "instagram": "@manunitedtally",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig"]
+  },
+  {
     "id": "realmadrid-brooklyn-mcmahons",
     "name": "Peña Madridista Brooklyn (McMahon's)",
     "city": "New York",
@@ -15620,12 +15751,13 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Real Madrid peña in Toronto. Watches LaLiga matches at Gabby's Grill & Bar (poster for Real Madrid vs Athletic Club, Sun 6 Dec 2026, 10:15am). Confirm the fixture with the peña.",
+    "notes": "Real Madrid peña in Toronto. Watch parties at Gabby's Grill & Bar on King St W. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Toronto time).",
     "source": "Instagram @pena.madridista.toronto",
     "instagram": "@pena.madridista.toronto",
     "isPena": true,
     "team": "Real Madrid",
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
   },
   {
     "id": "arsenal-la-fox-and-hounds",
@@ -15807,6 +15939,205 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-06|Tottenham|Arsenal"
+    ]
+  },
+  {
+    "id": "arsenal-houston-velvet-oak",
+    "name": "Houston Gooners (Velvet Oak Tavern)",
+    "city": "Houston",
+    "zone": "Upper Kirby",
+    "address": "Velvet Oak Tavern, 2221 W Alabama St, Houston, TX 77098",
+    "sports": [
+      "football"
+    ],
+    "lat": 29.73846,
+    "lng": -95.41338,
+    "maps": "https://maps.google.com/?q=Velvet+Oak+Tavern+2221+W+Alabama+St+Houston",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Houston Gooners, Arsenal supporters club in Houston. Watch parties at Velvet Oak Tavern in Upper Kirby. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 2:00 PM CST kick-off, with a toy drive (new, unwrapped toys).",
+    "source": "Instagram @htowngooners",
+    "instagram": "@htowngooners",
+    "web": "https://houstongooners.com",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "arsenal-sanantonio-broadway5050",
+    "name": "Alamo City Arsenal (Broadway 5050)",
+    "city": "San Antonio",
+    "zone": "Alamo Heights",
+    "address": "Broadway 5050, 5050 Broadway, San Antonio, TX 78209",
+    "sports": [
+      "football"
+    ],
+    "lat": 29.4729,
+    "lng": -98.46246,
+    "maps": "https://maps.google.com/?q=Broadway+5050+5050+Broadway+San+Antonio+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Alamo City Arsenal, official Arsenal America branch in San Antonio. Watch parties at Broadway 5050 in Alamo Heights. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 2:00 PM kick-off (San Antonio time).",
+    "source": "Instagram @alamocityarsenal",
+    "instagram": "@alamocityarsenal",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "arsenal-phoenix-yucca",
+    "name": "Arizona Gooners (Yucca Tap Room)",
+    "city": "Phoenix",
+    "zone": "Tempe",
+    "address": "Yucca Tap Room, 29 W Southern Ave, Tempe, AZ 85282",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.39262,
+    "lng": -111.94062,
+    "maps": "https://maps.google.com/?q=Yucca+Tap+Room+29+W+Southern+Ave+Tempe+AZ",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arizona Gooners, Arsenal supporters club in the Phoenix area. Watch parties at Yucca Tap Room in Tempe. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 1:00 PM kick-off (Arizona time).",
+    "source": "Instagram @azgooners",
+    "instagram": "@azgooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "arsenal-tampa-coppertail",
+    "name": "Gulf Coast Gooners (Coppertail Brewing Co.)",
+    "city": "Tampa",
+    "zone": "Ybor City",
+    "address": "Coppertail Brewing Co., 2601 E 2nd Ave, Tampa, FL 33605",
+    "sports": [
+      "football"
+    ],
+    "lat": 27.95631,
+    "lng": -82.4302,
+    "maps": "https://maps.google.com/?q=Coppertail+Brewing+Co+2601+E+2nd+Ave+Tampa+FL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Gulf Coast Gooners, Arsenal supporters club in Tampa (est. 2010). Watch parties at Coppertail Brewing Co. near Ybor City. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Tampa time).",
+    "source": "Instagram @gulfcoastgooners",
+    "instagram": "@gulfcoastgooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "arsenal-oshawa-hardyjohns",
+    "name": "Durham Region Arsenal Supporters (Hardy John's)",
+    "city": "Oshawa",
+    "zone": "Durham Region",
+    "address": "Hardy John's Bar & Grill, 50 Taunton Rd E, Oshawa, ON L1G 7E5",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.93371,
+    "lng": -78.87742,
+    "maps": "https://maps.google.com/?q=Hardy+John%27s+Bar+%26+Grill+50+Taunton+Rd+E+Oshawa",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Durham Region Arsenal Supporters, Arsenal supporters club east of Toronto. Watch parties at Hardy John's Bar & Grill in Oshawa. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Toronto time); reservations by phone.",
+    "source": "Instagram @durhamregionarsenal",
+    "instagram": "@durhamregionarsenal",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "realmadrid-lasvegas-general-admission",
+    "name": "Peña Madridista of Las Vegas (General Admission)",
+    "city": "Las Vegas",
+    "zone": "Southwest (UnCommons)",
+    "address": "General Admission, 8548 Rozita Lee Ave Ste 105, Las Vegas, NV 89113",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.0648,
+    "lng": -115.27736,
+    "maps": "https://maps.google.com/?q=General+Admission+8548+Rozita+Lee+Ave+Las+Vegas",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club. Watch parties at General Admission (UnCommons, southwest Las Vegas). Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 12:00 PM kick-off (Las Vegas time).",
+    "source": "Instagram @madridismo_lasvegas",
+    "instagram": "@madridismo_lasvegas",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
+    "id": "chelsea-houston-blues-mcelroys",
+    "name": "Houston Blues (Johnny McElroy's Irish Pub & Patio)",
+    "city": "Houston",
+    "zone": "Montrose",
+    "address": "Johnny McElroy's Irish Pub & Patio, 1223 Waugh Dr, Houston, TX 77019",
+    "sports": [
+      "football"
+    ],
+    "lat": 29.7559,
+    "lng": -95.398,
+    "maps": "https://maps.google.com/?q=Johnny+McElroy%27s+Irish+Pub+1223+Waugh+Dr+Houston+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "irish pub",
+      "patio"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Houston Blues, the Official Chelsea Supporters Club of Houston (@houstonbluessc), watches matches at Johnny McElroy's Irish Pub & Patio. Manchester City vs Chelsea on Sat 12 Dec 2026, 11:30 AM Houston time: arrive early, it is expected to be busy.",
+    "source": "Instagram @houstonbluessc",
+    "instagram": "@houstonbluessc",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-12|Manchester City|Chelsea"
     ]
   },
   {
@@ -16528,6 +16859,31 @@
     "community": false
   },
   {
+    "id": "chelsea-yogyakarta-sahid-raya",
+    "name": "CISC Regional Jogja (Baron House, Sahid Raya Hotel)",
+    "city": "Yogyakarta",
+    "zone": "Babarsari",
+    "address": "Baron House, Sahid Raya Hotel & Convention, Jl. Babarsari No. 2, Caturtunggal, Depok, Sleman, Yogyakarta, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.77961,
+    "lng": 110.41301,
+    "maps": "https://maps.google.com/?q=Sahid+Raya+Hotel+Convention+Babarsari+Yogyakarta",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Chelsea Indonesia Supporters Club Regional Jogja. Nonton bareng (nobar) at Baron House, Sahid Raya Hotel & Convention; Chelsea vs Liverpool on Sat 5 Dec 2026, open gate 19:00, kick-off 19:30 WIB. Entry 18K IDR members, 20K non-members.",
+    "source": "Instagram @cisc_jogja",
+    "instagram": "@cisc_jogja",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false
+  },
+  {
     "id": "arsenal-bogor-kopi-nako",
     "name": "AIS Regional Bogor (Kopi Nako Bogor Selatan)",
     "city": "Bogor",
@@ -17110,7 +17466,7 @@
       "football"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "Times Square bar, Manchester United watch parties with One United USA. Newcastle vs Man Utd live on Wed 2 Dec 2026, 3:15 PM (Eastern time), with signed-merch raffles. Shows every Champions League match on Tue 8 Dec 2026: 12:45 PM Viking vs Feyenoord and Villarreal vs Sabah; 3:00 PM AEK vs Galatasaray, Aston Villa vs PSG, Barcelona vs Man City, Bayern vs Slavia Prague, Man United vs RB Leipzig, Roma vs Sporting CP and Napoli vs Club Brugge (Eastern time).",
+    "notes": "Times Square bar, Manchester United watch parties with One United USA. Newcastle vs Man Utd live on Wed 2 Dec 2026, 3:15 PM (Eastern time), with signed-merch raffles. Showing every Champions League match on Tue 8 Dec 2026 (12:45 PM and 3:00 PM Eastern time), per its Instagram fixtures board.",
     "source": "Instagram @longacrenyc",
     "instagram": "@longacrenyc",
     "confirmedMatches": [
@@ -17122,8 +17478,8 @@
       "2026-12-08|Barcelona|Manchester City",
       "2026-12-08|Bayern München|Slavia Praha",
       "2026-12-08|Manchester United|RB Leipzig",
-      "2026-12-08|Roma|Sporting CP",
-      "2026-12-08|Napoli|Club Brugge"
+      "2026-12-08|Napoli|Club Brugge",
+      "2026-12-08|Roma|Sporting CP"
     ]
   },
   {
@@ -17230,6 +17586,35 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-06|New York Giants|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "niner-empire-jalisco-s-sport-bar",
+    "name": "Niner Empire Jalisco (S Sport Bar)",
+    "city": "Guadalajara (Mexico)",
+    "zone": "Americana",
+    "address": "Av. Ignacio L. Vallarta 874, between Camarena and Escorza, Guadalajara, Jalisco, Mexico (S Sport Bar)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 20.6747,
+    "lng": -103.358,
+    "maps": "https://maps.google.com/?q=S+Sport+Bar+Av.+Vallarta+874+Guadalajara+Jalisco",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "sports bar"
+    ],
+    "bestFor": "San Francisco 49ers games",
+    "notes": "Niner Empire Jalisco, San Francisco 49ers fan club in Guadalajara. Week 14 Rams vs 49ers \"Blackout Night\" (bring your black jersey) on Sun 13 Dec 2026, 3:25 PM Guadalajara time, at S Sport Bar. Pin between Camarena and Escorza.",
+    "source": "Instagram @niner_empire_jalisco",
+    "instagram": "@niner_empire_jalisco",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-13|San Francisco 49ers|Los Angeles Rams"
     ]
   },
   {
@@ -17597,12 +17982,15 @@
       "fan club"
     ],
     "bestFor": "Leeds United matches",
-    "notes": "Leeds United Virginia supporters club. Man City vs Leeds on Wed 2 Dec 2026, 2:30 PM (Eastern time), at SuperFly Brewing Co.",
+    "notes": "Leeds United Virginia supporters club. Man City vs Leeds on Wed 2 Dec 2026, 2:30 PM (Eastern time), and Liverpool vs Leeds on Sat 12 Dec 2026, 10 AM (Eastern time), at SuperFly Brewing Co.",
     "source": "Instagram @leeds_united_virginia",
     "instagram": "@leeds_united_virginia",
     "isPena": true,
     "team": "Leeds United",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-12|Liverpool|Leeds"
+    ]
   },
   {
     "id": "rm-banjarmasin-urbanjarmarket",
@@ -17678,6 +18066,35 @@
     "isPena": true,
     "team": "New England Patriots",
     "community": false
+  },
+  {
+    "id": "patriots-tampa-sunset-rodeo",
+    "name": "Tampa New England Patriots Fan Club (Sunset Rodeo)",
+    "city": "Tampa",
+    "zone": "SoHo",
+    "address": "302 S Howard Ave, Tampa, FL 33606 (Sunset Rodeo)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 27.942,
+    "lng": -82.483,
+    "maps": "https://maps.google.com/?q=Sunset+Rodeo+302+S+Howard+Ave+Tampa",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "live music"
+    ],
+    "bestFor": "New England Patriots games",
+    "notes": "Tampa New England Patriots Fan Club watch party for Thursday Night Football, Patriots vs Vikings on Thu 10 Dec 2026, 8 PM (Tampa time), at Sunset Rodeo, a live music joint in SoHo. Hosted by DJ Joey Franchize. Approximate pin.",
+    "source": "Instagram @tampapatriotsfanclub; Creative Loafing Tampa (address)",
+    "instagram": "@tampapatriotsfanclub",
+    "isPena": true,
+    "team": "New England Patriots",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-11|New England Patriots|Minnesota Vikings"
+    ]
   },
   {
     "id": "cowboys-monterrey-cachirules",
@@ -18000,6 +18417,56 @@
     ]
   },
   {
+    "id": "liverpool-bigreds-surabaya-dejavu",
+    "name": "Bigreds Surabaya (Dejavu Cafe & Eatery)",
+    "city": "Surabaya",
+    "zone": "Ngagel",
+    "address": "Dejavu Cafe & Eatery, Jl. Ngagel Jaya Selatan No. 33, Surabaya, East Java 60283, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.2925846,
+    "lng": 112.7512433,
+    "maps": "https://maps.google.com/?q=Dejavu+Cafe+Eatery+Jl.+Ngagel+Jaya+Selatan+No.+33+Surabaya",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Big Reds Surabaya, official Liverpool FC supporters club (Big Reds Indonesia). Nonton bareng of Liverpool matches at Dejavu Cafe & Eatery (@cafedejavu2012), e.g. Everton vs Liverpool and Chelsea vs Liverpool (Premier League), kick-off 19:00-19:30 WIB. Entry 20K IDR members, 25K non-members.",
+    "source": "Instagram @brsurabaya, @cafedejavu2012",
+    "instagram": "@brsurabaya",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false
+  },
+  {
+    "id": "liverpool-olsc-azerbaijan-half-way-inn-baku",
+    "name": "Half Way Inn (OLSC Azerbaijan)",
+    "city": "Baku",
+    "zone": "Asia",
+    "address": "28 May Street 6, Baku 1000, Azerbaijan",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.3759,
+    "lng": 49.8453,
+    "maps": "https://maps.google.com/?q=Half+Way+Inn+28+May+Street+6+Baku",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Sports pub that is the home of match nights for the Official Liverpool Supporters Club Azerbaijan, which watches every Liverpool game together in Baku.",
+    "source": "olscazerbaijan.az, Instagram @liverpoolfc_azerbaijan, @halfwayinnsportspub",
+    "instagram": "@liverpoolfc_azerbaijan",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false
+  },
+  {
     "id": "realmadrid-mumbai-3-wise-monkeys",
     "name": "Official Bombay Peña (3 Wise Monkeys Khar)",
     "city": "Mumbai",
@@ -18028,6 +18495,31 @@
     ]
   },
   {
+    "id": "realmadrid-pena-stuttgart",
+    "name": "Peña Real Madrid Stuttgart e.V.",
+    "city": "Stuttgart",
+    "zone": "Stuttgart-Süd",
+    "address": "Immenhofer Straße 23, 70180 Stuttgart",
+    "sports": [
+      "football"
+    ],
+    "lat": 48.76614,
+    "lng": 9.1759,
+    "maps": "https://maps.google.com/?q=Immenhofer+Straße+23+70180+Stuttgart",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Real Madrid peña since 1982, the oldest in Germany, with its own clubhouse serving Spanish food and tapas. Shows Real Madrid matches; reservations on +49 711 6490133.",
+    "source": "Instagram @pena.madridista.stuttgart",
+    "instagram": "@pena.madridista.stuttgart",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false
+  },
+  {
     "id": "miami-grails-wynwood",
     "name": "Grails Miami",
     "city": "Miami",
@@ -18052,6 +18544,31 @@
     "confirmedMatches": [
       "2026-12-08|Barcelona|Manchester City"
     ]
+  },
+  {
+    "id": "miami-beach-mickey-burkes",
+    "name": "Mickey Burkes",
+    "city": "Miami",
+    "zone": "Miami Beach (South Beach)",
+    "address": "1265 Washington Ave, Miami Beach, FL 33139",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 25.78408,
+    "lng": -80.1319,
+    "maps": "https://maps.google.com/?q=Mickey+Burkes+1265+Washington+Ave+Miami+Beach+FL",
+    "tags": [
+      "nfl",
+      "sports bar",
+      "wall-to-wall tvs"
+    ],
+    "bestFor": "NFL Sundays, Thursday and Monday Night Football",
+    "notes": "South Beach sports bar and cocktail lounge with wall-to-wall TVs: NFL Sundays on every screen, Thursday and Monday Night Football, college football on Saturdays. Also home of the Liverpool supporters club in Miami. Texans vs Steelers (Sunday Night Football) on Sun 6 Dec 2026, 8:20 PM Eastern time, announced by the bar.",
+    "source": "mickeyburkes.com; Instagram @mickeyburkesmiami",
+    "web": "https://mickeyburkes.com",
+    "instagram": "@mickeyburkesmiami",
+    "isPena": false
   },
   {
     "id": "london-boxpark-shoreditch",
@@ -18162,6 +18679,249 @@
     "confirmedMatches": [
       "2026-12-08|Barcelona|Manchester City"
     ]
+  },
+  {
+    "id": "barca-suria-cal-catalan",
+    "name": "Penya Blaugrana de Súria (Cal Catalán)",
+    "city": "Súria",
+    "zone": "Bages",
+    "address": "Cal Catalán, Carrer González Solesio 32, 08260 Súria",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.83003,
+    "lng": 1.7528,
+    "maps": "https://maps.google.com/?q=Cal+Catal%C3%A1n+Carrer+Gonz%C3%A1lez+Solesio+32+S%C3%BAria",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "FC Barcelona matches",
+    "notes": "Penya Blaugrana de Súria; its home is Cal Catalán bar-restaurant. Barça vs Manchester City (Champions League) on Tue 8 Dec 2026 at 21:00, with bar service and dinners.",
+    "source": "Instagram @penyablaugranasuria_pbs",
+    "instagram": "@penyablaugranasuria_pbs",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "richmond-house-of-futbol",
+    "name": "House of Futbol Coffee Bar",
+    "city": "Richmond",
+    "zone": "Diamond District (inside SCOR)",
+    "address": "1365 Overbrook Rd, Richmond, VA 23220 (inside SCOR)",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.56367,
+    "lng": -77.45507,
+    "maps": "https://maps.google.com/?q=House+of+Futbol+Coffee+Bar+1365+Overbrook+Rd+Richmond",
+    "tags": [
+      "football",
+      "watch party",
+      "coffee",
+      "pizza"
+    ],
+    "bestFor": "Champions League matches",
+    "notes": "Football-themed coffee bar inside the SCOR sports campus. Champions League watch party Barça vs Man City on Tue 8 Dec 2026, 3 PM ET, on every screen; coffee, pizza and cold beer.",
+    "source": "Instagram @houseoffutbol_coffeebar",
+    "instagram": "@houseoffutbol_coffeebar",
+    "isPena": false,
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "barca-puerto-rico-kuerito",
+    "name": "Penya Blaugrana Puerto Rico (Kuerito Station)",
+    "city": "Guaynabo",
+    "zone": "Puerto Rico",
+    "address": "Kuerito Station, Calle Acuarela, Highland Gardens, Guaynabo, PR 00969",
+    "sports": [
+      "football"
+    ],
+    "lat": 18.37145,
+    "lng": -66.10826,
+    "maps": "https://maps.google.com/?q=Kuerito+Station+Guaynabo",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "FC Barcelona matches",
+    "notes": "Official FC Barcelona supporters club in Puerto Rico; Kuerito Station is its current home (some LaLiga matches at El Garden Cocktails & Kitchen, Guaynabo). Barça vs Manchester City (Champions League) on Tue 8 Dec 2026, 4:00 PM Puerto Rico time, at Kuerito Station.",
+    "source": "Instagram @penyablaugranapr",
+    "instagram": "@penyablaugranapr",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "mancity-bandung-ludo",
+    "name": "MCSCI Bandung (Ludo Sports Kitchen & Coffee)",
+    "city": "Bandung",
+    "zone": "Kiara Artha Park",
+    "address": "Ludo Sports Kitchen & Coffee, Jl. Kiara Artha No. C23, Blok F&B 4, Kiara Artha Park, Bandung",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.91646,
+    "lng": 107.64225,
+    "maps": "https://maps.google.com/?q=Ludo+Sports+Kitchen+Coffee+Kiara+Artha+Bandung",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Manchester City Supporters Club Indonesia, Bandung chapter (official supporters club). Barça vs Man City (Champions League) screening on Wed 9 Dec 2026, doors 01:00 WIB, at Ludo Sports Kitchen & Coffee; tickets pre-sale and on the door. Map pin at Kiara Artha Park.",
+    "source": "Instagram @mcsci_bandung",
+    "instagram": "@mcsci_bandung",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "barca-dublin-woolshed",
+    "name": "Penya Barcelonista Átha Cliath (The Woolshed)",
+    "city": "Dublin",
+    "zone": "Parnell Street",
+    "address": "198-200 Parnell St, Dublin 1, D01 K5N8 (The Woolshed)",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.35027,
+    "lng": -6.26747,
+    "maps": "https://maps.google.com/?q=The+Woolshed+198-200+Parnell+St+Dublin",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "FC Barcelona penya in Dublin. Announced Barcelona vs Manchester City (Champions League, Tue 8 Dec 2026, 8:00 PM) at The Woolshed on its Instagram.",
+    "source": "Instagram @penyabarcelonistaathacliath",
+    "instagram": "@penyabarcelonistaathacliath",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|Barcelona|Manchester City"
+    ]
+  },
+  {
+    "id": "galatasaray-toronto-bottom-line",
+    "name": "Galatasaray Association of Canada (The Bottom Line)",
+    "city": "Toronto",
+    "zone": "Financial District",
+    "address": "22 Front St W, Toronto, ON M5E 1X8 (The Bottom Line)",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.6467,
+    "lng": -79.3779,
+    "maps": "https://maps.google.com/?q=The+Bottom+Line+22+Front+St+W+Toronto",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Galatasaray matches",
+    "notes": "Galatasaray Association of Canada (Kanada Galatasaraylılar Derneği). Watch party for AEK Athens vs Galatasaray (Champions League, Tue 8 Dec 2026, 3 PM Toronto time) at The Bottom Line: free for members, $20 for non-members. RSVP by email to the association.",
+    "source": "Instagram @gsassociationcanada",
+    "instagram": "@gsassociationcanada",
+    "isPena": true,
+    "team": "Galatasaray",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-08|AEK Athens|Galatasaray"
+    ]
+  },
+  {
+    "id": "manutd-bandung-mob-bhumi-kiwari",
+    "name": "United Indonesia Member of Bandung (Bhumi Kiwari)",
+    "city": "Bandung",
+    "zone": "Pasteur",
+    "address": "Bhumi Kiwari, Jl. Dr. Djunjunan (Jl. Pasteur) No. 126-128, Sukagalih, Sukajadi, Bandung, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.89439,
+    "lng": 107.58805,
+    "maps": "https://maps.google.com/?q=Bhumi+Kiwari+Jl.+Dr.+Djunjunan+126+Pasteur+Bandung",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "United Indonesia Member of Bandung (MoB), official Manchester United supporters. Nonton bareng at Bhumi Kiwari, a food court and event venue with a giant screen in Pasteur, e.g. Liverpool v Man United on 22 Nov 2026 (joint screening with Big Reds Bandung and IndoManUtd Bandung) and Man United v Brentford on 28 Nov 2026. Tickets online via the link in their Instagram bio; some screenings are held at other venues, so check before going.",
+    "source": "Instagram @utdindonesiabandung, @bhumikiwari",
+    "instagram": "@utdindonesiabandung",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false
+  },
+  {
+    "id": "manutd-bandung-indomanutd-bhumi-kiwari",
+    "name": "IndoManUtd Bandung (Bhumi Kiwari)",
+    "city": "Bandung",
+    "zone": "Pasteur",
+    "address": "Bhumi Kiwari, Jl. Dr. Djunjunan (Jl. Pasteur) No. 126-128, Sukagalih, Sukajadi, Bandung, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.89439,
+    "lng": 107.58805,
+    "maps": "https://maps.google.com/?q=Bhumi+Kiwari+Jl.+Dr.+Djunjunan+126+Pasteur+Bandung",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "IndoManUtd Bandung (IMUBDG), Bandung chapter of Indonesian Manchester United (est. 2011). Nonton bareng at Bhumi Kiwari, e.g. Chelsea v Man United on 31 Oct 2026 (open gate 18:00 WIB, presale 40K / on the door 45K IDR) and Liverpool v Man United on 22 Nov 2026 with United Indonesia Bandung and Big Reds Bandung.",
+    "source": "Instagram @indomanutd_bdg, @utdindonesiabandung",
+    "instagram": "@indomanutd_bdg",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false
+  },
+  {
+    "id": "liverpool-bandung-ludo-kiara-artha",
+    "name": "Big Reds Bandung (Ludo Sports Kitchen)",
+    "city": "Bandung",
+    "zone": "Batununggal",
+    "address": "Ludo Sports Bar & Kitchen, Kiara Artha Park, Blok F&B4 Kav. C21-23, Jl. Banten, Kebonwaru, Batununggal, Bandung, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.91646,
+    "lng": 107.64225,
+    "maps": "https://maps.google.com/?q=Ludo+Sports+Kitchen+Kiara+Artha+Park+Bandung",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Big Reds Bandung, official Liverpool supporters club. Usual screenings (lalajo bareng) at Ludo Sports Bar & Kitchen in Kiara Artha Park, e.g. Chelsea v Liverpool on 5 Dec 2026 with CISC Bandung (open gate 18:30 WIB, 40K IDR incl. soft drink). Joined United Indonesia Bandung and IndoManUtd Bandung for Liverpool v Man United at Bhumi Kiwari on 22 Nov 2026. Approximate pin (Kiara Artha Park).",
+    "source": "Instagram @bigreds_bandung, @utdindonesiabandung",
+    "instagram": "@bigreds_bandung",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false
   },
   {
     "id": "leeds-denver-dnvr-bar",
