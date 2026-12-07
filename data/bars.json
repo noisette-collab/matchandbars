@@ -17991,6 +17991,31 @@
     ]
   },
   {
+    "id": "liverpool-olsc-azerbaijan-half-way-inn-baku",
+    "name": "Half Way Inn (OLSC Azerbaijan)",
+    "city": "Baku",
+    "zone": "Asia",
+    "address": "28 May Street 6, Baku 1000, Azerbaijan",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.3759,
+    "lng": 49.8453,
+    "maps": "https://maps.google.com/?q=Half+Way+Inn+28+May+Street+6+Baku",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Sports pub that is the home of match nights for the Official Liverpool Supporters Club Azerbaijan, which watches every Liverpool game together in Baku.",
+    "source": "olscazerbaijan.az, Instagram @liverpoolfc_azerbaijan, @halfwayinnsportspub",
+    "instagram": "@liverpoolfc_azerbaijan",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false
+  },
+  {
     "id": "realmadrid-mumbai-3-wise-monkeys",
     "name": "Official Bombay Peña (3 Wise Monkeys Khar)",
     "city": "Mumbai",
