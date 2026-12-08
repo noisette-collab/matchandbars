@@ -332,6 +332,22 @@
     "confirmed": 5
   },
   {
+    "match": "2026-12-09|Liverpool|Porto",
+    "home": "Liverpool",
+    "away": "Porto",
+    "teams": [
+      "Liverpool",
+      "Porto"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Liverpool",
+    "page": "liverpool-vs-porto-in-liverpool.html",
+    "venues": 6,
+    "confirmed": 6
+  },
+  {
     "match": "2026-12-09|PSV|Atlético Madrid",
     "home": "PSV",
     "away": "Atlético Madrid",
@@ -378,22 +394,6 @@
     "page": "arsenal-vs-real-madrid-in-new-york.html",
     "venues": 5,
     "confirmed": 4
-  },
-  {
-    "match": "2026-12-09|Liverpool|Porto",
-    "home": "Liverpool",
-    "away": "Porto",
-    "teams": [
-      "Liverpool",
-      "Porto"
-    ],
-    "date": "2026-12-09",
-    "time": "20:00",
-    "competition": "Champions League",
-    "city": "Liverpool",
-    "page": "liverpool-vs-porto-in-liverpool.html",
-    "venues": 5,
-    "confirmed": 5
   },
   {
     "match": "2026-12-09|Liverpool|Porto",

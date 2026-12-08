@@ -2914,6 +2914,27 @@
   "confirmedMatches": ["2026-12-06|Tottenham|Arsenal", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
   {
+  "id": "arsenal-pittsburgh-cork-harbour",
+  "name": "412 Gooners (Cork Harbour Pub)",
+  "city": "Pittsburgh",
+  "zone": "Lawrenceville",
+  "address": "Cork Harbour Pub, 181 43rd St, Pittsburgh, PA 15201 (Lawrenceville)",
+  "sports": ["football"],
+  "lat": 40.4712135,
+  "lng": -79.9609678,
+  "maps": "https://maps.google.com/?q=Cork+Harbour+Pub+181+43rd+St+Pittsburgh",
+  "tags": ["football", "peña", "fan club", "arsenal"],
+  "bestFor": "Arsenal matches",
+  "notes": "412 Gooners, the Gooners of Pittsburgh (Arsenal America). Watch parties at Cork Harbour Pub in Lawrenceville.",
+  "notesEs": "412 Gooners, la peña del Arsenal de Pittsburgh (Arsenal America). Ven los partidos en Cork Harbour Pub, en Lawrenceville.",
+  "source": "Instagram @412gooners; OpenStreetMap",
+  "instagram": "@412gooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
   "id": "barca-longbeach-port-city",
   "name": "LB Culers (Port City Tavern)",
   "city": "Long Beach",
@@ -2992,6 +3013,28 @@
   "notesEs": "NYC Bees, la peña del Brentford FC en Nueva York (fundada en 2021). Los días de partido van a The Red Lion, en Bleecker Street, según anuncia su Instagram.",
   "source": "Instagram @brentfordfcnyc",
   "instagram": "@brentfordfcnyc",
+  "isPena": true,
+  "team": "Brentford",
+  "community": true,
+  "confirmedMatches": ["2026-12-12|Fulham|Brentford"]
+},
+  {
+  "id": "brentford-pittsburgh-bridge-city-bees",
+  "name": "Bridge City Bees (The Pitch on Butler)",
+  "city": "Pittsburgh",
+  "zone": "Lawrenceville",
+  "barrio": "Central Lawrenceville",
+  "address": "The Pitch on Butler, 4717 Butler St, Pittsburgh, PA 15201 (Lawrenceville)",
+  "sports": ["football"],
+  "lat": 40.4746223,
+  "lng": -79.9578867,
+  "maps": "https://maps.google.com/?q=The+Pitch+on+Butler+4717+Butler+St+Pittsburgh",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Brentford FC matches",
+  "notes": "Bridge City Bees, the Brentford FC supporters club in Pittsburgh. Watch parties at The Pitch on Butler in Lawrenceville, as announced on the club's Instagram.",
+  "notesEs": "Bridge City Bees, la peña del Brentford FC en Pittsburgh. Ven los partidos en The Pitch on Butler, en Lawrenceville, según anuncia su Instagram.",
+  "source": "Instagram @bridgecitybees; OpenStreetMap",
+  "instagram": "@bridgecitybees",
   "isPena": true,
   "team": "Brentford",
   "community": true,
@@ -3565,6 +3608,26 @@
   "team": "Liverpool",
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+},
+{
+  "id": "reds-liverpool-exchange-street",
+  "name": "Reds Liverpool",
+  "city": "Liverpool",
+  "zone": "Europe",
+  "barrio": "Pride Quarter",
+  "address": "26 Exchange Street East, Liverpool L2 3PH",
+  "sports": ["football"],
+  "lat": 53.40786,
+  "lng": -2.99104,
+  "maps": "https://maps.google.com/?q=Reds+Liverpool+26+Exchange+Street+East+Liverpool+L2+3PH",
+  "web": "https://www.redsliverpool.com",
+  "instagram": "@redslpl",
+  "tags": ["football", "sports bar"],
+  "bestFor": "Liverpool matches",
+  "notes": "Liverpool-themed city-centre bar with matchday shuttles to Anfield. Liverpool v Porto (Champions League) on Wed 9 Dec 2026: open from 12:00, food 12:00-21:00, Andy Hodgson live at 16:00, shuttles to Anfield at 17:45, 18:30 and 19:15, return shuttle at 22:45, match shown live.",
+  "notesEs": "Bar temático del Liverpool en el centro, con lanzaderas a Anfield los días de partido. Liverpool - Oporto (Champions League) el miércoles 9 de diciembre de 2026: abre a las 12:00, cocina de 12:00 a 21:00, Andy Hodgson en directo a las 16:00, lanzaderas a Anfield a las 17:45, 18:30 y 19:15, vuelta a las 22:45, y el partido en directo.",
+  "source": "Instagram @redslpl",
+  "confirmedMatches": ["2026-12-09|Liverpool|Porto"]
 },
 {
   "id": "lfc-bierkeller",
@@ -20148,6 +20211,39 @@
     ]
   },
   {
+    "id": "vikings-canada-edmonton-1st-rnd",
+    "name": "Vikings Canada watch party (1st RND Downtown)",
+    "city": "Edmonton",
+    "zone": "104 Avenue",
+    "address": "11248 104 Ave NW, Edmonton, AB T5K 2X4, Canada (1st RND Downtown)",
+    "sports": [
+      "nfl",
+      "hockey",
+      "ufc"
+    ],
+    "lat": 53.5466,
+    "lng": -113.5162,
+    "maps": "https://maps.google.com/?q=1st+RND+11248+104+Ave+NW+Edmonton",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "sports bar",
+      "burgers"
+    ],
+    "bestFor": "Minnesota Vikings games",
+    "notes": "1st RND (Burgers | Beer | Sports) hosts the Minnesota Vikings' Canadian fan parties with Vikings Canada. Watch party for Patriots vs Vikings on Thu 10 Dec 2026 (6:15 PM Edmonton time) with Vikings legend Larry Dean and the Minnesota Vikings Cheerleaders; reservations on 780-428-7177. Also shows Oilers games and UFC. Second location at Brbn St., West Edmonton Mall. Approximate pin.",
+    "notesEs": "1st RND (hamburguesas, cerveza y deporte) acoge las quedadas canadienses de los Minnesota Vikings con Vikings Canada. Quedada para el Patriots - Vikings del jueves 10 de diciembre de 2026 (18:15 hora de Edmonton) con la leyenda de los Vikings Larry Dean y las Minnesota Vikings Cheerleaders; reservas en el 780-428-7177. También pone los partidos de los Oilers y UFC. Segundo local en Brbn St., West Edmonton Mall. Ubicación aproximada.",
+    "source": "Instagram @1strnd, @vikingscanada; vikings.com (Canada Vikings Fan Party)",
+    "instagram": "@1strnd",
+    "isPena": true,
+    "team": "Minnesota Vikings",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-11|New England Patriots|Minnesota Vikings"
+    ]
+  },
+  {
     "id": "cowboys-monterrey-cachirules",
     "name": "Cowboys México watch party (Cachirules Sports Bar & Kitchen)",
     "city": "Monterrey",
@@ -21315,6 +21411,35 @@
     "isPena": true,
     "team": "Chelsea",
     "community": false,
+    "confirmedMatches": [
+      "2026-12-12|Manchester City|Chelsea"
+    ]
+  },
+  {
+    "id": "chelsea-oc-blues-omalleys-seal-beach",
+    "name": "OC Blues (O'Malley's on Main)",
+    "city": "Seal Beach",
+    "zone": "Orange County",
+    "address": "140 Main St, Seal Beach, CA 90740, USA (O'Malley's on Main)",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.7407869,
+    "lng": -118.1050975,
+    "maps": "https://maps.google.com/?q=O%27Malley%27s+on+Main+140+Main+St+Seal+Beach+CA",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "OC Blues, Chelsea supporters club for Orange County and SoCal (20 years). Watch parties at O'Malley's on Main, an Irish pub on Main Street in Seal Beach; events are announced on Instagram @oc_blues.",
+    "notesEs": "OC Blues, peña del Chelsea de Orange County y el sur de California (20 años). Quedadas en O'Malley's on Main, un pub irlandés de Main Street en Seal Beach; los eventos se anuncian en Instagram @oc_blues.",
+    "source": "Instagram @oc_blues; World Soccer Talk (Chelsea supporters groups); OpenStreetMap",
+    "instagram": "@oc_blues",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": true,
     "confirmedMatches": [
       "2026-12-12|Manchester City|Chelsea"
     ]
