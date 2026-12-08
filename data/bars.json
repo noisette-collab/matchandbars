@@ -21195,6 +21195,35 @@
     ]
   },
   {
+    "id": "chelsea-oc-blues-omalleys-seal-beach",
+    "name": "OC Blues (O'Malley's on Main)",
+    "city": "Seal Beach",
+    "zone": "Orange County",
+    "address": "140 Main St, Seal Beach, CA 90740, USA (O'Malley's on Main)",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.7407869,
+    "lng": -118.1050975,
+    "maps": "https://maps.google.com/?q=O%27Malley%27s+on+Main+140+Main+St+Seal+Beach+CA",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "OC Blues, Chelsea supporters club for Orange County and SoCal (20 years). Watch parties at O'Malley's on Main, an Irish pub on Main Street in Seal Beach; events are announced on Instagram @oc_blues.",
+    "notesEs": "OC Blues, peña del Chelsea de Orange County y el sur de California (20 años). Quedadas en O'Malley's on Main, un pub irlandés de Main Street en Seal Beach; los eventos se anuncian en Instagram @oc_blues.",
+    "source": "Instagram @oc_blues; World Soccer Talk (Chelsea supporters groups); OpenStreetMap",
+    "instagram": "@oc_blues",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-12|Manchester City|Chelsea"
+    ]
+  },
+  {
     "id": "liverpool-tasikmalaya-bigreds-warkopasnol",
     "name": "Big Reds Tasikmalaya (Warkopasnol)",
     "city": "Tasikmalaya",
