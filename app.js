@@ -114,8 +114,10 @@
   function render(refit) {
     const items = pool();
     $("list-title").textContent = title();
+    // The featured cards written in the HTML (for search engines and visitors without JavaScript) leave the page
+    // as soon as the real list is drawn, so only one list is ever shown under the map
     const fixed = $("home-featured");
-    if (fixed) fixed.hidden = true;
+    if (fixed) fixed.remove();
     const from = scope.kind === "near" ? scope.pos : (userPos || null);
     list = M.mountList($("home-list"), items, {
       ctx, pageSize: 18, orderBy: "state", featured: scope.kind === "all" ? featured : null,
