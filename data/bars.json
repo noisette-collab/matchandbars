@@ -2914,6 +2914,27 @@
   "confirmedMatches": ["2026-12-06|Tottenham|Arsenal", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
   {
+  "id": "arsenal-pittsburgh-cork-harbour",
+  "name": "412 Gooners (Cork Harbour Pub)",
+  "city": "Pittsburgh",
+  "zone": "Lawrenceville",
+  "address": "Cork Harbour Pub, 181 43rd St, Pittsburgh, PA 15201 (Lawrenceville)",
+  "sports": ["football"],
+  "lat": 40.4712135,
+  "lng": -79.9609678,
+  "maps": "https://maps.google.com/?q=Cork+Harbour+Pub+181+43rd+St+Pittsburgh",
+  "tags": ["football", "peña", "fan club", "arsenal"],
+  "bestFor": "Arsenal matches",
+  "notes": "412 Gooners, the Gooners of Pittsburgh (Arsenal America). Watch parties at Cork Harbour Pub in Lawrenceville.",
+  "notesEs": "412 Gooners, la peña del Arsenal de Pittsburgh (Arsenal America). Ven los partidos en Cork Harbour Pub, en Lawrenceville.",
+  "source": "Instagram @412gooners; OpenStreetMap",
+  "instagram": "@412gooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
   "id": "barca-longbeach-port-city",
   "name": "LB Culers (Port City Tavern)",
   "city": "Long Beach",
