@@ -20815,6 +20815,64 @@
     "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
   },
   {
+    "id": "arsenal-medan-asokaya-kuphi",
+    "name": "AIS Medan (Asokaya Kuphi)",
+    "venue": "medan-asokaya-kuphi",
+    "venueName": "Asokaya Kuphi",
+    "city": "Medan",
+    "zone": "Medan Sunggal",
+    "address": "Asokaya Kuphi, Jl. Setia Budi No. 11, Tanjung Rejo, Medan Sunggal, Medan, North Sumatra, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": 3.5862,
+    "lng": 98.6372,
+    "maps": "https://maps.google.com/?q=Asokaya+Kuphi+Jl+Setia+Budi+11+Medan",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Indonesia Supporters (AIS) Medan. Joint nonton bareng with Peña Madridista Indonesia Medan for Arsenal vs Real Madrid (Champions League) at Asokaya Kuphi, kick-off Thu 10 Dec 2026, 03:00 WIB. Approximate pin on Jl. Setia Budi.",
+    "notesEs": "Arsenal Indonesia Supporters (AIS) Medan, peña del Arsenal. Nonton bareng (quedada) conjunta con la Peña Madridista Indonesia Medan para el Arsenal - Real Madrid (Champions League) en Asokaya Kuphi, el jueves 10 de diciembre de 2026 a las 3:00 WIB. Ubicación aproximada en Jl. Setia Budi.",
+    "source": "Instagram @ais_mdn",
+    "instagram": "@ais_mdn",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+  },
+  {
+    "id": "rm-medan-asokaya-kuphi",
+    "name": "Peña Madridista Indonesia Medan (Asokaya Kuphi)",
+    "venue": "medan-asokaya-kuphi",
+    "venueName": "Asokaya Kuphi",
+    "city": "Medan",
+    "zone": "Medan Sunggal",
+    "address": "Asokaya Kuphi, Jl. Setia Budi No. 11, Tanjung Rejo, Medan Sunggal, Medan, North Sumatra, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": 3.5862,
+    "lng": 98.6372,
+    "maps": "https://maps.google.com/?q=Asokaya+Kuphi+Jl+Setia+Budi+11+Medan",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista Indonesia, Medan chapter. Joint nonton bareng with AIS Medan for Arsenal vs Real Madrid (Champions League) at Asokaya Kuphi, kick-off Thu 10 Dec 2026, 03:00 WIB. Approximate pin on Jl. Setia Budi.",
+    "notesEs": "Peña Madridista Indonesia, sección de Medan. Nonton bareng (quedada) conjunta con AIS Medan para el Arsenal - Real Madrid (Champions League) en Asokaya Kuphi, el jueves 10 de diciembre de 2026 a las 3:00 WIB. Ubicación aproximada en Jl. Setia Budi.",
+    "source": "Instagram @ais_mdn, @pmid_medan",
+    "instagram": "@pmid_medan",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+  },
+  {
     "id": "leeds-denver-dnvr-bar",
     "name": "Leeds United Colorado (DNVR Bar)",
     "venue": "denver-dnvr-bar",
