@@ -10436,6 +10436,28 @@
     "confirmedMatches": ["2026-12-09|Liverpool|Porto"]
   },
   {
+    "id": "arsenal-stlouis-gateway-gooners-brickline",
+    "name": "Gateway Gooners (Brickline Brew House)",
+    "city": "St. Louis",
+    "zone": "Midtown",
+    "barrio": "Midtown",
+    "address": "Brickline Brew House, City Foundry STL, 3730 Foundry Way, St. Louis, MO 63110",
+    "sports": ["football"],
+    "lat": 38.6336029,
+    "lng": -90.2397904,
+    "maps": "https://maps.google.com/?q=Brickline+Brew+House+City+Foundry+3730+Foundry+Way+St+Louis+MO",
+    "tags": ["football", "peña", "fan club", "arsenal"],
+    "bestFor": "Arsenal matches",
+    "notes": "Gateway Gooners, the Arsenal supporters club of St. Louis. Their new home is Brickline Brew House, the sports bar inside City Foundry STL in Midtown; watch parties are announced on Instagram @gateway_gooners.",
+    "notesEs": "Gateway Gooners, la peña del Arsenal de St. Louis. Su nueva casa es Brickline Brew House, el bar deportivo de City Foundry STL, en Midtown; las quedadas se anuncian en Instagram @gateway_gooners.",
+    "source": "Instagram @gateway_gooners; Sauce Magazine; OpenStreetMap",
+    "instagram": "@gateway_gooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+  },
+  {
     "id": "chelsea-madison-blues-baldwin-street-grille",
     "name": "Madison Blues (Baldwin Street Grille)",
     "city": "Madison",
