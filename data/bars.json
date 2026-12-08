@@ -2998,6 +2998,28 @@
   "confirmedMatches": ["2026-12-12|Fulham|Brentford"]
 },
   {
+  "id": "brentford-pittsburgh-bridge-city-bees",
+  "name": "Bridge City Bees (The Pitch on Butler)",
+  "city": "Pittsburgh",
+  "zone": "Lawrenceville",
+  "barrio": "Central Lawrenceville",
+  "address": "The Pitch on Butler, 4717 Butler St, Pittsburgh, PA 15201 (Lawrenceville)",
+  "sports": ["football"],
+  "lat": 40.4746223,
+  "lng": -79.9578867,
+  "maps": "https://maps.google.com/?q=The+Pitch+on+Butler+4717+Butler+St+Pittsburgh",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Brentford FC matches",
+  "notes": "Bridge City Bees, the Brentford FC supporters club in Pittsburgh. Watch parties at The Pitch on Butler in Lawrenceville, as announced on the club's Instagram.",
+  "notesEs": "Bridge City Bees, la peña del Brentford FC en Pittsburgh. Ven los partidos en The Pitch on Butler, en Lawrenceville, según anuncia su Instagram.",
+  "source": "Instagram @bridgecitybees; OpenStreetMap",
+  "instagram": "@bridgecitybees",
+  "isPena": true,
+  "team": "Brentford",
+  "community": true,
+  "confirmedMatches": ["2026-12-12|Fulham|Brentford"]
+},
+  {
   "id": "chelsea-sf-maddog",
   "name": "SF Bay Area Blues (Mad Dog in the Fog)",
   "venue": "san-francisco-mad-dog-in-the-fog",
