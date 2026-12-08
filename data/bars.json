@@ -3253,6 +3253,28 @@
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
 },
   {
+  "id": "arsenal-sacramento-henrys",
+  "name": "Sacramento Gooners (Henry's Lounge)",
+  "city": "Sacramento",
+  "zone": "North America",
+  "address": "2019 O St, Sacramento, CA 95811 (Henry's Lounge)",
+  "sports": ["football"],
+  "lat": 38.57114,
+  "lng": -121.48193,
+  "maps": "https://maps.google.com/?q=Henry's+Lounge+2019+O+St+Sacramento",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Arsenal matches",
+  "notes": "Sacramento Gooners, Arsenal supporters club. Watch parties at Henry's Lounge (sports bar, grill and arcade) in Midtown; 21+.",
+  "notesEs": "Sacramento Gooners, peña del Arsenal. Ven los partidos en Henry's Lounge (bar deportivo, grill y arcade) en Midtown; solo mayores de 21.",
+  "source": "Instagram @sacgooners",
+  "instagram": "@sacgooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true,
+  "barrio": "Midtown",
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
   "id": "arsenal-blueridge-villagegrill",
   "name": "Blue Ridge Gooners (The Village Grill)",
   "city": "Roanoke",
@@ -3775,6 +3797,24 @@
   "team": "Manchester City",
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
+},
+{
+  "id": "tenerife-murphys-fanabe",
+  "name": "Murphy's Irish Pub (Fañabé)",
+  "city": "Costa Adeje",
+  "zone": "Fañabé",
+  "address": "CC Litoral, Calle París s/n, Locales 75-76, 38660 Fañabé, Costa Adeje, Tenerife",
+  "sports": ["football"],
+  "lat": 28.0881,
+  "lng": -16.7365,
+  "maps": "https://maps.google.com/?q=Murphy's+Irish+Pub+CC+Litoral+Calle+Paris+Fañabé+Costa+Adeje",
+  "tags": ["football", "irish pub"],
+  "bestFor": "football",
+  "notes": "Irish pub on the Fañabé beachfront (G&T Hospitality) with several screens for big matches, including Champions League nights. Approximate pin on Calle París.",
+  "notesEs": "Pub irlandés en primera línea de Fañabé (G&T Hospitality) con varias pantallas para los grandes partidos, incluidas las noches de Champions. Ubicación aproximada en la calle París.",
+  "source": "Instagram @murphys_tenerife",
+  "instagram": "@murphys_tenerife",
+  "confirmedMatches": ["2026-12-08|Aston Villa|PSG", "2026-12-08|Barcelona|Manchester City", "2026-12-08|Manchester United|RB Leipzig"]
 },
 {
   "id": "city-mallorca",
