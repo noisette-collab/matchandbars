@@ -3108,6 +3108,27 @@
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
 },
   {
+  "id": "realmadrid-charlotte-dilworth",
+  "name": "Peña Madridista de Charlotte (Dilworth Neighborhood Grille)",
+  "city": "Charlotte",
+  "zone": "North America",
+  "address": "911 E Morehead St, Charlotte, NC 28204 (Dilworth Neighborhood Grille)",
+  "sports": ["football"],
+  "lat": 35.213376,
+  "lng": -80.843805,
+  "maps": "https://maps.google.com/?q=Dilworth+Neighborhood+Grille+911+E+Morehead+St+Charlotte",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Real Madrid matches",
+  "notes": "Peña Madridista de Charlotte (est. 2018), Real Madrid supporters club. Watch parties at Dilworth Neighborhood Grille, a two-level sports bar on East Morehead Street.",
+  "notesEs": "Peña Madridista de Charlotte (fundada en 2018), peña del Real Madrid. Ven los partidos en Dilworth Neighborhood Grille, un bar deportivo de dos plantas en East Morehead Street.",
+  "source": "Instagram @madridistasclt",
+  "instagram": "@madridistasclt",
+  "isPena": true,
+  "team": "Real Madrid",
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
   "id": "manutd-la-obriens",
   "name": "Los Angeles Red Army (O'Brien's Irish Pub)",
   "venue": "santa-monica-o-brien-s-irish-pub",
