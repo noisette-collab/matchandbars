@@ -4370,6 +4370,27 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Real Betis|Como", "2026-12-12|Real Betis|Racing Santander"]
 },
+{
+  "id": "betis-tenerife-tuencuentro",
+  "name": "Peña Bética Tenerife (Bar Cafetería Tu Encuentro)",
+  "city": "Candelaria",
+  "zone": "Spain",
+  "address": "Avda. Marítima, 15, 38530 Candelaria, Tenerife",
+  "sports": ["football"],
+  "lat": 28.3607,
+  "lng": -16.3672,
+  "maps": "https://maps.google.com/?q=Bar+Cafetería+Tu+Encuentro+Avenida+Marítima+15+Candelaria",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Real Betis matches",
+  "notes": "Peña Bética Tenerife watches Real Betis at Bar Cafetería Tu Encuentro, on the Candelaria seafront next to its usual headquarters.",
+  "notesEs": "La Peña Bética Tenerife ve los partidos del Betis en el Bar Cafetería Tu Encuentro, en la avenida marítima de Candelaria, junto a su sede habitual.",
+  "source": "Instagram @p.beticatenerife",
+  "instagram": "@p.beticatenerife",
+  "isPena": true,
+  "team": "Real Betis",
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Real Betis|Como"]
+},
   {
   "id": "mufc-dc-solaceoutpost",
   "name": "Red Devils DC (Solace Outpost Navy Yard)",
