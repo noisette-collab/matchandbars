@@ -10352,6 +10352,27 @@
     "confirmedMatches": ["2026-12-09|Liverpool|Porto"]
   },
   {
+    "id": "chelsea-madison-blues-baldwin-street-grille",
+    "name": "Madison Blues (Baldwin Street Grille)",
+    "city": "Madison",
+    "zone": "Tenney-Lapham",
+    "address": "Baldwin Street Grille, 1304 E Washington Ave, Madison, WI 53703, USA",
+    "sports": ["football"],
+    "lat": 43.0876071,
+    "lng": -89.3663254,
+    "maps": "https://maps.google.com/?q=Baldwin+Street+Grille+1304+E+Washington+Ave+Madison+WI",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Chelsea matches",
+    "notes": "Madison Blues, Chelsea supporters club in Madison, Wisconsin (founded 2016, Chelsea in America branch). Watch parties at Baldwin Street Grille on East Washington Avenue; events are announced on Instagram @madisonbluescfc.",
+    "notesEs": "Madison Blues, peña del Chelsea en Madison, Wisconsin (fundada en 2016, filial de Chelsea in America). Quedadas en Baldwin Street Grille, en East Washington Avenue; los eventos se anuncian en Instagram @madisonbluescfc.",
+    "source": "Instagram @madisonbluescfc; OpenStreetMap",
+    "instagram": "@madisonbluescfc",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": true,
+    "confirmedMatches": ["2026-12-12|Manchester City|Chelsea"]
+  },
+  {
     "id": "lfc-toronto",
     "name": "OLSC Toronto",
     "city": "Toronto",
