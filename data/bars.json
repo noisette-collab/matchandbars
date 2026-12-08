@@ -3232,6 +3232,28 @@
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
 },
   {
+  "id": "arsenal-sacramento-henrys",
+  "name": "Sacramento Gooners (Henry's Lounge)",
+  "city": "Sacramento",
+  "zone": "North America",
+  "address": "2019 O St, Sacramento, CA 95811 (Henry's Lounge)",
+  "sports": ["football"],
+  "lat": 38.57114,
+  "lng": -121.48193,
+  "maps": "https://maps.google.com/?q=Henry's+Lounge+2019+O+St+Sacramento",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Arsenal matches",
+  "notes": "Sacramento Gooners, Arsenal supporters club. Watch parties at Henry's Lounge (sports bar, grill and arcade) in Midtown; 21+.",
+  "notesEs": "Sacramento Gooners, peña del Arsenal. Ven los partidos en Henry's Lounge (bar deportivo, grill y arcade) en Midtown; solo mayores de 21.",
+  "source": "Instagram @sacgooners",
+  "instagram": "@sacgooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true,
+  "barrio": "Midtown",
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
   "id": "arsenal-blueridge-villagegrill",
   "name": "Blue Ridge Gooners (The Village Grill)",
   "city": "Roanoke",
