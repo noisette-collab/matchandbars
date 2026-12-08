@@ -3211,6 +3211,27 @@
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
   {
+  "id": "arsenal-savannah-mcdonoughs",
+  "name": "Savannah Gooners (McDonough's Restaurant & Lounge)",
+  "city": "Savannah",
+  "zone": "North America",
+  "address": "21 E McDonough St, Savannah, GA 31401 (McDonough's Restaurant & Lounge)",
+  "sports": ["football"],
+  "lat": 32.07535,
+  "lng": -81.09215,
+  "maps": "https://maps.google.com/?q=McDonough's+Restaurant+Lounge+21+E+McDonough+St+Savannah",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Arsenal matches",
+  "notes": "Savannah Gooners, Arsenal supporters club. Watch parties at McDonough's Restaurant & Lounge in the historic district.",
+  "notesEs": "Savannah Gooners, peña del Arsenal. Ven los partidos en McDonough's Restaurant & Lounge, en el barrio histórico.",
+  "source": "Instagram @savannahgooners",
+  "instagram": "@savannahgooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
   "id": "arsenal-blueridge-villagegrill",
   "name": "Blue Ridge Gooners (The Village Grill)",
   "city": "Roanoke",
@@ -3335,6 +3356,27 @@
   "team": "Liverpool",
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+},
+  {
+  "id": "barca-tangerang-indobarca-dom",
+  "name": "Indobarca Tangerang (DOM Social Hub)",
+  "city": "Tangerang",
+  "zone": "Asia",
+  "address": "DOM Social Hub, near Alun-Alun Ahmad Yani, Kota Tangerang, Banten, Indonesia",
+  "sports": ["football"],
+  "lat": -6.1725,
+  "lng": 106.6395,
+  "maps": "https://maps.google.com/?q=DOM+Social+Hub+Tangerang",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Barcelona matches",
+  "notes": "Indobarca Chapter Tangerang (IBCT), Barça supporters club. Screenings (nobar) at DOM Social Hub near Alun-Alun Tangerang; wear the Barça home shirt if you have one. Approximate pin.",
+  "notesEs": "Indobarca Chapter Tangerang (IBCT), peña del Barça. Retransmisiones (nobar) en DOM Social Hub, cerca del Alun-Alun de Tangerang; se pide llevar la primera equipación del Barça si la tienes. Ubicación aproximada.",
+  "source": "Instagram @indobarca_tng",
+  "instagram": "@indobarca_tng",
+  "isPena": true,
+  "team": "Barcelona",
+  "community": true,
+  "confirmedMatches": ["2026-12-08|Barcelona|Manchester City"]
 },
   {
   "id": "mancity-capcityblues-dc",
@@ -10860,6 +10902,53 @@
     "notes": "Peña / supporters club del Real Madrid al Japó.",
     "notesEs": "Peña del Real Madrid en Japón.",
     "source": "Real Madrid"
+  },
+  {
+    "id": "tokyo-estadio-shibuya",
+    "name": "ESTADIO Shibuya",
+    "city": "Tokyo",
+    "zone": "Shibuya",
+    "address": "Shibuya Football Tower B1F, 3-10 Udagawacho, Shibuya-ku, Tokyo",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 35.66252,
+    "lng": 139.69862,
+    "maps": "https://maps.google.com/?q=ESTADIO+Shibuya+Udagawacho+3-10",
+    "tags": [
+      "football",
+      "rugby"
+    ],
+    "bestFor": "football",
+    "notes": "Football bar (dining & bar ESTADIO) near Shibuya Station, with two big screens. Hosts watch parties such as FUSIO Japan's Rome derby night (ticket with 2 drinks and a food plate).",
+    "notesEs": "Bar futbolero (dining & bar ESTADIO) junto a la estación de Shibuya, con dos pantallas grandes. Acoge quedadas como la del derbi de Roma de FUSIO Japan (entrada con 2 bebidas y un plato).",
+    "source": "Instagram @fusio_japan; Tabelog",
+    "instagram": "@fusio_japan",
+    "confirmedMatches": ["2026-12-13|Lazio|Roma"]
+  },
+  {
+    "id": "lahore-artisan-gulberg",
+    "name": "Artisan Coffee Roaster (Gulberg)",
+    "city": "Lahore",
+    "zone": "Gulberg",
+    "address": "34-P Mushtaq Ahmed Gurmani Rd, Block P, Gulberg II, Lahore, Pakistan",
+    "sports": [
+      "football"
+    ],
+    "lat": 31.52319,
+    "lng": 74.35313,
+    "maps": "https://maps.google.com/?q=Artisan+Coffee+Roaster+Gulberg+Lahore",
+    "tags": [
+      "football",
+      "cafe"
+    ],
+    "bestFor": "football",
+    "notes": "Coffee house in Gulberg that screens big European matches live, with a ticketed entry (e.g. 500 PKR for Champions League nights).",
+    "notesEs": "Cafetería de Gulberg que retransmite en directo los grandes partidos europeos, con entrada de pago (p. ej. 500 PKR en noches de Champions).",
+    "source": "Instagram @artisancoffeeroasterpk",
+    "instagram": "@artisancoffeeroasterpk",
+    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City"]
   },
   {
     "id": "newcastle-tokyo-2nd-half",
@@ -18437,6 +18526,60 @@
     "confirmedMatches": ["2026-12-12|Manchester City|Chelsea"]
   },
   {
+    "id": "barca-bali-indobarca-opa-tjinra",
+    "name": "Indobarca Bali (Kedai Opa Tjinra)",
+    "city": "Denpasar",
+    "zone": "Imam Bonjol",
+    "address": "Kedai Opa Tjinra, Jl. Imam Bonjol, Denpasar, Bali, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -8.69198,
+    "lng": 115.18892,
+    "maps": "https://maps.google.com/?q=Kedai+Opa+Tjinra+Imam+Bonjol+Denpasar",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Indobarca Chapter Bali, Barça supporters club. Screenings (nonton bareng) at Kedai Opa Tjinra on Jl. Imam Bonjol; dress code Barça or Indobarca home shirt. Approximate pin (street).",
+    "notesEs": "Indobarca Chapter Bali, peña del Barça. Retransmisiones (nonton bareng) en Kedai Opa Tjinra, en Jl. Imam Bonjol; código de vestimenta: camiseta del Barça o de Indobarca. Ubicación aproximada (calle).",
+    "source": "Instagram @indobarca_bali",
+    "instagram": "@indobarca_bali",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City"]
+  },
+  {
+    "id": "barca-yogyakarta-indobarca-pasir-putih",
+    "name": "Indobarca Jogja (Pasir Putih Resto, Sahid Raya Hotel)",
+    "city": "Yogyakarta",
+    "zone": "Babarsari",
+    "address": "Pasir Putih Resto, Sahid Raya Hotel & Convention, Jl. Babarsari No. 2, Janti, Caturtunggal, Depok, Sleman, Yogyakarta, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.77961,
+    "lng": 110.41301,
+    "maps": "https://maps.google.com/?q=Sahid+Raya+Hotel+Convention+Babarsari+Yogyakarta",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "Indobarca Chapter Jogja, Barça supporters club. Screenings (nonton bareng) at Pasir Putih Resto in the Sahid Raya Hotel; for late kick-offs doors open an hour before. Approximate pin (hotel).",
+    "notesEs": "Indobarca Chapter Jogja, peña del Barça. Retransmisiones (nonton bareng) en Pasir Putih Resto, en el Sahid Raya Hotel; en los partidos de madrugada abren una hora antes. Ubicación aproximada (hotel).",
+    "source": "Instagram @indobarca_jogja2",
+    "instagram": "@indobarca_jogja2",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City"]
+  },
+  {
     "id": "arsenal-bogor-kopi-nako",
     "name": "AIS Regional Bogor (Kopi Nako Bogor Selatan)",
     "venue": "bogor-kopi-nako-bogor-selatan",
@@ -19431,6 +19574,8 @@
   {
     "id": "forest-south-florida-waxys",
     "name": "Nottingham Forest South Florida SC (Waxy's Irish Pub)",
+    "venue": "fort-lauderdale-waxys-irish-pub",
+    "venueName": "Waxy's Irish Pub",
     "city": "Fort Lauderdale",
     "zone": "Florida",
     "address": "1095 SE 17th St, Fort Lauderdale, FL 33316 (Waxy's Irish Pub)",
@@ -19454,6 +19599,35 @@
     "team": "Nottingham Forest",
     "community": false,
     "confirmedMatches": ["2026-12-13|Sunderland|Nottingham Forest"]
+  },
+  {
+    "id": "leeds-south-florida-waxys",
+    "name": "Leeds United Miami-FTL / South Florida Whites (Waxy's Irish Pub)",
+    "venue": "fort-lauderdale-waxys-irish-pub",
+    "venueName": "Waxy's Irish Pub",
+    "city": "Fort Lauderdale",
+    "zone": "Florida",
+    "address": "1095 SE 17th St, Fort Lauderdale, FL 33316 (Waxy's Irish Pub)",
+    "sports": [
+      "football"
+    ],
+    "lat": 26.10061,
+    "lng": -80.13198,
+    "maps": "https://maps.google.com/?q=Waxy%27s+Irish+Pub+1095+SE+17th+St+Fort+Lauderdale",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United Miami-FTL supporters club (the South Florida Whites). Watch parties at Waxy's Irish Pub.",
+    "notesEs": "Leeds United Miami-FTL, peña del Leeds (los South Florida Whites). Ven los partidos en Waxy's Irish Pub.",
+    "source": "Instagram @lufcmiami_ftl",
+    "instagram": "@lufcmiami_ftl",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false,
+    "confirmedMatches": ["2026-12-12|Liverpool|Leeds"]
   },
   {
     "id": "arsenal-pune-antisocial",
@@ -19672,6 +19846,33 @@
     "instagram": "@legionpatriotacdmx",
     "isPena": true,
     "team": "New England Patriots",
+    "community": false,
+    "confirmedMatches": ["2026-12-11|New England Patriots|Minnesota Vikings"]
+  },
+  {
+    "id": "vikings-cdmx-los-tritones-napoles",
+    "name": "Skol Vikings CdMx (Los Tritones Nápoles)",
+    "city": "Mexico City",
+    "zone": "Nápoles",
+    "address": "Av. Insurgentes Sur 575, Col. Nápoles, Benito Juárez, Ciudad de México (Los Tritones, next to Metrobús La Piedad)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 19.3984,
+    "lng": -99.1718,
+    "maps": "https://maps.google.com/?q=Los+Tritones+Insurgentes+Sur+575+Napoles",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Minnesota Vikings games",
+    "notes": "Skol Vikings CdMx, Minnesota Vikings fan club in Mexico City (part of Skol Vikings México). Watch parties at Los Tritones Nápoles, a few metres from Metrobús La Piedad. Approximate pin.",
+    "notesEs": "Skol Vikings CdMx, club de aficionados de los Minnesota Vikings en Ciudad de México (de Skol Vikings México). Ven los partidos en Los Tritones Nápoles, a unos metros del Metrobús La Piedad. Ubicación aproximada.",
+    "source": "Instagram @skolvikingscdmx",
+    "instagram": "@skolvikingscdmx",
+    "isPena": true,
+    "team": "Minnesota Vikings",
     "community": false,
     "confirmedMatches": ["2026-12-11|New England Patriots|Minnesota Vikings"]
   },
@@ -20583,6 +20784,35 @@
     "team": "Liverpool",
     "community": false,
     "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+  },
+  {
+    "id": "arsenal-bandung-ludo-kiara-artha",
+    "name": "AIS Bandung (Ludo Sports Kitchen & Coffee)",
+    "venue": "bandung-ludo-sports-kitchen-coffee",
+    "venueName": "Ludo Sports Kitchen & Coffee",
+    "city": "Bandung",
+    "zone": "Kiara Artha Park",
+    "address": "Ludo Sports Kitchen & Coffee, Kiara Artha Park, Blok F&B 4 Kav. C21, Bandung, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.91646,
+    "lng": 107.64225,
+    "maps": "https://maps.google.com/?q=Ludo+Sports+Kitchen+Coffee+Kiara+Artha+Bandung",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Indonesia Supporters (AIS) Bandung. Screenings (nonbar) at Ludo Sports Kitchen & Coffee in Kiara Artha Park; tickets on the door (40K IDR with coffee, 50K with snack and soft drink). Approximate pin (Kiara Artha Park).",
+    "notesEs": "Arsenal Indonesia Supporters (AIS) Bandung, peña del Arsenal. Retransmisiones (nonbar) en Ludo Sports Kitchen & Coffee, en Kiara Artha Park; entrada en la puerta (40.000 IDR con café, 50.000 con snack y refresco). Ubicación aproximada (Kiara Artha Park).",
+    "source": "Instagram @ais.bdg",
+    "instagram": "@ais.bdg",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
   },
   {
     "id": "leeds-denver-dnvr-bar",
