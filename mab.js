@@ -227,6 +227,12 @@
     return v.kind === "pena" ? "blue" : "grey";
   }
 
+  // Approximate distance: "~350 m" under 1 km, "~1.2 km" under 10 km, "~14 km" beyond
+  function distLabel(d) {
+    if (d < 1) return "~" + Math.max(50, Math.round(d * 1000 / 50) * 50) + " m";
+    return "~" + (d < 10 ? d.toFixed(1) : Math.round(d)) + " km";
+  }
+
   // ---------- Card ----------
   function card(v, ctx, opts) {
     opts = opts || {};
@@ -243,7 +249,7 @@
       tags.push(page ? `<a class="mab-tag club" href="${link(page)}">🛡️ ${esc(label)}</a>` : `<span class="mab-tag club">🛡️ ${esc(label)}</span>`);
     });
     [...v.sports].forEach((s) => tags.push(`<span class="tag">${esc(t("sportName")[s] || s)}</span>`));
-    const dist = typeof v.distance === "number" && v.distance < 9000 ? `${v.distance.toFixed(1)} km · ` : "";
+    const dist = typeof v.near === "number" ? `<span class="mab-dist">${distLabel(v.near)}</span> · ` : "";
     const where = (v.barrio ? `<strong>${esc(v.barrio)}</strong> · ` : "") + esc(v.address || v.city);
     const note = opts.notes !== false && (LANG === "es" ? (v.notesEs || "") : v.notes);
     return `
@@ -266,10 +272,16 @@
   }
 
   // 1 confirmed, 2 sports bars in the centre, 3 supporters clubs and the metropolitan area; nearest first inside each group
-  // by: "state" (home) = 1 confirmed, 2 featured (when given), 3 official clubs, 4 sports bars; nearest first inside each group
-  function order(venues, ctx, from, by, featured) {
+  // by: "state" (home) = 1 confirmed, 2 featured (when given), 3 official clubs, 4 sports bars; nearest first inside each group.
+  // user = true when "from" is the visitor's location: then 1 confirmed and 2 every other venue, both nearest first,
+  // and each card shows the approximate distance (v.near).
+  function order(venues, ctx, from, by, featured, user) {
     const c = from || centre(venues);
-    venues.forEach((v) => { v.distance = c && v.lat != null ? km(c[0], c[1], v.lat, v.lng) : 9999; });
+    venues.forEach((v) => {
+      v.distance = c && v.lat != null ? km(c[0], c[1], v.lat, v.lng) : 9999;
+      v.near = user && v.distance < 9000 ? v.distance : null;
+    });
+    if (user) return venues.slice().sort((a, b) => (state(a, ctx) === "green" ? 0 : 1) - (state(b, ctx) === "green" ? 0 : 1) || a.distance - b.distance);
     const group = by === "state"
       ? (v) => { const s = state(v, ctx); return s === "green" ? 0 : (featured && featured.has(v.key) ? 1 : s === "blue" ? 2 : 3); }
       : (v) => state(v, ctx) === "green" ? 0 : (v.kind === "bar" && v.distance <= 8 ? 1 : 2);
@@ -331,7 +343,7 @@
     }
 
     function draw() {
-      const list = order(venues.filter((v) => matchesBase(v) && typeOk(v, st.type)), ctx, st.from, opts.orderBy, opts.featured);
+      const list = order(venues.filter((v) => matchesBase(v) && typeOk(v, st.type)), ctx, st.from, opts.orderBy, opts.featured, !!st.from);
       chips();
       $(`#${uid}-count`).textContent = t("count", list.length) + (st.from ? " · " + t("nearest") : "");
       $(`#${uid}-grid`).innerHTML = list.length ? list.slice(0, st.limit).map((v) => card(v, ctx, opts)).join("") : `<p class="mab-none">${t("none")}</p>`;

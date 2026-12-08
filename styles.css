@@ -294,3 +294,5 @@ a.mab-tag.club:hover { text-decoration: underline; }
 .langs a:hover { color: #fff; }
 .langs a.active, .langs button.active { background: var(--accent); color: #111; font-weight: 800; }
 @media (max-width: 720px) { .langs { margin-left: 0; } }
+
+.mab-dist { font-weight: 700; color: var(--text); white-space: nowrap; }
