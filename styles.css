@@ -242,7 +242,11 @@ a.mab-tag.club:hover { text-decoration: underline; }
 }
 
 /* ---- Home (index.html / es/index.html) ---- */
-.home-hero h1 { max-width: 760px; }
+/* Home H1: fluid size; one line on desktop, normal wrapping on mobile */
+.home-hero h1 { font-size: clamp(1.75rem, 3.2vw, 2.6rem); max-width: 100%; overflow-wrap: break-word; }
+@media (min-width: 768px) {
+  .home-hero h1 { white-space: nowrap; }
+}
 .home-search { display: flex; gap: 8px; max-width: 860px; margin-top: 20px; }
 .home-search input { flex: 1; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; font: inherit; font-size: 1.05rem; }
 .home-search button { background: var(--accent); color: #111; border: 0; border-radius: 12px; padding: 14px 20px; font: inherit; font-weight: 700; cursor: pointer; }
