@@ -838,6 +838,23 @@
     "date": "2026-12-09",
     "time": "20:00",
     "competition": "Champions League",
+    "city": "Columbus",
+    "page": "liverpool-vs-porto-in-columbus.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Liverpool|Porto",
+    "home": "Liverpool",
+    "away": "Porto",
+    "teams": [
+      "Liverpool",
+      "Porto"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
     "city": "Lagos",
     "page": "liverpool-vs-porto-in-lagos.html",
     "venues": 2,
@@ -1093,6 +1110,23 @@
     "page": "liverpool-vs-leeds-in-chicago.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-12|Liverpool|Leeds",
+    "home": "Liverpool",
+    "away": "Leeds",
+    "teams": [
+      "Liverpool",
+      "Leeds United"
+    ],
+    "date": "2026-12-12",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "Columbus",
+    "page": "liverpool-vs-leeds-in-columbus.html",
+    "venues": 2,
+    "confirmed": 0,
     "noindex": true
   },
   {
