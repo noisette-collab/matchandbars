@@ -28,7 +28,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from generate_team_city import CITY_TZ, TEAMS, slugify, team_page_file  # noqa: E402
-from prerender_places import card, esc, json_ld  # noqa: E402
+from prerender_places import esc, group_venues, json_ld, venue_card  # noqa: E402
 from club_terms import club_word  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -206,7 +206,7 @@ def section(title, items, city_page):
     if not items:
         return ""
     return (f'\n    <div class="section-head"><h2>{title}</h2><p>{len(items)}</p></div>'
-            f'\n    <div class="grid">' + "".join(card(b, city_page) for b in items) + "\n    </div>")
+            f'\n    <div class="grid">' + "".join(venue_card(v, "en") for v in group_venues(items)) + "\n    </div>")
 
 
 def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played, indexable):
@@ -238,7 +238,7 @@ def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played,
             + '\n    <div id="mab-map" class="map"></div>'
             + section(f"Other sports bars in {esc(city)}", others[:MAX_OTHERS], True)
             + "\n    <p>" + " · ".join(links) + "</p>"
-            + json_ld(f"Where to watch {home} vs {away} in {city}", confirmed + home_clubs + away_clubs))
+            + json_ld(f"Where to watch {home} vs {away} in {city}", group_venues(confirmed + home_clubs + away_clubs)))
     event = {
         "@context": "https://schema.org", "@type": "SportsEvent", "name": f"{home} vs {away}",
         "startDate": kickoff(m).isoformat().replace("+00:00", "Z"),
@@ -256,7 +256,8 @@ def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played,
     played_html = ("\n      <p><strong>This match has already been played.</strong> Check the links below for the next one.</p>"
                    if played else "")
     out = TEMPLATE.format(
-        title=esc(title), desc=esc(desc), slug=slug, header=HEADER,
+        title=esc(title), desc=esc(desc), slug=slug,
+        header=re.sub(r'<div class="langs"[^>]*>.*?</div>', f'<div class="langs" aria-label="Language"><a href="/{slug}" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/" hreflang="es" lang="es">ES</a></div>', HEADER, flags=re.S),
         robots="" if indexable else '\n  <meta name="robots" content="noindex, follow" />',
         event_ld=json.dumps(event, ensure_ascii=False).replace("</", "<\\/"),
         competition=esc(comp), when=esc(local_when(m, city)), home=esc(home), away=esc(away), city=esc(city),
@@ -297,7 +298,9 @@ def main():
             if venues < MIN_VENUES:
                 continue
             used = ids | {b["id"] for b in home_clubs + away_clubs}
-            others = sorted([b for b in bars if b["city"] == city and b["id"] not in used],
+            used_venues = {b.get("venue") for b in confirmed + home_clubs + away_clubs if b.get("venue")}
+            others = sorted([b for b in bars if b["city"] == city and b["id"] not in used
+                             and b.get("venue", b["id"]) not in used_venues],
                             key=lambda b: (not b.get("featured"), bool(b.get("isPena"))))
             indexable = venues >= MIN_INDEX_VENUES and not played
             slug, out, venues = build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played, indexable)
