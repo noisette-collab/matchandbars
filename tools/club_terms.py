@@ -9,11 +9,13 @@ SPANISH = {"Barcelona", "Real Madrid", "Atlético Madrid", "Athletic Club", "Rea
 ARGENTINE = {"Boca Juniors", "River Plate"}
 
 
-def club_word(team, plural=True):
+def club_word(team, plural=True, lang="en"):
     if team == "Barcelona":
         return "penyes" if plural else "penya"
     if team in SPANISH:
         return "peñas" if plural else "peña"
     if team in ARGENTINE:
         return "consulados" if plural else "consulado"
+    if lang == "es":
+        return "peñas" if plural else "peña"
     return "supporters clubs" if plural else "supporters club"

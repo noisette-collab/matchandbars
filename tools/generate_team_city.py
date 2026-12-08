@@ -118,7 +118,8 @@ TEMPLATE = """<!DOCTYPE html>
   <section class="wrap" id="mab-places" data-team="{team}" data-label="{label}" data-city="{city}"></section>
   <footer><div class="wrap foot"><span>© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="places.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
   <script src="/track.js" defer></script>
 </body>
 </html>
@@ -141,19 +142,29 @@ def area(b, city):
     return ""
 
 
-def time_sentence(team, city):
+COUNTRY_ES = {"Spain": "España", "England": "Inglaterra", "Germany": "Alemania", "Argentina": "Argentina"}
+
+
+def time_sentence(team, city, lang="en", city_label=None):
     country, home_tz, kickoff = HOME[team]
     if city not in CITY_TZ:
         return ""
+    name = city_label or city
     now = datetime.now()
     diff = (now.astimezone(ZoneInfo(CITY_TZ[city])).utcoffset() - now.astimezone(ZoneInfo(home_tz)).utcoffset()).total_seconds() / 3600
-    if diff == 0:
-        return f" {city} is on the same clock as {country}, so {{label}} kick-off times need no conversion."
     h, m = map(int, kickoff.split(":"))
     local = (h * 60 + m + int(diff * 60)) % (24 * 60)
     hours = abs(int(diff))
-    return (f" {city} is usually {hours} hour{'s' if hours != 1 else ''} {'ahead of' if diff > 0 else 'behind'} {country},"
-            f" so a {kickoff} kick-off there is at {local // 60:02d}:{local % 60:02d} in {city}.")
+    if lang == "es":
+        pais = COUNTRY_ES.get(country, country)
+        if diff == 0:
+            return f" {name} tiene la misma hora que {pais}, así que los horarios del {{label}} no cambian."
+        return (f" {name} suele ir {hours} hora{'s' if hours != 1 else ''} {'por delante de' if diff > 0 else 'por detrás de'} {pais},"
+                f" así que un partido a las {kickoff} allí empieza a las {local // 60:02d}:{local % 60:02d} en {name}.")
+    if diff == 0:
+        return f" {name} is on the same clock as {country}, so {{label}} kick-off times need no conversion."
+    return (f" {name} is usually {hours} hour{'s' if hours != 1 else ''} {'ahead of' if diff > 0 else 'behind'} {country},"
+            f" so a {kickoff} kick-off there is at {local // 60:02d}:{local % 60:02d} in {name}.")
 
 
 def intro_text(team, city, label, clubs, others):

@@ -4,6 +4,7 @@
     "name": "Belushi's Canal Bar (Peña Rojiblanca Francesa)",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "19e arrondissement",
     "address": "159 Rue de Crimée, 75019 Paris",
     "sports": ["football"],
     "lat": 48.88859,
@@ -26,6 +27,7 @@
     "venueName": "Belushi's Gare du Nord",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "10e arrondissement",
     "address": "5 Rue de Dunkerque, 75010 Paris",
     "sports": ["football"],
     "lat": 48.87933,
@@ -48,6 +50,7 @@
     "venueName": "The Moose",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "6e arrondissement",
     "address": "16 Rue des Quatre Vents, 75006 Paris",
     "sports": ["football"],
     "lat": 48.85179,
@@ -68,6 +71,7 @@
     "name": "Café Oz Châtelet (Atlético fans Paris)",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "1er arrondissement",
     "address": "18 Rue Saint-Denis, 75001 Paris",
     "sports": ["football"],
     "lat": 48.85936,
@@ -88,6 +92,7 @@
     "name": "The Long Hop (Atlético fans Paris)",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "5e arrondissement",
     "address": "25 Rue Frédéric Sauton, 75005 Paris",
     "sports": ["football"],
     "lat": 48.85049,
@@ -110,6 +115,7 @@
     "venueName": "Corcoran's Grands Boulevards",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "2e arrondissement",
     "address": "23 Boulevard Poissonnière, 75002 Paris",
     "sports": ["football"],
     "lat": 48.87109,
@@ -218,6 +224,7 @@
     "name": "The Sheephaven Bay (Peña Atlética Britannia)",
     "city": "London",
     "zone": "Europe",
+    "barrio": "Chalk Farm",
     "address": "2 Mornington Street, Camden Town, London NW1 7QD",
     "sports": ["football"],
     "lat": 51.53519,
@@ -258,6 +265,7 @@
     "name": "Long Arm Brewery & Tap Room (Atlético fans London)",
     "city": "London",
     "zone": "Europe",
+    "barrio": "Finsbury",
     "address": "20-26 Worship Street, London EC2A 2DX",
     "sports": ["football"],
     "lat": 51.52198,
@@ -278,6 +286,7 @@
     "name": "Beechwood Sports Pub & Kitchen (Atlético fans London)",
     "city": "London",
     "zone": "Europe",
+    "barrio": "Shoreditch",
     "address": "1A Principal Place, Worship Street, London EC2A 2FA",
     "sports": ["football"],
     "lat": 51.5235,
@@ -298,6 +307,7 @@
     "name": "Goldwood Sports Pub & Kitchen (Atlético fans London)",
     "city": "London",
     "zone": "Europe",
+    "barrio": "Bank",
     "address": "30 Old Jewry, London EC2R 8DQ",
     "sports": ["football"],
     "lat": 51.51446,
@@ -318,6 +328,7 @@
     "name": "Redwood Sports Pub & Kitchen (Atlético fans London)",
     "city": "London",
     "zone": "Europe",
+    "barrio": "The Borough",
     "address": "Arch 15-16 London Bridge Station, London SE1 9SP",
     "sports": ["football"],
     "lat": 51.5050,
@@ -340,6 +351,7 @@
     "venueName": "Bat & Ball Covent Garden",
     "city": "London",
     "zone": "Europe",
+    "barrio": "Bloomsbury",
     "address": "50 Earlham Street, London WC2H 9LJ",
     "sports": ["football"],
     "lat": 51.51377,
@@ -362,6 +374,7 @@
     "venueName": "Famous Three Kings",
     "city": "London",
     "zone": "Europe",
+    "barrio": "West Kensington",
     "address": "171 North End Road, West Kensington, London W14 9NL",
     "sports": ["football"],
     "lat": 51.49073,
@@ -384,6 +397,7 @@
     "venueName": "The Brotherhood",
     "city": "Manchester",
     "zone": "Europe",
+    "barrio": "Civic Quarter",
     "address": "2 Mount Street, Manchester M2 5WQ",
     "sports": ["football"],
     "lat": 53.47862,
@@ -426,6 +440,7 @@
     "venueName": "FC Magnet Bar",
     "city": "Berlin",
     "zone": "Europe",
+    "barrio": "Mitte",
     "address": "Veteranenstraße 26, 10119 Berlin",
     "sports": ["football"],
     "lat": 52.53297,
@@ -446,6 +461,7 @@
     "name": "Kilkenny Irish Pub (Atlético fans Berlin)",
     "city": "Berlin",
     "zone": "Europe",
+    "barrio": "Mitte",
     "address": "Am Zwirngraben 17-20 (Hackescher Markt), 10178 Berlin",
     "sports": ["football"],
     "lat": 52.52244,
@@ -468,6 +484,7 @@
     "venueName": "Belushi's Alexanderplatz",
     "city": "Berlin",
     "zone": "Europe",
+    "barrio": "Mitte",
     "address": "Rosa-Luxemburg-Straße 41, 10178 Berlin",
     "sports": ["football"],
     "lat": 52.5268,
@@ -534,6 +551,7 @@
     "venueName": "Kilian's Irish Pub",
     "city": "Munich",
     "zone": "Europe",
+    "barrio": "Altstadt",
     "address": "Frauenplatz 11, 80331 Munich",
     "sports": ["football"],
     "lat": 48.13873,
@@ -554,6 +572,7 @@
     "name": "The Keg Bar (Atlético fans Munich)",
     "city": "Munich",
     "zone": "Europe",
+    "barrio": "Schwabing",
     "address": "Trautenwolfstraße 1, 80802 Munich",
     "sports": ["football"],
     "lat": 48.15809,
@@ -658,6 +677,7 @@
     "venueName": "Scholar's Lounge",
     "city": "Rome",
     "zone": "Europe",
+    "barrio": "Pigna",
     "address": "Via del Plebiscito, 101B, 00186 Roma",
     "sports": ["football"],
     "lat": 41.89625,
@@ -680,6 +700,7 @@
     "venueName": "The Highlander Pub",
     "city": "Rome",
     "zone": "Europe",
+    "barrio": "Trevi",
     "address": "Vicolo di San Biagio, 9, 00186 Roma",
     "sports": ["football"],
     "lat": 41.8985,
@@ -702,6 +723,7 @@
     "venueName": "Finnegan Irish Pub",
     "city": "Rome",
     "zone": "Europe",
+    "barrio": "Monti",
     "address": "Via Leonina, 66, 00184 Roma",
     "sports": ["football"],
     "lat": 41.89476,
@@ -825,6 +847,7 @@
     "name": "Unión Internacional de Peñas del Atlético de Madrid",
     "city": "Madrid",
     "zone": "Europe",
+    "barrio": "Salamanca",
     "address": "Calle Boncangel, 12 (Local), 28028 Madrid",
     "sports": ["football"],
     "lat": 40.4276,
@@ -845,6 +868,7 @@
     "name": "Peña Atlética Bar El Toledano",
     "city": "Madrid",
     "zone": "Europe",
+    "barrio": "Carabanchel",
     "address": "Calle de Jacinto Verdaguer, 13 (Carabanchel), 28019 Madrid",
     "sports": ["football"],
     "lat": 40.3958,
@@ -865,6 +889,7 @@
     "name": "Peña Atlética Peña Grande (Bar Las Cubas)",
     "city": "Madrid",
     "zone": "Europe",
+    "barrio": "Fuencarral-El Pardo",
     "address": "Avenida del Cardenal Herrera Oria, 254 (Fuencarral-El Pardo), 28035 Madrid",
     "sports": ["football"],
     "lat": 40.4807,
@@ -885,6 +910,7 @@
     "name": "Peña Atlética Villaverde (Bar El Frenazo)",
     "city": "Madrid",
     "zone": "Europe",
+    "barrio": "Villaverde",
     "address": "Calle Villastar, 26 (Villaverde), 28021 Madrid",
     "sports": ["football"],
     "lat": 40.34286,
@@ -905,6 +931,7 @@
     "name": "Peña Atlética Legazpi",
     "city": "Madrid",
     "zone": "Europe",
+    "barrio": "Arganzuela",
     "address": "Plaza General Maroto, 4 (Legazpi), 28045 Madrid",
     "sports": ["football"],
     "lat": 40.3939,
@@ -925,6 +952,7 @@
     "name": "Peña Atlética Bendita Locura (Riyadh Air Metropolitano)",
     "city": "Madrid",
     "zone": "Europe",
+    "barrio": "San Blas - Canillejas",
     "address": "Avenida de Luis Aragonés, 4 (zona sureste, junto a Puerta 41), 28022 Madrid",
     "sports": ["football"],
     "lat": 40.43508,
@@ -1005,6 +1033,7 @@
     "name": "Peña Atlético de Madrid de Barcelona (Bar-Restaurante SQ-47)",
     "city": "Barcelona",
     "zone": "Europe",
+    "barrio": "Sant Martí",
     "address": "Carrer de Sant Quintí, 47, 08041 Barcelona",
     "sports": ["football"],
     "lat": 41.41341,
@@ -1810,6 +1839,7 @@
     "name": "The Shamrock Irish Pub (German Reds Berlin)",
     "city": "Berlin",
     "zone": "Europe",
+    "barrio": "Mitte",
     "address": "Münzstraße 21, 10178 Berlin",
     "sports": ["football"],
     "lat": 52.52478,
@@ -1872,6 +1902,7 @@
     "name": "The Shamrock Irish Pub (German Reds Munich)",
     "city": "Munich",
     "zone": "Europe",
+    "barrio": "Schwabing",
     "address": "Trautenwolfstraße 6, 80802 Munich",
     "sports": ["football"],
     "lat": 48.1577,
@@ -1914,6 +1945,7 @@
     "name": "Blarney Irish Pub (German Toffees Berlin)",
     "city": "Berlin",
     "zone": "Europe",
+    "barrio": "Kreuzberg",
     "address": "Mehringdamm 64, 10961 Berlin",
     "sports": ["football"],
     "lat": 52.49088,
@@ -1934,6 +1966,7 @@
     "name": "The Irish Harp (German Toffees Berlin)",
     "city": "Berlin",
     "zone": "Europe",
+    "barrio": "Charlottenburg",
     "address": "Giesebrechtstraße 15, 10629 Berlin",
     "sports": ["football"],
     "lat": 52.50187,
@@ -1974,6 +2007,7 @@
     "name": "Ned Kelly's Australian Bar (German Toffees Munich)",
     "city": "Munich",
     "zone": "Europe",
+    "barrio": "Altstadt",
     "address": "Frauenplatz 11, 80331 Munich",
     "sports": ["football"],
     "lat": 48.13878,
@@ -2018,6 +2052,7 @@
     "venueName": "The Highlander Pub",
     "city": "Rome",
     "zone": "Europe",
+    "barrio": "Trevi",
     "address": "Vicolo di San Biagio 9, 00186 Rome",
     "sports": ["football"],
     "lat": 41.8985,
@@ -2040,6 +2075,7 @@
     "venueName": "Scholar's Lounge",
     "city": "Rome",
     "zone": "Europe",
+    "barrio": "Pigna",
     "address": "Via del Plebiscito 101B, 00186 Rome",
     "sports": ["football"],
     "lat": 41.89625,
@@ -2126,6 +2162,7 @@
     "venueName": "Finnegan Irish Pub",
     "city": "Rome",
     "zone": "Europe",
+    "barrio": "Monti",
     "address": "Via Leonina 66, 00184 Rome",
     "sports": ["football"],
     "lat": 41.89476,
@@ -2148,6 +2185,7 @@
     "venueName": "The Abbey Theatre",
     "city": "Rome",
     "zone": "Europe",
+    "barrio": "Parione",
     "address": "Via del Governo Vecchio 51, 00186 Rome",
     "sports": ["football"],
     "lat": 41.8983,
@@ -2228,6 +2266,7 @@
     "name": "The Auld Alliance (French Evertonians)",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "4e arrondissement",
     "address": "80 Rue François Miron, 75004 Paris",
     "sports": ["football"],
     "lat": 48.8555,
@@ -2248,6 +2287,7 @@
     "name": "The Pure Malt",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "4e arrondissement",
     "address": "4 Rue Caron, 75004 Paris",
     "sports": ["football"],
     "lat": 48.85504,
@@ -2270,6 +2310,7 @@
     "venueName": "The Frog & Rosbif",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "2e arrondissement",
     "address": "116 Rue Saint-Denis, 75002 Paris",
     "sports": ["football"],
     "lat": 48.8644,
@@ -2392,6 +2433,7 @@
     "name": "The Kop Bar (OLSC Paris)",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "18e arrondissement",
     "address": "123 Boulevard Ney, 75018 Paris",
     "sports": ["football"],
     "lat": 48.8975,
@@ -2412,6 +2454,7 @@
     "name": "The Lush Bar (OLSC France)",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "17e arrondissement",
     "address": "16 Rue des Dames, 75017 Paris",
     "sports": ["football"],
     "lat": 48.88516,
@@ -2434,6 +2477,7 @@
     "venueName": "Belushi's Gare du Nord",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "10e arrondissement",
     "address": "5 Rue de Dunkerque, 75010 Paris",
     "sports": ["football"],
     "lat": 48.8793,
@@ -2456,6 +2500,7 @@
     "venueName": "The Bombardier",
     "city": "Paris",
     "zone": "Europe",
+    "barrio": "5e arrondissement",
     "address": "2 Place du Panthéon, 75005 Paris",
     "sports": ["football"],
     "lat": 48.84686,
@@ -2935,6 +2980,7 @@
   "name": "NYC Bees (The Red Lion)",
   "city": "New York",
   "zone": "Greenwich Village",
+  "barrio": "NoHo",
   "address": "151 Bleecker St, New York, NY 10012 (The Red Lion)",
   "sports": ["football"],
   "lat": 40.72823,
@@ -3254,6 +3300,7 @@
   "name": "Yinzer Mob UK (Passyunk Avenue)",
   "city": "London",
   "zone": "Europe",
+  "barrio": "Waterloo",
   "address": "22 Leake St, London SE1 7NN (Passyunk Avenue Waterloo)",
   "sports": ["football"],
   "lat": 51.5030,
@@ -3355,6 +3402,7 @@
   "name": "Liverpool FC Supporters Club",
   "city": "Liverpool",
   "zone": "Europe",
+  "barrio": "Anfield",
   "address": "212 Lower Breck Road, Anfield, Liverpool L6 0AQ",
   "sports": ["football"],
   "lat": 53.4279,
@@ -3375,6 +3423,7 @@
   "name": "The Sandon Complex",
   "city": "Liverpool",
   "zone": "Europe",
+  "barrio": "Anfield",
   "address": "166-182 Oakfield Road, Anfield, Liverpool L4 0UH",
   "sports": ["football"],
   "lat": 53.4310,
@@ -3395,6 +3444,7 @@
   "name": "Hotel Tia",
   "city": "Liverpool",
   "zone": "Europe",
+  "barrio": "Anfield",
   "address": "21 Anfield Road, Anfield, Liverpool L4 0TE",
   "sports": ["football"],
   "lat": 53.4315,
@@ -3415,6 +3465,7 @@
   "name": "The Slaughter House",
   "city": "Liverpool",
   "zone": "Europe",
+  "barrio": "Cavern Quarter",
   "address": "13-15 Fenwick Street, Liverpool L2 7LS",
   "sports": ["football"],
   "lat": 53.40562,
@@ -3435,6 +3486,7 @@
   "name": "Bierkeller Liverpool",
   "city": "Liverpool",
   "zone": "Europe",
+  "barrio": "Waterfront",
   "address": "6-8 Thomas Steers Way, Liverpool L1 8LW",
   "sports": ["football"],
   "lat": 53.3990,
@@ -3455,6 +3507,7 @@
   "name": "OLSC London (The Kings Arms Fulham)",
   "city": "London",
   "zone": "Europe",
+  "barrio": "Fulham",
   "address": "425 New Kings Road, Fulham, London SW6 4RN",
   "sports": ["football"],
   "lat": 51.4692,
@@ -3475,6 +3528,7 @@
   "name": "The Spread Eagle",
   "city": "London",
   "zone": "Europe",
+  "barrio": "Mayfair",
   "address": "8 Woodstock Street, Mayfair, London W1C 2AD",
   "sports": ["football"],
   "lat": 51.5145,
@@ -3497,6 +3551,7 @@
   "venueName": "Famous Three Kings",
   "city": "London",
   "zone": "Europe",
+  "barrio": "West Kensington",
   "address": "171 North End Road, West Kensington, London W14 9NL",
   "sports": ["football"],
   "lat": 51.49073,
@@ -3539,6 +3594,7 @@
   "venueName": "Triskel Tavern",
   "city": "Madrid",
   "zone": "Europe",
+  "barrio": "Centro",
   "address": "Calle de San Vicente Ferrer 3, Malasaña, 28004 Madrid",
   "sports": ["football"],
   "lat": 40.4255,
@@ -3561,6 +3617,7 @@
   "venueName": "Michael Collins",
   "city": "Barcelona",
   "zone": "Europe",
+  "barrio": "l'Eixample",
   "address": "Plaça de la Sagrada Família 4, 08013 Barcelona",
   "sports": ["football"],
   "lat": 41.4030,
@@ -3681,6 +3738,7 @@
   "name": "Manchester City OSC Dublin (Chaplin's Bar)",
   "city": "Dublin",
   "zone": "Europe",
+  "barrio": "Dublin 2",
   "address": "1-2 Hawkins Street, Dublin 2, D02 K590, Ireland",
   "sports": ["football"],
   "lat": 53.3462,
@@ -3761,6 +3819,7 @@
   "name": "Manchester City OSC Paris (The Bootleg Bar)",
   "city": "Paris",
   "zone": "Europe",
+  "barrio": "11e arrondissement",
   "address": "55 Rue de la Roquette, 75011 Paris, France",
   "sports": ["football"],
   "lat": 48.85598,
@@ -3801,6 +3860,7 @@
   "name": "Manchester City OSC Northenden (Northenden Social Club)",
   "city": "Manchester",
   "zone": "Europe",
+  "barrio": "Northenden",
   "address": "412 Palatine Road, Northenden, Manchester M22 4JT",
   "sports": ["football"],
   "lat": 53.4070,
@@ -3861,6 +3921,7 @@
   "name": "Manchester City OSC Town Centre (The Church Inn)",
   "city": "Manchester",
   "zone": "Europe",
+  "barrio": "Gay Village",
   "address": "Chorlton Street, Manchester M1 3HN (The Church Inn / formerly Churchills)",
   "sports": ["football"],
   "lat": 53.4780,
@@ -3881,6 +3942,7 @@
   "name": "Manchester City OSC Office",
   "city": "Manchester",
   "zone": "Europe",
+  "barrio": "Old Trafford",
   "address": "Suite B, 493 Chester Road, Stretford, Manchester M16 9HF",
   "sports": ["football"],
   "lat": 53.4620,
@@ -3981,6 +4043,7 @@
   "name": "Manchester City OSC London (The Sekforde)",
   "city": "London",
   "zone": "Europe",
+  "barrio": "Clerkenwell",
   "address": "34 Sekforde Street, Farringdon, London EC1R 0HA (The Sekforde)",
   "sports": ["football"],
   "lat": 51.5243,
@@ -4188,6 +4251,7 @@
   "name": "Peña Bética Madrid en Verdiblanco (Las Rosas de Foz)",
   "city": "Madrid",
   "zone": "Spain",
+  "barrio": "San Blas - Canillejas",
   "address": "C. de Sofía, 50, local 3, 28022 Madrid (Las Rosas de Foz)",
   "sports": ["football"],
   "lat": 40.4235,
@@ -4249,6 +4313,7 @@
   "name": "Penya Blaugrana Amsterdam (PARCK aka Ping Pong Bar)",
   "city": "Amsterdam",
   "zone": "Europe",
+  "barrio": "Helmersbuurt",
   "address": "Overtoom 428, 1054 JV Amsterdam (PARCK aka Ping Pong Bar)",
   "sports": ["football"],
   "lat": 52.35998,
@@ -4412,6 +4477,7 @@
   "venueName": "Dunne's",
   "city": "Barcelona",
   "zone": "Spain",
+  "barrio": "Ciutat Vella",
   "address": "Via Laietana, 19, Barcelona (Dunne's Irish Bar & Restaurant)",
   "sports": ["football"],
   "lat": 41.3835,
@@ -4434,6 +4500,7 @@
   "venueName": "Flaherty's Irish Pub",
   "city": "Barcelona",
   "zone": "Spain",
+  "barrio": "Ciutat Vella",
   "address": "Plaça Joaquim Xirau, s/n, 08002 Barcelona (Flaherty's Irish Pub)",
   "sports": ["football"],
   "lat": 41.3773,
@@ -4746,6 +4813,7 @@
   "name": "The Winslow (Goodison)",
   "city": "Liverpool",
   "zone": "Europe",
+  "barrio": "Walton",
   "address": "31 Goodison Rd, Liverpool L4 4EH (The Winslow Hotel)",
   "sports": ["football"],
   "lat": 53.4385,
@@ -4766,6 +4834,7 @@
   "name": "Hans Tours (The Denbigh Castle)",
   "city": "Liverpool",
   "zone": "Europe",
+  "barrio": "Pride Quarter",
   "address": "10 Hackins Hey, Liverpool L2 2AW (The Denbigh Castle)",
   "sports": ["football"],
   "lat": 53.40792,
@@ -4786,6 +4855,7 @@
   "name": "The Ruleteros Society (Ship and Mitre)",
   "city": "Liverpool",
   "zone": "Europe",
+  "barrio": "Pride Quarter",
   "address": "133 Dale St, Liverpool L2 2JH (Ship and Mitre)",
   "sports": ["football"],
   "lat": 53.40969,
@@ -4806,6 +4876,7 @@
   "name": "The County Road Bobblers (Blue Base / Bernie Mays)",
   "city": "Liverpool",
   "zone": "Europe",
+  "barrio": "Walton",
   "address": "195 County Rd, Liverpool L4 5PB (Blue Base / Bernie Mays)",
   "sports": ["football"],
   "lat": 53.4395,
@@ -4826,6 +4897,7 @@
   "name": "Blue Barbecue Supporters Group (The Clock)",
   "city": "Liverpool",
   "zone": "Europe",
+  "barrio": "Kirkdale",
   "address": "167 Walton Rd, Liverpool L4 4AH (The Clock)",
   "sports": ["football"],
   "lat": 53.43562,
@@ -4846,6 +4918,7 @@
   "name": "Toffees In London (Fitzrovia Belle)",
   "city": "London",
   "zone": "Europe",
+  "barrio": "Fitzrovia",
   "address": "174 Tottenham Court Rd, London W1T 7NT (Fitzrovia Belle)",
   "sports": ["football"],
   "lat": 51.52251,
@@ -5086,6 +5159,7 @@
   "name": "Dublin Evertonians / Irish Toffees (Meagher's Bar)",
   "city": "Dublin",
   "zone": "Europe",
+  "barrio": "Dublin 1",
   "address": "3 Eden Quay, North City, Dublin 1, D01 W896 (Meagher's Bar)",
   "sports": ["football"],
   "lat": 53.34788,
@@ -5146,6 +5220,7 @@
   "name": "NYC Evertonians (Turnmill Bar)",
   "city": "New York",
   "zone": "USA",
+  "barrio": "Rose Hill",
   "address": "119 E 27th St, New York, NY 10016 (Turnmill Bar)",
   "sports": ["football"],
   "lat": 40.74245,
@@ -5639,6 +5714,7 @@
     "name": "L'Ovella Negra Poblenou",
     "city": "Barcelona",
     "zone": "Poblenou",
+    "barrio": "Sant Martí",
     "address": "Carrer de Zamora, 78",
     "sports": [
       "football"
@@ -5659,6 +5735,7 @@
     "name": "The George Payne",
     "city": "Barcelona",
     "zone": "Urquinaona",
+    "barrio": "l'Eixample",
     "address": "Plaça Urquinaona, 5",
     "sports": [
       "football",
@@ -5683,6 +5760,7 @@
     "name": "La Braceria Italiana",
     "city": "Barcelona",
     "zone": "Eixample",
+    "barrio": "l'Eixample",
     "address": "Carrer de València, 153, 08011 Barcelona",
     "sports": [
       "football"
@@ -5706,6 +5784,7 @@
     "name": "Belushi's Barcelona",
     "city": "Barcelona",
     "zone": "Plaça Catalunya",
+    "barrio": "l'Eixample",
     "address": "Carrer de Bergara, 3",
     "sports": [
       "football",
@@ -5730,6 +5809,7 @@
     "venueName": "Michael Collins",
     "city": "Barcelona",
     "zone": "Sagrada Família",
+    "barrio": "l'Eixample",
     "address": "Plaça Sagrada Família, 4",
     "sports": [
       "football",
@@ -5754,6 +5834,7 @@
     "venueName": "Flaherty's Irish Pub",
     "city": "Barcelona",
     "zone": "Drassanes",
+    "barrio": "Ciutat Vella",
     "address": "Plaça Joaquim Xirau, s/n, 08002 Barcelona",
     "sports": [
       "football",
@@ -5778,6 +5859,7 @@
     "name": "Wild Rover",
     "city": "Barcelona",
     "zone": "Raval",
+    "barrio": "Ciutat Vella",
     "address": "Carrer de Santa Mònica, 2",
     "sports": [
       "football",
@@ -5800,6 +5882,7 @@
     "name": "CocoVail Beer Hall",
     "city": "Barcelona",
     "zone": "Eixample",
+    "barrio": "l'Eixample",
     "address": "Carrer d'Aragó, 284",
     "sports": [
       "football",
@@ -5825,6 +5908,7 @@
     "name": "Sports Bar Ample",
     "city": "Barcelona",
     "zone": "Gòtic",
+    "barrio": "Ciutat Vella",
     "address": "Carrer Ample, 51",
     "sports": [
       "football",
@@ -5848,6 +5932,7 @@
     "venueName": "Dunne's",
     "city": "Barcelona",
     "zone": "Via Laietana",
+    "barrio": "Ciutat Vella",
     "address": "Via Laietana, 19",
     "sports": [
       "football",
@@ -5869,6 +5954,7 @@
     "name": "McCarthy's",
     "city": "Barcelona",
     "zone": "Via Laietana",
+    "barrio": "Ciutat Vella",
     "address": "Via Laietana, 44",
     "sports": [
       "football"
@@ -5888,6 +5974,7 @@
     "name": "The Fastnet",
     "city": "Barcelona",
     "zone": "Barceloneta",
+    "barrio": "Ciutat Vella",
     "address": "Pg. Joan de Borbó, 22",
     "sports": [
       "football"
@@ -5907,6 +5994,7 @@
     "name": "Grizzly 72",
     "city": "Barcelona",
     "zone": "Eixample",
+    "barrio": "l'Eixample",
     "address": "Gran Via, 586",
     "sports": [
       "football",
@@ -5928,6 +6016,7 @@
     "name": "Walkabout Temple",
     "city": "London",
     "zone": "Temple",
+    "barrio": "Covent Garden",
     "address": "11 Temple Place",
     "sports": [
       "football",
@@ -5954,6 +6043,7 @@
     "name": "Draft House Tower Bridge",
     "city": "London",
     "zone": "London Bridge",
+    "barrio": "Old Kent Road",
     "address": "Unit C, 1 Tower Bridge",
     "sports": [
       "football",
@@ -6019,6 +6109,7 @@
     "name": "The Libertine",
     "city": "London",
     "zone": "Old Street",
+    "barrio": "Hoxton",
     "address": "125 City Road",
     "sports": [
       "football"
@@ -6038,6 +6129,7 @@
     "name": "The Willow Walk",
     "city": "London",
     "zone": "Victoria",
+    "barrio": "Victoria",
     "address": "25 Wilton Road",
     "sports": [
       "football",
@@ -6061,6 +6153,7 @@
     "name": "Haze",
     "city": "London",
     "zone": "Shoreditch",
+    "barrio": "Shoreditch",
     "address": "348 Old Street",
     "sports": [
       "football"
@@ -6080,6 +6173,7 @@
     "name": "Porterhouse Covent Garden",
     "city": "London",
     "zone": "Covent Garden",
+    "barrio": "Covent Garden",
     "address": "21-22 Maiden Lane",
     "sports": [
       "football",
@@ -6124,6 +6218,7 @@
     "name": "The Irish House",
     "city": "London",
     "zone": "Leicester Square",
+    "barrio": "Covent Garden",
     "address": "29-31 Cranbourn Street",
     "sports": [
       "football",
@@ -6147,6 +6242,7 @@
     "name": "The Frog & Princess",
     "city": "Paris",
     "zone": "Saint-Germain",
+    "barrio": "6e arrondissement",
     "address": "9 Rue Princesse",
     "sports": [
       "football",
@@ -6172,6 +6268,7 @@
     "venueName": "The Frog & Rosbif",
     "city": "Paris",
     "zone": "2e",
+    "barrio": "2e arrondissement",
     "address": "116 Rue Saint-Denis",
     "sports": [
       "football",
@@ -6195,6 +6292,7 @@
     "venueName": "Belushi's Gare du Nord",
     "city": "Paris",
     "zone": "10e",
+    "barrio": "10e arrondissement",
     "address": "5 Rue de Dunkerque",
     "sports": [
       "football",
@@ -6221,6 +6319,7 @@
     "venueName": "The Bombardier",
     "city": "Paris",
     "zone": "Panthéon",
+    "barrio": "5e arrondissement",
     "address": "2 Place du Panthéon",
     "sports": [
       "football",
@@ -6242,6 +6341,7 @@
     "name": "O'Sullivan's By The Mill",
     "city": "Paris",
     "zone": "Montmartre",
+    "barrio": "18e arrondissement",
     "address": "1 Rue Caulaincourt",
     "sports": [
       "football",
@@ -6263,6 +6363,7 @@
     "name": "Corrigan's",
     "city": "Paris",
     "zone": "16e",
+    "barrio": "15e arrondissement",
     "address": "20 Boulevard de Grenelle",
     "sports": [
       "football",
@@ -6284,6 +6385,7 @@
     "name": "The Great Canadian",
     "city": "Paris",
     "zone": "9e",
+    "barrio": "2e arrondissement",
     "address": "4 Rue Volney",
     "sports": [
       "football",
@@ -6305,6 +6407,7 @@
     "name": "The Hideout",
     "city": "Paris",
     "zone": "11e",
+    "barrio": "11e arrondissement",
     "address": "23 Rue de Lappe",
     "sports": [
       "football"
@@ -6324,6 +6427,7 @@
     "name": "The Highlander",
     "city": "Paris",
     "zone": "6e",
+    "barrio": "6e arrondissement",
     "address": "8 Rue de Nevers",
     "sports": [
       "football",
@@ -6345,6 +6449,7 @@
     "name": "Bar Dix",
     "city": "Paris",
     "zone": "6e",
+    "barrio": "6e arrondissement",
     "address": "10 Rue de l'Odéon",
     "sports": [
       "football"
@@ -6364,6 +6469,7 @@
     "name": "Café du Commerce",
     "city": "Paris",
     "zone": "15e",
+    "barrio": "15e arrondissement",
     "address": "51 Rue du Commerce",
     "sports": [
       "football"
@@ -6383,6 +6489,7 @@
     "name": "James Joyce",
     "city": "Paris",
     "zone": "17e",
+    "barrio": "17e arrondissement",
     "address": "5 Passage Cardinet",
     "sports": [
       "football",
@@ -6404,6 +6511,7 @@
     "name": "Nexo27 Sport Bar",
     "city": "Madrid",
     "zone": "Barrio de las Letras",
+    "barrio": "Centro",
     "address": "Calle de Echegaray, 27, Centro, 28014 Madrid",
     "sports": [
       "football"
@@ -6429,6 +6537,7 @@
     "name": "James Joyce Irish Pub",
     "city": "Madrid",
     "zone": "Justicia",
+    "barrio": "Salamanca",
     "address": "C. de Alcalá, 59",
     "sports": [
       "football",
@@ -6454,6 +6563,7 @@
     "venueName": "The Irish Rover",
     "city": "Madrid",
     "zone": "Salamanca",
+    "barrio": "Tetuán",
     "address": "Av. de Brasil, 7",
     "sports": [
       "football",
@@ -6631,6 +6741,7 @@
     "name": "Kilkenny Irish Pub",
     "city": "Berlin",
     "zone": "Mitte",
+    "barrio": "Mitte",
     "address": "Am Zwirngraben (S-Bahnhof Hackescher Markt), 10178 Berlin",
     "sports": [
       "football",
@@ -6654,6 +6765,7 @@
     "venueName": "Belushi's Alexanderplatz",
     "city": "Berlin",
     "zone": "Mitte",
+    "barrio": "Mitte",
     "address": "Rosa-Luxemburg-Straße 41, 10178 Berlin",
     "sports": [
       "football",
@@ -6678,6 +6790,7 @@
     "venueName": "FC Magnet Bar",
     "city": "Berlin",
     "zone": "Mitte",
+    "barrio": "Mitte",
     "address": "Veteranenstraße 26",
     "sports": [
       "football"
@@ -6699,6 +6812,7 @@
     "venueName": "Blarney Pub",
     "city": "Berlin",
     "zone": "Kreuzberg",
+    "barrio": "Kreuzberg",
     "address": "Methfesselstraße 4, Berlin (Kreuzberg)",
     "sports": [
       "football"
@@ -6718,6 +6832,7 @@
     "name": "The Irish Pub Berlin",
     "city": "Berlin",
     "zone": "Friedrichshain",
+    "barrio": "Charlottenburg",
     "address": "Europa-Center, Tauentzienstraße, 10789 Berlin",
     "sports": [
       "football",
@@ -6739,6 +6854,7 @@
     "name": "The Lir",
     "city": "Berlin",
     "zone": "Moabit",
+    "barrio": "Hansaviertel",
     "address": "Flensburger Straße 7, Berlin (Moabit)",
     "sports": [
       "football",
@@ -6760,6 +6876,7 @@
     "name": "Country Cheers",
     "city": "Berlin",
     "zone": "Friedrichshain",
+    "barrio": "Friedrichshain",
     "address": "Karl-Marx-Allee 65, 10243 Berlin",
     "sports": [
       "football"
@@ -6779,6 +6896,7 @@
     "name": "Oscar Wilde Pub",
     "city": "Berlin",
     "zone": "Mitte",
+    "barrio": "Mitte",
     "address": "Friedrichstraße 112A, 10117 Berlin",
     "sports": [
       "football",
@@ -6800,6 +6918,7 @@
     "name": "Naumanns",
     "city": "Berlin",
     "zone": "Schöneberg",
+    "barrio": "Schöneberg",
     "address": "Wilhelm-Kabus-Straße 70",
     "sports": [
       "football"
@@ -6878,6 +6997,7 @@
     "venueName": "Scholar's Lounge",
     "city": "Rome",
     "zone": "Centro",
+    "barrio": "Pigna",
     "address": "Via del Plebiscito, 101B, Roma",
     "sports": [
       "football",
@@ -6901,6 +7021,7 @@
     "name": "The Druid's Den",
     "city": "Rome",
     "zone": "Monti",
+    "barrio": "Monti",
     "address": "Via di San Martino ai Monti, 28, Roma",
     "sports": [
       "football",
@@ -6922,6 +7043,7 @@
     "name": "Fiddler's Elbow",
     "city": "Rome",
     "zone": "San Lorenzo",
+    "barrio": "Monti",
     "address": "Via dell'Olmata, 43, Roma",
     "sports": [
       "football",
@@ -6943,6 +7065,7 @@
     "name": "Trinity College",
     "city": "Rome",
     "zone": "Pantheon",
+    "barrio": "Pigna",
     "address": "Via del Collegio Romano, 6, 00186 Roma",
     "sports": [
       "football",
@@ -6985,6 +7108,7 @@
     "venueName": "Finnegan Irish Pub",
     "city": "Rome",
     "zone": "Prati",
+    "barrio": "Monti",
     "address": "Via Leonina, 66, Roma",
     "sports": [
       "football",
@@ -7008,6 +7132,7 @@
     "venueName": "The Abbey Theatre",
     "city": "Rome",
     "zone": "Navona",
+    "barrio": "Parione",
     "address": "Via del Governo Vecchio, 51, Roma",
     "sports": [
       "football"
@@ -7122,6 +7247,7 @@
     "name": "The Tara",
     "city": "Amsterdam",
     "zone": "Centrum",
+    "barrio": "Burgwallen-Oude Zijde",
     "address": "Rokin 85-89, Amsterdam",
     "sports": [
       "football",
@@ -7145,6 +7271,7 @@
     "name": "The Three Sisters",
     "city": "Amsterdam",
     "zone": "Rembrandtplein",
+    "barrio": "Grachtengordel",
     "address": "Rembrandtplein 19, 1017 CT Amsterdam",
     "sports": [
       "football",
@@ -7166,6 +7293,7 @@
     "name": "Belushi's Amsterdam",
     "city": "Amsterdam",
     "zone": "De Wallen",
+    "barrio": "Burgwallen-Oude Zijde",
     "address": "Warmoesstraat 129",
     "sports": [
       "football",
@@ -7187,6 +7315,7 @@
     "name": "Coco's Outback",
     "city": "Amsterdam",
     "zone": "Rembrandtplein",
+    "barrio": "Grachtengordel",
     "address": "Thorbeckeplein 8-12",
     "sports": [
       "football",
@@ -7208,6 +7337,7 @@
     "name": "Satelliet Sportcafé",
     "city": "Amsterdam",
     "zone": "Leidseplein",
+    "barrio": "Centrum",
     "address": "Leidseplein 11",
     "sports": [
       "football"
@@ -7227,6 +7357,7 @@
     "name": "Plan B",
     "city": "Amsterdam",
     "zone": "Oud-West",
+    "barrio": "Oud-West",
     "address": "Overtoom 209",
     "sports": [
       "football"
@@ -7246,6 +7377,7 @@
     "name": "Molly Malone's",
     "city": "Amsterdam",
     "zone": "Centrum",
+    "barrio": "Burgwallen-Oude Zijde",
     "address": "Oudezijds Kolk 9",
     "sports": [
       "football",
@@ -7267,6 +7399,7 @@
     "name": "Excalibur Café",
     "city": "Amsterdam",
     "zone": "Centrum",
+    "barrio": "Burgwallen-Oude Zijde",
     "address": "Oudezijds Achterburgwal 48, 1012 DP Amsterdam",
     "sports": [
       "football"
@@ -7305,6 +7438,7 @@
     "name": "The Old Sailor",
     "city": "Amsterdam",
     "zone": "De Wallen",
+    "barrio": "Burgwallen-Oude Zijde",
     "address": "Oudezijds Achterburgwal 39A, 1012 BG Amsterdam",
     "sports": [
       "football"
@@ -7324,6 +7458,7 @@
     "name": "Bourbon Street",
     "city": "Amsterdam",
     "zone": "Leidseplein",
+    "barrio": "Centrum",
     "address": "Leidsekruisstraat 6-8, 1017 RH Amsterdam",
     "sports": [
       "football"
@@ -7343,6 +7478,7 @@
     "name": "Café Gollem",
     "city": "Amsterdam",
     "zone": "Centrum",
+    "barrio": "Centrum",
     "address": "Raamsteeg 4, 1012 VZ Amsterdam",
     "sports": [
       "football"
@@ -7387,6 +7523,7 @@
     "name": "River Bar",
     "city": "Dublin",
     "zone": "O'Connell Bridge",
+    "barrio": "Dublin 2",
     "address": "2-12 Aston Quay, Dublin",
     "sports": [
       "football",
@@ -7412,6 +7549,7 @@
     "name": "Murray's Bar",
     "city": "Dublin",
     "zone": "O'Connell Street",
+    "barrio": "Dublin 1",
     "address": "33-34 Upper O'Connell Street",
     "sports": [
       "football",
@@ -7435,6 +7573,7 @@
     "name": "The SinBin",
     "city": "Dublin",
     "zone": "Merrion Square",
+    "barrio": "Dublin 2",
     "address": "12 Clare Street, Dublin 2, D02 AX56",
     "sports": [
       "football",
@@ -7460,6 +7599,7 @@
     "name": "Doyle's Corner",
     "city": "Dublin",
     "zone": "Phibsborough",
+    "barrio": "Dublin 7",
     "address": "160-161 Phibsborough Road, Dublin 7",
     "sports": [
       "football"
@@ -7479,6 +7619,7 @@
     "name": "Slattery's",
     "city": "Dublin",
     "zone": "Capel Street",
+    "barrio": "Dublin 7",
     "address": "129 Capel Street, Dublin",
     "sports": [
       "football",
@@ -7542,6 +7683,7 @@
     "name": "The Palace Bar",
     "city": "Dublin",
     "zone": "Fleet Street",
+    "barrio": "Temple Bar",
     "address": "21 Fleet Street, Dublin 2",
     "sports": [
       "football"
@@ -7561,6 +7703,7 @@
     "name": "Grogan's",
     "city": "Dublin",
     "zone": "South William",
+    "barrio": "Dublin 2",
     "address": "15 South William Street, Dublin 2, D02 H336",
     "sports": [
       "football"
@@ -7580,6 +7723,7 @@
     "name": "Kehoe's",
     "city": "Dublin",
     "zone": "South Anne",
+    "barrio": "Dublin 2",
     "address": "9 South Anne Street, Dublin 2, D02 NY88",
     "sports": [
       "football",
@@ -7601,6 +7745,7 @@
     "name": "O'Donoghue's",
     "city": "Dublin",
     "zone": "Merrion Row",
+    "barrio": "Dublin 2",
     "address": "15 Merrion Row, Dublin 2",
     "sports": [
       "football",
@@ -7624,6 +7769,7 @@
     "venueName": "Kilian's Irish Pub",
     "city": "Munich",
     "zone": "Altstadt",
+    "barrio": "Altstadt",
     "address": "Frauenplatz 11, 80331 München",
     "sports": [
       "football",
@@ -7647,6 +7793,7 @@
     "name": "Andechser am Dom",
     "city": "Munich",
     "zone": "Altstadt",
+    "barrio": "Altstadt",
     "address": "Frauenplatz 7, 80331 München",
     "sports": [
       "football"
@@ -7666,6 +7813,7 @@
     "name": "Augustiner-Keller",
     "city": "Munich",
     "zone": "Maxvorstadt",
+    "barrio": "Maxvorstadt",
     "address": "Arnulfstraße 52",
     "sports": [
       "football"
@@ -7685,6 +7833,7 @@
     "name": "Hofbräukeller",
     "city": "Munich",
     "zone": "Haidhausen",
+    "barrio": "Haidhausen",
     "address": "Innere Wiener Straße 19, 81667 München",
     "sports": [
       "football"
@@ -7765,6 +7914,7 @@
     "name": "Holy Home",
     "city": "Munich",
     "zone": "Glockenbach",
+    "barrio": "Isarvorstadt",
     "address": "Reichenbachstraße 21, 80469 München",
     "sports": [
       "football"
@@ -7843,6 +7993,7 @@
     "name": "Park Café",
     "city": "Munich",
     "zone": "Maxvorstadt",
+    "barrio": "Maxvorstadt",
     "address": "Sophienstraße 7, 80333 München",
     "sports": [
       "football"
@@ -7862,6 +8013,7 @@
     "name": "The British Bar",
     "city": "Lisbon",
     "zone": "Cais do Sodré",
+    "barrio": "São Paulo",
     "address": "Rua Bernardino Costa, 52-54, 1200-052 Lisboa",
     "sports": [
       "football",
@@ -7946,6 +8098,7 @@
     "name": "Hennessy's Irish Pub",
     "city": "Lisbon",
     "zone": "Baixa",
+    "barrio": "Cais do Sodré",
     "address": "Cais do Sodré, 32-38, Lisboa",
     "sports": [
       "football",
@@ -7967,6 +8120,7 @@
     "name": "O'Gilín's",
     "city": "Lisbon",
     "zone": "Santos",
+    "barrio": "Cais do Sodré",
     "address": "Rua dos Remolares, 8, 1200-371 Lisboa",
     "sports": [
       "football"
@@ -7986,6 +8140,7 @@
     "name": "Casa Independente",
     "city": "Lisbon",
     "zone": "Intendente",
+    "barrio": "Anjos",
     "address": "Largo do Intendente Pina Manique, 45, 1100-285 Lisboa",
     "sports": [
       "football"
@@ -8024,6 +8179,7 @@
     "name": "Park Bar",
     "city": "Lisbon",
     "zone": "Príncipe Real",
+    "barrio": "Santa Catarina",
     "address": "Calçada do Combro, 58, 1200-123 Lisboa",
     "sports": [
       "football"
@@ -8043,6 +8199,7 @@
     "name": "Sky Bar Tivoli",
     "city": "Lisbon",
     "zone": "Avenida",
+    "barrio": "São José",
     "address": "Avenida da Liberdade, 185, 1269-050 Lisboa",
     "sports": [
       "football"
@@ -8062,6 +8219,7 @@
     "name": "Red Frog Speakeasy",
     "city": "Lisbon",
     "zone": "Avenida",
+    "barrio": "São José",
     "address": "Praça da Alegria, 66, Lisboa",
     "sports": [
       "football"
@@ -8081,6 +8239,7 @@
     "name": "Cervejaria Trindade",
     "city": "Lisbon",
     "zone": "Chiado",
+    "barrio": "Sacramento",
     "address": "Rua Nova da Trindade, 20, 1200-303 Lisboa",
     "sports": [
       "football"
@@ -8100,6 +8259,7 @@
     "name": "Legends Sports Bar",
     "city": "New York",
     "zone": "Financial District",
+    "barrio": "Tribeca",
     "address": "6 Murray Street",
     "sports": [
       "football",
@@ -8123,6 +8283,7 @@
     "name": "Stout NYC",
     "city": "New York",
     "zone": "Midtown",
+    "barrio": "Chelsea",
     "address": "133 W 33rd Street",
     "sports": [
       "football",
@@ -8145,6 +8306,7 @@
     "name": "Woodwork",
     "city": "New York",
     "zone": "Brooklyn",
+    "barrio": "Prospect Heights",
     "address": "583 Vanderbilt Ave",
     "sports": [
       "football",
@@ -8168,6 +8330,7 @@
     "venueName": "Smithfield Hall",
     "city": "New York",
     "zone": "Chelsea",
+    "barrio": "Chelsea",
     "address": "138 W 25th Street",
     "sports": [
       "football",
@@ -8194,6 +8357,7 @@
     "name": "Nevada Smith's",
     "city": "New York",
     "zone": "East Village",
+    "barrio": "East Village",
     "address": "74 3rd Avenue",
     "sports": [
       "football"
@@ -8213,6 +8377,7 @@
     "name": "Session 73",
     "city": "New York",
     "zone": "Upper East Side",
+    "barrio": "Lenox Hill",
     "address": "1359 1st Avenue",
     "sports": [
       "football",
@@ -8234,6 +8399,7 @@
     "name": "Slate NY",
     "city": "New York",
     "zone": "Flatiron",
+    "barrio": "Flatiron District",
     "address": "54 W 21st Street",
     "sports": [
       "football",
@@ -8255,6 +8421,7 @@
     "name": "Bounce Sporting Club",
     "city": "New York",
     "zone": "Flatiron",
+    "barrio": "Flatiron District",
     "address": "55 W 21st Street",
     "sports": [
       "nfl",
@@ -8276,6 +8443,7 @@
     "name": "The Iron Horse",
     "city": "New York",
     "zone": "Financial District",
+    "barrio": "Seaport",
     "address": "32 Cliff Street",
     "sports": [
       "football",
@@ -8297,6 +8465,7 @@
     "name": "Jack Demsey's",
     "city": "New York",
     "zone": "Midtown",
+    "barrio": "Herald Square",
     "address": "35 W 33rd Street",
     "sports": [
       "football",
@@ -8318,6 +8487,7 @@
     "name": "The Peculier Pub",
     "city": "New York",
     "zone": "West Village",
+    "barrio": "NoHo",
     "address": "145 Bleecker Street",
     "sports": [
       "football"
@@ -8337,6 +8507,7 @@
     "name": "The Stand",
     "city": "New York",
     "zone": "Midtown",
+    "barrio": "Union Square",
     "address": "116 E 16th Street",
     "sports": [
       "football",
@@ -8358,6 +8529,7 @@
     "name": "The Lord's Tavern",
     "city": "London",
     "zone": "St John's Wood",
+    "barrio": "St. John's Wood",
     "address": "Lord's Cricket Ground, St John's Wood Road, London NW8 8QP",
     "sports": [
       "cricket",
@@ -8379,6 +8551,7 @@
     "name": "The Oval Tavern",
     "city": "London",
     "zone": "Kennington",
+    "barrio": "Oval",
     "address": "33 Kennington Oval",
     "sports": [
       "cricket",
@@ -8423,6 +8596,7 @@
     "name": "BOX Piccadilly",
     "city": "London",
     "zone": "Piccadilly",
+    "barrio": "Covent Garden",
     "address": "Unit B, 21-23 Shaftesbury Avenue, London W1D 7ED",
     "sports": [
       "nfl",
@@ -8445,6 +8619,7 @@
     "name": "Passyunk Avenue",
     "city": "London",
     "zone": "Fitzrovia",
+    "barrio": "Fitzrovia",
     "address": "80 Cleveland Street",
     "sports": [
       "nfl",
@@ -8469,6 +8644,7 @@
     "venueName": "The Moose",
     "city": "Paris",
     "zone": "Odéon",
+    "barrio": "6e arrondissement",
     "address": "16 Rue des Quatre Vents",
     "sports": [
       "nfl",
@@ -8495,6 +8671,7 @@
     "name": "Woodford",
     "city": "New York",
     "zone": "Midtown",
+    "barrio": "Tudor City",
     "address": "136 E 44th Street",
     "sports": [
       "nfl",
@@ -8519,6 +8696,7 @@
     "name": "Stout NYC FiDi",
     "city": "New York",
     "zone": "Financial District",
+    "barrio": "Financial District",
     "address": "90 John Street",
     "sports": [
       "nfl",
@@ -8542,6 +8720,7 @@
     "name": "Peña Madridista Juanito",
     "city": "Barcelona",
     "zone": "Sant Martí",
+    "barrio": "Sant Martí",
     "address": "Rambla de Guipúscoa, 120",
     "sports": [
       "football"
@@ -8565,6 +8744,7 @@
     "name": "Peña Madridista El Brujo",
     "city": "Madrid",
     "zone": "Villaverde",
+    "barrio": "Villaverde",
     "address": "Avenida de los Rosales, 94",
     "sports": [
       "football"
@@ -8587,6 +8767,7 @@
     "name": "Peña Madridista Vallecana",
     "city": "Madrid",
     "zone": "Vallecas",
+    "barrio": "Villa de Vallecas",
     "address": "Calle Sierra Vieja, 64",
     "sports": [
       "football"
@@ -8609,6 +8790,7 @@
     "name": "Peña Madridista Leganés",
     "city": "Madrid",
     "zone": "Leganés",
+    "barrio": "Escritores",
     "address": "Plaza de España, 20 (El Viejo Café)",
     "sports": [
       "football"
@@ -8654,6 +8836,7 @@
     "name": "Peña Madridista San Sebastián de los Reyes",
     "city": "Madrid",
     "zone": "San Sebastián de los Reyes",
+    "barrio": "Los Tempranales",
     "address": "Calle Dos de Mayo, 2",
     "sports": [
       "football"
@@ -8676,6 +8859,7 @@
     "name": "The Old Irish Pub",
     "city": "Barcelona",
     "zone": "El Gòtic",
+    "barrio": "Ciutat Vella",
     "address": "Rambla dels Caputxins, 31",
     "sports": [
       "football",
@@ -8698,6 +8882,7 @@
     "name": "My Bar Irish Pub",
     "city": "Barcelona",
     "zone": "El Gòtic",
+    "barrio": "Ciutat Vella",
     "address": "Carrer d'Escudellers, 8",
     "sports": [
       "football"
@@ -8719,6 +8904,7 @@
     "name": "Temple Bar Ferran",
     "city": "Barcelona",
     "zone": "El Gòtic",
+    "barrio": "Ciutat Vella",
     "address": "Carrer de Ferran, 6, 08002 Barcelona",
     "sports": [
       "football"
@@ -8759,6 +8945,7 @@
     "name": "4 Latas Poblenou",
     "city": "Barcelona",
     "zone": "Poblenou",
+    "barrio": "Sant Martí",
     "address": "Rambla del Poblenou, 125",
     "sports": [
       "football"
@@ -8778,6 +8965,7 @@
     "name": "4 Latas Hostafrancs",
     "city": "Barcelona",
     "zone": "Sants-Montjuïc",
+    "barrio": "Sants-Montjuïc",
     "address": "Carrer de Vilardell, 25",
     "sports": [
       "football"
@@ -8797,6 +8985,7 @@
     "name": "Aretapas",
     "city": "Barcelona",
     "zone": "El Clot",
+    "barrio": "Sant Martí",
     "address": "Carrer del Clot, 139",
     "sports": [
       "football"
@@ -8816,6 +9005,7 @@
     "name": "Dow Jones",
     "city": "Barcelona",
     "zone": "Eixample",
+    "barrio": "l'Eixample",
     "address": "Carrer del Bruc, 97",
     "sports": [
       "football"
@@ -8836,6 +9026,7 @@
     "name": "Lennox the Pub",
     "city": "Barcelona",
     "zone": "Sant Antoni",
+    "barrio": "l'Eixample",
     "address": "Carrer de Sepúlveda, 158",
     "sports": [
       "football",
@@ -8858,6 +9049,7 @@
     "name": "Sotavent",
     "city": "Barcelona",
     "zone": "Barceloneta",
+    "barrio": "Ciutat Vella",
     "address": "Carrer de l'Almirall Cervera, 6",
     "sports": [
       "football"
@@ -8878,6 +9070,7 @@
     "name": "La Taverna",
     "city": "Barcelona",
     "zone": "Gràcia",
+    "barrio": "Gràcia",
     "address": "Carrer de Mozart, 8",
     "sports": [
       "football"
@@ -8897,6 +9090,7 @@
     "name": "Bar Estadio",
     "city": "Barcelona",
     "zone": "Les Corts",
+    "barrio": "les Corts",
     "address": "Travessera de les Corts, 203",
     "sports": [
       "football"
@@ -8917,6 +9111,7 @@
     "name": "The Dubliner",
     "city": "Barcelona",
     "zone": "Eixample",
+    "barrio": "l'Eixample",
     "address": "Carrer d'Aribau, 125",
     "sports": [
       "football",
@@ -8938,6 +9133,7 @@
     "name": "The Black Horse",
     "city": "Barcelona",
     "zone": "Eixample",
+    "barrio": "l'Eixample",
     "address": "Carrer d'Aragó, 184",
     "sports": [
       "football"
@@ -8957,6 +9153,7 @@
     "name": "Paddy's Point",
     "city": "Barcelona",
     "zone": "Barceloneta",
+    "barrio": "Ciutat Vella",
     "address": "Carrer de la Maquinista, 16",
     "sports": [
       "football"
@@ -8976,6 +9173,7 @@
     "name": "Uptown Barcelona",
     "city": "Barcelona",
     "zone": "Eixample",
+    "barrio": "l'Eixample",
     "address": "Carrer de Provença, 236",
     "sports": [
       "football",
@@ -9069,6 +9267,7 @@
     "name": "Ben Tips",
     "city": "Barcelona",
     "zone": "Gràcia",
+    "barrio": "Gràcia",
     "address": "Avinguda de la República Argentina, 104",
     "sports": [
       "football"
@@ -9220,6 +9419,7 @@
     "venueName": "Corcoran's Grands Boulevards",
     "city": "Paris",
     "zone": "2nd arrondissement",
+    "barrio": "2e arrondissement",
     "address": "Corcoran's Grands Boulevards, 23 Boulevard Poissonnière",
     "sports": [
       "football"
@@ -9246,6 +9446,7 @@
     "name": "Peña Madridista NYC",
     "city": "New York",
     "zone": "Midtown",
+    "barrio": "Midtown South",
     "address": "The Playwright Irish Pub, 27 W 35th St",
     "sports": [
       "football"
@@ -9421,6 +9622,7 @@
     "name": "Peña Campamento",
     "city": "Madrid",
     "zone": "Campamento",
+    "barrio": "Latina",
     "address": "Campamento, Madrid",
     "sports": [
       "football"
@@ -9750,6 +9952,7 @@
     "name": "OLSC Brooklyn",
     "city": "New York",
     "zone": "Brooklyn",
+    "barrio": "Park Slope",
     "address": "The Monro Pub, Park Slope",
     "sports": [
       "football"
@@ -9819,6 +10022,7 @@
     "venueName": "Smithfield Hall",
     "city": "New York",
     "zone": "Chelsea",
+    "barrio": "Chelsea",
     "address": "Smithfield Hall, 138 W 25th St",
     "sports": [
       "football"
@@ -10665,6 +10869,7 @@
     "name": "Dahir al Yuzu Gastrobar",
     "city": "Barcelona",
     "zone": "Eixample",
+    "barrio": "l'Eixample",
     "address": "Carrer d'Enric Granados, 77",
     "sports": [
       "football"
@@ -10687,6 +10892,7 @@
     "name": "NAP (Neapolitan Authentic Pizza) Barceloneta",
     "city": "Barcelona",
     "zone": "Barceloneta",
+    "barrio": "Ciutat Vella",
     "address": "Carrer del Baluard, 69, 08003 Barcelona",
     "sports": [
       "football"
@@ -11442,6 +11648,7 @@
   "name": "Arsenal America NYC (O'Hanlon's)",
   "city": "New York",
   "zone": "USA",
+  "barrio": "East Village",
   "address": "349 E 14th St, New York, NY 10003",
   "sports": ["football"],
   "lat": 40.73177,
@@ -11462,6 +11669,7 @@
   "name": "Arsenal Supporters Club",
   "city": "London",
   "zone": "Finsbury Park",
+  "barrio": "Finsbury Park",
   "address": "154 St Thomas's Rd, Finsbury Park, London N4 2QP",
   "sports": ["football"],
   "lat": 51.5638,
@@ -11601,6 +11809,7 @@
   "venueName": "The Highlander Pub",
   "city": "Rome",
   "zone": "Europe",
+  "barrio": "Pigna",
   "address": "Vicolo di San Biagio 9, 00186 Roma (The Highlander Pub)",
   "sports": ["football"],
   "lat": 41.8985,
@@ -11618,6 +11827,7 @@
   "venueName": "Blarney Pub",
   "city": "Berlin",
   "zone": "Europe",
+  "barrio": "Kreuzberg",
   "address": "Methfesselstraße 4, 10965 Berlin (Blarney Irish Pub)",
   "sports": ["football"],
   "lat": 52.4895,
@@ -11771,6 +11981,7 @@
   "name": "Arsenal Supporters Club France",
   "city": "Paris",
   "zone": "Europe",
+  "barrio": "13e arrondissement",
   "address": "153 Rue du Chevaleret, 75013 Paris (The Lions Pub)",
   "sports": ["football"],
   "lat": 48.8325,
@@ -11786,6 +11997,7 @@
   "name": "Dublin Arsenal Supporters Club",
   "city": "Dublin",
   "zone": "Europe",
+  "barrio": "Dublin 2",
   "address": "1 Burgh Quay, Dublin 2, D02 F293 (River Bar)",
   "sports": ["football"],
   "lat": 53.34697,
@@ -11818,6 +12030,7 @@
   "name": "The Gunners Pub",
   "city": "London",
   "zone": "Finsbury Park",
+  "barrio": "Finsbury Park",
   "address": "204 Blackstock Rd, London N5 1EN",
   "sports": ["football"],
   "lat": 51.55896,
@@ -11840,6 +12053,7 @@
   "name": "The Twelve Pins",
   "city": "London",
   "zone": "Finsbury Park",
+  "barrio": "Stroud Green",
   "address": "263 Seven Sisters Rd, London N4 2DE",
   "sports": ["football"],
   "lat": 51.56489,
@@ -11860,6 +12074,7 @@
   "name": "The George Pub",
   "city": "London",
   "zone": "Holloway",
+  "barrio": "Finsbury Park",
   "address": "9 Eden Grove, London N7 8EE",
   "sports": ["football"],
   "lat": 51.5565,
@@ -11881,6 +12096,7 @@
   "name": "The Woodbine",
   "city": "London",
   "zone": "Finsbury Park",
+  "barrio": "Finsbury Park",
   "address": "215 Blackstock Rd, London N5 2LL",
   "sports": ["football"],
   "lat": 51.5618,
@@ -11985,6 +12201,7 @@
   "venueName": "Michael Collins",
   "city": "Barcelona",
   "zone": "Spain",
+  "barrio": "l'Eixample",
   "address": "Plaça Sagrada Família, 4, Barcelona (Michael Collins)",
   "sports": ["football"],
   "lat": 41.4030,
@@ -12007,6 +12224,7 @@
   "venueName": "The Irish Rover",
   "city": "Madrid",
   "zone": "Spain",
+  "barrio": "Tetuán",
   "address": "Avenida de Brasil, 7, 28020 Madrid (The Irish Rover)",
   "sports": ["football"],
   "lat": 40.45477,
@@ -12218,6 +12436,7 @@
     "name": "Penya Barcelonista Sants",
     "city": "Barcelona",
     "zone": "Carrer de Viladecans, 1-3",
+    "barrio": "Sants-Montjuïc",
     "address": "Carrer de Viladecans, 1-3",
     "sports": [
       "football"
@@ -12243,6 +12462,7 @@
     "name": "Penya Blaugrana Ciutat Comtal",
     "city": "Barcelona",
     "zone": "Carrer de Vilardell, 23",
+    "barrio": "Sants-Montjuïc",
     "address": "Carrer de Vilardell, 23",
     "sports": [
       "football"
@@ -12268,6 +12488,7 @@
     "name": "Penya Barcelonista Congrés",
     "city": "Barcelona",
     "zone": "Carrer de Pardo, 6",
+    "barrio": "Sant Andreu",
     "address": "Carrer de Pardo, 6",
     "sports": [
       "football"
@@ -12293,6 +12514,7 @@
     "name": "Penya Blanc i Blava de Sant Andreu",
     "city": "Barcelona",
     "zone": "Carrer Gran de Sant Andreu, 56",
+    "barrio": "Sant Andreu",
     "address": "Carrer Gran de Sant Andreu, 56",
     "sports": [
       "football"
@@ -12318,6 +12540,7 @@
     "name": "Peña Barcelonista Bon Pastor",
     "city": "Barcelona",
     "zone": "Carrer de Flix, 29",
+    "barrio": "Sant Andreu",
     "address": "Carrer de Flix, 29",
     "sports": [
       "football"
@@ -12343,6 +12566,7 @@
     "name": "Peña Barcelonista Poble Nou",
     "city": "Barcelona",
     "zone": "Carrer de Venero, 16",
+    "barrio": "Sant Martí",
     "address": "Carrer de Venero, 16",
     "sports": [
       "football"
@@ -12393,6 +12617,7 @@
     "name": "Peña Barcelonista Valdemoro",
     "city": "Madrid",
     "zone": "Calle General Martitegui, 39",
+    "barrio": "El Caracol",
     "address": "Calle General Martitegui, 39",
     "sports": [
       "football"
@@ -12418,6 +12643,7 @@
     "name": "Penya Barcelonista de Lisboa",
     "city": "Lisbon",
     "zone": "Travessa do Salitre, 1",
+    "barrio": "São José",
     "address": "Travessa do Salitre, 1",
     "sports": [
       "football"
@@ -12445,6 +12671,7 @@
     "venueName": "Smithfield Hall",
     "city": "New York",
     "zone": "138 West 25th Street",
+    "barrio": "Chelsea",
     "address": "138 West 25th Street",
     "sports": [
       "football"
@@ -12496,6 +12723,7 @@
     "name": "Peña Madridista Chamartín",
     "city": "Madrid",
     "zone": "Chamartín, Madrid",
+    "barrio": "Tetuán",
     "address": "Chamartín, Madrid",
     "sports": [
       "football"
@@ -12521,6 +12749,7 @@
     "name": "Peña Madridista de Vallecas",
     "city": "Madrid",
     "zone": "Vallecas, Madrid",
+    "barrio": "Vallecas",
     "address": "Vallecas, Madrid",
     "sports": [
       "football"
@@ -12771,6 +13000,7 @@
     "name": "Peña Madridista de Lisboa",
     "city": "Lisbon",
     "zone": "Lisboa, Portugal",
+    "barrio": "Pena",
     "address": "Lisboa, Portugal",
     "sports": [
       "football"
@@ -12821,6 +13051,7 @@
     "name": "Peña Madridista de Roma",
     "city": "Rome",
     "zone": "Roma, Italy",
+    "barrio": "Castro Pretorio",
     "address": "Roma, Italy",
     "sports": [
       "football"
@@ -13371,6 +13602,7 @@
     "name": "Peña Athletic Club Retiro",
     "city": "Madrid",
     "zone": "Retiro",
+    "barrio": "Retiro",
     "address": "Calle del Ángel Ganivet, 28, Retiro, Madrid",
     "sports": [
       "football"
@@ -13920,6 +14152,7 @@
     "venueName": "Football Factory at Legends",
     "city": "New York",
     "zone": "Midtown / Koreatown",
+    "barrio": "Herald Square",
     "address": "Football Factory at Legends, 6 W 33rd St, New York, NY 10001",
     "sports": [
       "football"
@@ -13953,6 +14186,7 @@
     "venueName": "Football Factory at Legends",
     "city": "New York",
     "zone": "Midtown / Koreatown",
+    "barrio": "Herald Square",
     "address": "Football Factory at Legends, 6 W 33rd St, New York, NY 10001",
     "sports": [
       "football"
@@ -13983,6 +14217,7 @@
     "name": "OLSC New York (11th Street Bar)",
     "city": "New York",
     "zone": "East Village",
+    "barrio": "Alphabet City",
     "address": "510 E 11th St",
     "sports": [
       "football"
@@ -14229,6 +14464,7 @@
     "venueName": "Smithfield Hall",
     "city": "New York",
     "zone": "Chelsea",
+    "barrio": "Chelsea",
     "address": "138 W 25th St",
     "sports": [
       "football"
@@ -14253,6 +14489,7 @@
     "name": "Barcelona Red Devils",
     "city": "Barcelona",
     "zone": "Centro",
+    "barrio": "Ciutat Vella",
     "address": "McCarthy’s Bar, Via Laietana 44",
     "sports": [
       "football"
@@ -14421,6 +14658,7 @@
     "name": "BOXPARK Liverpool",
     "city": "Liverpool",
     "zone": "Baltic Triangle",
+    "barrio": "Baltic Triangle",
     "address": "Cains Brewery Village, Beaufort St, L8 5XJ",
     "sports": [
       "football",
@@ -14441,6 +14679,7 @@
     "name": "The Long Shot",
     "city": "Liverpool",
     "zone": "Albert Dock",
+    "barrio": "Waterfront",
     "address": "Britannia Pavilion, Albert Dock, L3 4AD",
     "sports": [
       "football",
@@ -14461,6 +14700,7 @@
     "name": "Bierkeller / Shooters",
     "city": "Liverpool",
     "zone": "City Centre",
+    "barrio": "Cavern Quarter",
     "address": "6 Thomas Steers Way, Liverpool L1 8LW",
     "sports": [
       "football"
@@ -14480,6 +14720,7 @@
     "name": "Punch Tarmey’s",
     "city": "Liverpool",
     "zone": "Baltic Triangle",
+    "barrio": "Baltic Triangle",
     "address": "31 Grafton Street, Liverpool L8 5XJ",
     "sports": [
       "football"
@@ -14499,6 +14740,7 @@
     "name": "Einstein Bier Haus",
     "city": "Liverpool",
     "zone": "Concert Square",
+    "barrio": "Ropewalks",
     "address": "26 Fleet Street (Concert Square), Liverpool L1 4AN",
     "sports": [
       "football"
@@ -14518,6 +14760,7 @@
     "name": "Gravity Max",
     "city": "Liverpool",
     "zone": "Liverpool ONE",
+    "barrio": "Cavern Quarter",
     "address": "Liverpool ONE, Chavasse Park, Liverpool L1 3DF",
     "sports": [
       "football"
@@ -14537,6 +14780,7 @@
     "name": "Pogue Mahone",
     "city": "Liverpool",
     "zone": "Ropewalks",
+    "barrio": "Ropewalks",
     "address": "77 Seel Street, Liverpool L1 4BB",
     "sports": [
       "football"
@@ -14556,6 +14800,7 @@
     "name": "The Albert",
     "city": "Liverpool",
     "zone": "Sefton Park",
+    "barrio": "Dingle",
     "address": "66-68 Lark Lane, Aigburth, Liverpool L17 8UU",
     "sports": [
       "football"
@@ -14575,6 +14820,7 @@
     "name": "Hope & Anchor",
     "city": "Liverpool",
     "zone": "City Centre",
+    "barrio": "Knowledge Quarter",
     "address": "Maryland Street, Liverpool L1 9DE",
     "sports": [
       "football"
@@ -14594,6 +14840,7 @@
     "name": "McCooley’s",
     "city": "Liverpool",
     "zone": "Mathew Street",
+    "barrio": "Ropewalks",
     "address": "46-50 Wood Street, Liverpool L1 4AQ",
     "sports": [
       "football"
@@ -14613,6 +14860,7 @@
     "name": "Rileys",
     "city": "Liverpool",
     "zone": "City Centre",
+    "barrio": "St George's Quarter / Cultural Quarter",
     "address": "Grand Central, Bolton Street, Liverpool L3 5LX",
     "sports": [
       "football"
@@ -14632,6 +14880,7 @@
     "name": "The Cabbage Hall",
     "city": "Liverpool",
     "zone": "Near Anfield",
+    "barrio": "Anfield",
     "address": "20 Breck Road, Anfield, Liverpool L4 2RB",
     "sports": [
       "football"
@@ -14672,6 +14921,7 @@
     "name": "BOX Deansgate",
     "city": "Manchester",
     "zone": "Deansgate",
+    "barrio": "Civic Quarter",
     "address": "125 Deansgate, M3 2BY",
     "sports": [
       "football",
@@ -14692,6 +14942,7 @@
     "name": "Tib Street Tavern",
     "city": "Manchester",
     "zone": "Northern Quarter",
+    "barrio": "Northern Quarter",
     "address": "74 Tib St, M4 1LG",
     "sports": [
       "football",
@@ -14712,6 +14963,7 @@
     "name": "Shack",
     "city": "Manchester",
     "zone": "Northern Quarter",
+    "barrio": "Northern Quarter",
     "address": "69 High St",
     "sports": [
       "football"
@@ -14731,6 +14983,7 @@
     "name": "Black Cat Club",
     "city": "Manchester",
     "zone": "City Centre",
+    "barrio": "Central Retail District",
     "address": "43A Brown St",
     "sports": [
       "football"
@@ -14752,6 +15005,7 @@
     "venueName": "The Brotherhood",
     "city": "Manchester",
     "zone": "City Centre",
+    "barrio": "Civic Quarter",
     "address": "2 Mount St",
     "sports": [
       "football"
@@ -14771,6 +15025,7 @@
     "name": "Mulligans",
     "city": "Manchester",
     "zone": "City Centre",
+    "barrio": "Civic Quarter",
     "address": "12 Southgate, Manchester M3 3RB",
     "sports": [
       "football"
@@ -14790,6 +15045,7 @@
     "name": "Directors Box",
     "city": "Manchester",
     "zone": "City Centre",
+    "barrio": "Civic Quarter",
     "address": "37 Booth Street, Manchester M2 4AA",
     "sports": [
       "football"
@@ -14828,6 +15084,7 @@
     "name": "Sawyers Arms",
     "city": "Manchester",
     "zone": "Deansgate",
+    "barrio": "Spinningfields",
     "address": "144 Deansgate",
     "sports": [
       "football"
@@ -14866,6 +15123,7 @@
     "name": "The Crafty Pig",
     "city": "Manchester",
     "zone": "Northern Quarter",
+    "barrio": "Piccadilly",
     "address": "4 Oldham Street, Manchester M1 1JQ",
     "sports": [
       "football"
@@ -14924,6 +15182,7 @@
     "name": "Dubliners",
     "city": "Madrid",
     "zone": "Centro",
+    "barrio": "Centro",
     "address": "Calle de Espoz y Mina, 7 – 28012 Madrid",
     "sports": [
       "football"
@@ -14943,6 +15202,7 @@
     "name": "The Irish Corner",
     "city": "Madrid",
     "zone": "Ciudad Lineal",
+    "barrio": "Ciudad Lineal",
     "address": "Calle de Arturo Soria, 6 – 28027 Madrid",
     "sports": [
       "football"
@@ -14962,6 +15222,7 @@
     "name": "The Waterboy Sports Bar",
     "city": "Madrid",
     "zone": "Fuencarral",
+    "barrio": "Fuencarral",
     "address": "Calle Afueras a Valverde, 42 – 28034 Madrid",
     "sports": [
       "football"
@@ -14981,6 +15242,7 @@
     "name": "Beerhouse Chamberí",
     "city": "Madrid",
     "zone": "Chamberí",
+    "barrio": "Chamberí",
     "address": "Calle del Cardenal Cisneros, 16 – 28010 Madrid",
     "sports": [
       "football"
@@ -15000,6 +15262,7 @@
     "name": "87 Millas Sport Bar",
     "city": "Madrid",
     "zone": "Chamberí",
+    "barrio": "Chamberí",
     "address": "Calle de Galileo, 75 – 28015 Madrid",
     "sports": [
       "football"
@@ -15019,6 +15282,7 @@
     "name": "FRATINA Sport Bar",
     "city": "Madrid",
     "zone": "Chamberí",
+    "barrio": "Chamberí",
     "address": "Calle de Guzmán el Bueno, 56 – 28015 Madrid",
     "sports": [
       "football"
@@ -15038,6 +15302,7 @@
     "name": "O'Hara's Irish Club",
     "city": "Madrid",
     "zone": "Pozuelo",
+    "barrio": "Húmera",
     "address": "Vía de las Dos Castillas, 23 – 28224 Pozuelo de Alarcón (Madrid)",
     "sports": [
       "football"
@@ -15057,6 +15322,7 @@
     "name": "Pause&Play Sambil",
     "city": "Madrid",
     "zone": "Leganés",
+    "barrio": "Derechos Humanos",
     "address": "Calle Mondragón, s/n, local 219, C.C. Sambil – 28917 Leganés (Madrid)",
     "sports": [
       "football"
@@ -15095,6 +15361,7 @@
     "name": "Distrito 7 Sports & Drinks",
     "city": "Madrid",
     "zone": "Chamberí",
+    "barrio": "Chamberí",
     "address": "Calle de Gaztambide, 53 – 28015 Madrid",
     "sports": [
       "football"
@@ -15114,6 +15381,7 @@
     "name": "The Beer Temple",
     "city": "Madrid",
     "zone": "Tetuán",
+    "barrio": "Moncloa-Aravaca",
     "address": "Calle de Almansa, 85 – 28040 Madrid",
     "sports": [
       "football"
@@ -15135,6 +15403,7 @@
     "venueName": "Triskel Tavern",
     "city": "Madrid",
     "zone": "Malasaña",
+    "barrio": "Centro",
     "address": "Corredera Alta de San Pablo, 20 – 28004 Madrid",
     "sports": [
       "football"
@@ -15154,6 +15423,7 @@
     "name": "The Thirty Three Irish Pub",
     "city": "Madrid",
     "zone": "Salamanca",
+    "barrio": "Chamartín",
     "address": "Calle de Clara del Rey, 33 – 28002 Madrid",
     "sports": [
       "football"
@@ -15173,6 +15443,7 @@
     "name": "MacLaren's Irish & Sports Bar (López de Hoyos)",
     "city": "Madrid",
     "zone": "Hortaleza",
+    "barrio": "Hortaleza",
     "address": "Calle de López de Hoyos, 478 – 28043 Madrid",
     "sports": [
       "football"
@@ -15192,6 +15463,7 @@
     "name": "MacLaren's Irish & Sports Bar (Santiago de Compostela)",
     "city": "Madrid",
     "zone": "Fuencarral",
+    "barrio": "Fuencarral",
     "address": "Calle de Santiago de Compostela, 40 – 28034 Madrid",
     "sports": [
       "football"
@@ -15211,6 +15483,7 @@
     "name": "Irish City Sport Bar",
     "city": "Madrid",
     "zone": "Retiro",
+    "barrio": "Arganzuela",
     "address": "Calle de la Caridad, 7 – 28007 Madrid",
     "sports": [
       "football"
@@ -15230,6 +15503,7 @@
     "name": "Newbridge Irish Pub",
     "city": "Madrid",
     "zone": "Centro",
+    "barrio": "Centro",
     "address": "Calle de Bailén, 33 – 28005 Madrid",
     "sports": [
       "football"
@@ -15249,6 +15523,7 @@
     "name": "The Cavern Irish Pub",
     "city": "Madrid",
     "zone": "Centro",
+    "barrio": "Centro",
     "address": "Calle de Santiago, 1 – 28013 Madrid",
     "sports": [
       "football"
@@ -15268,6 +15543,7 @@
     "name": "O'Connell St",
     "city": "Madrid",
     "zone": "Centro",
+    "barrio": "Centro",
     "address": "Calle de Espoz y Mina, 7 – 28012 Madrid",
     "sports": [
       "football"
@@ -15287,6 +15563,7 @@
     "name": "La Fontana de Oro",
     "city": "Madrid",
     "zone": "Centro",
+    "barrio": "Centro",
     "address": "C. de la Victoria, 1, Centro, 28012 Madrid",
     "sports": [
       "football"
@@ -15306,6 +15583,7 @@
     "name": "The Clover Irish Tavern",
     "city": "Madrid",
     "zone": "Fuencarral",
+    "barrio": "Fuencarral",
     "address": "Calle del Valle de Pinares Llanos, 8 – 28035 Madrid",
     "sports": [
       "football"
@@ -15325,6 +15603,7 @@
     "name": "The Irish Temple",
     "city": "Madrid",
     "zone": "Moratalaz",
+    "barrio": "Moratalaz",
     "address": "Avenida de Moratalaz, 123 (posterior) – 28030 Madrid",
     "sports": [
       "football"
@@ -15344,6 +15623,7 @@
     "name": "The Leprechaun's",
     "city": "Madrid",
     "zone": "Fuencarral",
+    "barrio": "Fuencarral",
     "address": "Calle de Fermín Caballero, 6 – 28034 Madrid",
     "sports": [
       "football"
@@ -15363,6 +15643,7 @@
     "name": "Cavan Irish Tavern",
     "city": "Madrid",
     "zone": "Carabanchel",
+    "barrio": "Carabanchel",
     "address": "Avenida de Oporto, 86 – 28019 Madrid",
     "sports": [
       "football"
@@ -15382,6 +15663,7 @@
     "name": "The Towers Irish Pub",
     "city": "Madrid",
     "zone": "Arganzuela",
+    "barrio": "Arganzuela",
     "address": "P.º de los Olmos, 28, Arganzuela, 28005",
     "sports": [
       "football"
@@ -15401,6 +15683,7 @@
     "name": "The Handyman Tavern",
     "city": "Madrid",
     "zone": "Hortaleza",
+    "barrio": "Hortaleza",
     "address": "Carretera de Canillas, 142 – Madrid",
     "sports": [
       "football"
@@ -15420,6 +15703,7 @@
     "name": "Starbeers",
     "city": "Madrid",
     "zone": "La Latina",
+    "barrio": "Centro",
     "address": "Calle del Almendro, 8 – 28005 Madrid",
     "sports": [
       "football"
@@ -15439,6 +15723,7 @@
     "name": "Lucky Loser Sport Tavern",
     "city": "Madrid",
     "zone": "San Blas",
+    "barrio": "San Blas - Canillejas",
     "address": "C. Helsinki, 8, San Blas-Canillejas, 28022",
     "sports": [
       "football"
@@ -15458,6 +15743,7 @@
     "name": "QW Bar & Pub",
     "city": "Madrid",
     "zone": "Centro",
+    "barrio": "Centro",
     "address": "C. de Vergara, 12, Centro, 28013 Madrid",
     "sports": [
       "football"
@@ -15477,6 +15763,7 @@
     "name": "Champions Bar",
     "city": "Madrid",
     "zone": "San Blas",
+    "barrio": "San Blas - Canillejas",
     "address": "Av. de Aragón, 400, San Blas-Canillejas, 28022 Madrid",
     "sports": [
       "football"
@@ -15496,6 +15783,7 @@
     "name": "Ocean Rock Bar",
     "city": "Madrid",
     "zone": "Malasaña",
+    "barrio": "Centro",
     "address": "C. de San Vicente Ferrer, 27, Centro, 28004 Madrid",
     "sports": [
       "football"
@@ -15515,6 +15803,7 @@
     "name": "Collin's Irish Tavern",
     "city": "Madrid",
     "zone": "Chamberí",
+    "barrio": "Chamberí",
     "address": "C. de Sagasta, 26, Centro, 28004 Madrid",
     "sports": [
       "football"
@@ -15534,6 +15823,7 @@
     "name": "El Canalla Irish Pub & Sports Bar",
     "city": "Madrid",
     "zone": "Centro",
+    "barrio": "Centro",
     "address": "Plaza del Carmen, 3 – 28013 Madrid",
     "sports": [
       "football"
@@ -15553,6 +15843,7 @@
     "name": "Sports Pub Madrid – Malasaña",
     "city": "Madrid",
     "zone": "Malasaña",
+    "barrio": "Chamberí",
     "address": "11, Marques de Santa Ana Street, 28004 Madrid",
     "sports": [
       "football"
@@ -15572,6 +15863,7 @@
     "name": "Sports Pub Madrid – La Latina",
     "city": "Madrid",
     "zone": "La Latina",
+    "barrio": "Centro",
     "address": "Calle del Almendro, 9, Madrid 28005 (La Latina)",
     "sports": [
       "football"
@@ -15591,6 +15883,7 @@
     "name": "Pub&Go Atocha",
     "city": "Madrid",
     "zone": "Centro",
+    "barrio": "Centro",
     "address": "C. del Marqués de Toca, 6, Centro, 28012 Madrid",
     "sports": [
       "football"
@@ -15610,6 +15903,7 @@
     "name": "Pub&Go La Latina",
     "city": "Madrid",
     "zone": "La Latina",
+    "barrio": "Centro",
     "address": "C. de la Redondilla, 7, Centro, 28005 Madrid",
     "sports": [
       "football"
@@ -15629,6 +15923,7 @@
     "name": "F1 Arcade Madrid",
     "city": "Madrid",
     "zone": "Tetuán",
+    "barrio": "Tetuán",
     "address": "P.º de la Castellana, 103, Tetuán, 28046 Madrid",
     "sports": [
       "football"
@@ -15648,6 +15943,7 @@
     "name": "Freestyle Cantina",
     "city": "Madrid",
     "zone": "San Blas",
+    "barrio": "San Blas - Canillejas",
     "address": "Parque Comercial Las Rejas, C. de Navaridas, 9, 1ª Planta, San Blas-Canillejas, 28022 Madrid",
     "sports": [
       "football"
@@ -15667,6 +15963,7 @@
     "name": "Bar Akelarre",
     "city": "Madrid",
     "zone": "San Blas",
+    "barrio": "San Blas - Canillejas",
     "address": "C. de Nicolasa Gómez, 104, San Blas-Canillejas, 28022 Madrid",
     "sports": [
       "football"
@@ -15686,6 +15983,7 @@
     "name": "Cervecería Deportiva",
     "city": "Madrid",
     "zone": "Centro",
+    "barrio": "Centro",
     "address": "C. de las Veneras, 7, Centro, 28013 Madrid",
     "sports": [
       "football"
@@ -15705,6 +16003,7 @@
     "name": "Bar de Copas Ya te Digo",
     "city": "Madrid",
     "zone": "Alcobendas",
+    "barrio": "Valdelasfuentes",
     "address": "Calle Almería, 3 (también referenciado en Calle Isaac Albéniz, 52), 28100 Alcobendas, Madrid",
     "sports": [
       "football"
@@ -16033,6 +16332,7 @@
     "name": "The Sports Bar & Grill King's Cross",
     "city": "London",
     "zone": "King's Cross",
+    "barrio": "King's Cross",
     "address": "Unit 3, King's Boulevard, London N1C 4BU",
     "sports": [
       "football"
@@ -16054,6 +16354,7 @@
     "name": "Greenwood Victoria",
     "city": "London",
     "zone": "Victoria",
+    "barrio": "Victoria",
     "address": "170 Victoria Street, London SW1E 5LB",
     "sports": [
       "football"
@@ -16077,6 +16378,7 @@
     "venueName": "Bat & Ball Covent Garden",
     "city": "London",
     "zone": "Covent Garden",
+    "barrio": "Covent Garden",
     "address": "50 Earlham Street, London WC2H 9LA",
     "sports": [
       "football"
@@ -16098,6 +16400,7 @@
     "name": "Redwood Sports Pub",
     "city": "London",
     "zone": "London Bridge",
+    "barrio": "The Borough",
     "address": "London Bridge Station, London SE1 9SP",
     "sports": [
       "football"
@@ -16119,6 +16422,7 @@
     "name": "Belushi's London Bridge",
     "city": "London",
     "zone": "London Bridge",
+    "barrio": "The Borough",
     "address": "161 Borough High Street, London SE1 1HR",
     "sports": [
       "football"
@@ -16140,6 +16444,7 @@
     "name": "Nordic Bar",
     "city": "London",
     "zone": "Fitzrovia",
+    "barrio": "Mayfair",
     "address": "25 Newman Street, London W1T 1PN",
     "sports": [
       "football"
@@ -16161,6 +16466,7 @@
     "name": "Slug & Lettuce Canary Wharf",
     "city": "London",
     "zone": "Canary Wharf",
+    "barrio": "Canary Wharf",
     "address": "West India Quay, London E14 4AL",
     "sports": [
       "football"
@@ -16182,6 +16488,7 @@
     "name": "The Green Man Soho",
     "city": "London",
     "zone": "Soho",
+    "barrio": "Soho",
     "address": "57 Berwick Street, London W1F 8SR",
     "sports": [
       "football"
@@ -16203,6 +16510,7 @@
     "name": "Kings Sports Bar",
     "city": "London",
     "zone": "Leicester Square",
+    "barrio": "Covent Garden",
     "address": "Empire Casino, Leicester Square, London WC2H 7NA",
     "sports": [
       "football"
@@ -16226,6 +16534,7 @@
     "venueName": "Bat & Ball Covent Garden",
     "city": "London",
     "zone": "Covent Garden",
+    "barrio": "Bloomsbury",
     "address": "Bat & Ball, 50 Earlham Street, Covent Garden, London",
     "sports": [
       "football"
@@ -16615,6 +16924,7 @@
     "name": "Penya Blaugrana London (Bar&Co, Temple Pier)",
     "city": "London",
     "zone": "Temple",
+    "barrio": "Covent Garden",
     "address": "Bar&Co, Temple Pier, Victoria Embankment, London WC2R 2PN",
     "sports": [
       "football"
@@ -16756,6 +17066,7 @@
     "name": "Peña Madridista Brooklyn (McMahon's)",
     "city": "New York",
     "zone": "Brooklyn",
+    "barrio": "Park Slope",
     "address": "McMahon's, 39 5th Ave, Brooklyn, NY 11217",
     "sports": [
       "football"
@@ -17600,6 +17911,7 @@
     "name": "Consulado Boca Juniors Barcelona (Sonora Sport Tavern)",
     "city": "Barcelona",
     "zone": "Poblenou",
+    "barrio": "Sant Martí",
     "address": "Carrer de Pamplona, 96, Sant Martí, 08018 Barcelona (Sonora Sport Tavern)",
     "sports": [
       "football"
@@ -18614,6 +18926,7 @@
     "name": "The Long Acre (One United USA)",
     "city": "New York",
     "zone": "Times Square",
+    "barrio": "Manhattan",
     "address": "146 W 47th St, New York, NY 10036 (The Long Acre)",
     "sports": [
       "football"
@@ -18842,6 +19155,7 @@
     "name": "OLSC New York (The Grafton)",
     "city": "New York",
     "zone": "East Village",
+    "barrio": "East Village",
     "address": "126 1st Ave, New York, NY 10009 (The Grafton)",
     "sports": [
       "football"
@@ -19790,6 +20104,7 @@
     "name": "BOXPARK Shoreditch",
     "city": "London",
     "zone": "Shoreditch",
+    "barrio": "Shoreditch",
     "address": "2-10 Bethnal Green Rd, London E1 6GY",
     "sports": [
       "football",
@@ -19818,6 +20133,7 @@
     "name": "BOXPARK Wembley",
     "city": "London",
     "zone": "Wembley",
+    "barrio": "Preston",
     "address": "Olympic Way, Wembley, London HA9 0JT",
     "sports": [
       "football",
@@ -19873,6 +20189,7 @@
     "name": "Penya Blaugrana London (BOX Piccadilly)",
     "city": "London",
     "zone": "Soho",
+    "barrio": "Covent Garden",
     "address": "BOX Piccadilly, 21-23 Shaftesbury Avenue, London W1D 7EF",
     "sports": [
       "football"
@@ -20017,6 +20334,7 @@
     "name": "Penya Barcelonista Átha Cliath (The Woolshed)",
     "city": "Dublin",
     "zone": "Parnell Street",
+    "barrio": "Dublin 1",
     "address": "198-200 Parnell St, Dublin 1, D01 K5N8 (The Woolshed)",
     "sports": [
       "football"
@@ -20419,6 +20737,7 @@
     "name": "La Botticella",
     "city": "Rome",
     "zone": "Centro Storico",
+    "barrio": "Ponte",
     "address": "Via di Tor Millina 32, 00186 Roma",
     "sports": ["football", "nfl"],
     "lat": 41.8991714,
@@ -20436,6 +20755,7 @@
     "name": "Shamrock Irish Pub",
     "city": "Rome",
     "zone": "Monti",
+    "barrio": "Monti",
     "address": "Via del Colosseo 1, 00184 Roma",
     "sports": ["football"],
     "lat": 41.8932281,
@@ -20453,6 +20773,7 @@
     "name": "The Drunken Ship",
     "city": "Rome",
     "zone": "Centro Storico",
+    "barrio": "Parione",
     "address": "Campo de' Fiori, 00186 Roma",
     "sports": ["football", "nfl"],
     "lat": 41.8956937,
@@ -20470,6 +20791,7 @@
     "name": "Treffpunkt Sportsbar",
     "city": "Munich",
     "zone": "Schwabing",
+    "barrio": "Schwabing",
     "address": "Schleißheimer Straße 125, 80797 München",
     "sports": ["football", "nfl"],
     "lat": 48.1621039,
@@ -20487,6 +20809,7 @@
     "name": "Kennedy's Irish Pub",
     "city": "Munich",
     "zone": "Altstadt",
+    "barrio": "Altstadt",
     "address": "Sendlinger-Tor-Platz 11, 80336 München",
     "sports": ["football", "rugby", "nfl"],
     "lat": 48.1340666,
@@ -20504,6 +20827,7 @@
     "name": "Stadion an der Schleißheimer Straße",
     "city": "Munich",
     "zone": "Maxvorstadt",
+    "barrio": "Maxvorstadt",
     "address": "Schleißheimer Straße 82, 80797 München",
     "sports": ["football"],
     "lat": 48.1539415,
@@ -20521,6 +20845,7 @@
     "name": "Paulaner Bräuhaus",
     "city": "Munich",
     "zone": "Ludwigsvorstadt",
+    "barrio": "Ludwigsvorstadt",
     "address": "Kapuzinerplatz 5, 80337 München",
     "sports": ["football"],
     "lat": 48.1263395,

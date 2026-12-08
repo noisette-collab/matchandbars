@@ -191,3 +191,50 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; color: var(--m
 .bars-cta-go.big { display: inline-block; margin: 0; background: var(--accent); color: #111; font-size: 1.1rem; padding: 14px 22px; }
 .owner-mail { margin: 10px 0 0; font-size: .9rem; }
 .owner-mail a { color: var(--accent); }
+
+/* ---- Shared venue component (mab.js): 3 states, filters, cards, legend ---- */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.mab-filters { position: sticky; top: 80px; z-index: 5; background: #fff; padding: 10px 0 4px; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
+.mab-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.mab-chips .chip { color: #222; background: #fff; }
+.mab-chips .chip.on { background: #111; color: #fff; border-color: #111; }
+.mab-chips .chip:disabled { opacity: .45; cursor: default; }
+.mab-chips .n { font-size: .8em; opacity: .75; margin-left: 2px; }
+.mab-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.mab-row select, .mab-row input { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font: inherit; color: var(--text); }
+.mab-q { flex: 1; min-width: 200px; display: flex; }
+.mab-q input { flex: 1; min-width: 0; }
+.mab-near { background: #000; color: var(--accent); border: 1px solid #000; border-radius: 999px; padding: 9px 14px; font: inherit; font-weight: 600; cursor: pointer; }
+.mab-count { color: var(--muted); margin: 8px 0 0; font-size: .92rem; }
+.mab-grid { padding-bottom: 16px; }
+.mab-card { position: relative; border-left: 4px solid #9a9a9a; }
+.mab-card.st-blue { border-left-color: #3388ff; }
+.mab-card.st-green { border-left-color: #2ecc40; background: #f1fbef; }
+.mab-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.mab-head h3 { margin: 0; font-size: 1.08rem; }
+.mab-badge { flex-shrink: 0; font-size: .74rem; font-weight: 700; border-radius: 999px; padding: 3px 8px; background: #eee; color: #333; white-space: nowrap; }
+.mab-badge.st-blue { background: #e3edff; color: #1d4fa8; }
+.mab-badge.st-green { background: #dcf5d9; color: #17702a; }
+.mab-card .meta strong { color: var(--text); }
+.mab-card .meta a.mab-maplink { color: #111; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.mab-card .tags .tag { background: #f0f0f0; color: #333; }
+.mab-tag { font-size: .78rem; padding: 3px 8px; border-radius: 999px; text-decoration: none; }
+.mab-tag.bar { background: #fff4e0; color: #7a4a00; }
+.mab-tag.club { background: #e3edff; color: #1d4fa8; }
+a.mab-tag.club:hover { text-decoration: underline; }
+.mab-note { color: #444; font-size: .9rem; line-height: 1.45; margin: 0; }
+.mab-ig { margin: 0; font-size: .9rem; }
+.mab-ig a { color: #b1366b; text-decoration: none; font-weight: 600; }
+.mab-claim { margin: auto 0 0; padding-top: 6px; border-top: 1px dashed var(--line); font-size: .8rem; }
+.mab-claim a { color: var(--muted); text-decoration: none; }
+.mab-claim a:hover { color: #111; text-decoration: underline; }
+.mab-more-wrap { text-align: center; margin: 4px 0 40px; }
+.mab-more { background: #111; color: #fff; border: 0; border-radius: 999px; padding: 12px 20px; font: inherit; font-weight: 700; cursor: pointer; }
+.mab-none { color: var(--muted); }
+.mab-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: .86rem; color: #333; margin: -8px 0 16px; }
+.mab-dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; vertical-align: middle; }
+.glance.guide td:first-child { font-weight: 600; }
+@media (max-width: 720px) {
+  .mab-filters { top: 0; position: static; }
+  .mab-head { flex-direction: column; }
+}
