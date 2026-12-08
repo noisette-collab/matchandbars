@@ -3778,6 +3778,24 @@
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
 {
+  "id": "tenerife-murphys-fanabe",
+  "name": "Murphy's Irish Pub (Fañabé)",
+  "city": "Costa Adeje",
+  "zone": "Fañabé",
+  "address": "CC Litoral, Calle París s/n, Locales 75-76, 38660 Fañabé, Costa Adeje, Tenerife",
+  "sports": ["football"],
+  "lat": 28.0881,
+  "lng": -16.7365,
+  "maps": "https://maps.google.com/?q=Murphy's+Irish+Pub+CC+Litoral+Calle+Paris+Fañabé+Costa+Adeje",
+  "tags": ["football", "irish pub"],
+  "bestFor": "football",
+  "notes": "Irish pub on the Fañabé beachfront (G&T Hospitality) with several screens for big matches, including Champions League nights. Approximate pin on Calle París.",
+  "notesEs": "Pub irlandés en primera línea de Fañabé (G&T Hospitality) con varias pantallas para los grandes partidos, incluidas las noches de Champions. Ubicación aproximada en la calle París.",
+  "source": "Instagram @murphys_tenerife",
+  "instagram": "@murphys_tenerife",
+  "confirmedMatches": ["2026-12-08|Aston Villa|PSG", "2026-12-08|Barcelona|Manchester City", "2026-12-08|Manchester United|RB Leipzig"]
+},
+{
   "id": "city-mallorca",
   "name": "Manchester City OSC Mallorca (The Manchester Pub)",
   "city": "Palma de Mallorca",
