@@ -20,48 +20,43 @@ Directorio de bares deportivos y peñas (www.matchandbars.com). Web estática de
 ### 3. Rutas y enlaces
 - Recursos propios con rutas relativas o absolutas al sitio: `logo.jpg`, `/logo.jpg`, `styles.css`, `data/bars.json`, `images/…`.
 - Recursos externos siempre `https://`. **Nunca `http://`** (contenido mixto). Si un sitio externo no admite `https://`, quitar el enlace en lugar de usar `http://`.
-- Las rutas `fetch()` son relativas a la raíz (`data/bars.json`, `penyas.json`, `data/fixtures.json`).
+- Las rutas `fetch()` y los scripts propios van absolutos a la raíz (`/data/bars.json`, `/data/fixtures.json`, `/mab.js`), para que funcionen igual en `/es/`.
 
-### 4. Lógica de colores del mapa (NO modificar)
-Leyenda en `index.html` (`#map-legend`) y lógica en `app.js` + script inline de `index.html`:
-- **Azul** (`#3388ff`, marcador por defecto de Leaflet): ningún partido seleccionado.
-- **Gris** (`grayIcon`): partido seleccionado en `#match-select`, el local no está confirmado.
-- **Verde** (`greenIcon`, `#2ecc40`): local confirmado → `venueData.isPena && teams.includes(venueData.team)`.
-  - O bien el propio bar lo ha confirmado desde `for-bars.html` → `window.mabBarConfirmed(venueData.id, window.currentMatchKey)` (Supabase `match_confirmations`, solo fichas aprobadas en `bar_profiles`; clave `fecha|local|visitante`). Esquema en `supabase/bar-owners.sql`.
-  - O bien el bar lo ha anunciado públicamente (flyer, Instagram) → campo `"confirmedMatches": ["fecha|local|visitante"]` en `data/bars.json`; `app.js` crea `window.mabStaticConfirmed` y `community.js › mabBarConfirmed()` lo consulta.
-
-Piezas implicadas que deben seguir funcionando juntas:
-- `app.js › syncMap()` crea los marcadores con `options.venueData` (`isPena`, `team`, `name`, `community`).
-- `app.js › render()` ordena primero los confirmados y añade el ✓ verde usando `window.currentMatchTeams`.
-- `index.html › recolorMarkersByTeams()`, `normalizeTeamName()`, `greenIcon`, `grayIcon`.
-- Los nombres de `team` en `data/bars.json` deben coincidir con los valores normalizados de `normalizeTeamName()` (p. ej. `"Atlético Madrid"`, `"Barcelona"`).
-
-- `resetMarkersToDefault()` vuelve a azul (`new L.Icon.Default()`) al deseleccionar el partido.
-- `syncMap()` vuelve a aplicar `recolorMarkersByTeams()` tras recrear marcadores, para que filtrar/buscar con un partido seleccionado no pierda los colores.
-
-No cambiar colores, iconos, condiciones ni la leyenda salvo petición explícita.
-
-Otros usos de los mismos colores: `index.html` preselecciona el partido si la URL lleva `?match=fecha|local|visitante` (enlaces "Where to watch" de `places.js`, con `city=` en páginas de ciudad y equipo-en-ciudad). En `places.js › drawMap()` las páginas `{equipo}-in-{ciudad}` pintan en verde las peñas del equipo y los bares que han anunciado (`confirmedMatches`) alguno de sus próximos partidos, y en gris el resto de bares de la ciudad; las páginas de equipo usan el azul por defecto y, al acercar el mapa a una ciudad (zoom ≥ 10, `places.js › cityView()`), pasan a esos mismos colores: peñas y bares que anuncian un partido del equipo en verde, el resto de bares en gris. En las páginas de partido grande (`{local}-vs-{visitante}-in-{ciudad}`, `places.js › renderMatch()`) van en verde los bares que han anunciado el partido y las peñas de ambos equipos, y en gris el resto.
+### 4. Estados y colores de los locales (NO modificar sin petición explícita)
+Regla de 3 estados, la misma en tarjetas, leyenda y marcadores de todas las páginas (componente único en `mab.js` › `state()`, `card()`, `drawMap()`, `legend()`):
+- **Verde** (`#2ecc40`, pin `green`, badge 🟢): local confirmado. Con un partido elegido (`ctx.match`): peñas de cualquiera de los dos equipos (`isPena && team`), bares que lo anuncian (`confirmedMatches` en `data/bars.json`), bares que lo confirmaron en `for-bars` (Supabase `match_confirmations`, vía `window.mabBarConfirmed` o REST) o con confirmación de jornada vigente que lo cubre (Supabase `venue_confirmations`, desde `/admin-confirm`). Sin partido elegido: confirmación de jornada vigente o un partido anunciado/confirmado para hoy. En páginas de equipo (`ctx.keys`): bares que anuncian un próximo partido de ese equipo.
+- **Azul** (`#3388ff`, `L.Icon.Default`, badge 🔵): peña oficial / supporters club (el local aloja al menos un registro `isPena`).
+- **Gris** (pin `grey`, badge ⚪): bar deportivo.
+- Prioridad: verde > azul > gris. Las confirmaciones de jornada caducan solas (`expires_at`: finde → lunes 02:00, intersemanal/Champions → viernes 02:00, hora de Madrid); no hace falta ningún proceso para volver al color normal.
+- Agrupación: los registros de `bars.json` con el mismo `venue` son un único local (una tarjeta, un marcador) con todas sus insignias (🍺 bar + 🛡️ cada peña); `venueName` es el nombre del bar. Misma lógica en `mab.js › groupVenues()` y `tools/prerender_places.py › group_venues()`.
+- La home (`app.js`) mantiene `normalizeTeamName()` (nombres del selector → `team` de `bars.json`, p. ej. `"Atlético Madrid"`, `"Barcelona"`, `"Bayern"`), `CITY_CENTERS` y `window.currentMatchTeams` / `window.currentMatchKey` para `community.js`. `?match=fecha|local|visitante` preselecciona el partido.
 
 ### 5. Cabecera, navegación y pie consistentes
 Al modificar `<header class="top">`, `<nav>` o `<footer>`, aplicar el mismo cambio en **todos** los `.html` activos:
 - **Home y partidos:** `index.html`, `fixtures.html`
 - **Ciudades:** `barcelona`, `london`, `new-york`, `paris`, `madrid`, `dublin`, `berlin`, `rome`, `amsterdam`, `munich`, `lisbon`, `liverpool-city`, `manchester`
 - **Equipos:** `barca`, `realmadrid`, `boca`, `river`, `liverpool`, `manutd`, `bayern`, `arsenal`, `manchester-city`
-
-Manchester: la ciudad es `/manchester` (`manchester.html`) y el club Manchester City es `/manchester-city` (`manchester-city.html`); `/mancity` redirige 301 a `/manchester-city` y `/mancity-in-:city` a `/manchester-city-in-:city`.
 - **Guías:** `nfl-spain`, `nfl-france`, `laliga-china`, `india`
 
 **Ignorar plantillas antiguas:** `*base.html` (`amsterdambase`, `fixturesbase`, `madridbase`, `parisbase`) y `*patron.html` (`barcapatron`, `realmadridpatron`). Igualmente `data/barsbase.json`.
+
+Manchester: la ciudad es `/manchester` (`manchester.html`) y el club Manchester City es `/manchester-city` (`manchester-city.html`); `/mancity` redirige 301 a `/manchester-city` y `/mancity-in-:city` a `/manchester-city-in-:city`.
 
 Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`) difiere de la de las páginas de ciudad; varias páginas no tienen `<footer>`. Antes de un cambio global, revisar con `grep` qué variante usa cada archivo y adaptar sin romperla. Si se añade una página nueva, actualizar también `sitemap.xml` y los enlaces de `index.html` (secciones `#guides` / `#cities` / menú de equipos).
 
 ## Mapa de archivos
 | Archivo | Función |
 |---|---|
-| `index.html` | Home: buscador, mapa Leaflet, selector de partido, directorio, guías, ciudades |
+| `index.html` | Home en 4 bloques: hero (buscador, chips, selectores), «Confirmados para esta jornada», explorador por ciudad y equipo, banner para bares; mapa diferido |
 | `styles.css` | Estilos globales compartidos |
-| `app.js` | Lógica de la home: i18n (en/es/zh), filtros, geolocalización, mapa, tarjetas |
+| `app.js` | Home (`/` y `/es/`): buscador, chips, selector de partido y ciudad, bloque «Confirmados para esta jornada» (también resultados), mapa diferido, contadores del explorador |
+| `mab.js` | Componente compartido de locales: agrupación por `venue`, 3 estados, tarjeta, barra de filtros (tipo, deporte, barrio, búsqueda) con contador, orden, paginación, mapa con clusters (Leaflet.markercluster 1.5.3), textos EN/ES. Cargar antes de `app.js` / `places.js` |
+| `places.js` | Páginas de ciudad, equipo, equipo-en-ciudad y partido grande (usa `mab.js`, bilingüe) |
+| `fb-quick.js` | Formulario rápido de `for-bars.html` (3 campos → Supabase `venue_claims`) y botón de WhatsApp (`/api/whatsapp`) |
+| `admin-confirm.html` + `admin-confirm.js` | Panel privado (noindex): confirmar locales para el finde o el intersemanal con caducidad automática (Supabase `venue_confirmations`, solo admin) |
+| `api/whatsapp.js` | Redirige a `wa.me` con el número de la variable de entorno `NEXT_PUBLIC_WHATSAPP_NUMBER` (nunca en el repo) |
+| `legal.html` | Aviso legal, privacidad, fuentes (OpenStreetMap ODbL) y créditos de imágenes |
+| `es/*.html` | Versión en español (`/es/...`), generada por `tools/build_es.py` con la memoria `i18n/es.json`: no editar a mano |
 | `for-bars.html` + `bar-owners.js` | Formulario para bares: pantallas, equipos preferidos y partidos de la semana confirmados (Supabase); panel de aprobación para el admin |
 | `community.js` | Módulo de comunidad/admin (comentarios, amenities) cargado como `type="module"` |
 | `fixtures.js` | Lógica de partidos (`CONFIRMED_MATCHES`, filtros por liga/equipo) |
@@ -72,6 +67,7 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 | `data/fixtures.json` | Partidos destacados y competiciones del selector (`fixtures.json` en raíz es copia) |
 | `api/fixtures.js` | Función serverless Vercel (TheSportsDB) |
 | `sitemap.xml`, `robots.txt` | SEO |
+| `supabase/*.sql` | Esquemas: `bar-owners.sql` (fichas y confirmaciones por partido), `venue-confirmations.sql` (confirmaciones de jornada y solicitudes rápidas). Se ejecutan a mano en Supabase › SQL Editor |
 
 ## Datos
 - JSON válido siempre (sin comentarios ni comas finales); verificar con `python3 -m json.tool archivo.json`.
@@ -80,7 +76,11 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 - Las horas de `data/fixtures.json` van en **UTC**. Tras cambiar `data/fixtures.json`, copiarlo a `fixtures.json` (raíz) y ejecutar `python3 tools/generate_fixtures_page.py`, que reescribe la lista de `fixtures.html`.
 - Tras cambiar `data/bars.json` o `data/fixtures.json`, ejecutar `python3 tools/generate_team_city.py && python3 tools/generate_match_pages.py && python3 tools/prerender_places.py`. El primero crea/actualiza las páginas `{equipo}-in-{ciudad}.html` (equipos con página y al menos 1 peña en la misma ciudad; indexables solo con ≥2 peñas en una ciudad con ≥10 locales, si no `noindex` y fuera del sitemap), `data/team-city.json` y el sitemap. `generate_match_pages.py` crea las páginas `{local}-vs-{visitante}-in-{ciudad}.html` de los partidos grandes de los próximos 4 días (ambos equipos top, derbis, Champions con un top o ≥2 bares que lo anuncian), una por ciudad con ≥2 locales relevantes (bares con `confirmedMatches` + peñas de ambos equipos); indexables con ≥3 y hasta que se juega, si no `noindex`; las borra 7 días después del partido y actualiza `data/match-pages.json` y el sitemap. Conviene ejecutarlo también cada pocos días aunque no cambien los datos, para crear las nuevas y retirar las jugadas. `prerender_places.py` reescribe dentro de `#mab-places` (páginas de ciudad y de equipo) la lista estática de bares/peñas y su JSON-LD, que es lo que ve Google sin JavaScript. `places.js` la sustituye por la versión con mapa al cargar. En las páginas equipo-en-ciudad la lista de otros bares muestra solo los `OTHERS_SHOWN` (8) más cercanos a la peña, con enlace a la página de ciudad (igual en `places.js`). Además escribe `<section id="mab-faq">` (preguntas frecuentes visibles + `FAQPage`, solo con datos de `bars.json`) tras `#mab-places` en páginas de ciudad y equipo-en-ciudad, y `<nav id="mab-links">` (enlaces a ciudades, equipos y equipo-en-ciudad indexables) al principio de cada `<footer>`: por eso debe ejecutarse siempre el último.
 - Las notas genéricas repetidas ("Listed in public sports-bar guides…", "Reliable sports bar…") no se muestran (`GENERIC_NOTES` en `app.js`, `places.js` y `prerender_places.py`). Las notas de `bars.json` van en inglés (`notes`), con su traducción en `notesEs`, que usa la home en español; al añadir o cambiar una nota, actualizar también `notesEs`.
-- La home pinta el directorio de 18 en 18 (`DIR_PAGE` en `app.js`, botón `#dir-more`); el mapa recibe siempre todos los locales. Sin JavaScript (lo que ve Google) `#grid` lleva 18 locales destacados (`HOME_FEATURED`: el mejor de cada ciudad con página y luego las ciudades más grandes) y su `ItemList` (`#mab-home-ld`), que escribe `prerender_places.py`; `app.js` los sustituye al cargar.
+- La home no pinta todos los locales: sin JavaScript (lo que ve Google) `#home-featured` lleva 12 locales destacados (`HOME_FEATURED`) y su `ItemList` (`#mab-home-ld`), y los contadores del explorador (`.xc-n`) llevan los totales reales; los escribe `prerender_places.py`. `app.js` los sustituye al cargar por los confirmados de la jornada o los más cercanos; las búsquedas se paginan con `mab.js`.
+
+- Campos de `bars.json` añadidos: `venue` / `venueName` (registros que comparten bar físico), `barrio` (barrio o distrito, de OpenStreetMap/Nominatim, ciudades principales; en París, el arrondissement del código postal). No inventarlos: si no hay dato, se omite.
+- **Español (`/es/`)**: tras cualquier cambio en páginas inglesas, ejecutar al final `python3 tools/build_es.py && python3 tools/prerender_places.py`. Si aparece texto nuevo sin traducir, `build_es.py` se detiene y lo lista en `i18n/es-missing.json`: añadir la traducción en `i18n/es.json` (valor `null` = se deja igual, p. ej. nombres propios) y volver a ejecutar. Las páginas de partido grande (`*-vs-*-in-*`) de momento solo existen en inglés.
+- Orden completo tras cambiar datos: `generate_team_city.py` → `generate_match_pages.py` → `build_es.py` → `prerender_places.py`.
 
 ## Verificación
 No hay tests ni build. Para probar en local: `python3 -m http.server 8000` y abrir `http://localhost:8000` (solo para pruebas locales; nunca usar `http://` en el código).
