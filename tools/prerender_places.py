@@ -252,7 +252,7 @@ def venue_card(v, lang):
     where = (f"<strong>{esc(v['barrio'])}</strong> · " if v["barrio"] else "") + esc(v["address"] or v["city"])
     note = v["notesEs"] if lang == "es" else v["notes"]
     ig = f'\n      <p class="mab-ig"><a href="https://www.instagram.com/{esc(v["instagram"])}/" target="_blank" rel="noopener">@{esc(v["instagram"])}</a></p>' if v["instagram"] else ""
-    return (f'\n    <article class="card mab-card st-{st}">'
+    return (f'\n    <article class="card mab-card st-{st}" data-venue="{esc(v["key"])}">'
             f'\n      <div class="mab-head"><h3>{esc(v["name"])}</h3><span class="mab-badge st-{st}">{badge}</span></div>'
             f'\n      <p class="meta">{where} · <a class="mab-maplink" href="{esc(v["maps"])}" target="_blank" rel="noopener">{tx(lang, "map")}</a></p>'
             + (f'\n      <div class="tags">{"".join(tags)}</div>' if tags else "")

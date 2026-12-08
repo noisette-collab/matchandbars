@@ -266,10 +266,13 @@
   }
 
   // 1 confirmed, 2 sports bars in the centre, 3 supporters clubs and the metropolitan area; nearest first inside each group
-  function order(venues, ctx, from) {
+  // by: "state" (home) = 1 confirmed, 2 featured (when given), 3 official clubs, 4 sports bars; nearest first inside each group
+  function order(venues, ctx, from, by, featured) {
     const c = from || centre(venues);
     venues.forEach((v) => { v.distance = c && v.lat != null ? km(c[0], c[1], v.lat, v.lng) : 9999; });
-    const group = (v) => state(v, ctx) === "green" ? 0 : (v.kind === "bar" && v.distance <= 8 ? 1 : 2);
+    const group = by === "state"
+      ? (v) => { const s = state(v, ctx); return s === "green" ? 0 : (featured && featured.has(v.key) ? 1 : s === "blue" ? 2 : 3); }
+      : (v) => state(v, ctx) === "green" ? 0 : (v.kind === "bar" && v.distance <= 8 ? 1 : 2);
     return venues.slice().sort((a, b) => group(a) - group(b) || (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || a.distance - b.distance);
   }
 
@@ -287,9 +290,9 @@
       <div class="mab-filters" role="search">
         ${opts.types === false ? "" : `<div class="mab-chips" data-f="type" role="group" aria-label="${t("typeLabel")}"></div>`}
         ${sportsPresent.length > 1 ? `<div class="mab-chips" data-f="sport" role="group" aria-label="${t("sportLabel")}"></div>` : ""}
-        <div class="mab-row">
-          ${areas.length > 1 ? `<label class="mab-sel"><span class="sr">${t("areaLabel")}</span><select id="${uid}-area"><option value="">${t("anyArea")}</option>${areas.map((a) => `<option>${esc(a)}</option>`).join("")}</select></label>` : ""}
-          <label class="mab-q"><span class="sr">${t("searchLabel")}</span><input type="search" id="${uid}-q" placeholder="${t("searchPh")}" /></label>
+        <div class="mab-row"${opts.search === false && !(areas.length > 1 && opts.areas !== false) ? " hidden" : ""}>
+          ${areas.length > 1 && opts.areas !== false ? `<label class="mab-sel"><span class="sr">${t("areaLabel")}</span><select id="${uid}-area"><option value="">${t("anyArea")}</option>${areas.map((a) => `<option>${esc(a)}</option>`).join("")}</select></label>` : ""}
+          ${opts.search === false ? "" : `<label class="mab-q"><span class="sr">${t("searchLabel")}</span><input type="search" id="${uid}-q" placeholder="${t("searchPh")}" /></label>`}
           ${opts.near !== false && navigator.geolocation ? `<button type="button" class="mab-near" id="${uid}-near">📍 ${t("near")}</button>` : ""}
         </div>
         <p class="mab-count" id="${uid}-count" aria-live="polite"></p>
@@ -328,7 +331,7 @@
     }
 
     function draw() {
-      const list = order(venues.filter((v) => matchesBase(v) && typeOk(v, st.type)), ctx, st.from);
+      const list = order(venues.filter((v) => matchesBase(v) && typeOk(v, st.type)), ctx, st.from, opts.orderBy, opts.featured);
       chips();
       $(`#${uid}-count`).textContent = t("count", list.length) + (st.from ? " · " + t("nearest") : "");
       $(`#${uid}-grid`).innerHTML = list.length ? list.slice(0, st.limit).map((v) => card(v, ctx, opts)).join("") : `<p class="mab-none">${t("none")}</p>`;
@@ -354,7 +357,8 @@
     });
     const area = $(`#${uid}-area`);
     if (area) area.addEventListener("change", () => { st.area = area.value; st.limit = pageSize; draw(); });
-    $(`#${uid}-q`).addEventListener("input", (e) => { st.q = e.target.value.trim(); st.limit = pageSize; draw(); });
+    const qIn = $(`#${uid}-q`);
+    if (qIn) qIn.addEventListener("input", (e) => { st.q = e.target.value.trim(); st.limit = pageSize; draw(); });
 
     draw();
     return {

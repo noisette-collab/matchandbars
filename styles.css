@@ -270,3 +270,27 @@ a.mab-tag.club:hover { text-decoration: underline; }
 /* EN | ES switcher (links to the same page in the other language) */
 .langs a { border: 1px solid #444; color: #ccc; border-radius: 999px; padding: 4px 9px; font-size: .78rem; text-decoration: none; }
 .langs a.active { background: var(--accent); color: #111; border-color: var(--accent); font-weight: 700; }
+
+/* ---- Home: one control bar, map first, one synced list ---- */
+.control-bar { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.2fr) auto; gap: 8px; max-width: 980px; margin-top: 20px; }
+.cb-field input, .cb-field select { width: 100%; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; font: inherit; color: var(--text); }
+.cb-field input { font-size: 1.05rem; }
+.cb-match select { border: 2px solid var(--accent-2); }
+.cb-near { background: #000; color: var(--accent); border: 1px solid #000; border-radius: 12px; padding: 0 18px; font: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.cb-near:hover, .cb-near:focus-visible { background: #222; }
+.map-legend-top { margin: 0 0 10px; gap: 6px 16px; }
+.map-legend-top > span { display: inline-flex; align-items: center; gap: 6px; }
+#map.map-main { height: 520px !important; min-height: 520px; margin-bottom: 24px; }
+#venues .mab-filters { top: 80px; }
+@media (max-width: 720px) {
+  .control-bar { grid-template-columns: 1fr; }
+  .cb-near { padding: 12px 18px; }
+  #map.map-main { height: 380px !important; min-height: 380px; }
+}
+
+/* EN | ES switcher: symmetric pills with room around them */
+.langs { display: inline-flex; gap: 0; margin-left: 12px; padding: 3px; border: 1px solid #3a3a3a; border-radius: 999px; background: rgba(255,255,255,.04); }
+.langs a, .langs button { display: inline-flex; align-items: center; justify-content: center; min-width: 38px; padding: 5px 12px; margin: 0; border: 0; border-radius: 999px; color: #ccc; font-size: .8rem; font-weight: 600; letter-spacing: .04em; line-height: 1; text-decoration: none; background: transparent; }
+.langs a:hover { color: #fff; }
+.langs a.active, .langs button.active { background: var(--accent); color: #111; font-weight: 800; }
+@media (max-width: 720px) { .langs { margin-left: 0; } }

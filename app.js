@@ -1,33 +1,27 @@
-// Match & Bars home (/ and /es/). Uses the shared venue component in mab.js (load it first).
-// Blocks: 1 hero (search, quick chips, match + city selectors) · 2 "Confirmed for this round" (also the results
-// area for a search, a city, a match or "near me") · lazy-loaded map · 3 explorer by city and team · 4 bars banner.
-// Map colours (mab.js): blue = official supporters club, grey = sports bar, green = confirmed for the selected
-// match or with a valid round confirmation. Picking a match turns green the clubs of both teams and the bars that
-// confirmed it.
+// Match & Bars home (/ and /es/). Uses the shared venue component in mab.js (load Leaflet and mab.js first).
+// Layout: one control bar (search: city, team or bar · optional match · 📍 near me) → the map (main element,
+// 3-colour legend on top) → one list of cards synced with the map (12-18 cards + "see more") → explorer, bars banner.
+// Order of the list: 🟢 confirmed, featured (only with no search/location), 🔵 official clubs, ⚪ sports bars.
+// Colours (mab.js): blue = official supporters club, grey = sports bar, green = confirmed for the selected match
+// or with a valid round confirmation. Picking a match turns green the clubs of both teams and the bars that confirmed it.
 (function () {
   const M = window.MAB;
   const LANG = M.LANG;
 
   const TX = {
     en: {
-      confTitle: "Confirmed for this round", featuredTitle: "Featured venues", nearTitle: "Featured venues near you",
-      confFor: (m) => `Confirmed for ${m}`, resultsTitle: "Results", todayTitle: "Confirmed for today's matches",
-      cityTitle: (c) => `Sports bars and supporters clubs in ${c}`, nearResults: "Venues near you",
-      noneConfirmed: "No venue has confirmed this yet. Here are the official clubs and sports bars to check:",
-      confNote: "Venues in green have confirmed they show this round's matches. Until confirmations come in, here are featured venues; always check with the bar.",
-      geoAsk: "Asking for your location… allow it in the browser.", geoNo: "This browser cannot share your location. Pick a city.",
-      geoOk: "Showing the venues nearest to you.", geoBlocked: "Location blocked. Pick a city or try again.",
-      anyCity: "All cities", topCities: "Main cities", otherCities: "Other cities", seeCity: (c) => `See the ${c} guide →`
+      featuredTitle: "Featured venues", confFor: (m) => `Venues for ${m}`, cityTitle: (c) => `Sports bars and supporters clubs in ${c}`,
+      nearTitle: "Venues near you", resultsTitle: (q) => `Results for “${q}”`,
+      geoAsk: "Asking for your location… allow it in the browser.", geoNo: "This browser cannot share your location. Here are the featured venues.",
+      geoOk: "Showing the venues nearest to you.", geoBlocked: "Location not shared. Here are the featured venues.",
+      geoNone: "No venues within 30 km yet. Here are the featured venues."
     },
     es: {
-      confTitle: "Confirmados para esta jornada", featuredTitle: "Locales destacados", nearTitle: "Locales destacados cerca de ti",
-      confFor: (m) => `Confirmados para el ${m}`, resultsTitle: "Resultados", todayTitle: "Confirmados para los partidos de hoy",
-      cityTitle: (c) => `Bares deportivos y peñas en ${c}`, nearResults: "Locales cerca de ti",
-      noneConfirmed: "Todavía ningún local lo ha confirmado. Estas son las peñas y bares deportivos que conviene consultar:",
-      confNote: "Los locales en verde han confirmado que ponen los partidos de esta jornada. Mientras llegan las confirmaciones, aquí tienes locales destacados; confirma siempre con el bar.",
-      geoAsk: "Pidiendo tu ubicación… permítela en el navegador.", geoNo: "Este navegador no puede compartir la ubicación. Elige una ciudad.",
-      geoOk: "Mostrando los locales más cercanos.", geoBlocked: "Ubicación bloqueada. Elige una ciudad o vuelve a intentarlo.",
-      anyCity: "Todas las ciudades", topCities: "Ciudades principales", otherCities: "Otras ciudades", seeCity: (c) => `Ver la guía de ${c} →`
+      featuredTitle: "Locales destacados", confFor: (m) => `Locales para el ${m}`, cityTitle: (c) => `Bares deportivos y peñas en ${c}`,
+      nearTitle: "Locales cerca de ti", resultsTitle: (q) => `Resultados para «${q}»`,
+      geoAsk: "Pidiendo tu ubicación… permítela en el navegador.", geoNo: "Este navegador no puede compartir la ubicación. Aquí tienes los locales destacados.",
+      geoOk: "Mostrando los locales más cercanos.", geoBlocked: "No has compartido la ubicación. Aquí tienes los locales destacados.",
+      geoNone: "Todavía no hay locales a menos de 30 km. Aquí tienes los locales destacados."
     }
   };
   const tx = (k, ...a) => { const v = TX[LANG][k]; return typeof v === "function" ? v(...a) : v; };
@@ -39,11 +33,6 @@
     Frankfurt: [50.1109, 8.6821], Düsseldorf: [51.2277, 6.7735], Stuttgart: [48.7758, 9.1829], Leipzig: [51.3397, 12.3731],
     Dortmund: [51.5136, 7.4653], Nuremberg: [49.4521, 11.0767], Hannover: [52.3759, 9.7320],
     Liverpool: [53.4084, -2.9916], Manchester: [53.4808, -2.2426]
-  };
-  const CITY_PAGES = {
-    "Barcelona": "barcelona", "London": "london", "New York": "new-york", "Paris": "paris", "Madrid": "madrid",
-    "Dublin": "dublin", "Berlin": "berlin", "Rome": "rome", "Amsterdam": "amsterdam", "Munich": "munich",
-    "Lisbon": "lisbon", "Liverpool": "liverpool-city", "Manchester": "manchester"
   };
   const CITY_ES = {
     Amsterdam: "Ámsterdam", Athens: "Atenas", Berlin: "Berlín", Bordeaux: "Burdeos", "Cape Town": "Ciudad del Cabo",
@@ -60,13 +49,12 @@
 
   let bars = [];
   let venues = [];
-  let ctx = {};             // { match: { key, teams, date, competition, label } }
-  let city = params.get("city") || "";
-  let userPos = null;       // [lat, lng]
-  let mode = "featured";    // featured | results
-  let list = null;          // mab.js list controller (results)
+  let featured = new Set();   // venues written in the HTML by tools/prerender_places.py (#home-featured)
+  let ctx = {};               // { match: { key, teams, date, competition, label } }
+  let scope = { kind: "all" }; // all | city {city} | near {pos} | text {q}
+  let userPos = null;
+  let list = null;
   let mapApi = null;
-  let shown = [];           // venues on the map
 
   // ---------- Team names (match selector -> bars.json "team") ----------
   function normalizeTeamName(name) {
@@ -99,170 +87,97 @@
   }
   window.normalizeTeamName = normalizeTeamName;
 
-  // ---------- Static texts (data-i18n): the HTML is already in its language; only the dynamic ones change ----------
   function setStatus(msg) { const el = $("geo-status"); if (el) el.textContent = msg || ""; }
 
-  // ---------- Block 2: confirmed / featured / results ----------
-  function nearSort(arr) {
-    if (!userPos) return arr;
-    return arr.map((v) => { v.distance = v.lat != null ? M.km(userPos[0], userPos[1], v.lat, v.lng) : 9999; return v; })
-      .sort((a, b) => a.distance - b.distance);
-  }
-
-  function setTitle(text, count) {
-    $("conf-title").textContent = text;
-    $("conf-count").textContent = count != null ? M.t("count", count) : "";
-  }
-
-  function renderFeatured() {
-    mode = "featured";
-    $("home-results").hidden = true;
-    const grid = $("home-featured");
-    grid.hidden = false;
-    let pool = venues.filter((v) => M.state(v, ctx) === "green");
-    if (ctx.match) {
-      pool = nearSort(pool).slice(0, 12);
-      setTitle(tx("confFor", ctx.match.label), pool.length);
-      if (!pool.length) {
-        // Nobody confirmed yet: the clubs and bars that are worth asking (nearest first when we know where you are)
-        const alt = nearSort(M.order(venues.slice(), ctx)).slice(0, 12);
-        $("conf-note").textContent = tx("noneConfirmed");
-        grid.innerHTML = alt.map((v) => M.card(v, ctx)).join("");
-        return syncMap(alt);
-      }
-      $("conf-note").textContent = tx("confNote");
-      grid.innerHTML = pool.map((v) => M.card(v, ctx)).join("");
-      return syncMap(pool);
+  // ---------- What the list and the map show ----------
+  function pool() {
+    if (scope.kind === "city") return venues.filter((v) => v.city === scope.city);
+    if (scope.kind === "near") return venues.filter((v) => v.lat != null && M.km(scope.pos[0], scope.pos[1], v.lat, v.lng) <= 30);
+    if (scope.kind === "text") {
+      const words = M.norm(scope.q).split(/\s+/).filter(Boolean);
+      return venues.filter((v) => {
+        const hay = M.norm([v.name, v.city, cityName(v.city), v.address, v.barrio, ...v.clubs.map((c) => c.name + " " + c.team)].join(" "));
+        return words.every((w) => hay.includes(w));
+      });
     }
-    $("conf-note").textContent = tx("confNote");
-    if (pool.length) {
-      pool = nearSort(pool).slice(0, 12);
-      setTitle(tx("confTitle"), pool.length);
-      grid.innerHTML = pool.map((v) => M.card(v, ctx)).join("");
-      return syncMap(pool);
+    return venues;
+  }
+
+  function title() {
+    if (scope.kind === "city") return tx("cityTitle", cityName(scope.city));
+    if (scope.kind === "near") return tx("nearTitle");
+    if (scope.kind === "text") return tx("resultsTitle", scope.q);
+    if (ctx.match) return tx("confFor", ctx.match.label);
+    return tx("featuredTitle");
+  }
+
+  function render(refit) {
+    const items = pool();
+    $("list-title").textContent = title();
+    const fixed = $("home-featured");
+    if (fixed) fixed.hidden = true;
+    const from = scope.kind === "near" ? scope.pos : (userPos || null);
+    list = M.mountList($("home-list"), items, {
+      ctx, pageSize: 18, orderBy: "state", featured: scope.kind === "all" ? featured : null,
+      search: false, near: false, areas: scope.kind === "city",
+      onChange: (shown) => { if (mapApi) mapApi.update(shown, ctx); }
+    });
+    if (from) list.setFrom(from);
+    if (mapApi && refit) {
+      if (scope.kind === "near") mapApi.map.setView(scope.pos, 12);
+      else if (scope.kind === "all" && !ctx.match) mapApi.map.setView([30, 0], 2);
+      else mapApi.refit(items);
     }
-    // No confirmations yet: keep the featured venues written in the HTML, or the nearest ones once we know where you are
-    if (userPos) {
-      const near = nearSort(venues.filter((v) => v.lat != null)).slice(0, 12);
-      setTitle(tx("nearTitle"), null);
-      grid.innerHTML = near.map((v) => M.card(v, ctx)).join("");
-      return syncMap(near);
-    }
-    setTitle(tx("featuredTitle"), null);
-    syncMap(venues);
   }
 
-  function renderResults(title, pool, opts) {
-    mode = "results";
-    $("home-featured").hidden = true;
-    const box = $("home-results");
-    box.hidden = false;
-    setTitle(title, null);
-    const page = city && CITY_PAGES[city] ? `<p class="city-guide-link"><a href="${M.link(CITY_PAGES[city])}">${tx("seeCity", M.esc(cityName(city)))}</a></p>` : "";
-    box.innerHTML = page + '<div id="home-list"></div>';
-    list = M.mountList($("home-list"), pool, Object.assign({ ctx, pageSize: 12, near: false, onChange: (l) => syncMap(l) }, opts || {}));
-    if (opts && opts.type) list.setType(opts.type);
-    if (opts && opts.from) list.setFrom(opts.from);
-  }
-
-  function refresh() {
-    if (city) {
-      return renderResults(tx("cityTitle", cityName(city)), venues.filter((v) => v.city === city));
-    }
-    const q = ($("q").value || "").trim();
-    if (q) return search(q);
-    if (mode === "results" && list) { list.setContext(ctx); return; }
-    renderFeatured();
-  }
-
-  function search(q) {
-    const nq = M.norm(q);
-    // A city name (English or Spanish) shows that city
-    const hit = Object.keys(CITY_PAGES).concat([...new Set(venues.map((v) => v.city))])
-      .find((c) => M.norm(c) === nq || M.norm(cityName(c)) === nq);
-    if (hit) { city = hit; $("city").value = hit; $("q").value = ""; return refresh(); }
-    renderResults(tx("resultsTitle"), venues, {});
-    list.setQuery(q);
-  }
-
-  // ---------- Map (lazy: Leaflet loads when the map is near the screen or when you ask for it) ----------
-  let leafletPromise = null;
-  function loadLeaflet() {
-    if (typeof L !== "undefined") return Promise.resolve();
-    if (leafletPromise) return leafletPromise;
-    const css = document.createElement("link");
-    css.rel = "stylesheet"; css.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
-    document.head.appendChild(css);
-    leafletPromise = new Promise((res) => {
-      const s = document.createElement("script");
-      s.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
-      s.onload = res; s.onerror = res;
-      document.head.appendChild(s);
-    }).then(() => M.loadCluster());
-    return leafletPromise;
-  }
-
-  function showMap() {
-    if (mapApi) return Promise.resolve();
-    return loadLeaflet().then(() => {
-      if (mapApi || typeof L === "undefined") return;
-      const el = $("map");
-      el.innerHTML = "";
-      el.classList.remove("map-lazy");
-      mapApi = M.drawMap(el, shown.length ? shown : venues, ctx, { refit: true, maxZoom: 14 });
-      if (userPos) mapApi.you(userPos[0], userPos[1]);
+  // ---------- Map: the main element, drawn as soon as the data is here ----------
+  function initMap() {
+    if (typeof L === "undefined") return Promise.resolve();
+    return M.loadCluster().then(() => {
+      mapApi = M.drawMap($("map"), pool(), ctx, { refit: false, maxZoom: 14 });
+      if (mapApi && scope.kind === "all") mapApi.map.setView([30, 0], 2);
+      if (list) list.redraw();
     });
   }
 
-  function syncMap(l) {
-    shown = l || venues;
-    if (!mapApi) return;
-    mapApi.update(shown, ctx);
-    if (userPos) mapApi.you(userPos[0], userPos[1]);
+  // ---------- Search: a city shows that city; anything else filters by name, team, street or neighbourhood ----------
+  function search(q) {
+    q = (q || "").trim();
+    if (!q) { scope = { kind: "all" }; return render(true); }
+    const nq = M.norm(q);
+    const cities = [...new Set(venues.map((v) => v.city))];
+    const hit = cities.find((c) => M.norm(c) === nq || M.norm(cityName(c)) === nq);
+    scope = hit ? { kind: "city", city: hit } : { kind: "text", q };
+    render(true);
   }
 
-  function lazyMap() {
-    const el = $("map");
-    const btn = $("map-load");
-    if (btn) btn.addEventListener("click", showMap);
-    if ("IntersectionObserver" in window) {
-      const io = new IntersectionObserver((entries) => {
-        if (entries.some((e) => e.isIntersecting)) { io.disconnect(); showMap(); }
-      }, { rootMargin: "200px" });
-      io.observe(el);
-    }
-  }
+  let typing = null;
+  $("q").addEventListener("input", () => {
+    clearTimeout(typing);
+    typing = setTimeout(() => { const q = $("q").value.trim(); if (!q || q.length >= 2) search(q); }, 350);
+  });
+  $("search-form").addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(typing); search($("q").value); });
 
-  // ---------- Location ----------
-  function locate() {
-    if (!navigator.geolocation) { setStatus(tx("geoNo")); return; }
+  // ---------- 📍 Near me ----------
+  $("near-btn").addEventListener("click", () => {
+    if (!navigator.geolocation) { setStatus(tx("geoNo")); scope = { kind: "all" }; return render(true); }
     setStatus(tx("geoAsk"));
     navigator.geolocation.getCurrentPosition((pos) => {
       userPos = [pos.coords.latitude, pos.coords.longitude];
-      city = ""; $("city").value = "";
-      setStatus(tx("geoOk"));
-      const near = venues.filter((v) => v.lat != null && M.km(userPos[0], userPos[1], v.lat, v.lng) <= 30);
-      if (near.length) renderResults(tx("nearResults"), near, { from: userPos });
-      else renderFeatured();
-      showMap().then(() => { if (mapApi) { mapApi.you(userPos[0], userPos[1]); mapApi.map.setView(userPos, 13); } });
-    }, (err) => {
-      setStatus(tx("geoBlocked") + (err && err.message ? " (" + err.message + ")" : ""));
+      $("q").value = "";
+      scope = { kind: "near", pos: userPos };
+      if (!pool().length) { setStatus(tx("geoNone")); scope = { kind: "all" }; }
+      else setStatus(tx("geoOk"));
+      render(true);
+      if (mapApi) mapApi.you(userPos[0], userPos[1]);
+    }, () => {
+      setStatus(tx("geoBlocked"));
+      scope = { kind: "all" };
+      render(true);
     }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 300000 });
-  }
+  });
 
-  // ---------- Selectors ----------
-  function fillCities() {
-    const counts = {};
-    venues.forEach((v) => { counts[v.city] = (counts[v.city] || 0) + 1; });
-    const top = Object.keys(CITY_PAGES).filter((c) => counts[c]);
-    const rest = Object.keys(counts).filter((c) => !CITY_PAGES[c]).sort((a, b) => cityName(a).localeCompare(cityName(b)));
-    const opt = (c) => `<option value="${M.esc(c)}">${M.esc(cityName(c))} (${counts[c]})</option>`;
-    $("city").innerHTML = `<option value="">${tx("anyCity")}</option>`
-      + `<optgroup label="${tx("topCities")}">${top.map(opt).join("")}</optgroup>`
-      + `<optgroup label="${tx("otherCities")}">${rest.map(opt).join("")}</optgroup>`;
-    $("city").value = city;
-  }
-
+  // ---------- Match selector (optional) ----------
   function initMatchSelector(fixtures) {
     const select = $("match-select");
     if (!select) return;
@@ -290,8 +205,7 @@
       // Kept for community.js and older scripts
       window.currentMatchTeams = ctx.match ? ctx.match.teams : [];
       window.currentMatchKey = ctx.match ? ctx.match.key : "";
-      if (mode === "results" && list) { list.setContext(ctx); syncMap(shown); }
-      else refresh();
+      render(false);
     });
     // Preselect a match from the URL (?match=fecha|local|visitante), used by the "Where to watch" links on city and team pages
     const wanted = params.get("match");
@@ -330,11 +244,12 @@
     const ids = new Set(bars.map((b) => b.id));
     venues = M.groupVenues(bars.concat(ownerBars.filter((b) => !ids.has(b.id))));
   }
-  window.mabAddOwnerBars = (l) => { ownerBars = l || []; if (bars.length) { regroup(); fillCities(); refresh(); } };
-  window.mabRerender = () => { if (bars.length) refresh(); };
+  window.mabAddOwnerBars = (l) => { ownerBars = l || []; if (bars.length) { regroup(); render(false); } };
+  window.mabRerender = () => { if (bars.length) render(false); };
 
   // ---------- Start ----------
   async function load() {
+    featured = new Set([...document.querySelectorAll("#home-featured [data-venue]")].map((el) => el.dataset.venue));
     const [data, fixtures] = await Promise.all([
       fetch("/data/bars.json").then((r) => r.json()),
       fetch("/data/fixtures.json").then((r) => r.json()).catch(() => ({})),
@@ -346,34 +261,14 @@
     bars.forEach((b) => (b.confirmedMatches || []).forEach((k) => { (staticConfirmed[k] = staticConfirmed[k] || new Set()).add(b.id); }));
     window.mabStaticConfirmed = (barId, matchKey) => !!(matchKey && staticConfirmed[matchKey] && staticConfirmed[matchKey].has(barId));
     regroup();
-    fillCities();
     fillCounts();
+    const c = params.get("city");
+    if (c && venues.some((v) => v.city === c)) { scope = { kind: "city", city: c }; $("q").value = cityName(c); }
     initMatchSelector(fixtures);
-    if (!params.get("match")) refresh();
-    lazyMap();
-    if (city) showMap();
+    if (!params.get("match")) render(false);
+    await initMap();
+    if (scope.kind !== "all" && mapApi) mapApi.refit(pool());
   }
-
-  $("city").addEventListener("change", () => {
-    city = $("city").value;
-    userPos = null; setStatus("");
-    if (!city) { mode = "featured"; renderFeatured(); return; }
-    refresh();
-    showMap().then(() => { if (mapApi) mapApi.refit(shown); });
-  });
-  $("search-form").addEventListener("submit", (e) => {
-    e.preventDefault();
-    const q = ($("q").value || "").trim();
-    city = ""; $("city").value = "";
-    if (q) search(q); else renderFeatured();
-    $("confirmed").scrollIntoView({ behavior: "smooth", block: "start" });
-  });
-  $("near-btn").addEventListener("click", locate);
-  $("today-btn").addEventListener("click", () => {
-    city = ""; $("city").value = ""; $("q").value = "";
-    renderResults(tx("todayTitle"), venues, { type: "confirmed", from: userPos });
-    $("confirmed").scrollIntoView({ behavior: "smooth", block: "start" });
-  });
 
   load();
 })();
