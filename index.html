@@ -17,7 +17,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="icon" href="favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="logo-192.png" />
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.matchandbars.com/#website","url":"https://www.matchandbars.com/","name":"Match & Bars","inLanguage":"en","publisher":{"@id":"https://www.matchandbars.com/#org"}},{"@type":"Organization","@id":"https://www.matchandbars.com/#org","name":"Match & Bars","url":"https://www.matchandbars.com/","logo":"https://www.matchandbars.com/logo-192.png"}]}</script>
@@ -84,10 +83,23 @@
     </div>
   </header>
 
-  <section class="hero hero-compact">
+  <section class="hero hero-compact home-hero">
     <div class="wrap">
-      <h1 data-i18n="title">Match & Bars</h1>
-      <p class="lead" data-i18n="lead">Whenever, wherever. Find the best bar to watch your favourite sport and team. Live it with locals like a local. ⚽️🏀🏈🏏</p>
+      <h1 data-i18n="title">Where to watch the match near you</h1>
+      <p class="lead" data-i18n="lead">Sports bars and official supporters clubs in 900+ venues. Find who is showing your match and watch it with locals.</p>
+      <form class="home-search" id="search-form" role="search">
+        <label class="sr" for="q" data-i18n="searchLabel">Search</label>
+        <input type="search" id="q" data-i18n-placeholder="searchPh" placeholder="City, team or bar…" autocomplete="off" />
+        <button type="submit" data-i18n="searchBtn">Search</button>
+      </form>
+      <div class="quick-chips">
+        <button type="button" class="chip qc" id="near-btn" data-i18n="chipNear">📍 Near me</button>
+        <button type="button" class="chip qc" id="today-btn" data-i18n="chipToday">⚽ Today's matches</button>
+        <a class="chip qc" href="barcelona.html">🇪🇸 Barcelona</a>
+        <a class="chip qc" href="london.html">🇬🇧 London</a>
+        <a class="chip qc" href="amsterdam.html">🇳🇱 Amsterdam</a>
+        <a class="chip qc" href="lisbon.html">🇵🇹 Lisbon</a>
+      </div>
       <div class="finder" id="fixture-selector">
         <label class="finder-field finder-match">
           <span data-i18n="matchLabel">Which match do you want to watch?</span>
@@ -97,153 +109,157 @@
         </label>
         <label class="finder-field finder-where">
           <span data-i18n="whereLabel">Where?</span>
-          <select id="city"><option value="">Near me</option></select>
+          <select id="city"><option value="" data-i18n="anyCity">All cities</option></select>
         </label>
       </div>
-      <p class="near"><button type="button" id="near-btn" data-i18n="nearBtn">Use my location</button> <span id="geo-status"></span></p>
-      <a class="bars-cta" href="for-bars.html"><strong data-i18n="ctaTitle">Got a bar or a supporters club?</strong> <span data-i18n="ctaText">Confirm the matches you show and appear in green on the map. Free.</span> <span class="bars-cta-go" data-i18n="ownForm">Confirm your matches →</span></a>
+      <p class="near-status" id="geo-status" aria-live="polite"></p>
     </div>
   </section>
 
-  <section class="wrap" id="directori">
-    <div id="map" class="map"></div>
-
-    <div id="map-legend" style="margin: -8px 0 20px; font-size: 14px; line-height: 1.6; color: #333; display: flex; flex-wrap: wrap; gap: 4px 18px;">
-      <div><span style="display:inline-block;width:12px;height:12px;background:#3388ff;border-radius:50%;margin-right:6px;vertical-align:middle;"></span> <span data-i18n="legendBlue">Blue — no match selected (nearby venues)</span></div>
-      <div><span style="display:inline-block;width:12px;height:12px;background:#888;border-radius:50%;margin-right:6px;vertical-align:middle;"></span> <span data-i18n="legendGray">Gray — match selected, not confirmed</span></div>
-      <div><span style="display:inline-block;width:12px;height:12px;background:#2ecc40;border-radius:50%;margin-right:6px;vertical-align:middle;"></span> <span data-i18n="legendGreen">Green — confirmed venue (shows the match)</span></div>
-    </div>
-
+  <section class="wrap" id="confirmed">
     <div class="section-head">
-      <h2 id="dir-title" data-i18n="dirTitle">Directory</h2>
-      <p id="count"></p>
+      <h2 id="conf-title" data-i18n="confTitle">Confirmed for this round</h2>
+      <p id="conf-count"></p>
     </div>
-    <form class="search" id="search-form">
-      <input type="search" id="q" data-i18n-placeholder="searchPh" placeholder="Search by name or neighbourhood…" />
-      <button type="submit" data-i18n="searchBtn">Search</button>
-    </form>
-    <p class="disclaimer" data-i18n="disclaimer">Not an official TV schedule. Rights change; not every bar shows every sport.</p>
-    <div class="filters" id="filters"></div>
-    <div class="grid" id="grid">
-    <article class="card">
-      <h3>Arsenal Barcelona</h3>
-      <p class="meta">Barcelona · Plaça Sagrada Família, 4, Barcelona (Michael Collins)</p>
-      <p><a href="arsenal.html">Arsenal supporters club</a></p>
-      <a class="maps" href="https://maps.google.com/?q=Michael+Collins+Plaça+Sagrada+Família+Barcelona" target="_blank" rel="noopener">Map</a>
+    <p class="conf-note" id="conf-note" data-i18n="confNote">Venues in green have confirmed they show this round's matches. Until confirmations come in, here are featured venues; always check with the bar.</p>
+    <div class="grid" id="home-featured">
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Michael Collins</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta"><strong>l&#x27;Eixample</strong> · Plaça Sagrada Família, 4 · <a class="mab-maplink" href="https://maps.google.com/?q=Michael+Collins+Plaça+Sagrada+Família,+4+Barcelona" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><a class="mab-tag club" href="liverpool.html">🛡️ OLSC Catalunya (Liverpool)</a><a class="mab-tag club" href="arsenal.html">🛡️ Arsenal Barcelona</a><span class="tag">Football</span><span class="tag">Rugby</span></div>
+      <p class="mab-note">Official meeting point for OLSC Catalunya near the Sagrada Família.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=barcelona-michael-collins">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>BOXPARK Shoreditch</h3>
-      <p class="meta">London · 2-10 Bethnal Green Rd, London E1 6GY</p>
-      <p>Big Champions League nights</p>
-      <a class="maps" href="https://maps.google.com/?q=BOXPARK+Shoreditch+2-10+Bethnal+Green+Rd" target="_blank" rel="noopener">Map</a>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Bat &amp; Ball Covent Garden</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta"><strong>Bloomsbury</strong> · 50 Earlham Street, London WC2H 9LA · <a class="mab-maplink" href="https://maps.google.com/?q=Bat+&amp;+Ball+Covent+Garden+London" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><a class="mab-tag club" href="atletico.html">🛡️ Atlético fans London</a><a class="mab-tag club" href="barca.html">🛡️ Penya Blaugrana London (Barcelona)</a><span class="tag">Football</span></div>
+      <p class="mab-note">Sports pub in Covent Garden for Atlético matches.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/penyablaugranalondon/" target="_blank" rel="noopener">@penyablaugranalondon</a></p>
+      <p class="mab-claim"><a href="for-bars.html?venue=london-bat-ball-covent-garden">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>The Long Acre (One United USA)</h3>
-      <p class="meta">New York · 146 W 47th St, New York, NY 10036 (The Long Acre)</p>
-      <p>Manchester United matches</p><p style="margin:4px 0;"><a href="https://instagram.com/longacrenyc" target="_blank" rel="noopener">@longacrenyc</a></p>
-      <a class="maps" href="https://maps.google.com/?q=The+Long+Acre+146+W+47th+St+New+York" target="_blank" rel="noopener">Map</a>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Long Acre (One United USA)</h3><span class="mab-badge st-grey">⚪ Sports bar</span></div>
+      <p class="meta"><strong>Manhattan</strong> · 146 W 47th St, New York, NY 10036 (The Long Acre) · <a class="mab-maplink" href="https://maps.google.com/?q=The+Long+Acre+146+W+47th+St+New+York" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Times Square bar, Manchester United watch parties with One United USA. Newcastle vs Man Utd live on Wed 2 Dec 2026, 3:15 PM (Eastern time), with signed-merch raffles. Showing every Champions League match on Tue 8 Dec 2026 (12:45 PM and 3:00 PM Eastern time), per its Instagram fixtures board.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/longacrenyc/" target="_blank" rel="noopener">@longacrenyc</a></p>
+      <p class="mab-claim"><a href="for-bars.html?venue=mu-ny-long-acre">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>Penya Blaugrana de Paris</h3>
-      <p class="meta">Paris · Corcoran&#x27;s Grands Boulevards, 23 Boulevard Poissonnière</p>
-      <p><a href="barca.html">Barcelona penya</a></p>
-      <a class="maps" href="https://maps.google.com/?q=23+Boulevard+Poissonniere+Paris" target="_blank" rel="noopener">Map</a>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Belushi&#x27;s Gare du Nord</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta"><strong>10e arrondissement</strong> · 5 Rue de Dunkerque · <a class="mab-maplink" href="https://maps.google.com/?q=Belushi&#x27;s+Gare+du+Nord+5+Rue+de+Dunkerque+Paris" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><a class="mab-tag club" href="atletico.html">🛡️ Atlético fans Paris</a><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool supporters</a><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Second habitual meeting point for Atlético fans in Paris.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=paris-belushi-s-gare-du-nord">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>Arsenal Madrid</h3>
-      <p class="meta">Madrid · Avenida de Brasil, 7, 28020 Madrid (The Irish Rover)</p>
-      <p><a href="arsenal.html">Arsenal supporters club</a></p>
-      <a class="maps" href="https://maps.google.com/?q=The+Irish+Rover+Avenida+de+Brasil+7+28020+Madrid" target="_blank" rel="noopener">Map</a>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Irish Rover</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta"><strong>Tetuán</strong> · Av. de Brasil, 7 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Irish+Rover+Av.+de+Brasil,+7+Madrid" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><a class="mab-tag club" href="arsenal.html">🛡️ Arsenal Madrid</a><span class="tag">Football</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Part of Arsenal Spain Supporters Group. Meets at The Irish Rover.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=madrid-the-irish-rover">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>Penya Barcelonista Átha Cliath (The Woolshed)</h3>
-      <p class="meta">Dublin · 198-200 Parnell St, Dublin 1, D01 K5N8 (The Woolshed)</p>
-      <p><a href="barca.html">Barcelona penya</a></p><p style="margin:4px 0;"><a href="https://instagram.com/penyabarcelonistaathacliath" target="_blank" rel="noopener">@penyabarcelonistaathacliath</a></p>
-      <a class="maps" href="https://maps.google.com/?q=The+Woolshed+198-200+Parnell+St+Dublin" target="_blank" rel="noopener">Map</a>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Penya Barcelonista Átha Cliath (The Woolshed)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta"><strong>Dublin 1</strong> · 198-200 Parnell St, Dublin 1, D01 K5N8 (The Woolshed) · <a class="mab-maplink" href="https://maps.google.com/?q=The+Woolshed+198-200+Parnell+St+Dublin" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><a class="mab-tag club" href="barca.html">🛡️ Barcelona</a><span class="tag">Football</span></div>
+      <p class="mab-note">FC Barcelona penya in Dublin. Announced Barcelona vs Manchester City (Champions League, Tue 8 Dec 2026, 8:00 PM) at The Woolshed on its Instagram.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/penyabarcelonistaathacliath/" target="_blank" rel="noopener">@penyabarcelonistaathacliath</a></p>
+      <p class="mab-claim"><a href="for-bars.html?venue=barca-dublin-woolshed">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>Belushi&#x27;s Berlin Mitte (Atlético fans Berlin)</h3>
-      <p class="meta">Berlin · Rosa-Luxemburg-Straße 41, 10178 Berlin</p>
-      <p><a href="atletico.html">Atlético Madrid peña</a></p>
-      <a class="maps" href="https://maps.google.com/?q=Rosa-Luxemburg-Straße+41+10178+Berlin" target="_blank" rel="noopener">Map</a>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Belushi&#x27;s Alexanderplatz</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta"><strong>Mitte</strong> · Rosa-Luxemburg-Straße 41, 10178 Berlin · <a class="mab-maplink" href="https://maps.google.com/?q=Belushi&#x27;s+Alexanderplatz+Rosa-Luxemburg-Straße+41+10178+Berlin" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><a class="mab-tag club" href="atletico.html">🛡️ Belushi&#x27;s Berlin Mitte (Atlético Madrid)</a><span class="tag">Football</span><span class="tag">NFL</span></div>
+      <p class="mab-note">International sports bar used by Atlético fans in Berlin.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=berlin-belushi-s-alexanderplatz">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>Finnegan Irish Pub (Atlético fans Rome)</h3>
-      <p class="meta">Rome · Via Leonina, 66, 00184 Roma</p>
-      <p><a href="atletico.html">Atlético Madrid peña</a></p>
-      <a class="maps" href="https://maps.google.com/?q=Via+Leonina+66+Roma" target="_blank" rel="noopener">Map</a>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Scholar&#x27;s Lounge</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta"><strong>Pigna</strong> · Via del Plebiscito, 101B, Roma · <a class="mab-maplink" href="https://maps.google.com/?q=Scholar&#x27;s+Lounge+Via+del+Plebiscito+101B+Roma" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><a class="mab-tag club" href="atletico.html">🛡️ Scholars Lounge Irish Pub (Atlético Madrid)</a><a class="mab-tag club" href="liverpool.html">🛡️ Scholars Lounge Irish Pub (Liverpool)</a><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Irish pub in central Rome used by Atlético supporters.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=rome-scholar-s-lounge">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>Penya Blaugrana Amsterdam (PARCK aka Ping Pong Bar)</h3>
-      <p class="meta">Amsterdam · Overtoom 428, 1054 JV Amsterdam (PARCK aka Ping Pong Bar)</p>
-      <p><a href="barca.html">Barcelona penya</a></p>
-      <a class="maps" href="https://maps.google.com/?q=PARCK+Ping+Pong+Bar+Overtoom+428+Amsterdam" target="_blank" rel="noopener">Map</a>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Penya Blaugrana Amsterdam (PARCK aka Ping Pong Bar)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta"><strong>Helmersbuurt</strong> · Overtoom 428, 1054 JV Amsterdam (PARCK aka Ping Pong Bar) · <a class="mab-maplink" href="https://maps.google.com/?q=PARCK+Ping+Pong+Bar+Overtoom+428+Amsterdam" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><a class="mab-tag club" href="barca.html">🛡️ Barcelona</a><span class="tag">Football</span></div>
+      <p class="mab-note">Official meeting point of Penya Blaugrana Amsterdam. Watch parties at PARCK aka Ping Pong Bar.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=barca-amsterdam-parck">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>Killian&#x27;s Irish Pub (Atlético fans Munich)</h3>
-      <p class="meta">Munich · Frauenplatz 11, 80331 Munich</p>
-      <p><a href="atletico.html">Atlético Madrid peña</a></p>
-      <a class="maps" href="https://maps.google.com/?q=Frauenplatz+11+80331+Munich" target="_blank" rel="noopener">Map</a>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Kilian&#x27;s Irish Pub</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta"><strong>Altstadt</strong> · Frauenplatz 11, 80331 München · <a class="mab-maplink" href="https://maps.google.com/?q=Kilian&#x27;s+Irish+Pub+Frauenplatz+11+80331+München" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><a class="mab-tag club" href="atletico.html">🛡️ Killian&#x27;s Irish Pub (Atlético Madrid)</a><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Irish pub in central Munich used by Atlético fans.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=munich-kilian-s-irish-pub">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>Penya Barcelonista de Lisboa</h3>
-      <p class="meta">Lisbon · Travessa do Salitre, 1</p>
-      <p><a href="barca.html">Barcelona penya</a></p>
-      <a class="maps" href="https://maps.google.com/?q=Penya+Barcelonista+de+Lisboa+Lisbon" target="_blank" rel="noopener">Map</a>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Penya Barcelonista de Lisboa</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta"><strong>São José</strong> · Travessa do Salitre, 1 · <a class="mab-maplink" href="https://maps.google.com/?q=Penya+Barcelonista+de+Lisboa+Lisbon" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><a class="mab-tag club" href="barca.html">🛡️ Barcelona</a><span class="tag">Football</span></div>
+      <p class="mab-note">Official peña / supporters club. Confirm fixture with the venue.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=barca-16">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>Bierkeller Liverpool</h3>
-      <p class="meta">Liverpool · 6-8 Thomas Steers Way, Liverpool L1 8LW</p>
-      <p><a href="liverpool.html">Liverpool supporters club</a></p>
-      <a class="maps" href="https://maps.google.com/?q=Bierkeller+Thomas+Steers+Way+Liverpool" target="_blank" rel="noopener">Map</a>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Bierkeller Liverpool</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta"><strong>Waterfront</strong> · 6-8 Thomas Steers Way, Liverpool L1 8LW · <a class="mab-maplink" href="https://maps.google.com/?q=Bierkeller+Thomas+Steers+Way+Liverpool" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Football</span></div>
+      <p class="mab-note">Major city-centre venue for mass screenings and supporter events.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lfc-bierkeller">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card">
-      <h3>The Brotherhood of Pursuits and Pastimes (Atlético fans Manchester)</h3>
-      <p class="meta">Manchester · 2 Mount Street, Manchester M2 5WQ</p>
-      <p><a href="atletico.html">Atlético Madrid peña</a></p>
-      <a class="maps" href="https://maps.google.com/?q=2+Mount+Street+Manchester" target="_blank" rel="noopener">Map</a>
-    </article>
-    <article class="card">
-      <h3>BVB Chicago (The Graystone Tavern)</h3>
-      <p class="meta">Chicago · 3441 N Sheffield Ave, Chicago, IL 60657 (The Graystone Tavern)</p>
-      <p>Borussia Dortmund supporters club</p><p style="margin:4px 0;"><a href="https://instagram.com/bvbchicago" target="_blank" rel="noopener">@bvbchicago</a></p>
-      <a class="maps" href="https://maps.google.com/?q=The+Graystone+Tavern+3441+N+Sheffield+Ave+Chicago" target="_blank" rel="noopener">Map</a>
-    </article>
-    <article class="card">
-      <h3>O&#x27;Reilly&#x27;s Irish Pub (Atlético fans Frankfurt)</h3>
-      <p class="meta">Frankfurt · Am Hauptbahnhof 4, 60329 Frankfurt am Main</p>
-      <p><a href="atletico.html">Atlético Madrid peña</a></p>
-      <a class="maps" href="https://maps.google.com/?q=Am+Hauptbahnhof+4+60329+Frankfurt" target="_blank" rel="noopener">Map</a>
-    </article>
-    <article class="card">
-      <h3>Peña Fortuna Atlético Düsseldorf</h3>
-      <p class="meta">Düsseldorf · Flinger Broich 87, 40235 Düsseldorf (Bar 95)</p>
-      <p><a href="atletico.html">Atlético Madrid peña</a></p>
-      <a class="maps" href="https://maps.google.com/?q=Bar+95+Flinger+Broich+87+Düsseldorf" target="_blank" rel="noopener">Map</a>
-    </article>
-    <article class="card">
-      <h3>Peña Atlética El 96 de Málaga</h3>
-      <p class="meta">Málaga · Calle Héroe de Sostoa, 23 (junto a estación María Zambrano), 29002 Málaga</p>
-      <p><a href="atletico.html">Atlético Madrid peña</a></p>
-      <a class="maps" href="https://maps.google.com/?q=Calle+Héroe+de+Sostoa+23+Málaga" target="_blank" rel="noopener">Map</a>
-    </article>
-    <article class="card">
-      <h3>Roma Club Toronto (The Bishop and Belcher)</h3>
-      <p class="meta">Toronto · 175 Bloor St E, Toronto, ON M4W 3T5 (The Bishop and Belcher)</p>
-      <p>AS Roma supporters club</p>
-      <a class="maps" href="https://maps.google.com/?q=The+Bishop+and+Belcher+175+Bloor+St+E+Toronto" target="_blank" rel="noopener">Map</a>
-    </article>
-    </div>
-    <p style="text-align:center; margin:-40px 0 48px;"><button type="button" id="dir-more" class="chip" hidden>Show more</button></p>
-    <script type="application/ld+json" id="mab-home-ld">{"@context": "https://schema.org", "@type": "ItemList", "name": "Featured sports bars and supporters clubs", "numberOfItems": 18, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Arsenal Barcelona", "address": {"@type": "PostalAddress", "streetAddress": "Plaça Sagrada Família, 4, Barcelona (Michael Collins)", "addressLocality": "Barcelona"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.403, "longitude": 2.1744}, "hasMap": "https://maps.google.com/?q=Michael+Collins+Plaça+Sagrada+Família+Barcelona", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Arsenal vs Bournemouth", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Bournemouth"}}]}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "BOXPARK Shoreditch", "address": {"@type": "PostalAddress", "streetAddress": "2-10 Bethnal Green Rd, London E1 6GY", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5235, "longitude": -0.07627}, "hasMap": "https://maps.google.com/?q=BOXPARK+Shoreditch+2-10+Bethnal+Green+Rd", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}]}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "The Long Acre (One United USA)", "address": {"@type": "PostalAddress", "streetAddress": "146 W 47th St, New York, NY 10036 (The Long Acre)", "addressLocality": "New York"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.75872, "longitude": -73.98337}, "hasMap": "https://maps.google.com/?q=The+Long+Acre+146+W+47th+St+New+York", "sameAs": "https://instagram.com/longacrenyc", "event": [{"@type": "SportsEvent", "name": "Newcastle vs Manchester United", "startDate": "2026-12-02", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Newcastle"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester United"}}, {"@type": "SportsEvent", "name": "Viking vs Feyenoord", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Viking"}, "awayTeam": {"@type": "SportsTeam", "name": "Feyenoord"}}, {"@type": "SportsEvent", "name": "Villarreal vs Sabah", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Villarreal"}, "awayTeam": {"@type": "SportsTeam", "name": "Sabah"}}, {"@type": "SportsEvent", "name": "AEK Athens vs Galatasaray", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "AEK Athens"}, "awayTeam": {"@type": "SportsTeam", "name": "Galatasaray"}}, {"@type": "SportsEvent", "name": "Aston Villa vs PSG", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Aston Villa"}, "awayTeam": {"@type": "SportsTeam", "name": "PSG"}}, {"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Bayern München vs Slavia Praha", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Bayern München"}, "awayTeam": {"@type": "SportsTeam", "name": "Slavia Praha"}}, {"@type": "SportsEvent", "name": "Manchester United vs RB Leipzig", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Manchester United"}, "awayTeam": {"@type": "SportsTeam", "name": "RB Leipzig"}}, {"@type": "SportsEvent", "name": "Napoli vs Club Brugge", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Napoli"}, "awayTeam": {"@type": "SportsTeam", "name": "Club Brugge"}}, {"@type": "SportsEvent", "name": "Roma vs Sporting CP", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Roma"}, "awayTeam": {"@type": "SportsTeam", "name": "Sporting CP"}}]}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Penya Blaugrana de Paris", "address": {"@type": "PostalAddress", "streetAddress": "Corcoran's Grands Boulevards, 23 Boulevard Poissonnière", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.87109, "longitude": 2.34446}, "url": "https://parisblaugrana.fr", "hasMap": "https://maps.google.com/?q=23+Boulevard+Poissonniere+Paris", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Arsenal Madrid", "address": {"@type": "PostalAddress", "streetAddress": "Avenida de Brasil, 7, 28020 Madrid (The Irish Rover)", "addressLocality": "Madrid"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.45477, "longitude": -3.69395}, "hasMap": "https://maps.google.com/?q=The+Irish+Rover+Avenida+de+Brasil+7+28020+Madrid", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Arsenal vs Bournemouth", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Bournemouth"}}]}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Penya Barcelonista Átha Cliath (The Woolshed)", "address": {"@type": "PostalAddress", "streetAddress": "198-200 Parnell St, Dublin 1, D01 K5N8 (The Woolshed)", "addressLocality": "Dublin"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.35027, "longitude": -6.26747}, "hasMap": "https://maps.google.com/?q=The+Woolshed+198-200+Parnell+St+Dublin", "sameAs": "https://instagram.com/penyabarcelonistaathacliath", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Belushi's Berlin Mitte (Atlético fans Berlin)", "address": {"@type": "PostalAddress", "streetAddress": "Rosa-Luxemburg-Straße 41, 10178 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.5268, "longitude": 13.41053}, "hasMap": "https://maps.google.com/?q=Rosa-Luxemburg-Straße+41+10178+Berlin", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Finnegan Irish Pub (Atlético fans Rome)", "address": {"@type": "PostalAddress", "streetAddress": "Via Leonina, 66, 00184 Roma", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.89476, "longitude": 12.49196}, "hasMap": "https://maps.google.com/?q=Via+Leonina+66+Roma", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Penya Blaugrana Amsterdam (PARCK aka Ping Pong Bar)", "address": {"@type": "PostalAddress", "streetAddress": "Overtoom 428, 1054 JV Amsterdam (PARCK aka Ping Pong Bar)", "addressLocality": "Amsterdam"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.35998, "longitude": 4.86339}, "hasMap": "https://maps.google.com/?q=PARCK+Ping+Pong+Bar+Overtoom+428+Amsterdam", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Killian's Irish Pub (Atlético fans Munich)", "address": {"@type": "PostalAddress", "streetAddress": "Frauenplatz 11, 80331 Munich", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.13873, "longitude": 11.57466}, "hasMap": "https://maps.google.com/?q=Frauenplatz+11+80331+Munich", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Penya Barcelonista de Lisboa", "address": {"@type": "PostalAddress", "streetAddress": "Travessa do Salitre, 1", "addressLocality": "Lisbon"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.71848, "longitude": -9.14567}, "hasMap": "https://maps.google.com/?q=Penya+Barcelonista+de+Lisboa+Lisbon", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Bierkeller Liverpool", "address": {"@type": "PostalAddress", "streetAddress": "6-8 Thomas Steers Way, Liverpool L1 8LW", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.399, "longitude": -2.9915}, "hasMap": "https://maps.google.com/?q=Bierkeller+Thomas+Steers+Way+Liverpool", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "The Brotherhood of Pursuits and Pastimes (Atlético fans Manchester)", "address": {"@type": "PostalAddress", "streetAddress": "2 Mount Street, Manchester M2 5WQ", "addressLocality": "Manchester"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.47862, "longitude": -2.24543}, "hasMap": "https://maps.google.com/?q=2+Mount+Street+Manchester", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "BVB Chicago (The Graystone Tavern)", "address": {"@type": "PostalAddress", "streetAddress": "3441 N Sheffield Ave, Chicago, IL 60657 (The Graystone Tavern)", "addressLocality": "Chicago"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.9442, "longitude": -87.654}, "hasMap": "https://maps.google.com/?q=The+Graystone+Tavern+3441+N+Sheffield+Ave+Chicago", "sameAs": "https://instagram.com/bvbchicago", "event": [{"@type": "SportsEvent", "name": "Schalke vs Borussia Dortmund", "startDate": "2026-12-06", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Schalke"}, "awayTeam": {"@type": "SportsTeam", "name": "Borussia Dortmund"}}, {"@type": "SportsEvent", "name": "Borussia Dortmund vs Inter", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Borussia Dortmund"}, "awayTeam": {"@type": "SportsTeam", "name": "Inter"}}, {"@type": "SportsEvent", "name": "Borussia Dortmund vs Augsburg", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Borussia Dortmund"}, "awayTeam": {"@type": "SportsTeam", "name": "Augsburg"}}]}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub (Atlético fans Frankfurt)", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.10657, "longitude": 8.66564}, "hasMap": "https://maps.google.com/?q=Am+Hauptbahnhof+4+60329+Frankfurt", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "Peña Fortuna Atlético Düsseldorf", "address": {"@type": "PostalAddress", "streetAddress": "Flinger Broich 87, 40235 Düsseldorf (Bar 95)", "addressLocality": "Düsseldorf"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.22556, "longitude": 6.82918}, "hasMap": "https://maps.google.com/?q=Bar+95+Flinger+Broich+87+Düsseldorf", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "Peña Atlética El 96 de Málaga", "address": {"@type": "PostalAddress", "streetAddress": "Calle Héroe de Sostoa, 23 (junto a estación María Zambrano), 29002 Málaga", "addressLocality": "Málaga"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.70968, "longitude": -4.43292}, "hasMap": "https://maps.google.com/?q=Calle+Héroe+de+Sostoa+23+Málaga", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "Roma Club Toronto (The Bishop and Belcher)", "address": {"@type": "PostalAddress", "streetAddress": "175 Bloor St E, Toronto, ON M4W 3T5 (The Bishop and Belcher)", "addressLocality": "Toronto"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.67086, "longitude": -79.38261}, "hasMap": "https://maps.google.com/?q=The+Bishop+and+Belcher+175+Bloor+St+E+Toronto", "event": [{"@type": "SportsEvent", "name": "Roma vs Sporting CP", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Roma"}, "awayTeam": {"@type": "SportsTeam", "name": "Sporting CP"}}, {"@type": "SportsEvent", "name": "Lazio vs Roma", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Lazio"}, "awayTeam": {"@type": "SportsTeam", "name": "Roma"}}, {"@type": "SportsEvent", "name": "Roma vs Juventus", "startDate": "2026-12-19", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Roma"}, "awayTeam": {"@type": "SportsTeam", "name": "Juventus"}}]}}]}</script>
+    </div><!-- /home-featured -->
+    <script type="application/ld+json" id="mab-home-ld">{"@context": "https://schema.org", "@type": "ItemList", "name": "Featured sports bars and supporters clubs", "numberOfItems": 12, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Michael Collins", "address": {"@type": "PostalAddress", "streetAddress": "Plaça Sagrada Família, 4", "addressLocality": "Barcelona"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.403, "longitude": 2.1744}, "url": "https://www.michaelcollinspub.com", "hasMap": "https://maps.google.com/?q=Michael+Collins+Plaça+Sagrada+Família,+4+Barcelona", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}, {"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Arsenal vs Bournemouth", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Bournemouth"}}]}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Bat & Ball Covent Garden", "address": {"@type": "PostalAddress", "streetAddress": "50 Earlham Street, London WC2H 9LA", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.51374, "longitude": -0.12557}, "url": "https://www.batandball.pub", "hasMap": "https://maps.google.com/?q=Bat+&+Ball+Covent+Garden+London", "sameAs": "https://www.instagram.com/penyablaugranalondon/", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}, {"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "The Long Acre (One United USA)", "address": {"@type": "PostalAddress", "streetAddress": "146 W 47th St, New York, NY 10036 (The Long Acre)", "addressLocality": "New York"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.75872, "longitude": -73.98337}, "hasMap": "https://maps.google.com/?q=The+Long+Acre+146+W+47th+St+New+York", "sameAs": "https://www.instagram.com/longacrenyc/", "event": [{"@type": "SportsEvent", "name": "Newcastle vs Manchester United", "startDate": "2026-12-02", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Newcastle"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester United"}}, {"@type": "SportsEvent", "name": "Viking vs Feyenoord", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Viking"}, "awayTeam": {"@type": "SportsTeam", "name": "Feyenoord"}}, {"@type": "SportsEvent", "name": "Villarreal vs Sabah", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Villarreal"}, "awayTeam": {"@type": "SportsTeam", "name": "Sabah"}}, {"@type": "SportsEvent", "name": "AEK Athens vs Galatasaray", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "AEK Athens"}, "awayTeam": {"@type": "SportsTeam", "name": "Galatasaray"}}, {"@type": "SportsEvent", "name": "Aston Villa vs PSG", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Aston Villa"}, "awayTeam": {"@type": "SportsTeam", "name": "PSG"}}, {"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Bayern München vs Slavia Praha", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Bayern München"}, "awayTeam": {"@type": "SportsTeam", "name": "Slavia Praha"}}, {"@type": "SportsEvent", "name": "Manchester United vs RB Leipzig", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Manchester United"}, "awayTeam": {"@type": "SportsTeam", "name": "RB Leipzig"}}, {"@type": "SportsEvent", "name": "Napoli vs Club Brugge", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Napoli"}, "awayTeam": {"@type": "SportsTeam", "name": "Club Brugge"}}, {"@type": "SportsEvent", "name": "Roma vs Sporting CP", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Roma"}, "awayTeam": {"@type": "SportsTeam", "name": "Sporting CP"}}]}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Belushi's Gare du Nord", "address": {"@type": "PostalAddress", "streetAddress": "5 Rue de Dunkerque", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.87933, "longitude": 2.35806}, "url": "https://www.belushis.com", "hasMap": "https://maps.google.com/?q=Belushi's+Gare+du+Nord+5+Rue+de+Dunkerque+Paris", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}, {"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "The Irish Rover", "address": {"@type": "PostalAddress", "streetAddress": "Av. de Brasil, 7", "addressLocality": "Madrid"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.45477, "longitude": -3.69395}, "hasMap": "https://maps.google.com/?q=The+Irish+Rover+Av.+de+Brasil,+7+Madrid", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Arsenal vs Bournemouth", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Bournemouth"}}]}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Penya Barcelonista Átha Cliath (The Woolshed)", "address": {"@type": "PostalAddress", "streetAddress": "198-200 Parnell St, Dublin 1, D01 K5N8 (The Woolshed)", "addressLocality": "Dublin"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.35027, "longitude": -6.26747}, "hasMap": "https://maps.google.com/?q=The+Woolshed+198-200+Parnell+St+Dublin", "sameAs": "https://www.instagram.com/penyabarcelonistaathacliath/", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Belushi's Alexanderplatz", "address": {"@type": "PostalAddress", "streetAddress": "Rosa-Luxemburg-Straße 41, 10178 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.5268736, "longitude": 13.4106518}, "url": "https://www.belushis.com", "hasMap": "https://maps.google.com/?q=Belushi's+Alexanderplatz+Rosa-Luxemburg-Straße+41+10178+Berlin", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Scholar's Lounge", "address": {"@type": "PostalAddress", "streetAddress": "Via del Plebiscito, 101B, Roma", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.89625, "longitude": 12.47999}, "hasMap": "https://maps.google.com/?q=Scholar's+Lounge+Via+del+Plebiscito+101B+Roma", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}, {"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Penya Blaugrana Amsterdam (PARCK aka Ping Pong Bar)", "address": {"@type": "PostalAddress", "streetAddress": "Overtoom 428, 1054 JV Amsterdam (PARCK aka Ping Pong Bar)", "addressLocality": "Amsterdam"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.35998, "longitude": 4.86339}, "hasMap": "https://maps.google.com/?q=PARCK+Ping+Pong+Bar+Overtoom+428+Amsterdam", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Kilian's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Frauenplatz 11, 80331 München", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1388, "longitude": 11.57465}, "hasMap": "https://maps.google.com/?q=Kilian's+Irish+Pub+Frauenplatz+11+80331+München", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Penya Barcelonista de Lisboa", "address": {"@type": "PostalAddress", "streetAddress": "Travessa do Salitre, 1", "addressLocality": "Lisbon"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.71848, "longitude": -9.14567}, "hasMap": "https://maps.google.com/?q=Penya+Barcelonista+de+Lisboa+Lisbon", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Bierkeller Liverpool", "address": {"@type": "PostalAddress", "streetAddress": "6-8 Thomas Steers Way, Liverpool L1 8LW", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.399, "longitude": -2.9915}, "hasMap": "https://maps.google.com/?q=Bierkeller+Thomas+Steers+Way+Liverpool", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}]}</script>
+    <div id="home-results" hidden></div>
   </section>
 
-  <section class="wrap" id="guides">
-    <div class="section-head">
-      <h2 data-i18n="guidesTitle">Sections</h2>
-      <p data-i18n="guidesLead">Guides by sport and city. More coming soon.</p>
+  <section class="wrap" id="map-section">
+    <div class="section-head"><h2 data-i18n="mapTitle">Map</h2></div>
+    <div id="map" class="map map-lazy"><button type="button" class="map-load" id="map-load" data-i18n="mapLoad">Show the map</button></div>
+    <div id="map-legend" class="mab-legend">
+      <span class="mab-dot" style="background:#3388ff"></span> <span data-i18n="legendBlue">Blue: official supporters club / peña</span>
+      <span class="mab-dot" style="background:#9a9a9a"></span> <span data-i18n="legendGray">Grey: sports bar</span>
+      <span class="mab-dot" style="background:#2ecc40"></span> <span data-i18n="legendGreen">Green: confirmed for the selected match or this round</span>
     </div>
-    <div class="filters">
+  </section>
+
+  <section class="wrap" id="explore">
+    <div class="section-head"><h2 data-i18n="exploreTitle">Explore by city and team</h2></div>
+    <h3 class="x-sub" data-i18n="citiesTitle">Sports bars by city</h3>
+    <div class="x-grid" id="cities">
+      <a class="xtile" href="barcelona.html"><span class="xc-name">Barcelona</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Barcelona">51</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="london.html"><span class="xc-name">London</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="London">45</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="madrid.html"><span class="xc-name">Madrid</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Madrid">83</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="new-york.html"><span class="xc-name">New York</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="New York">30</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="paris.html"><span class="xc-name">Paris</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Paris">28</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="dublin.html"><span class="xc-name">Dublin</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Dublin">20</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="berlin.html"><span class="xc-name">Berlin</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Berlin">18</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="rome.html"><span class="xc-name">Rome</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Rome">17</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="amsterdam.html"><span class="xc-name">Amsterdam</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Amsterdam">14</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="munich.html"><span class="xc-name">Munich</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Munich">20</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="lisbon.html"><span class="xc-name">Lisbon</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Lisbon">14</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="liverpool-city.html"><span class="xc-name">Liverpool</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Liverpool">23</span> <span data-i18n="venuesWord">venues</span></span></a>
+      <a class="xtile" href="manchester.html"><span class="xc-name">Manchester</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Manchester">17</span> <span data-i18n="venuesWord">venues</span></span></a>
+    </div>
+    <h3 class="x-sub" data-i18n="teamsTitle">Supporters clubs by team</h3>
+    <div class="x-grid" id="teams">
+      <a class="xtile" href="barca.html"><span class="xc-name">FC Barcelona</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Barcelona">74</span> <span data-i18n="clubsWord">clubs</span></span></a>
+      <a class="xtile" href="realmadrid.html"><span class="xc-name">Real Madrid</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Real Madrid">62</span> <span data-i18n="clubsWord">clubs</span></span></a>
+      <a class="xtile" href="atletico.html"><span class="xc-name">Atlético de Madrid</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Atlético Madrid">61</span> <span data-i18n="clubsWord">clubs</span></span></a>
+      <a class="xtile" href="liverpool.html"><span class="xc-name">Liverpool FC</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Liverpool">89</span> <span data-i18n="clubsWord">clubs</span></span></a>
+      <a class="xtile" href="arsenal.html"><span class="xc-name">Arsenal</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Arsenal">61</span> <span data-i18n="clubsWord">clubs</span></span></a>
+      <a class="xtile" href="manutd.html"><span class="xc-name">Manchester United</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Manchester United">35</span> <span data-i18n="clubsWord">clubs</span></span></a>
+      <a class="xtile" href="manchester-city.html"><span class="xc-name">Manchester City</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Manchester City">33</span> <span data-i18n="clubsWord">clubs</span></span></a>
+      <a class="xtile" href="everton.html"><span class="xc-name">Everton</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Everton">74</span> <span data-i18n="clubsWord">clubs</span></span></a>
+      <a class="xtile" href="bayern.html"><span class="xc-name">Bayern Munich</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Bayern">13</span> <span data-i18n="clubsWord">clubs</span></span></a>
+      <a class="xtile" href="boca.html"><span class="xc-name">Boca Juniors</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Boca Juniors">9</span> <span data-i18n="clubsWord">clubs</span></span></a>
+      <a class="xtile" href="river.html"><span class="xc-name">River Plate</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="River Plate">2</span> <span data-i18n="clubsWord">clubs</span></span></a>
+    </div>
+    <h3 class="x-sub" data-i18n="guidesTitle">Guides</h3>
+    <div class="filters" id="guides">
+      <a class="chip" href="fixtures.html" data-i18n="gFixtures">This week's fixtures</a>
       <a class="chip" href="this-week.html" data-i18n="gThisWeek">This week's big matches</a>
       <a class="chip" href="nfl-spain.html" data-i18n="gNflSpain">NFL in Spain</a>
       <a class="chip" href="nfl-france.html" data-i18n="gNflFrance">NFL in France</a>
@@ -254,27 +270,11 @@
     </div>
   </section>
 
-  <section class="wrap" id="cities">
-    <div class="section-head">
-      <h2 data-i18n="citiesTitle">Sports bars by city</h2>
-    </div>
-    <div class="filters">
-      <a class="chip" href="barcelona.html" data-city="Barcelona">Barcelona · 54</a>
-      <a class="chip" href="london.html" data-city="London">London · 45</a>
-      <a class="chip" href="new-york.html" data-city="New York">New York · 33</a>
-      <a class="chip" href="paris.html" data-city="Paris">Paris · 34</a>
-      <a class="chip" href="madrid.html" data-city="Madrid">Madrid · 85</a>
-      <a class="chip" href="berlin.html" data-city="Berlin">Berlin · 21</a>
-      <a class="chip" href="rome.html" data-city="Rome">Rome · 21</a>
-      <a class="chip" href="liverpool-city.html" data-city="Liverpool">Liverpool · 23</a>
-    </div>
-  </section>
-
-  <section class="owners" id="bars-owners">
+  <section class="owners owners-compact" id="bars-owners">
     <div class="wrap owners-inner">
       <div>
-        <h2 data-i18n="ownTitle">Do you run a bar that shows football?</h2>
-        <p data-i18n="ownLead">Join for free. When the dashboard is ready you can list which matches you show and fans will find you on match day.</p>
+        <h2 data-i18n="ownTitle">Got a bar or a supporters club?</h2>
+        <p data-i18n="ownLead">Join for free. Confirm the matches you show in 30 seconds and get highlighted in green when fans search near you.</p>
       </div>
       <div class="owner-form">
         <a class="bars-cta-go big" href="for-bars.html" data-i18n="ownForm">Confirm your matches →</a>
@@ -283,174 +283,18 @@
     </div>
   </section>
 
-  <p class="wrap photo-credit" style="font-size:.75rem; color:#888; margin-top:24px;"><span data-i18n="photoCredit">Sharing image:</span> <a href="https://commons.wikimedia.org/wiki/File:2018-07-07_The_Crown_Sheringham,_FIFA_World_Cup_Match,_Sweden_v_England_(1).JPG" target="_blank" rel="noopener" style="color:inherit;">The Crown, Sheringham: Kolforn</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit;">CC BY-SA 4.0</a> · Wikimedia Commons</p>
   <footer>
     <div class="wrap foot">
       <span data-i18n="copyright">© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span>
       <span data-i18n="footerAbout">Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span>
-      <span data-i18n="footer">Initial data compiled from public sources (Time Out, local guides). Always check with the venue.</span>
+      <span data-i18n="footer">Initial data compiled from public sources (Time Out, local guides, OpenStreetMap). Always check with the venue.</span>
+      <span><a href="legal.html" data-i18n="legalLink">Legal notice, privacy and image credits</a></span>
     </div>
   </footer>
 
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="app.js"></script>
-  <script type="module" src="community.js"></script>
-  <script>
-    async function loadBanner() {
-      try {
-        const r = await fetch("data/fixtures.json?t=" + Date.now());
-        if (!r.ok) return;
-        const data = await r.json();
-        const track = document.getElementById("fixtures-track");
-        if (!track || !Array.isArray(data)) return;
-        const items = data.slice(0, 12).map(f => 
-          `<a href="fixtures.html">${f.date} ${f.time} · ${f.home} — ${f.away}</a>`
-        ).join("");
-        track.innerHTML = items + items;
-      } catch (e) {}
-    }
-    loadBanner();
-
-    let allPenyas = [];
-    let allMarkers = [];
-
-    async function initMatchSelector() {
-      try {
-        const penyasRes = await fetch('penyas.json');
-        const penyasData = await penyasRes.json();
-        allPenyas = penyasData.penyas || [];
-
-        const fixturesRes = await fetch('data/fixtures.json?t=' + Date.now());
-        const fixtures = await fixturesRes.json();
-
-        const select = document.getElementById('match-select');
-        if (!select) return;
-
-        while (select.options.length > 1) select.remove(1);
-
-        const competitions = fixtures.competitions || [];
-
-        competitions.forEach(comp => {
-          if (!comp.matches || !comp.matches.length) return;
-          const group = document.createElement('optgroup');
-          group.label = comp.name;
-          comp.matches.forEach(match => {
-            const opt = document.createElement('option');
-            opt.value = JSON.stringify({ home: match.home, away: match.away, date: match.date });
-            opt.textContent = match.home + ' vs ' + match.away;
-            group.appendChild(opt);
-          });
-          select.appendChild(group);
-        });
-
-        select.addEventListener('change', function() {
-          const hasValue = !!this.value;
-          let teams = [];
-          let matchKey = '';
-          if (hasValue) {
-            try {
-              const selected = JSON.parse(this.value);
-              teams = [selected.home, selected.away].map(normalizeTeamName);
-              matchKey = selected.date + '|' + selected.home + '|' + selected.away;
-            } catch (e) {}
-          }
-          window.currentMatchTeams = teams;
-          window.currentMatchKey = matchKey;
-          if (typeof render === 'function') render();
-          setTimeout(() => {
-            if (hasValue) recolorMarkersByTeams(teams);
-            else resetMarkersToDefault();
-          }, 500);
-        });
-
-        // Preselect a match from the URL (?match=fecha|local|visitante), used by the "Where to watch" links on city and team pages
-        const wanted = new URLSearchParams(location.search).get('match');
-        if (wanted) {
-          const parts = wanted.split('|');
-          if (parts.length === 3) {
-            const value = JSON.stringify({ home: parts[1], away: parts[2], date: parts[0] });
-            let opt = Array.from(select.options).find(o => o.value === value);
-            if (!opt) {
-              opt = document.createElement('option');
-              opt.value = value;
-              opt.textContent = parts[1] + ' vs ' + parts[2];
-              select.appendChild(opt);
-            }
-            select.value = value;
-            select.dispatchEvent(new Event('change'));
-          }
-        }
-      } catch (err) {
-        console.error('Error loading selector:', err);
-      }
-    }
-
-    function normalizeTeamName(name) {
-      const map = {
-        'Barcelona': 'Barcelona', 'FC Barcelona': 'Barcelona', 'Barça': 'Barcelona', 'Barca': 'Barcelona',
-        'Real Madrid': 'Real Madrid', 'Madrid': 'Real Madrid', 'Real Madrid CF': 'Real Madrid',
-        'Atlético Madrid': 'Atlético Madrid', 'Atletico Madrid': 'Atlético Madrid',
-        'Atlético de Madrid': 'Atlético Madrid', 'Atletico de Madrid': 'Atlético Madrid',
-        'Atleti': 'Atlético Madrid', 'Atlético': 'Atlético Madrid', 'Atletico': 'Atlético Madrid',
-        'Arsenal': 'Arsenal', 'Arsenal FC': 'Arsenal',
-        'Liverpool': 'Liverpool', 'Liverpool FC': 'Liverpool', 'LFC': 'Liverpool',
-        'Manchester United': 'Manchester United', 'Man United': 'Manchester United', 'Man Utd': 'Manchester United',
-        'Manchester City': 'Manchester City', 'Man City': 'Manchester City',
-        'Everton': 'Everton', 'Everton FC': 'Everton', 'The Toffees': 'Everton', 'Toffees': 'Everton',
-        'Chelsea': 'Chelsea', 'Chelsea FC': 'Chelsea',
-        'Bayern': 'Bayern', 'Bayern Munich': 'Bayern', 'Bayern München': 'Bayern',
-        'Borussia Dortmund': 'Borussia Dortmund', 'Dortmund': 'Borussia Dortmund', 'BVB': 'Borussia Dortmund',
-        'Paris Saint-Germain': 'Paris Saint-Germain', 'PSG': 'Paris Saint-Germain',
-        'AS Roma': 'AS Roma', 'Roma': 'AS Roma',
-        'Aston Villa': 'Aston Villa', 'Leeds United': 'Leeds United', 'Leeds': 'Leeds United',
-        'Fulham': 'Fulham', 'Brentford': 'Brentford', 'Celtic': 'Celtic',
-        'Athletic Club': 'Athletic Club', 'Athletic': 'Athletic Club',
-        'Real Betis': 'Real Betis', 'Betis': 'Real Betis',
-        'Boca Juniors': 'Boca Juniors', 'Boca': 'Boca Juniors',
-        'River Plate': 'River Plate', 'River': 'River Plate',
-        'Pittsburgh Steelers': 'Pittsburgh Steelers', 'Steelers': 'Pittsburgh Steelers',
-        'Cincinnati Bengals': 'Cincinnati Bengals', 'Bengals': 'Cincinnati Bengals'
-      };
-      return map[name] || name;
-    }
-
-    function recolorMarkersByTeams(teams) {
-      allMarkers = [];
-      if (typeof map !== 'undefined') {
-        map.eachLayer(layer => {
-          if (layer instanceof L.Marker && layer.options && layer.options.venueData) {
-            allMarkers.push(layer);
-          }
-        });
-      }
-      allMarkers.forEach(marker => {
-        const data = marker.options.venueData || {};
-        const barConfirmed = !!(window.mabBarConfirmed && window.mabBarConfirmed(data.id, window.currentMatchKey));
-        const isConfirmed = (data.isPena && teams.includes(data.team)) || barConfirmed;
-        marker.setIcon(isConfirmed ? greenIcon : grayIcon);
-        // Same venue can host several teams' peñas (one entry per team, same coordinates): keep confirmed pins on top
-        marker.setZIndexOffset(isConfirmed ? 1000 : 0);
-      });
-    }
-
-    function resetMarkersToDefault() {
-      allMarkers.forEach(marker => { marker.setIcon(new L.Icon.Default()); marker.setZIndexOffset(0); });
-    }
-
-    const greenIcon = L.icon({
-      iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-2x-green.png',
-      shadowUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-shadow.png',
-      iconSize: [25, 41], iconAnchor: [12, 41], popupAnchor: [1, -34], shadowSize: [41, 41]
-    });
-
-    const grayIcon = L.icon({
-      iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-2x-grey.png',
-      shadowUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-shadow.png',
-      iconSize: [25, 41], iconAnchor: [12, 41], popupAnchor: [1, -34], shadowSize: [41, 41]
-    });
-
-    document.addEventListener('DOMContentLoaded', initMatchSelector);
-  </script>
+  <script src="/mab.js"></script>
+  <script src="/app.js"></script>
+  <script type="module" src="/community.js"></script>
   <script src="/track.js" defer></script>
 </body>
 </html>

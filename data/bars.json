@@ -8719,6 +8719,8 @@
     "id": "bcn-penya-juanito",
     "name": "Peña Madridista Juanito",
     "city": "Barcelona",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Sant Martí",
     "barrio": "Sant Martí",
     "address": "Rambla de Guipúscoa, 120",
@@ -8743,6 +8745,8 @@
     "id": "mad-penya-brujo",
     "name": "Peña Madridista El Brujo",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Villaverde",
     "barrio": "Villaverde",
     "address": "Avenida de los Rosales, 94",
@@ -8766,6 +8770,8 @@
     "id": "mad-penya-vallecana",
     "name": "Peña Madridista Vallecana",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Vallecas",
     "barrio": "Villa de Vallecas",
     "address": "Calle Sierra Vieja, 64",
@@ -8789,6 +8795,8 @@
     "id": "mad-penya-leganes",
     "name": "Peña Madridista Leganés",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Leganés",
     "barrio": "Escritores",
     "address": "Plaza de España, 20 (El Viejo Café)",
@@ -8813,6 +8821,8 @@
     "id": "mad-penya-guadarrama",
     "name": "Peña Madridista Guadarrama",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Guadarrama",
     "address": "Calle La Llama, 9",
     "sports": [
@@ -8835,6 +8845,8 @@
     "id": "mad-penya-sanse",
     "name": "Peña Madridista San Sebastián de los Reyes",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "San Sebastián de los Reyes",
     "barrio": "Los Tempranales",
     "address": "Calle Dos de Mayo, 2",
@@ -9445,6 +9457,8 @@
     "id": "madrid-pena-nyc",
     "name": "Peña Madridista NYC",
     "city": "New York",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Midtown",
     "barrio": "Midtown South",
     "address": "The Playwright Irish Pub, 27 W 35th St",
@@ -9469,6 +9483,8 @@
     "id": "madrid-pena-london",
     "name": "Real Madrid Central London",
     "city": "London",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Central London",
     "address": "Sports Café area",
     "sports": [
@@ -9491,6 +9507,8 @@
     "id": "madrid-pena-paris",
     "name": "Peña Madridista Paris",
     "city": "Paris",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Paris",
     "address": "Paris",
     "sports": [
@@ -9513,6 +9531,8 @@
     "id": "madrid-pena-barcelona",
     "name": "Peña El Centenario (Barcelona)",
     "city": "Barcelona",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Barcelona",
     "address": "Barcelona",
     "sports": [
@@ -9535,6 +9555,8 @@
     "id": "madrid-pena-valencia",
     "name": "Peña El 10 (Valencia)",
     "city": "Valencia",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Valencia",
     "address": "Valencia",
     "sports": [
@@ -9557,6 +9579,8 @@
     "id": "mad-7julio",
     "name": "Peña 7 de Julio",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Madrid",
     "address": "Madrid",
     "sports": [
@@ -9579,6 +9603,8 @@
     "id": "mad-centenario",
     "name": "Peña Centenario Blanco",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Madrid",
     "address": "Madrid",
     "sports": [
@@ -9600,6 +9626,8 @@
     "id": "mad-elchopo",
     "name": "Peña EL Chopo",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Madrid",
     "address": "Madrid",
     "sports": [
@@ -9621,6 +9649,8 @@
     "id": "mad-campamento",
     "name": "Peña Campamento",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Campamento",
     "barrio": "Latina",
     "address": "Campamento, Madrid",
@@ -9643,6 +9673,8 @@
     "id": "mad-alboran",
     "name": "Peña Alborán Madrid",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Madrid",
     "address": "Madrid",
     "sports": [
@@ -9664,6 +9696,8 @@
     "id": "mad-getafe",
     "name": "Peña Madridista Getafe",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Getafe",
     "address": "Getafe",
     "sports": [
@@ -9686,6 +9720,8 @@
     "id": "mad-mostoles",
     "name": "Peña El Centenario Móstoles",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Móstoles",
     "address": "Móstoles",
     "sports": [
@@ -9708,6 +9744,8 @@
     "id": "mad-alcala",
     "name": "Peña Alcalaína",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Alcalá de Henares",
     "address": "Alcalá de Henares",
     "sports": [
@@ -9730,6 +9768,8 @@
     "id": "mad-chelle",
     "name": "Peña Chelle",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Madrid",
     "address": "Madrid",
     "sports": [
@@ -9951,6 +9991,8 @@
     "id": "lfc-brooklyn",
     "name": "OLSC Brooklyn",
     "city": "New York",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Brooklyn",
     "barrio": "Park Slope",
     "address": "The Monro Pub, Park Slope",
@@ -9974,6 +10016,8 @@
     "id": "lfc-paris",
     "name": "OLSC France (Paris)",
     "city": "Paris",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Paris",
     "address": "The Kop Bar / The Lush Bar",
     "sports": [
@@ -9997,6 +10041,8 @@
     "id": "lfc-barcelona",
     "name": "OLSC Barcelona",
     "city": "Barcelona",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Barcelona",
     "address": "Barcelona",
     "sports": [
@@ -10021,6 +10067,8 @@
     "venue": "new-york-smithfield-hall",
     "venueName": "Smithfield Hall",
     "city": "New York",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "Chelsea",
     "barrio": "Chelsea",
     "address": "Smithfield Hall, 138 W 25th St",
@@ -10045,6 +10093,8 @@
     "id": "bayern-london",
     "name": "Red Dragons London",
     "city": "London",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "London",
     "address": "Bermondsey Bierkeller",
     "sports": [
@@ -10067,6 +10117,8 @@
     "id": "lfc-japan",
     "name": "OLSC Japan",
     "city": "Tokyo",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Tokyo",
     "address": "Epilogue, Tokyo",
     "sports": [
@@ -10090,6 +10142,8 @@
     "id": "lfc-sydney",
     "name": "OLSC Sydney",
     "city": "Sydney",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Sydney",
     "address": "Sydney",
     "sports": [
@@ -10112,6 +10166,8 @@
     "id": "lfc-melbourne",
     "name": "OLSC Melbourne",
     "city": "Melbourne",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Melbourne",
     "address": "Melbourne",
     "sports": [
@@ -10134,6 +10190,8 @@
     "id": "lfc-toronto",
     "name": "OLSC Toronto",
     "city": "Toronto",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Toronto",
     "address": "Toronto",
     "sports": [
@@ -10156,6 +10214,8 @@
     "id": "lfc-chicago",
     "name": "OLSC Chicago",
     "city": "Chicago",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Chicago",
     "address": "Chicago",
     "sports": [
@@ -10178,6 +10238,8 @@
     "id": "lfc-berlin",
     "name": "OLSC Berlin",
     "city": "Berlin",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Berlin",
     "address": "Berlin",
     "sports": [
@@ -10200,6 +10262,8 @@
     "id": "lfc-dublin",
     "name": "OLSC Dublin",
     "city": "Dublin",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Dublin",
     "address": "Dublin",
     "sports": [
@@ -10222,6 +10286,8 @@
     "id": "lfc-amsterdam",
     "name": "OLSC Amsterdam",
     "city": "Amsterdam",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Amsterdam",
     "address": "Amsterdam",
     "sports": [
@@ -10244,6 +10310,8 @@
     "id": "lfc-singapore",
     "name": "OLSC Singapore",
     "city": "Singapore",
+    "isPena": true,
+    "team": "Liverpool",
     "zone": "Singapore",
     "address": "Singapore",
     "sports": [
@@ -10266,6 +10334,8 @@
     "id": "mu-japan",
     "name": "MUFC Tokyo",
     "city": "Tokyo",
+    "isPena": true,
+    "team": "Manchester United",
     "zone": "Tokyo",
     "address": "Tokyo",
     "sports": [
@@ -10289,6 +10359,8 @@
     "id": "mu-sydney",
     "name": "Man United Sydney",
     "city": "Sydney",
+    "isPena": true,
+    "team": "Manchester United",
     "zone": "Sydney",
     "address": "Sydney",
     "sports": [
@@ -10311,6 +10383,8 @@
     "id": "mu-toronto",
     "name": "Man United Toronto",
     "city": "Toronto",
+    "isPena": true,
+    "team": "Manchester United",
     "zone": "Toronto",
     "address": "Toronto",
     "sports": [
@@ -10333,6 +10407,8 @@
     "id": "mu-chicago",
     "name": "Man United Chicago",
     "city": "Chicago",
+    "isPena": true,
+    "team": "Manchester United",
     "zone": "Chicago",
     "address": "Chicago",
     "sports": [
@@ -10355,6 +10431,8 @@
     "id": "mu-dublin",
     "name": "Man United Dublin",
     "city": "Dublin",
+    "isPena": true,
+    "team": "Manchester United",
     "zone": "Dublin",
     "address": "Dublin",
     "sports": [
@@ -10377,6 +10455,8 @@
     "id": "mu-singapore",
     "name": "Man United Singapore",
     "city": "Singapore",
+    "isPena": true,
+    "team": "Manchester United",
     "zone": "Singapore",
     "address": "Singapore",
     "sports": [
@@ -10399,6 +10479,8 @@
     "id": "mu-hongkong",
     "name": "Hong Kong Reds",
     "city": "Hong Kong",
+    "isPena": true,
+    "team": "Manchester United",
     "zone": "Hong Kong",
     "address": "Hong Kong",
     "sports": [
@@ -10421,6 +10503,8 @@
     "id": "mu-losangeles",
     "name": "Man United Los Angeles",
     "city": "Los Angeles",
+    "isPena": true,
+    "team": "Manchester United",
     "zone": "Los Angeles",
     "address": "Los Angeles",
     "sports": [
@@ -10443,6 +10527,8 @@
     "id": "mu-paris",
     "name": "Man United Paris",
     "city": "Paris",
+    "isPena": true,
+    "team": "Manchester United",
     "zone": "Paris",
     "address": "Paris",
     "sports": [
@@ -10465,6 +10551,8 @@
     "id": "mu-madrid",
     "name": "Man United Madrid",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Manchester United",
     "zone": "Madrid",
     "address": "Madrid",
     "sports": [
@@ -10487,6 +10575,8 @@
     "id": "bayern-japan",
     "name": "Mia San Japan",
     "city": "Tokyo",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "Tokyo",
     "address": "Tokyo",
     "sports": [
@@ -10510,6 +10600,8 @@
     "id": "bayern-sydney",
     "name": "FC Bayern Sydney",
     "city": "Sydney",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "Sydney",
     "address": "Sydney",
     "sports": [
@@ -10532,6 +10624,8 @@
     "id": "bayern-toronto",
     "name": "FC Bayern Toronto",
     "city": "Toronto",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "Toronto",
     "address": "Toronto",
     "sports": [
@@ -10554,6 +10648,8 @@
     "id": "bayern-chicago",
     "name": "FC Bayern Chicago",
     "city": "Chicago",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "Chicago",
     "address": "Chicago",
     "sports": [
@@ -10576,6 +10672,8 @@
     "id": "bayern-paris",
     "name": "FC Bayern Paris",
     "city": "Paris",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "Paris",
     "address": "Paris",
     "sports": [
@@ -10598,6 +10696,8 @@
     "id": "bayern-madrid",
     "name": "FC Bayern Madrid",
     "city": "Madrid",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "Madrid",
     "address": "Madrid",
     "sports": [
@@ -10620,6 +10720,8 @@
     "id": "bayern-singapore",
     "name": "FC Bayern Singapore",
     "city": "Singapore",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "Singapore",
     "address": "Singapore",
     "sports": [
@@ -10642,6 +10744,8 @@
     "id": "bayern-hongkong",
     "name": "FC Bayern Hong Kong",
     "city": "Hong Kong",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "Hong Kong",
     "address": "Hong Kong",
     "sports": [
@@ -10664,6 +10768,8 @@
     "id": "bayern-losangeles",
     "name": "FC Bayern Los Angeles",
     "city": "Los Angeles",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "Los Angeles",
     "address": "Los Angeles",
     "sports": [
@@ -10686,6 +10792,8 @@
     "id": "bayern-berlin",
     "name": "FC Bayern Berlin",
     "city": "Berlin",
+    "isPena": true,
+    "team": "Bayern",
     "zone": "Berlin",
     "address": "Berlin",
     "sports": [
@@ -10733,6 +10841,8 @@
     "id": "madrid-japan",
     "name": "Peña Madridista Japan",
     "city": "Tokyo",
+    "isPena": true,
+    "team": "Real Madrid",
     "zone": "Tokyo",
     "address": "Tokyo",
     "sports": [
