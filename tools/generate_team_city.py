@@ -40,6 +40,13 @@ TEAMS = {
     "Manchester City": ("mancity", "Manchester City"),
 }
 
+# Team pages whose file differs from the {prefix}-in-{city} prefix above (/mancity 301s to /manchester-city)
+TEAM_PAGE_FILE = {"mancity": "manchester-city"}
+
+
+def team_page_file(prefix):
+    return f"{TEAM_PAGE_FILE.get(prefix, prefix)}.html"
+
 # Where each team plays: (country, time zone, typical kick-off used in the example sentence)
 HOME = {
     "Barcelona": ("Spain", "Europe/Madrid", "21:00"), "Atlético Madrid": ("Spain", "Europe/Madrid", "21:00"),
@@ -184,7 +191,7 @@ def main():
         indexable = big_city and n >= MIN_INDEX_CLUBS
         if not big_city and not CREATE_NOINDEX and not (ROOT / f"{slug}.html").exists():
             continue
-        src = (ROOT / f"{team_page}.html").read_text(encoding="utf-8")
+        src = (ROOT / team_page_file(team_page)).read_text(encoding="utf-8")
         hero = re.search(r'<section class="hero" style="([^"]*)"', src).group(1)
         og = re.search(r'<meta property="og:image" content="([^"]*)"', src)
         alias = f" ({CITY_ALIAS[city]})" if city in CITY_ALIAS else ""

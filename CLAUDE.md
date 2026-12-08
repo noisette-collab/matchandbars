@@ -8,7 +8,7 @@ Directorio de bares deportivos y peñas (www.matchandbars.com). Web estática de
 - Sin frameworks (React, Vue, Tailwind, etc.), sin bundlers, sin build step.
 - **No instalar paquetes npm** ni crear `package.json`, `node_modules` o lockfiles.
 - Las librerías externas ya existentes se cargan por CDN con versión fija (Leaflet `1.9.4` desde unpkg, Google Fonts). No añadir nuevas sin pedirlo.
-- `vercel.json` contiene `cleanUrls: true` y redirecciones permanentes: `/sportcafes-amsterdam` → `/amsterdam` (la guía se fusionó en la página de ciudad) y las plantillas antiguas `*base` / `*patron` → su página real (para que Google no las vea como duplicados). Las URLs públicas no llevan `.html` (p. ej. `/barcelona`), pero los enlaces internos existentes usan `barcelona.html` y ambos funcionan.
+- `vercel.json` contiene `cleanUrls: true` y redirecciones permanentes: `/sportcafes-amsterdam` → `/amsterdam` (la guía se fusionó en la página de ciudad), `/mancity` → `/manchester-city` (página del club) y las plantillas antiguas `*base` / `*patron` → su página real (para que Google no las vea como duplicados). Las URLs públicas no llevan `.html` (p. ej. `/barcelona`), pero los enlaces internos existentes usan `barcelona.html` y ambos funcionan.
 - `api/fixtures.js` es una función serverless de Vercel (sin dependencias, usa `fetch` nativo). `api 2/` es una copia antigua: no editarla ni usarla como referencia salvo que se pida.
 
 ### 2. Ediciones quirúrgicas
@@ -46,8 +46,10 @@ Otros usos de los mismos colores: `index.html` preselecciona el partido si la UR
 ### 5. Cabecera, navegación y pie consistentes
 Al modificar `<header class="top">`, `<nav>` o `<footer>`, aplicar el mismo cambio en **todos** los `.html` activos:
 - **Home y partidos:** `index.html`, `fixtures.html`
-- **Ciudades:** `barcelona`, `london`, `new-york`, `paris`, `madrid`, `dublin`, `berlin`, `rome`, `amsterdam`, `munich`, `lisbon`, `liverpool-city`, `manchester-city`
-- **Equipos:** `barca`, `realmadrid`, `boca`, `river`, `liverpool`, `manutd`, `bayern`, `arsenal`
+- **Ciudades:** `barcelona`, `london`, `new-york`, `paris`, `madrid`, `dublin`, `berlin`, `rome`, `amsterdam`, `munich`, `lisbon`, `liverpool-city`, `manchester`
+- **Equipos:** `barca`, `realmadrid`, `boca`, `river`, `liverpool`, `manutd`, `bayern`, `arsenal`, `manchester-city`
+
+Manchester: la ciudad es `/manchester` (`manchester.html`) y el club Manchester City es `/manchester-city` (`manchester-city.html`); `/mancity` redirige 301 a `/manchester-city`. Las páginas equipo-en-ciudad conservan el prefijo `mancity-in-…` (`tools/generate_team_city.py › TEAM_PAGE_FILE`).
 - **Guías:** `nfl-spain`, `nfl-france`, `laliga-china`, `india`
 
 **Ignorar plantillas antiguas:** `*base.html` (`amsterdambase`, `fixturesbase`, `madridbase`, `parisbase`) y `*patron.html` (`barcapatron`, `realmadridpatron`). Igualmente `data/barsbase.json`.

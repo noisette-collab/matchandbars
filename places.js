@@ -16,7 +16,7 @@
     "Bayern": "bayern.html",
     "Arsenal": "arsenal.html",
     "Everton": "everton.html",
-    "Manchester City": "mancity.html"
+    "Manchester City": "manchester-city.html"
   };
   // Names used for the same team in data/fixtures.json
   const FIXTURE_NAMES = {
@@ -28,7 +28,7 @@
     "Barcelona": "barcelona.html", "London": "london.html", "New York": "new-york.html", "Paris": "paris.html",
     "Madrid": "madrid.html", "Dublin": "dublin.html", "Berlin": "berlin.html", "Rome": "rome.html",
     "Amsterdam": "amsterdam.html", "Munich": "munich.html", "Lisbon": "lisbon.html",
-    "Liverpool": "liverpool-city.html", "Manchester": "manchester-city.html"
+    "Liverpool": "liverpool-city.html", "Manchester": "manchester.html"
   };
 
   let barsPromise = null;

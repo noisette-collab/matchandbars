@@ -20,7 +20,7 @@ from pathlib import Path
 from club_terms import club_word
 from urllib.parse import quote
 
-from generate_team_city import CITY_TZ, HOME, TEAMS, VAGUE_ZONES, time_sentence
+from generate_team_city import CITY_TZ, HOME, TEAMS, VAGUE_ZONES, team_page_file, time_sentence
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -28,7 +28,7 @@ TEAM_PAGES = {
     "Barcelona": "barca.html", "Atlético Madrid": "atletico.html", "Real Madrid": "realmadrid.html",
     "Boca Juniors": "boca.html", "River Plate": "river.html", "Liverpool": "liverpool.html",
     "Manchester United": "manutd.html", "Bayern": "bayern.html", "Arsenal": "arsenal.html",
-    "Everton": "everton.html", "Manchester City": "mancity.html",
+    "Everton": "everton.html", "Manchester City": "manchester-city.html",
 }
 
 # Other bars listed on a team-in-city page (the rest are on the city page)
@@ -37,7 +37,7 @@ CITY_PAGES = {
     "Barcelona": "barcelona.html", "London": "london.html", "New York": "new-york.html", "Paris": "paris.html",
     "Madrid": "madrid.html", "Dublin": "dublin.html", "Berlin": "berlin.html", "Rome": "rome.html",
     "Amsterdam": "amsterdam.html", "Munich": "munich.html", "Lisbon": "lisbon.html",
-    "Liverpool": "liverpool-city.html", "Manchester": "manchester-city.html",
+    "Liverpool": "liverpool-city.html", "Manchester": "manchester.html",
 }
 SECTION = re.compile(r'(<section class="wrap" id="mab-places" (data-[^>]*)>)(.*?)(</section>)', re.S)
 
@@ -247,7 +247,7 @@ def footer_links(team_city):
                                 + " · ".join(f'<a href="{href}">{esc(text)}</a>' for href, text in links) + "</p>")
     return ('\n    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">'
             + row("Sports bars by city", [(page, city) for city, page in CITY_PAGES.items()])
-            + row("Supporters clubs by team", [(f"{page}.html", label) for page, label in TEAMS.values()])
+            + row("Supporters clubs by team", [(team_page_file(page), label) for page, label in TEAMS.values()])
             + row("Where to watch your team", [(x["page"], f'{labels.get(x["team"], x["team"])} in {x["city"]}') for x in popular])
             + "\n    </nav>")
 

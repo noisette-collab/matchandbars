@@ -27,7 +27,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from generate_team_city import CITY_TZ, TEAMS, slugify  # noqa: E402
+from generate_team_city import CITY_TZ, TEAMS, slugify, team_page_file  # noqa: E402
 from prerender_places import card, esc, json_ld  # noqa: E402
 from club_terms import club_word  # noqa: E402
 
@@ -71,7 +71,7 @@ CITY_PAGES = {
     "Barcelona": "barcelona.html", "London": "london.html", "New York": "new-york.html", "Paris": "paris.html",
     "Madrid": "madrid.html", "Dublin": "dublin.html", "Berlin": "berlin.html", "Rome": "rome.html",
     "Amsterdam": "amsterdam.html", "Munich": "munich.html", "Lisbon": "lisbon.html",
-    "Liverpool": "liverpool-city.html", "Manchester": "manchester-city.html",
+    "Liverpool": "liverpool-city.html", "Manchester": "manchester.html",
 }
 
 def redirect_gone(slug, city):
@@ -197,7 +197,7 @@ def team_link(team, city, team_city):
     if tc:
         return f'<a href="{tc["page"]}">{esc(team)} fans in {esc(city)}</a>'
     if team in TEAMS:
-        return f'<a href="{TEAMS[team][0]}.html">{esc(TEAMS[team][1])} {club_word(team)}</a>'
+        return f'<a href="{team_page_file(TEAMS[team][0])}">{esc(TEAMS[team][1])} {club_word(team)}</a>'
     return ""
 
 
