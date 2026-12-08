@@ -37,11 +37,11 @@ TEAMS = {
     "River Plate": ("river", "River Plate"), "Liverpool": ("liverpool", "Liverpool FC"),
     "Manchester United": ("manutd", "Manchester United"), "Bayern": ("bayern", "Bayern Munich"),
     "Arsenal": ("arsenal", "Arsenal"), "Everton": ("everton", "Everton"),
-    "Manchester City": ("mancity", "Manchester City"),
+    "Manchester City": ("manchester-city", "Manchester City"),
 }
 
-# Team pages whose file differs from the {prefix}-in-{city} prefix above (/mancity 301s to /manchester-city)
-TEAM_PAGE_FILE = {"mancity": "manchester-city"}
+# Team pages whose file differs from the {prefix}-in-{city} prefix above (none at the moment)
+TEAM_PAGE_FILE = {}
 
 
 def team_page_file(prefix):

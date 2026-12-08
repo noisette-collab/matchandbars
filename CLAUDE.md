@@ -49,7 +49,7 @@ Al modificar `<header class="top">`, `<nav>` o `<footer>`, aplicar el mismo camb
 - **Ciudades:** `barcelona`, `london`, `new-york`, `paris`, `madrid`, `dublin`, `berlin`, `rome`, `amsterdam`, `munich`, `lisbon`, `liverpool-city`, `manchester`
 - **Equipos:** `barca`, `realmadrid`, `boca`, `river`, `liverpool`, `manutd`, `bayern`, `arsenal`, `manchester-city`
 
-Manchester: la ciudad es `/manchester` (`manchester.html`) y el club Manchester City es `/manchester-city` (`manchester-city.html`); `/mancity` redirige 301 a `/manchester-city`. Las páginas equipo-en-ciudad conservan el prefijo `mancity-in-…` (`tools/generate_team_city.py › TEAM_PAGE_FILE`).
+Manchester: la ciudad es `/manchester` (`manchester.html`) y el club Manchester City es `/manchester-city` (`manchester-city.html`); `/mancity` redirige 301 a `/manchester-city` y `/mancity-in-:city` a `/manchester-city-in-:city`.
 - **Guías:** `nfl-spain`, `nfl-france`, `laliga-china`, `india`
 
 **Ignorar plantillas antiguas:** `*base.html` (`amsterdambase`, `fixturesbase`, `madridbase`, `parisbase`) y `*patron.html` (`barcapatron`, `realmadridpatron`). Igualmente `data/barsbase.json`.
