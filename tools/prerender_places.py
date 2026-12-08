@@ -69,6 +69,7 @@ TX = {
         "clubsHere": "{n} supporters clubs", "fans": "{teams} fans",
         "footCities": "Sports bars by city", "footTeams": "Supporters clubs by team", "footWhere": "Where to watch your team",
         "teamIn": "{label} in {city}",
+        "legal": "Legal notice, privacy and image credits",
     },
     "es": {
         "badgePena": "🔵 Peña oficial", "badgeBar": "⚪ Bar deportivo", "tagBar": "🍺 Bar deportivo", "map": "📍 Mapa",
@@ -83,6 +84,7 @@ TX = {
         "clubsHere": "{n} peñas", "fans": "aficionados del {teams}",
         "footCities": "Bares deportivos por ciudad", "footTeams": "Peñas por equipo", "footWhere": "Dónde ver a tu equipo",
         "teamIn": "{label} en {city}",
+        "legal": "Aviso legal, privacidad y créditos de imágenes",
     },
 }
 
@@ -503,6 +505,7 @@ def footer_links(team_city, lang):
             + row(tx(lang, "footCities"), [(page, city_name(city, lang)) for city, page in CITY_PAGES.items()])
             + row(tx(lang, "footTeams"), [(team_page_file(page), label) for page, label in TEAMS.values()])
             + row(tx(lang, "footWhere"), [(x["page"], tx(lang, "teamIn", label=labels.get(x["team"], x["team"]), city=city_name(x["city"], lang))) for x in popular])
+            + f'\n      <p><a href="legal.html">{tx(lang, "legal")}</a></p>'
             + "\n    </nav>")
 
 

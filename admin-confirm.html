@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Confirmaciones · Admin | Match & Bars</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <style>
+    .ac-box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin: 0 0 18px; }
+    .ac-box h2 { margin: 0 0 10px; font-size: 1.2rem; }
+    .ac-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .ac-row input, .ac-row select { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 9px 11px; font: inherit; }
+    .ac-row input[type=search] { flex: 1; min-width: 220px; }
+    .ac-btn { border: 0; border-radius: 999px; padding: 8px 14px; font: inherit; font-weight: 700; cursor: pointer; background: #111; color: #fff; text-decoration: none; white-space: nowrap; }
+    .ac-btn.ig { background: #b1366b; }
+    .ac-btn.wk { background: #2ecc40; color: #062b0f; }
+    .ac-btn.mw { background: #c8f54a; color: #111; }
+    .ac-btn.rm { background: #fff; color: #a11; border: 1px solid #e3b4b4; }
+    .ac-list { display: flex; flex-direction: column; gap: 8px; }
+    .ac-item { display: grid; grid-template-columns: 1fr auto; gap: 8px 14px; align-items: center; padding: 12px 14px; border: 1px solid var(--line); border-left: 4px solid #9a9a9a; border-radius: 12px; background: #fff; }
+    .ac-item.on { border-left-color: #2ecc40; background: #f1fbef; }
+    .ac-item.pena { border-left-color: #3388ff; }
+    .ac-item.on.pena { border-left-color: #2ecc40; }
+    .ac-name { font-weight: 700; }
+    .ac-meta { color: var(--muted); font-size: .88rem; }
+    .ac-conf { font-size: .82rem; color: #17702a; font-weight: 600; }
+    .ac-actions { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+    .ac-status { color: var(--muted); min-height: 1.2em; }
+    .ac-claim { padding: 10px 0; border-bottom: 1px solid var(--line); }
+    @media (max-width: 720px) { .ac-item { grid-template-columns: 1fr; } .ac-actions { justify-content: flex-start; } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="logo" href="/">
+        <img src="/logo.jpg" alt="Match & Bars" width="40" height="56" />
+        <span class="word">Match<span class="amp">&amp;</span>Bars</span>
+      </a>
+      <nav><span>Admin · Confirmaciones</span></nav>
+    </div>
+  </header>
+
+  <main class="wrap" style="padding: 24px 0 60px;">
+    <div class="ac-box" id="ac-login">
+      <h2>Entrar</h2>
+      <p class="ac-meta">Solo para la cuenta de administración de Match &amp; Bars.</p>
+      <form class="ac-row" id="ac-login-form">
+        <input type="email" name="email" placeholder="Email" required autocomplete="username" />
+        <input type="password" name="password" placeholder="Contraseña" required autocomplete="current-password" />
+        <button type="submit" class="ac-btn">Entrar</button>
+      </form>
+      <p class="ac-status" id="ac-login-status"></p>
+    </div>
+
+    <div id="ac-app" hidden>
+      <div class="ac-box">
+        <div class="ac-row" style="justify-content: space-between;">
+          <h2 style="margin:0;">Confirmar locales</h2>
+          <span class="ac-meta"><span id="ac-who"></span> · <button type="button" class="ac-btn rm" id="ac-logout">Salir</button></span>
+        </div>
+        <p class="ac-meta">🟢 Finde caduca el lunes a las 02:00 · ⚽ Intersemanal / Champions caduca el viernes a las 02:00 (hora de Madrid). Al caducar, el local vuelve solo a su color normal.</p>
+        <div class="ac-row">
+          <input type="search" id="ac-q" placeholder="Busca bar, peña, calle o @instagram…" />
+          <select id="ac-city"><option value="">Todas las ciudades</option></select>
+          <label class="ac-meta"><input type="checkbox" id="ac-ig" checked /> Con Instagram primero</label>
+          <label class="ac-meta"><input type="checkbox" id="ac-only-on" /> Solo confirmados</label>
+        </div>
+        <div class="ac-row" style="margin-top:10px;">
+          <span class="ac-meta">Opcional, para la próxima confirmación:</span>
+          <select id="ac-comp"><option value="">Cualquier competición</option></select>
+          <select id="ac-match"><option value="">Cualquier partido</option></select>
+        </div>
+        <p class="ac-status" id="ac-status" aria-live="polite"></p>
+      </div>
+
+      <div class="ac-list" id="ac-list"></div>
+      <p style="text-align:center;"><button type="button" class="ac-btn" id="ac-more" hidden>Ver más</button></p>
+
+      <div class="ac-box" style="margin-top:28px;">
+        <h2>Solicitudes rápidas (for-bars)</h2>
+        <div id="ac-claims"><p class="ac-meta">Cargando…</p></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/mab.js"></script>
+  <script type="module" src="/admin-confirm.js"></script>
+</body>
+</html>

@@ -444,5 +444,5 @@
     return `<div class="mab-legend">${dot("#3388ff")} ${t("legendBlue")} ${dot("#9a9a9a")} ${t("legendGray")} ${dot("#2ecc40")} ${t("legendGreen")}</div>`;
   }
 
-  window.MAB = { LANG, t, link, esc, norm, km, groupVenues, loadConfirmations, isConfirmed, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
+  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, link, esc, norm, km, groupVenues, loadConfirmations, isConfirmed, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
 })();

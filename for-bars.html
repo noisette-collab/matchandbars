@@ -55,6 +55,11 @@
     .fb-detail { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: -4px 0 10px; padding: 10px 12px; border: 1px solid #2ecc40; border-radius: 12px; background: #effbe9; font-size: .88rem; }
     .fb-detail input[type=text], .fb-detail select { border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; font: inherit; flex: 1 1 140px; min-width: 0; }
     .fb-admin-row { border-top: 1px solid var(--line); padding: 10px 0; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .fb-quick { border: 2px solid #2ecc40; }
+    .fb-quick label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; margin: 0 0 12px; }
+    .fb-quick textarea { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font: inherit; }
+    .fb-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .fb-wa { background: #25d366; color: #fff; text-decoration: none; }
   </style>
 </head>
 <body>
@@ -92,6 +97,19 @@
   </section>
 
   <section class="wrap" id="for-bars">
+    <div class="fb-box fb-quick" id="fb-quick">
+      <h2>Confirm in 30 seconds · Confirma en 30 segundos</h2>
+      <p class="muted">No account needed: tell us your venue and the matches you show, and we mark it in green. / Sin cuenta: dinos tu local y los partidos que emitís y lo marcamos en verde.</p>
+      <form id="fb-quick-form">
+        <input type="hidden" name="venue" />
+        <label>Venue name · Nombre del local <input type="text" name="bar_name" required maxlength="120" autocomplete="organization" /></label>
+        <label>WhatsApp or email · WhatsApp o email <input type="text" name="contact" required maxlength="120" autocomplete="email" /></label>
+        <label>Matches you show · Partidos que emitís <textarea name="matches" rows="2" maxlength="500" placeholder="LaLiga, Champions League, Premier League this weekend…"></textarea></label>
+        <div class="fb-actions"><button type="submit" class="fb-btn">Send · Enviar</button> <a class="fb-btn fb-wa" id="fb-wa" href="/api/whatsapp" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+        <p class="fb-status" id="fb-quick-status" aria-live="polite"></p>
+      </form>
+    </div>
+
     <div class="fb-box" id="fb-auth">
       <h2>1. Log in · Entra</h2>
       <p class="muted">Use your bar's email. A new email creates an account. / Un email nuevo crea la cuenta.</p>
@@ -203,15 +221,17 @@
     </div>
   </section>
 
-  <p class="wrap photo-credit" style="font-size:.75rem; color:#888; margin-top:24px;">Sharing image: <a href="https://commons.wikimedia.org/wiki/File:2018-07-07_The_Crown_Sheringham,_FIFA_World_Cup_Match,_Sweden_v_England_(1).JPG" target="_blank" rel="noopener" style="color:inherit;">The Crown, Sheringham: Kolforn</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit;">CC BY-SA 4.0</a> · Wikimedia Commons</p>
   <footer>
     <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
       <p><strong>Sports bars by city:</strong> <a href="barcelona.html">Barcelona</a> · <a href="london.html">London</a> · <a href="new-york.html">New York</a> · <a href="paris.html">Paris</a> · <a href="madrid.html">Madrid</a> · <a href="dublin.html">Dublin</a> · <a href="berlin.html">Berlin</a> · <a href="rome.html">Rome</a> · <a href="amsterdam.html">Amsterdam</a> · <a href="munich.html">Munich</a> · <a href="lisbon.html">Lisbon</a> · <a href="liverpool-city.html">Liverpool</a> · <a href="manchester.html">Manchester</a></p>
       <p><strong>Supporters clubs by team:</strong> <a href="barca.html">FC Barcelona</a> · <a href="atletico.html">Atlético de Madrid</a> · <a href="realmadrid.html">Real Madrid</a> · <a href="boca.html">Boca Juniors</a> · <a href="river.html">River Plate</a> · <a href="liverpool.html">Liverpool FC</a> · <a href="manutd.html">Manchester United</a> · <a href="bayern.html">Bayern Munich</a> · <a href="arsenal.html">Arsenal</a> · <a href="everton.html">Everton</a> · <a href="manchester-city.html">Manchester City</a></p>
       <p><strong>Where to watch your team:</strong> <a href="barca-in-barcelona.html">FC Barcelona in Barcelona</a> · <a href="atletico-in-london.html">Atlético de Madrid in London</a> · <a href="atletico-in-madrid.html">Atlético de Madrid in Madrid</a> · <a href="atletico-in-paris.html">Atlético de Madrid in Paris</a> · <a href="arsenal-in-london.html">Arsenal in London</a> · <a href="everton-in-liverpool.html">Everton in Liverpool</a> · <a href="liverpool-in-liverpool.html">Liverpool FC in Liverpool</a> · <a href="liverpool-in-paris.html">Liverpool FC in Paris</a> · <a href="arsenal-in-chicago.html">Arsenal in Chicago</a> · <a href="atletico-in-berlin.html">Atlético de Madrid in Berlin</a> · <a href="atletico-in-rome.html">Atlético de Madrid in Rome</a> · <a href="barca-in-london.html">FC Barcelona in London</a></p>
+      <p><a href="legal.html">Legal notice, privacy and image credits</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
 
-  <script type="module" src="bar-owners.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/fb-quick.js"></script>
+  <script type="module" src="/bar-owners.js"></script>
   <script src="/track.js" defer></script>
 </body>
 </html>
