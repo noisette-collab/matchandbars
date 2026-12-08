@@ -10374,6 +10374,27 @@
     "confirmedMatches": ["2026-12-09|Liverpool|Porto"]
   },
   {
+    "id": "chelsea-madison-blues-baldwin-street-grille",
+    "name": "Madison Blues (Baldwin Street Grille)",
+    "city": "Madison",
+    "zone": "Tenney-Lapham",
+    "address": "Baldwin Street Grille, 1304 E Washington Ave, Madison, WI 53703, USA",
+    "sports": ["football"],
+    "lat": 43.0876071,
+    "lng": -89.3663254,
+    "maps": "https://maps.google.com/?q=Baldwin+Street+Grille+1304+E+Washington+Ave+Madison+WI",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Chelsea matches",
+    "notes": "Madison Blues, Chelsea supporters club in Madison, Wisconsin (founded 2016, Chelsea in America branch). Watch parties at Baldwin Street Grille on East Washington Avenue; events are announced on Instagram @madisonbluescfc.",
+    "notesEs": "Madison Blues, peña del Chelsea en Madison, Wisconsin (fundada en 2016, filial de Chelsea in America). Quedadas en Baldwin Street Grille, en East Washington Avenue; los eventos se anuncian en Instagram @madisonbluescfc.",
+    "source": "Instagram @madisonbluescfc; OpenStreetMap",
+    "instagram": "@madisonbluescfc",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": true,
+    "confirmedMatches": ["2026-12-12|Manchester City|Chelsea"]
+  },
+  {
     "id": "lfc-toronto",
     "name": "OLSC Toronto",
     "city": "Toronto",
@@ -17286,6 +17307,38 @@
     ]
   },
   {
+    "id": "arsenal-el-paso-border-cannons",
+    "name": "Border Cannons (Texas Avenue Bar & Grill)",
+    "venue": "el-paso-texas-avenue-bar-grill",
+    "venueName": "Texas Avenue Bar & Grill",
+    "city": "El Paso",
+    "zone": "Texas",
+    "barrio": "Downtown",
+    "address": "Texas Avenue Bar & Grill, 912 Texas Ave, El Paso, TX 79901, USA",
+    "sports": [
+      "football"
+    ],
+    "lat": 31.7627164,
+    "lng": -106.4809753,
+    "maps": "https://maps.google.com/?q=Texas+Avenue+Bar+%26+Grill+912+Texas+Ave+El+Paso+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Border Cannons, the El Paso Gooners (Arsenal supporters club). Watch party at Texas Avenue Bar & Grill (Downtown) for Arsenal vs Real Madrid (Champions League) on Wed 9 Dec 2026, 1 PM kick-off (Mountain time), as announced on the supporters club's Instagram.",
+    "notesEs": "Border Cannons, la peña del Arsenal de El Paso (El Paso Gooners). Quedada en Texas Avenue Bar & Grill (Downtown) para el Arsenal - Real Madrid (Champions League) del miércoles 9 de diciembre de 2026 a las 13:00 (hora de montaña), según anunció la peña en Instagram.",
+    "source": "Instagram @border_cannons; OpenStreetMap",
+    "instagram": "@border_cannons",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
     "id": "barca-london-pbl-barco",
     "name": "Penya Blaugrana London (Bar&Co, Temple Pier)",
     "city": "London",
@@ -20978,6 +21031,35 @@
     "instagram": "@ais.bdg",
     "isPena": true,
     "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+  },
+  {
+    "id": "rm-bandung-ludo-kiara-artha",
+    "name": "Madridista Indonesia Bandung (Ludo Sports Kitchen & Coffee)",
+    "venue": "bandung-ludo-sports-kitchen-coffee",
+    "venueName": "Ludo Sports Kitchen & Coffee",
+    "city": "Bandung",
+    "zone": "Kiara Artha Park",
+    "address": "Ludo Sports Kitchen & Coffee, Kiara Artha Park, Blok F&B 4 Kav. C21-23, Batununggal, Bandung, West Java, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.91646,
+    "lng": 107.64225,
+    "maps": "https://maps.google.com/?q=Ludo+Sports+Kitchen+Coffee+Kiara+Artha+Bandung",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Madridista Indonesia Bandung (PRMI Bandung), Real Madrid supporters. Joint nonton bareng with AIS Bandung for Arsenal vs Real Madrid (Champions League) at Ludo Sports Kitchen & Coffee in Kiara Artha Park, Thu 10 Dec 2026, doors 02:00 WIB, kick-off 03:00 WIB. Approximate pin (Kiara Artha Park).",
+    "notesEs": "Madridista Indonesia Bandung (PRMI Bandung), peña del Real Madrid. Nonton bareng (quedada) conjunta con AIS Bandung para el Arsenal - Real Madrid (Champions League) en Ludo Sports Kitchen & Coffee, en Kiara Artha Park, el jueves 10 de diciembre de 2026; abren a las 2:00 WIB y el partido empieza a las 3:00 WIB. Ubicación aproximada (Kiara Artha Park).",
+    "source": "Instagram @mi_bdg",
+    "instagram": "@mi_bdg",
+    "isPena": true,
+    "team": "Real Madrid",
     "community": false,
     "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
   },
