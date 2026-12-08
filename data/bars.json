@@ -17222,6 +17222,38 @@
     ]
   },
   {
+    "id": "arsenal-el-paso-border-cannons",
+    "name": "Border Cannons (Texas Avenue Bar & Grill)",
+    "venue": "el-paso-texas-avenue-bar-grill",
+    "venueName": "Texas Avenue Bar & Grill",
+    "city": "El Paso",
+    "zone": "Texas",
+    "barrio": "Downtown",
+    "address": "Texas Avenue Bar & Grill, 912 Texas Ave, El Paso, TX 79901, USA",
+    "sports": [
+      "football"
+    ],
+    "lat": 31.7627164,
+    "lng": -106.4809753,
+    "maps": "https://maps.google.com/?q=Texas+Avenue+Bar+%26+Grill+912+Texas+Ave+El+Paso+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Border Cannons, the El Paso Gooners (Arsenal supporters club). Watch party at Texas Avenue Bar & Grill (Downtown) for Arsenal vs Real Madrid (Champions League) on Wed 9 Dec 2026, 1 PM kick-off (Mountain time), as announced on the supporters club's Instagram.",
+    "notesEs": "Border Cannons, la peña del Arsenal de El Paso (El Paso Gooners). Quedada en Texas Avenue Bar & Grill (Downtown) para el Arsenal - Real Madrid (Champions League) del miércoles 9 de diciembre de 2026 a las 13:00 (hora de montaña), según anunció la peña en Instagram.",
+    "source": "Instagram @border_cannons; OpenStreetMap",
+    "instagram": "@border_cannons",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
+  },
+  {
     "id": "barca-london-pbl-barco",
     "name": "Penya Blaugrana London (Bar&Co, Temple Pier)",
     "city": "London",
