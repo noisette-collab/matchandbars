@@ -1,5 +1,11 @@
 [
   {
+    "team": "Real Madrid",
+    "city": "Madrid",
+    "page": "realmadrid-in-madrid.html",
+    "clubs": 16
+  },
+  {
     "team": "Barcelona",
     "city": "Barcelona",
     "page": "barca-in-barcelona.html",
@@ -45,6 +51,18 @@
     "team": "Liverpool",
     "city": "Paris",
     "page": "liverpool-in-paris.html",
+    "clubs": 5
+  },
+  {
+    "team": "Liverpool",
+    "city": "New York",
+    "page": "liverpool-in-new-york.html",
+    "clubs": 4
+  },
+  {
+    "team": "Real Madrid",
+    "city": "New York",
+    "page": "realmadrid-in-new-york.html",
     "clubs": 4
   },
   {
@@ -104,12 +122,6 @@
     "clubs": 3
   },
   {
-    "team": "Liverpool",
-    "city": "New York",
-    "page": "liverpool-in-new-york.html",
-    "clubs": 3
-  },
-  {
     "team": "Manchester City",
     "city": "Manchester",
     "page": "manchester-city-in-manchester.html",
@@ -117,8 +129,8 @@
   },
   {
     "team": "Real Madrid",
-    "city": "New York",
-    "page": "realmadrid-in-new-york.html",
+    "city": "Barcelona",
+    "page": "realmadrid-in-barcelona.html",
     "clubs": 3
   },
   {
@@ -165,8 +177,32 @@
   },
   {
     "team": "Liverpool",
+    "city": "Barcelona",
+    "page": "liverpool-in-barcelona.html",
+    "clubs": 2
+  },
+  {
+    "team": "Liverpool",
+    "city": "Berlin",
+    "page": "liverpool-in-berlin.html",
+    "clubs": 2
+  },
+  {
+    "team": "Liverpool",
     "city": "Rome",
     "page": "liverpool-in-rome.html",
+    "clubs": 2
+  },
+  {
+    "team": "Manchester United",
+    "city": "Chicago",
+    "page": "manutd-in-chicago.html",
+    "clubs": 2
+  },
+  {
+    "team": "Manchester United",
+    "city": "Dublin",
+    "page": "manutd-in-dublin.html",
     "clubs": 2
   },
   {
@@ -177,8 +213,8 @@
   },
   {
     "team": "Real Madrid",
-    "city": "Madrid",
-    "page": "realmadrid-in-madrid.html",
+    "city": "Paris",
+    "page": "realmadrid-in-paris.html",
     "clubs": 2
   },
   {
@@ -295,8 +331,57 @@
   },
   {
     "team": "Bayern",
+    "city": "Berlin",
+    "page": "bayern-in-berlin.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Bayern",
+    "city": "Chicago",
+    "page": "bayern-in-chicago.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Bayern",
+    "city": "London",
+    "page": "bayern-in-london.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Bayern",
+    "city": "Madrid",
+    "page": "bayern-in-madrid.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Bayern",
     "city": "Munich",
     "page": "bayern-in-munich.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Bayern",
+    "city": "New York",
+    "page": "bayern-in-new-york.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Bayern",
+    "city": "Paris",
+    "page": "bayern-in-paris.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Bayern",
+    "city": "Toronto",
+    "page": "bayern-in-toronto.html",
     "clubs": 1,
     "noindex": true
   },
@@ -365,15 +450,22 @@
   },
   {
     "team": "Liverpool",
-    "city": "Barcelona",
-    "page": "liverpool-in-barcelona.html",
+    "city": "Amsterdam",
+    "page": "liverpool-in-amsterdam.html",
     "clubs": 1,
     "noindex": true
   },
   {
     "team": "Liverpool",
-    "city": "Berlin",
-    "page": "liverpool-in-berlin.html",
+    "city": "Chicago",
+    "page": "liverpool-in-chicago.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Dublin",
+    "page": "liverpool-in-dublin.html",
     "clubs": 1,
     "noindex": true
   },
@@ -402,6 +494,13 @@
     "team": "Liverpool",
     "city": "Munich",
     "page": "liverpool-in-munich.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Toronto",
+    "page": "liverpool-in-toronto.html",
     "clubs": 1,
     "noindex": true
   },
@@ -435,15 +534,8 @@
   },
   {
     "team": "Manchester United",
-    "city": "Chicago",
-    "page": "manutd-in-chicago.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Manchester United",
-    "city": "Dublin",
-    "page": "manutd-in-dublin.html",
+    "city": "Madrid",
+    "page": "manutd-in-madrid.html",
     "clubs": 1,
     "noindex": true
   },
@@ -455,9 +547,16 @@
     "noindex": true
   },
   {
-    "team": "Real Madrid",
-    "city": "Barcelona",
-    "page": "realmadrid-in-barcelona.html",
+    "team": "Manchester United",
+    "city": "Paris",
+    "page": "manutd-in-paris.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
+    "city": "Toronto",
+    "page": "manutd-in-toronto.html",
     "clubs": 1,
     "noindex": true
   },
@@ -470,15 +569,15 @@
   },
   {
     "team": "Real Madrid",
-    "city": "Málaga",
-    "page": "realmadrid-in-malaga.html",
+    "city": "London",
+    "page": "realmadrid-in-london.html",
     "clubs": 1,
     "noindex": true
   },
   {
     "team": "Real Madrid",
-    "city": "Paris",
-    "page": "realmadrid-in-paris.html",
+    "city": "Málaga",
+    "page": "realmadrid-in-malaga.html",
     "clubs": 1,
     "noindex": true
   },

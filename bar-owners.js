@@ -47,8 +47,8 @@ function slug(s) {
 
 async function loadData() {
   const [b, f] = await Promise.all([
-    fetch("data/bars.json").then((r) => r.json()).catch(() => []),
-    fetch("data/fixtures.json?t=" + Date.now()).then((r) => r.json()).catch(() => ({})),
+    fetch("/data/bars.json").then((r) => r.json()).catch(() => []),
+    fetch("/data/fixtures.json?t=" + Date.now()).then((r) => r.json()).catch(() => ({})),
   ]);
   bars = Array.isArray(b) ? b : [];
   const today = new Date();

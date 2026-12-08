@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bares deportivos en Liverpool para ver el fútbol | Match &amp; Bars</title>
+  <meta name="description" content="Los mejores bares deportivos de Liverpool para ver la Premier League, la Champions League y al LFC. Centro, Baltic Triangle y Albert Dock. Confirma el partido con el local." />
+  <link rel="canonical" href="https://www.matchandbars.com/es/liverpool-city" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/liverpool-city" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/liverpool-city" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/liverpool-city" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bares deportivos en Liverpool para ver el fútbol | Match &amp; Bars" />
+  <meta property="og:description" content="Los mejores bares deportivos de Liverpool para ver la Premier League, la Champions League y al LFC. Centro, Baltic Triangle y Albert Dock. Confirma el partido con el local." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/liverpool-city" />
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Royal_Albert_Dock%2C_Liverpool_-_2024-06-15.jpg/1280px-Royal_Albert_Dock%2C_Liverpool_-_2024-06-15.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config', 'G-ZQZB8737SY');
+  </script>
+  <style>
+    .hero-liverpool-city {
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                  url('https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Royal_Albert_Dock%2C_Liverpool_-_2024-06-15.jpg/1280px-Royal_Albert_Dock%2C_Liverpool_-_2024-06-15.jpg') center/cover no-repeat;
+      color: white;
+      padding: 100px 20px 80px;
+      text-align: center;
+    }
+    .hero-liverpool-city h1 { font-size: 2.5rem; margin: 0 0 12px; text-shadow: 0 2px 6px rgba(0,0,0,0.4); }
+    .hero-liverpool-city .lead { font-size: 1.15rem; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .intro h2 { margin-top: 0; color: #1a1a1a; }
+    .intro p { line-height: 1.6; margin-bottom: 16px; }
+    .intro strong { color: #c8102e; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="logo" href="/es/">
+        <img src="/logo.jpg" alt="Match & Bars" width="40" height="56" />
+        <span class="word">Match<span class="amp">&</span>Bars</span>
+      </a>
+      <nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es/">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu">
+            <a href="/es/barcelona">Barcelona</a>
+            <a href="/es/london">Londres</a>
+            <a href="/es/new-york">Nueva York</a>
+            <a href="/es/paris">París</a>
+            <a href="/es/madrid">Madrid</a>
+            <a href="/es/dublin">Dublín</a>
+            <a href="/es/berlin">Berlín</a>
+            <a href="/es/rome">Roma</a>
+            <a href="/es/amsterdam">Ámsterdam</a>
+            <a href="/es/munich">Múnich</a>
+            <a href="/es/lisbon">Lisboa</a>
+            <a href="/es/liverpool-city">Liverpool</a>
+            <a href="/es/manchester">Manchester</a>
+          </div>
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu">
+            <a href="/es/barca">Barça</a>
+            <a href="/es/atletico">Atlético Madrid</a>
+            <a href="/es/realmadrid">Real Madrid</a>
+            <a href="/es/boca">Boca Juniors</a>
+            <a href="/es/river">River Plate</a>
+            <a href="/es/liverpool">Liverpool</a>
+            <a href="/es/everton">Everton</a>
+            <a href="/es/manutd">Manchester United</a>
+            <a href="/es/manchester-city">Manchester City</a>
+            <a href="/es/bayern">Bayern</a>
+            <a href="/es/arsenal">Arsenal</a>
+          </div>
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/liverpool-city" hreflang="en" lang="en">EN</a><a href="/es/liverpool-city" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero-liverpool-city">
+    <div class="wrap">
+      <p class="kicker">Match & Bars</p>
+      <h1>Bares deportivos en Liverpool</h1>
+      <p class="lead">Dónde ver la Premier League, la Champions League y al Liverpool FC</p>
+      <p><a class="maps" href="/es/?city=Liverpool" style="color: white; border-color: white;">Abrir Liverpool en el mapa</a></p>
+      <p class="photo-credit" style="font-size:.75rem; color:#ddd; margin:14px 0 0;">Foto: <a href="https://commons.wikimedia.org/wiki/File:Royal_Albert_Dock,_Liverpool_-_2024-06-15.jpg" target="_blank" rel="noopener" style="color:inherit;">Royal Albert Dock: 瑞丽江的河水</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit;">CC BY-SA 4.0</a> · Wikimedia Commons</p>
+    </div>
+  </div>
+
+  <section class="wrap">
+    <div class="intro">
+      <h2>Qué se ve en Liverpool</h2>
+      <p>El Liverpool y el Everton por encima de todo, además del resto de la Premier League y la Champions League.</p>
+      <ul>
+        <li><strong>Anfield:</strong> peñas del Liverpool y pubs para la previa</li>
+        <li><strong>Walton y County Road:</strong> peñas del Everton cerca de Goodison</li>
+        <li><strong>Centro (Dale Street, Mathew Street):</strong> grupos del Everton y grandes bares deportivos</li>
+        <li><strong>Baltic Triangle:</strong> locales grandes como BOXPARK y Bierkeller</li>
+      </ul>
+      <p>El mapa y la lista de abajo muestran todos los bares deportivos y peñas que tenemos en la ciudad, los más cercanos primero si compartes tu ubicación. Confirma siempre el partido con el local.</p>
+    </div>
+  </section>
+
+  <section class="wrap"><p style="margin-top:40px; font-size:0.9rem; color:#666;">Locales sacados de guías públicas. Confirma siempre el partido concreto con el local. ¿Quieres que salga tu bar o tu peña? <a href="/es/for-bars">Añádelo aquí</a>.</p></section>
+  <section class="wrap" id="mab-places" data-city="Liverpool">
+    <div class="section-head"><h2>Todos los bares deportivos y peñas de Liverpool</h2><p>23</p></div>
+    <div class="grid">
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Rileys</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>St George&#x27;s Quarter / Cultural Quarter</strong> · Grand Central, Bolton Street, Liverpool L3 5LX · <a class="mab-maplink" href="https://maps.google.com/?q=Rileys+Grand+Central+Bolton+Street+Liverpool+L3+5LX" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Local centrado en el deporte y popular entre los aficionados.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=rileys-liverpool">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>McCooley’s</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Ropewalks</strong> · 46-50 Wood Street, Liverpool L1 4AQ · <a class="mab-maplink" href="https://maps.google.com/?q=McCooley’s+46-50+Wood+Street+Liverpool+L1+4AQ" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bares irlandeses céntricos con muchas pantallas.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=mccooleys-liverpool">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Einstein Bier Haus</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Ropewalks</strong> · 26 Fleet Street (Concert Square), Liverpool L1 4AN · <a class="mab-maplink" href="https://maps.google.com/?q=Einstein+Bier+Haus+26+Fleet+Street+Liverpool+L1+4AN" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Local enorme y popular los días de partido en Concert Square.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=einstein-liverpool">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Pogue Mahone</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Ropewalks</strong> · 77 Seel Street, Liverpool L1 4BB · <a class="mab-maplink" href="https://maps.google.com/?q=Pogue+Mahone+77+Seel+Street+Liverpool+L1+4BB" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar deportivo de estilo pub irlandés en Ropewalks.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=pogue-mahone">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Hope &amp; Anchor</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Knowledge Quarter</strong> · Maryland Street, Liverpool L1 9DE · <a class="mab-maplink" href="https://maps.google.com/?q=Hope+%26+Anchor+Maryland+Street+Liverpool+L1+9DE" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Fiable para el deporte, con billar y buena comida.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=hope-anchor-liverpool">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Gravity Max</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Cavern Quarter</strong> · Liverpool ONE, Chavasse Park, Liverpool L1 3DF · <a class="mab-maplink" href="https://maps.google.com/?q=Gravity+Max+Liverpool+ONE+Chavasse+Park+Liverpool+L1+3DF" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Terraza en la azotea y pantallas grandes. Céntrico y cómodo.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=gravity-max-liverpool">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Bierkeller / Shooters</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Cavern Quarter</strong> · 6 Thomas Steers Way, Liverpool L1 8LW · <a class="mab-maplink" href="https://maps.google.com/?q=Bierkeller+/+Shooters+6+Thomas+Steers+Way+Liverpool+L1+8LW" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Sitio popular con muchas teles HD. Muy buena opción para los partidos grandes en el centro.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=bierkeller-liverpool">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Long Shot</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Waterfront</strong> · Britannia Pavilion, Albert Dock, L3 4AD · <a class="mab-maplink" href="https://maps.google.com/?q=The+Long+Shot+Albert+Dock+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar deportivo de dos plantas en el Albert Dock con muchas pantallas 4K.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=long-shot-liverpool">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>BOXPARK Liverpool</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Baltic Triangle</strong> · Cains Brewery Village, Beaufort St, L8 5XJ · <a class="mab-maplink" href="https://maps.google.com/?q=BOXPARK+Liverpool+Cains+Brewery+Village" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Gran local moderno con pantallas enormes y comida callejera. Ideal para los partidos grandes.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=boxpark-liverpool">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Punch Tarmey’s</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Baltic Triangle</strong> · 31 Grafton Street, Liverpool L8 5XJ · <a class="mab-maplink" href="https://maps.google.com/?q=Punch+Tarmey’s+31+Grafton+Street+Liverpool+L8+5XJ" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Gran bar irlandés con muchas pantallas. Bueno para las noches grandes.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=punch-tarmeys">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Cabbage Hall</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Anfield</strong> · 20 Breck Road, Anfield, Liverpool L4 2RB · <a class="mab-maplink" href="https://maps.google.com/?q=The+Cabbage+Hall+20+Breck+Road+Anfield+Liverpool+L4+2RB" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub de barrio clásico junto a Anfield, con mucho ambiente los días de partido.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=cabbage-hall">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Sandon</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Anfield area · <a class="mab-maplink" href="https://maps.google.com/?q=The+Sandon+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub histórico donde se fundó el Liverpool FC. Mucho ambiente red.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=the-sandon">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Albert</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Dingle</strong> · 66-68 Lark Lane, Aigburth, Liverpool L17 8UU · <a class="mab-maplink" href="https://maps.google.com/?q=The+Albert+66-68+Lark+Lane+Aigburth+Liverpool+L17+8UU" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub tradicional con pantallas y un buen jardín para tomar algo.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=the-albert-liverpool">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Ruleteros Society (Ship and Mitre)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Pride Quarter</strong> · 133 Dale St, Liverpool L2 2JH (Ship and Mitre) · <a class="mab-maplink" href="https://maps.google.com/?q=Ship+and+Mitre+133+Dale+St+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="everton.html">🛡️ Everton</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Local de la peña The Ruleteros Society del Everton.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=everton-ship-mitre">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Hans Tours (The Denbigh Castle)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Pride Quarter</strong> · 10 Hackins Hey, Liverpool L2 2AW (The Denbigh Castle) · <a class="mab-maplink" href="https://maps.google.com/?q=The+Denbigh+Castle+10+Hackins+Hey+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="everton.html">🛡️ Everton</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Local de la peña Hans Tours del Everton en el centro de Liverpool.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=everton-denbigh">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Slaughter House</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Cavern Quarter</strong> · 13-15 Fenwick Street, Liverpool L2 7LS · <a class="mab-maplink" href="https://maps.google.com/?q=The+Slaughter+House+Fenwick+Street+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub clásico del centro, popular entre la afición local para los partidos fuera de casa.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lfc-slaughter-house">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Bierkeller Liverpool</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Waterfront</strong> · 6-8 Thomas Steers Way, Liverpool L1 8LW · <a class="mab-maplink" href="https://maps.google.com/?q=Bierkeller+Thomas+Steers+Way+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Gran local del centro para proyecciones multitudinarias y eventos de la afición.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lfc-bierkeller">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Liverpool FC Supporters Club</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Anfield</strong> · 212 Lower Breck Road, Anfield, Liverpool L6 0AQ · <a class="mab-maplink" href="https://maps.google.com/?q=212+Lower+Breck+Road+Anfield+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Histórica sede social de la afición del Liverpool FC junto a Anfield.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lfc-supporters-club-anfield">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Sandon Complex</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Anfield</strong> · 166-182 Oakfield Road, Anfield, Liverpool L4 0UH · <a class="mab-maplink" href="https://maps.google.com/?q=The+Sandon+Oakfield+Road+Anfield+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub histórico donde se fundó el Liverpool FC en 1892. Gran punto de encuentro los días de partido.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lfc-sandon-anfield">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Hotel Tia</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Anfield</strong> · 21 Anfield Road, Anfield, Liverpool L4 0TE · <a class="mab-maplink" href="https://maps.google.com/?q=Hotel+Tia+21+Anfield+Road+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Hotel y zona de aficionados de temática futbolera a pocos minutos de Anfield.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lfc-hotel-tia">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Blue Barbecue Supporters Group (The Clock)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Kirkdale</strong> · 167 Walton Rd, Liverpool L4 4AH (The Clock) · <a class="mab-maplink" href="https://maps.google.com/?q=The+Clock+167+Walton+Rd+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="everton.html">🛡️ Everton</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Local de la peña Blue Barbecue Supporters Group del Everton.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=everton-the-clock">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Winslow (Goodison)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Walton</strong> · 31 Goodison Rd, Liverpool L4 4EH (The Winslow Hotel) · <a class="mab-maplink" href="https://maps.google.com/?q=The+Winslow+Hotel+31+Goodison+Rd+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="everton.html">🛡️ Everton</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub clásico del Everton junto a Goodison Park.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=everton-winslow">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The County Road Bobblers (Blue Base / Bernie Mays)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Walton</strong> · 195 County Rd, Liverpool L4 5PB (Blue Base / Bernie Mays) · <a class="mab-maplink" href="https://maps.google.com/?q=Blue+Base+Bernie+Mays+195+County+Rd+Liverpool" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="everton.html">🛡️ Everton</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Local de la peña County Road Bobblers del Everton.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=everton-blue-base">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <h2>Grandes partidos: dónde verlos</h2>
+    <div class="filters"><a class="chip" href="/liverpool-vs-porto-in-liverpool">Liverpool vs Porto</a></div>
+    <p>Dónde ver a tu equipo en Liverpool: <a href="everton-in-liverpool.html">Everton</a> · <a href="liverpool-in-liverpool.html">Liverpool</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bares deportivos en Liverpool", "numberOfItems": 23, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Rileys", "address": {"@type": "PostalAddress", "streetAddress": "Grand Central, Bolton Street, Liverpool L3 5LX", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.406, "longitude": -2.97775}, "hasMap": "https://maps.google.com/?q=Rileys+Grand+Central+Bolton+Street+Liverpool+L3+5LX"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "McCooley’s", "address": {"@type": "PostalAddress", "streetAddress": "46-50 Wood Street, Liverpool L1 4AQ", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.40313, "longitude": -2.98004}, "hasMap": "https://maps.google.com/?q=McCooley’s+46-50+Wood+Street+Liverpool+L1+4AQ"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Einstein Bier Haus", "address": {"@type": "PostalAddress", "streetAddress": "26 Fleet Street (Concert Square), Liverpool L1 4AN", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.40308, "longitude": -2.98064}, "hasMap": "https://maps.google.com/?q=Einstein+Bier+Haus+26+Fleet+Street+Liverpool+L1+4AN"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Pogue Mahone", "address": {"@type": "PostalAddress", "streetAddress": "77 Seel Street, Liverpool L1 4BB", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.4011, "longitude": -2.97638}, "hasMap": "https://maps.google.com/?q=Pogue+Mahone+77+Seel+Street+Liverpool+L1+4BB"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Hope & Anchor", "address": {"@type": "PostalAddress", "streetAddress": "Maryland Street, Liverpool L1 9DE", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.4023, "longitude": -2.97116}, "hasMap": "https://maps.google.com/?q=Hope+%26+Anchor+Maryland+Street+Liverpool+L1+9DE"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Gravity Max", "address": {"@type": "PostalAddress", "streetAddress": "Liverpool ONE, Chavasse Park, Liverpool L1 3DF", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.4040183, "longitude": -2.9888953}, "hasMap": "https://maps.google.com/?q=Gravity+Max+Liverpool+ONE+Chavasse+Park+Liverpool+L1+3DF"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Bierkeller / Shooters", "address": {"@type": "PostalAddress", "streetAddress": "6 Thomas Steers Way, Liverpool L1 8LW", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.40311, "longitude": -2.988455}, "hasMap": "https://maps.google.com/?q=Bierkeller+/+Shooters+6+Thomas+Steers+Way+Liverpool+L1+8LW"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "The Long Shot", "address": {"@type": "PostalAddress", "streetAddress": "Britannia Pavilion, Albert Dock, L3 4AD", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.39927, "longitude": -2.99207}, "hasMap": "https://maps.google.com/?q=The+Long+Shot+Albert+Dock+Liverpool"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "BOXPARK Liverpool", "address": {"@type": "PostalAddress", "streetAddress": "Cains Brewery Village, Beaufort St, L8 5XJ", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.395, "longitude": -2.981}, "hasMap": "https://maps.google.com/?q=BOXPARK+Liverpool+Cains+Brewery+Village"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Punch Tarmey’s", "address": {"@type": "PostalAddress", "streetAddress": "31 Grafton Street, Liverpool L8 5XJ", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.3936, "longitude": -2.9781}, "hasMap": "https://maps.google.com/?q=Punch+Tarmey’s+31+Grafton+Street+Liverpool+L8+5XJ"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "The Cabbage Hall", "address": {"@type": "PostalAddress", "streetAddress": "20 Breck Road, Anfield, Liverpool L4 2RB", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.4271, "longitude": -2.95153}, "hasMap": "https://maps.google.com/?q=The+Cabbage+Hall+20+Breck+Road+Anfield+Liverpool+L4+2RB"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "The Sandon", "address": {"@type": "PostalAddress", "streetAddress": "Anfield area", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.431, "longitude": -2.958}, "hasMap": "https://maps.google.com/?q=The+Sandon+Liverpool"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "The Albert", "address": {"@type": "PostalAddress", "streetAddress": "66-68 Lark Lane, Aigburth, Liverpool L17 8UU", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.3817, "longitude": -2.9449}, "hasMap": "https://maps.google.com/?q=The+Albert+66-68+Lark+Lane+Aigburth+Liverpool+L17+8UU"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "The Ruleteros Society (Ship and Mitre)", "address": {"@type": "PostalAddress", "streetAddress": "133 Dale St, Liverpool L2 2JH (Ship and Mitre)", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.40969, "longitude": -2.98457}, "hasMap": "https://maps.google.com/?q=Ship+and+Mitre+133+Dale+St+Liverpool", "event": [{"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Hans Tours (The Denbigh Castle)", "address": {"@type": "PostalAddress", "streetAddress": "10 Hackins Hey, Liverpool L2 2AW (The Denbigh Castle)", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.40792, "longitude": -2.99031}, "hasMap": "https://maps.google.com/?q=The+Denbigh+Castle+10+Hackins+Hey+Liverpool", "event": [{"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "The Slaughter House", "address": {"@type": "PostalAddress", "streetAddress": "13-15 Fenwick Street, Liverpool L2 7LS", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.40562, "longitude": -2.99114}, "hasMap": "https://maps.google.com/?q=The+Slaughter+House+Fenwick+Street+Liverpool", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "Bierkeller Liverpool", "address": {"@type": "PostalAddress", "streetAddress": "6-8 Thomas Steers Way, Liverpool L1 8LW", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.399, "longitude": -2.9915}, "hasMap": "https://maps.google.com/?q=Bierkeller+Thomas+Steers+Way+Liverpool", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "Liverpool FC Supporters Club", "address": {"@type": "PostalAddress", "streetAddress": "212 Lower Breck Road, Anfield, Liverpool L6 0AQ", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.4279, "longitude": -2.9494}, "hasMap": "https://maps.google.com/?q=212+Lower+Breck+Road+Anfield+Liverpool", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "The Sandon Complex", "address": {"@type": "PostalAddress", "streetAddress": "166-182 Oakfield Road, Anfield, Liverpool L4 0UH", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.431, "longitude": -2.958}, "hasMap": "https://maps.google.com/?q=The+Sandon+Oakfield+Road+Anfield+Liverpool", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 20, "item": {"@type": "BarOrPub", "name": "Hotel Tia", "address": {"@type": "PostalAddress", "streetAddress": "21 Anfield Road, Anfield, Liverpool L4 0TE", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.4315, "longitude": -2.959}, "hasMap": "https://maps.google.com/?q=Hotel+Tia+21+Anfield+Road+Liverpool", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 21, "item": {"@type": "BarOrPub", "name": "Blue Barbecue Supporters Group (The Clock)", "address": {"@type": "PostalAddress", "streetAddress": "167 Walton Rd, Liverpool L4 4AH (The Clock)", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.43562, "longitude": -2.97281}, "hasMap": "https://maps.google.com/?q=The+Clock+167+Walton+Rd+Liverpool", "event": [{"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}, {"@type": "ListItem", "position": 22, "item": {"@type": "BarOrPub", "name": "The Winslow (Goodison)", "address": {"@type": "PostalAddress", "streetAddress": "31 Goodison Rd, Liverpool L4 4EH (The Winslow Hotel)", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.4385, "longitude": -2.9665}, "hasMap": "https://maps.google.com/?q=The+Winslow+Hotel+31+Goodison+Rd+Liverpool", "event": [{"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}, {"@type": "ListItem", "position": 23, "item": {"@type": "BarOrPub", "name": "The County Road Bobblers (Blue Base / Bernie Mays)", "address": {"@type": "PostalAddress", "streetAddress": "195 County Rd, Liverpool L4 5PB (Blue Base / Bernie Mays)", "addressLocality": "Liverpool"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.4395, "longitude": -2.962}, "hasMap": "https://maps.google.com/?q=Blue+Base+Bernie+Mays+195+County+Rd+Liverpool", "event": [{"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Bares deportivos de Liverpool: guía rápida</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Barrio</th><th>Deportes / ambiente</th><th>Ideal para</th></tr></thead><tbody><tr><td>The Ruleteros Society (Ship and Mitre)</td><td>Pride Quarter</td><td>Fútbol · aficionados del Everton</td><td>Partidos del Everton</td></tr><tr><td>Hans Tours (The Denbigh Castle)</td><td>Pride Quarter</td><td>Fútbol · aficionados del Everton</td><td>Partidos del Everton</td></tr><tr><td>The Slaughter House</td><td>Cavern Quarter</td><td>Fútbol · aficionados del Liverpool</td><td>Partidos del Liverpool</td></tr><tr><td>Bierkeller Liverpool</td><td>Waterfront</td><td>Fútbol · aficionados del Liverpool</td><td>Partidos del Liverpool</td></tr><tr><td>Liverpool FC Supporters Club</td><td>Anfield</td><td>Fútbol · aficionados del Liverpool</td><td>Partidos del Liverpool</td></tr><tr><td>The Sandon Complex</td><td>Anfield</td><td>Fútbol · aficionados del Liverpool</td><td>Partidos del Liverpool</td></tr><tr><td>Blue Barbecue Supporters Group (The Clock)</td><td>Kirkdale</td><td>Fútbol · aficionados del Everton</td><td>Partidos del Everton</td></tr><tr><td>The Winslow (Goodison)</td><td>Walton</td><td>Fútbol · aficionados del Everton</td><td>Partidos del Everton</td></tr><tr><td>The County Road Bobblers (Blue Base / Bernie Mays)</td><td>Walton</td><td>Fútbol · aficionados del Everton</td><td>Partidos del Everton</td></tr><tr><td>Rileys</td><td>St George&#x27;s Quarter / Cultural Quarter</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr></tbody></table></div>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántos bares deportivos de Liverpool hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 23 locales en Liverpool: 13 bares deportivos y 10 sedes de peñas (10 peñas y supporters clubs en total).</p>
+    <h3>¿Qué equipos tienen peña en Liverpool?</h3>
+    <p>En Liverpool hay peñas y supporters clubs de Everton (5) y Liverpool (5). Cada una se reúne en un bar para ver los partidos.</p>
+    <h3>¿Qué barrios de Liverpool tienen más bares deportivos?</h3>
+    <p>Los barrios con más locales en Match &amp; Bars son Anfield (4), Ropewalks (3) y Cavern Quarter (3).</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos bares deportivos de Liverpool hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 23 locales en Liverpool: 13 bares deportivos y 10 sedes de peñas (10 peñas y supporters clubs en total)."}}, {"@type": "Question", "name": "¿Qué equipos tienen peña en Liverpool?", "acceptedAnswer": {"@type": "Answer", "text": "En Liverpool hay peñas y supporters clubs de Everton (5) y Liverpool (5). Cada una se reúne en un bar para ver los partidos."}}, {"@type": "Question", "name": "¿Qué barrios de Liverpool tienen más bares deportivos?", "acceptedAnswer": {"@type": "Answer", "text": "Los barrios con más locales en Match & Bars son Anfield (4), Ropewalks (3) y Cavern Quarter (3)."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="barcelona.html">Barcelona</a> · <a href="london.html">Londres</a> · <a href="new-york.html">Nueva York</a> · <a href="paris.html">París</a> · <a href="madrid.html">Madrid</a> · <a href="dublin.html">Dublin</a> · <a href="berlin.html">Berlín</a> · <a href="rome.html">Roma</a> · <a href="amsterdam.html">Ámsterdam</a> · <a href="munich.html">Múnich</a> · <a href="lisbon.html">Lisboa</a> · <a href="liverpool-city.html">Liverpool</a> · <a href="manchester.html">Manchester</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="barca.html">FC Barcelona</a> · <a href="atletico.html">Atlético de Madrid</a> · <a href="realmadrid.html">Real Madrid</a> · <a href="boca.html">Boca Juniors</a> · <a href="river.html">River Plate</a> · <a href="liverpool.html">Liverpool FC</a> · <a href="manutd.html">Manchester United</a> · <a href="bayern.html">Bayern Munich</a> · <a href="arsenal.html">Arsenal</a> · <a href="everton.html">Everton</a> · <a href="manchester-city.html">Manchester City</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="realmadrid-in-madrid.html">Real Madrid en Madrid</a> · <a href="barca-in-barcelona.html">FC Barcelona en Barcelona</a> · <a href="atletico-in-london.html">Atlético de Madrid en Londres</a> · <a href="atletico-in-madrid.html">Atlético de Madrid en Madrid</a> · <a href="atletico-in-paris.html">Atlético de Madrid en París</a> · <a href="arsenal-in-london.html">Arsenal en Londres</a> · <a href="everton-in-liverpool.html">Everton en Liverpool</a> · <a href="liverpool-in-liverpool.html">Liverpool FC en Liverpool</a> · <a href="liverpool-in-paris.html">Liverpool FC en París</a> · <a href="liverpool-in-new-york.html">Liverpool FC en Nueva York</a> · <a href="realmadrid-in-new-york.html">Real Madrid en Nueva York</a> · <a href="arsenal-in-chicago.html">Arsenal en Chicago</a></p>
+      <p><a href="legal.html">Aviso legal, privacidad y créditos de imágenes</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

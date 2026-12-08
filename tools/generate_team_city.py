@@ -206,13 +206,8 @@ def main():
         hero = re.search(r'<section class="hero" style="([^"]*)"', src).group(1)
         og = re.search(r'<meta property="og:image" content="([^"]*)"', src)
         alias = f" ({CITY_ALIAS[city]})" if city in CITY_ALIAS else ""
-        title = f"{label} Bars in {city}{alias}: Where to Watch {label} | Match & Bars"
-        if len(title) > 70:
-            title = f"{label} Bars in {city}{alias}: Where to Watch {label}"
-        if len(title) > 70:
-            title = f"Where to Watch {label} in {city}{alias} | Match & Bars"
-        if len(title) > 70:
-            title = f"Where to Watch {label} in {city}"
+        # One stable title template for every team-in-city page
+        title = f"Where to Watch {label} in {city}{alias} | Match & Bars"
         clubs = sorted([b for b in bars if b.get("isPena") and b.get("team") == team and b.get("city") == city],
                        key=lambda b: not b.get("featured"))
         others = sorted([b for b in bars if b.get("city") == city and not (b.get("isPena") and b.get("team") == team)],

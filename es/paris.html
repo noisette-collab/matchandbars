@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bares deportivos en París para ver el fútbol | Match &amp; Bars</title>
+  <meta name="description" content="Los mejores bares deportivos de París para ver fútbol, la Premier League, la Champions League y al PSG. Saint-Germain, el Barrio Latino y más.">
+  <link rel="canonical" href="https://www.matchandbars.com/es/paris">
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bares deportivos en París para ver el fútbol | Match &amp; Bars" />
+  <meta property="og:description" content="Los mejores bares deportivos de París para ver fútbol, la Premier League, la Champions League y al PSG. Saint-Germain, el Barrio Latino y más." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/paris" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1600&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <style>
+    .hero-paris {
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                  url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      padding: 100px 20px 80px;
+      text-align: center;
+    }
+    .hero-paris h1 { font-size: 2.5rem; margin: 0 0 12px; text-shadow: 0 2px 6px rgba(0,0,0,0.4); }
+    .hero-paris .lead { font-size: 1.15rem; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+  </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config', 'G-ZQZB8737SY');
+  </script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="logo" href="/es/">
+        <img src="/logo.jpg" alt="Match & Bars" width="40" height="56">
+        <span class="word">Match<span class="amp">&</span>Bars</span>
+      </a>
+      <nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es/">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu">
+            <a href="/es/barcelona">Barcelona</a>
+            <a href="/es/london">Londres</a>
+            <a href="/es/new-york">Nueva York</a>
+            <a href="/es/paris">París</a>
+            <a href="/es/madrid">Madrid</a>
+            <a href="/es/dublin">Dublín</a>
+            <a href="/es/berlin">Berlín</a>
+            <a href="/es/rome">Roma</a>
+            <a href="/es/amsterdam">Ámsterdam</a>
+            <a href="/es/munich">Múnich</a>
+            <a href="/es/lisbon">Lisboa</a>
+            <a href="/es/liverpool-city">Liverpool</a>
+            <a href="/es/manchester">Manchester</a>
+          </div>
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu">
+            <a href="/es/barca">Barça</a>
+            <a href="/es/atletico">Atlético Madrid</a>
+            <a href="/es/realmadrid">Real Madrid</a>
+            <a href="/es/boca">Boca Juniors</a>
+            <a href="/es/river">River Plate</a>
+            <a href="/es/liverpool">Liverpool</a>
+            <a href="/es/everton">Everton</a>
+            <a href="/es/manutd">Manchester United</a>
+            <a href="/es/manchester-city">Manchester City</a>
+            <a href="/es/bayern">Bayern</a>
+            <a href="/es/arsenal">Arsenal</a>
+          </div>
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/paris" hreflang="en" lang="en">EN</a><a href="/es/paris" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero-paris">
+    <div class="wrap">
+      <h1>Bares deportivos en París</h1>
+      <p class="lead">Dónde ver fútbol, la Premier League, la Champions League y al PSG</p>
+    </div>
+  </div>
+
+  <section class="wrap">
+    <div class="intro">
+      <h2>Qué se ve en París</h2>
+      <p>El PSG, la Champions League y la Premier League, con mucho rugby en los pubs.</p>
+      <ul>
+        <li><strong>Grands Boulevards, Châtelet y el Marais:</strong> peñas del Atlético, del Barça y del Everton en los pubs del centro</li>
+        <li><strong>Barrio Latino y Saint-Germain:</strong> pubs irlandeses e ingleses con aficionados del Liverpool y del Atlético</li>
+        <li><strong>Gare du Nord y Canal Saint-Martin:</strong> el Belushi's, casa de los aficionados del Liverpool y del Atlético</li>
+        <li><strong>Bastille y Roquette:</strong> peñas del Manchester City</li>
+        <li><strong>Distritos 17 y 18:</strong> peñas del Liverpool (OLSC)</li>
+      </ul>
+      <p>El mapa y la lista de abajo muestran todos los bares deportivos y peñas que tenemos en la ciudad, los más cercanos primero si compartes tu ubicación. Confirma siempre el partido con el local.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Paris">
+    <div class="section-head"><h2>Todos los bares deportivos y peñas de París</h2><p>28</p></div>
+    <div class="grid">
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Highlander</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>6e arrondissement</strong> · 8 Rue de Nevers · <a class="mab-maplink" href="https://maps.google.com/?q=The+Highlander+8+Rue+de+Nevers+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=par-highlander">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Bar Dix</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>6e arrondissement</strong> · 10 Rue de l&#x27;Odéon · <a class="mab-maplink" href="https://maps.google.com/?q=Bar+Dix+10+Rue+de+l&#x27;Odéon+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=par-bar-dix">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Frog &amp; Princess</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>6e arrondissement</strong> · 9 Rue Princesse · <a class="mab-maplink" href="https://maps.google.com/?q=The+Frog+&amp;+Princess+9+Rue+Princesse+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=par-frog-p">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Great Canadian</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>2e arrondissement</strong> · 4 Rue Volney · <a class="mab-maplink" href="https://maps.google.com/?q=The+Great+Canadian+4+Rue+Volney+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=par-canadian">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Hideout</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>11e arrondissement</strong> · 23 Rue de Lappe · <a class="mab-maplink" href="https://maps.google.com/?q=The+Hideout+23+Rue+de+Lappe+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=par-hideout">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>O&#x27;Sullivan&#x27;s By The Mill</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>18e arrondissement</strong> · 1 Rue Caulaincourt · <a class="mab-maplink" href="https://maps.google.com/?q=O&#x27;Sullivan&#x27;s+By+The+Mill+1+Rue+Caulaincourt+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=par-osull">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>James Joyce</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>17e arrondissement</strong> · 5 Passage Cardinet · <a class="mab-maplink" href="https://maps.google.com/?q=James+Joyce+5+Passage+Cardinet+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=par-james">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Café du Commerce</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>15e arrondissement</strong> · 51 Rue du Commerce · <a class="mab-maplink" href="https://maps.google.com/?q=Café+du+Commerce+51+Rue+du+Commerce+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=par-commerce">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Corrigan&#x27;s</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>15e arrondissement</strong> · 20 Boulevard de Grenelle · <a class="mab-maplink" href="https://maps.google.com/?q=Corrigan&#x27;s+20+Boulevard+de+Grenelle+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=par-corrigan">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Café Oz Châtelet (Atlético fans Paris)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>1er arrondissement</strong> · 18 Rue Saint-Denis, 75001 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=18+Rue+Saint-Denis+75001+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Local habitual para ver los partidos del Atlético en el centro de París.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=atletico-cafe-oz-chatelet-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Peña Madridista Paris</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Paris · <a class="mab-maplink" href="https://maps.google.com/?q=Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="realmadrid.html">🛡️ Real Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Peña oficial del Real Madrid en París.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=madrid-pena-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Man United Paris</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Paris · <a class="mab-maplink" href="https://maps.google.com/?q=Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="manutd.html">🛡️ Manchester United</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Peña del Manchester United en París.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=mu-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>FC Bayern Paris</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Paris · <a class="mab-maplink" href="https://maps.google.com/?q=Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="bayern.html">🛡️ Bayern</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Peña del FC Bayern en París.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=bayern-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Peña Madridista de París</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Paris, France · <a class="mab-maplink" href="https://maps.google.com/?q=Peña+Madridista+de+París+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="realmadrid.html">🛡️ Real Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=madrid-18">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Frog &amp; Rosbif</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>2e arrondissement</strong> · 116 Rue Saint-Denis · <a class="mab-maplink" href="https://maps.google.com/?q=The+Frog+&amp;+Rosbif+116+Rue+Saint-Denis+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Bar deportivo</span><a class="mab-tag club" href="everton.html">🛡️ Paris (Everton)</a><span class="tag">Fútbol</span><span class="tag">Rugby</span></div>
+      <p class="mab-note">Cervecería británica que pone a menudo los partidos del Everton en Canal+.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=paris-the-frog-rosbif">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Auld Alliance (French Evertonians)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>4e arrondissement</strong> · 80 Rue François Miron, 75004 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=The+Auld+Alliance+80+Rue+François+Miron+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="everton.html">🛡️ Everton</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub escocés en Le Marais al que suelen ir los French Evertonians para quedadas y partidos clave.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=everton-auld-alliance-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Long Hop (Atlético fans Paris)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>5e arrondissement</strong> · 25 Rue Frédéric Sauton, 75005 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=25+Rue+Frédéric+Sauton+75005+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Punto de encuentro de la afición del Atlético en el Barrio Latino.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=atletico-long-hop-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Moose</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>6e arrondissement</strong> · 16 Rue des Quatre Vents · <a class="mab-maplink" href="https://maps.google.com/?q=The+Moose+16+Rue+des+Quatre+Vents+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Bar deportivo</span><a class="mab-tag club" href="atletico.html">🛡️ Atlético fans Paris</a><span class="tag">Fútbol</span><span class="tag">NFL</span><span class="tag">NBA</span><span class="tag">Rugby</span></div>
+      <p class="mab-note">Punto de encuentro de la afición del Atlético en Saint-Germain-des-Prés.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=paris-the-moose">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Pure Malt</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>4e arrondissement</strong> · 4 Rue Caron, 75004 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=The+Pure+Malt+4+Rue+Caron+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="everton.html">🛡️ Everton</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub escocés en Le Marais al que van aficionados del Everton y turistas británicos.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=everton-pure-malt-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Corcoran&#x27;s Grands Boulevards</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>2e arrondissement</strong> · Corcoran&#x27;s Grands Boulevards, 23 Boulevard Poissonnière · <a class="mab-maplink" href="https://maps.google.com/?q=23+Boulevard+Poissonniere+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético fans Paris</a><a class="mab-tag club" href="barca.html">🛡️ Penya Blaugrana de Paris (Barcelona)</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub deportivo al que va la afición del Atlético en París.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=paris-corcoran-s-grands-boulevards">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Bombardier</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>5e arrondissement</strong> · 2 Place du Panthéon · <a class="mab-maplink" href="https://maps.google.com/?q=The+Bombardier+2+Place+du+Panthéon+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Bar deportivo</span><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool supporters</a><span class="tag">Fútbol</span><span class="tag">Rugby</span></div>
+      <p class="mab-note">Pub inglés junto al Panteón frecuentado por los reds.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=paris-the-bombardier">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Manchester City OSC Paris (The Bootleg Bar)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>11e arrondissement</strong> · 55 Rue de la Roquette, 75011 Paris, France · <a class="mab-maplink" href="https://maps.google.com/?q=The+Bootleg+Bar+55+Rue+de+la+Roquette+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="manchester-city.html">🛡️ Manchester City</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub popular entre la afición del City en París y punto oficial de reunión antes de los desplazamientos europeos.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=city-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Belushi&#x27;s Gare du Nord</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>10e arrondissement</strong> · 5 Rue de Dunkerque · <a class="mab-maplink" href="https://maps.google.com/?q=Belushi&#x27;s+Gare+du+Nord+5+Rue+de+Dunkerque+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Bar deportivo</span><a class="mab-tag club" href="atletico.html">🛡️ Atlético fans Paris</a><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool supporters</a><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Segundo punto de encuentro habitual de la afición del Atlético en París.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=paris-belushi-s-gare-du-nord">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Lush Bar (OLSC France)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>17e arrondissement</strong> · 16 Rue des Dames, 75017 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=Lush+Bar+16+Rue+des+Dames+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Punto de encuentro oficial de la OLSC France en Batignolles.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=liverpool-lush-bar-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Arsenal Supporters Club France</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>13e arrondissement</strong> · 153 Rue du Chevaleret, 75013 Paris (The Lions Pub) · <a class="mab-maplink" href="https://maps.google.com/?q=The+Lions+Pub+153+Rue+du+Chevaleret+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="arsenal.html">🛡️ Arsenal</a><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=arsenal-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>OLSC France (Paris)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">The Kop Bar / The Lush Bar · <a class="mab-maplink" href="https://maps.google.com/?q=The+Kop+Bar+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Peña oficial del Liverpool en Francia (LFC Supporters Club).</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lfc-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Belushi&#x27;s Canal Bar (Peña Rojiblanca Francesa)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>19e arrondissement</strong> · 159 Rue de Crimée, 75019 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=159+Rue+de+Crimée+75019+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Punto de encuentro oficial de la Peña Rojiblanca Francesa en París.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=atletico-belushis-canal-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Kop Bar (OLSC Paris)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>18e arrondissement</strong> · 123 Boulevard Ney, 75018 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=The+Kop+Bar+123+Boulevard+Ney+Paris" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Sede oficial de la OLSC France en París. Bar dedicado por completo al Liverpool.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=liverpool-kop-bar-paris">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <h2>Grandes partidos: dónde verlos</h2>
+    <div class="filters"><a class="chip" href="/psv-vs-atletico-madrid-in-paris">PSV vs Atlético Madrid</a><a class="chip" href="/liverpool-vs-porto-in-paris">Liverpool vs Porto</a></div>
+    <p>Dónde ver a tu equipo en París: <a href="atletico-in-paris.html">Atlético Madrid</a> · <a href="liverpool-in-paris.html">Liverpool</a> · <a href="everton-in-paris.html">Everton</a> · <a href="realmadrid-in-paris.html">Real Madrid</a> · <a href="arsenal-in-paris.html">Arsenal</a> · <a href="barca-in-paris.html">Barcelona</a> · <a href="bayern-in-paris.html">Bayern</a> · <a href="manchester-city-in-paris.html">Manchester City</a> · <a href="manutd-in-paris.html">Manchester United</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bares deportivos en París", "numberOfItems": 28, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "The Highlander", "address": {"@type": "PostalAddress", "streetAddress": "8 Rue de Nevers", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85598, "longitude": 2.33977}, "hasMap": "https://maps.google.com/?q=The+Highlander+8+Rue+de+Nevers+Paris"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Bar Dix", "address": {"@type": "PostalAddress", "streetAddress": "10 Rue de l'Odéon", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.851, "longitude": 2.3385}, "hasMap": "https://maps.google.com/?q=Bar+Dix+10+Rue+de+l'Odéon+Paris"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "The Frog & Princess", "address": {"@type": "PostalAddress", "streetAddress": "9 Rue Princesse", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85228, "longitude": 2.33455}, "hasMap": "https://maps.google.com/?q=The+Frog+&+Princess+9+Rue+Princesse+Paris"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "The Great Canadian", "address": {"@type": "PostalAddress", "streetAddress": "4 Rue Volney", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.86903, "longitude": 2.32966}, "hasMap": "https://maps.google.com/?q=The+Great+Canadian+4+Rue+Volney+Paris"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "The Hideout", "address": {"@type": "PostalAddress", "streetAddress": "23 Rue de Lappe", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85372, "longitude": 2.37278}, "hasMap": "https://maps.google.com/?q=The+Hideout+23+Rue+de+Lappe+Paris"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "O'Sullivan's By The Mill", "address": {"@type": "PostalAddress", "streetAddress": "1 Rue Caulaincourt", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.88494, "longitude": 2.3297}, "hasMap": "https://maps.google.com/?q=O'Sullivan's+By+The+Mill+1+Rue+Caulaincourt+Paris"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "James Joyce", "address": {"@type": "PostalAddress", "streetAddress": "5 Passage Cardinet", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.88567, "longitude": 2.31066}, "hasMap": "https://maps.google.com/?q=James+Joyce+5+Passage+Cardinet+Paris"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Café du Commerce", "address": {"@type": "PostalAddress", "streetAddress": "51 Rue du Commerce", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.84644, "longitude": 2.29548}, "hasMap": "https://maps.google.com/?q=Café+du+Commerce+51+Rue+du+Commerce+Paris"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Corrigan's", "address": {"@type": "PostalAddress", "streetAddress": "20 Boulevard de Grenelle", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85299, "longitude": 2.28992}, "hasMap": "https://maps.google.com/?q=Corrigan's+20+Boulevard+de+Grenelle+Paris"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Café Oz Châtelet (Atlético fans Paris)", "address": {"@type": "PostalAddress", "streetAddress": "18 Rue Saint-Denis, 75001 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85936, "longitude": 2.34796}, "hasMap": "https://maps.google.com/?q=18+Rue+Saint-Denis+75001+Paris", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Peña Madridista Paris", "address": {"@type": "PostalAddress", "streetAddress": "Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.86, "longitude": 2.35}, "hasMap": "https://maps.google.com/?q=Paris"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Man United Paris", "address": {"@type": "PostalAddress", "streetAddress": "Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.86, "longitude": 2.35}, "hasMap": "https://maps.google.com/?q=Paris"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "FC Bayern Paris", "address": {"@type": "PostalAddress", "streetAddress": "Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.86, "longitude": 2.35}, "hasMap": "https://maps.google.com/?q=Paris"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "Peña Madridista de París", "address": {"@type": "PostalAddress", "streetAddress": "Paris, France", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.857, "longitude": 2.352}, "hasMap": "https://maps.google.com/?q=Peña+Madridista+de+París+Paris", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Real Madrid vs Osasuna", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Real Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Osasuna"}}]}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "The Frog & Rosbif", "address": {"@type": "PostalAddress", "streetAddress": "116 Rue Saint-Denis", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.86441, "longitude": 2.35024}, "hasMap": "https://maps.google.com/?q=The+Frog+&+Rosbif+116+Rue+Saint-Denis+Paris", "event": [{"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "The Auld Alliance (French Evertonians)", "address": {"@type": "PostalAddress", "streetAddress": "80 Rue François Miron, 75004 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.8555, "longitude": 2.358}, "hasMap": "https://maps.google.com/?q=The+Auld+Alliance+80+Rue+François+Miron+Paris", "event": [{"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "The Long Hop (Atlético fans Paris)", "address": {"@type": "PostalAddress", "streetAddress": "25 Rue Frédéric Sauton, 75005 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85049, "longitude": 2.34901}, "hasMap": "https://maps.google.com/?q=25+Rue+Frédéric+Sauton+75005+Paris", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "The Moose", "address": {"@type": "PostalAddress", "streetAddress": "16 Rue des Quatre Vents", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85179, "longitude": 2.33769}, "hasMap": "https://maps.google.com/?q=The+Moose+16+Rue+des+Quatre+Vents+Paris", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "The Pure Malt", "address": {"@type": "PostalAddress", "streetAddress": "4 Rue Caron, 75004 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85504, "longitude": 2.36265}, "hasMap": "https://maps.google.com/?q=The+Pure+Malt+4+Rue+Caron+Paris", "event": [{"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}, {"@type": "ListItem", "position": 20, "item": {"@type": "BarOrPub", "name": "Corcoran's Grands Boulevards", "address": {"@type": "PostalAddress", "streetAddress": "Corcoran's Grands Boulevards, 23 Boulevard Poissonnière", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.87109, "longitude": 2.34446}, "url": "https://parisblaugrana.fr", "hasMap": "https://maps.google.com/?q=23+Boulevard+Poissonniere+Paris", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}, {"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 21, "item": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.84686, "longitude": 2.3477}, "hasMap": "https://maps.google.com/?q=The+Bombardier+2+Place+du+Panthéon+Paris", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 22, "item": {"@type": "BarOrPub", "name": "Manchester City OSC Paris (The Bootleg Bar)", "address": {"@type": "PostalAddress", "streetAddress": "55 Rue de la Roquette, 75011 Paris, France", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85598, "longitude": 2.37546}, "hasMap": "https://maps.google.com/?q=The+Bootleg+Bar+55+Rue+de+la+Roquette+Paris", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Manchester City vs Chelsea", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Manchester City"}, "awayTeam": {"@type": "SportsTeam", "name": "Chelsea"}}]}}, {"@type": "ListItem", "position": 23, "item": {"@type": "BarOrPub", "name": "Belushi's Gare du Nord", "address": {"@type": "PostalAddress", "streetAddress": "5 Rue de Dunkerque", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.87933, "longitude": 2.35806}, "url": "https://www.belushis.com", "hasMap": "https://maps.google.com/?q=Belushi's+Gare+du+Nord+5+Rue+de+Dunkerque+Paris", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}, {"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 24, "item": {"@type": "BarOrPub", "name": "The Lush Bar (OLSC France)", "address": {"@type": "PostalAddress", "streetAddress": "16 Rue des Dames, 75017 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.88516, "longitude": 2.32526}, "hasMap": "https://maps.google.com/?q=Lush+Bar+16+Rue+des+Dames+Paris", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 25, "item": {"@type": "BarOrPub", "name": "Arsenal Supporters Club France", "address": {"@type": "PostalAddress", "streetAddress": "153 Rue du Chevaleret, 75013 Paris (The Lions Pub)", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.8325, "longitude": 2.371}, "hasMap": "https://maps.google.com/?q=The+Lions+Pub+153+Rue+du+Chevaleret+Paris", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Arsenal vs Bournemouth", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Bournemouth"}}]}}, {"@type": "ListItem", "position": 26, "item": {"@type": "BarOrPub", "name": "OLSC France (Paris)", "address": {"@type": "PostalAddress", "streetAddress": "The Kop Bar / The Lush Bar", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.89, "longitude": 2.34}, "url": "https://www.liverpoolfrance.com", "hasMap": "https://maps.google.com/?q=The+Kop+Bar+Paris"}}, {"@type": "ListItem", "position": 27, "item": {"@type": "BarOrPub", "name": "Belushi's Canal Bar (Peña Rojiblanca Francesa)", "address": {"@type": "PostalAddress", "streetAddress": "159 Rue de Crimée, 75019 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.88859, "longitude": 2.37896}, "hasMap": "https://maps.google.com/?q=159+Rue+de+Crimée+75019+Paris", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 28, "item": {"@type": "BarOrPub", "name": "The Kop Bar (OLSC Paris)", "address": {"@type": "PostalAddress", "streetAddress": "123 Boulevard Ney, 75018 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.8975, "longitude": 2.3333}, "hasMap": "https://maps.google.com/?q=The+Kop+Bar+123+Boulevard+Ney+Paris", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Bares deportivos de París: guía rápida</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Barrio</th><th>Deportes / ambiente</th><th>Ideal para</th></tr></thead><tbody><tr><td>The Moose</td><td>6e arrondissement</td><td>Fútbol, NFL, NBA · aficionados del Atlético Madrid</td><td>Partidos del Atlético Madrid</td></tr><tr><td>Belushi&#x27;s Gare du Nord</td><td>10e arrondissement</td><td>Fútbol, Rugby, NFL · 2 peñas</td><td>Partidos del Atlético Madrid y del Liverpool</td></tr><tr><td>The Frog &amp; Rosbif</td><td>2e arrondissement</td><td>Fútbol, Rugby · aficionados del Everton</td><td>Partidos del Everton</td></tr><tr><td>The Bombardier</td><td>5e arrondissement</td><td>Fútbol, Rugby · aficionados del Liverpool</td><td>Partidos del Liverpool</td></tr><tr><td>The Frog &amp; Princess</td><td>6e arrondissement</td><td>Fútbol, Rugby, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Café Oz Châtelet (Atlético fans Paris)</td><td>1er arrondissement</td><td>Fútbol · aficionados del Atlético Madrid</td><td>Partidos del Atlético Madrid</td></tr><tr><td>The Auld Alliance (French Evertonians)</td><td>4e arrondissement</td><td>Fútbol · aficionados del Everton</td><td>Partidos del Everton</td></tr><tr><td>The Long Hop (Atlético fans Paris)</td><td>5e arrondissement</td><td>Fútbol · aficionados del Atlético Madrid</td><td>Partidos del Atlético Madrid</td></tr><tr><td>The Pure Malt</td><td>4e arrondissement</td><td>Fútbol · aficionados del Everton</td><td>Partidos del Everton</td></tr><tr><td>Corcoran&#x27;s Grands Boulevards</td><td>2e arrondissement</td><td>Fútbol · 2 peñas</td><td>Partidos del Atlético Madrid y del Barcelona</td></tr></tbody></table></div>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántos bares deportivos de París hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 28 locales en París: 9 bares deportivos y 19 sedes de peñas (21 peñas y supporters clubs en total; 4 de esas sedes son también bares deportivos abiertos a todo el mundo).</p>
+    <h3>¿Qué equipos tienen peña en París?</h3>
+    <p>En París hay peñas y supporters clubs de Atlético Madrid (6), Liverpool (5), Everton (3), Real Madrid (2), Manchester United (1) y Bayern (1). Cada una se reúne en un bar para ver los partidos.</p>
+    <h3>¿Qué barrios de París tienen más bares deportivos?</h3>
+    <p>Los barrios con más locales en Match &amp; Bars son 6e arrondissement (4), 2e arrondissement (3) y 11e arrondissement (2).</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos bares deportivos de París hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 28 locales en París: 9 bares deportivos y 19 sedes de peñas (21 peñas y supporters clubs en total; 4 de esas sedes son también bares deportivos abiertos a todo el mundo)."}}, {"@type": "Question", "name": "¿Qué equipos tienen peña en París?", "acceptedAnswer": {"@type": "Answer", "text": "En París hay peñas y supporters clubs de Atlético Madrid (6), Liverpool (5), Everton (3), Real Madrid (2), Manchester United (1) y Bayern (1). Cada una se reúne en un bar para ver los partidos."}}, {"@type": "Question", "name": "¿Qué barrios de París tienen más bares deportivos?", "acceptedAnswer": {"@type": "Answer", "text": "Los barrios con más locales en Match & Bars son 6e arrondissement (4), 2e arrondissement (3) y 11e arrondissement (2)."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="barcelona.html">Barcelona</a> · <a href="london.html">Londres</a> · <a href="new-york.html">Nueva York</a> · <a href="paris.html">París</a> · <a href="madrid.html">Madrid</a> · <a href="dublin.html">Dublin</a> · <a href="berlin.html">Berlín</a> · <a href="rome.html">Roma</a> · <a href="amsterdam.html">Ámsterdam</a> · <a href="munich.html">Múnich</a> · <a href="lisbon.html">Lisboa</a> · <a href="liverpool-city.html">Liverpool</a> · <a href="manchester.html">Manchester</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="barca.html">FC Barcelona</a> · <a href="atletico.html">Atlético de Madrid</a> · <a href="realmadrid.html">Real Madrid</a> · <a href="boca.html">Boca Juniors</a> · <a href="river.html">River Plate</a> · <a href="liverpool.html">Liverpool FC</a> · <a href="manutd.html">Manchester United</a> · <a href="bayern.html">Bayern Munich</a> · <a href="arsenal.html">Arsenal</a> · <a href="everton.html">Everton</a> · <a href="manchester-city.html">Manchester City</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="realmadrid-in-madrid.html">Real Madrid en Madrid</a> · <a href="barca-in-barcelona.html">FC Barcelona en Barcelona</a> · <a href="atletico-in-london.html">Atlético de Madrid en Londres</a> · <a href="atletico-in-madrid.html">Atlético de Madrid en Madrid</a> · <a href="atletico-in-paris.html">Atlético de Madrid en París</a> · <a href="arsenal-in-london.html">Arsenal en Londres</a> · <a href="everton-in-liverpool.html">Everton en Liverpool</a> · <a href="liverpool-in-liverpool.html">Liverpool FC en Liverpool</a> · <a href="liverpool-in-paris.html">Liverpool FC en París</a> · <a href="liverpool-in-new-york.html">Liverpool FC en Nueva York</a> · <a href="realmadrid-in-new-york.html">Real Madrid en Nueva York</a> · <a href="arsenal-in-chicago.html">Arsenal en Chicago</a></p>
+      <p><a href="legal.html">Aviso legal, privacidad y créditos de imágenes</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bares deportivos en Londres para ver el fútbol | Match &amp; Bars</title>
+  <meta name="description" content="Los mejores bares deportivos de Londres para ver la Premier League y la Champions League: Soho, Victoria, Covent Garden, King&#x27;s Cross y Canary Wharf.">
+  <link rel="canonical" href="https://www.matchandbars.com/es/london">
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bares deportivos en Londres para ver el fútbol | Match &amp; Bars" />
+  <meta property="og:description" content="Los mejores bares deportivos de Londres para ver la Premier League y la Champions League: Soho, Victoria, Covent Garden, King&#x27;s Cross y Canary Wharf." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/london" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1600&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config', 'G-ZQZB8737SY');
+  </script>
+  <style>
+    .hero-london {
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                  url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      padding: 100px 20px 80px;
+      text-align: center;
+    }
+    .hero-london h1 { font-size: 2.5rem; margin: 0 0 12px; text-shadow: 0 2px 6px rgba(0,0,0,0.4); }
+    .hero-london .lead { font-size: 1.15rem; max-width: 680px; margin: 0 auto 20px; }
+    .intro {
+      background: #f8f9fa;
+      padding: 32px;
+      border-radius: 16px;
+      margin: 40px 0;
+      max-width: 800px;
+    }
+    .intro h2 { margin-top: 0; color: #1a1a1a; }
+    .intro p { line-height: 1.6; margin-bottom: 16px; }
+    .intro strong { color: #1a73e8; }
+    .top-picks { margin: 40px 0; }
+    .top-picks h2 { margin-bottom: 20px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="logo" href="/es/">
+        <img src="/logo.jpg" alt="Match & Bars" width="40" height="56">
+        <span class="word">Match<span class="amp">&</span>Bars</span>
+      </a>
+      <nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es/">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu">
+            <a href="/es/barcelona">Barcelona</a>
+            <a href="/es/london">Londres</a>
+            <a href="/es/new-york">Nueva York</a>
+            <a href="/es/paris">París</a>
+            <a href="/es/madrid">Madrid</a>
+            <a href="/es/dublin">Dublín</a>
+            <a href="/es/berlin">Berlín</a>
+            <a href="/es/rome">Roma</a>
+            <a href="/es/amsterdam">Ámsterdam</a>
+            <a href="/es/munich">Múnich</a>
+            <a href="/es/lisbon">Lisboa</a>
+            <a href="/es/liverpool-city">Liverpool</a>
+            <a href="/es/manchester">Manchester</a>
+          </div>
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu">
+            <a href="/es/barca">Barça</a>
+            <a href="/es/atletico">Atlético Madrid</a>
+            <a href="/es/realmadrid">Real Madrid</a>
+            <a href="/es/boca">Boca Juniors</a>
+            <a href="/es/river">River Plate</a>
+            <a href="/es/liverpool">Liverpool</a>
+            <a href="/es/everton">Everton</a>
+            <a href="/es/manutd">Manchester United</a>
+            <a href="/es/manchester-city">Manchester City</a>
+            <a href="/es/bayern">Bayern</a>
+            <a href="/es/arsenal">Arsenal</a>
+          </div>
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/london" hreflang="en" lang="en">EN</a><a href="/es/london" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero-london">
+    <div class="wrap">
+      <h1>Bares deportivos en Londres</h1>
+      <p class="lead">Dónde ver la Premier League, la Champions League y más</p>
+    </div>
+  </div>
+
+  <section class="wrap">
+    <div class="intro">
+      <h2>Qué se ve en Londres</h2>
+      <p>Primero la Premier League, con noches de Champions, críquet, rugby y la NFL en los grandes bares deportivos.</p>
+      <ul>
+        <li><strong>Soho, Covent Garden y Temple:</strong> bares neutrales con muchas pantallas para todos los clubes; aquí se reúne la penya del Barça</li>
+        <li><strong>Finsbury Park, Highbury y Holloway:</strong> pubs del Arsenal alrededor del Emirates</li>
+        <li><strong>Fulham, West Kensington y Chelsea:</strong> territorio del Chelsea y del Fulham; aquí también se reúnen los aficionados del Liverpool y del Atlético</li>
+        <li><strong>La City, Shoreditch y Farringdon:</strong> grandes bares deportivos de afterwork; peñas del Atlético y del Manchester City</li>
+        <li><strong>Stratford y el este de Londres:</strong> tierra del West Ham</li>
+        <li><strong>London Bridge, Waterloo y el sur de Londres:</strong> público mezclado, el Crystal Palace más al sur y aficionados de la NFL en Waterloo</li>
+      </ul>
+      <p>El mapa y la lista de abajo muestran todos los bares deportivos y peñas que tenemos en la ciudad, los más cercanos primero si compartes tu ubicación. Confirma siempre el partido con el local.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="mab-places" data-city="London">
+    <div class="section-head"><h2>Todos los bares deportivos y peñas de Londres</h2><p>45</p></div>
+    <div class="grid">
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Walkabout Temple</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Covent Garden</strong> · 11 Temple Place · <a class="mab-maplink" href="https://maps.google.com/?q=Walkabout+Temple+11+Temple+Place+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">Críquet</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-walkabout">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Porterhouse Covent Garden</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Covent Garden</strong> · 21-22 Maiden Lane · <a class="mab-maplink" href="https://maps.google.com/?q=Porterhouse+Covent+Garden+21-22+Maiden+Lane+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">Críquet</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-porter">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Irish House</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Covent Garden</strong> · 29-31 Cranbourn Street · <a class="mab-maplink" href="https://maps.google.com/?q=The+Irish+House+29-31+Cranbourn+Street+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">Críquet</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-irish">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Kings Sports Bar</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Covent Garden</strong> · Empire Casino, Leicester Square, London WC2H 7NA · <a class="mab-maplink" href="https://maps.google.com/?q=Kings+Sports+Bar+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-kings-sports-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>BOX Piccadilly</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Covent Garden</strong> · Unit B, 21-23 Shaftesbury Avenue, London W1D 7ED · <a class="mab-maplink" href="https://maps.google.com/?q=BOX+Piccadilly+Unit+B+21-23+Shaftesbury+Avenue+London+W1D+7ED" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Aparece como bar deportivo colaborador de la NFL en Reino Unido. Confirma el horario.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-box">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Nordic Bar</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Mayfair</strong> · 25 Newman Street, London W1T 1PN · <a class="mab-maplink" href="https://maps.google.com/?q=Nordic+Bar+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-nordic-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Green Man Soho</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Soho</strong> · 57 Berwick Street, London W1F 8SR · <a class="mab-maplink" href="https://maps.google.com/?q=The+Green+Man+Soho+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-the-green-man-soho">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Passyunk Avenue</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Fitzrovia</strong> · 80 Cleveland Street · <a class="mab-maplink" href="https://maps.google.com/?q=Passyunk+Avenue+80+Cleveland+Street+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">NBA</span></div>
+      <p class="mab-note">Bar al estilo de Filadelfia; casa de los Eagles y domingos de NFL.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-passyunk">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Belushi&#x27;s London Bridge</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>The Borough</strong> · 161 Borough High Street, London SE1 1HR · <a class="mab-maplink" href="https://maps.google.com/?q=Belushi&#x27;s+London+Bridge+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-belushi-s-london-bri">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Sports Bar &amp; Grill King&#x27;s Cross</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>King&#x27;s Cross</strong> · Unit 3, King&#x27;s Boulevard, London N1C 4BU · <a class="mab-maplink" href="https://maps.google.com/?q=The+Sports+Bar+&amp;+Grill+King&#x27;s+Cross+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-the-sports-bar---gri">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Redwood Sports Pub</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>The Borough</strong> · London Bridge Station, London SE1 9SP · <a class="mab-maplink" href="https://maps.google.com/?q=Redwood+Sports+Pub+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-redwood-sports-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Libertine</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Hoxton</strong> · 125 City Road · <a class="mab-maplink" href="https://maps.google.com/?q=The+Libertine+125+City+Road+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-libertine">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Haze</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Shoreditch</strong> · 348 Old Street · <a class="mab-maplink" href="https://maps.google.com/?q=Haze+348+Old+Street+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-haze">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Greenwood Victoria</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Victoria</strong> · 170 Victoria Street, London SW1E 5LB · <a class="mab-maplink" href="https://maps.google.com/?q=Greenwood+Victoria+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-greenwood-victoria">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Draft House Tower Bridge</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Old Kent Road</strong> · Unit C, 1 Tower Bridge · <a class="mab-maplink" href="https://maps.google.com/?q=Draft+House+Tower+Bridge+Unit+C,+1+Tower+Bridge+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Críquet</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-draft">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>BOXPARK Shoreditch</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Shoreditch</strong> · 2-10 Bethnal Green Rd, London E1 6GY · <a class="mab-maplink" href="https://maps.google.com/?q=BOXPARK+Shoreditch+2-10+Bethnal+Green+Rd" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Local de comida callejera y eventos con pantallas grandes. Barcelona - Manchester City en directo el martes 8 de diciembre de 2026 a las 20:00 (hora de Reino Unido); entradas en Eventbrite.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=london-boxpark-shoreditch">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Willow Walk</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Victoria</strong> · 25 Wilton Road · <a class="mab-maplink" href="https://maps.google.com/?q=The+Willow+Walk+25+Wilton+Road+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">Críquet</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-willow">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Oval Tavern</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Oval</strong> · 33 Kennington Oval · <a class="mab-maplink" href="https://maps.google.com/?q=The+Oval+Tavern+33+Kennington+Oval+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Críquet</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-oval">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>All Bar One Paddington</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Paddington Station · <a class="mab-maplink" href="https://maps.google.com/?q=All+Bar+One+Paddington+Paddington+Station+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-all-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Lord&#x27;s Tavern</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>St. John&#x27;s Wood</strong> · Lord&#x27;s Cricket Ground, St John&#x27;s Wood Road, London NW8 8QP · <a class="mab-maplink" href="https://maps.google.com/?q=The+Lord&#x27;s+Tavern+Lord&#x27;s+Cricket+Ground+St+John&#x27;s+Wood+Road+London+NW8+8QP" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Críquet</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-lords">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Slug &amp; Lettuce West India</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">West India Quay · <a class="mab-maplink" href="https://maps.google.com/?q=Slug+&amp;+Lettuce+West+India+West+India+Quay+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-slug">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Slug &amp; Lettuce Canary Wharf</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Canary Wharf</strong> · West India Quay, London E14 4AL · <a class="mab-maplink" href="https://maps.google.com/?q=Slug+&amp;+Lettuce+Canary+Wharf+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-slug---lettuce-canar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Penya Blaugrana London (Bar&amp;Co, Temple Pier)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Covent Garden</strong> · Bar&amp;Co, Temple Pier, Victoria Embankment, London WC2R 2PN · <a class="mab-maplink" href="https://maps.google.com/?q=Bar%26Co+Temple+Pier+Victoria+Embankment+London+WC2R+2PN" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="barca.html">🛡️ Barcelona</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Penya oficial del FC Barcelona (Penya Blaugrana London of Great Britain). El barco Bar&amp;Co, en Temple Pier, es su sede oficial. Confirma el partido con la penya.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/penyablaugranalondon/" target="_blank" rel="noopener">@penyablaugranalondon</a></p>
+      <p class="mab-claim"><a href="for-bars.html?venue=barca-london-pbl-barco">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Bat &amp; Ball Covent Garden</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Bloomsbury</strong> · 50 Earlham Street, London WC2H 9LA · <a class="mab-maplink" href="https://maps.google.com/?q=Bat+&amp;+Ball+Covent+Garden+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Bar deportivo</span><a class="mab-tag club" href="atletico.html">🛡️ Atlético fans London</a><a class="mab-tag club" href="barca.html">🛡️ Penya Blaugrana London (Barcelona)</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub deportivo en Covent Garden para los partidos del Atlético.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/penyablaugranalondon/" target="_blank" rel="noopener">@penyablaugranalondon</a></p>
+      <p class="mab-claim"><a href="for-bars.html?venue=london-bat-ball-covent-garden">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Real Madrid Central London</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Sports Café area · <a class="mab-maplink" href="https://maps.google.com/?q=Sports+Cafe+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="realmadrid.html">🛡️ Real Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Peña oficial del Real Madrid en Londres.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=madrid-pena-london">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Yinzer Mob UK (Passyunk Avenue)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Waterloo</strong> · 22 Leake St, London SE1 7NN (Passyunk Avenue Waterloo) · <a class="mab-maplink" href="https://maps.google.com/?q=Passyunk+Avenue+22+Leake+St+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag club">🛡️ Pittsburgh Steelers</span><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Punto de encuentro oficial de Yinzer Mob UK. Ven los partidos en Passyunk Avenue.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=steelers-yinzer-uk-passyunk">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Penya Blaugrana London (BOX Piccadilly)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Covent Garden</strong> · BOX Piccadilly, 21-23 Shaftesbury Avenue, London W1D 7EF · <a class="mab-maplink" href="https://maps.google.com/?q=BOX+Piccadilly+21-23+Shaftesbury+Avenue+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="barca.html">🛡️ Barcelona</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Penya oficial del FC Barcelona (Penya Blaugrana London). Cambio de local para el Barça - Manchester City (Champions League, martes 8 de diciembre de 2026, 20:00 hora de Reino Unido): BOX Piccadilly, en Piccadilly Circus. Confírmalo con la penya.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/penyablaugranalondon/" target="_blank" rel="noopener">@penyablaugranalondon</a></p>
+      <p class="mab-claim"><a href="for-bars.html?venue=barca-london-pbl-box-piccadilly">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Manchester City OSC London (The Sekforde)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Clerkenwell</strong> · 34 Sekforde Street, Farringdon, London EC1R 0HA (The Sekforde) · <a class="mab-maplink" href="https://maps.google.com/?q=The+Sekforde+34+Sekforde+Street+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="manchester-city.html">🛡️ Manchester City</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Sección oficial OSC London (fundada en 1966). Asambleas anuales y encuentros.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=city-london-sekforde">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Goldwood Sports Pub &amp; Kitchen (Atlético fans London)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Bank</strong> · 30 Old Jewry, London EC2R 8DQ · <a class="mab-maplink" href="https://maps.google.com/?q=30+Old+Jewry+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub deportivo en el centro de Londres para los partidos del Atlético.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=atletico-goldwood-sports-london">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Toffees In London (Fitzrovia Belle)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Fitzrovia</strong> · 174 Tottenham Court Rd, London W1T 7NT (Fitzrovia Belle) · <a class="mab-maplink" href="https://maps.google.com/?q=Fitzrovia+Belle+174+Tottenham+Court+Rd+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="everton.html">🛡️ Everton</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Local de la peña Toffees In London del Everton en Fitzrovia.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=everton-london-fitzrovia">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Redwood Sports Pub &amp; Kitchen (Atlético fans London)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>The Borough</strong> · Arch 15-16 London Bridge Station, London SE1 9SP · <a class="mab-maplink" href="https://maps.google.com/?q=Redwood+Sports+Pub+London+Bridge+Station" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub deportivo en London Bridge al que va la afición del Atlético.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=atletico-redwood-sports-london">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Long Arm Brewery &amp; Tap Room (Atlético fans London)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Finsbury</strong> · 20-26 Worship Street, London EC2A 2DX · <a class="mab-maplink" href="https://maps.google.com/?q=20-26+Worship+Street+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar deportivo al que va la afición del Atlético en Londres.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=atletico-long-arm-brewery-london">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Spread Eagle</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Mayfair</strong> · 8 Woodstock Street, Mayfair, London W1C 2AD · <a class="mab-maplink" href="https://maps.google.com/?q=The+Spread+Eagle+8+Woodstock+Street+Mayfair" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub histórico de Mayfair popular entre los reds en el centro de Londres.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lfc-spread-eagle">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Beechwood Sports Pub &amp; Kitchen (Atlético fans London)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Shoreditch</strong> · 1A Principal Place, Worship Street, London EC2A 2FA · <a class="mab-maplink" href="https://maps.google.com/?q=1A+Principal+Place+Worship+Street+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub deportivo popular entre la afición del Atlético en Londres.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=atletico-beechwood-sports-london">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Red Dragons London</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Bermondsey Bierkeller · <a class="mab-maplink" href="https://maps.google.com/?q=Bermondsey+Bierkeller+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="bayern.html">🛡️ Bayern</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Peña oficial del FC Bayern en Londres.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=bayern-london">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Sheephaven Bay (Peña Atlética Britannia)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Chalk Farm</strong> · 2 Mornington Street, Camden Town, London NW1 7QD · <a class="mab-maplink" href="https://maps.google.com/?q=2+Mornington+Street+Camden+Town+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Sede oficial de la Peña Atlética Britannia en Londres.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=atletico-sheephaven-bay-london">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The George Pub</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Finsbury Park</strong> · 9 Eden Grove, London N7 8EE · <a class="mab-maplink" href="https://maps.google.com/?q=The+George+Pub+9+Eden+Grove+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="arsenal.html">🛡️ Arsenal</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Uno de los pubs más cercanos al Emirates Stadium y a la estación de Holloway Road. Pone todos los partidos del Arsenal.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-the-george-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Gunners Pub</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Finsbury Park</strong> · 204 Blackstock Rd, London N5 1EN · <a class="mab-maplink" href="https://maps.google.com/?q=The+Gunners+Pub+204+Blackstock+Rd+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="arsenal.html">🛡️ Arsenal</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub emblemático del Arsenal con más de 150 años de historia. Paredes llenas de camisetas clásicas y recuerdos. Muy cerca del Emirates.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/thegunnerspubofficial/" target="_blank" rel="noopener">@thegunnerspubofficial</a></p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-the-gunners-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Woodbine</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Finsbury Park</strong> · 215 Blackstock Rd, London N5 2LL · <a class="mab-maplink" href="https://maps.google.com/?q=The+Woodbine+215+Blackstock+Rd+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="arsenal.html">🛡️ Arsenal</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub clásico del Arsenal en Blackstock Road, frente a The Gunners Pub. Popular entre los aficionados de siempre.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-the-woodbine">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Arsenal Supporters Club</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Finsbury Park</strong> · 154 St Thomas&#x27;s Rd, Finsbury Park, London N4 2QP · <a class="mab-maplink" href="https://maps.google.com/?q=Arsenal+Supporters+Club+154+St+Thomas&#x27;s+Rd+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="arsenal.html">🛡️ Arsenal</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Sede oficial del Arsenal Supporters Club. La sede de peña más antigua y principal, junto al Emirates Stadium.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=arsenal-london-supporters">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Twelve Pins</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Stroud Green</strong> · 263 Seven Sisters Rd, London N4 2DE · <a class="mab-maplink" href="https://maps.google.com/?q=The+Twelve+Pins+263+Seven+Sisters+Rd+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="arsenal.html">🛡️ Arsenal</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Enorme pub irlandés junto a la estación de Finsbury Park. Se llena de aficionados del Arsenal los días de partido, con pantallas grandes.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-the-twelve-pins">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Famous Three Kings</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>West Kensington</strong> · 171 North End Road, West Kensington, London W14 9NL · <a class="mab-maplink" href="https://maps.google.com/?q=171+North+End+Road+West+Kensington+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético fans London</a><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool supporters</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub deportivo en West Kensington al que va la afición del Atlético.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=london-famous-three-kings">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The O2 Sports Bar</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Peninsula Square · <a class="mab-maplink" href="https://maps.google.com/?q=The+O2+Sports+Bar+Peninsula+Square+London" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Críquet</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=lon-o2">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>OLSC London (The Kings Arms Fulham)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Fulham</strong> · 425 New Kings Road, Fulham, London SW6 4RN · <a class="mab-maplink" href="https://maps.google.com/?q=The+Kings+Arms+425+New+Kings+Road+Fulham" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Sede oficial de la OLSC London para la Premier League y los partidos europeos.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=olsc-london-kings-arms">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>BOXPARK Wembley</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Preston</strong> · Olympic Way, Wembley, London HA9 0JT · <a class="mab-maplink" href="https://maps.google.com/?q=BOXPARK+Wembley+Olympic+Way" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Local de comida callejera y eventos junto al estadio de Wembley con pantallas grandes. Barcelona - Manchester City en directo el martes 8 de diciembre de 2026 a las 20:00 (hora de Reino Unido); entradas en Eventbrite.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=london-boxpark-wembley">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <h2>Grandes partidos: dónde verlos</h2>
+    <div class="filters"><a class="chip" href="/barcelona-vs-manchester-city-in-london">Barcelona vs Manchester City</a><a class="chip" href="/psv-vs-atletico-madrid-in-london">PSV vs Atlético Madrid</a><a class="chip" href="/arsenal-vs-real-madrid-in-london">Arsenal vs Real Madrid</a><a class="chip" href="/liverpool-vs-porto-in-london">Liverpool vs Porto</a></div>
+    <p>Dónde ver a tu equipo en Londres: <a href="atletico-in-london.html">Atlético Madrid</a> · <a href="arsenal-in-london.html">Arsenal</a> · <a href="barca-in-london.html">Barcelona</a> · <a href="liverpool-in-london.html">Liverpool</a> · <a href="bayern-in-london.html">Bayern</a> · <a href="everton-in-london.html">Everton</a> · <a href="manchester-city-in-london.html">Manchester City</a> · <a href="realmadrid-in-london.html">Real Madrid</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bares deportivos en Londres", "numberOfItems": 45, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Walkabout Temple", "address": {"@type": "PostalAddress", "streetAddress": "11 Temple Place", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5114, "longitude": -0.1139}, "url": "https://www.walkaboutbars.co.uk", "hasMap": "https://maps.google.com/?q=Walkabout+Temple+11+Temple+Place+London"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Porterhouse Covent Garden", "address": {"@type": "PostalAddress", "streetAddress": "21-22 Maiden Lane", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.51025, "longitude": -0.12341}, "url": "https://www.theporterhouse.ie", "hasMap": "https://maps.google.com/?q=Porterhouse+Covent+Garden+21-22+Maiden+Lane+London"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "The Irish House", "address": {"@type": "PostalAddress", "streetAddress": "29-31 Cranbourn Street", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5116, "longitude": -0.128}, "hasMap": "https://maps.google.com/?q=The+Irish+House+29-31+Cranbourn+Street+London"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Kings Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "Empire Casino, Leicester Square, London WC2H 7NA", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5105, "longitude": -0.13}, "url": "https://www.empirecasino.com", "hasMap": "https://maps.google.com/?q=Kings+Sports+Bar+London"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "BOX Piccadilly", "address": {"@type": "PostalAddress", "streetAddress": "Unit B, 21-23 Shaftesbury Avenue, London W1D 7ED", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5105587, "longitude": -0.1343011}, "hasMap": "https://maps.google.com/?q=BOX+Piccadilly+Unit+B+21-23+Shaftesbury+Avenue+London+W1D+7ED"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Nordic Bar", "address": {"@type": "PostalAddress", "streetAddress": "25 Newman Street, London W1T 1PN", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.51786, "longitude": -0.1357}, "url": "https://www.nordicbar.com", "hasMap": "https://maps.google.com/?q=Nordic+Bar+London"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "The Green Man Soho", "address": {"@type": "PostalAddress", "streetAddress": "57 Berwick Street, London W1F 8SR", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.51554, "longitude": -0.13666}, "url": "https://www.thegreenmansoho.com", "hasMap": "https://maps.google.com/?q=The+Green+Man+Soho+London"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Passyunk Avenue", "address": {"@type": "PostalAddress", "streetAddress": "80 Cleveland Street", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.52204, "longitude": -0.14038}, "hasMap": "https://maps.google.com/?q=Passyunk+Avenue+80+Cleveland+Street+London"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Belushi's London Bridge", "address": {"@type": "PostalAddress", "streetAddress": "161 Borough High Street, London SE1 1HR", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.50276, "longitude": -0.09163}, "url": "https://www.belushis.com", "hasMap": "https://maps.google.com/?q=Belushi's+London+Bridge+London"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "The Sports Bar & Grill King's Cross", "address": {"@type": "PostalAddress", "streetAddress": "Unit 3, King's Boulevard, London N1C 4BU", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.532, "longitude": -0.125}, "url": "https://www.sportsbarandgrill.co.uk", "hasMap": "https://maps.google.com/?q=The+Sports+Bar+&+Grill+King's+Cross+London"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Redwood Sports Pub", "address": {"@type": "PostalAddress", "streetAddress": "London Bridge Station, London SE1 9SP", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.50488, "longitude": -0.08515}, "url": "https://www.redwoodpub.co.uk", "hasMap": "https://maps.google.com/?q=Redwood+Sports+Pub+London"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "The Libertine", "address": {"@type": "PostalAddress", "streetAddress": "125 City Road", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5264, "longitude": -0.0873}, "hasMap": "https://maps.google.com/?q=The+Libertine+125+City+Road+London"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Haze", "address": {"@type": "PostalAddress", "streetAddress": "348 Old Street", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.526, "longitude": -0.08}, "hasMap": "https://maps.google.com/?q=Haze+348+Old+Street+London"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "Greenwood Victoria", "address": {"@type": "PostalAddress", "streetAddress": "170 Victoria Street, London SW1E 5LB", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.49683, "longitude": -0.14396}, "url": "https://www.greenwoodbar.co.uk", "hasMap": "https://maps.google.com/?q=Greenwood+Victoria+London"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Draft House Tower Bridge", "address": {"@type": "PostalAddress", "streetAddress": "Unit C, 1 Tower Bridge", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.50311, "longitude": -0.07734}, "hasMap": "https://maps.google.com/?q=Draft+House+Tower+Bridge+Unit+C,+1+Tower+Bridge+London"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "BOXPARK Shoreditch", "address": {"@type": "PostalAddress", "streetAddress": "2-10 Bethnal Green Rd, London E1 6GY", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5235, "longitude": -0.07627}, "hasMap": "https://maps.google.com/?q=BOXPARK+Shoreditch+2-10+Bethnal+Green+Rd", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}]}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "The Willow Walk", "address": {"@type": "PostalAddress", "streetAddress": "25 Wilton Road", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.4952, "longitude": -0.1438}, "hasMap": "https://maps.google.com/?q=The+Willow+Walk+25+Wilton+Road+London"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "The Oval Tavern", "address": {"@type": "PostalAddress", "streetAddress": "33 Kennington Oval", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.4836, "longitude": -0.115}, "hasMap": "https://maps.google.com/?q=The+Oval+Tavern+33+Kennington+Oval+London"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "All Bar One Paddington", "address": {"@type": "PostalAddress", "streetAddress": "Paddington Station", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5154, "longitude": -0.1755}, "url": "https://www.allbarone.co.uk", "hasMap": "https://maps.google.com/?q=All+Bar+One+Paddington+Paddington+Station+London"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "BarOrPub", "name": "The Lord's Tavern", "address": {"@type": "PostalAddress", "streetAddress": "Lord's Cricket Ground, St John's Wood Road, London NW8 8QP", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5296, "longitude": -0.1722}, "hasMap": "https://maps.google.com/?q=The+Lord's+Tavern+Lord's+Cricket+Ground+St+John's+Wood+Road+London+NW8+8QP"}}, {"@type": "ListItem", "position": 21, "item": {"@type": "BarOrPub", "name": "Slug & Lettuce West India", "address": {"@type": "PostalAddress", "streetAddress": "West India Quay", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.507, "longitude": -0.023}, "hasMap": "https://maps.google.com/?q=Slug+&+Lettuce+West+India+West+India+Quay+London"}}, {"@type": "ListItem", "position": 22, "item": {"@type": "BarOrPub", "name": "Slug & Lettuce Canary Wharf", "address": {"@type": "PostalAddress", "streetAddress": "West India Quay, London E14 4AL", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5065, "longitude": -0.0205}, "url": "https://www.slugandlettuce.co.uk", "hasMap": "https://maps.google.com/?q=Slug+&+Lettuce+Canary+Wharf+London"}}, {"@type": "ListItem", "position": 23, "item": {"@type": "BarOrPub", "name": "Penya Blaugrana London (Bar&Co, Temple Pier)", "address": {"@type": "PostalAddress", "streetAddress": "Bar&Co, Temple Pier, Victoria Embankment, London WC2R 2PN", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5104, "longitude": -0.1147}, "url": "https://pblondon.org/", "hasMap": "https://maps.google.com/?q=Bar%26Co+Temple+Pier+Victoria+Embankment+London+WC2R+2PN", "sameAs": "https://www.instagram.com/penyablaugranalondon/", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 24, "item": {"@type": "BarOrPub", "name": "Bat & Ball Covent Garden", "address": {"@type": "PostalAddress", "streetAddress": "50 Earlham Street, London WC2H 9LA", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.51374, "longitude": -0.12557}, "url": "https://www.batandball.pub", "hasMap": "https://maps.google.com/?q=Bat+&+Ball+Covent+Garden+London", "sameAs": "https://www.instagram.com/penyablaugranalondon/", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}, {"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 25, "item": {"@type": "BarOrPub", "name": "Real Madrid Central London", "address": {"@type": "PostalAddress", "streetAddress": "Sports Café area", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.51, "longitude": -0.13}, "hasMap": "https://maps.google.com/?q=Sports+Cafe+London"}}, {"@type": "ListItem", "position": 26, "item": {"@type": "BarOrPub", "name": "Yinzer Mob UK (Passyunk Avenue)", "address": {"@type": "PostalAddress", "streetAddress": "22 Leake St, London SE1 7NN (Passyunk Avenue Waterloo)", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.503, "longitude": -0.114}, "hasMap": "https://maps.google.com/?q=Passyunk+Avenue+22+Leake+St+London", "event": [{"@type": "SportsEvent", "name": "Jacksonville Jaguars vs Pittsburgh Steelers", "startDate": "2026-12-15", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Jacksonville Jaguars"}, "awayTeam": {"@type": "SportsTeam", "name": "Pittsburgh Steelers"}}]}}, {"@type": "ListItem", "position": 27, "item": {"@type": "BarOrPub", "name": "Penya Blaugrana London (BOX Piccadilly)", "address": {"@type": "PostalAddress", "streetAddress": "BOX Piccadilly, 21-23 Shaftesbury Avenue, London W1D 7EF", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5113, "longitude": -0.1325}, "hasMap": "https://maps.google.com/?q=BOX+Piccadilly+21-23+Shaftesbury+Avenue+London", "sameAs": "https://www.instagram.com/penyablaugranalondon/", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Málaga vs Barcelona", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Málaga"}, "awayTeam": {"@type": "SportsTeam", "name": "Barcelona"}}]}}, {"@type": "ListItem", "position": 28, "item": {"@type": "BarOrPub", "name": "Manchester City OSC London (The Sekforde)", "address": {"@type": "PostalAddress", "streetAddress": "34 Sekforde Street, Farringdon, London EC1R 0HA (The Sekforde)", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5243, "longitude": -0.1045}, "hasMap": "https://maps.google.com/?q=The+Sekforde+34+Sekforde+Street+London", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Manchester City vs Chelsea", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Manchester City"}, "awayTeam": {"@type": "SportsTeam", "name": "Chelsea"}}]}}, {"@type": "ListItem", "position": 29, "item": {"@type": "BarOrPub", "name": "Goldwood Sports Pub & Kitchen (Atlético fans London)", "address": {"@type": "PostalAddress", "streetAddress": "30 Old Jewry, London EC2R 8DQ", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.51446, "longitude": -0.09087}, "hasMap": "https://maps.google.com/?q=30+Old+Jewry+London", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 30, "item": {"@type": "BarOrPub", "name": "Toffees In London (Fitzrovia Belle)", "address": {"@type": "PostalAddress", "streetAddress": "174 Tottenham Court Rd, London W1T 7NT (Fitzrovia Belle)", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.52251, "longitude": -0.13577}, "hasMap": "https://maps.google.com/?q=Fitzrovia+Belle+174+Tottenham+Court+Rd+London", "event": [{"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}, {"@type": "ListItem", "position": 31, "item": {"@type": "BarOrPub", "name": "Redwood Sports Pub & Kitchen (Atlético fans London)", "address": {"@type": "PostalAddress", "streetAddress": "Arch 15-16 London Bridge Station, London SE1 9SP", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.505, "longitude": -0.086}, "hasMap": "https://maps.google.com/?q=Redwood+Sports+Pub+London+Bridge+Station", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 32, "item": {"@type": "BarOrPub", "name": "Long Arm Brewery & Tap Room (Atlético fans London)", "address": {"@type": "PostalAddress", "streetAddress": "20-26 Worship Street, London EC2A 2DX", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.52198, "longitude": -0.0855}, "hasMap": "https://maps.google.com/?q=20-26+Worship+Street+London", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 33, "item": {"@type": "BarOrPub", "name": "The Spread Eagle", "address": {"@type": "PostalAddress", "streetAddress": "8 Woodstock Street, Mayfair, London W1C 2AD", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5145, "longitude": -0.1477}, "hasMap": "https://maps.google.com/?q=The+Spread+Eagle+8+Woodstock+Street+Mayfair", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 34, "item": {"@type": "BarOrPub", "name": "Beechwood Sports Pub & Kitchen (Atlético fans London)", "address": {"@type": "PostalAddress", "streetAddress": "1A Principal Place, Worship Street, London EC2A 2FA", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5235, "longitude": -0.0825}, "hasMap": "https://maps.google.com/?q=1A+Principal+Place+Worship+Street+London", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 35, "item": {"@type": "BarOrPub", "name": "Red Dragons London", "address": {"@type": "PostalAddress", "streetAddress": "Bermondsey Bierkeller", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5, "longitude": -0.08}, "hasMap": "https://maps.google.com/?q=Bermondsey+Bierkeller+London"}}, {"@type": "ListItem", "position": 36, "item": {"@type": "BarOrPub", "name": "The Sheephaven Bay (Peña Atlética Britannia)", "address": {"@type": "PostalAddress", "streetAddress": "2 Mornington Street, Camden Town, London NW1 7QD", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.53519, "longitude": -0.1417}, "hasMap": "https://maps.google.com/?q=2+Mornington+Street+Camden+Town+London", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 37, "item": {"@type": "BarOrPub", "name": "The George Pub", "address": {"@type": "PostalAddress", "streetAddress": "9 Eden Grove, London N7 8EE", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5565, "longitude": -0.1075}, "url": "https://thegeorgelondon.co.uk", "hasMap": "https://maps.google.com/?q=The+George+Pub+9+Eden+Grove+London", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Arsenal vs Bournemouth", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Bournemouth"}}]}}, {"@type": "ListItem", "position": 38, "item": {"@type": "BarOrPub", "name": "The Gunners Pub", "address": {"@type": "PostalAddress", "streetAddress": "204 Blackstock Rd, London N5 1EN", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.55896, "longitude": -0.09887}, "url": "https://thegunnerspub.co.uk", "hasMap": "https://maps.google.com/?q=The+Gunners+Pub+204+Blackstock+Rd+London", "sameAs": "https://www.instagram.com/thegunnerspubofficial/", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Arsenal vs Bournemouth", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Bournemouth"}}]}}, {"@type": "ListItem", "position": 39, "item": {"@type": "BarOrPub", "name": "The Woodbine", "address": {"@type": "PostalAddress", "streetAddress": "215 Blackstock Rd, London N5 2LL", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5618, "longitude": -0.1038}, "url": "https://www.thewoodbinen5.co.uk", "hasMap": "https://maps.google.com/?q=The+Woodbine+215+Blackstock+Rd+London", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Arsenal vs Bournemouth", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Bournemouth"}}]}}, {"@type": "ListItem", "position": 40, "item": {"@type": "BarOrPub", "name": "Arsenal Supporters Club", "address": {"@type": "PostalAddress", "streetAddress": "154 St Thomas's Rd, Finsbury Park, London N4 2QP", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5638, "longitude": -0.1065}, "hasMap": "https://maps.google.com/?q=Arsenal+Supporters+Club+154+St+Thomas's+Rd+London", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Arsenal vs Bournemouth", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Bournemouth"}}]}}, {"@type": "ListItem", "position": 41, "item": {"@type": "BarOrPub", "name": "The Twelve Pins", "address": {"@type": "PostalAddress", "streetAddress": "263 Seven Sisters Rd, London N4 2DE", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.56489, "longitude": -0.10481}, "hasMap": "https://maps.google.com/?q=The+Twelve+Pins+263+Seven+Sisters+Rd+London", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Arsenal vs Bournemouth", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Bournemouth"}}]}}, {"@type": "ListItem", "position": 42, "item": {"@type": "BarOrPub", "name": "Famous Three Kings", "address": {"@type": "PostalAddress", "streetAddress": "171 North End Road, West Kensington, London W14 9NL", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.49073, "longitude": -0.20644}, "hasMap": "https://maps.google.com/?q=171+North+End+Road+West+Kensington+London", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}, {"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 43, "item": {"@type": "BarOrPub", "name": "The O2 Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "Peninsula Square", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.503, "longitude": 0.0032}, "hasMap": "https://maps.google.com/?q=The+O2+Sports+Bar+Peninsula+Square+London"}}, {"@type": "ListItem", "position": 44, "item": {"@type": "BarOrPub", "name": "OLSC London (The Kings Arms Fulham)", "address": {"@type": "PostalAddress", "streetAddress": "425 New Kings Road, Fulham, London SW6 4RN", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.4692, "longitude": -0.2102}, "hasMap": "https://maps.google.com/?q=The+Kings+Arms+425+New+Kings+Road+Fulham", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 45, "item": {"@type": "BarOrPub", "name": "BOXPARK Wembley", "address": {"@type": "PostalAddress", "streetAddress": "Olympic Way, Wembley, London HA9 0JT", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5606, "longitude": -0.2802}, "hasMap": "https://maps.google.com/?q=BOXPARK+Wembley+Olympic+Way", "event": [{"@type": "SportsEvent", "name": "Barcelona vs Manchester City", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Barcelona"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}]}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Bares deportivos de Londres: guía rápida</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Barrio</th><th>Deportes / ambiente</th><th>Ideal para</th></tr></thead><tbody><tr><td>Walkabout Temple</td><td>Covent Garden</td><td>Fútbol, Rugby, Críquet</td><td>NFL y fútbol internacional</td></tr><tr><td>Bat &amp; Ball Covent Garden</td><td>Bloomsbury</td><td>Fútbol · 2 peñas</td><td>Partidos del Atlético Madrid y del Barcelona</td></tr><tr><td>Porterhouse Covent Garden</td><td>Covent Garden</td><td>Fútbol, Rugby, Críquet</td><td>Rugby y fútbol</td></tr><tr><td>Passyunk Avenue</td><td>Fitzrovia</td><td>NFL, NBA</td><td>NFL y fútbol internacional</td></tr><tr><td>Draft House Tower Bridge</td><td>Old Kent Road</td><td>Fútbol, Críquet, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>The Willow Walk</td><td>Victoria</td><td>Fútbol, Rugby, Críquet</td><td>Rugby y fútbol</td></tr><tr><td>Yinzer Mob UK (Passyunk Avenue)</td><td>Waterloo</td><td>Fútbol · aficionados del Pittsburgh Steelers</td><td>Partidos del Pittsburgh Steelers</td></tr><tr><td>Manchester City OSC London (The Sekforde)</td><td>Clerkenwell</td><td>Fútbol · aficionados del Manchester City</td><td>Partidos del Manchester City</td></tr><tr><td>Goldwood Sports Pub &amp; Kitchen (Atlético fans London)</td><td>Bank</td><td>Fútbol · aficionados del Atlético Madrid</td><td>Partidos del Atlético Madrid</td></tr><tr><td>Toffees In London (Fitzrovia Belle)</td><td>Fitzrovia</td><td>Fútbol · aficionados del Everton</td><td>Partidos del Everton</td></tr></tbody></table></div>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántos bares deportivos de Londres hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 45 locales en Londres: 24 bares deportivos y 21 sedes de peñas (23 peñas y supporters clubs en total; 1 de esas sedes son también bares deportivos abiertos a todo el mundo).</p>
+    <h3>¿Qué equipos tienen peña en Londres?</h3>
+    <p>En Londres hay peñas y supporters clubs de Atlético Madrid (7), Arsenal (5), Barcelona (3), Liverpool (3), Real Madrid (1) y Pittsburgh Steelers (1). Cada una se reúne en un bar para ver los partidos.</p>
+    <h3>¿Qué barrios de Londres tienen más bares deportivos?</h3>
+    <p>Los barrios con más locales en Match &amp; Bars son Covent Garden (7), Finsbury Park (4) y The Borough (3).</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos bares deportivos de Londres hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 45 locales en Londres: 24 bares deportivos y 21 sedes de peñas (23 peñas y supporters clubs en total; 1 de esas sedes son también bares deportivos abiertos a todo el mundo)."}}, {"@type": "Question", "name": "¿Qué equipos tienen peña en Londres?", "acceptedAnswer": {"@type": "Answer", "text": "En Londres hay peñas y supporters clubs de Atlético Madrid (7), Arsenal (5), Barcelona (3), Liverpool (3), Real Madrid (1) y Pittsburgh Steelers (1). Cada una se reúne en un bar para ver los partidos."}}, {"@type": "Question", "name": "¿Qué barrios de Londres tienen más bares deportivos?", "acceptedAnswer": {"@type": "Answer", "text": "Los barrios con más locales en Match & Bars son Covent Garden (7), Finsbury Park (4) y The Borough (3)."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="barcelona.html">Barcelona</a> · <a href="london.html">Londres</a> · <a href="new-york.html">Nueva York</a> · <a href="paris.html">París</a> · <a href="madrid.html">Madrid</a> · <a href="dublin.html">Dublin</a> · <a href="berlin.html">Berlín</a> · <a href="rome.html">Roma</a> · <a href="amsterdam.html">Ámsterdam</a> · <a href="munich.html">Múnich</a> · <a href="lisbon.html">Lisboa</a> · <a href="liverpool-city.html">Liverpool</a> · <a href="manchester.html">Manchester</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="barca.html">FC Barcelona</a> · <a href="atletico.html">Atlético de Madrid</a> · <a href="realmadrid.html">Real Madrid</a> · <a href="boca.html">Boca Juniors</a> · <a href="river.html">River Plate</a> · <a href="liverpool.html">Liverpool FC</a> · <a href="manutd.html">Manchester United</a> · <a href="bayern.html">Bayern Munich</a> · <a href="arsenal.html">Arsenal</a> · <a href="everton.html">Everton</a> · <a href="manchester-city.html">Manchester City</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="realmadrid-in-madrid.html">Real Madrid en Madrid</a> · <a href="barca-in-barcelona.html">FC Barcelona en Barcelona</a> · <a href="atletico-in-london.html">Atlético de Madrid en Londres</a> · <a href="atletico-in-madrid.html">Atlético de Madrid en Madrid</a> · <a href="atletico-in-paris.html">Atlético de Madrid en París</a> · <a href="arsenal-in-london.html">Arsenal en Londres</a> · <a href="everton-in-liverpool.html">Everton en Liverpool</a> · <a href="liverpool-in-liverpool.html">Liverpool FC en Liverpool</a> · <a href="liverpool-in-paris.html">Liverpool FC en París</a> · <a href="liverpool-in-new-york.html">Liverpool FC en Nueva York</a> · <a href="realmadrid-in-new-york.html">Real Madrid en Nueva York</a> · <a href="arsenal-in-chicago.html">Arsenal en Chicago</a></p>
+      <p><a href="legal.html">Aviso legal, privacidad y créditos de imágenes</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

@@ -266,3 +266,7 @@ a.mab-tag.club:hover { text-decoration: underline; }
 @media (max-width: 720px) {
   .home-search { flex-direction: column; }
 }
+
+/* EN | ES switcher (links to the same page in the other language) */
+.langs a { border: 1px solid #444; color: #ccc; border-radius: 999px; padding: 4px 9px; font-size: .78rem; text-decoration: none; }
+.langs a.active { background: var(--accent); color: #111; border-color: var(--accent); font-weight: 700; }

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bares deportivos en Roma para ver el fútbol | Match &amp; Bars</title>
+  <meta name="description" content="Los mejores bares deportivos de Roma para ver la Serie A, la Champions League, la Premier League y la NFL. Centro Storico, Monti y Trastevere. Confirma el partido con el local." />
+  <link rel="canonical" href="https://www.matchandbars.com/es/rome" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/rome" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/rome" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/rome" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bares deportivos en Roma para ver el fútbol | Match &amp; Bars" />
+  <meta property="og:description" content="Los mejores bares deportivos de Roma para ver la Serie A, la Champions League, la Premier League y la NFL. Centro Storico, Monti y Trastevere. Confirma el partido con el local." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/rome" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1600&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config', 'G-ZQZB8737SY');
+  </script>
+  <style>
+    .hero-rome {
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                  url('https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      padding: 100px 20px 80px;
+      text-align: center;
+    }
+    .hero-rome h1 { font-size: 2.5rem; margin: 0 0 12px; text-shadow: 0 2px 6px rgba(0,0,0,0.4); }
+    .hero-rome .lead { font-size: 1.15rem; max-width: 680px; margin: 0 auto 20px; }
+
+    .intro {
+      background: #f8f9fa;
+      padding: 32px;
+      border-radius: 16px;
+      margin: 40px 0;
+      max-width: 800px;
+    }
+    .intro h2 { margin-top: 0; color: #1a1a1a; }
+    .intro p { line-height: 1.6; margin-bottom: 16px; }
+    .intro strong { color: #1a73e8; }
+
+    .top-picks { margin: 40px 0; }
+    .top-picks h2 { margin-bottom: 20px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="logo" href="/es/">
+        <img src="/logo.jpg" alt="Match & Bars" width="40" height="56" />
+        <span class="word">Match<span class="amp">&</span>Bars</span>
+      </a>
+      <nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es/">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu">
+            <a href="/es/barcelona">Barcelona</a>
+            <a href="/es/london">Londres</a>
+            <a href="/es/new-york">Nueva York</a>
+            <a href="/es/paris">París</a>
+            <a href="/es/madrid">Madrid</a>
+            <a href="/es/dublin">Dublín</a>
+            <a href="/es/berlin">Berlín</a>
+            <a href="/es/rome">Roma</a>
+            <a href="/es/amsterdam">Ámsterdam</a>
+            <a href="/es/munich">Múnich</a>
+            <a href="/es/lisbon">Lisboa</a>
+            <a href="/es/liverpool-city">Liverpool</a>
+            <a href="/es/manchester">Manchester</a>
+          </div>
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu">
+            <a href="/es/barca">Barça</a>
+            <a href="/es/atletico">Atlético Madrid</a>
+            <a href="/es/realmadrid">Real Madrid</a>
+            <a href="/es/boca">Boca Juniors</a>
+            <a href="/es/river">River Plate</a>
+            <a href="/es/liverpool">Liverpool</a>
+            <a href="/es/everton">Everton</a>
+            <a href="/es/manutd">Manchester United</a>
+            <a href="/es/manchester-city">Manchester City</a>
+            <a href="/es/bayern">Bayern</a>
+            <a href="/es/arsenal">Arsenal</a>
+          </div>
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/rome" hreflang="en" lang="en">EN</a><a href="/es/rome" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero-rome">
+    <div class="wrap">
+      <p class="kicker">Match & Bars</p>
+      <h1>Bares deportivos en Roma</h1>
+      <p class="lead">Dónde ver la Serie A, la Champions League, la Premier League y la NFL</p>
+      <p><a class="maps" href="/es/?city=Rome" style="color: white; border-color: white;">Abrir Roma en el mapa</a></p>
+    </div>
+  </div>
+
+  <section class="wrap">
+    <div class="intro">
+      <h2>Qué se ve en Roma</h2>
+      <p>La Roma y la Lazio en la Serie A, la Champions League y la Premier League, además de algo de NFL.</p>
+      <ul>
+        <li><strong>Centro Storico (Piazza Venezia, Navona):</strong> peñas del Liverpool, del Atlético, del Arsenal y del Everton en Scholars Lounge, The Highlander y Abbey Theatre</li>
+        <li><strong>Monti:</strong> aficionados del Atlético y del Everton en el Finnegan</li>
+        <li><strong>Trastevere:</strong> mucho ambiente, con menos bares deportivos especializados</li>
+        <li><strong>Zona del Stadio Olimpico:</strong> bares de día de partido de la Roma y la Lazio</li>
+      </ul>
+      <p>El mapa y la lista de abajo muestran todos los bares deportivos y peñas que tenemos en la ciudad, los más cercanos primero si compartes tu ubicación. Confirma siempre el partido con el local.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Rome">
+    <div class="section-head"><h2>Todos los bares deportivos y peñas de Roma</h2><p>17</p></div>
+    <div class="grid">
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Trinity College</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Pigna</strong> · Via del Collegio Romano, 6, 00186 Roma · <a class="mab-maplink" href="https://maps.google.com/?q=Trinity+College+Via+del+Collegio+Romano+6+00186+Roma" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=rom-trinity">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Shamrock Irish Pub</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Monti</strong> · Via del Colosseo 1, 00184 Roma · <a class="mab-maplink" href="https://maps.google.com/?q=Shamrock+Irish+Pub+Via+del+Colosseo+1%2C+00184+Roma" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub irlandés céntrico junto al Coliseo. Pone fútbol y otros deportes si se lo pides.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=rome-shamrock">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Drunken Ship</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Parione</strong> · Campo de&#x27; Fiori, 00186 Roma · <a class="mab-maplink" href="https://maps.google.com/?q=The+Drunken+Ship+Campo+de&#x27;+Fiori%2C+00186+Roma" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Bar deportivo de estilo americano en Campo de&#x27; Fiori. Buena opción para la NFL y el fútbol internacional.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=rome-drunken-ship">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>La Botticella</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Ponte</strong> · Via di Tor Millina 32, 00186 Roma · <a class="mab-maplink" href="https://maps.google.com/?q=La+Botticella+Via+di+Tor+Millina+32%2C+00186+Roma" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Bar de barrio clásico junto a la Piazza Navona. Bar oficial de los Pittsburgh Steelers. Bueno para la NFL y el fútbol.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=rome-la-botticella">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Piper Pub</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Piazza Trilussa · <a class="mab-maplink" href="https://maps.google.com/?q=Piper+Pub+Piazza+Trilussa+Rome" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=rom-piper">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Nethergate</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Via del Politeama · <a class="mab-maplink" href="https://maps.google.com/?q=The+Nethergate+Via+del+Politeama+Rome" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=rom-nether">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Fiddler&#x27;s Elbow</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Monti</strong> · Via dell&#x27;Olmata, 43, Roma · <a class="mab-maplink" href="https://maps.google.com/?q=Fiddler&#x27;s+Elbow+Via+dell&#x27;Olmata+43+Roma" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=rom-fiddlers">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Druid&#x27;s Den</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Monti</strong> · Via di San Martino ai Monti, 28, Roma · <a class="mab-maplink" href="https://maps.google.com/?q=The+Druid&#x27;s+Den+Via+di+San+Martino+ai+Monti+28+Roma" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=rom-druid">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Rush</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Via Merulana · <a class="mab-maplink" href="https://maps.google.com/?q=The+Rush+Via+Merulana+Rome" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=rom-rush">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Field</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Via Marsala · <a class="mab-maplink" href="https://maps.google.com/?q=The+Field+Via+Marsala+Rome" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=rom-field">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>The Green Goose</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Via Marmorata · <a class="mab-maplink" href="https://maps.google.com/?q=The+Green+Goose+Via+Marmorata+Rome" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=rom-green">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Black Sheep Pub</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Via Appia Nuova · <a class="mab-maplink" href="https://maps.google.com/?q=Black+Sheep+Pub+Via+Appia+Nuova+Rome" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=rom-black">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Scholar&#x27;s Lounge</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Pigna</strong> · Via del Plebiscito, 101B, Roma · <a class="mab-maplink" href="https://maps.google.com/?q=Scholar&#x27;s+Lounge+Via+del+Plebiscito+101B+Roma" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Bar deportivo</span><a class="mab-tag club" href="atletico.html">🛡️ Scholars Lounge Irish Pub (Atlético Madrid)</a><a class="mab-tag club" href="liverpool.html">🛡️ Scholars Lounge Irish Pub (Liverpool)</a><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Pub irlandés en el centro de Roma al que va la afición del Atlético.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=rome-scholar-s-lounge">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Highlander Pub</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Trevi</strong> · Vicolo di San Biagio 9, 00186 Roma (The Highlander Pub) · <a class="mab-maplink" href="https://maps.google.com/?q=The+Highlander+Pub+Vicolo+di+San+Biagio+9+Roma" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético fans Rome</a><a class="mab-tag club" href="liverpool.html">🛡️ OLSC Italy Rome (Liverpool)</a><a class="mab-tag club" href="arsenal.html">🛡️ Italian Gooners (Arsenal)</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub de estilo escocés donde se ven los partidos del Atlético en Roma.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=rome-the-highlander-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Finnegan Irish Pub</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Monti</strong> · Via Leonina, 66, Roma · <a class="mab-maplink" href="https://maps.google.com/?q=Finnegan+Irish+Pub+Via+Leonina+66+Roma" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Bar deportivo</span><a class="mab-tag club" href="atletico.html">🛡️ Atlético fans Rome</a><a class="mab-tag club" href="everton.html">🛡️ Italian Toffees Rome (Everton)</a><span class="tag">Fútbol</span><span class="tag">Rugby</span></div>
+      <p class="mab-note">Pub irlandés en Monti al que va la afición del Atlético en Roma.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=rome-finnegan-irish-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Abbey Theatre</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Parione</strong> · Via del Governo Vecchio, 51, Roma · <a class="mab-maplink" href="https://maps.google.com/?q=The+Abbey+Theatre+Via+del+Governo+Vecchio+51+Roma" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Bar deportivo</span><a class="mab-tag club" href="everton.html">🛡️ Italian Toffees Rome (Everton)</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub céntrico junto a la Piazza Navona al que van británicos y aficionados del Everton.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=rome-the-abbey-theatre">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Peña Madridista de Roma</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Castro Pretorio</strong> · Roma, Italy · <a class="mab-maplink" href="https://maps.google.com/?q=Peña+Madridista+de+Roma+Rome" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="realmadrid.html">🛡️ Real Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=madrid-19">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <h2>Grandes partidos: dónde verlos</h2>
+    <div class="filters"><a class="chip" href="/psv-vs-atletico-madrid-in-rome">PSV vs Atlético Madrid</a></div>
+    <p>Dónde ver a tu equipo en Roma: <a href="atletico-in-rome.html">Atlético Madrid</a> · <a href="everton-in-rome.html">Everton</a> · <a href="liverpool-in-rome.html">Liverpool</a> · <a href="arsenal-in-rome.html">Arsenal</a> · <a href="realmadrid-in-rome.html">Real Madrid</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bares deportivos en Roma", "numberOfItems": 17, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Trinity College", "address": {"@type": "PostalAddress", "streetAddress": "Via del Collegio Romano, 6, 00186 Roma", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.897, "longitude": 12.4795}, "hasMap": "https://maps.google.com/?q=Trinity+College+Via+del+Collegio+Romano+6+00186+Roma"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Shamrock Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Via del Colosseo 1, 00184 Roma", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.8932281, "longitude": 12.4889243}, "hasMap": "https://maps.google.com/?q=Shamrock+Irish+Pub+Via+del+Colosseo+1%2C+00184+Roma"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "The Drunken Ship", "address": {"@type": "PostalAddress", "streetAddress": "Campo de' Fiori, 00186 Roma", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.8956937, "longitude": 12.4715413}, "hasMap": "https://maps.google.com/?q=The+Drunken+Ship+Campo+de'+Fiori%2C+00186+Roma"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "La Botticella", "address": {"@type": "PostalAddress", "streetAddress": "Via di Tor Millina 32, 00186 Roma", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.8991714, "longitude": 12.4717788}, "hasMap": "https://maps.google.com/?q=La+Botticella+Via+di+Tor+Millina+32%2C+00186+Roma"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Piper Pub", "address": {"@type": "PostalAddress", "streetAddress": "Piazza Trilussa", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.8905, "longitude": 12.4698}, "hasMap": "https://maps.google.com/?q=Piper+Pub+Piazza+Trilussa+Rome"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "The Nethergate", "address": {"@type": "PostalAddress", "streetAddress": "Via del Politeama", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.8895, "longitude": 12.4675}, "hasMap": "https://maps.google.com/?q=The+Nethergate+Via+del+Politeama+Rome"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Fiddler's Elbow", "address": {"@type": "PostalAddress", "streetAddress": "Via dell'Olmata, 43, Roma", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.89631, "longitude": 12.49728}, "hasMap": "https://maps.google.com/?q=Fiddler's+Elbow+Via+dell'Olmata+43+Roma"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "The Druid's Den", "address": {"@type": "PostalAddress", "streetAddress": "Via di San Martino ai Monti, 28, Roma", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.8955, "longitude": 12.4985}, "hasMap": "https://maps.google.com/?q=The+Druid's+Den+Via+di+San+Martino+ai+Monti+28+Roma"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "The Rush", "address": {"@type": "PostalAddress", "streetAddress": "Via Merulana", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.893, "longitude": 12.501}, "hasMap": "https://maps.google.com/?q=The+Rush+Via+Merulana+Rome"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "The Field", "address": {"@type": "PostalAddress", "streetAddress": "Via Marsala", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.9015, "longitude": 12.502}, "hasMap": "https://maps.google.com/?q=The+Field+Via+Marsala+Rome"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "The Green Goose", "address": {"@type": "PostalAddress", "streetAddress": "Via Marmorata", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.878, "longitude": 12.4755}, "hasMap": "https://maps.google.com/?q=The+Green+Goose+Via+Marmorata+Rome"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Black Sheep Pub", "address": {"@type": "PostalAddress", "streetAddress": "Via Appia Nuova", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.8845, "longitude": 12.51}, "hasMap": "https://maps.google.com/?q=Black+Sheep+Pub+Via+Appia+Nuova+Rome"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Scholar's Lounge", "address": {"@type": "PostalAddress", "streetAddress": "Via del Plebiscito, 101B, Roma", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.89625, "longitude": 12.47999}, "hasMap": "https://maps.google.com/?q=Scholar's+Lounge+Via+del+Plebiscito+101B+Roma", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}, {"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "The Highlander Pub", "address": {"@type": "PostalAddress", "streetAddress": "Vicolo di San Biagio 9, 00186 Roma (The Highlander Pub)", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.8985, "longitude": 12.481}, "hasMap": "https://maps.google.com/?q=The+Highlander+Pub+Vicolo+di+San+Biagio+9+Roma", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}, {"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}, {"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Arsenal vs Bournemouth", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Bournemouth"}}]}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Finnegan Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Via Leonina, 66, Roma", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.89473, "longitude": 12.49194}, "hasMap": "https://maps.google.com/?q=Finnegan+Irish+Pub+Via+Leonina+66+Roma", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}, {"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "The Abbey Theatre", "address": {"@type": "PostalAddress", "streetAddress": "Via del Governo Vecchio, 51, Roma", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.898327, "longitude": 12.470451}, "hasMap": "https://maps.google.com/?q=The+Abbey+Theatre+Via+del+Governo+Vecchio+51+Roma", "event": [{"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "Peña Madridista de Roma", "address": {"@type": "PostalAddress", "streetAddress": "Roma, Italy", "addressLocality": "Rome"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.903, "longitude": 12.496}, "hasMap": "https://maps.google.com/?q=Peña+Madridista+de+Roma+Rome", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Real Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Real Madrid"}}, {"@type": "SportsEvent", "name": "Real Madrid vs Osasuna", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Real Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Osasuna"}}]}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Bares deportivos de Roma: guía rápida</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Barrio</th><th>Deportes / ambiente</th><th>Ideal para</th></tr></thead><tbody><tr><td>Scholar&#x27;s Lounge</td><td>Pigna</td><td>Fútbol, Rugby, NFL · 2 peñas</td><td>Partidos del Atlético Madrid y del Liverpool</td></tr><tr><td>Finnegan Irish Pub</td><td>Monti</td><td>Fútbol, Rugby · 2 peñas</td><td>Partidos del Atlético Madrid y del Everton</td></tr><tr><td>The Abbey Theatre</td><td>Parione</td><td>Fútbol · aficionados del Everton</td><td>Partidos del Everton</td></tr><tr><td>The Drunken Ship</td><td>Parione</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>La Botticella</td><td>Ponte</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Trinity College</td><td>Pigna</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>The Highlander Pub</td><td>Trevi</td><td>Fútbol · 3 peñas</td><td>Partidos del Atlético Madrid y del Liverpool</td></tr><tr><td>Shamrock Irish Pub</td><td>Monti</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Peña Madridista de Roma</td><td>Castro Pretorio</td><td>Fútbol · aficionados del Real Madrid</td><td>Partidos del Real Madrid</td></tr><tr><td>Piper Pub</td><td>Piazza Trilussa</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr></tbody></table></div>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántos bares deportivos de Roma hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 17 locales en Roma: 12 bares deportivos y 5 sedes de peñas (9 peñas y supporters clubs en total; 3 de esas sedes son también bares deportivos abiertos a todo el mundo).</p>
+    <h3>¿Qué equipos tienen peña en Roma?</h3>
+    <p>En Roma hay peñas y supporters clubs de Atlético Madrid (3), Liverpool (2), Everton (2), Arsenal (1) y Real Madrid (1). Cada una se reúne en un bar para ver los partidos.</p>
+    <h3>¿Qué barrios de Roma tienen más bares deportivos?</h3>
+    <p>Los barrios con más locales en Match &amp; Bars son Monti (4), Pigna (2) y Parione (2).</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos bares deportivos de Roma hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 17 locales en Roma: 12 bares deportivos y 5 sedes de peñas (9 peñas y supporters clubs en total; 3 de esas sedes son también bares deportivos abiertos a todo el mundo)."}}, {"@type": "Question", "name": "¿Qué equipos tienen peña en Roma?", "acceptedAnswer": {"@type": "Answer", "text": "En Roma hay peñas y supporters clubs de Atlético Madrid (3), Liverpool (2), Everton (2), Arsenal (1) y Real Madrid (1). Cada una se reúne en un bar para ver los partidos."}}, {"@type": "Question", "name": "¿Qué barrios de Roma tienen más bares deportivos?", "acceptedAnswer": {"@type": "Answer", "text": "Los barrios con más locales en Match & Bars son Monti (4), Pigna (2) y Parione (2)."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="barcelona.html">Barcelona</a> · <a href="london.html">Londres</a> · <a href="new-york.html">Nueva York</a> · <a href="paris.html">París</a> · <a href="madrid.html">Madrid</a> · <a href="dublin.html">Dublin</a> · <a href="berlin.html">Berlín</a> · <a href="rome.html">Roma</a> · <a href="amsterdam.html">Ámsterdam</a> · <a href="munich.html">Múnich</a> · <a href="lisbon.html">Lisboa</a> · <a href="liverpool-city.html">Liverpool</a> · <a href="manchester.html">Manchester</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="barca.html">FC Barcelona</a> · <a href="atletico.html">Atlético de Madrid</a> · <a href="realmadrid.html">Real Madrid</a> · <a href="boca.html">Boca Juniors</a> · <a href="river.html">River Plate</a> · <a href="liverpool.html">Liverpool FC</a> · <a href="manutd.html">Manchester United</a> · <a href="bayern.html">Bayern Munich</a> · <a href="arsenal.html">Arsenal</a> · <a href="everton.html">Everton</a> · <a href="manchester-city.html">Manchester City</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="realmadrid-in-madrid.html">Real Madrid en Madrid</a> · <a href="barca-in-barcelona.html">FC Barcelona en Barcelona</a> · <a href="atletico-in-london.html">Atlético de Madrid en Londres</a> · <a href="atletico-in-madrid.html">Atlético de Madrid en Madrid</a> · <a href="atletico-in-paris.html">Atlético de Madrid en París</a> · <a href="arsenal-in-london.html">Arsenal en Londres</a> · <a href="everton-in-liverpool.html">Everton en Liverpool</a> · <a href="liverpool-in-liverpool.html">Liverpool FC en Liverpool</a> · <a href="liverpool-in-paris.html">Liverpool FC en París</a> · <a href="liverpool-in-new-york.html">Liverpool FC en Nueva York</a> · <a href="realmadrid-in-new-york.html">Real Madrid en Nueva York</a> · <a href="arsenal-in-chicago.html">Arsenal en Chicago</a></p>
+      <p><a href="legal.html">Aviso legal, privacidad y créditos de imágenes</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

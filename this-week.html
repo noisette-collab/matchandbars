@@ -6,6 +6,9 @@
   <title>This Week's Big Matches: Where to Watch Them | Match &amp; Bars</title>
   <meta name="description" content="The big football matches of the next 7 days and the bars and supporters clubs showing them, city by city. Updated automatically." />
   <link rel="canonical" href="https://www.matchandbars.com/this-week" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/this-week" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/this-week" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/this-week" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="This week's big matches: where to watch them" />
   <meta property="og:description" content="The big matches of the next 7 days and the bars and supporters clubs showing them, city by city." />
@@ -84,6 +87,7 @@
             <a href="arsenal.html">Arsenal</a>
           </div>
         </div>
+        <div class="langs" aria-label="Language"><a href="/this-week" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/this-week" hreflang="es" lang="es">ES</a></div>
       </nav>
     </div>
   </header>
@@ -106,7 +110,7 @@
     <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
       <p><strong>Sports bars by city:</strong> <a href="barcelona.html">Barcelona</a> · <a href="london.html">London</a> · <a href="new-york.html">New York</a> · <a href="paris.html">Paris</a> · <a href="madrid.html">Madrid</a> · <a href="dublin.html">Dublin</a> · <a href="berlin.html">Berlin</a> · <a href="rome.html">Rome</a> · <a href="amsterdam.html">Amsterdam</a> · <a href="munich.html">Munich</a> · <a href="lisbon.html">Lisbon</a> · <a href="liverpool-city.html">Liverpool</a> · <a href="manchester.html">Manchester</a></p>
       <p><strong>Supporters clubs by team:</strong> <a href="barca.html">FC Barcelona</a> · <a href="atletico.html">Atlético de Madrid</a> · <a href="realmadrid.html">Real Madrid</a> · <a href="boca.html">Boca Juniors</a> · <a href="river.html">River Plate</a> · <a href="liverpool.html">Liverpool FC</a> · <a href="manutd.html">Manchester United</a> · <a href="bayern.html">Bayern Munich</a> · <a href="arsenal.html">Arsenal</a> · <a href="everton.html">Everton</a> · <a href="manchester-city.html">Manchester City</a></p>
-      <p><strong>Where to watch your team:</strong> <a href="barca-in-barcelona.html">FC Barcelona in Barcelona</a> · <a href="atletico-in-london.html">Atlético de Madrid in London</a> · <a href="atletico-in-madrid.html">Atlético de Madrid in Madrid</a> · <a href="atletico-in-paris.html">Atlético de Madrid in Paris</a> · <a href="arsenal-in-london.html">Arsenal in London</a> · <a href="everton-in-liverpool.html">Everton in Liverpool</a> · <a href="liverpool-in-liverpool.html">Liverpool FC in Liverpool</a> · <a href="liverpool-in-paris.html">Liverpool FC in Paris</a> · <a href="arsenal-in-chicago.html">Arsenal in Chicago</a> · <a href="atletico-in-berlin.html">Atlético de Madrid in Berlin</a> · <a href="atletico-in-rome.html">Atlético de Madrid in Rome</a> · <a href="barca-in-london.html">FC Barcelona in London</a></p>
+      <p><strong>Where to watch your team:</strong> <a href="realmadrid-in-madrid.html">Real Madrid in Madrid</a> · <a href="barca-in-barcelona.html">FC Barcelona in Barcelona</a> · <a href="atletico-in-london.html">Atlético de Madrid in London</a> · <a href="atletico-in-madrid.html">Atlético de Madrid in Madrid</a> · <a href="atletico-in-paris.html">Atlético de Madrid in Paris</a> · <a href="arsenal-in-london.html">Arsenal in London</a> · <a href="everton-in-liverpool.html">Everton in Liverpool</a> · <a href="liverpool-in-liverpool.html">Liverpool FC in Liverpool</a> · <a href="liverpool-in-paris.html">Liverpool FC in Paris</a> · <a href="liverpool-in-new-york.html">Liverpool FC in New York</a> · <a href="realmadrid-in-new-york.html">Real Madrid in New York</a> · <a href="arsenal-in-chicago.html">Arsenal in Chicago</a></p>
       <p><a href="legal.html">Legal notice, privacy and image credits</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script>
@@ -119,22 +123,27 @@
       const filterBox = document.getElementById('tw-filter');
       const params = new URLSearchParams(location.search);
       let cityFilter = params.get('city') || '';
+      // Same script on /this-week and /es/this-week (language from <html lang>)
+      const ES = document.documentElement.lang === 'es';
+      const T = ES
+        ? { today: 'Hoy', tomorrow: 'Mañana', locale: 'es-ES', all: 'Todas las ciudades', venue: 'local', venues: 'locales', confirmed: 'confirmados', live: 'En juego / recién jugado', none: 'Todavía no hay grandes partidos en los próximos 7 días', withPage: ' con página para ', seeAll: 'Consulta todos los <a href="fixtures.html">partidos</a>.', onMap: 'Verlo en el mapa', otherCities: 'Otras ciudades en el mapa', findBar: 'Busca un bar en el mapa' }
+        : { today: 'Today', tomorrow: 'Tomorrow', locale: 'en-GB', all: 'All cities', venue: 'venue', venues: 'venues', confirmed: 'confirmed', live: 'Live / just played', none: 'No big matches in the next 7 days', withPage: ' with a page for ', seeAll: 'See all <a href="fixtures.html">fixtures</a>.', onMap: 'See it on the map', otherCities: 'Other cities on the map', findBar: 'Find a bar on the map' };
 
       const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
       const kickoff = m => new Date(m.date + 'T' + (m.time || '00:00') + ':00Z');
       const sameDay = (a, b) => a.toDateString() === b.toDateString();
       function dayLabel(d) {
         const now = new Date();
-        if (sameDay(d, now)) return 'Today';
-        if (sameDay(d, new Date(now.getTime() + DAY))) return 'Tomorrow';
-        return d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+        if (sameDay(d, now)) return T.today;
+        if (sameDay(d, new Date(now.getTime() + DAY))) return T.tomorrow;
+        return d.toLocaleDateString(T.locale, { weekday: 'long', day: 'numeric', month: 'long' });
       }
       const timeLabel = d => d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
-      const mapLink = (key, city) => '/?' + (city ? 'city=' + encodeURIComponent(city) + '&' : '') + 'match=' + encodeURIComponent(key);
+      const mapLink = (key, city) => (ES ? '/es/?' : '/?') + (city ? 'city=' + encodeURIComponent(city) + '&' : '') + 'match=' + encodeURIComponent(key);
 
       Promise.all([
-        fetch('data/match-pages.json?t=' + Date.now()).then(r => r.ok ? r.json() : []).catch(() => []),
-        fetch('data/fixtures.json?t=' + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+        fetch('/data/match-pages.json?t=' + Date.now()).then(r => r.ok ? r.json() : []).catch(() => []),
+        fetch('/data/fixtures.json?t=' + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({}))
       ]).then(([pages, fixtures]) => {
         const now = Date.now();
         const inWindow = m => { const k = kickoff(m).getTime(); return k + 3 * 3600000 > now && k < now + 7 * DAY; };
@@ -157,7 +166,7 @@
           filterBox.hidden = false;
           const draw = () => {
             filterBox.innerHTML = ['', ...cityNames].map(c =>
-              `<button type="button" class="chip${c === cityFilter ? ' on' : ''}" data-city="${esc(c)}">${c ? esc(c) : 'All cities'}</button>`).join(' ');
+              `<button type="button" class="chip${c === cityFilter ? ' on' : ''}" data-city="${esc(c)}">${c ? esc(c) : T.all}</button>`).join(' ');
           };
           filterBox.addEventListener('click', e => {
             const b = e.target.closest('button[data-city]');
@@ -175,7 +184,7 @@
         function render() {
           const shown = cityFilter ? all.filter(m => m.cities.some(c => c.city === cityFilter)) : all;
           if (!shown.length) {
-            list.innerHTML = '<p>No big matches in the next 7 days' + (cityFilter ? ' with a page for ' + esc(cityFilter) : '') + ' yet. See all <a href="fixtures.html">fixtures</a>.</p>';
+            list.innerHTML = '<p>' + T.none + (cityFilter ? T.withPage + esc(cityFilter) : '') + '. ' + T.seeAll + '</p>';
             return;
           }
           let html = '', lastDay = '';
@@ -185,13 +194,13 @@
             if (day !== lastDay) { html += `<h2 class="tw-day">${esc(day)}</h2>`; lastDay = day; }
             const cities = cityFilter ? m.cities.filter(c => c.city === cityFilter) : m.cities;
             const chips = cities.map(c =>
-              `<a href="${esc(c.page)}">${esc(c.city)} <small>· ${c.venues} venue${c.venues === 1 ? '' : 's'}${c.confirmed ? ' · ' + c.confirmed + ' confirmed' : ''}</small></a>`).join('');
-            const live = k.getTime() <= Date.now() ? ' · <strong>Live / just played</strong>' : '';
+              `<a href="/${esc(c.page.replace(/\.html$/, ''))}">${esc(c.city)} <small>· ${c.venues} ${c.venues === 1 ? T.venue : T.venues}${c.confirmed ? ' · ' + c.confirmed + ' ' + T.confirmed : ''}</small></a>`).join('');
+            const live = k.getTime() <= Date.now() ? ' · <strong>' + T.live + '</strong>' : '';
             html += `<article class="tw-match${m.cities.length ? ' big' : ''}">
               <p class="kicker" style="margin:0;">${esc(m.competition)} · ${esc(timeLabel(k))}${live}</p>
               <h3>${esc(m.home)} vs ${esc(m.away)}</h3>
               ${chips ? `<div class="tw-cities">${chips}</div>` : ''}
-              <p class="tw-more" style="margin:6px 0 0;"><a href="${esc(mapLink(m.key, cityFilter))}">${chips ? (cityFilter ? 'See it on the map' : 'Other cities on the map') : 'Find a bar on the map'} →</a></p>
+              <p class="tw-more" style="margin:6px 0 0;"><a href="${esc(mapLink(m.key, cityFilter))}">${chips ? (cityFilter ? T.onMap : T.otherCities) : T.findBar} →</a></p>
             </article>`;
           });
           list.innerHTML = html;

@@ -214,7 +214,7 @@ async function loadFixtures() {
     }
   } catch (e) {}
   try {
-    const r = await fetch("data/fixtures.json?t=" + Date.now());
+    const r = await fetch("/data/fixtures.json?t=" + Date.now());
     if (r.ok) {
       const data = await r.json();
       if (Array.isArray(data) && data.length) return data;

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bares deportivos en Múnich para ver el fútbol | Match &amp; Bars</title>
+  <meta name="description" content="Los mejores bares deportivos de Múnich para ver la Bundesliga, la Champions League, la Premier League y la NFL. Schwabing, Altstadt y Maxvorstadt. Confirma el partido con el local." />
+  <link rel="canonical" href="https://www.matchandbars.com/es/munich" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/munich" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/munich" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/munich" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bares deportivos en Múnich para ver el fútbol | Match &amp; Bars" />
+  <meta property="og:description" content="Los mejores bares deportivos de Múnich para ver la Bundesliga, la Champions League, la Premier League y la NFL. Schwabing, Altstadt y Maxvorstadt. Confirma el partido con el local." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/munich" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1599946347371-68eb71b16afc?auto=format&fit=crop&w=1600&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config', 'G-ZQZB8737SY');
+  </script>
+  <style>
+    .hero-munich {
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                  url('https://images.unsplash.com/photo-1599946347371-68eb71b16afc?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      padding: 100px 20px 80px;
+      text-align: center;
+    }
+    .hero-munich h1 { font-size: 2.5rem; margin: 0 0 12px; text-shadow: 0 2px 6px rgba(0,0,0,0.4); }
+    .hero-munich .lead { font-size: 1.15rem; max-width: 680px; margin: 0 auto 20px; }
+
+    .intro {
+      background: #f8f9fa;
+      padding: 32px;
+      border-radius: 16px;
+      margin: 40px 0;
+      max-width: 800px;
+    }
+    .intro h2 { margin-top: 0; color: #1a1a1a; }
+    .intro p { line-height: 1.6; margin-bottom: 16px; }
+    .intro strong { color: #1a73e8; }
+
+    .top-picks { margin: 40px 0; }
+    .top-picks h2 { margin-bottom: 20px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="logo" href="/es/">
+        <img src="/logo.jpg" alt="Match & Bars" width="40" height="56" />
+        <span class="word">Match<span class="amp">&</span>Bars</span>
+      </a>
+      <nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es/">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu">
+            <a href="/es/barcelona">Barcelona</a>
+            <a href="/es/london">Londres</a>
+            <a href="/es/new-york">Nueva York</a>
+            <a href="/es/paris">París</a>
+            <a href="/es/madrid">Madrid</a>
+            <a href="/es/dublin">Dublín</a>
+            <a href="/es/berlin">Berlín</a>
+            <a href="/es/rome">Roma</a>
+            <a href="/es/amsterdam">Ámsterdam</a>
+            <a href="/es/munich">Múnich</a>
+            <a href="/es/lisbon">Lisboa</a>
+            <a href="/es/liverpool-city">Liverpool</a>
+            <a href="/es/manchester">Manchester</a>
+          </div>
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu">
+            <a href="/es/barca">Barça</a>
+            <a href="/es/atletico">Atlético Madrid</a>
+            <a href="/es/realmadrid">Real Madrid</a>
+            <a href="/es/boca">Boca Juniors</a>
+            <a href="/es/river">River Plate</a>
+            <a href="/es/liverpool">Liverpool</a>
+            <a href="/es/everton">Everton</a>
+            <a href="/es/manutd">Manchester United</a>
+            <a href="/es/manchester-city">Manchester City</a>
+            <a href="/es/bayern">Bayern</a>
+            <a href="/es/arsenal">Arsenal</a>
+          </div>
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/munich" hreflang="en" lang="en">EN</a><a href="/es/munich" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero-munich">
+    <div class="wrap">
+      <p class="kicker">Match & Bars</p>
+      <h1>Bares deportivos en Múnich</h1>
+      <p class="lead">Dónde ver la Bundesliga, la Champions League, la Premier League y la NFL</p>
+      <p><a class="maps" href="/es/?city=Munich" style="color: white; border-color: white;">Abrir Múnich en el mapa</a></p>
+    </div>
+  </div>
+
+  <section class="wrap">
+    <div class="intro">
+      <h2>Qué se ve en Múnich</h2>
+      <p>Primero el Bayern y la Bundesliga, con la Champions League, la Premier League y la NFL en los pubs irlandeses.</p>
+      <ul>
+        <li><strong>Altstadt (Frauenplatz):</strong> aficionados del Atlético y del Everton</li>
+        <li><strong>Schwabing:</strong> aficionados del Atlético y del Liverpool en The Keg y Shamrock</li>
+        <li><strong>Toda la ciudad:</strong> peñas del Bayern y cervecerías los días de partido</li>
+      </ul>
+      <p>El mapa y la lista de abajo muestran todos los bares deportivos y peñas que tenemos en la ciudad, los más cercanos primero si compartes tu ubicación. Confirma siempre el partido con el local.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Munich">
+    <div class="section-head"><h2>Todos los bares deportivos y peñas de Múnich</h2><p>20</p></div>
+    <div class="grid">
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Andechser am Dom</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Altstadt</strong> · Frauenplatz 7, 80331 München · <a class="mab-maplink" href="https://maps.google.com/?q=Andechser+am+Dom+Frauenplatz+7+80331+München" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-andechser">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Eden Bar</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Am Einlass · <a class="mab-maplink" href="https://maps.google.com/?q=Eden+Bar+Am+Einlass+Munich" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-eden">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Kennedy&#x27;s Irish Pub</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Altstadt</strong> · Sendlinger-Tor-Platz 11, 80336 München · <a class="mab-maplink" href="https://maps.google.com/?q=Kennedy&#x27;s+Irish+Pub+Sendlinger-Tor-Platz+11%2C+80336+M%C3%BCnchen" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Pub irlandés clásico junto al metro. Pantallas grandes y terraza; fútbol, rugby y NFL. Muy popular los días de partido.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-kennedys">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>O&#x27;Connor&#x27;s</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Müllerstraße · <a class="mab-maplink" href="https://maps.google.com/?q=O&#x27;Connor&#x27;s+Müllerstraße+Munich" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-oconnor">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Park Café</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Maxvorstadt</strong> · Sophienstraße 7, 80333 München · <a class="mab-maplink" href="https://maps.google.com/?q=Park+Café+Sophienstraße+7+80333+München" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-park">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Holy Home</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Isarvorstadt</strong> · Reichenbachstraße 21, 80469 München · <a class="mab-maplink" href="https://maps.google.com/?q=Holy+Home+Reichenbachstraße+21+80469+München" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-holy">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Narrenkäfig</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Klenzestraße · <a class="mab-maplink" href="https://maps.google.com/?q=Narrenkäfig+Klenzestraße+Munich" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-narren">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Shannon Irish Pub</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Bayerstraße · <a class="mab-maplink" href="https://maps.google.com/?q=Shannon+Irish+Pub+Bayerstraße+Munich" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-shannon">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Zur Traubenwirtin</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Lilienstraße · <a class="mab-maplink" href="https://maps.google.com/?q=Zur+Traubenwirtin+Lilienstraße+Munich" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-traube">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Hofbräukeller</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Haidhausen</strong> · Innere Wiener Straße 19, 81667 München · <a class="mab-maplink" href="https://maps.google.com/?q=Hofbräukeller+Innere+Wiener+Straße+19+81667+München" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-hofer">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Augustiner-Keller</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Maxvorstadt</strong> · Arnulfstraße 52 · <a class="mab-maplink" href="https://maps.google.com/?q=Augustiner-Keller+Arnulfstraße+52+Munich" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-augustiner">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Paulaner Bräuhaus</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Ludwigsvorstadt</strong> · Kapuzinerplatz 5, 80337 München · <a class="mab-maplink" href="https://maps.google.com/?q=Paulaner+Br%C3%A4uhaus+Kapuzinerplatz+5%2C+80337+M%C3%BCnchen" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Cervecería con muchas pantallas. Buena para el Bayern y la Bundesliga con cerveza Paulaner.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-paulaner-brauhaus">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Stadion an der Schleißheimer Straße</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Maxvorstadt</strong> · Schleißheimer Straße 82, 80797 München · <a class="mab-maplink" href="https://maps.google.com/?q=Stadion+an+der+Schlei%C3%9Fheimer+Stra%C3%9Fe+Schlei%C3%9Fheimer+Stra%C3%9Fe+82%2C+80797+M%C3%BCnchen" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar de fútbol legendario en Maxvorstadt. Ambiente neutral, bufandas de muchos clubes en las paredes, Bundesliga y noches europeas.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-stadion-schleissheimer">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Beershark</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta">Leopoldstraße · <a class="mab-maplink" href="https://maps.google.com/?q=Beershark+Leopoldstraße+Munich" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-beershark">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-grey">
+      <div class="mab-head"><h3>Treffpunkt Sportsbar</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div>
+      <p class="meta"><strong>Schwabing</strong> · Schleißheimer Straße 125, 80797 München · <a class="mab-maplink" href="https://maps.google.com/?q=Treffpunkt+Sportsbar+Schlei%C3%9Fheimer+Stra%C3%9Fe+125%2C+80797+M%C3%BCnchen" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Bar deportivo con muchas pantallas, dardos y billar. Muy bueno para el fútbol europeo y la NFL. Local oficial de los Kansas City Chiefs.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=muc-treffpunkt">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Kilian&#x27;s Irish Pub</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Altstadt</strong> · Frauenplatz 11, 80331 München · <a class="mab-maplink" href="https://maps.google.com/?q=Kilian&#x27;s+Irish+Pub+Frauenplatz+11+80331+München" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Bar deportivo</span><a class="mab-tag club" href="atletico.html">🛡️ Killian&#x27;s Irish Pub (Atlético Madrid)</a><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Pub irlandés en el centro de Múnich al que va la afición del Atlético.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=munich-kilian-s-irish-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Ned Kelly&#x27;s Australian Bar (German Toffees Munich)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Altstadt</strong> · Frauenplatz 11, 80331 Munich · <a class="mab-maplink" href="https://maps.google.com/?q=Ned+Kelly&#x27;s+Frauenplatz+11+Munich" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="everton.html">🛡️ Everton</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar deportivo céntrico junto a la Frauenkirche al que van aficionados ingleses, también del Everton.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=everton-ned-kellys-munich">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Shamrock Irish Pub (German Reds Munich)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Schwabing</strong> · Trautenwolfstraße 6, 80802 Munich · <a class="mab-maplink" href="https://maps.google.com/?q=The+Shamrock+Irish+Pub+Trautenwolfstraße+6+Munich" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="liverpool.html">🛡️ Liverpool</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub de referencia en Schwabing para los aficionados del Liverpool en Baviera.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=liverpool-shamrock-munich">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>The Keg Bar (Atlético fans Munich)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta"><strong>Schwabing</strong> · Trautenwolfstraße 1, 80802 Munich · <a class="mab-maplink" href="https://maps.google.com/?q=Trautenwolfstraße+1+80802+Munich" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="atletico.html">🛡️ Atlético Madrid</a><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar deportivo en Schwabing al que va la afición del Atlético.</p>
+      <p class="mab-claim"><a href="for-bars.html?venue=atletico-the-keg-bar-munich">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue">
+      <div class="mab-head"><h3>Bayern Fan Club München</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Munich, Germany · <a class="mab-maplink" href="https://maps.google.com/?q=Bayern+Fan+Club+München+Munich" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><a class="mab-tag club" href="bayern.html">🛡️ Bayern</a><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="for-bars.html?venue=bayern-munich">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <p>Dónde ver a tu equipo en Múnich: <a href="atletico-in-munich.html">Atlético Madrid</a> · <a href="bayern-in-munich.html">Bayern</a> · <a href="everton-in-munich.html">Everton</a> · <a href="liverpool-in-munich.html">Liverpool</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bares deportivos en Múnich", "numberOfItems": 20, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Andechser am Dom", "address": {"@type": "PostalAddress", "streetAddress": "Frauenplatz 7, 80331 München", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.13791, "longitude": 11.57387}, "hasMap": "https://maps.google.com/?q=Andechser+am+Dom+Frauenplatz+7+80331+München"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Eden Bar", "address": {"@type": "PostalAddress", "streetAddress": "Am Einlass", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.134, "longitude": 11.571}, "hasMap": "https://maps.google.com/?q=Eden+Bar+Am+Einlass+Munich"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Kennedy's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Sendlinger-Tor-Platz 11, 80336 München", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1340666, "longitude": 11.5671793}, "hasMap": "https://maps.google.com/?q=Kennedy's+Irish+Pub+Sendlinger-Tor-Platz+11%2C+80336+M%C3%BCnchen"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "O'Connor's", "address": {"@type": "PostalAddress", "streetAddress": "Müllerstraße", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1328, "longitude": 11.5695}, "hasMap": "https://maps.google.com/?q=O'Connor's+Müllerstraße+Munich"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Park Café", "address": {"@type": "PostalAddress", "streetAddress": "Sophienstraße 7, 80333 München", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.14233, "longitude": 11.5646}, "hasMap": "https://maps.google.com/?q=Park+Café+Sophienstraße+7+80333+München"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Holy Home", "address": {"@type": "PostalAddress", "streetAddress": "Reichenbachstraße 21, 80469 München", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1312, "longitude": 11.5758}, "hasMap": "https://maps.google.com/?q=Holy+Home+Reichenbachstraße+21+80469+München"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Narrenkäfig", "address": {"@type": "PostalAddress", "streetAddress": "Klenzestraße", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1305, "longitude": 11.573}, "hasMap": "https://maps.google.com/?q=Narrenkäfig+Klenzestraße+Munich"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Shannon Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Bayerstraße", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1398, "longitude": 11.5585}, "hasMap": "https://maps.google.com/?q=Shannon+Irish+Pub+Bayerstraße+Munich"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Zur Traubenwirtin", "address": {"@type": "PostalAddress", "streetAddress": "Lilienstraße", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1285, "longitude": 11.585}, "hasMap": "https://maps.google.com/?q=Zur+Traubenwirtin+Lilienstraße+Munich"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Hofbräukeller", "address": {"@type": "PostalAddress", "streetAddress": "Innere Wiener Straße 19, 81667 München", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.13452, "longitude": 11.59489}, "hasMap": "https://maps.google.com/?q=Hofbräukeller+Innere+Wiener+Straße+19+81667+München"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Augustiner-Keller", "address": {"@type": "PostalAddress", "streetAddress": "Arnulfstraße 52", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1435, "longitude": 11.5515}, "hasMap": "https://maps.google.com/?q=Augustiner-Keller+Arnulfstraße+52+Munich"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Paulaner Bräuhaus", "address": {"@type": "PostalAddress", "streetAddress": "Kapuzinerplatz 5, 80337 München", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1263395, "longitude": 11.5588687}, "hasMap": "https://maps.google.com/?q=Paulaner+Br%C3%A4uhaus+Kapuzinerplatz+5%2C+80337+M%C3%BCnchen"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Stadion an der Schleißheimer Straße", "address": {"@type": "PostalAddress", "streetAddress": "Schleißheimer Straße 82, 80797 München", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1539415, "longitude": 11.5611944}, "hasMap": "https://maps.google.com/?q=Stadion+an+der+Schlei%C3%9Fheimer+Stra%C3%9Fe+Schlei%C3%9Fheimer+Stra%C3%9Fe+82%2C+80797+M%C3%BCnchen"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "Beershark", "address": {"@type": "PostalAddress", "streetAddress": "Leopoldstraße", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.159, "longitude": 11.5845}, "hasMap": "https://maps.google.com/?q=Beershark+Leopoldstraße+Munich"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Treffpunkt Sportsbar", "address": {"@type": "PostalAddress", "streetAddress": "Schleißheimer Straße 125, 80797 München", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1621039, "longitude": 11.5635127}, "hasMap": "https://maps.google.com/?q=Treffpunkt+Sportsbar+Schlei%C3%9Fheimer+Stra%C3%9Fe+125%2C+80797+M%C3%BCnchen"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "Kilian's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Frauenplatz 11, 80331 München", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1388, "longitude": 11.57465}, "hasMap": "https://maps.google.com/?q=Kilian's+Irish+Pub+Frauenplatz+11+80331+München", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "Ned Kelly's Australian Bar (German Toffees Munich)", "address": {"@type": "PostalAddress", "streetAddress": "Frauenplatz 11, 80331 Munich", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.13878, "longitude": 11.57466}, "hasMap": "https://maps.google.com/?q=Ned+Kelly's+Frauenplatz+11+Munich", "event": [{"@type": "SportsEvent", "name": "Brighton vs Everton", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}]}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "The Shamrock Irish Pub (German Reds Munich)", "address": {"@type": "PostalAddress", "streetAddress": "Trautenwolfstraße 6, 80802 Munich", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.1577, "longitude": 11.58628}, "hasMap": "https://maps.google.com/?q=The+Shamrock+Irish+Pub+Trautenwolfstraße+6+Munich", "event": [{"@type": "SportsEvent", "name": "Liverpool vs Porto", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Porto"}}, {"@type": "SportsEvent", "name": "Liverpool vs Leeds", "startDate": "2026-12-12", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}]}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "The Keg Bar (Atlético fans Munich)", "address": {"@type": "PostalAddress", "streetAddress": "Trautenwolfstraße 1, 80802 Munich", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.15809, "longitude": 11.58558}, "hasMap": "https://maps.google.com/?q=Trautenwolfstraße+1+80802+Munich", "event": [{"@type": "SportsEvent", "name": "PSV vs Atlético Madrid", "startDate": "2026-12-09", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "PSV"}, "awayTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}}, {"@type": "SportsEvent", "name": "Atlético Madrid vs Valencia", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Atlético Madrid"}, "awayTeam": {"@type": "SportsTeam", "name": "Valencia"}}]}}, {"@type": "ListItem", "position": 20, "item": {"@type": "BarOrPub", "name": "Bayern Fan Club München", "address": {"@type": "PostalAddress", "streetAddress": "Munich, Germany", "addressLocality": "Munich"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.2188, "longitude": 11.6247}, "hasMap": "https://maps.google.com/?q=Bayern+Fan+Club+München+Munich", "event": [{"@type": "SportsEvent", "name": "Bayern München vs Slavia Praha", "startDate": "2026-12-08", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Bayern München"}, "awayTeam": {"@type": "SportsTeam", "name": "Slavia Praha"}}, {"@type": "SportsEvent", "name": "Hoffenheim vs Bayern München", "startDate": "2026-12-13", "eventStatus": "https://schema.org/EventScheduled", "homeTeam": {"@type": "SportsTeam", "name": "Hoffenheim"}, "awayTeam": {"@type": "SportsTeam", "name": "Bayern München"}}]}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Bares deportivos de Múnich: guía rápida</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Barrio</th><th>Deportes / ambiente</th><th>Ideal para</th></tr></thead><tbody><tr><td>Kilian&#x27;s Irish Pub</td><td>Altstadt</td><td>Fútbol, Rugby, NFL · aficionados del Atlético Madrid</td><td>Partidos del Atlético Madrid</td></tr><tr><td>Kennedy&#x27;s Irish Pub</td><td>Altstadt</td><td>Fútbol, Rugby, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Treffpunkt Sportsbar</td><td>Schwabing</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Shannon Irish Pub</td><td>Bayerstraße</td><td>Fútbol, Rugby, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Paulaner Bräuhaus</td><td>Ludwigsvorstadt</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Stadion an der Schleißheimer Straße</td><td>Maxvorstadt</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>The Shamrock Irish Pub (German Reds Munich)</td><td>Schwabing</td><td>Fútbol · aficionados del Liverpool</td><td>Partidos del Liverpool</td></tr><tr><td>O&#x27;Connor&#x27;s</td><td>Müllerstraße</td><td>Fútbol, Rugby</td><td>Rugby y fútbol</td></tr><tr><td>Park Café</td><td>Maxvorstadt</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Holy Home</td><td>Isarvorstadt</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr></tbody></table></div>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántos bares deportivos de Múnich hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 20 locales en Múnich: 15 bares deportivos y 5 sedes de peñas (5 peñas y supporters clubs en total; 1 de esas sedes son también bares deportivos abiertos a todo el mundo).</p>
+    <h3>¿Qué equipos tienen peña en Múnich?</h3>
+    <p>En Múnich hay peñas y supporters clubs de Atlético Madrid (2), Everton (1), Liverpool (1) y Bayern (1). Cada una se reúne en un bar para ver los partidos.</p>
+    <h3>¿Qué barrios de Múnich tienen más bares deportivos?</h3>
+    <p>Los barrios con más locales en Match &amp; Bars son Altstadt (4), Maxvorstadt (3) y Schwabing (3).</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos bares deportivos de Múnich hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 20 locales en Múnich: 15 bares deportivos y 5 sedes de peñas (5 peñas y supporters clubs en total; 1 de esas sedes son también bares deportivos abiertos a todo el mundo)."}}, {"@type": "Question", "name": "¿Qué equipos tienen peña en Múnich?", "acceptedAnswer": {"@type": "Answer", "text": "En Múnich hay peñas y supporters clubs de Atlético Madrid (2), Everton (1), Liverpool (1) y Bayern (1). Cada una se reúne en un bar para ver los partidos."}}, {"@type": "Question", "name": "¿Qué barrios de Múnich tienen más bares deportivos?", "acceptedAnswer": {"@type": "Answer", "text": "Los barrios con más locales en Match & Bars son Altstadt (4), Maxvorstadt (3) y Schwabing (3)."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="barcelona.html">Barcelona</a> · <a href="london.html">Londres</a> · <a href="new-york.html">Nueva York</a> · <a href="paris.html">París</a> · <a href="madrid.html">Madrid</a> · <a href="dublin.html">Dublin</a> · <a href="berlin.html">Berlín</a> · <a href="rome.html">Roma</a> · <a href="amsterdam.html">Ámsterdam</a> · <a href="munich.html">Múnich</a> · <a href="lisbon.html">Lisboa</a> · <a href="liverpool-city.html">Liverpool</a> · <a href="manchester.html">Manchester</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="barca.html">FC Barcelona</a> · <a href="atletico.html">Atlético de Madrid</a> · <a href="realmadrid.html">Real Madrid</a> · <a href="boca.html">Boca Juniors</a> · <a href="river.html">River Plate</a> · <a href="liverpool.html">Liverpool FC</a> · <a href="manutd.html">Manchester United</a> · <a href="bayern.html">Bayern Munich</a> · <a href="arsenal.html">Arsenal</a> · <a href="everton.html">Everton</a> · <a href="manchester-city.html">Manchester City</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="realmadrid-in-madrid.html">Real Madrid en Madrid</a> · <a href="barca-in-barcelona.html">FC Barcelona en Barcelona</a> · <a href="atletico-in-london.html">Atlético de Madrid en Londres</a> · <a href="atletico-in-madrid.html">Atlético de Madrid en Madrid</a> · <a href="atletico-in-paris.html">Atlético de Madrid en París</a> · <a href="arsenal-in-london.html">Arsenal en Londres</a> · <a href="everton-in-liverpool.html">Everton en Liverpool</a> · <a href="liverpool-in-liverpool.html">Liverpool FC en Liverpool</a> · <a href="liverpool-in-paris.html">Liverpool FC en París</a> · <a href="liverpool-in-new-york.html">Liverpool FC en Nueva York</a> · <a href="realmadrid-in-new-york.html">Real Madrid en Nueva York</a> · <a href="arsenal-in-chicago.html">Arsenal en Chicago</a></p>
+      <p><a href="legal.html">Aviso legal, privacidad y créditos de imágenes</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>
