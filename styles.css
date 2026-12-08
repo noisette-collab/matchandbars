@@ -255,7 +255,6 @@ a.mab-tag.club:hover { text-decoration: underline; }
 .city-guide-link { margin: 0 0 8px; font-weight: 600; }
 .map-lazy { display: flex; align-items: center; justify-content: center; }
 .map-load { background: #111; color: #fff; border: 0; border-radius: 999px; padding: 12px 20px; font: inherit; font-weight: 700; cursor: pointer; }
-#map-section .mab-legend { margin-top: -8px; }
 .x-sub { margin: 18px 0 10px; font-size: 1.05rem; }
 .x-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
 .xtile { display: flex; flex-direction: column; gap: 4px; padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-decoration: none; color: var(--text); }
@@ -274,19 +273,26 @@ a.mab-tag.club:hover { text-decoration: underline; }
 .langs a.active { background: var(--accent); color: #111; border-color: var(--accent); font-weight: 700; }
 
 /* ---- Home: one control bar, map first, one synced list ---- */
-.control-bar { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.2fr) auto; gap: 8px; max-width: 980px; margin-top: 20px; }
-.cb-field input, .cb-field select { width: 100%; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; font: inherit; color: var(--text); }
-.cb-field input { font-size: 1.05rem; }
+/* Search, match and near me on one level line: same 48px height, stretched to the row */
+.control-bar { display: flex; align-items: stretch; gap: 8px; max-width: 980px; margin-top: 20px; }
+.cb-field { display: flex; margin: 0; }
+.cb-q { flex: 1.4 1 0; min-width: 0; }
+.cb-match { flex: 1.2 1 0; min-width: 0; }
+.cb-field input, .cb-field select, .cb-near { box-sizing: border-box; height: 48px; margin: 0; }
+.cb-field input, .cb-field select { width: 100%; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0 16px; font: inherit; font-size: 1rem; line-height: 46px; color: var(--text); }
 .cb-match select { border: 2px solid var(--accent-2); }
-.cb-near { background: #000; color: var(--accent); border: 1px solid #000; border-radius: 12px; padding: 0 18px; font: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.cb-near { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px; background: #000; color: var(--accent); border: 1px solid #000; border-radius: 12px; padding: 0 18px; font: inherit; font-size: 1rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
 .cb-near:hover, .cb-near:focus-visible { background: #222; }
-.map-legend-top { margin: 0 0 10px; gap: 6px 16px; }
-.map-legend-top > span { display: inline-flex; align-items: center; gap: 6px; }
+/* Legend above the map: one subtle pill per state, readable size and contrast */
+.map-legend-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 0 14px; font-size: .9rem; color: #1a1a1a; font-weight: 600; }
+.map-legend-top > span { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: #f4f5f4; border: 1px solid #e2e4e2; line-height: 1.2; }
+.map-legend-top .mab-dot { width: 12px; height: 12px; flex-shrink: 0; box-shadow: 0 0 0 2px #fff, 0 0 0 3px rgba(0,0,0,.12); }
 #map.map-main { height: 520px !important; min-height: 520px; margin-bottom: 24px; }
 #venues .mab-filters { top: 80px; }
 @media (max-width: 720px) {
-  .control-bar { grid-template-columns: 1fr; }
-  .cb-near { padding: 12px 18px; }
+  .control-bar { flex-direction: column; }
+  .cb-q, .cb-match { flex: 0 0 auto; }
+  .cb-near { width: 100%; }
   #map.map-main { height: 380px !important; min-height: 380px; }
 }
 
