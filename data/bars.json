@@ -10290,6 +10290,26 @@
     "source": "Liverpool FC"
   },
   {
+    "id": "lfc-olsc-western-australia-maylands",
+    "name": "OLSC Western Australia (Maylands Sports & Recreation Club)",
+    "city": "Perth",
+    "zone": "Oceania",
+    "address": "50 Clarkson Road, Maylands WA 6051 (Maylands Sports & Recreation Club)",
+    "sports": ["football"],
+    "lat": -31.9494,
+    "lng": 115.9097,
+    "maps": "https://maps.google.com/?q=Maylands+Sports+and+Recreation+Club+50+Clarkson+Road+Maylands+WA",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Liverpool matches",
+    "notes": "Official Liverpool Supporters Club Western Australia. Holds club events at Maylands Sports & Recreation Club (licensed bar, families welcome); match screenings are announced on the club's social media.",
+    "notesEs": "Peña oficial del Liverpool en Australia Occidental. Organiza sus eventos en el Maylands Sports & Recreation Club (con bar, familias bienvenidas); las retransmisiones de partidos se anuncian en sus redes sociales.",
+    "source": "Instagram @olscwa",
+    "instagram": "@olscwa",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": true
+  },
+  {
     "id": "lfc-toronto",
     "name": "OLSC Toronto",
     "city": "Toronto",
