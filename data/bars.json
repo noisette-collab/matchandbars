@@ -18029,6 +18029,35 @@
       "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
   },
   {
+    "id": "realmadrid-sanantonio-ojoslocos",
+    "name": "Peña Madridista San Antonio (Ojos Locos Sports Cantina)",
+    "city": "San Antonio",
+    "zone": "Northwest Side",
+    "address": "Ojos Locos Sports Cantina, 5809 NW Loop 410, San Antonio, TX 78238",
+    "sports": [
+      "football"
+    ],
+    "lat": 29.48057,
+    "lng": -98.60623,
+    "maps": "https://maps.google.com/?q=Ojos+Locos+Sports+Cantina+5809+NW+Loop+410+San+Antonio+TX",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "real madrid"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista San Antonio, Real Madrid supporters club in San Antonio. Watch party for Arsenal vs Real Madrid (Champions League, Wed 9 Dec 2026, 2:00 PM San Antonio time) at Ojos Locos Sports Cantina on NW Loop 410.",
+    "notesEs": "Peña Madridista San Antonio, peña del Real Madrid en San Antonio. Ven el Arsenal-Real Madrid (Champions, miércoles 9 dic 2026, 14:00 hora de San Antonio) en Ojos Locos Sports Cantina, en NW Loop 410.",
+    "source": "Instagram @madridistassanantonio; OpenStreetMap",
+    "instagram": "@madridistassanantonio",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"]
+  },
+  {
     "id": "arsenal-phoenix-yucca",
     "name": "Arizona Gooners (Yucca Tap Room)",
     "city": "Phoenix",
