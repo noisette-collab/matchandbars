@@ -3233,6 +3233,26 @@
   "community": false
 },
   {
+  "id": "boca-sf-stay-gold-deli-oakland",
+  "name": "Consulado Boca Juniors San Francisco Bay Area (Stay Gold Deli)",
+  "city": "Oakland",
+  "zone": "Bay Area",
+  "address": "2635 San Pablo Ave, Oakland, CA 94612 (Stay Gold Deli)",
+  "sports": ["football"],
+  "lat": 37.81772,
+  "lng": -122.27588,
+  "maps": "https://maps.google.com/?q=Stay+Gold+Deli+2635+San+Pablo+Ave+Oakland+CA",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Boca Juniors matches",
+  "notes": "Consulado de Boca Juniors San Francisco Bay Area. Venue of the club's Día del Bostero celebration (12 Dec 2026).",
+  "notesEs": "Consulado de Boca Juniors San Francisco Bay Area. Local de la celebración del Día del Bostero del consulado (12 dic 2026).",
+  "source": "Instagram @consuladobocajrssf",
+  "instagram": "@consuladobocajrssf",
+  "isPena": true,
+  "team": "Boca Juniors",
+  "community": false
+},
+  {
   "id": "liverpool-tampa-maloneys",
   "name": "OLSC Tampa Bay (Maloney’s Local)",
   "city": "Tampa",
