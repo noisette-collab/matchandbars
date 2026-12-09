@@ -1130,6 +1130,28 @@
     "confirmedMatches": ["2026-12-09|PSV|Atlético Madrid", "2026-12-13|Atlético Madrid|Valencia"]
   },
   {
+    "id": "river-malaga-monumental",
+    "name": "Filial River Plate Málaga (Monumental de Málaga)",
+    "city": "Málaga",
+    "zone": "Europe",
+    "barrio": "Campanillas",
+    "address": "Monumental de Málaga, Calle Estado, 17, Polígono Industrial La Huertecilla, 29196 Málaga",
+    "sports": ["football"],
+    "lat": 36.7052144,
+    "lng": -4.5105226,
+    "maps": "https://maps.google.com/?q=Calle+Estado+17+Málaga+29196",
+    "tags": ["football", "peña", "fan club", "river plate"],
+    "bestFor": "River Plate matches",
+    "notes": "Filial River Plate Málaga, River Plate supporters club founded in 2013. Watch parties at its own venue, the Monumental de Málaga, with truco, fernet, choripán and empanadas (no outside food or drink); events are announced on Instagram @riverplatemalaga.",
+    "notesEs": "Filial River Plate Málaga, peña de River Plate fundada en 2013. Quedadas en su local, el Monumental de Málaga, con truco, fernet, choripán y empanadas (prohibido traer comida y bebida); los eventos se anuncian en Instagram @riverplatemalaga.",
+    "source": "Instagram @riverplatemalaga; OpenStreetMap",
+    "instagram": "@riverplatemalaga",
+    "isPena": true,
+    "team": "River Plate",
+    "community": true,
+    "confirmedMatches": ["2026-12-12|River Plate|Rosario Central"]
+  },
+  {
     "id": "atletico-al-andalus-benalmadena",
     "name": "Peña Atlética Al-Ándalus (Bar Sinsinaty's)",
     "city": "Benalmádena",
