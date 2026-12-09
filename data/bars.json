@@ -3083,6 +3083,48 @@
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
   {
+  "id": "arsenal-sd-bluefoot",
+  "name": "San Diego Gooners (Bluefoot Bar & Lounge)",
+  "city": "San Diego",
+  "zone": "North Park",
+  "address": "Bluefoot Bar & Lounge, 3404 30th St, San Diego, CA 92104",
+  "sports": ["football"],
+  "lat": 32.74136,
+  "lng": -117.13037,
+  "maps": "https://maps.google.com/?q=Bluefoot+Bar+3404+30th+St+San+Diego",
+  "tags": ["football", "peña", "fan club", "arsenal"],
+  "bestFor": "Arsenal matches",
+  "notes": "San Diego Gooners, Arsenal supporters club in San Diego. Watch parties at Bluefoot Bar & Lounge in North Park.",
+  "notesEs": "San Diego Gooners, peña del Arsenal en San Diego. Ven los partidos en Bluefoot Bar & Lounge, en North Park.",
+  "source": "Instagram @sdgooners; OpenStreetMap",
+  "instagram": "@sdgooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
+  "id": "realmadrid-providence-245meetingplace",
+  "name": "Peña Madridista Providence (245 Meeting Place)",
+  "city": "Providence",
+  "zone": "Pawtucket",
+  "address": "245 Meeting Place, 245 Esten Ave Unit E, Pawtucket, RI 02860",
+  "sports": ["football"],
+  "lat": 41.86105,
+  "lng": -71.40176,
+  "maps": "https://maps.google.com/?q=245+Meeting+Place+245+Esten+Ave+Pawtucket+RI",
+  "tags": ["football", "peña", "fan club", "real madrid"],
+  "bestFor": "Real Madrid matches",
+  "notes": "Peña Madridista Providence, Real Madrid supporters club in Rhode Island. Watch party for Arsenal vs Real Madrid (Champions League, 9 Dec 2026) at 245 Meeting Place in Pawtucket; their usual base is The 78 Pub in Johnston.",
+  "notesEs": "Peña Madridista Providence, peña del Real Madrid en Rhode Island. Ven el Arsenal-Real Madrid (Champions, 9 dic 2026) en 245 Meeting Place, en Pawtucket; su sede habitual es The 78 Pub, en Johnston.",
+  "source": "Instagram @madridismoprovidence; OpenStreetMap",
+  "instagram": "@madridismoprovidence",
+  "isPena": true,
+  "team": "Real Madrid",
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
   "id": "mancity-gurgaon-sevenbarrel",
   "name": "Manchester City Gurgaon (Seven Barrel Brew Pub)",
   "city": "Gurugram",
@@ -3153,6 +3195,8 @@
   {
   "id": "realmadrid-charlotte-dilworth",
   "name": "Peña Madridista de Charlotte (Dilworth Neighborhood Grille)",
+  "venue": "charlotte-dilworth-neighborhood-grille",
+  "venueName": "Dilworth Neighborhood Grille",
   "city": "Charlotte",
   "zone": "North America",
   "address": "911 E Morehead St, Charlotte, NC 28204 (Dilworth Neighborhood Grille)",
@@ -3169,6 +3213,49 @@
   "isPena": true,
   "team": "Real Madrid",
   "community": true,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
+  "id": "arsenal-charlotte-dilworth",
+  "name": "Queen City Gooners (Dilworth Neighborhood Grille)",
+  "venue": "charlotte-dilworth-neighborhood-grille",
+  "venueName": "Dilworth Neighborhood Grille",
+  "city": "Charlotte",
+  "zone": "North America",
+  "address": "911 E Morehead St, Charlotte, NC 28204 (Dilworth Neighborhood Grille)",
+  "sports": ["football"],
+  "lat": 35.213376,
+  "lng": -80.843805,
+  "maps": "https://maps.google.com/?q=Dilworth+Neighborhood+Grille+911+E+Morehead+St+Charlotte",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Arsenal matches",
+  "notes": "Queen City Gooners (est. 2011), Arsenal supporters club in Charlotte. Dilworth Neighborhood Grille is their original home; watch party for Arsenal vs Real Madrid (Champions League), Wed 9 Dec 2026, kick-off 3:00 PM ET.",
+  "notesEs": "Queen City Gooners (fundada en 2011), peña del Arsenal en Charlotte. Dilworth Neighborhood Grille es su sede original; quedada para ver el Arsenal - Real Madrid (Champions League) el miércoles 9 de diciembre de 2026, a las 15:00 hora local (ET).",
+  "source": "Instagram @qcgnoda (Queen City Gooners watch party poster)",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": false,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
+  "id": "arsenal-charlotte-salud-noda",
+  "name": "Queen City Gooners NoDa (Salud Beer Shop)",
+  "city": "Charlotte",
+  "zone": "North America",
+  "address": "3306 N Davidson St, Charlotte, NC 28205 (Salud Beer Shop, NoDa)",
+  "sports": ["football"],
+  "lat": 35.24785,
+  "lng": -80.804118,
+  "maps": "https://maps.google.com/?q=Salud+Beer+Shop+3306+N+Davidson+St+Charlotte",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Arsenal matches",
+  "notes": "Queen City Gooners NoDa (est. 2025), the NoDa branch of Charlotte's Arsenal supporters club. Watch party at Salud Beer Shop for Arsenal vs Real Madrid (Champions League), Wed 9 Dec 2026, kick-off 3:00 PM ET.",
+  "notesEs": "Queen City Gooners NoDa (fundada en 2025), la sección de NoDa de la peña del Arsenal de Charlotte. Quedada en Salud Beer Shop para ver el Arsenal - Real Madrid (Champions League) el miércoles 9 de diciembre de 2026, a las 15:00 hora local (ET).",
+  "source": "Instagram @qcgnoda",
+  "instagram": "@qcgnoda",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": false,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
 },
   {
@@ -3226,6 +3313,26 @@
   "bestFor": "Boca Juniors matches",
   "notes": "Consulado de Boca Juniors San Francisco Bay Area.",
   "notesEs": "Consulado de Boca Juniors San Francisco Bay Area.",
+  "source": "Instagram @consuladobocajrssf",
+  "instagram": "@consuladobocajrssf",
+  "isPena": true,
+  "team": "Boca Juniors",
+  "community": false
+},
+  {
+  "id": "boca-sf-stay-gold-deli-oakland",
+  "name": "Consulado Boca Juniors San Francisco Bay Area (Stay Gold Deli)",
+  "city": "Oakland",
+  "zone": "Bay Area",
+  "address": "2635 San Pablo Ave, Oakland, CA 94612 (Stay Gold Deli)",
+  "sports": ["football"],
+  "lat": 37.81772,
+  "lng": -122.27588,
+  "maps": "https://maps.google.com/?q=Stay+Gold+Deli+2635+San+Pablo+Ave+Oakland+CA",
+  "tags": ["football", "peña", "fan club"],
+  "bestFor": "Boca Juniors matches",
+  "notes": "Consulado de Boca Juniors San Francisco Bay Area. Venue of the club's Día del Bostero celebration (12 Dec 2026).",
+  "notesEs": "Consulado de Boca Juniors San Francisco Bay Area. Local de la celebración del Día del Bostero del consulado (12 dic 2026).",
   "source": "Instagram @consuladobocajrssf",
   "instagram": "@consuladobocajrssf",
   "isPena": true,
@@ -4375,12 +4482,14 @@
   {
   "id": "chelsea-lasvegas-hennesseys",
   "name": "Vegas Blues (Hennessey's Tavern)",
+  "venue": "las-vegas-hennesseys-tavern",
+  "venueName": "Hennessey's Tavern",
   "city": "Las Vegas",
   "zone": "North America",
   "address": "425 Fremont St #110, Las Vegas, NV 89101 (Hennessey's Tavern)",
   "sports": ["football"],
-  "lat": 36.1695,
-  "lng": -115.1420,
+  "lat": 36.169191,
+  "lng": -115.141039,
   "maps": "https://maps.google.com/?q=Hennessey's+Tavern+425+Fremont+St+Las+Vegas",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Chelsea matches",
@@ -4389,6 +4498,29 @@
   "source": "Match & Bars supporters clubs",
   "isPena": true,
   "team": "Chelsea",
+  "community": true,
+  "confirmedMatches": ["2026-12-12|Manchester City|Chelsea"]
+},
+  {
+  "id": "mancity-lasvegas-hennesseys",
+  "name": "Sin Cityzens Las Vegas (Hennessey's Tavern)",
+  "venue": "las-vegas-hennesseys-tavern",
+  "venueName": "Hennessey's Tavern",
+  "city": "Las Vegas",
+  "zone": "North America",
+  "address": "425 Fremont St #110, Las Vegas, NV 89101 (Hennessey's Tavern)",
+  "sports": ["football"],
+  "lat": 36.169191,
+  "lng": -115.141039,
+  "maps": "https://maps.google.com/?q=Hennessey's+Tavern+425+Fremont+St+Las+Vegas",
+  "tags": ["football", "peña", "fan club", "manchester city"],
+  "bestFor": "Manchester City matches",
+  "notes": "Sin Cityzens, Manchester City supporters club in Las Vegas. Watch parties at Hennessey's Tavern on Fremont Street; events are announced on Instagram @mancityvegas.",
+  "notesEs": "Sin Cityzens, peña del Manchester City en Las Vegas. Ven los partidos en Hennessey's Tavern, en Fremont Street; los eventos se anuncian en Instagram @mancityvegas.",
+  "source": "Instagram @mancityvegas; OpenStreetMap",
+  "instagram": "@mancityvegas",
+  "isPena": true,
+  "team": "Manchester City",
   "community": true,
   "confirmedMatches": ["2026-12-12|Manchester City|Chelsea"]
 },
@@ -18810,7 +18942,7 @@
     "team": "Real Madrid",
     "community": false,
     "confirmedMatches": [
-      "2026-12-02|Real Sociedad|Real Madrid", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
+      "2026-12-02|Real Sociedad|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
   },
   {
     "id": "dortmund-lima-panaderia-alemana",
@@ -18983,6 +19115,8 @@
   {
     "id": "arsenal-jakarta-gayo-agam-88",
     "name": "Arsenal Indonesia Supporters Jakarta (Gayo Agam 88 Blok M)",
+    "venue": "jakarta-gayo-agam-88",
+    "venueName": "Gayo Agam 88 Blok M",
     "city": "Jakarta",
     "zone": "Kebayoran Baru",
     "address": "Gayo Agam 88 Blok M, Jl. Barito II No. 45, RT.2/RW.5, Kramat Pela, Kebayoran Baru, Jakarta Selatan 12160, Indonesia",
@@ -19008,6 +19142,36 @@
     "community": true,
     "confirmedMatches": [
       "2026-12-06|Tottenham|Arsenal", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+  },
+  {
+    "id": "rm-jakarta-gayo-agam-88",
+    "name": "Peña Madridista Indonesia Jakarta (Gayo Agam 88 Blok M)",
+    "venue": "jakarta-gayo-agam-88",
+    "venueName": "Gayo Agam 88 Blok M",
+    "city": "Jakarta",
+    "zone": "Kebayoran Baru",
+    "address": "Gayo Agam 88 Blok M, Jl. Barito II No. 45, RT.2/RW.5, Kramat Pela, Kebayoran Baru, Jakarta Selatan 12160, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.24953,
+    "lng": 106.79685,
+    "maps": "https://maps.google.com/?q=Gayo+Agam+88+Blok+M+Jl.+Barito+II+No.+45+Jakarta",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista Indonesia, Jakarta chapter. Joint screening with Arsenal Indonesia Supporters Jakarta for Arsenal vs Real Madrid (Champions League) at Gayo Agam 88 Blok M (Gooners Corner), Thu 10 Dec 2026, doors 02:00 WIB, kick-off 03:00 WIB. First drink 35K members / 40K non-members IDR.",
+    "notesEs": "Peña Madridista Indonesia, sección de Yakarta. Proyección conjunta con Arsenal Indonesia Supporters Jakarta para el Arsenal - Real Madrid (Champions League) en Gayo Agam 88 Blok M (Gooners Corner), el jueves 10 de diciembre de 2026; abren a las 2:00 WIB y el partido empieza a las 3:00 WIB. Primera consumición 35.000 IDR socios / 40.000 no socios.",
+    "source": "Instagram @ais_jkt (joint poster with Peña Madridista Indonesia Jakarta)",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
   },
   {
     "id": "chelsea-solo-kopinan-24",
@@ -19689,6 +19853,33 @@
     "confirmedMatches": ["2026-12-13|San Francisco 49ers|Los Angeles Rams"]
   },
   {
+    "id": "royal-ramily-la-the-liberties",
+    "name": "Royal Ramily (The Liberties)",
+    "city": "Los Angeles",
+    "zone": "Downtown",
+    "address": "1111 Wilshire Blvd, Los Angeles, CA 90017 (The Liberties)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 34.0525,
+    "lng": -118.2635,
+    "maps": "https://maps.google.com/?q=The+Liberties+1111+Wilshire+Blvd+Los+Angeles+CA+90017",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Rams games",
+    "notes": "Royal Ramily, Los Angeles Rams fan club (est. 2026). Watch party at The Liberties: Rams vs 49ers on Sun 13 Dec 2026, with live entertainment by a DJ.",
+    "notesEs": "Royal Ramily, club de aficionados de Los Angeles Rams (fundado en 2026). Watch party en The Liberties: Rams - 49ers el domingo 13 de diciembre de 2026, con DJ en directo.",
+    "source": "Instagram @royalramily",
+    "instagram": "@royalramily",
+    "isPena": true,
+    "team": "Los Angeles Rams",
+    "community": false,
+    "confirmedMatches": ["2026-12-13|San Francisco 49ers|Los Angeles Rams"]
+  },
+  {
     "id": "stx49empire-brownsville-si-senor",
     "name": "STX49Empire / Niner Empire (Si Señor Bar & Grill)",
     "city": "Brownsville",
@@ -19739,6 +19930,35 @@
     "notesEs": "Niner Empire Jalisco, club de aficionados de los San Francisco 49ers en Guadalajara. Semana 14, Rams - 49ers, «Blackout Night» (lleva tu camiseta negra) el domingo 13 de diciembre de 2026 a las 15:25 (hora de Guadalajara), en S Sport Bar. Ubicación entre Camarena y Escorza.",
     "source": "Instagram @niner_empire_jalisco",
     "instagram": "@niner_empire_jalisco",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-13|San Francisco 49ers|Los Angeles Rams"
+    ]
+  },
+  {
+    "id": "408-south-bay-swag-levis-tailgate",
+    "name": "408 South Bay Swag (Kings of the Tailgate, Levi's Stadium)",
+    "city": "Santa Clara",
+    "zone": "California",
+    "address": "Levi's Stadium parking lots, Pole 20, 4900 Marie P DeBartolo Way, Santa Clara, CA 95054",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 37.403,
+    "lng": -121.97,
+    "maps": "https://maps.google.com/?q=Levi%27s+Stadium+4900+Marie+P+DeBartolo+Way+Santa+Clara+CA",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "tailgate"
+    ],
+    "bestFor": "San Francisco 49ers games",
+    "notes": "408 South Bay Swag, San Francisco 49ers fan group from the South Bay. Not a bar: \"Kings of the Tailgate\" stadium tailgate at Pole 20 in the Levi's Stadium parking lots for 49ers vs Rams on Sun 13 Dec 2026 (kick-off 1:25 PM local time), with live performances, a DJ and BBQ by Mesquite & Oak. Emcee: Tone Arevalo (Where My Niners At?). Pin at the stadium.",
+    "notesEs": "408 South Bay Swag, grupo de aficionados de los San Francisco 49ers del South Bay. No es un bar: tailgate «Kings of the Tailgate» en el poste 20 de los aparcamientos del Levi's Stadium para el 49ers - Rams del domingo 13 de diciembre de 2026 (saque a las 13:25, hora local), con actuaciones en directo, DJ y barbacoa de Mesquite & Oak. Presenta: Tone Arevalo (Where My Niners At?). Ubicación en el estadio.",
+    "source": "Instagram collab post by Where My Niners At? and 408 South Bay Swag (Kings of the Tailgate flyer)",
     "isPena": true,
     "team": "San Francisco 49ers",
     "community": false,
@@ -19799,6 +20019,34 @@
     "team": "Liverpool",
     "community": false,
     "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+  },
+  {
+    "id": "lfc-ny-carraghers",
+    "name": "Carragher's New York City",
+    "city": "New York",
+    "zone": "Financial District",
+    "barrio": "Financial District",
+    "address": "17 John St, New York, NY 10038",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.71,
+    "lng": -74.00868,
+    "maps": "https://maps.google.com/?q=Carragher%27s+17+John+St+New+York",
+    "tags": [
+      "football",
+      "liverpool",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Liverpool bar named after Jamie Carragher, a home for LFC fans in New York since 2015. Shows every Liverpool match with watch parties.",
+    "notesEs": "Bar del Liverpool con el nombre de Jamie Carragher, punto de encuentro de los aficionados del LFC en Nueva York desde 2015. Pone todos los partidos del Liverpool con quedadas para verlos.",
+    "source": "Instagram @carrasnyc; carraghersnyc.com; NYC Tourism; OpenStreetMap",
+    "instagram": "@carrasnyc",
+    "web": "https://www.carraghersnyc.com",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": true
   },
   {
     "id": "lfc-ny-grafton",
@@ -21332,6 +21580,63 @@
     "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
   },
   {
+    "id": "arsenal-makassar-plazgozz-pettarani",
+    "name": "AIS Makassar (Cafe Plazgozz Pettarani)",
+    "venue": "makassar-cafe-plazgozz-pettarani",
+    "venueName": "Cafe Plazgozz Pettarani",
+    "city": "Makassar",
+    "zone": "Panakkukang",
+    "address": "Cafe Plazgozz Pettarani, Jl. AP. Pettarani No. 2, Panakkukang, Makassar, South Sulawesi, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -5.1372,
+    "lng": 119.4398,
+    "maps": "https://maps.google.com/?q=Cafe+Plazgozz+Pettarani+Jl.+AP.+Pettarani+No.+2+Makassar",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Indonesia Supporters (AIS) Makassar. Joint nonton bareng with PRMI Makassar (Peña Real Madrid de Indonesia) for Arsenal vs Real Madrid (Champions League) at Cafe Plazgozz Pettarani, Thu 10 Dec 2026, kick-off 04:00 WITA. Free entry, just order. Approximate pin at the north end of Jl. AP. Pettarani.",
+    "notesEs": "Arsenal Indonesia Supporters (AIS), sección de Makassar. Nonton bareng (quedada) conjunta con PRMI Makassar (Peña Real Madrid de Indonesia) para el Arsenal - Real Madrid (Champions League) en Cafe Plazgozz Pettarani, el jueves 10 de diciembre de 2026 a las 4:00 WITA. Entrada libre con consumición. Ubicación aproximada en el extremo norte de Jl. AP. Pettarani.",
+    "source": "Instagram @madridista_mks (joint poster with AIS Makassar)",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+  },
+  {
+    "id": "rm-makassar-plazgozz-pettarani",
+    "name": "PRMI Makassar (Cafe Plazgozz Pettarani)",
+    "venue": "makassar-cafe-plazgozz-pettarani",
+    "venueName": "Cafe Plazgozz Pettarani",
+    "city": "Makassar",
+    "zone": "Panakkukang",
+    "address": "Cafe Plazgozz Pettarani, Jl. AP. Pettarani No. 2, Panakkukang, Makassar, South Sulawesi, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -5.1372,
+    "lng": 119.4398,
+    "maps": "https://maps.google.com/?q=Cafe+Plazgozz+Pettarani+Jl.+AP.+Pettarani+No.+2+Makassar",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Real Madrid de Indonesia (PRMI), Makassar regional chapter. Joint nonton bareng with AIS Makassar for Arsenal vs Real Madrid (Champions League) at Cafe Plazgozz Pettarani, Thu 10 Dec 2026, kick-off 04:00 WITA. Free entry, just order. Approximate pin at the north end of Jl. AP. Pettarani.",
+    "notesEs": "Peña Real Madrid de Indonesia (PRMI), sección regional de Makassar. Nonton bareng (quedada) conjunta con AIS Makassar para el Arsenal - Real Madrid (Champions League) en Cafe Plazgozz Pettarani, el jueves 10 de diciembre de 2026 a las 4:00 WITA. Entrada libre con consumición. Ubicación aproximada en el extremo norte de Jl. AP. Pettarani.",
+    "source": "Instagram @madridista_mks",
+    "instagram": "@madridista_mks",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+  },
+  {
     "id": "leeds-denver-dnvr-bar",
     "name": "Leeds United Colorado (DNVR Bar)",
     "venue": "denver-dnvr-bar",
@@ -21743,5 +22048,27 @@
     "notesEs": "Cervecería con muchas pantallas. Buena para el Bayern y la Bundesliga con cerveza Paulaner.",
     "source": "Public guides",
     "isPena": false
+    },
+  {
+    "id": "leeds-lisbon-whites-lounge",
+    "name": "Lisbon Whites (The Lounge Sports Bar & Bistro)",
+    "city": "Lisbon",
+    "zone": "Marquês de Pombal",
+    "barrio": "Santo António",
+    "address": "Avenida Duque de Loulé 49, 1050-095 Lisboa (The Lounge Sports Bar & Bistro)",
+    "sports": ["football"],
+    "lat": 38.72612,
+    "lng": -9.14780,
+    "maps": "https://maps.google.com/?q=The+Lounge+Sports+Bar+%26+Bistro+Avenida+Duque+de+Loul%C3%A9+49+Lisboa",
+    "tags": ["football", "peña", "fan club", "leeds"],
+    "bestFor": "Leeds United matches",
+    "notes": "Lisbon Whites, Leeds United supporters club in Lisbon (est. 2024). Watch parties at The Lounge Sports Bar & Bistro, near Marquês de Pombal.",
+    "notesEs": "Lisbon Whites, peña del Leeds United en Lisboa (fundada en 2024). Ven los partidos en The Lounge Sports Bar & Bistro, junto a Marquês de Pombal.",
+    "source": "Instagram @lisbon.whites; OpenStreetMap",
+    "instagram": "@lisbon.whites",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": true,
+    "confirmedMatches": ["2026-12-12|Liverpool|Leeds"]
   }
 ]

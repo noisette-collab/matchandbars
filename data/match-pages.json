@@ -129,6 +129,23 @@
     "date": "2026-12-08",
     "time": "20:00",
     "competition": "Champions League",
+    "city": "Las Vegas",
+    "page": "barcelona-vs-manchester-city-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
     "city": "Miami",
     "page": "barcelona-vs-manchester-city-in-miami.html",
     "venues": 2,
@@ -411,6 +428,22 @@
     "date": "2026-12-09",
     "time": "20:00",
     "competition": "Champions League",
+    "city": "New York",
+    "page": "liverpool-vs-porto-in-new-york.html",
+    "venues": 5,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-09|Liverpool|Porto",
+    "home": "Liverpool",
+    "away": "Porto",
+    "teams": [
+      "Liverpool",
+      "Porto"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
     "city": "Paris",
     "page": "liverpool-vs-porto-in-paris.html",
     "venues": 5,
@@ -433,19 +466,19 @@
     "confirmed": 2
   },
   {
-    "match": "2026-12-09|Liverpool|Porto",
-    "home": "Liverpool",
-    "away": "Porto",
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
     "teams": [
-      "Liverpool",
-      "Porto"
+      "Arsenal",
+      "Real Madrid"
     ],
     "date": "2026-12-09",
     "time": "20:00",
     "competition": "Champions League",
-    "city": "New York",
-    "page": "liverpool-vs-porto-in-new-york.html",
-    "venues": 4,
+    "city": "Charlotte",
+    "page": "arsenal-vs-real-madrid-in-charlotte.html",
+    "venues": 3,
     "confirmed": 3
   },
   {
@@ -673,8 +706,42 @@
     "date": "2026-12-09",
     "time": "20:00",
     "competition": "Champions League",
+    "city": "Jakarta",
+    "page": "arsenal-vs-real-madrid-in-jakarta.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
     "city": "Los Angeles",
     "page": "arsenal-vs-real-madrid-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Makassar",
+    "page": "arsenal-vs-real-madrid-in-makassar.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -728,6 +795,23 @@
     "page": "arsenal-vs-real-madrid-in-miami.html",
     "venues": 2,
     "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Providence",
+    "page": "arsenal-vs-real-madrid-in-providence.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -1013,10 +1097,10 @@
     "date": "2026-12-12",
     "time": "15:00",
     "competition": "Premier League",
-    "city": "Liverpool",
-    "page": "liverpool-vs-leeds-in-liverpool.html",
-    "venues": 5,
-    "confirmed": 5
+    "city": "New York",
+    "page": "liverpool-vs-leeds-in-new-york.html",
+    "venues": 6,
+    "confirmed": 4
   },
   {
     "match": "2026-12-12|Liverpool|Leeds",
@@ -1029,10 +1113,10 @@
     "date": "2026-12-12",
     "time": "15:00",
     "competition": "Premier League",
-    "city": "New York",
-    "page": "liverpool-vs-leeds-in-new-york.html",
+    "city": "Liverpool",
+    "page": "liverpool-vs-leeds-in-liverpool.html",
     "venues": 5,
-    "confirmed": 4
+    "confirmed": 5
   },
   {
     "match": "2026-12-12|Liverpool|Leeds",
@@ -1246,6 +1330,22 @@
     "date": "2026-12-12",
     "time": "17:30",
     "competition": "Premier League",
+    "city": "Las Vegas",
+    "page": "manchester-city-vs-chelsea-in-las-vegas.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-12|Manchester City|Chelsea",
+    "home": "Manchester City",
+    "away": "Chelsea",
+    "teams": [
+      "Manchester City",
+      "Chelsea"
+    ],
+    "date": "2026-12-12",
+    "time": "17:30",
+    "competition": "Premier League",
     "city": "Manchester",
     "page": "manchester-city-vs-chelsea-in-manchester.html",
     "venues": 3,
@@ -1313,23 +1413,6 @@
     "competition": "Premier League",
     "city": "Gurugram",
     "page": "manchester-city-vs-chelsea-in-gurugram.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-12|Manchester City|Chelsea",
-    "home": "Manchester City",
-    "away": "Chelsea",
-    "teams": [
-      "Manchester City",
-      "Chelsea"
-    ],
-    "date": "2026-12-12",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Las Vegas",
-    "page": "manchester-city-vs-chelsea-in-las-vegas.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -1674,6 +1757,23 @@
     "date": "2026-12-13",
     "time": "14:00",
     "competition": "Premier League",
+    "city": "Charlotte",
+    "page": "arsenal-vs-bournemouth-in-charlotte.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Arsenal|Bournemouth",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "teams": [
+      "Arsenal",
+      "Bournemouth"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
     "city": "Houston",
     "page": "arsenal-vs-bournemouth-in-houston.html",
     "venues": 2,
@@ -1996,6 +2096,23 @@
     "competition": "La Liga",
     "city": "Paris",
     "page": "real-madrid-vs-osasuna-in-paris.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Real Madrid|Osasuna",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "teams": [
+      "Real Madrid",
+      "Osasuna"
+    ],
+    "date": "2026-12-13",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Providence",
+    "page": "real-madrid-vs-osasuna-in-providence.html",
     "venues": 2,
     "confirmed": 1,
     "noindex": true
