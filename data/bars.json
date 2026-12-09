@@ -10677,6 +10677,28 @@
     "confirmedMatches": ["2026-12-12|Manchester City|Chelsea"]
   },
   {
+    "id": "utah-gooners-fiddlers-salt-lake-city",
+    "name": "Utah Gooners (Fiddler's)",
+    "city": "Salt Lake City",
+    "zone": "USA",
+    "barrio": "Sugar House",
+    "address": "Fiddler's, 1063 E 2100 S, Salt Lake City, UT 84105, USA",
+    "sports": ["football"],
+    "lat": 40.7256611,
+    "lng": -111.860535,
+    "maps": "https://maps.google.com/?q=Fiddler's+1063+E+2100+S+Salt+Lake+City+UT",
+    "tags": ["football", "peña", "fan club", "arsenal"],
+    "bestFor": "Arsenal matches",
+    "notes": "Utah Gooners, Arsenal supporters club in Salt Lake City. Watch parties at Fiddler's in Sugar House (21+); events are announced on Instagram @utahgooners.",
+    "notesEs": "Utah Gooners, peña del Arsenal en Salt Lake City. Quedadas en Fiddler's, en Sugar House (mayores de 21); los eventos se anuncian en Instagram @utahgooners.",
+    "source": "Instagram @utahgooners; OpenStreetMap",
+    "instagram": "@utahgooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+  },
+  {
     "id": "lfc-toronto",
     "name": "OLSC Toronto",
     "city": "Toronto",
