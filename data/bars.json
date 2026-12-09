@@ -3104,6 +3104,27 @@
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
 },
   {
+  "id": "realmadrid-providence-245meetingplace",
+  "name": "Peña Madridista Providence (245 Meeting Place)",
+  "city": "Providence",
+  "zone": "Pawtucket",
+  "address": "245 Meeting Place, 245 Esten Ave Unit E, Pawtucket, RI 02860",
+  "sports": ["football"],
+  "lat": 41.86105,
+  "lng": -71.40176,
+  "maps": "https://maps.google.com/?q=245+Meeting+Place+245+Esten+Ave+Pawtucket+RI",
+  "tags": ["football", "peña", "fan club", "real madrid"],
+  "bestFor": "Real Madrid matches",
+  "notes": "Peña Madridista Providence, Real Madrid supporters club in Rhode Island. Watch party for Arsenal vs Real Madrid (Champions League, 9 Dec 2026) at 245 Meeting Place in Pawtucket; their usual base is The 78 Pub in Johnston.",
+  "notesEs": "Peña Madridista Providence, peña del Real Madrid en Rhode Island. Ven el Arsenal-Real Madrid (Champions, 9 dic 2026) en 245 Meeting Place, en Pawtucket; su sede habitual es The 78 Pub, en Johnston.",
+  "source": "Instagram @madridismoprovidence; OpenStreetMap",
+  "instagram": "@madridismoprovidence",
+  "isPena": true,
+  "team": "Real Madrid",
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
   "id": "mancity-gurgaon-sevenbarrel",
   "name": "Manchester City Gurgaon (Seven Barrel Brew Pub)",
   "city": "Gurugram",
@@ -18810,7 +18831,7 @@
     "team": "Real Madrid",
     "community": false,
     "confirmedMatches": [
-      "2026-12-02|Real Sociedad|Real Madrid", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
+      "2026-12-02|Real Sociedad|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
   },
   {
     "id": "dortmund-lima-panaderia-alemana",

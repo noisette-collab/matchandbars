@@ -758,6 +758,23 @@
     "date": "2026-12-09",
     "time": "20:00",
     "competition": "Champions League",
+    "city": "Providence",
+    "page": "arsenal-vs-real-madrid-in-providence.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
     "city": "Rome",
     "page": "arsenal-vs-real-madrid-in-rome.html",
     "venues": 2,
@@ -1995,6 +2012,23 @@
     "competition": "La Liga",
     "city": "Paris",
     "page": "real-madrid-vs-osasuna-in-paris.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Real Madrid|Osasuna",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "teams": [
+      "Real Madrid",
+      "Osasuna"
+    ],
+    "date": "2026-12-13",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Providence",
+    "page": "real-madrid-vs-osasuna-in-providence.html",
     "venues": 2,
     "confirmed": 1,
     "noindex": true
