@@ -3083,6 +3083,27 @@
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
   {
+  "id": "arsenal-sd-bluefoot",
+  "name": "San Diego Gooners (Bluefoot Bar & Lounge)",
+  "city": "San Diego",
+  "zone": "North Park",
+  "address": "Bluefoot Bar & Lounge, 3404 30th St, San Diego, CA 92104",
+  "sports": ["football"],
+  "lat": 32.74136,
+  "lng": -117.13037,
+  "maps": "https://maps.google.com/?q=Bluefoot+Bar+3404+30th+St+San+Diego",
+  "tags": ["football", "peña", "fan club", "arsenal"],
+  "bestFor": "Arsenal matches",
+  "notes": "San Diego Gooners, Arsenal supporters club in San Diego. Watch parties at Bluefoot Bar & Lounge in North Park.",
+  "notesEs": "San Diego Gooners, peña del Arsenal en San Diego. Ven los partidos en Bluefoot Bar & Lounge, en North Park.",
+  "source": "Instagram @sdgooners; OpenStreetMap",
+  "instagram": "@sdgooners",
+  "isPena": true,
+  "team": "Arsenal",
+  "community": true,
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+},
+  {
   "id": "mancity-gurgaon-sevenbarrel",
   "name": "Manchester City Gurgaon (Seven Barrel Brew Pub)",
   "city": "Gurugram",
