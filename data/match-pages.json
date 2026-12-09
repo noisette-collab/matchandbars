@@ -129,6 +129,23 @@
     "date": "2026-12-08",
     "time": "20:00",
     "competition": "Champions League",
+    "city": "Las Vegas",
+    "page": "barcelona-vs-manchester-city-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-08|Barcelona|Manchester City",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "teams": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "date": "2026-12-08",
+    "time": "20:00",
+    "competition": "Champions League",
     "city": "Miami",
     "page": "barcelona-vs-manchester-city-in-miami.html",
     "venues": 2,
@@ -1246,6 +1263,22 @@
     "date": "2026-12-12",
     "time": "17:30",
     "competition": "Premier League",
+    "city": "Las Vegas",
+    "page": "manchester-city-vs-chelsea-in-las-vegas.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-12|Manchester City|Chelsea",
+    "home": "Manchester City",
+    "away": "Chelsea",
+    "teams": [
+      "Manchester City",
+      "Chelsea"
+    ],
+    "date": "2026-12-12",
+    "time": "17:30",
+    "competition": "Premier League",
     "city": "Manchester",
     "page": "manchester-city-vs-chelsea-in-manchester.html",
     "venues": 3,
@@ -1313,23 +1346,6 @@
     "competition": "Premier League",
     "city": "Gurugram",
     "page": "manchester-city-vs-chelsea-in-gurugram.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-12|Manchester City|Chelsea",
-    "home": "Manchester City",
-    "away": "Chelsea",
-    "teams": [
-      "Manchester City",
-      "Chelsea"
-    ],
-    "date": "2026-12-12",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Las Vegas",
-    "page": "manchester-city-vs-chelsea-in-las-vegas.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
