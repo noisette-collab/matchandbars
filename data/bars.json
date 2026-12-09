@@ -19934,6 +19934,34 @@
     "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
   },
   {
+    "id": "lfc-ny-carraghers",
+    "name": "Carragher's New York City",
+    "city": "New York",
+    "zone": "Financial District",
+    "barrio": "Financial District",
+    "address": "17 John St, New York, NY 10038",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.71,
+    "lng": -74.00868,
+    "maps": "https://maps.google.com/?q=Carragher%27s+17+John+St+New+York",
+    "tags": [
+      "football",
+      "liverpool",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Liverpool bar named after Jamie Carragher, a home for LFC fans in New York since 2015. Shows every Liverpool match with watch parties.",
+    "notesEs": "Bar del Liverpool con el nombre de Jamie Carragher, punto de encuentro de los aficionados del LFC en Nueva York desde 2015. Pone todos los partidos del Liverpool con quedadas para verlos.",
+    "source": "Instagram @carrasnyc; carraghersnyc.com; NYC Tourism; OpenStreetMap",
+    "instagram": "@carrasnyc",
+    "web": "https://www.carraghersnyc.com",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": true
+  },
+  {
     "id": "lfc-ny-grafton",
     "name": "OLSC New York (The Grafton)",
     "city": "New York",
