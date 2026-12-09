@@ -13,7 +13,8 @@
     "city": "Barcelona",
     "page": "barcelona-vs-manchester-city-in-barcelona.html",
     "venues": 11,
-    "confirmed": 11
+    "confirmed": 11,
+    "noindex": true
   },
   {
     "match": "2026-12-08|Barcelona|Manchester City",
@@ -29,7 +30,8 @@
     "city": "London",
     "page": "barcelona-vs-manchester-city-in-london.html",
     "venues": 6,
-    "confirmed": 6
+    "confirmed": 6,
+    "noindex": true
   },
   {
     "match": "2026-12-08|Barcelona|Manchester City",
@@ -45,7 +47,8 @@
     "city": "Madrid",
     "page": "barcelona-vs-manchester-city-in-madrid.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-08|Barcelona|Manchester City",
@@ -61,7 +64,8 @@
     "city": "Manchester",
     "page": "barcelona-vs-manchester-city-in-manchester.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-08|Manchester United|RB Leipzig",
@@ -77,7 +81,8 @@
     "city": "New York",
     "page": "manchester-united-vs-rb-leipzig-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-08|Barcelona|Manchester City",
@@ -602,6 +607,23 @@
     "competition": "Champions League",
     "city": "Bandung",
     "page": "arsenal-vs-real-madrid-in-bandung.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Belgrade",
+    "page": "arsenal-vs-real-madrid-in-belgrade.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -1361,6 +1383,638 @@
     "page": "malaga-vs-barcelona-in-sevilla.html",
     "venues": 2,
     "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Atlético Madrid|Valencia",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "teams": [
+      "Atlético Madrid",
+      "Valencia"
+    ],
+    "date": "2026-12-13",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "London",
+    "page": "atletico-madrid-vs-valencia-in-london.html",
+    "venues": 7,
+    "confirmed": 7
+  },
+  {
+    "match": "2026-12-13|Atlético Madrid|Valencia",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "teams": [
+      "Atlético Madrid",
+      "Valencia"
+    ],
+    "date": "2026-12-13",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Madrid",
+    "page": "atletico-madrid-vs-valencia-in-madrid.html",
+    "venues": 6,
+    "confirmed": 6
+  },
+  {
+    "match": "2026-12-13|Atlético Madrid|Valencia",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "teams": [
+      "Atlético Madrid",
+      "Valencia"
+    ],
+    "date": "2026-12-13",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Paris",
+    "page": "atletico-madrid-vs-valencia-in-paris.html",
+    "venues": 6,
+    "confirmed": 6
+  },
+  {
+    "match": "2026-12-13|Atlético Madrid|Valencia",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "teams": [
+      "Atlético Madrid",
+      "Valencia"
+    ],
+    "date": "2026-12-13",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Berlin",
+    "page": "atletico-madrid-vs-valencia-in-berlin.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-13|Atlético Madrid|Valencia",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "teams": [
+      "Atlético Madrid",
+      "Valencia"
+    ],
+    "date": "2026-12-13",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Milan",
+    "page": "atletico-madrid-vs-valencia-in-milan.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-13|Atlético Madrid|Valencia",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "teams": [
+      "Atlético Madrid",
+      "Valencia"
+    ],
+    "date": "2026-12-13",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Rome",
+    "page": "atletico-madrid-vs-valencia-in-rome.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-13|Atlético Madrid|Valencia",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "teams": [
+      "Atlético Madrid",
+      "Valencia"
+    ],
+    "date": "2026-12-13",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Düsseldorf",
+    "page": "atletico-madrid-vs-valencia-in-dusseldorf.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Atlético Madrid|Valencia",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "teams": [
+      "Atlético Madrid",
+      "Valencia"
+    ],
+    "date": "2026-12-13",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Frankfurt",
+    "page": "atletico-madrid-vs-valencia-in-frankfurt.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Atlético Madrid|Valencia",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "teams": [
+      "Atlético Madrid",
+      "Valencia"
+    ],
+    "date": "2026-12-13",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Granada",
+    "page": "atletico-madrid-vs-valencia-in-granada.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Atlético Madrid|Valencia",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "teams": [
+      "Atlético Madrid",
+      "Valencia"
+    ],
+    "date": "2026-12-13",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Munich",
+    "page": "atletico-madrid-vs-valencia-in-munich.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Arsenal|Bournemouth",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "teams": [
+      "Arsenal",
+      "Bournemouth"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "arsenal-vs-bournemouth-in-london.html",
+    "venues": 5,
+    "confirmed": 5
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Liverpool",
+    "page": "brighton-vs-everton-in-liverpool.html",
+    "venues": 5,
+    "confirmed": 5
+  },
+  {
+    "match": "2026-12-13|Arsenal|Bournemouth",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "teams": [
+      "Arsenal",
+      "Bournemouth"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Chicago",
+    "page": "arsenal-vs-bournemouth-in-chicago.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Paris",
+    "page": "brighton-vs-everton-in-paris.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Vienna",
+    "page": "brighton-vs-everton-in-vienna.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-13|Arsenal|Bournemouth",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "teams": [
+      "Arsenal",
+      "Bournemouth"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Atlanta",
+    "page": "arsenal-vs-bournemouth-in-atlanta.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Arsenal|Bournemouth",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "teams": [
+      "Arsenal",
+      "Bournemouth"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Belgrade",
+    "page": "arsenal-vs-bournemouth-in-belgrade.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Arsenal|Bournemouth",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "teams": [
+      "Arsenal",
+      "Bournemouth"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Houston",
+    "page": "arsenal-vs-bournemouth-in-houston.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Arsenal|Bournemouth",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "teams": [
+      "Arsenal",
+      "Bournemouth"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Los Angeles",
+    "page": "arsenal-vs-bournemouth-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Arsenal|Bournemouth",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "teams": [
+      "Arsenal",
+      "Bournemouth"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Seattle",
+    "page": "arsenal-vs-bournemouth-in-seattle.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Bangkok",
+    "page": "brighton-vs-everton-in-bangkok.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "brighton-vs-everton-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Berlin",
+    "page": "brighton-vs-everton-in-berlin.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Bordeaux",
+    "page": "brighton-vs-everton-in-bordeaux.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Cape Town",
+    "page": "brighton-vs-everton-in-cape-town.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Johannesburg",
+    "page": "brighton-vs-everton-in-johannesburg.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Rome",
+    "page": "brighton-vs-everton-in-rome.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Sydney",
+    "page": "brighton-vs-everton-in-sydney.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Brighton|Everton",
+    "home": "Brighton",
+    "away": "Everton",
+    "teams": [
+      "Brighton",
+      "Everton"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Toronto",
+    "page": "brighton-vs-everton-in-toronto.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Crystal Palace|Manchester United",
+    "home": "Crystal Palace",
+    "away": "Manchester United",
+    "teams": [
+      "Crystal Palace",
+      "Manchester United"
+    ],
+    "date": "2026-12-13",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Bandung",
+    "page": "crystal-palace-vs-manchester-united-in-bandung.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Crystal Palace|Manchester United",
+    "home": "Crystal Palace",
+    "away": "Manchester United",
+    "teams": [
+      "Crystal Palace",
+      "Manchester United"
+    ],
+    "date": "2026-12-13",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Chicago",
+    "page": "crystal-palace-vs-manchester-united-in-chicago.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Crystal Palace|Manchester United",
+    "home": "Crystal Palace",
+    "away": "Manchester United",
+    "teams": [
+      "Crystal Palace",
+      "Manchester United"
+    ],
+    "date": "2026-12-13",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Dublin",
+    "page": "crystal-palace-vs-manchester-united-in-dublin.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Crystal Palace|Manchester United",
+    "home": "Crystal Palace",
+    "away": "Manchester United",
+    "teams": [
+      "Crystal Palace",
+      "Manchester United"
+    ],
+    "date": "2026-12-13",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "crystal-palace-vs-manchester-united-in-new-york.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Real Madrid|Osasuna",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "teams": [
+      "Real Madrid",
+      "Osasuna"
+    ],
+    "date": "2026-12-13",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Madrid",
+    "page": "real-madrid-vs-osasuna-in-madrid.html",
+    "venues": 16,
+    "confirmed": 2
+  },
+  {
+    "match": "2026-12-13|Real Madrid|Osasuna",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "teams": [
+      "Real Madrid",
+      "Osasuna"
+    ],
+    "date": "2026-12-13",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "New York",
+    "page": "real-madrid-vs-osasuna-in-new-york.html",
+    "venues": 4,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-13|Real Madrid|Osasuna",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "teams": [
+      "Real Madrid",
+      "Osasuna"
+    ],
+    "date": "2026-12-13",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Barcelona",
+    "page": "real-madrid-vs-osasuna-in-barcelona.html",
+    "venues": 3,
+    "confirmed": 1
+  },
+  {
+    "match": "2026-12-13|Real Madrid|Osasuna",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "teams": [
+      "Real Madrid",
+      "Osasuna"
+    ],
+    "date": "2026-12-13",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Paris",
+    "page": "real-madrid-vs-osasuna-in-paris.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Real Madrid|Osasuna",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "teams": [
+      "Real Madrid",
+      "Osasuna"
+    ],
+    "date": "2026-12-13",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Valencia",
+    "page": "real-madrid-vs-osasuna-in-valencia.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   }
 ]
