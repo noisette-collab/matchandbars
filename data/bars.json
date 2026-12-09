@@ -19745,6 +19745,33 @@
     "confirmedMatches": ["2026-12-13|San Francisco 49ers|Los Angeles Rams"]
   },
   {
+    "id": "royal-ramily-la-the-liberties",
+    "name": "Royal Ramily (The Liberties)",
+    "city": "Los Angeles",
+    "zone": "Downtown",
+    "address": "1111 Wilshire Blvd, Los Angeles, CA 90017 (The Liberties)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 34.0525,
+    "lng": -118.2635,
+    "maps": "https://maps.google.com/?q=The+Liberties+1111+Wilshire+Blvd+Los+Angeles+CA+90017",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Rams games",
+    "notes": "Royal Ramily, Los Angeles Rams fan club (est. 2026). Watch party at The Liberties: Rams vs 49ers on Sun 13 Dec 2026, with live entertainment by a DJ.",
+    "notesEs": "Royal Ramily, club de aficionados de Los Angeles Rams (fundado en 2026). Watch party en The Liberties: Rams - 49ers el domingo 13 de diciembre de 2026, con DJ en directo.",
+    "source": "Instagram @royalramily",
+    "instagram": "@royalramily",
+    "isPena": true,
+    "team": "Los Angeles Rams",
+    "community": false,
+    "confirmedMatches": ["2026-12-13|San Francisco 49ers|Los Angeles Rams"]
+  },
+  {
     "id": "stx49empire-brownsville-si-senor",
     "name": "STX49Empire / Niner Empire (Si Señor Bar & Grill)",
     "city": "Brownsville",

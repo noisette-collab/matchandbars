@@ -134,6 +134,12 @@
     "clubs": 3
   },
   {
+    "team": "Arsenal",
+    "city": "Los Angeles",
+    "page": "arsenal-in-los-angeles.html",
+    "clubs": 2
+  },
+  {
     "team": "Atlético Madrid",
     "city": "Düsseldorf",
     "page": "atletico-in-dusseldorf.html",
@@ -310,6 +316,13 @@
   },
   {
     "team": "Barcelona",
+    "city": "Los Angeles",
+    "page": "barca-in-los-angeles.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Barcelona",
     "city": "New York",
     "page": "barca-in-new-york.html",
     "clubs": 1,
@@ -347,6 +360,13 @@
     "team": "Bayern",
     "city": "London",
     "page": "bayern-in-london.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Bayern",
+    "city": "Los Angeles",
+    "page": "bayern-in-los-angeles.html",
     "clubs": 1,
     "noindex": true
   },
@@ -485,6 +505,13 @@
   },
   {
     "team": "Liverpool",
+    "city": "Los Angeles",
+    "page": "liverpool-in-los-angeles.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
     "city": "Madrid",
     "page": "liverpool-in-madrid.html",
     "clubs": 1,
@@ -529,6 +556,13 @@
     "team": "Manchester United",
     "city": "Barcelona",
     "page": "manutd-in-barcelona.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
+    "city": "Los Angeles",
+    "page": "manutd-in-los-angeles.html",
     "clubs": 1,
     "noindex": true
   },
