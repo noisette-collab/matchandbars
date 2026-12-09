@@ -21465,6 +21465,63 @@
     "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
   },
   {
+    "id": "arsenal-makassar-plazgozz-pettarani",
+    "name": "AIS Makassar (Cafe Plazgozz Pettarani)",
+    "venue": "makassar-cafe-plazgozz-pettarani",
+    "venueName": "Cafe Plazgozz Pettarani",
+    "city": "Makassar",
+    "zone": "Panakkukang",
+    "address": "Cafe Plazgozz Pettarani, Jl. AP. Pettarani No. 2, Panakkukang, Makassar, South Sulawesi, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -5.1372,
+    "lng": 119.4398,
+    "maps": "https://maps.google.com/?q=Cafe+Plazgozz+Pettarani+Jl.+AP.+Pettarani+No.+2+Makassar",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Indonesia Supporters (AIS) Makassar. Joint nonton bareng with PRMI Makassar (Peña Real Madrid de Indonesia) for Arsenal vs Real Madrid (Champions League) at Cafe Plazgozz Pettarani, Thu 10 Dec 2026, kick-off 04:00 WITA. Free entry, just order. Approximate pin at the north end of Jl. AP. Pettarani.",
+    "notesEs": "Arsenal Indonesia Supporters (AIS), sección de Makassar. Nonton bareng (quedada) conjunta con PRMI Makassar (Peña Real Madrid de Indonesia) para el Arsenal - Real Madrid (Champions League) en Cafe Plazgozz Pettarani, el jueves 10 de diciembre de 2026 a las 4:00 WITA. Entrada libre con consumición. Ubicación aproximada en el extremo norte de Jl. AP. Pettarani.",
+    "source": "Instagram @madridista_mks (joint poster with AIS Makassar)",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+  },
+  {
+    "id": "rm-makassar-plazgozz-pettarani",
+    "name": "PRMI Makassar (Cafe Plazgozz Pettarani)",
+    "venue": "makassar-cafe-plazgozz-pettarani",
+    "venueName": "Cafe Plazgozz Pettarani",
+    "city": "Makassar",
+    "zone": "Panakkukang",
+    "address": "Cafe Plazgozz Pettarani, Jl. AP. Pettarani No. 2, Panakkukang, Makassar, South Sulawesi, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -5.1372,
+    "lng": 119.4398,
+    "maps": "https://maps.google.com/?q=Cafe+Plazgozz+Pettarani+Jl.+AP.+Pettarani+No.+2+Makassar",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Real Madrid de Indonesia (PRMI), Makassar regional chapter. Joint nonton bareng with AIS Makassar for Arsenal vs Real Madrid (Champions League) at Cafe Plazgozz Pettarani, Thu 10 Dec 2026, kick-off 04:00 WITA. Free entry, just order. Approximate pin at the north end of Jl. AP. Pettarani.",
+    "notesEs": "Peña Real Madrid de Indonesia (PRMI), sección regional de Makassar. Nonton bareng (quedada) conjunta con AIS Makassar para el Arsenal - Real Madrid (Champions League) en Cafe Plazgozz Pettarani, el jueves 10 de diciembre de 2026 a las 4:00 WITA. Entrada libre con consumición. Ubicación aproximada en el extremo norte de Jl. AP. Pettarani.",
+    "source": "Instagram @madridista_mks",
+    "instagram": "@madridista_mks",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+  },
+  {
     "id": "leeds-denver-dnvr-bar",
     "name": "Leeds United Colorado (DNVR Bar)",
     "venue": "denver-dnvr-bar",
