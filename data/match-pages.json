@@ -476,6 +476,22 @@
     "date": "2026-12-09",
     "time": "20:00",
     "competition": "Champions League",
+    "city": "Charlotte",
+    "page": "arsenal-vs-real-madrid-in-charlotte.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
     "city": "Chicago",
     "page": "arsenal-vs-real-madrid-in-chicago.html",
     "venues": 3,
@@ -692,6 +708,23 @@
     "competition": "Champions League",
     "city": "Los Angeles",
     "page": "arsenal-vs-real-madrid-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-09|Arsenal|Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "teams": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "date": "2026-12-09",
+    "time": "20:00",
+    "competition": "Champions League",
+    "city": "Makassar",
+    "page": "arsenal-vs-real-madrid-in-makassar.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -1660,6 +1693,23 @@
     "page": "arsenal-vs-bournemouth-in-atlanta.html",
     "venues": 2,
     "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-13|Arsenal|Bournemouth",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "teams": [
+      "Arsenal",
+      "Bournemouth"
+    ],
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Charlotte",
+    "page": "arsenal-vs-bournemouth-in-charlotte.html",
+    "venues": 2,
+    "confirmed": 0,
     "noindex": true
   },
   {
