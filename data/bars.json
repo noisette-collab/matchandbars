@@ -18942,6 +18942,8 @@
   {
     "id": "arsenal-jakarta-gayo-agam-88",
     "name": "Arsenal Indonesia Supporters Jakarta (Gayo Agam 88 Blok M)",
+    "venue": "jakarta-gayo-agam-88",
+    "venueName": "Gayo Agam 88 Blok M",
     "city": "Jakarta",
     "zone": "Kebayoran Baru",
     "address": "Gayo Agam 88 Blok M, Jl. Barito II No. 45, RT.2/RW.5, Kramat Pela, Kebayoran Baru, Jakarta Selatan 12160, Indonesia",
@@ -18967,6 +18969,36 @@
     "community": true,
     "confirmedMatches": [
       "2026-12-06|Tottenham|Arsenal", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+  },
+  {
+    "id": "rm-jakarta-gayo-agam-88",
+    "name": "Peña Madridista Indonesia Jakarta (Gayo Agam 88 Blok M)",
+    "venue": "jakarta-gayo-agam-88",
+    "venueName": "Gayo Agam 88 Blok M",
+    "city": "Jakarta",
+    "zone": "Kebayoran Baru",
+    "address": "Gayo Agam 88 Blok M, Jl. Barito II No. 45, RT.2/RW.5, Kramat Pela, Kebayoran Baru, Jakarta Selatan 12160, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.24953,
+    "lng": 106.79685,
+    "maps": "https://maps.google.com/?q=Gayo+Agam+88+Blok+M+Jl.+Barito+II+No.+45+Jakarta",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista Indonesia, Jakarta chapter. Joint screening with Arsenal Indonesia Supporters Jakarta for Arsenal vs Real Madrid (Champions League) at Gayo Agam 88 Blok M (Gooners Corner), Thu 10 Dec 2026, doors 02:00 WIB, kick-off 03:00 WIB. First drink 35K members / 40K non-members IDR.",
+    "notesEs": "Peña Madridista Indonesia, sección de Yakarta. Proyección conjunta con Arsenal Indonesia Supporters Jakarta para el Arsenal - Real Madrid (Champions League) en Gayo Agam 88 Blok M (Gooners Corner), el jueves 10 de diciembre de 2026; abren a las 2:00 WIB y el partido empieza a las 3:00 WIB. Primera consumición 35.000 IDR socios / 40.000 no socios.",
+    "source": "Instagram @ais_jkt (joint poster with Peña Madridista Indonesia Jakarta)",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-09|Arsenal|Real Madrid"
+    ]
   },
   {
     "id": "chelsea-solo-kopinan-24",
