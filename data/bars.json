@@ -3697,6 +3697,27 @@
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
 {
+  "id": "liverpool-hotel-anfield",
+  "name": "Hotel Anfield",
+  "city": "Liverpool",
+  "zone": "Europe",
+  "barrio": "Anfield",
+  "address": "23 Anfield Road, Anfield, Liverpool L4 0TE",
+  "sports": ["football"],
+  "lat": 53.43315,
+  "lng": -2.96467,
+  "instagram": "@wearehotelanfield",
+  "maps": "https://maps.google.com/?q=Hotel+Anfield+23+Anfield+Road+Liverpool+L4+0TE",
+  "tags": ["football"],
+  "bestFor": "Liverpool matches",
+  "notes": "Hotel bar on Anfield Road, next to the stadium. Liverpool vs Leeds on Sat 12 Dec 2026 at 15:00 with live music, street food and merchandise.",
+  "notesEs": "Bar de hotel en Anfield Road, junto al estadio. Liverpool - Leeds el sábado 12 de diciembre de 2026 a las 15:00, con música en directo, street food y merchandising.",
+  "source": "Instagram @wearehotelanfield",
+  "isPena": false,
+  "community": false,
+  "confirmedMatches": ["2026-12-12|Liverpool|Leeds"]
+},
+{
   "id": "lfc-hotel-tia",
   "name": "Taggy's Bar & Beer Garden (Hotel Tia)",
   "venue": "liverpool-taggys",
