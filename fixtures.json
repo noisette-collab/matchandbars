@@ -44,6 +44,13 @@
       "competition": "La Liga"
     },
     {
+      "home": "Stade Français",
+      "away": "Stade Toulousain",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "competition": "Top 14"
+    },
+    {
       "home": "Celta",
       "away": "Atlético Madrid",
       "date": "2026-12-20",
@@ -70,13 +77,6 @@
       "date": "2026-12-21",
       "time": "01:20",
       "competition": "NFL"
-    },
-    {
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "date": "2026-12-21",
-      "time": "20:00",
-      "competition": "Premier League"
     },
     {
       "home": "Kansas City Chiefs",
@@ -513,6 +513,141 @@
           "away": "New England Revolution",
           "date": "2026-12-19",
           "time": "03:00"
+        }
+      ]
+    },
+    {
+      "name": "Gallagher Premiership",
+      "matches": [
+        {
+          "home": "Newcastle Red Bulls",
+          "away": "Bath",
+          "date": "2026-12-18",
+          "time": "19:45"
+        },
+        {
+          "home": "Gloucester",
+          "away": "Saracens",
+          "date": "2026-12-19",
+          "time": "15:00"
+        },
+        {
+          "home": "Leicester Tigers",
+          "away": "Sale Sharks",
+          "date": "2026-12-19",
+          "time": "15:05"
+        },
+        {
+          "home": "Northampton Saints",
+          "away": "Exeter Chiefs",
+          "date": "2026-12-19",
+          "time": "17:30"
+        },
+        {
+          "home": "Bristol Bears",
+          "away": "Harlequins",
+          "date": "2026-12-20",
+          "time": "15:00"
+        }
+      ]
+    },
+    {
+      "name": "United Rugby Championship",
+      "matches": [
+        {
+          "home": "Munster",
+          "away": "Scarlets",
+          "date": "2026-12-18",
+          "time": "19:45"
+        },
+        {
+          "home": "Ulster",
+          "away": "Ospreys",
+          "date": "2026-12-18",
+          "time": "19:45"
+        },
+        {
+          "home": "Zebre",
+          "away": "Benetton",
+          "date": "2026-12-19",
+          "time": "13:30"
+        },
+        {
+          "home": "Stormers",
+          "away": "Lions",
+          "date": "2026-12-19",
+          "time": "14:00"
+        },
+        {
+          "home": "Cardiff",
+          "away": "Dragons",
+          "date": "2026-12-19",
+          "time": "15:00"
+        },
+        {
+          "home": "Sharks",
+          "away": "Bulls",
+          "date": "2026-12-19",
+          "time": "16:30"
+        },
+        {
+          "home": "Leinster",
+          "away": "Glasgow Warriors",
+          "date": "2026-12-19",
+          "time": "17:30"
+        },
+        {
+          "home": "Connacht",
+          "away": "Edinburgh",
+          "date": "2026-12-19",
+          "time": "19:45"
+        }
+      ]
+    },
+    {
+      "name": "Top 14",
+      "matches": [
+        {
+          "home": "Lyon OU",
+          "away": "RC Toulon",
+          "date": "2026-12-19",
+          "time": "13:30"
+        },
+        {
+          "home": "Bayonne",
+          "away": "Perpignan",
+          "date": "2026-12-19",
+          "time": "15:35"
+        },
+        {
+          "home": "Clermont",
+          "away": "Montpellier",
+          "date": "2026-12-19",
+          "time": "15:35"
+        },
+        {
+          "home": "La Rochelle",
+          "away": "Castres",
+          "date": "2026-12-19",
+          "time": "15:35"
+        },
+        {
+          "home": "Racing 92",
+          "away": "Vannes",
+          "date": "2026-12-19",
+          "time": "15:35"
+        },
+        {
+          "home": "Stade Français",
+          "away": "Stade Toulousain",
+          "date": "2026-12-19",
+          "time": "20:00"
+        },
+        {
+          "home": "Bordeaux-Bègles",
+          "away": "Pau",
+          "date": "2026-12-20",
+          "time": "20:05"
         }
       ]
     }

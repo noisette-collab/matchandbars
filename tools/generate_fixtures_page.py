@@ -34,6 +34,9 @@ SECTIONS = [
     ("Ligue 1", "Ligue 1", "ligue1-header"),
     ("Bundesliga", "Bundesliga", "bundes-header"),
     ("NFL", "NFL", "nfl-header"),
+    ("Gallagher Premiership", "Gallagher Premiership", "rugby-header"),
+    ("United Rugby Championship", "United Rugby Championship", "rugby-header"),
+    ("Top 14", "Top 14", "rugby-header"),
 ]
 MORE = ("More football", "more-header")
 
