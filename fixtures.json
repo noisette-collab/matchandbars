@@ -2,18 +2,18 @@
   "updated": "2026-12-14",
   "highlights": [
     {
+      "home": "Real Zaragoza",
+      "away": "Barcelona",
+      "date": "2026-12-15",
+      "time": "20:00",
+      "competition": "Copa del Rey"
+    },
+    {
       "home": "PSG",
       "away": "Mamelodi Sundowns",
       "date": "2026-12-16",
       "time": "16:00",
       "competition": "FIFA Intercontinental Cup"
-    },
-    {
-      "home": "Bayern München",
-      "away": "Werder Bremen",
-      "date": "2026-12-18",
-      "time": "19:30",
-      "competition": "Bundesliga"
     },
     {
       "home": "Liverpool",
@@ -165,6 +165,35 @@
       ]
     },
     {
+      "name": "Carabao Cup",
+      "matches": [
+        {
+          "home": "Manchester City",
+          "away": "Bradford City",
+          "date": "2026-12-15",
+          "time": "20:00"
+        },
+        {
+          "home": "Crystal Palace",
+          "away": "Sunderland",
+          "date": "2026-12-16",
+          "time": "19:30"
+        },
+        {
+          "home": "Liverpool",
+          "away": "Bournemouth",
+          "date": "2026-12-16",
+          "time": "20:00"
+        },
+        {
+          "home": "Fleetwood Town",
+          "away": "Everton",
+          "date": "2026-12-17",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
       "name": "La Liga",
       "matches": [
         {
@@ -231,6 +260,107 @@
           "home": "Athletic Club",
           "away": "Real Betis",
           "date": "2026-12-21",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "name": "Copa del Rey",
+      "matches": [
+        {
+          "home": "Zamora",
+          "away": "Real Betis",
+          "date": "2026-12-15",
+          "time": "18:00"
+        },
+        {
+          "home": "CE Europa",
+          "away": "Málaga",
+          "date": "2026-12-15",
+          "time": "18:00"
+        },
+        {
+          "home": "Antequera",
+          "away": "Villarreal",
+          "date": "2026-12-15",
+          "time": "20:00"
+        },
+        {
+          "home": "Cartagena",
+          "away": "Sevilla",
+          "date": "2026-12-15",
+          "time": "20:00"
+        },
+        {
+          "home": "Real Zaragoza",
+          "away": "Barcelona",
+          "date": "2026-12-15",
+          "time": "20:00"
+        },
+        {
+          "home": "Castellón",
+          "away": "Albacete",
+          "date": "2026-12-16",
+          "time": "18:00"
+        },
+        {
+          "home": "Girona",
+          "away": "Alavés",
+          "date": "2026-12-16",
+          "time": "18:00"
+        },
+        {
+          "home": "Reus",
+          "away": "Real Sociedad",
+          "date": "2026-12-16",
+          "time": "18:00"
+        },
+        {
+          "home": "Arosa",
+          "away": "Atlético Madrid",
+          "date": "2026-12-16",
+          "time": "20:00"
+        },
+        {
+          "home": "Mirandés",
+          "away": "Deportivo",
+          "date": "2026-12-16",
+          "time": "20:00"
+        },
+        {
+          "home": "Rayo Majadahonda",
+          "away": "Osasuna",
+          "date": "2026-12-16",
+          "time": "20:00"
+        },
+        {
+          "home": "Sant Andreu",
+          "away": "Valencia",
+          "date": "2026-12-16",
+          "time": "20:00"
+        },
+        {
+          "home": "Andorra",
+          "away": "Tenerife",
+          "date": "2026-12-17",
+          "time": "18:00"
+        },
+        {
+          "home": "Cádiz",
+          "away": "Sporting Gijón",
+          "date": "2026-12-17",
+          "time": "18:00"
+        },
+        {
+          "home": "Granada",
+          "away": "Athletic Club",
+          "date": "2026-12-17",
+          "time": "20:00"
+        },
+        {
+          "home": "Real Ávila",
+          "away": "Real Madrid",
+          "date": "2026-12-17",
           "time": "20:00"
         }
       ]
