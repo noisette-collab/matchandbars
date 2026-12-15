@@ -137,8 +137,7 @@
     "team": "Arsenal",
     "city": "Los Angeles",
     "page": "arsenal-in-los-angeles.html",
-    "clubs": 2,
-    "noindex": true
+    "clubs": 2
   },
   {
     "team": "Atlético Madrid",
@@ -156,6 +155,12 @@
     "team": "Atlético Madrid",
     "city": "Munich",
     "page": "atletico-in-munich.html",
+    "clubs": 2
+  },
+  {
+    "team": "Barcelona",
+    "city": "Los Angeles",
+    "page": "barca-in-los-angeles.html",
     "clubs": 2
   },
   {
@@ -300,13 +305,6 @@
     "team": "Barcelona",
     "city": "Lisbon",
     "page": "barca-in-lisbon.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Barcelona",
-    "city": "Los Angeles",
-    "page": "barca-in-los-angeles.html",
     "clubs": 1,
     "noindex": true
   },
