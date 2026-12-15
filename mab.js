@@ -30,7 +30,8 @@
       legendBlue: "Blue: official supporters club / peña",
       legendGray: "Grey: sports bar",
       legendGreen: "Green: confirmed for the selected match or this round",
-      typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search"
+      typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
+      approx: "approximate location"
     },
     es: {
       confirmed: "Confirmado", pena: "Peña oficial", bar: "Bar deportivo",
@@ -49,7 +50,8 @@
       legendBlue: "Azul: peña oficial / supporters club",
       legendGray: "Gris: bar deportivo",
       legendGreen: "Verde: confirmado para el partido elegido o esta jornada",
-      typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar"
+      typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
+      approx: "ubicación aproximada"
     }
   };
   const t = (k, ...a) => { const v = T[LANG][k] !== undefined ? T[LANG][k] : T.en[k]; return typeof v === "function" ? v(...a) : v; };
@@ -130,6 +132,7 @@
       if (better) {
         v._src = b;
         v.address = b.address || v.address;
+        v.approx = !!b.approx;
         if (hasCoords(b)) { v.lat = b.lat; v.lng = b.lng; }
         v.maps = mapsUrl(b);
       }
@@ -250,7 +253,8 @@
     });
     [...v.sports].forEach((s) => tags.push(`<span class="tag">${esc(t("sportName")[s] || s)}</span>`));
     const dist = typeof v.near === "number" ? `<span class="mab-dist">${distLabel(v.near)}</span> · ` : "";
-    const where = (v.barrio ? `<strong>${esc(v.barrio)}</strong> · ` : "") + esc(v.address || v.city);
+    const where = (v.barrio ? `<strong>${esc(v.barrio)}</strong> · ` : "") + esc(v.address || v.city)
+      + (v.approx ? ` <span class="mab-approx">(${t("approx")})</span>` : "");
     const note = opts.notes !== false && (LANG === "es" ? (v.notesEs || "") : v.notes);
     return `
     <article class="card mab-card st-${st}" data-venue="${esc(v.key)}">
@@ -396,12 +400,39 @@
     return icons[st];
   }
 
+  // Base map: Stadia Maps (authorised by domain in the Stadia dashboard, no key in the code).
+  // If Stadia fails before any tile loads (domain not authorised, quota, outage), switch to OpenStreetMap.
+  const TILES = {
+    primary: ["https://tiles.stadiamaps.com/tiles/osm_bright/{z}/{x}/{y}{r}.png", {
+      maxZoom: 20,
+      attribution: '&copy; <a href="https://stadiamaps.com/" target="_blank" rel="noopener">Stadia Maps</a> &copy; <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
+    }],
+    fallback: ["https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
+    }]
+  };
+  let tilesFailed = false; // once Stadia fails on this page, later maps go straight to OpenStreetMap
+  function addTiles(map) {
+    if (tilesFailed) return L.tileLayer(...TILES.fallback).addTo(map);
+    const layer = L.tileLayer(...TILES.primary);
+    let loaded = false, errors = 0;
+    layer.on("tileload", () => { loaded = true; });
+    layer.on("tileerror", () => {
+      if (loaded || ++errors < 3) return;
+      tilesFailed = true;
+      map.removeLayer(layer);
+      L.tileLayer(...TILES.fallback).addTo(map);
+    });
+    return layer.addTo(map);
+  }
+
   // Draws the venues; returns { map, update(venues, ctx), you(lat, lng) }
   function drawMap(el, venues, ctx, opts) {
     if (typeof L === "undefined" || !el) return null;
     opts = opts || {};
     const map = L.map(el, { scrollWheelZoom: false });
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap" }).addTo(map);
+    addTiles(map);
     const layer = (typeof L.markerClusterGroup === "function" && opts.cluster !== false)
       ? L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 45, spiderfyOnMaxZoom: true })
       : L.layerGroup();
@@ -413,7 +444,8 @@
       pts.forEach((v) => {
         const s = state(v, c);
         const m = L.marker([v.lat, v.lng], { icon: iconFor(s), zIndexOffset: s === "green" ? 1000 : s === "blue" ? 500 : 0 });
-        m.bindPopup(`<strong>${esc(v.name)}</strong><br>${v.barrio ? esc(v.barrio) + " · " : ""}${esc(v.address || v.city)}`);
+        m.bindPopup(`<strong>${esc(v.name)}</strong><br>${v.barrio ? esc(v.barrio) + " · " : ""}${esc(v.address || v.city)}`
+          + (v.approx ? `<br><em>${t("approx")}</em>` : ""));
         layer.addLayer(m);
       });
       if (!fitted && pts.length) {
