@@ -15,9 +15,9 @@
   const T = {
     en: {
       confirmed: "Confirmed", pena: "Official club", bar: "Sports bar",
-      badgeConfirmed: "🟢 Confirmed", badgePena: "🔵 Official club", badgeBar: "⚪ Sports bar",
+      badgeConfirmed: "🟢 Confirmed", badgePena: "🔵 Official club", badgeBar: "⚪ Sports bar", badgeBarBlue: "🔵 Sports bar", badgePenaGrey: "⚪ Official club",
       tagBar: "🍺 Sports bar", clubsMeet: "Supporters clubs that meet here:",
-      all: "All", fConfirmed: "🟢 Confirmed today", fBars: "🍺 Sports bars", fPenas: "🛡️ Official clubs",
+      all: "All", onlyGreen: "🟢 Only green",
       sports: { football: "⚽ Football", nfl: "🏈 NFL", rugby: "🏉 Rugby", nba: "🏀 NBA" },
       sportName: { football: "Football", nfl: "NFL", rugby: "Rugby", nba: "NBA", cricket: "Cricket", tennis: "Tennis", f1: "F1", boxing: "Boxing", golf: "Golf", darts: "Darts", "ice hockey": "Ice hockey" },
       anyArea: "All neighbourhoods", searchPh: "Search by name or street…",
@@ -25,19 +25,19 @@
       more: (n) => n === 1 ? "See the 1 remaining venue" : "See the " + n + " remaining venues",
       none: "No venues match these filters.",
       map: "📍 Map", claim: "Run this venue? Confirm your matches →",
-      near: "Use my location", nearest: "Nearest first",
+      near: "Use my location", nearest: "Nearest first", inView: "in this map view",
       clubOf: (team) => team, you: "You",
-      legendBlue: "Blue: official supporters club / peña (when no match is selected)",
-      legendGray: "Grey: sports bar, or not confirmed for the selected match",
-      legendGreen: "Green: confirmed for the selected match or this round",
+      legendBlue: "All venues (pick a match)",
+      legendGray: "Not confirmed yet",
+      legendGreen: "Confirmed for the match",
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
-      approx: "approximate location"
+      approx: "approximate location", notConfirmed: "Match not yet confirmed by the venue"
     },
     es: {
       confirmed: "Confirmado", pena: "Peña oficial", bar: "Bar deportivo",
-      badgeConfirmed: "🟢 Confirmado", badgePena: "🔵 Peña oficial", badgeBar: "⚪ Bar deportivo",
+      badgeConfirmed: "🟢 Confirmado", badgePena: "🔵 Peña oficial", badgeBar: "⚪ Bar deportivo", badgeBarBlue: "🔵 Bar deportivo", badgePenaGrey: "⚪ Peña oficial",
       tagBar: "🍺 Bar deportivo", clubsMeet: "Peñas que se reúnen aquí:",
-      all: "Todos", fConfirmed: "🟢 Confirmados hoy", fBars: "🍺 Bares deportivos", fPenas: "🛡️ Peñas oficiales",
+      all: "Todos", onlyGreen: "🟢 Solo verdes",
       sports: { football: "⚽ Fútbol", nfl: "🏈 NFL", rugby: "🏉 Rugby", nba: "🏀 NBA" },
       sportName: { football: "Fútbol", nfl: "NFL", rugby: "Rugby", nba: "NBA", cricket: "Críquet", tennis: "Tenis", f1: "F1", boxing: "Boxeo", golf: "Golf", darts: "Dardos", "ice hockey": "Hockey sobre hielo" },
       anyArea: "Todos los barrios", searchPh: "Busca por nombre o calle…",
@@ -45,13 +45,13 @@
       more: (n) => n === 1 ? "Ver el local restante" : "Ver los " + n + " locales restantes",
       none: "Ningún local coincide con estos filtros.",
       map: "📍 Mapa", claim: "¿Gestionas este local? Confirma tus partidos →",
-      near: "Usar mi ubicación", nearest: "Más cercanos primero",
+      near: "Usar mi ubicación", nearest: "Más cercanos primero", inView: "en esta vista del mapa",
       clubOf: (team) => team, you: "Tú",
-      legendBlue: "Azul: peña oficial / supporters club (sin partido elegido)",
-      legendGray: "Gris: bar deportivo, o sin confirmar para el partido elegido",
-      legendGreen: "Verde: confirmado para el partido elegido o esta jornada",
+      legendBlue: "Todos los locales (elige partido)",
+      legendGray: "Sin confirmar todavía",
+      legendGreen: "Confirmado para el partido",
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
-      approx: "ubicación aproximada"
+      approx: "ubicación aproximada", notConfirmed: "Partido aún no confirmado por el local"
     }
   };
   const t = (k, ...a) => { const v = T[LANG][k] !== undefined ? T[LANG][k] : T.en[k]; return typeof v === "function" ? v(...a) : v; };
@@ -228,10 +228,13 @@
   }
 
   function state(v, ctx) {
-    if (isConfirmed(v, ctx || {})) return "green";
+    // Home and city pages with no match selected: every venue blue, no green
+    if (!ctx || (!(ctx.match && ctx.match.key) && !ctx.keys)) return "blue";
+    if (isConfirmed(v, ctx)) return "green";
     // With a match selected only green (confirmed / club of either team) or grey: other teams' clubs are not blue
     if (ctx && ctx.match && ctx.match.key) return "grey";
-    return v.kind === "pena" ? "blue" : "grey";
+    // No match selected: every venue blue (the card says whether it is a club or a sports bar)
+    return "blue";
   }
 
   // Approximate distance: "~350 m" under 1 km, "~1.2 km" under 10 km, "~14 km" beyond
@@ -244,7 +247,8 @@
   function card(v, ctx, opts) {
     opts = opts || {};
     const st = state(v, ctx);
-    const badge = st === "green" ? t("badgeConfirmed") : st === "blue" ? t("badgePena") : t("badgeBar");
+    const pena = v.kind === "pena";
+    const badge = st === "green" ? t("badgeConfirmed") : st === "grey" ? t(pena ? "badgePenaGrey" : "badgeBar") : t(pena ? "badgePena" : "badgeBarBlue");
     const tags = [];
     if (v.hasBar && v.kind === "pena") tags.push(`<span class="mab-tag bar">${t("tagBar")}</span>`);
     // Supporters clubs that meet at the venue, as a line of the card's description
@@ -268,6 +272,7 @@
       ${tags.length ? `<div class="tags">${tags.join("")}</div>` : ""}
       ${clubs.length ? `<p class="mab-clubs">🛡️ ${t("clubsMeet")} ${clubs.join(" · ")}</p>` : ""}
       ${note ? `<p class="mab-note">${esc(note)}</p>` : ""}
+      ${st === "grey" && ctx && ctx.match && ctx.match.key ? `<p class="mab-pending">${t("notConfirmed")}</p>` : ""}
       ${v.instagram ? `<p class="mab-ig"><a href="${igUrl(v.instagram)}" target="_blank" rel="noopener">@${esc(v.instagram)}</a></p>` : ""}
       <p class="mab-claim"><a href="${link("for-bars")}?venue=${encodeURIComponent(v.slug)}">${t("claim")}</a></p>
     </article>`;
@@ -283,15 +288,18 @@
 
   // 1 confirmed, 2 sports bars in the centre, 3 supporters clubs and the metropolitan area; nearest first inside each group
   // by: "state" (home) = 1 confirmed, 2 featured (when given), 3 official clubs, 4 sports bars; nearest first inside each group.
-  // user = true when "from" is the visitor's location: then 1 confirmed and 2 every other venue, both nearest first,
-  // and each card shows the approximate distance (v.near).
+  // user = true when "from" is the visitor's location: nearest first (with a match selected, 1 confirmed and 2 the rest,
+  // both nearest first), and each card shows the approximate distance (v.near).
   function order(venues, ctx, from, by, featured, user) {
     const c = from || centre(venues);
     venues.forEach((v) => {
       v.distance = c && v.lat != null ? km(c[0], c[1], v.lat, v.lng) : 9999;
       v.near = user && v.distance < 9000 ? v.distance : null;
     });
-    if (user) return venues.slice().sort((a, b) => (state(a, ctx) === "green" ? 0 : 1) - (state(b, ctx) === "green" ? 0 : 1) || a.distance - b.distance);
+    if (user) {
+      const rank = ctx && ctx.match && ctx.match.key ? (v) => (state(v, ctx) === "green" ? 0 : 1) : () => 0;
+      return venues.slice().sort((a, b) => rank(a) - rank(b) || a.distance - b.distance);
+    }
     const group = by === "state"
       ? (v) => { const s = state(v, ctx); return s === "green" ? 0 : (featured && featured.has(v.key) ? 1 : s === "blue" ? 2 : 3); }
       : (v) => state(v, ctx) === "green" ? 0 : (v.kind === "bar" && v.distance <= 8 ? 1 : 2);
@@ -302,7 +310,8 @@
   function mountList(el, venues, opts) {
     opts = opts || {};
     const pageSize = opts.pageSize || 18;
-    const st = { type: "all", sport: "", area: "", q: "", limit: pageSize, from: null };
+    // view: { inside(v), centre } when the list follows the map (home): only the venues in view, nearest to the centre first
+    const st = { type: "all", sport: "", area: "", q: "", limit: pageSize, from: null, view: null };
     let ctx = opts.ctx || {};
     const sportsPresent = ["football", "nfl", "rugby", "nba"].filter((s) => venues.some((v) => v.sports.has(s)));
     const areas = [...new Set(venues.map((v) => v.barrio).filter(Boolean))].sort((a, b) => a.localeCompare(b));
@@ -336,8 +345,10 @@
 
     function chips() {
       const base = venues.filter((v) => matchesBase(v));
-      const types = [["all", t("all")], ["confirmed", t("fConfirmed")], ["bar", t("fBars")], ["pena", t("fPenas")]];
+      // Colours already say club / bar / confirmed: the only type filter is "Only green", once a match is selected
+      const types = ctx.match && ctx.match.key ? [["all", t("all")], ["confirmed", t("onlyGreen")]] : [];
       const tbox = $('[data-f="type"]');
+      if (tbox) tbox.hidden = !types.length;
       if (tbox) tbox.innerHTML = types.map(([k, label]) => {
         const n = base.filter((v) => typeOk(v, k)).length;
         return `<button type="button" class="chip${st.type === k ? " on" : ""}" data-v="${k}" aria-pressed="${st.type === k}"${n || k === "all" || st.type === k ? "" : " disabled"}>${label} <span class="n">${n}</span></button>`;
@@ -353,17 +364,24 @@
     }
 
     function draw() {
-      const list = order(venues.filter((v) => matchesBase(v) && typeOk(v, st.type)), ctx, st.from, opts.orderBy, opts.featured, !!st.from);
+      if (!(ctx.match && ctx.match.key)) st.type = "all";
+      const all = venues.filter((v) => matchesBase(v) && typeOk(v, st.type));
+      const from = st.from || (st.view && st.view.centre);
+      const list = order(st.view ? all.filter(st.view.inside) : all, ctx, from, opts.orderBy, opts.featured, !!from);
+      if (!st.from) list.forEach((v) => { v.near = null; }); // distances on the cards only from the visitor's own location
       chips();
-      $(`#${uid}-count`).textContent = t("count", list.length) + (st.from ? " · " + t("nearest") : "");
+      $(`#${uid}-count`).textContent = t("count", list.length) + (st.view ? " " + t("inView") : "") + (from ? " · " + t("nearest") : "");
       $(`#${uid}-grid`).innerHTML = list.length ? list.slice(0, st.limit).map((v) => card(v, ctx, opts)).join("") : `<p class="mab-none">${t("none")}</p>`;
       const more = $(`#${uid}-more`);
       more.hidden = list.length <= st.limit;
       more.textContent = t("more", list.length - st.limit);
-      if (opts.onChange) opts.onChange(list, ctx);
+      // The map keeps every venue that passes the filters; only the cards follow the map view
+      if (opts.onChange) opts.onChange(all, ctx);
     }
 
-    el.addEventListener("click", (e) => {
+    // A list mounted again in the same element (home re-renders) drops the previous list's click handler
+    if (el._mabOff) el._mabOff();
+    const onClick = (e) => {
       const b = e.target.closest("button");
       if (!b || !el.contains(b)) return;
       const grp = b.parentElement && b.parentElement.dataset.f;
@@ -376,7 +394,9 @@
           draw();
         }, () => {}, { maximumAge: 600000, timeout: 15000 });
       }
-    });
+    };
+    el.addEventListener("click", onClick);
+    el._mabOff = () => el.removeEventListener("click", onClick);
     const area = $(`#${uid}-area`);
     if (area) area.addEventListener("change", () => { st.area = area.value; st.limit = pageSize; draw(); });
     const qIn = $(`#${uid}-q`);
@@ -388,6 +408,7 @@
       setType(type) { st.type = type; st.limit = pageSize; draw(); },
       setQuery(q) { st.q = q || ""; const i = $(`#${uid}-q`); if (i) i.value = st.q; st.limit = pageSize; draw(); },
       setFrom(p) { st.from = p; draw(); },
+      setView(view) { st.view = view || null; st.limit = pageSize; draw(); },
       redraw: draw
     };
   }
