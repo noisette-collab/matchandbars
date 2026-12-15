@@ -166,6 +166,8 @@
     return M.loadCluster().then(() => {
       mapApi = M.drawMap($("map"), pool(), ctx, { refit: false, maxZoom: 14 });
       if (mapApi && scope.kind === "all") mapApi.map.setView([30, 0], 2);
+      // The location may have arrived before the map: open straight on it
+      if (mapApi && scope.kind === "near") { fitNear(); if (!scope.approx) mapApi.you(scope.pos[0], scope.pos[1]); }
       if (mapApi) mapApi.map.on("moveend", syncView);
       if (list) list.redraw();
     });
@@ -215,20 +217,23 @@
     }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 300000 });
   });
 
-  // ---------- Start around the visitor, without asking: GPS only if already allowed, else the city from the IP ----------
-  async function locate() {
-    try {
-      const perm = navigator.permissions && navigator.geolocation ? await navigator.permissions.query({ name: "geolocation" }) : null;
-      if (perm && perm.state === "granted") {
-        const pos = await new Promise((ok, ko) => navigator.geolocation.getCurrentPosition(ok, ko, { timeout: 8000, maximumAge: 600000 }));
-        return { pos: [pos.coords.latitude, pos.coords.longitude] };
-      }
-    } catch (e) { /* fall back to the IP */ }
-    try {
-      const g = await fetch("/api/geo").then((r) => r.ok ? r.json() : {});
-      if (typeof g.lat === "number" && typeof g.lng === "number") return { pos: [g.lat, g.lng], city: g.city || "", approx: true };
-    } catch (e) { /* no location: world view with the featured venues */ }
-    return null;
+  // ---------- Start around the visitor, without asking ----------
+  // The approximate IP city (/api/geo) is asked as soon as the script runs and used as soon as it arrives. If the
+  // browser already allows the location, the GPS refines it when it comes (it can take seconds or fail: nothing waits)
+  const ipGeo = fetch("/api/geo").then((r) => r.ok ? r.json() : {}).catch(() => ({}));
+  function gps() {
+    if (!navigator.permissions || !navigator.geolocation) return Promise.resolve(null);
+    return navigator.permissions.query({ name: "geolocation" }).then((perm) => perm.state !== "granted" ? null : new Promise((ok) =>
+      navigator.geolocation.getCurrentPosition((p) => ok([p.coords.latitude, p.coords.longitude]), () => ok(null), { timeout: 10000, maximumAge: 600000 })
+    )).catch(() => null);
+  }
+  function goNear(pos, city, approx) {
+    // Only while the visitor has not searched, filtered or located themselves (the GPS may replace the IP city)
+    if (scope.kind !== "all" && !(scope.kind === "near" && scope.approx)) return;
+    if (!approx) userPos = pos;
+    scope = { kind: "near", pos, city, approx };
+    render(true);
+    if (mapApi && !approx) mapApi.you(pos[0], pos[1]);
   }
 
   // ---------- Match selector (optional) ----------
@@ -322,19 +327,14 @@
     const team = (params.get("team") || "").slice(0, 40), sport = (params.get("sport") || "").toLowerCase().slice(0, 20);
     if (team || sport) scope = { kind: "filter", city: cityOk ? c : "", team, sport };
     else if (cityOk) { scope = { kind: "city", city: c }; $("q").value = cityName(c); }
-    const where = scope.kind === "all" ? locate() : Promise.resolve(null);
+    if (scope.kind === "all") {
+      ipGeo.then((g) => { if (typeof g.lat === "number" && typeof g.lng === "number") goNear([g.lat, g.lng], g.city || "", true); });
+      gps().then((p) => { if (p) goNear(p, "", false); });
+    }
     initMatchSelector(fixtures);
     if (!params.get("match")) render(false);
     await initMap();
-    if (scope.kind !== "all" && mapApi) mapApi.refit(pool());
-    const loc = await where;
-    // Only if the visitor has not searched or located themselves meanwhile
-    if (loc && scope.kind === "all") {
-      if (!loc.approx) userPos = loc.pos;
-      scope = { kind: "near", pos: loc.pos, city: loc.city, approx: !!loc.approx };
-      render(true);
-      if (mapApi && !loc.approx) mapApi.you(loc.pos[0], loc.pos[1]);
-    }
+    if (scope.kind !== "all" && scope.kind !== "near" && mapApi) mapApi.refit(pool());
   }
 
   load();
