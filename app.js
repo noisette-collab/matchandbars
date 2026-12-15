@@ -143,12 +143,15 @@
     list.setView({ inside: (v) => v.lat != null && b.contains([v.lat, v.lng]), centre: [c.lat, c.lng] });
   }
 
-  // Around the visitor: their point plus the 10 nearest venues
+  // Around the visitor and centred on them: a radius that reaches their 3 nearest venues (at least 1.2 km, so a city
+  // centre opens at neighbourhood zoom); with nothing within 30 km, their point plus the 3 nearest venues
   function fitNear() {
-    const p = scope.pos;
-    const nearest = venues.filter((v) => v.lat != null)
-      .map((v) => [M.km(p[0], p[1], v.lat, v.lng), v]).sort((a, b) => a[0] - b[0]).slice(0, 10).map((x) => [x[1].lat, x[1].lng]);
-    mapApi.map.fitBounds(L.latLngBounds([p, ...nearest]).pad(0.15), { maxZoom: 13 });
+    const p = scope.pos, map = mapApi.map;
+    const d = venues.filter((v) => v.lat != null).map((v) => [M.km(p[0], p[1], v.lat, v.lng), v]).sort((a, b) => a[0] - b[0]);
+    const third = d.length > 2 ? d[2][0] : Infinity;
+    map.invalidateSize();
+    if (third <= 30) map.fitBounds(L.latLng(p[0], p[1]).toBounds(Math.max(1.2, third * 1.1) * 2000), { maxZoom: 15 });
+    else map.fitBounds(L.latLngBounds([p, ...d.slice(0, 3).map((x) => [x[1].lat, x[1].lng])]).pad(0.15), { maxZoom: 13 });
   }
 
   // ---------- Map: the main element, drawn as soon as the data is here ----------
