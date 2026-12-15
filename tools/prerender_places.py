@@ -57,7 +57,7 @@ SPORT_NAMES = {
 
 TX = {
     "en": {
-        "badgePena": "🔵 Official club", "badgeBar": "⚪ Sports bar", "tagBar": "🍺 Sports bar", "map": "📍 Map",
+        "badgePena": "🔵 Official club", "badgeBar": "⚪ Sports bar", "tagBar": "🍺 Sports bar", "clubsMeet": "Supporters clubs that meet here:", "map": "📍 Map",
         "claim": "Run this venue? Confirm your matches →",
         "allIn": "All sports bars and supporters clubs in {city}", "ldCity": "Sports bars in {city}",
         "bigMatches": "Big matches: where to watch", "whereTeamIn": "Where to watch your team in {city}: ",
@@ -72,7 +72,7 @@ TX = {
         "legal": "Legal notice, privacy and image credits",
     },
     "es": {
-        "badgePena": "🔵 Peña oficial", "badgeBar": "⚪ Bar deportivo", "tagBar": "🍺 Bar deportivo", "map": "📍 Mapa",
+        "badgePena": "🔵 Peña oficial", "badgeBar": "⚪ Bar deportivo", "tagBar": "🍺 Bar deportivo", "clubsMeet": "Peñas que se reúnen aquí:", "map": "📍 Mapa",
         "claim": "¿Gestionas este local? Confirma tus partidos →",
         "allIn": "Todos los bares deportivos y peñas de {city}", "ldCity": "Bares deportivos en {city}",
         "bigMatches": "Grandes partidos: dónde verlos", "whereTeamIn": "Dónde ver a tu equipo en {city}: ",
@@ -206,7 +206,6 @@ def group_venues(records):
         if not v["bestFor"] and b.get("bestFor"):
             v["bestFor"] = b["bestFor"]
         v["featured"] = v["featured"] or bool(b.get("featured"))
-        v["grey_base"] = v.get("grey_base") or b.get("baseState") == "grey"
         for k in b.get("confirmedMatches") or []:
             if k not in v["confirmedMatches"]:
                 v["confirmedMatches"].append(k)
@@ -235,22 +234,21 @@ def club_label(c):
     return c["name"] or c["team"]
 
 
-def venue_card(v, lang, team=None):
-    # baseState "grey": grey instead of blue, except on its own club's team-in-city page
-    grey = v.get("grey_base") and not (team and any(c["team"] == team for c in v["clubs"]))
-    st = "blue" if v["kind"] == "pena" and not grey else "grey"
+def venue_card(v, lang):
+    st = "blue" if v["kind"] == "pena" else "grey"
     badge = tx(lang, "badgePena") if st == "blue" else tx(lang, "badgeBar")
     tags = []
     if v["has_bar"] and v["kind"] == "pena":
         tags.append(f'<span class="mab-tag bar">{tx(lang, "tagBar")}</span>')
-    seen = set()
+    # Supporters clubs that meet at the venue, as a line of the card's description
+    seen, clubs = set(), []
     for c in v["clubs"]:
         label = club_label(c)
         if not label or label in seen:
             continue
         seen.add(label)
         page = TEAM_PAGES.get(c["team"])
-        tags.append(f'<a class="mab-tag club" href="{page}">🛡️ {esc(label)}</a>' if page else f'<span class="mab-tag club">🛡️ {esc(label)}</span>')
+        clubs.append(f'<a href="{page}">{esc(label)}</a>' if page else esc(label))
     tags += [f'<span class="tag">{esc(SPORT_NAMES[lang].get(s, s))}</span>' for s in v["sports"]]
     where = (f"<strong>{esc(v['barrio'])}</strong> · " if v["barrio"] else "") + esc(v["address"] or v["city"])
     note = v["notesEs"] if lang == "es" else v["notes"]
@@ -259,6 +257,7 @@ def venue_card(v, lang, team=None):
             f'\n      <div class="mab-head"><h3>{esc(v["name"])}</h3><span class="mab-badge st-{st}">{badge}</span></div>'
             f'\n      <p class="meta">{where} · <a class="mab-maplink" href="{esc(v["maps"])}" target="_blank" rel="noopener">{tx(lang, "map")}</a></p>'
             + (f'\n      <div class="tags">{"".join(tags)}</div>' if tags else "")
+            + (f'\n      <p class="mab-clubs">🛡️ {tx(lang, "clubsMeet")} {" · ".join(clubs)}</p>' if clubs else "")
             + (f'\n      <p class="mab-note">{esc(note)}</p>' if note else "")
             + ig
             + f'\n      <p class="mab-claim"><a href="for-bars.html?venue={quote(v["slug"])}">{tx(lang, "claim")}</a></p>'
@@ -609,7 +608,7 @@ def main():
             all_link = CITY_PAGES.get(city) or ("/es/" if lang == "es" else "/") + "?city=" + quote(city)
             inner = (match_links(match_pages, lambda x: x["city"] == city and team in x["teams"], False, lang)
                      + f'\n    <div class="section-head"><h2>{esc(tx(lang, "clubsOfIn", label=label, word=word, city=cn))}</h2><p>{len(clubs)}</p></div>'
-                     f'\n    <div class="grid">' + "".join(venue_card(v, lang, team) for v in clubs) + "\n    </div>"
+                     f'\n    <div class="grid">' + "".join(venue_card(v, lang) for v in clubs) + "\n    </div>"
                      + (f'\n    <div class="section-head"><h2>{esc(tx(lang, "barsNear", label=label, city=cn))}</h2><p>{tx(lang, "xOfY", x=len(shown), y=len(others))}</p></div>'
                         f'\n    <div class="grid">' + "".join(venue_card(v, lang) for v in shown) + "\n    </div>"
                         + (f'\n    <p><a href="{esc(all_link)}">{esc(tx(lang, "seeAll", n=len(others), city=cn))}</a></p>' if len(others) > len(shown) else "")

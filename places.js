@@ -298,7 +298,7 @@
       const names = FIXTURE_NAMES[team] || [team];
       const teamMatches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21);
       const matches = teamMatches.slice(0, 5);
-      const ctx = Object.assign(keysCtx(teamMatches), { team });
+      const ctx = keysCtx(teamMatches);
       const all = M.groupVenues(bars.filter(b => b.city === city));
       const clubKeys = new Set(clubRecs.map(b => b.venue || b.id));
       const clubs = all.filter(v => clubKeys.has(v.key));
