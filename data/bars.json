@@ -11493,7 +11493,7 @@
     "team": "Newcastle",
     "community": false,
     "confirmedMatches": [
-      "2026-12-06|Newcastle|Sunderland", "2026-12-12|Ipswich|Newcastle"]
+      "2026-12-06|Newcastle|Sunderland", "2026-12-12|Ipswich|Newcastle", "2026-12-19|Brentford|Newcastle"]
   },
   {
     "id": "newcastle-nagoya-hub-meieki",
@@ -22612,5 +22612,45 @@
     "isPena": false,
     "community": false,
     "confirmedMatches": ["2026-12-13|Crystal Palace|Manchester United"]
+  },
+  {
+    "id": "barca-la-saint-and-sinner",
+    "name": "Penya Blaugrana Los Angeles (Saint & Sinner)",
+    "city": "Los Angeles",
+    "zone": "North Hollywood",
+    "address": "10863 Magnolia Blvd, North Hollywood, CA 91601 (Saint & Sinner)",
+    "sports": ["football"],
+    "lat": 34.16499,
+    "lng": -118.36779,
+    "maps": "https://maps.google.com/?q=Saint+and+Sinner+10863+Magnolia+Blvd+North+Hollywood",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Barcelona matches",
+    "notes": "Official watch party of Penya Blaugrana Los Angeles at Saint & Sinner in North Hollywood for Real Zaragoza vs Barcelona (Copa del Rey) on Tue 15 Dec 2026, 12 PM LA time (doors 11:30 AM).",
+    "notesEs": "Quedada oficial de la Penya Blaugrana Los Angeles en Saint & Sinner, en North Hollywood, para el Real Zaragoza - Barcelona de Copa del Rey del martes 15 de diciembre de 2026, a las 12:00 hora de Los Ángeles (puertas a las 11:30).",
+    "source": "Instagram flyer (Penya Blaugrana Los Angeles); saintandsinnerbar.com; OpenStreetMap",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": ["2026-12-15|Real Zaragoza|Barcelona"]
+  },
+  {
+    "id": "niners-las-vegas-joeys-tavern",
+    "name": "North Vegas Faithfuls (Joey's Tavern)",
+    "city": "Las Vegas",
+    "zone": "Lone Mountain",
+    "address": "7081 W Craig Rd, Las Vegas, NV 89129 (Joey's Tavern)",
+    "sports": ["nfl"],
+    "lat": 36.24056,
+    "lng": -115.24972,
+    "maps": "https://maps.google.com/?q=Joey's+Tavern+7081+W+Craig+Rd+Las+Vegas",
+    "tags": ["nfl", "peña", "fan club"],
+    "bestFor": "San Francisco 49ers games",
+    "notes": "North Vegas Faithfuls, San Francisco 49ers fan club (est. 2010), watch party at Joey's Tavern for 49ers at Chargers on Thu 17 Dec 2026, 5:15 PM Las Vegas time.",
+    "notesEs": "North Vegas Faithfuls, peña de los San Francisco 49ers (fundada en 2010), organiza quedada en Joey's Tavern para el Chargers - 49ers del jueves 17 de diciembre de 2026, a las 17:15 hora de Las Vegas.",
+    "source": "Instagram flyer (North Vegas Faithfuls); Las Vegas Sun places; OpenStreetMap",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
   }
 ]
