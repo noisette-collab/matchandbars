@@ -400,39 +400,12 @@
     return icons[st];
   }
 
-  // Base map: Stadia Maps (authorised by domain in the Stadia dashboard, no key in the code).
-  // If Stadia fails before any tile loads (domain not authorised, quota, outage), switch to OpenStreetMap.
-  const TILES = {
-    primary: ["https://tiles.stadiamaps.com/tiles/osm_bright/{z}/{x}/{y}{r}.png", {
-      maxZoom: 20,
-      attribution: '&copy; <a href="https://stadiamaps.com/" target="_blank" rel="noopener">Stadia Maps</a> &copy; <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
-    }],
-    fallback: ["https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
-    }]
-  };
-  let tilesFailed = false; // once Stadia fails on this page, later maps go straight to OpenStreetMap
-  function addTiles(map) {
-    if (tilesFailed) return L.tileLayer(...TILES.fallback).addTo(map);
-    const layer = L.tileLayer(...TILES.primary);
-    let loaded = false, errors = 0;
-    layer.on("tileload", () => { loaded = true; });
-    layer.on("tileerror", () => {
-      if (loaded || ++errors < 3) return;
-      tilesFailed = true;
-      map.removeLayer(layer);
-      L.tileLayer(...TILES.fallback).addTo(map);
-    });
-    return layer.addTo(map);
-  }
-
   // Draws the venues; returns { map, update(venues, ctx), you(lat, lng) }
   function drawMap(el, venues, ctx, opts) {
     if (typeof L === "undefined" || !el) return null;
     opts = opts || {};
     const map = L.map(el, { scrollWheelZoom: false });
-    addTiles(map);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap" }).addTo(map);
     const layer = (typeof L.markerClusterGroup === "function" && opts.cluster !== false)
       ? L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 45, spiderfyOnMaxZoom: true })
       : L.layerGroup();
