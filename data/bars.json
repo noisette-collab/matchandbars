@@ -459,13 +459,15 @@
   {
     "id": "atletico-kilkenny-irish-pub-berlin",
     "name": "Kilkenny Irish Pub (Atlético fans Berlin)",
+    "venue": "berlin-kilkenny-irish-pub",
+    "venueName": "Kilkenny Irish Pub",
     "city": "Berlin",
     "zone": "Europe",
     "barrio": "Mitte",
     "address": "Am Zwirngraben 17-20 (Hackescher Markt), 10178 Berlin",
     "sports": ["football"],
-    "lat": 52.52244,
-    "lng": 13.40156,
+    "lat": 52.522444,
+    "lng": 13.401561,
     "maps": "https://maps.google.com/?q=Kilkenny+Irish+Pub+Hackescher+Markt+Berlin",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Atlético Madrid matches",
@@ -633,6 +635,8 @@
   {
     "id": "atletico-fattys-irish-pub-dusseldorf",
     "name": "Fattys Irish Pub (Atlético fans Düsseldorf)",
+    "venue": "dusseldorf-fatty-s-irish-pub",
+    "venueName": "Fatty's Irish Pub",
     "city": "Düsseldorf",
     "zone": "Europe",
     "address": "Hunsrückenstraße 13, 40213 Düsseldorf",
@@ -1968,14 +1972,16 @@
   {
     "id": "everton-blarney-berlin",
     "name": "Blarney Irish Pub (German Toffees Berlin)",
+    "venue": "berlin-blarney-pub",
+    "venueName": "Blarney Pub",
     "city": "Berlin",
     "zone": "Europe",
     "barrio": "Kreuzberg",
-    "address": "Mehringdamm 64, 10961 Berlin",
+    "address": "Methfesselstraße 4, 10965 Berlin (Blarney Pub)",
     "sports": ["football"],
-    "lat": 52.49088,
-    "lng": 13.38586,
-    "maps": "https://maps.google.com/?q=Blarney+Irish+Pub+Mehringdamm+64+Berlin",
+    "lat": 52.4895,
+    "lng": 13.38535,
+    "maps": "https://maps.google.com/?q=Blarney+Pub,+Methfesselstra%C3%9Fe+4,+10965+Berlin",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Everton matches",
     "notes": "Recommended Kreuzberg pub for German Toffees watch parties.",
@@ -5870,14 +5876,16 @@
 },
 {
   "id": "dus-irish-pub-bei-fatty",
-  "name": "Irish Pub bei Fatty",
+  "name": "Fatty's Irish Pub",
+  "venue": "dusseldorf-fatty-s-irish-pub",
+  "venueName": "Fatty's Irish Pub",
   "city": "Düsseldorf",
   "zone": "Altstadt",
-  "address": "Hunsrückstraße 13, 40213 Düsseldorf",
+  "address": "Hunsrückenstraße 13, 40213 Düsseldorf",
   "sports": ["football"],
-  "lat": 51.2240,
-  "lng": 6.7710,
-  "maps": "https://maps.google.com/?q=Irish+Pub+bei+Fatty+Hunsrückstraße+13+Düsseldorf",
+  "lat": 51.22672,
+  "lng": 6.77528,
+  "maps": "https://maps.google.com/?q=Fatty%27s+Irish+Pub,+Hunsr%C3%BCckenstra%C3%9Fe+13,+40213+D%C3%BCsseldorf",
   "tags": ["football", "sports bar"],
   "bestFor": "football",
   "notes": "Altstadt pub with big screens for British football.",
@@ -7113,17 +7121,19 @@
   {
     "id": "ber-kilkenny",
     "name": "Kilkenny Irish Pub",
+    "venue": "berlin-kilkenny-irish-pub",
+    "venueName": "Kilkenny Irish Pub",
     "city": "Berlin",
     "zone": "Mitte",
     "barrio": "Mitte",
-    "address": "Am Zwirngraben (S-Bahnhof Hackescher Markt), 10178 Berlin",
+    "address": "Am Zwirngraben 17-20 (S-Bahnhof Hackescher Markt), 10178 Berlin",
     "sports": [
       "football",
       "rugby"
     ],
-    "lat": 52.521,
-    "lng": 13.3955,
-    "maps": "https://maps.google.com/?q=Kilkenny+Irish+Pub+Am+Zwirngraben+10178+Berlin",
+    "lat": 52.522444,
+    "lng": 13.401561,
+    "maps": "https://maps.google.com/?q=Kilkenny+Irish+Pub,+Am+Zwirngraben+17-20,+10178+Berlin",
     "tags": [
       "football",
       "rugby"
@@ -7187,7 +7197,7 @@
     "city": "Berlin",
     "zone": "Kreuzberg",
     "barrio": "Kreuzberg",
-    "address": "Methfesselstraße 4, Berlin (Kreuzberg)",
+    "address": "Methfesselstraße 4, 10965 Berlin (Kreuzberg)",
     "sports": [
       "football"
     ],
@@ -11754,16 +11764,18 @@
   },
   {
     "id": "fra-3",
-    "name": "O'Reilly's Frankfurt",
+    "name": "O'Reilly's Irish Pub",
+    "venue": "frankfurt-o-reilly-s-irish-pub",
+    "venueName": "O'Reilly's Irish Pub",
     "city": "Frankfurt",
     "zone": "City Centre",
-    "address": "Zeil area",
+    "address": "Am Hauptbahnhof 4, 60329 Frankfurt am Main",
     "sports": [
       "football"
     ],
-    "lat": 50.1155,
-    "lng": 8.6842,
-    "maps": "https://maps.google.com/?q=O'Reilly's+Frankfurt",
+    "lat": 50.10657,
+    "lng": 8.66564,
+    "maps": "https://maps.google.com/?q=O%27Reilly%27s+Irish+Pub,+Am+Hauptbahnhof+4,+60329+Frankfurt+am+Main",
     "tags": [
       "football"
     ],
@@ -16049,13 +16061,13 @@
     "city": "Madrid",
     "zone": "Malasaña",
     "barrio": "Centro",
-    "address": "Corredera Alta de San Pablo, 20 – 28004 Madrid",
+    "address": "Calle de San Vicente Ferrer, 3, 28004 Madrid",
     "sports": [
       "football"
     ],
-    "lat": 40.42548,
-    "lng": -3.70186,
-    "maps": "https://maps.google.com/?q=Triskel+Tavern+Corredera+Alta+de+San+Pablo,+20+–+28004+Madrid",
+    "lat": 40.4255,
+    "lng": -3.70155,
+    "maps": "https://maps.google.com/?q=Triskel+Tavern,+Calle+de+San+Vicente+Ferrer+3,+28004+Madrid",
     "tags": [
       "football"
     ],
@@ -17024,7 +17036,7 @@
     "city": "London",
     "zone": "Covent Garden",
     "barrio": "Covent Garden",
-    "address": "50 Earlham Street, London WC2H 9LA",
+    "address": "50 Earlham Street, London WC2H 9LJ",
     "sports": [
       "football"
     ],
