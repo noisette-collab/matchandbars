@@ -18,6 +18,9 @@ Directorio de bares deportivos y peñas (www.matchandbars.com). Web estática de
 - Respetar el estilo existente (indentación de 2 espacios, comillas, estilos inline donde ya los hay).
 
 ### 3. Rutas y enlaces
+- **URL canónica (una por entidad e idioma):** `https://www.matchandbars.com/{slug}` sin `.html` ni barra final; home `/`. Español: `/es/{slug}`, home `/es`. `vercel.json` (`cleanUrls` + `trailingSlash: false` + `redirects`) redirige con 301/308 `/{slug}.html`, `/{slug}/`, `/index(.html)`, `/es/` y los alias (`/mancity`, `/mancity-in-:city`, plantillas `*base`/`*patron`, partidos pasados). Ciudad y equipo son entidades distintas (`/barcelona` ≠ `/barca`, `/madrid` ≠ `/realmadrid`, `/manchester` ≠ `/manchester-city`, `/liverpool-city` ≠ `/liverpool`): no se redirigen entre sí.
+- Enlaces internos siempre en forma canónica (`/barcelona`, `/es/barcelona`, `/es`). Los generadores pueden escribir `barcelona.html`: `tools/prerender_places.py › canonical_links()` (último paso del pipeline) los reescribe en todas las páginas. En JS, usar `MAB.link()`.
+- Cada página indexable lleva `<link rel="canonical">` = su URL canónica, `og:url` igual y, si tiene versión en el otro idioma, `hreflang` en/es/x-default. El sitemap solo lista URLs canónicas.
 - Recursos propios con rutas relativas o absolutas al sitio: `logo.jpg`, `/logo.jpg`, `styles.css`, `data/bars.json`, `images/…`.
 - Recursos externos siempre `https://`. **Nunca `http://`** (contenido mixto). Si un sitio externo no admite `https://`, quitar el enlace en lugar de usar `http://`.
 - Las rutas `fetch()` y los scripts propios van absolutos a la raíz (`/data/bars.json`, `/data/fixtures.json`, `/mab.js`), para que funcionen igual en `/es/`.

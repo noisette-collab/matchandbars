@@ -122,7 +122,7 @@ def translate_page(text, mem, missing, page):
 
 
 def es_url(slug):
-    return f"{SITE}/es/" + ("" if slug == "index" else slug)
+    return f"{SITE}/es" + ("" if slug == "index" else "/" + slug)
 
 
 def en_url(slug):
@@ -141,7 +141,7 @@ SWITCH = re.compile(r'\s*<div class="langs"[^>]*>.*?</div>', re.S)
 
 def switcher(slug, lang, has_es):
     en = "/" + ("" if slug == "index" else slug)
-    es = "/es/" + ("" if slug == "index" or not has_es else slug)
+    es = "/es" + ("" if slug == "index" or not has_es else "/" + slug)
     on = ' class="active" aria-current="true"'
     label = "Idioma" if lang == "es" else "Language"
     return (f'\n        <div class="langs" aria-label="{label}">'
@@ -174,9 +174,9 @@ def localize_links(text, es_set):
 
     def page_link(m):
         name, rest = m.group(2), m.group(3) or ""
-        return m.group(1) + (f"/es/{'' if name == 'index' else name}" if name in es_set else f"/{name}") + rest + '"'
+        return m.group(1) + (("/es" if name == "index" else f"/es/{name}") if name in es_set else ("/" if name == "index" else f"/{name}")) + rest + '"'
     text = re.sub(r'(href=")([a-z0-9-]+)\.html([?#][^"]*)?"', page_link, text)
-    text = re.sub(r'href="/(\?[^"]*|#[^"]*)?"', lambda m: f'href="/es/{m.group(1) or ""}"', text)
+    text = re.sub(r'href="/(\?[^"]*|#[^"]*)?"', lambda m: f'href="/es{m.group(1) or ""}"', text)
     text = re.sub(r'(fetch\(\s*["\'])(data/)', r"\1/data/", text)
     return text
 

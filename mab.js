@@ -59,8 +59,10 @@
   // Pages that exist in both languages: links stay in the visitor's language
   function link(page) {
     if (!page || /^(https?:|mailto:|tel:|#|\/\?)/.test(page)) return page;
-    const clean = String(page).replace(/^\//, "").replace(/\.html(?=$|[?#])/, "");
-    return LANG === "es" ? "/es/" + clean : "/" + clean;
+    const clean = String(page).replace(/^\//, "").replace(/\.html(?=$|[?#])/, "").replace(/^index(?=$|[?#])/, "");
+    // Canonical URLs: no .html, no trailing slash (home "/" and "/es")
+    if (LANG === "es") return clean ? "/es/" + clean : "/es";
+    return "/" + clean;
   }
 
   const TEAM_PAGES = {

@@ -257,7 +257,7 @@ def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played,
                    if played else "")
     out = TEMPLATE.format(
         title=esc(title), desc=esc(desc), slug=slug,
-        header=re.sub(r'<div class="langs"[^>]*>.*?</div>', f'<div class="langs" aria-label="Language"><a href="/{slug}" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/" hreflang="es" lang="es">ES</a></div>', HEADER, flags=re.S),
+        header=re.sub(r'<div class="langs"[^>]*>.*?</div>', f'<div class="langs" aria-label="Language"><a href="/{slug}" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es" hreflang="es" lang="es">ES</a></div>', HEADER, flags=re.S),
         robots="" if indexable else '\n  <meta name="robots" content="noindex, follow" />',
         event_ld=json.dumps(event, ensure_ascii=False).replace("</", "<\\/"),
         competition=esc(comp), when=esc(local_when(m, city)), home=esc(home), away=esc(away), city=esc(city),

@@ -610,7 +610,7 @@ def main():
             ref = next((v for v in clubs if v["lat"] is not None), None)
             others = order_venues(others, (ref["lat"], ref["lng"]) if ref else None)
             shown = sorted(others, key=lambda v: (not announced_team(v, match_pages, team), v["distance"]))[:OTHERS_SHOWN]
-            all_link = CITY_PAGES.get(city) or ("/es/" if lang == "es" else "/") + "?city=" + quote(city)
+            all_link = CITY_PAGES.get(city) or ("/es?city=" if lang == "es" else "/?city=") + quote(city)
             inner = (match_links(match_pages, lambda x: x["city"] == city and team in x["teams"], False, lang)
                      + f'\n    <div class="section-head"><h2>{esc(tx(lang, "clubsOfIn", label=label, word=word, city=cn))}</h2><p>{len(clubs)}</p></div>'
                      f'\n    <div class="grid">' + "".join(venue_card(v, lang) for v in clubs) + "\n    </div>"
@@ -665,6 +665,48 @@ def main():
         if new != text:
             page.write_text(new, encoding="utf-8")
             print(f"{page.relative_to(ROOT)}: {len(items)}")
+    canonical_links()
+
+
+# ---------- Canonical internal links ----------
+# Convention (see CLAUDE.md): https://www.matchandbars.com/{slug} without .html and without a trailing slash,
+# home "/"; Spanish /es/{slug}, home "/es". vercel.json redirects the other forms (cleanUrls + trailingSlash: false).
+# Every generator may write "barcelona.html" style links; this last pass rewrites them on every page.
+PAGE_HREF = re.compile(r'(href=")(/?)(?:(es)/)?([a-z0-9][a-z0-9-]*)\.html((?:[?#][^"]*)?)(")')
+ES_HOME = re.compile(r'(href=")/es/((?:[?#][^"]*)?)(")')
+ES_HOME_URL = re.compile(r'(https://www\.matchandbars\.com/es)/(?=["<\s])')
+
+
+def clean_href(lang, has_es, absolute, es_prefix, slug, rest):
+    """Clean URL for a link to {slug}.html written on a page in `lang`."""
+    to_es = es_prefix == "es" or (lang == "es" and not absolute and has_es(slug))
+    if slug == "index":
+        return ("/es" if to_es else "/") + rest
+    return ("/es/" if to_es else "/") + slug + rest
+
+
+def canonical_links():
+    en = {p.stem for p in ROOT.glob("*.html")}
+    es = {p.stem for p in (ROOT / "es").glob("*.html")}
+    changed = 0
+    for page in sorted(ROOT.glob("*.html")) + sorted((ROOT / "es").glob("*.html")):
+        if "base" in page.name or "patron" in page.name:
+            continue
+        text = page.read_text(encoding="utf-8")
+        lang = page_lang(text)
+
+        def fix(m):
+            slug = m.group(4)
+            if slug not in en and slug not in es:
+                return m.group(0)
+            return m.group(1) + clean_href(lang, es.__contains__, m.group(2) == "/", m.group(3), slug, m.group(5)) + m.group(6)
+        new = PAGE_HREF.sub(fix, text)
+        new = ES_HOME.sub(lambda m: m.group(1) + "/es" + m.group(2) + m.group(3), new)
+        new = ES_HOME_URL.sub(r"\1", new)
+        if new != text:
+            page.write_text(new, encoding="utf-8")
+            changed += 1
+    print(f"canonical links: {changed} pages updated")
 
 
 if __name__ == "__main__":

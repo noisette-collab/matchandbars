@@ -149,7 +149,7 @@
   }
 
   function matchLink(m, city) {
-    return (LANG === "es" ? "/es/" : "/") + "?" + (city ? "city=" + encodeURIComponent(city) + "&" : "") + "match=" + encodeURIComponent(m.date + "|" + m.home + "|" + m.away);
+    return (LANG === "es" ? "/es?" : "/?") + (city ? "city=" + encodeURIComponent(city) + "&" : "") + "match=" + encodeURIComponent(m.date + "|" + m.home + "|" + m.away);
   }
 
   function matchList(list, city) {
@@ -234,7 +234,7 @@
       const venues = M.groupVenues(records);
       const teams = [...new Set(records.filter(b => b.isPena && b.team).map(b => b.team))];
       const matches = upcoming(fixtures, m => m.highlight || teams.includes(m.home) || teams.includes(m.away), 7).slice(0, 8);
-      const cityLink = (LANG === "es" ? "/es/" : "/") + "?city=" + encodeURIComponent(city);
+      const cityLink = (LANG === "es" ? "/es?city=" : "/?city=") + encodeURIComponent(city);
       box.innerHTML = `
         <div class="section-head"><h2>${tx("allIn", esc(cityName(city)))}</h2><p>${venues.length}</p></div>
         <div id="mab-map" class="map"></div>
@@ -307,7 +307,7 @@
       const ref = clubs.find(v => v.lat != null);
       const shown = M.order(others, ctx, ref ? [ref.lat, ref.lng] : null).slice(0, OTHERS_SHOWN);
       const teamPage = M.TEAM_PAGES[team], cityPage = CITY_PAGES[city];
-      const allLink = cityPage ? M.link(cityPage) : (LANG === "es" ? "/es/" : "/") + "?city=" + encodeURIComponent(city);
+      const allLink = cityPage ? M.link(cityPage) : (LANG === "es" ? "/es?city=" : "/?city=") + encodeURIComponent(city);
       box.innerHTML = `
         ${matchPageChips(matchPages, x => x.city === city && (x.teams || []).includes(team), false)}
         ${matches.length ? `<h2>${tx("nextMatches", esc(label))}</h2>${matchList(matches, city)}` : ""}
