@@ -203,6 +203,7 @@
     setStatus(tx("geoAsk"));
     navigator.geolocation.getCurrentPosition((pos) => {
       userPos = [pos.coords.latitude, pos.coords.longitude];
+      remember(userPos, "");
       $("q").value = "";
       scope = { kind: "near", pos: userPos };
       setStatus(tx("geoOk"));
@@ -226,6 +227,17 @@
     return navigator.permissions.query({ name: "geolocation" }).then((perm) => perm.state !== "granted" ? null : new Promise((ok) =>
       navigator.geolocation.getCurrentPosition((p) => ok([p.coords.latitude, p.coords.longitude]), () => ok(null), { timeout: 10000, maximumAge: 600000 })
     )).catch(() => null);
+  }
+  // The last location (GPS or IP city) is kept only in this browser (localStorage, 30 days), so the next visit
+  // opens on it at once, even if the IP lookup is blocked or the GPS is slow
+  function remember(pos, city) {
+    try { localStorage.setItem("mab-pos", JSON.stringify({ lat: pos[0], lng: pos[1], city: city || "", t: Date.now() })); } catch (e) { /* private mode */ }
+  }
+  function recall() {
+    try {
+      const s = JSON.parse(localStorage.getItem("mab-pos") || "null");
+      return s && typeof s.lat === "number" && typeof s.lng === "number" && Date.now() - s.t < 30 * 864e5 ? s : null;
+    } catch (e) { return null; }
   }
   function goNear(pos, city, approx) {
     // Only while the visitor has not searched, filtered or located themselves (the GPS may replace the IP city)
@@ -328,8 +340,14 @@
     if (team || sport) scope = { kind: "filter", city: cityOk ? c : "", team, sport };
     else if (cityOk) { scope = { kind: "city", city: c }; $("q").value = cityName(c); }
     if (scope.kind === "all") {
-      ipGeo.then((g) => { if (typeof g.lat === "number" && typeof g.lng === "number") goNear([g.lat, g.lng], g.city || "", true); });
-      gps().then((p) => { if (p) goNear(p, "", false); });
+      const last = recall();
+      if (last) goNear([last.lat, last.lng], last.city, true);
+      ipGeo.then((g) => {
+        if (last || typeof g.lat !== "number" || typeof g.lng !== "number") return;
+        goNear([g.lat, g.lng], g.city || "", true);
+        remember([g.lat, g.lng], g.city || "");
+      });
+      gps().then((p) => { if (p) { goNear(p, "", false); remember(p, ""); } });
     }
     initMatchSelector(fixtures);
     if (!params.get("match")) render(false);
