@@ -40,6 +40,7 @@
       cityGuides: "City guides: ",
       inYourCity: (l) => `Where to watch ${l} in your city`,
       whereIn: (l) => `Where to watch ${l} in: `,
+      otherFans: (c) => `Other fans in ${c}: `,
       barsNear: (l, c) => `Sports bars near the ${l} clubs in ${c}`,
       xOfY: (x, y) => `${x} of ${y}`,
       seeAll: (n, c) => `See all ${n} sports bars in ${c}`,
@@ -61,6 +62,7 @@
       cityGuides: "Guías de ciudad: ",
       inYourCity: (l) => `Dónde ver al ${l} en tu ciudad`,
       whereIn: (l) => `Dónde ver al ${l} en: `,
+      otherFans: (c) => `Otras aficiones en ${c}: `,
       barsNear: (l, c) => `Bares deportivos cerca de las peñas del ${l} en ${c}`,
       xOfY: (x, y) => `${x} de ${y}`,
       seeAll: (n, c) => `Ver los ${n} bares deportivos de ${c}`,
@@ -187,26 +189,6 @@
     document.head.appendChild(s);
   }
 
-  // schema.org SportsEvent for the matches listed on the page (match day only: data/fixtures.json has no time zone)
-  function addEventsJsonLd(matches) {
-    if (!matches.length) return;
-    const data = {
-      "@context": "https://schema.org",
-      "@graph": matches.map(m => ({
-        "@type": "SportsEvent", "name": m.home + " vs " + m.away, "startDate": m.date,
-        "eventStatus": "https://schema.org/EventScheduled",
-        "sport": m.competition === "NFL" ? "American football" : "Football",
-        "description": (m.competition ? m.competition + ": " : "") + m.home + " vs " + m.away,
-        "homeTeam": { "@type": "SportsTeam", "name": m.home }, "awayTeam": { "@type": "SportsTeam", "name": m.away },
-        "competitor": [{ "@type": "SportsTeam", "name": m.home }, { "@type": "SportsTeam", "name": m.away }]
-      }))
-    };
-    const s = document.createElement("script");
-    s.type = "application/ld+json";
-    s.textContent = JSON.stringify(data);
-    document.head.appendChild(s);
-  }
-
   // Context for "bars that announced one of these matches" (team pages): green for those bars only
   function keysCtx(matches) {
     return { keys: new Set(matches.map(m => m.date + "|" + m.home + "|" + m.away)) };
@@ -236,6 +218,7 @@
       const matches = upcoming(fixtures, m => m.highlight || teams.includes(m.home) || teams.includes(m.away), 7).slice(0, 8);
       const cityLink = (LANG === "es" ? "/es?city=" : "/?city=") + encodeURIComponent(city);
       box.innerHTML = `
+        ${M.mapCta({ city }, M.t("ctaCity", cityName(city)))}
         <div class="section-head"><h2>${tx("allIn", esc(cityName(city)))}</h2><p>${venues.length}</p></div>
         <div id="mab-map" class="map"></div>
         ${M.legend()}
@@ -251,7 +234,6 @@
           }).join(" · ")}</p>` : ""}`;
       mapAndList(box, venues, {}, { pageSize: 18 });
       addJsonLd(tx("ldCity", city), venues);
-      addEventsJsonLd(matches);
     }).catch(() => {});
   }
 
@@ -265,6 +247,7 @@
       const matches = teamMatches.slice(0, 5);
       const cities = [...new Set(records.map(b => b.city))].filter(c => CITY_PAGES[c]);
       box.innerHTML = `
+        ${M.mapCta({ team }, M.t("ctaTeam", label))}
         ${teamCityChips(teamCity, team, label)}
         ${matchPageChips(matchPages, x => (x.teams || []).includes(team), true)}
         ${matches.length ? `<h2>${tx("nextMatches", esc(label))}</h2>${matchList(matches, "")}` : ""}
@@ -275,7 +258,6 @@
         ${cities.length ? `<p>${tx("cityGuides")}${cities.map(c => `<a href="${M.link(CITY_PAGES[c])}">${esc(cityName(c))}</a>`).join(" · ")}</p>` : ""}`;
       mapAndList(box, venues, keysCtx(teamMatches), { pageSize: 24, types: false });
       addJsonLd(label + " " + clubWord(team), venues);
-      addEventsJsonLd(matches);
     }).catch(() => {});
   }
 
@@ -290,6 +272,13 @@
     const pages = teamCity.filter(x => x.team === team);
     if (!pages.length) return "";
     return `<p>${tx("whereIn", esc(label))}${pages.map(x => `<a href="${M.link(x.page)}">${esc(cityName(x.city))}</a>`).join(" · ")}</p>`;
+  }
+
+  // Indexable pages of the other teams in the same city (same block as tools/prerender_places.py › other_fans)
+  function otherFans(teamCity, team, city) {
+    const pages = teamCity.filter(x => x.city === city && x.team !== team && !x.noindex).sort((a, b) => b.clubs - a.clubs);
+    if (!pages.length) return "";
+    return `<p class="other-fans">${tx("otherFans", esc(cityName(city)))}${pages.map(x => `<a href="${M.link(x.page)}">${esc(x.team)}</a>`).join(" · ")}</p>`;
   }
 
   function renderTeamCity(box, team, label, city) {
@@ -309,6 +298,7 @@
       const teamPage = M.TEAM_PAGES[team], cityPage = CITY_PAGES[city];
       const allLink = cityPage ? M.link(cityPage) : (LANG === "es" ? "/es?city=" : "/?city=") + encodeURIComponent(city);
       box.innerHTML = `
+        ${M.mapCta({ city, team }, M.t("ctaTeamCity", label, cityName(city)))}
         ${matchPageChips(matchPages, x => x.city === city && (x.teams || []).includes(team), false)}
         ${matches.length ? `<h2>${tx("nextMatches", esc(label))}</h2>${matchList(matches, city)}` : ""}
         <div class="section-head"><h2>${tx("clubsOfIn", esc(label), clubWord(team), esc(cityName(city)))}</h2><p>${clubs.length}</p></div>
@@ -319,10 +309,10 @@
         <div class="grid">${shown.map(v => M.card(v, ctx)).join("")}</div>
         ${others.length > shown.length ? `<p><a href="${allLink}">${tx("seeAll", others.length, esc(cityName(city)))}</a></p>` : ""}` : ""}
         <p>${teamPage ? `<a href="${M.link(teamPage)}">${tx("allClubs", esc(label), clubWord(team))}</a>` : ""}${teamPage && cityPage ? " · " : ""}${cityPage ? `<a href="${M.link(cityPage)}">${tx("barsIn", esc(cityName(city)))}</a>` : ""}</p>
-        ${teamCityLinks(teamCity.filter(x => x.city !== city), team, label)}`;
+        ${teamCityLinks(teamCity.filter(x => x.city !== city), team, label)}
+        ${otherFans(teamCity, team, city)}`;
       M.loadCluster().then(() => M.drawMap(box.querySelector("#mab-map"), clubs.concat(others), ctx));
       addJsonLd(label + " " + clubWord(team) + " " + city, clubs.concat(shown));
-      addEventsJsonLd(matches);
     }).catch(() => {});
   }
 
@@ -336,7 +326,7 @@
       const greens = venues.filter(v => M.state(v, ctx) === "green");
       const rest = M.order(venues.filter(v => M.state(v, ctx) !== "green"), ctx).slice(0, 12);
       const mapEl = document.getElementById("mab-map");
-      if (mapEl && !mapEl.nextElementSibling?.classList?.contains("mab-legend")) mapEl.insertAdjacentHTML("afterend", M.legend());
+      if (mapEl && !mapEl.nextElementSibling?.classList?.contains("mab-legend")) mapEl.insertAdjacentHTML("afterend", M.legend(ctx));
       M.loadCluster().then(() => M.drawMap(mapEl, greens.concat(rest), ctx));
     }).catch(() => {});
   }

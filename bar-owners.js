@@ -345,6 +345,8 @@ async function refresh() {
   session = data.session;
   $("fb-auth").hidden = !!session;
   $("fb-form").hidden = !session;
+  // The account section is collapsed (<details id="fb-account">): open it for logged-in owners
+  if (session && $("fb-account")) $("fb-account").open = true;
   if (session) {
     await loadProfile();
     await loadAdmin();
@@ -394,6 +396,7 @@ $("fb-reset").onsubmit = async (e) => {
 
 sb.auth.onAuthStateChange((event) => {
   if (event === "PASSWORD_RECOVERY" || /type=recovery/.test(location.hash)) {
+    if ($("fb-account")) $("fb-account").open = true;
     $("fb-reset-box").hidden = false;
     $("fb-reset-box").scrollIntoView({ behavior: "smooth" });
   }

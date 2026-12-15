@@ -63,6 +63,24 @@
     .fb-quick textarea { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font: inherit; }
     .fb-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
     .fb-wa { background: #25d366; color: #fff; text-decoration: none; }
+    .fb-hero .kicker { color: var(--accent-2); }
+    .fb-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .fb-btn-big { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px; font-size: 1rem; text-decoration: none; }
+    .fb-how, .fb-gets { margin: 8px 0 24px; }
+    .fb-how h2, .fb-gets h2 { margin: 0 0 12px; }
+    .fb-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding: 0; margin: 0 0 14px; list-style: none; counter-reset: fbstep; }
+    .fb-steps li { counter-increment: fbstep; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px 14px 52px; position: relative; line-height: 1.45; }
+    .fb-steps li::before { content: counter(fbstep); position: absolute; left: 14px; top: 14px; width: 26px; height: 26px; border-radius: 50%; background: #111; color: var(--accent); font-weight: 800; display: flex; align-items: center; justify-content: center; }
+    .fb-steps strong { display: block; }
+    .fb-gets ul { margin: 0; padding-left: 20px; line-height: 1.6; }
+    .fb-opt { font-weight: 400; color: var(--muted); }
+    .fb-account { margin: 0 0 20px; }
+    .fb-account > summary { cursor: pointer; padding: 14px 16px; border: 1px dashed var(--line); border-radius: 14px; line-height: 1.5; }
+    .fb-account[open] > summary { margin-bottom: 16px; }
+    @media (max-width: 720px) {
+      .fb-steps { grid-template-columns: 1fr; }
+      .fb-cta .fb-btn, .fb-actions .fb-btn { width: 100%; }
+    }
   </style>
 </head>
 <body>
@@ -92,132 +110,163 @@
     </div>
   </header>
 
-  <section class="hero hero-compact">
+  <section class="hero hero-compact fb-hero">
     <div class="wrap">
-      <p class="kicker">For bars · Para bares</p>
-      <h1>Confirm the matches you show</h1>
-      <p class="lead">Tell fans how many screens you have and which teams you follow, then tap this week's matches. Confirmed matches show your bar in green on the map. / Indica tus pantallas y equipos, y toca los partidos de esta semana: tu bar saldrá en verde en el mapa.</p>
+      <p class="kicker">For bars and supporters clubs</p>
+      <h1>Bring fans in on match day</h1>
+      <p class="lead">Fans use Match &amp; Bars to find where their match is on. Confirm the matches you show and your venue appears in green, first in the list, when they search near you. Free.</p>
+      <div class="fb-cta">
+        <a class="fb-btn fb-btn-big" href="#confirm">Confirm your matches →</a>
+        <a class="fb-btn ghost fb-btn-big" href="/">See the map</a>
+      </div>
     </div>
   </section>
 
   <section class="wrap" id="for-bars">
-    <div class="fb-box fb-quick" id="fb-quick">
-      <h2>Confirm in 30 seconds · Confirma en 30 segundos</h2>
-      <p class="muted">No account needed: tell us your venue and the matches you show, and we mark it in green. / Sin cuenta: dinos tu local y los partidos que emitís y lo marcamos en verde.</p>
+    <div class="fb-how">
+      <h2>How it works</h2>
+      <ol class="fb-steps">
+        <li><strong>Fans pick a match and an area</strong> on the map: their city, their neighbourhood or near me.</li>
+        <li><strong>Confirmed venues turn green and come first</strong> when fans select a match; the rest stay grey until they confirm.</li>
+        <li><strong>You confirm in 30 seconds</strong>, with no account: your venue and the matches you show.</li>
+      </ol>
+      <div class="mab-legend map-legend-top fb-legend">
+        <span><span class="mab-dot" style="background:#3388ff"></span> All venues (pick a match)</span>
+        <span><span class="mab-dot" style="background:#9a9a9a"></span> Not confirmed yet</span>
+        <span><span class="mab-dot" style="background:#2ecc40"></span> Confirmed for the match</span>
+      </div>
+    </div>
+
+    <div class="fb-gets">
+      <h2>What your venue gets</h2>
+      <ul>
+        <li>Fans looking for a specific match see your venue in green when you show it.</li>
+        <li>Your venue goes first in the list and on the map for nearby searches.</li>
+        <li>A free listing with address, map link and Instagram, in English and Spanish.</li>
+        <li>Supporters clubs: fans of your team find where you meet to watch every match.</li>
+      </ul>
+    </div>
+
+    <div class="fb-box fb-quick" id="confirm">
+      <h2>Confirm in 30 seconds</h2>
+      <p class="muted">No account needed. Tell us your venue and the matches you show, and we mark it in green.</p>
       <form id="fb-quick-form">
         <input type="hidden" name="venue" />
-        <label>Venue name · Nombre del local <input type="text" name="bar_name" required maxlength="120" autocomplete="organization" /></label>
-        <label>WhatsApp or email · WhatsApp o email <input type="text" name="contact" required maxlength="120" autocomplete="email" /></label>
-        <label>Matches you show · Partidos que emitís <textarea name="matches" rows="2" maxlength="500" placeholder="LaLiga, Champions League, Premier League this weekend…"></textarea></label>
-        <div class="fb-actions"><button type="submit" class="fb-btn">Send · Enviar</button> <a class="fb-btn fb-wa" id="fb-wa" href="/api/whatsapp" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+        <label>Venue name <input type="text" name="bar_name" required maxlength="120" autocomplete="organization" /></label>
+        <label>WhatsApp or email <input type="text" name="contact" required maxlength="120" autocomplete="email" /></label>
+        <label>Matches you show <span class="fb-opt">(optional)</span> <textarea name="matches" rows="2" maxlength="500" placeholder="LaLiga, Champions League, Premier League this weekend…"></textarea></label>
+        <div class="fb-actions"><button type="submit" class="fb-btn fb-btn-big">Send</button> <a class="fb-btn fb-wa fb-btn-big" id="fb-wa" href="/api/whatsapp" target="_blank" rel="noopener">💬 Or send it on WhatsApp</a></div>
         <p class="fb-status" id="fb-quick-status" aria-live="polite"></p>
       </form>
     </div>
 
+    <details class="fb-account" id="fb-account">
+      <summary><strong>Prefer to manage it yourself?</strong> Create a free account to add your screens, favourite teams and confirm each week's matches.</summary>
     <div class="fb-box" id="fb-auth">
-      <h2>1. Log in · Entra</h2>
-      <p class="muted">Use your bar's email. A new email creates an account. / Un email nuevo crea la cuenta.</p>
+      <h2>1. Log in or sign up</h2>
+      <p class="muted">Use your venue's email. A new email creates the account.</p>
       <form id="fb-login">
         <div class="fb-row">
           <label>Email <input type="email" name="email" autocomplete="email" required /></label>
-          <label>Password · Contraseña <input type="password" name="password" minlength="6" autocomplete="current-password" required /></label>
+          <label>Password <input type="password" name="password" minlength="6" autocomplete="current-password" required /></label>
         </div>
         <button type="submit" class="fb-btn">Log in / Sign up</button>
-        <button type="button" class="fb-btn ghost" id="fb-forgot">Forgot your password? · ¿Has olvidado la contraseña?</button>
+        <button type="button" class="fb-btn ghost" id="fb-forgot">Forgot your password?</button>
       </form>
       <p class="fb-status" id="fb-auth-status"></p>
     </div>
 
     <div class="fb-box" id="fb-reset-box" hidden>
-      <h2>New password · Contraseña nueva</h2>
+      <h2>New password</h2>
       <form id="fb-reset">
         <div class="fb-row">
-          <label>New password · Contraseña nueva <input type="password" name="password" minlength="6" autocomplete="new-password" required /></label>
+          <label>New password <input type="password" name="password" minlength="6" autocomplete="new-password" required /></label>
         </div>
-        <button type="submit" class="fb-btn">Save password · Guardar contraseña</button>
+        <button type="submit" class="fb-btn">Save password</button>
       </form>
       <p class="fb-status" id="fb-reset-status"></p>
     </div>
 
     <form id="fb-form" hidden>
       <div class="fb-box">
-        <h2>2. Your bar · Tu bar</h2>
+        <h2>2. Your venue</h2>
         <p class="muted" id="fb-approval"></p>
-        <label class="fb-row" style="display:block;font-weight:600;">Find your bar in the directory · Busca tu bar
-          <input type="search" id="fb-bar-q" placeholder="Name or city · Nombre o ciudad" autocomplete="off" />
+        <label class="fb-row" style="display:block;font-weight:600;">Find your venue in the directory
+          <input type="search" id="fb-bar-q" placeholder="Name or city" autocomplete="off" />
         </label>
         <div class="fb-results" id="fb-bar-results" hidden></div>
         <p class="fb-picked" id="fb-bar-picked"></p>
-        <p class="fb-muted"><label><input type="checkbox" id="fb-new-bar" /> My bar is not listed · Mi bar no aparece</label></p>
+        <p class="fb-muted"><label><input type="checkbox" id="fb-new-bar" /> My venue is not listed</label></p>
         <div class="fb-row" id="fb-new-fields" hidden>
-          <label>Bar name · Nombre <input type="text" name="bar_name" maxlength="120" /></label>
-          <label>City · Ciudad <input type="text" name="city" maxlength="80" /></label>
-          <label>Address · Dirección <input type="text" name="address" maxlength="200" /></label>
+          <label>Venue name <input type="text" name="bar_name" maxlength="120" /></label>
+          <label>City <input type="text" name="city" maxlength="80" /></label>
+          <label>Address <input type="text" name="address" maxlength="200" /></label>
         </div>
         <div class="fb-row">
-          <label>Screens · Pantallas <input type="number" name="screens" min="0" max="100" value="1" required /></label>
-          <label>Approx. capacity · Aforo aprox. <input type="number" name="capacity" min="0" max="5000" /></label>
-          <label>Contact (phone / WhatsApp) · Contacto <input type="text" name="contact" maxlength="120" /></label>
+          <label>Screens <input type="number" name="screens" min="0" max="100" value="1" required /></label>
+          <label>Approx. capacity <input type="number" name="capacity" min="0" max="5000" /></label>
+          <label>Contact (phone / WhatsApp) <input type="text" name="contact" maxlength="120" /></label>
         </div>
       </div>
 
       <div class="fb-box">
-        <h2>3. Your venue · Tu local</h2>
+        <h2>3. Screens and services</h2>
         <div class="fb-checks">
-          <label><input type="checkbox" name="projector" /> Projector or giant screen · Proyector o pantalla gigante</label>
-          <label><input type="checkbox" name="terrace_screen" /> Screen on the terrace · Pantalla en la terraza</label>
-          <label><input type="checkbox" name="food" /> Kitchen open during matches · Cocina abierta en los partidos</label>
-          <label><input type="checkbox" name="early_opening" /> Opens early for early kickoffs · Abre temprano para partidos de madrugada</label>
-          <label><input type="checkbox" name="accessible" /> Wheelchair access · Acceso en silla de ruedas</label>
-          <label><input type="checkbox" name="kids" /> Children welcome · Se admiten niños</label>
-          <label><input type="checkbox" name="dogs" /> Dogs welcome · Se admiten perros</label>
+          <label><input type="checkbox" name="projector" /> Projector or giant screen</label>
+          <label><input type="checkbox" name="terrace_screen" /> Screen on the terrace</label>
+          <label><input type="checkbox" name="food" /> Kitchen open during matches</label>
+          <label><input type="checkbox" name="early_opening" /> Opens early for early kick-offs</label>
+          <label><input type="checkbox" name="accessible" /> Wheelchair access</label>
+          <label><input type="checkbox" name="kids" /> Children welcome</label>
+          <label><input type="checkbox" name="dogs" /> Dogs welcome</label>
         </div>
-        <p class="fb-muted" style="margin-top:12px;font-weight:600;">TV platforms · Plataformas</p>
+        <p class="fb-muted" style="margin-top:12px;font-weight:600;">TV platforms</p>
         <div class="fb-chips" id="fb-platforms"></div>
-        <p class="fb-muted" style="margin-top:12px;font-weight:600;">Other sports · Otros deportes</p>
+        <p class="fb-muted" style="margin-top:12px;font-weight:600;">Other sports</p>
         <div class="fb-chips" id="fb-sports"></div>
         <div class="fb-row">
-          <label>Staff languages (comma separated) · Idiomas del personal <input type="text" name="languages" maxlength="120" placeholder="Español, English" /></label>
-          <label>Usual opening hours · Horario habitual <input type="text" name="opening_hours" maxlength="120" placeholder="Mon–Sun 12:00–02:00" /></label>
+          <label>Staff languages (comma separated) <input type="text" name="languages" maxlength="120" placeholder="Español, English" /></label>
+          <label>Usual opening hours <input type="text" name="opening_hours" maxlength="120" placeholder="Mon–Sun 12:00–02:00" /></label>
         </div>
       </div>
 
       <div class="fb-box">
-        <h2>4. Links and trust · Enlaces y confianza</h2>
+        <h2>4. Links and verification</h2>
         <div class="fb-row">
           <label>Instagram <input type="text" name="instagram" maxlength="120" placeholder="@yourbar" /></label>
-          <label>Website · Web <input type="text" name="website" maxlength="200" placeholder="https://" /></label>
-          <label>Booking link or phone · Reservas <input type="text" name="booking_url" maxlength="200" placeholder="https:// or +34…" /></label>
+          <label>Website <input type="text" name="website" maxlength="200" placeholder="https://" /></label>
+          <label>Booking link or phone <input type="text" name="booking_url" maxlength="200" placeholder="https:// or +34…" /></label>
         </div>
         <div class="fb-row">
-          <label>Photo of the venue and screens (link) · Foto del local y pantallas (enlace) <input type="text" name="photo_url" maxlength="300" placeholder="https://" /></label>
-          <label>Supporters club that meets here · Peña que se reúne aquí <input type="text" name="supporters_club" maxlength="120" /></label>
+          <label>Photo of the venue and screens (link) <input type="text" name="photo_url" maxlength="300" placeholder="https://" /></label>
+          <label>Supporters club that meets here <input type="text" name="supporters_club" maxlength="120" /></label>
         </div>
         <div class="fb-row">
-          <label>How can we check you run this bar? (email on the bar's domain, photo of the licence…) · ¿Cómo comprobamos que el bar es tuyo? (email del dominio del bar, foto de la licencia…) <input type="text" name="verification" maxlength="300" /></label>
+          <label>How can we check you run this venue? (email on the venue's domain, photo of the licence…) <input type="text" name="verification" maxlength="300" /></label>
         </div>
       </div>
 
       <div class="fb-box">
-        <h2>5. Favourite teams · Equipos preferidos</h2>
-        <p class="muted">Tap to select. / Toca para elegir.</p>
+        <h2>5. Favourite teams</h2>
+        <p class="muted">Tap to select.</p>
         <div class="fb-chips" id="fb-teams"></div>
         <div class="fb-row">
-          <label>Other teams (comma separated) · Otros equipos (separados por comas) <input type="text" name="other_teams" maxlength="200" /></label>
+          <label>Other teams (comma separated) <input type="text" name="other_teams" maxlength="200" /></label>
         </div>
       </div>
 
       <div class="fb-box">
-        <h2>6. This week's matches · Partidos de la semana</h2>
-        <p class="muted">Tap a match to confirm you show it (green), then add sound, offers or booking if you like. Tap again to remove it. Confirmations expire once the match is played. / Toca un partido para confirmarlo (verde) y añade, si quieres, sonido, ofertas o reservas. Vuelve a tocar para quitarlo. La confirmación caduca cuando se juega el partido.</p>
-        <p class="fb-muted"><label><input type="checkbox" id="fb-my-teams" /> Only my favourite teams · Solo mis equipos</label></p>
+        <h2>6. This week's matches</h2>
+        <p class="muted">Tap a match to confirm you show it (green), then add sound, offers or booking if you like. Tap again to remove it. Confirmations expire once the match is played.</p>
+        <p class="fb-muted"><label><input type="checkbox" id="fb-my-teams" /> Only my favourite teams</label></p>
         <div id="fb-matches"></div>
       </div>
 
-      <button type="submit" class="fb-btn">Save · Guardar</button>
+      <button type="submit" class="fb-btn">Save</button>
       <button type="button" class="fb-btn ghost" id="fb-logout">Log out</button>
       <p class="fb-status" id="fb-save-status"></p>
     </form>
+    </details>
 
     <div class="fb-box" id="fb-admin" hidden>
       <h2>Admin · Bars to review</h2>
@@ -230,6 +279,7 @@
       <p><strong>Sports bars by city:</strong> <a href="/barcelona">Barcelona</a> · <a href="/london">London</a> · <a href="/new-york">New York</a> · <a href="/paris">Paris</a> · <a href="/madrid">Madrid</a> · <a href="/dublin">Dublin</a> · <a href="/berlin">Berlin</a> · <a href="/rome">Rome</a> · <a href="/amsterdam">Amsterdam</a> · <a href="/munich">Munich</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/manchester">Manchester</a></p>
       <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a></p>
       <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
+      <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
       <p><a href="/legal">Legal notice, privacy and image credits</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
 

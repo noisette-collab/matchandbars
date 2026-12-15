@@ -70,6 +70,7 @@ TX = {
         "footCities": "Sports bars by city", "footTeams": "Supporters clubs by team", "footWhere": "Where to watch your team",
         "teamIn": "{label} in {city}",
         "legal": "Legal notice, privacy and image credits",
+        "footGuides": "Guides", "otherFans": "Other fans in {city}: ",
         "approx": "approximate location",
     },
     "es": {
@@ -86,9 +87,27 @@ TX = {
         "footCities": "Bares deportivos por ciudad", "footTeams": "Peñas por equipo", "footWhere": "Dónde ver a tu equipo",
         "teamIn": "{label} en {city}",
         "legal": "Aviso legal, privacidad y créditos de imágenes",
+        "footGuides": "Guías", "otherFans": "Otras aficiones en {city}: ",
         "approx": "ubicación aproximada",
     },
 }
+
+
+CTA = {
+    "en": {"city": "Pick a match and see who's showing it in {city}", "team": "See every {label} club on the map",
+           "teamCity": "{label} clubs and bars in {city} on the map", "sub": "Interactive map: choose a match and confirmed venues turn green"},
+    "es": {"city": "Elige un partido y mira quién lo pone en {city}", "team": "Ver todas las peñas del {label} en el mapa",
+           "teamCity": "Peñas y bares del {label} en {city}, en el mapa", "sub": "Mapa interactivo: elige un partido y los locales confirmados se ponen en verde"},
+}
+
+
+def map_cta(lang, kind, params, **kw):
+    """Same markup as mab.js › mapCta(): link to the home map already filtered (?city=, ?q=)."""
+    qs = "&amp;".join(f"{k}={quote(v)}" for k, v in params.items() if v)
+    href = ("/es" if lang == "es" else "/") + ("?" + qs if qs else "")
+    return (f'\n    <a class="map-cta" href="{href}" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span>'
+            f'<span><strong>{esc(CTA[lang][kind].format(**kw))}</strong><small>{CTA[lang]["sub"]}</small></span>'
+            f'<span class="map-cta-go" aria-hidden="true">→</span></a>')
 
 
 def tx(lang, key, **kw):
@@ -269,16 +288,29 @@ def venue_card(v, lang):
             '\n    </article>')
 
 
-def match_event(key):
-    """SportsEvent for a match the venue has announced ("date|home|away")."""
+def match_event(key, v):
+    """A match the venue has announced ("date|home|away"): an Event held at the venue (the screening), about the
+    SportsEvent. The location is the bar itself, the only place we know; the stadium is not in our data."""
     day, home, away = key.split("|")
-    return {"@type": "SportsEvent", "name": f"{home} vs {away}", "startDate": day,
+    return {"@type": "Event", "name": f"{home} vs {away}", "startDate": day,
             "eventStatus": "https://schema.org/EventScheduled",
-            "homeTeam": {"@type": "SportsTeam", "name": home}, "awayTeam": {"@type": "SportsTeam", "name": away}}
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "location": {"@type": "BarOrPub", "name": v["name"],
+                         "address": {"@type": "PostalAddress", "streetAddress": v["address"], "addressLocality": v["city"]}},
+            "about": {"@type": "SportsEvent", "name": f"{home} vs {away}",
+                      "homeTeam": {"@type": "SportsTeam", "name": home}, "awayTeam": {"@type": "SportsTeam", "name": away}}}
+
+
+def exact_geo(v):
+    """Coordinates only when they are the venue's own: not for approximate pins or venues known only by their city."""
+    street = str(v.get("address") or "").strip()
+    return bool(v["lat"] is not None and not v.get("approx") and street and street.lower() != str(v.get("city", "")).lower())
 
 
 def json_ld(name, venues, lang="en"):
-    """ItemList with one BarOrPub per physical bar (no duplicates for bars that host several clubs)."""
+    """ItemList with one BarOrPub per physical bar (no duplicates for bars that host several clubs). Only what the card
+    shows or our data holds: name, address, exact coordinates, map, website, Instagram, upcoming announced matches."""
+    today = date.today().isoformat()
     data = {
         "@context": "https://schema.org", "@type": "ItemList", "name": name, "numberOfItems": len(venues),
         "inLanguage": lang,
@@ -287,11 +319,11 @@ def json_ld(name, venues, lang="en"):
             "item": {k: x for k, x in {
                 "@type": "BarOrPub", "name": v["name"],
                 "address": {"@type": "PostalAddress", "streetAddress": v["address"], "addressLocality": v["city"]},
-                "geo": {"@type": "GeoCoordinates", "latitude": v["lat"], "longitude": v["lng"]} if v["lat"] is not None and not v.get("approx") else None,
+                "geo": {"@type": "GeoCoordinates", "latitude": v["lat"], "longitude": v["lng"]} if exact_geo(v) else None,
                 "url": v["web"] or None,
                 "hasMap": v["maps"],
                 "sameAs": f'https://www.instagram.com/{v["instagram"]}/' if v["instagram"] else None,
-                "event": [match_event(k) for k in v["confirmedMatches"]] if v["confirmedMatches"] else None,
+                "event": [match_event(k, v) for k in sorted(v["confirmedMatches"]) if k[:10] >= today] or None,
             }.items() if x is not None}
         } for i, v in enumerate(venues[:100])],
     }
@@ -502,6 +534,19 @@ LINKS = re.compile(r'\n    <nav class="wrap foot-links" id="mab-links".*?</nav>'
 FOOTER = re.compile(r'<footer[^>]*>')
 
 
+# Guides linked from every footer (they had very few internal links)
+GUIDES = {
+    "fixtures": {"en": "This week's fixtures", "es": "Partidos de esta semana"},
+    "this-week": {"en": "This week's big matches", "es": "Los grandes partidos de la semana"},
+    "nfl-spain": {"en": "NFL in Spain", "es": "NFL en España"},
+    "nfl-france": {"en": "NFL in France", "es": "NFL en Francia"},
+    "nfl-germany": {"en": "NFL in Germany", "es": "NFL en Alemania"},
+    "nfl-italy": {"en": "NFL in Italy", "es": "NFL en Italia"},
+    "laliga-china": {"en": "LaLiga in China", "es": "LaLiga en China"},
+    "india": {"en": "Football in India", "es": "Fútbol en la India"},
+}
+
+
 def footer_links(team_city, lang):
     """Crawlable links to every city page, team page and the main team-in-city pages, written into each footer."""
     popular = sorted([x for x in team_city if not x.get("noindex")], key=lambda x: (-x["clubs"], x["page"]))[:12]
@@ -512,6 +557,7 @@ def footer_links(team_city, lang):
             + row(tx(lang, "footCities"), [(page, city_name(city, lang)) for city, page in CITY_PAGES.items()])
             + row(tx(lang, "footTeams"), [(team_page_file(page), label) for page, label in TEAMS.values()])
             + row(tx(lang, "footWhere"), [(x["page"], tx(lang, "teamIn", label=labels.get(x["team"], x["team"]), city=city_name(x["city"], lang))) for x in popular])
+            + row(tx(lang, "footGuides"), [(f"{slug}.html", GUIDES[slug][lang]) for slug in GUIDES])
             + f'\n      <p><a href="legal.html">{tx(lang, "legal")}</a></p>'
             + "\n    </nav>")
 
@@ -564,6 +610,16 @@ def render_home(text, bars, lang):
     return HOME_COUNTS.sub(lambda m: m.group(1) + str((city_counts if m.group(2) == "city" else team_counts).get(html.unescape(m.group(3)), 0)) + m.group(4), text)
 
 
+def other_fans(team_city, team, city, lang):
+    """Links to the indexable team-in-city pages of the other teams in the same city."""
+    labels = {t: lab for t, (_, lab) in TEAMS.items()}
+    pages = [x for x in team_city if x["city"] == city and x["team"] != team and not x.get("noindex")]
+    if not pages:
+        return ""
+    return (f'\n    <p class="other-fans">{esc(tx(lang, "otherFans", city=city_name(city, lang)))}'
+            + " · ".join(f'<a href="{x["page"]}">{esc(labels.get(x["team"], x["team"]))}</a>' for x in sorted(pages, key=lambda x: -x["clubs"])) + "</p>")
+
+
 def page_lang(text):
     m = re.search(r'<html lang="([a-z]{2})', text)
     return "es" if m and m.group(1) == "es" else "en"
@@ -611,13 +667,15 @@ def main():
             others = order_venues(others, (ref["lat"], ref["lng"]) if ref else None)
             shown = sorted(others, key=lambda v: (not announced_team(v, match_pages, team), v["distance"]))[:OTHERS_SHOWN]
             all_link = CITY_PAGES.get(city) or ("/es?city=" if lang == "es" else "/?city=") + quote(city)
-            inner = (match_links(match_pages, lambda x: x["city"] == city and team in x["teams"], False, lang)
+            inner = (map_cta(lang, "teamCity", {"city": city, "team": team}, label=label, city=cn)
+                     + match_links(match_pages, lambda x: x["city"] == city and team in x["teams"], False, lang)
                      + f'\n    <div class="section-head"><h2>{esc(tx(lang, "clubsOfIn", label=label, word=word, city=cn))}</h2><p>{len(clubs)}</p></div>'
                      f'\n    <div class="grid">' + "".join(venue_card(v, lang) for v in clubs) + "\n    </div>"
                      + (f'\n    <div class="section-head"><h2>{esc(tx(lang, "barsNear", label=label, city=cn))}</h2><p>{tx(lang, "xOfY", x=len(shown), y=len(others))}</p></div>'
                         f'\n    <div class="grid">' + "".join(venue_card(v, lang) for v in shown) + "\n    </div>"
                         + (f'\n    <p><a href="{esc(all_link)}">{esc(tx(lang, "seeAll", n=len(others), city=cn))}</a></p>' if len(others) > len(shown) else "")
                         if others else "")
+                     + other_fans(team_city, team, city, lang)
                      + json_ld(tx(lang, "clubsOfIn", label=label, word=word, city=cn), clubs + shown, lang) + "\n  ")
             new = with_faq(text[:m.start(3)] + inner + text[m.end(3):], faq_team_city(team, label, city, clubs, shown, others, lang), lang)
             if new != text:
@@ -656,7 +714,8 @@ def main():
         listing = (f'\n    <div class="section-head"><h2>{title}</h2><p>{len(items)}</p></div>'
                    f'\n    <div class="grid">' + "".join(venue_card(v, lang) for v in items) + "\n    </div>")
         # City pages: the list goes first (right under the map), then the match pages and team links
-        inner = ((listing + top_html) if city_page else (top_html + listing)) + links_html + json_ld(ld_name, items, lang) + "\n  "
+        cta = map_cta(lang, "city", {"city": city}, city=cn) if city_page else map_cta(lang, "team", {"team": team}, label=label)
+        inner = cta + ((listing + top_html) if city_page else (top_html + listing)) + links_html + json_ld(ld_name, items, lang) + "\n  "
         new = text[:m.start(3)] + inner + text[m.end(3):]
         if city_page:
             new = with_faq(new, faq_city(city, items, lang), lang, city_guide(city, items, lang))

@@ -22,6 +22,8 @@
   }
   function updateWa() { wa.href = "/api/whatsapp?text=" + encodeURIComponent(message()); }
   form.addEventListener("input", updateWa);
+  // GA4: the venue name and the contact are never sent, only how the bar got in touch
+  wa.addEventListener("click", () => M.track("submit_bar_confirmation", { method: "whatsapp", from_venue_card: !!venue }));
   updateWa();
 
   // Pre-fill the venue name from data/bars.json
@@ -49,6 +51,7 @@
       body: JSON.stringify(row)
     }).then((r) => {
       if (!r.ok) throw new Error(String(r.status));
+      M.track("submit_bar_confirmation", { method: "form", from_venue_card: !!venue, with_matches: !!row.matches });
       status.textContent = es ? "¡Recibido! Lo revisamos y marcamos tu local en verde. Si tienes prisa, escríbenos por WhatsApp."
         : "Received! We will review it and show your venue in green. In a hurry? Message us on WhatsApp.";
       form.matches.value = "";

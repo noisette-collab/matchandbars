@@ -14,12 +14,14 @@
     en: {
       featuredTitle: "Featured venues", confFor: (m) => `Venues for ${m}`, cityTitle: (c) => `Sports bars and supporters clubs in ${c}`,
       nearTitle: "Venues near you", nearCity: (c) => `Venues near ${c}`, resultsTitle: (q) => `Results for “${q}”`,
+      teamTitle: (t, c) => `${t} clubs and bars` + (c ? ` in ${c}` : ""), sportTitle: (sp, c) => `Venues that show ${sp}` + (c ? ` in ${c}` : ""),
       geoAsk: "Asking for your location… allow it in the browser.", geoNo: "This browser cannot share your location. Here are the featured venues.",
       geoOk: "Showing the venues nearest to you.", geoBlocked: "Location not shared. Here are the featured venues."
     },
     es: {
       featuredTitle: "Locales destacados", confFor: (m) => `Locales para el ${m}`, cityTitle: (c) => `Bares deportivos y peñas en ${c}`,
       nearTitle: "Locales cerca de ti", nearCity: (c) => `Locales cerca de ${c}`, resultsTitle: (q) => `Resultados para «${q}»`,
+      teamTitle: (t, c) => `Peñas y bares del ${t}` + (c ? ` en ${c}` : ""), sportTitle: (sp, c) => `Locales que ponen ${sp}` + (c ? ` en ${c}` : ""),
       geoAsk: "Pidiendo tu ubicación… permítela en el navegador.", geoNo: "Este navegador no puede compartir la ubicación. Aquí tienes los locales destacados.",
       geoOk: "Mostrando los locales más cercanos.", geoBlocked: "No has compartido la ubicación. Aquí tienes los locales destacados."
     }
@@ -92,6 +94,9 @@
   // ---------- What the list and the map show ----------
   function pool() {
     if (scope.kind === "city") return venues.filter((v) => v.city === scope.city);
+    // From the map buttons of team, team-in-city and guide pages: ?team=, ?sport=, optionally with ?city=
+    if (scope.kind === "filter") return venues.filter((v) => (!scope.city || v.city === scope.city)
+      && (!scope.team || v.clubs.some((c) => c.team === scope.team)) && (!scope.sport || v.sports.has(scope.sport)));
     if (scope.kind === "text") {
       const words = M.norm(scope.q).split(/\s+/).filter(Boolean);
       return venues.filter((v) => {
@@ -105,6 +110,7 @@
   function title() {
     if (scope.kind === "city") return tx("cityTitle", cityName(scope.city));
     if (scope.kind === "text") return tx("resultsTitle", scope.q);
+    if (scope.kind === "filter") return scope.team ? tx("teamTitle", scope.team, scope.city && cityName(scope.city)) : tx("sportTitle", scope.sport.toUpperCase(), scope.city && cityName(scope.city));
     if (ctx.match) return tx("confFor", ctx.match.label);
     if (scope.kind === "near") return scope.city ? tx("nearCity", scope.city) : tx("nearTitle");
     return tx("featuredTitle");
@@ -163,6 +169,10 @@
   }
 
   // ---------- Search: a city shows that city; anything else filters by name, team, street or neighbourhood ----------
+  // Search terms go to GA4 only when they look like a place or a bar (no emails, phone numbers or long text)
+  function safeTerm(q) { return /@|\d{5,}/.test(q) || q.length > 40 ? "" : q.toLowerCase(); }
+  let lastTracked = "";
+
   function search(q) {
     q = (q || "").trim();
     if (!q) { scope = { kind: "all" }; return render(true); }
@@ -171,6 +181,8 @@
     const hit = cities.find((c) => M.norm(c) === nq || M.norm(cityName(c)) === nq);
     scope = hit ? { kind: "city", city: hit } : { kind: "text", q };
     render(true);
+    const term = safeTerm(q);
+    if (term && term !== lastTracked) { lastTracked = term; M.track("search", { search_term: term, search_scope: scope.kind, results: pool().length }); }
   }
 
   let typing = null;
@@ -190,8 +202,10 @@
       scope = { kind: "near", pos: userPos };
       setStatus(tx("geoOk"));
       render(true);
+      M.track("use_location", { result: "granted" });
       if (mapApi) mapApi.you(userPos[0], userPos[1]);
     }, () => {
+      M.track("use_location", { result: "denied" });
       setStatus(tx("geoBlocked"));
       scope = { kind: "all" };
       render(true);
@@ -243,6 +257,7 @@
       window.currentMatchTeams = ctx.match ? ctx.match.teams : [];
       window.currentMatchKey = ctx.match ? ctx.match.key : "";
       render(false);
+      if (ctx.match) M.track("select_match", { match_key: ctx.match.key, competition: ctx.match.competition || "", confirmed_venues: pool().filter((v) => M.state(v, ctx) === "green").length });
     });
     // Preselect a match from the URL (?match=fecha|local|visitante), used by the "Where to watch" links on city and team pages
     const wanted = params.get("match");
@@ -300,7 +315,10 @@
     regroup();
     fillCounts();
     const c = params.get("city");
-    if (c && venues.some((v) => v.city === c)) { scope = { kind: "city", city: c }; $("q").value = cityName(c); }
+    const cityOk = c && venues.some((v) => v.city === c);
+    const team = (params.get("team") || "").slice(0, 40), sport = (params.get("sport") || "").toLowerCase().slice(0, 20);
+    if (team || sport) scope = { kind: "filter", city: cityOk ? c : "", team, sport };
+    else if (cityOk) { scope = { kind: "city", city: c }; $("q").value = cityName(c); }
     const where = scope.kind === "all" ? locate() : Promise.resolve(null);
     initMatchSelector(fixtures);
     if (!params.get("match")) render(false);

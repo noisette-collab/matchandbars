@@ -281,13 +281,13 @@ a.mab-tag.club:hover { text-decoration: underline; }
 .langs a.active { background: var(--accent); color: #111; border-color: var(--accent); font-weight: 700; }
 
 /* ---- Home: one control bar, map first, one synced list ---- */
-/* Search, match and near me on one level line: same 48px height, stretched to the row */
+/* Search, match and near me on one level line: same 46px height, stretched to the row */
 .control-bar { display: flex; align-items: stretch; gap: 8px; max-width: 980px; margin-top: 20px; }
 .cb-field { display: flex; margin: 0; }
 .cb-q { flex: 1.4 1 0; min-width: 0; }
 .cb-match { flex: 1.2 1 0; min-width: 0; }
-.cb-field input, .cb-field select, .cb-near { box-sizing: border-box; height: 48px; margin: 0; }
-.cb-field input, .cb-field select { width: 100%; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0 16px; font: inherit; font-size: 1rem; line-height: 46px; color: var(--text); }
+.cb-field input, .cb-field select, .cb-near { box-sizing: border-box; height: 46px; margin: 0; }
+.cb-field input, .cb-field select { width: 100%; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0 16px; font: inherit; font-size: 1rem; line-height: 44px; color: var(--text); }
 .cb-match select { border: 2px solid var(--accent-2); }
 .cb-near { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px; background: #000; color: var(--accent); border: 1px solid #000; border-radius: 12px; padding: 0 18px; font: inherit; font-size: 1rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
 .cb-near:hover, .cb-near:focus-visible { background: #222; }
@@ -312,3 +312,13 @@ a.mab-tag.club:hover { text-decoration: underline; }
 @media (max-width: 720px) { .langs { margin-left: 0; } }
 
 .mab-dist { font-weight: 700; color: var(--text); white-space: nowrap; }
+
+/* Call to action to the home map, already filtered (city, team and guide pages) */
+.map-cta { display: flex; align-items: center; gap: 14px; margin: 14px 0 20px; padding: 14px 18px; border-radius: 16px; background: #111; color: #fff; text-decoration: none; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.map-cta:hover, .map-cta:focus-visible { background: #222; }
+.map-cta-icon { font-size: 1.6rem; line-height: 1; }
+.map-cta strong { display: block; font-size: 1.02rem; color: var(--accent); }
+.map-cta small { display: block; color: #ddd; font-size: .86rem; margin-top: 2px; }
+.map-cta-go { margin-left: auto; font-size: 1.4rem; font-weight: 800; color: var(--accent); }
+.map-cta-wrap { padding-top: 8px; }
+@media (max-width: 720px) { .map-cta { padding: 12px 14px; gap: 10px; } .map-cta small { font-size: .8rem; } }

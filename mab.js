@@ -31,7 +31,9 @@
       legendGray: "Not confirmed yet",
       legendGreen: "Confirmed for the match",
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
-      approx: "approximate location", notConfirmed: "Match not yet confirmed by the venue"
+      approx: "approximate location", notConfirmed: "Match not yet confirmed by the venue",
+      ctaCity: (c) => `Pick a match and see who's showing it in ${c}`, ctaTeam: (t) => `See every ${t} club on the map`,
+      ctaTeamCity: (t, c) => `${t} clubs and bars in ${c} on the map`, ctaSub: "Interactive map: choose a match and confirmed venues turn green"
     },
     es: {
       confirmed: "Confirmado", pena: "Peña oficial", bar: "Bar deportivo",
@@ -51,9 +53,16 @@
       legendGray: "Sin confirmar todavía",
       legendGreen: "Confirmado para el partido",
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
-      approx: "ubicación aproximada", notConfirmed: "Partido aún no confirmado por el local"
+      approx: "ubicación aproximada", notConfirmed: "Partido aún no confirmado por el local",
+      ctaCity: (c) => `Elige un partido y mira quién lo pone en ${c}`, ctaTeam: (t) => `Ver todas las peñas del ${t} en el mapa`,
+      ctaTeamCity: (t, c) => `Peñas y bares del ${t} en ${c}, en el mapa`, ctaSub: "Mapa interactivo: elige un partido y los locales confirmados se ponen en verde"
     }
   };
+  // GA4 product events. Only sent when the gtag snippet of the page is loaded (and not disabled with ?mab_internal=1);
+  // parameters never carry personal data (no free text, emails or phone numbers).
+  function track(name, params) {
+    try { if (typeof window.gtag === "function") window.gtag("event", name, Object.assign({ page_lang: LANG }, params || {})); } catch (e) { /* analytics must never break the page */ }
+  }
   const t = (k, ...a) => { const v = T[LANG][k] !== undefined ? T[LANG][k] : T.en[k]; return typeof v === "function" ? v(...a) : v; };
 
   // Pages that exist in both languages: links stay in the visitor's language
@@ -385,8 +394,8 @@
       const b = e.target.closest("button");
       if (!b || !el.contains(b)) return;
       const grp = b.parentElement && b.parentElement.dataset.f;
-      if (grp) { st[grp] = b.dataset.v; st.limit = pageSize; draw(); }
-      else if (b.id === uid + "-more") { st.limit += pageSize * 2; draw(); }
+      if (grp) { st[grp] = b.dataset.v; st.limit = pageSize; draw(); track("filter_venues", { filter_type: grp, filter_value: b.dataset.v || "all" }); }
+      else if (b.id === uid + "-more") { st.limit += pageSize * 2; draw(); track("show_more_venues", {}); }
       else if (b.id === uid + "-near") {
         navigator.geolocation.getCurrentPosition((p) => {
           st.from = [p.coords.latitude, p.coords.longitude];
@@ -398,7 +407,7 @@
     el.addEventListener("click", onClick);
     el._mabOff = () => el.removeEventListener("click", onClick);
     const area = $(`#${uid}-area`);
-    if (area) area.addEventListener("change", () => { st.area = area.value; st.limit = pageSize; draw(); });
+    if (area) area.addEventListener("change", () => { st.area = area.value; st.limit = pageSize; draw(); track("filter_venues", { filter_type: "area", filter_value: area.value || "all" }); });
     const qIn = $(`#${uid}-q`);
     if (qIn) qIn.addEventListener("input", (e) => { st.q = e.target.value.trim(); st.limit = pageSize; draw(); });
 
@@ -455,6 +464,7 @@
         const m = L.marker([v.lat, v.lng], { icon: iconFor(s), zIndexOffset: s === "green" ? 1000 : s === "blue" ? 500 : 0 });
         m.bindPopup(`<strong>${esc(v.name)}</strong><br>${v.barrio ? esc(v.barrio) + " · " : ""}${esc(v.address || v.city)}`
           + (v.approx ? `<br><em>${t("approx")}</em>` : ""));
+        m.on("popupopen", () => track("open_venue", { venue_state: s, city: v.city, venue_kind: v.kind, match_selected: !!(c && c.match) }));
         layer.addLayer(m);
       });
       if (!fitted && pts.length) {
@@ -496,10 +506,19 @@
     return clusterPromise;
   }
 
+  // Call to action from city, team and guide pages to the home map, already filtered (?city=, ?q=)
+  function mapHref(params) {
+    const qs = Object.entries(params || {}).filter(([, v]) => v).map(([k, v]) => k + "=" + encodeURIComponent(v)).join("&");
+    return (LANG === "es" ? "/es" : "/") + (qs ? "?" + qs : "");
+  }
+  function mapCta(params, text) {
+    return `<a class="map-cta" href="${esc(mapHref(params))}" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>${esc(text)}</strong><small>${t("ctaSub")}</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>`;
+  }
+
   function legend() {
     const dot = (c) => `<span class="mab-dot" style="background:${c}"></span>`;
     return `<div class="mab-legend">${dot("#3388ff")} ${t("legendBlue")} ${dot("#9a9a9a")} ${t("legendGray")} ${dot("#2ecc40")} ${t("legendGreen")}</div>`;
   }
 
-  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, link, esc, norm, km, groupVenues, loadConfirmations, isConfirmed, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
+  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, track, link, esc, mapHref, mapCta, norm, km, groupVenues, loadConfirmations, isConfirmed, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
 })();
