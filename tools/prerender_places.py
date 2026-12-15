@@ -57,7 +57,7 @@ SPORT_NAMES = {
 
 TX = {
     "en": {
-        "badgePena": "🔵 Official club", "badgeBar": "⚪ Sports bar", "tagBar": "🍺 Sports bar", "clubsMeet": "Supporters clubs that meet here:", "map": "📍 Map",
+        "badgePena": "🔵 Official club", "badgeBar": "⚪ Sports bar", "badgeBarBlue": "🔵 Sports bar", "tagBar": "🍺 Sports bar", "clubsMeet": "Supporters clubs that meet here:", "map": "📍 Map",
         "claim": "Run this venue? Confirm your matches →",
         "allIn": "All sports bars and supporters clubs in {city}", "ldCity": "Sports bars in {city}",
         "bigMatches": "Big matches: where to watch", "whereTeamIn": "Where to watch your team in {city}: ",
@@ -73,7 +73,7 @@ TX = {
         "approx": "approximate location",
     },
     "es": {
-        "badgePena": "🔵 Peña oficial", "badgeBar": "⚪ Bar deportivo", "tagBar": "🍺 Bar deportivo", "clubsMeet": "Peñas que se reúnen aquí:", "map": "📍 Mapa",
+        "badgePena": "🔵 Peña oficial", "badgeBar": "⚪ Bar deportivo", "badgeBarBlue": "🔵 Bar deportivo", "tagBar": "🍺 Bar deportivo", "clubsMeet": "Peñas que se reúnen aquí:", "map": "📍 Mapa",
         "claim": "¿Gestionas este local? Confirma tus partidos →",
         "allIn": "Todos los bares deportivos y peñas de {city}", "ldCity": "Bares deportivos en {city}",
         "bigMatches": "Grandes partidos: dónde verlos", "whereTeamIn": "Dónde ver a tu equipo en {city}: ",
@@ -238,9 +238,11 @@ def club_label(c):
 
 
 def venue_card(v, lang):
-    st = "blue" if v["kind"] == "pena" and not v["has_bar"] else "grey"
-    badge = tx(lang, "badgePena") if st == "blue" else tx(lang, "badgeBar")
+    st = "blue"  # no match selected: every venue blue (the badge says club or sports bar)
+    badge = tx(lang, "badgePena") if v["kind"] == "pena" else tx(lang, "badgeBarBlue")
     tags = []
+    if v["has_bar"] and v["kind"] == "pena":
+        tags.append(f'<span class="mab-tag bar">{tx(lang, "tagBar")}</span>')
     # Supporters clubs that meet at the venue, as a line of the card's description
     seen, clubs = set(), []
     for c in v["clubs"]:
