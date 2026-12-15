@@ -142,6 +142,7 @@
       if (!v.bestFor && b.bestFor) v.bestFor = b.bestFor;
       if (b.featured) v.featured = true;
       if (b.community) v.community = true;
+      if (b.baseState === "grey") v.greyBase = true;
       (b.confirmedMatches || []).forEach((k) => v.confirmedMatches.add(k));
     });
     return [...byKey.values()].map((v) => {
@@ -224,7 +225,9 @@
 
   function state(v, ctx) {
     if (isConfirmed(v, ctx || {})) return "green";
-    return v.kind === "pena" ? "blue" : "grey";
+    // baseState "grey": grey instead of blue, except on its own club's team-in-city page
+    const grey = v.greyBase && !(ctx && ctx.team && v.clubs.some((c) => c.team === ctx.team));
+    return v.kind === "pena" && !grey ? "blue" : "grey";
   }
 
   // Approximate distance: "~350 m" under 1 km, "~1.2 km" under 10 km, "~14 km" beyond

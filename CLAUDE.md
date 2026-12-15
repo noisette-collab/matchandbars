@@ -28,6 +28,7 @@ Regla de 3 estados, la misma en tarjetas, leyenda y marcadores de todas las pág
 - **Azul** (`#3388ff`, `L.Icon.Default`, badge 🔵): peña oficial / supporters club (el local aloja al menos un registro `isPena`).
 - **Gris** (pin `grey`, badge ⚪): bar deportivo.
 - Prioridad: verde > azul > gris. Las confirmaciones de jornada caducan solas (`expires_at`: finde → lunes 02:00, intersemanal/Champions → viernes 02:00, hora de Madrid); no hace falta ningún proceso para volver al color normal.
+- Excepción por local: si algún registro del local lleva `"baseState": "grey"` (p. ej. Joxer Daly's, sede de LA Gooners), el local sale gris en vez de azul cuando no está en verde; sigue en verde en los partidos de su peña y en azul en su propia página de equipo y de equipo-en-ciudad (`ctx.team` en `places.js`).
 - Agrupación: los registros de `bars.json` con el mismo `venue` son un único local (una tarjeta, un marcador) con todas sus insignias (🍺 bar + 🛡️ cada peña); `venueName` es el nombre del bar. Misma lógica en `mab.js › groupVenues()` y `tools/prerender_places.py › group_venues()`.
 - La home (`app.js`) mantiene `normalizeTeamName()` (nombres del selector → `team` de `bars.json`, p. ej. `"Atlético Madrid"`, `"Barcelona"`, `"Bayern"`), `CITY_CENTERS` y `window.currentMatchTeams` / `window.currentMatchKey` para `community.js`. `?match=fecha|local|visitante` preselecciona el partido.
 

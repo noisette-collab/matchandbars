@@ -206,6 +206,7 @@ def group_venues(records):
         if not v["bestFor"] and b.get("bestFor"):
             v["bestFor"] = b["bestFor"]
         v["featured"] = v["featured"] or bool(b.get("featured"))
+        v["grey_base"] = v.get("grey_base") or b.get("baseState") == "grey"
         for k in b.get("confirmedMatches") or []:
             if k not in v["confirmedMatches"]:
                 v["confirmedMatches"].append(k)
@@ -234,8 +235,10 @@ def club_label(c):
     return c["name"] or c["team"]
 
 
-def venue_card(v, lang):
-    st = "blue" if v["kind"] == "pena" else "grey"
+def venue_card(v, lang, team=None):
+    # baseState "grey": grey instead of blue, except on its own club's team-in-city page
+    grey = v.get("grey_base") and not (team and any(c["team"] == team for c in v["clubs"]))
+    st = "blue" if v["kind"] == "pena" and not grey else "grey"
     badge = tx(lang, "badgePena") if st == "blue" else tx(lang, "badgeBar")
     tags = []
     if v["has_bar"] and v["kind"] == "pena":
@@ -606,7 +609,7 @@ def main():
             all_link = CITY_PAGES.get(city) or ("/es/" if lang == "es" else "/") + "?city=" + quote(city)
             inner = (match_links(match_pages, lambda x: x["city"] == city and team in x["teams"], False, lang)
                      + f'\n    <div class="section-head"><h2>{esc(tx(lang, "clubsOfIn", label=label, word=word, city=cn))}</h2><p>{len(clubs)}</p></div>'
-                     f'\n    <div class="grid">' + "".join(venue_card(v, lang) for v in clubs) + "\n    </div>"
+                     f'\n    <div class="grid">' + "".join(venue_card(v, lang, team) for v in clubs) + "\n    </div>"
                      + (f'\n    <div class="section-head"><h2>{esc(tx(lang, "barsNear", label=label, city=cn))}</h2><p>{tx(lang, "xOfY", x=len(shown), y=len(others))}</p></div>'
                         f'\n    <div class="grid">' + "".join(venue_card(v, lang) for v in shown) + "\n    </div>"
                         + (f'\n    <p><a href="{esc(all_link)}">{esc(tx(lang, "seeAll", n=len(others), city=cn))}</a></p>' if len(others) > len(shown) else "")
