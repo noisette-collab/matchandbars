@@ -25,10 +25,10 @@ Directorio de bares deportivos y peñas (www.matchandbars.com). Web estática de
 ### 4. Estados y colores de los locales (NO modificar sin petición explícita)
 Regla de 3 estados, la misma en tarjetas, leyenda y marcadores de todas las páginas (componente único en `mab.js` › `state()`, `card()`, `drawMap()`, `legend()`):
 - **Verde** (`#2ecc40`, pin `green`, badge 🟢): local confirmado. Con un partido elegido (`ctx.match`): peñas de cualquiera de los dos equipos (`isPena && team`), bares que lo anuncian (`confirmedMatches` en `data/bars.json`), bares que lo confirmaron en `for-bars` (Supabase `match_confirmations`, vía `window.mabBarConfirmed` o REST) o con confirmación de jornada vigente que lo cubre (Supabase `venue_confirmations`, desde `/admin-confirm`). Sin partido elegido: confirmación de jornada vigente o un partido anunciado/confirmado para hoy. En páginas de equipo (`ctx.keys`): bares que anuncian un próximo partido de ese equipo.
-- **Azul** (`#3388ff`, `L.Icon.Default`, badge 🔵): peña oficial / supporters club (el local aloja al menos un registro `isPena`).
-- **Gris** (pin `grey`, badge ⚪): bar deportivo.
+- **Azul** (`#3388ff`, `L.Icon.Default`, badge 🔵): peña oficial / supporters club (el local aloja al menos un registro `isPena`), **solo sin partido elegido** (y en páginas de equipo / estáticas). Con un partido elegido (`ctx.match`) solo hay verde o gris: las peñas de otros equipos salen en gris.
+- **Gris** (pin `grey`, badge ⚪): bar deportivo, o cualquier local no confirmado para el partido elegido.
 - Prioridad: verde > azul > gris. Las confirmaciones de jornada caducan solas (`expires_at`: finde → lunes 02:00, intersemanal/Champions → viernes 02:00, hora de Madrid); no hace falta ningún proceso para volver al color normal.
-- Agrupación: los registros de `bars.json` con el mismo `venue` son un único local (una tarjeta, un marcador) con todas sus insignias (🍺 bar + 🛡️ cada peña); `venueName` es el nombre del bar. Misma lógica en `mab.js › groupVenues()` y `tools/prerender_places.py › group_venues()`.
+- Agrupación: los registros de `bars.json` con el mismo `venue` son un único local (una tarjeta, un marcador) con la insignia 🍺 si hay bar y la línea «🛡️ Peñas que se reúnen aquí: …» (`clubsMeet`) en la descripción de la ficha; `venueName` es el nombre del bar. Misma lógica en `mab.js › groupVenues()` y `tools/prerender_places.py › group_venues()`.
 - La home (`app.js`) mantiene `normalizeTeamName()` (nombres del selector → `team` de `bars.json`, p. ej. `"Atlético Madrid"`, `"Barcelona"`, `"Bayern"`), `CITY_CENTERS` y `window.currentMatchTeams` / `window.currentMatchKey` para `community.js`. `?match=fecha|local|visitante` preselecciona el partido.
 
 ### 5. Cabecera, navegación y pie consistentes

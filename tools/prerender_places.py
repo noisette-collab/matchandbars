@@ -57,7 +57,7 @@ SPORT_NAMES = {
 
 TX = {
     "en": {
-        "badgePena": "🔵 Official club", "badgeBar": "⚪ Sports bar", "tagBar": "🍺 Sports bar", "map": "📍 Map",
+        "badgePena": "🔵 Official club", "badgeBar": "⚪ Sports bar", "tagBar": "🍺 Sports bar", "clubsMeet": "Supporters clubs that meet here:", "map": "📍 Map",
         "claim": "Run this venue? Confirm your matches →",
         "allIn": "All sports bars and supporters clubs in {city}", "ldCity": "Sports bars in {city}",
         "bigMatches": "Big matches: where to watch", "whereTeamIn": "Where to watch your team in {city}: ",
@@ -72,7 +72,7 @@ TX = {
         "legal": "Legal notice, privacy and image credits",
     },
     "es": {
-        "badgePena": "🔵 Peña oficial", "badgeBar": "⚪ Bar deportivo", "tagBar": "🍺 Bar deportivo", "map": "📍 Mapa",
+        "badgePena": "🔵 Peña oficial", "badgeBar": "⚪ Bar deportivo", "tagBar": "🍺 Bar deportivo", "clubsMeet": "Peñas que se reúnen aquí:", "map": "📍 Mapa",
         "claim": "¿Gestionas este local? Confirma tus partidos →",
         "allIn": "Todos los bares deportivos y peñas de {city}", "ldCity": "Bares deportivos en {city}",
         "bigMatches": "Grandes partidos: dónde verlos", "whereTeamIn": "Dónde ver a tu equipo en {city}: ",
@@ -240,14 +240,15 @@ def venue_card(v, lang):
     tags = []
     if v["has_bar"] and v["kind"] == "pena":
         tags.append(f'<span class="mab-tag bar">{tx(lang, "tagBar")}</span>')
-    seen = set()
+    # Supporters clubs that meet at the venue, as a line of the card's description
+    seen, clubs = set(), []
     for c in v["clubs"]:
         label = club_label(c)
         if not label or label in seen:
             continue
         seen.add(label)
         page = TEAM_PAGES.get(c["team"])
-        tags.append(f'<a class="mab-tag club" href="{page}">🛡️ {esc(label)}</a>' if page else f'<span class="mab-tag club">🛡️ {esc(label)}</span>')
+        clubs.append(f'<a href="{page}">{esc(label)}</a>' if page else esc(label))
     tags += [f'<span class="tag">{esc(SPORT_NAMES[lang].get(s, s))}</span>' for s in v["sports"]]
     where = (f"<strong>{esc(v['barrio'])}</strong> · " if v["barrio"] else "") + esc(v["address"] or v["city"])
     note = v["notesEs"] if lang == "es" else v["notes"]
@@ -256,6 +257,7 @@ def venue_card(v, lang):
             f'\n      <div class="mab-head"><h3>{esc(v["name"])}</h3><span class="mab-badge st-{st}">{badge}</span></div>'
             f'\n      <p class="meta">{where} · <a class="mab-maplink" href="{esc(v["maps"])}" target="_blank" rel="noopener">{tx(lang, "map")}</a></p>'
             + (f'\n      <div class="tags">{"".join(tags)}</div>' if tags else "")
+            + (f'\n      <p class="mab-clubs">🛡️ {tx(lang, "clubsMeet")} {" · ".join(clubs)}</p>' if clubs else "")
             + (f'\n      <p class="mab-note">{esc(note)}</p>' if note else "")
             + ig
             + f'\n      <p class="mab-claim"><a href="for-bars.html?venue={quote(v["slug"])}">{tx(lang, "claim")}</a></p>'

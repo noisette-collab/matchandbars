@@ -16,7 +16,7 @@
     en: {
       confirmed: "Confirmed", pena: "Official club", bar: "Sports bar",
       badgeConfirmed: "🟢 Confirmed", badgePena: "🔵 Official club", badgeBar: "⚪ Sports bar",
-      tagBar: "🍺 Sports bar",
+      tagBar: "🍺 Sports bar", clubsMeet: "Supporters clubs that meet here:",
       all: "All", fConfirmed: "🟢 Confirmed today", fBars: "🍺 Sports bars", fPenas: "🛡️ Official clubs",
       sports: { football: "⚽ Football", nfl: "🏈 NFL", rugby: "🏉 Rugby", nba: "🏀 NBA" },
       sportName: { football: "Football", nfl: "NFL", rugby: "Rugby", nba: "NBA", cricket: "Cricket", tennis: "Tennis", f1: "F1", boxing: "Boxing", golf: "Golf", darts: "Darts", "ice hockey": "Ice hockey" },
@@ -27,15 +27,15 @@
       map: "📍 Map", claim: "Run this venue? Confirm your matches →",
       near: "Use my location", nearest: "Nearest first",
       clubOf: (team) => team, you: "You",
-      legendBlue: "Blue: official supporters club / peña",
-      legendGray: "Grey: sports bar",
+      legendBlue: "Blue: official supporters club / peña (when no match is selected)",
+      legendGray: "Grey: sports bar, or not confirmed for the selected match",
       legendGreen: "Green: confirmed for the selected match or this round",
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search"
     },
     es: {
       confirmed: "Confirmado", pena: "Peña oficial", bar: "Bar deportivo",
       badgeConfirmed: "🟢 Confirmado", badgePena: "🔵 Peña oficial", badgeBar: "⚪ Bar deportivo",
-      tagBar: "🍺 Bar deportivo",
+      tagBar: "🍺 Bar deportivo", clubsMeet: "Peñas que se reúnen aquí:",
       all: "Todos", fConfirmed: "🟢 Confirmados hoy", fBars: "🍺 Bares deportivos", fPenas: "🛡️ Peñas oficiales",
       sports: { football: "⚽ Fútbol", nfl: "🏈 NFL", rugby: "🏉 Rugby", nba: "🏀 NBA" },
       sportName: { football: "Fútbol", nfl: "NFL", rugby: "Rugby", nba: "NBA", cricket: "Críquet", tennis: "Tenis", f1: "F1", boxing: "Boxeo", golf: "Golf", darts: "Dardos", "ice hockey": "Hockey sobre hielo" },
@@ -46,8 +46,8 @@
       map: "📍 Mapa", claim: "¿Gestionas este local? Confirma tus partidos →",
       near: "Usar mi ubicación", nearest: "Más cercanos primero",
       clubOf: (team) => team, you: "Tú",
-      legendBlue: "Azul: peña oficial / supporters club",
-      legendGray: "Gris: bar deportivo",
+      legendBlue: "Azul: peña oficial / supporters club (sin partido elegido)",
+      legendGray: "Gris: bar deportivo, o sin confirmar para el partido elegido",
       legendGreen: "Verde: confirmado para el partido elegido o esta jornada",
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar"
     }
@@ -224,6 +224,8 @@
 
   function state(v, ctx) {
     if (isConfirmed(v, ctx || {})) return "green";
+    // With a match selected only green (confirmed / club of either team) or grey: other teams' clubs are not blue
+    if (ctx && ctx.match && ctx.match.key) return "grey";
     return v.kind === "pena" ? "blue" : "grey";
   }
 
@@ -240,13 +242,14 @@
     const badge = st === "green" ? t("badgeConfirmed") : st === "blue" ? t("badgePena") : t("badgeBar");
     const tags = [];
     if (v.hasBar && v.kind === "pena") tags.push(`<span class="mab-tag bar">${t("tagBar")}</span>`);
-    const seen = new Set();
+    // Supporters clubs that meet at the venue, as a line of the card's description
+    const seen = new Set(), clubs = [];
     v.clubs.forEach((c) => {
       const label = (c.name && c.team && !norm(c.name).includes(norm(c.team).split(" ")[0]) ? c.name + " (" + c.team + ")" : (c.name || c.team));
       if (!label || seen.has(label)) return;
       seen.add(label);
       const page = c.team && TEAM_PAGES[c.team];
-      tags.push(page ? `<a class="mab-tag club" href="${link(page)}">🛡️ ${esc(label)}</a>` : `<span class="mab-tag club">🛡️ ${esc(label)}</span>`);
+      clubs.push(page ? `<a href="${link(page)}">${esc(label)}</a>` : esc(label));
     });
     [...v.sports].forEach((s) => tags.push(`<span class="tag">${esc(t("sportName")[s] || s)}</span>`));
     const dist = typeof v.near === "number" ? `<span class="mab-dist">${distLabel(v.near)}</span> · ` : "";
@@ -257,6 +260,7 @@
       <div class="mab-head"><h3>${esc(v.name)}</h3><span class="mab-badge st-${st}">${badge}</span></div>
       <p class="meta">${dist}${where} · <a class="mab-maplink" href="${esc(v.maps || mapsUrl(v))}" target="_blank" rel="noopener">${t("map")}</a></p>
       ${tags.length ? `<div class="tags">${tags.join("")}</div>` : ""}
+      ${clubs.length ? `<p class="mab-clubs">🛡️ ${t("clubsMeet")} ${clubs.join(" · ")}</p>` : ""}
       ${note ? `<p class="mab-note">${esc(note)}</p>` : ""}
       ${v.instagram ? `<p class="mab-ig"><a href="${igUrl(v.instagram)}" target="_blank" rel="noopener">@${esc(v.instagram)}</a></p>` : ""}
       <p class="mab-claim"><a href="${link("for-bars")}?venue=${encodeURIComponent(v.slug)}">${t("claim")}</a></p>

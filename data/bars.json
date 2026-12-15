@@ -12894,6 +12894,8 @@
   {
   "id": "arsenal-la",
   "name": "Los Angeles Gooners",
+  "venue": "la-joxer-dalys-culver-city",
+  "venueName": "Joxer Daly's",
   "city": "Los Angeles",
   "zone": "USA",
   "address": "11168 Washington Blvd, Culver City, CA 90232 (Joxer Daly's)",
@@ -22834,6 +22836,26 @@
     "instagram": "@rocgooners",
     "isPena": true,
     "team": "Arsenal",
+    "community": false
+  },
+  {
+    "id": "la-joxer-dalys-culver-city",
+    "name": "Joxer Daly's",
+    "venue": "la-joxer-dalys-culver-city",
+    "venueName": "Joxer Daly's",
+    "city": "Los Angeles",
+    "zone": "Culver City",
+    "address": "11168 Washington Blvd, Culver City, CA 90232",
+    "sports": ["football"],
+    "lat": 34.00808,
+    "lng": -118.41235,
+    "maps": "https://maps.google.com/?q=Joxer+Daly's+11168+Washington+Blvd+Culver+City",
+    "tags": ["football", "sports bar", "pub"],
+    "bestFor": "Premier League matches",
+    "notes": "Irish pub and sports bar with a neighbourhood feel in Culver City, listed in the Premier League's USA bar finder. Home pub of the LA Gooners.",
+    "notesEs": "Pub irlandés y bar deportivo de barrio en Culver City, incluido en el buscador de bares de la Premier League en EE. UU. Es el pub de los LA Gooners.",
+    "source": "Instagram (Joxer D Sports Bar); premierleague.com USA bar finder",
+    "isPena": false,
     "community": false
   }
 ]
