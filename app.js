@@ -1,7 +1,9 @@
 // Match & Bars home (/ and /es/). Uses the shared venue component in mab.js (load Leaflet and mab.js first).
-// Layout: one control bar (search: city, team or bar · optional match · 📍 near me) → the map (main element,
+// Layout: one control bar (search: city or bar · optional match · 📍 near me) → the map (main element,
 // 3-colour legend on top) → one list of cards synced with the map (12-18 cards + "see more") → explorer, bars banner.
-// Order of the list: 🟢 confirmed, featured (only with no search/location), 🔵 official clubs, ⚪ sports bars.
+// Start: the map opens around the visitor (GPS if already allowed, else the approximate city from /api/geo, no prompt)
+// and the list goes nearest first with the distance on each card; with a match selected, 🟢 confirmed first, then ⚪.
+// Without any location: 🟢 confirmed, featured, 🔵 official clubs, ⚪ sports bars.
 // Colours (mab.js): blue = official supporters club, grey = sports bar, green = confirmed for the selected match
 // or with a valid round confirmation. Picking a match turns green the clubs of both teams and the bars that confirmed it.
 (function () {
@@ -11,17 +13,15 @@
   const TX = {
     en: {
       featuredTitle: "Featured venues", confFor: (m) => `Venues for ${m}`, cityTitle: (c) => `Sports bars and supporters clubs in ${c}`,
-      nearTitle: "Venues near you", resultsTitle: (q) => `Results for “${q}”`,
+      nearTitle: "Venues near you", nearCity: (c) => `Venues near ${c}`, resultsTitle: (q) => `Results for “${q}”`,
       geoAsk: "Asking for your location… allow it in the browser.", geoNo: "This browser cannot share your location. Here are the featured venues.",
-      geoOk: "Showing the venues nearest to you.", geoBlocked: "Location not shared. Here are the featured venues.",
-      geoNone: "No venues within 30 km yet. Here are the featured venues."
+      geoOk: "Showing the venues nearest to you.", geoBlocked: "Location not shared. Here are the featured venues."
     },
     es: {
       featuredTitle: "Locales destacados", confFor: (m) => `Locales para el ${m}`, cityTitle: (c) => `Bares deportivos y peñas en ${c}`,
-      nearTitle: "Locales cerca de ti", resultsTitle: (q) => `Resultados para «${q}»`,
+      nearTitle: "Locales cerca de ti", nearCity: (c) => `Locales cerca de ${c}`, resultsTitle: (q) => `Resultados para «${q}»`,
       geoAsk: "Pidiendo tu ubicación… permítela en el navegador.", geoNo: "Este navegador no puede compartir la ubicación. Aquí tienes los locales destacados.",
-      geoOk: "Mostrando los locales más cercanos.", geoBlocked: "No has compartido la ubicación. Aquí tienes los locales destacados.",
-      geoNone: "Todavía no hay locales a menos de 30 km. Aquí tienes los locales destacados."
+      geoOk: "Mostrando los locales más cercanos.", geoBlocked: "No has compartido la ubicación. Aquí tienes los locales destacados."
     }
   };
   const tx = (k, ...a) => { const v = TX[LANG][k]; return typeof v === "function" ? v(...a) : v; };
@@ -51,7 +51,7 @@
   let venues = [];
   let featured = new Set();   // venues written in the HTML by tools/prerender_places.py (#home-featured)
   let ctx = {};               // { match: { key, teams, date, competition, label } }
-  let scope = { kind: "all" }; // all | city {city} | near {pos} | text {q}
+  let scope = { kind: "all" }; // all | city {city} | near {pos, city?, approx?} | text {q}
   let userPos = null;
   let list = null;
   let mapApi = null;
@@ -92,11 +92,10 @@
   // ---------- What the list and the map show ----------
   function pool() {
     if (scope.kind === "city") return venues.filter((v) => v.city === scope.city);
-    if (scope.kind === "near") return venues.filter((v) => v.lat != null && M.km(scope.pos[0], scope.pos[1], v.lat, v.lng) <= 30);
     if (scope.kind === "text") {
       const words = M.norm(scope.q).split(/\s+/).filter(Boolean);
       return venues.filter((v) => {
-        const hay = M.norm([v.name, v.city, cityName(v.city), v.address, v.barrio, ...v.clubs.map((c) => c.name + " " + c.team)].join(" "));
+        const hay = M.norm([v.name, v.city, cityName(v.city), v.address, v.barrio, ...v.clubs.map((c) => c.name)].join(" "));
         return words.every((w) => hay.includes(w));
       });
     }
@@ -105,9 +104,9 @@
 
   function title() {
     if (scope.kind === "city") return tx("cityTitle", cityName(scope.city));
-    if (scope.kind === "near") return tx("nearTitle");
     if (scope.kind === "text") return tx("resultsTitle", scope.q);
     if (ctx.match) return tx("confFor", ctx.match.label);
+    if (scope.kind === "near") return scope.city ? tx("nearCity", scope.city) : tx("nearTitle");
     return tx("featuredTitle");
   }
 
@@ -126,10 +125,18 @@
     });
     if (from) list.setFrom(from);
     if (mapApi && refit) {
-      if (scope.kind === "near") mapApi.map.setView(scope.pos, 12);
+      if (scope.kind === "near") fitNear();
       else if (scope.kind === "all" && !ctx.match) mapApi.map.setView([30, 0], 2);
       else mapApi.refit(items);
     }
+  }
+
+  // Around the visitor: their point plus the 10 nearest venues
+  function fitNear() {
+    const p = scope.pos;
+    const nearest = venues.filter((v) => v.lat != null)
+      .map((v) => [M.km(p[0], p[1], v.lat, v.lng), v]).sort((a, b) => a[0] - b[0]).slice(0, 10).map((x) => [x[1].lat, x[1].lng]);
+    mapApi.map.fitBounds(L.latLngBounds([p, ...nearest]).pad(0.15), { maxZoom: 13 });
   }
 
   // ---------- Map: the main element, drawn as soon as the data is here ----------
@@ -168,8 +175,7 @@
       userPos = [pos.coords.latitude, pos.coords.longitude];
       $("q").value = "";
       scope = { kind: "near", pos: userPos };
-      if (!pool().length) { setStatus(tx("geoNone")); scope = { kind: "all" }; }
-      else setStatus(tx("geoOk"));
+      setStatus(tx("geoOk"));
       render(true);
       if (mapApi) mapApi.you(userPos[0], userPos[1]);
     }, () => {
@@ -178,6 +184,22 @@
       render(true);
     }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 300000 });
   });
+
+  // ---------- Start around the visitor, without asking: GPS only if already allowed, else the city from the IP ----------
+  async function locate() {
+    try {
+      const perm = navigator.permissions && navigator.geolocation ? await navigator.permissions.query({ name: "geolocation" }) : null;
+      if (perm && perm.state === "granted") {
+        const pos = await new Promise((ok, ko) => navigator.geolocation.getCurrentPosition(ok, ko, { timeout: 8000, maximumAge: 600000 }));
+        return { pos: [pos.coords.latitude, pos.coords.longitude] };
+      }
+    } catch (e) { /* fall back to the IP */ }
+    try {
+      const g = await fetch("/api/geo").then((r) => r.ok ? r.json() : {});
+      if (typeof g.lat === "number" && typeof g.lng === "number") return { pos: [g.lat, g.lng], city: g.city || "", approx: true };
+    } catch (e) { /* no location: world view with the featured venues */ }
+    return null;
+  }
 
   // ---------- Match selector (optional) ----------
   function initMatchSelector(fixtures) {
@@ -266,10 +288,19 @@
     fillCounts();
     const c = params.get("city");
     if (c && venues.some((v) => v.city === c)) { scope = { kind: "city", city: c }; $("q").value = cityName(c); }
+    const where = scope.kind === "all" ? locate() : Promise.resolve(null);
     initMatchSelector(fixtures);
     if (!params.get("match")) render(false);
     await initMap();
     if (scope.kind !== "all" && mapApi) mapApi.refit(pool());
+    const loc = await where;
+    // Only if the visitor has not searched or located themselves meanwhile
+    if (loc && scope.kind === "all") {
+      if (!loc.approx) userPos = loc.pos;
+      scope = { kind: "near", pos: loc.pos, city: loc.city, approx: !!loc.approx };
+      render(true);
+      if (mapApi && !loc.approx) mapApi.you(loc.pos[0], loc.pos[1]);
+    }
   }
 
   load();

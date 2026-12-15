@@ -238,11 +238,9 @@ def club_label(c):
 
 
 def venue_card(v, lang):
-    st = "blue" if v["kind"] == "pena" else "grey"
+    st = "blue" if v["kind"] == "pena" and not v["has_bar"] else "grey"
     badge = tx(lang, "badgePena") if st == "blue" else tx(lang, "badgeBar")
     tags = []
-    if v["has_bar"] and v["kind"] == "pena":
-        tags.append(f'<span class="mab-tag bar">{tx(lang, "tagBar")}</span>')
     # Supporters clubs that meet at the venue, as a line of the card's description
     seen, clubs = set(), []
     for c in v["clubs"]:

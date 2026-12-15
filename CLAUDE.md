@@ -28,7 +28,7 @@ Directorio de bares deportivos y peñas (www.matchandbars.com). Web estática de
 ### 4. Estados y colores de los locales (NO modificar sin petición explícita)
 Regla de 3 estados, la misma en tarjetas, leyenda y marcadores de todas las páginas (componente único en `mab.js` › `state()`, `card()`, `drawMap()`, `legend()`):
 - **Verde** (`#2ecc40`, pin `green`, badge 🟢): local confirmado. Con un partido elegido (`ctx.match`): peñas de cualquiera de los dos equipos (`isPena && team`), bares que lo anuncian (`confirmedMatches` en `data/bars.json`), bares que lo confirmaron en `for-bars` (Supabase `match_confirmations`, vía `window.mabBarConfirmed` o REST) o con confirmación de jornada vigente que lo cubre (Supabase `venue_confirmations`, desde `/admin-confirm`). Sin partido elegido: confirmación de jornada vigente o un partido anunciado/confirmado para hoy. En páginas de equipo (`ctx.keys`): bares que anuncian un próximo partido de ese equipo.
-- **Azul** (`#3388ff`, `L.Icon.Default`, badge 🔵): peña oficial / supporters club (el local aloja al menos un registro `isPena`), **solo sin partido elegido** (y en páginas de equipo / estáticas). Con un partido elegido (`ctx.match`) solo hay verde o gris: las peñas de otros equipos salen en gris.
+- **Azul** (`#3388ff`, `L.Icon.Default`, badge 🔵): local propio de una peña oficial / supporters club (todos sus registros son `isPena`; un bar deportivo donde se reúne una peña sale en gris con la línea «🛡️ Peñas que se reúnen aquí»), **solo sin partido elegido** (y en páginas de equipo / estáticas). Con un partido elegido (`ctx.match`) solo hay verde o gris: las peñas de otros equipos salen en gris.
 - **Gris** (pin `grey`, badge ⚪): bar deportivo, o cualquier local no confirmado para el partido elegido.
 - Prioridad: verde > azul > gris. Las confirmaciones de jornada caducan solas (`expires_at`: finde → lunes 02:00, intersemanal/Champions → viernes 02:00, hora de Madrid); no hace falta ningún proceso para volver al color normal.
 - Agrupación: los registros de `bars.json` con el mismo `venue` son un único local (una tarjeta, un marcador) con la insignia 🍺 si hay bar y la línea «🛡️ Peñas que se reúnen aquí: …» (`clubsMeet`) en la descripción de la ficha; `venueName` es el nombre del bar. Misma lógica en `mab.js › groupVenues()` y `tools/prerender_places.py › group_venues()`.
@@ -52,11 +52,12 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 |---|---|
 | `index.html` | Home en 4 bloques: hero (buscador, chips, selectores), «Confirmados para esta jornada», explorador por ciudad y equipo, banner para bares; mapa diferido |
 | `styles.css` | Estilos globales compartidos |
-| `app.js` | Home (`/` y `/es/`): buscador, chips, selector de partido y ciudad, bloque «Confirmados para esta jornada» (también resultados), mapa diferido, contadores del explorador |
+| `app.js` | Home (`/` y `/es/`): arranca cerca del visitante (GPS si ya hay permiso, si no la ciudad aproximada de `/api/geo`, sin pedir permiso) con la lista por km; buscador (ciudad o bar), chips, selector de partido y ciudad, bloque «Confirmados para esta jornada» (también resultados), mapa diferido, contadores del explorador |
 | `mab.js` | Componente compartido de locales: agrupación por `venue`, 3 estados, tarjeta, barra de filtros (tipo, deporte, barrio, búsqueda) con contador, orden, paginación, mapa con clusters (Leaflet.markercluster 1.5.3; fondo de OpenStreetMap; Stadia Maps se quitó porque sin dominio autenticado devuelve 401 con una imagen de error que Leaflet no detecta), textos EN/ES. Cargar antes de `app.js` / `places.js` |
 | `places.js` | Páginas de ciudad, equipo, equipo-en-ciudad y partido grande (usa `mab.js`, bilingüe) |
 | `fb-quick.js` | Formulario rápido de `for-bars.html` (3 campos → Supabase `venue_claims`) y botón de WhatsApp (`/api/whatsapp`) |
 | `admin-confirm.html` + `admin-confirm.js` | Panel privado (noindex): confirmar locales para el finde o el intersemanal con caducidad automática (Supabase `venue_confirmations`, solo admin) |
+| `api/geo.js` | Devuelve `{lat, lng, city}` aproximados del visitante desde las cabeceras de geolocalización por IP de Vercel (sin guardar nada) |
 | `api/whatsapp.js` | Redirige a `wa.me` con el número de la variable de entorno `NEXT_PUBLIC_WHATSAPP_NUMBER` (nunca en el repo) |
 | `legal.html` | Aviso legal, privacidad, fuentes (OpenStreetMap ODbL) y créditos de imágenes |
 | `es/*.html` | Versión en español (`/es/...`), generada por `tools/build_es.py` con la memoria `i18n/es.json`: no editar a mano |

@@ -31,7 +31,7 @@
       legendGray: "Grey: sports bar, or not confirmed for the selected match",
       legendGreen: "Green: confirmed for the selected match or this round",
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
-      approx: "approximate location"
+      approx: "approximate location", notConfirmed: "Match not yet confirmed by the venue"
     },
     es: {
       confirmed: "Confirmado", pena: "Peña oficial", bar: "Bar deportivo",
@@ -51,7 +51,7 @@
       legendGray: "Gris: bar deportivo, o sin confirmar para el partido elegido",
       legendGreen: "Verde: confirmado para el partido elegido o esta jornada",
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
-      approx: "ubicación aproximada"
+      approx: "ubicación aproximada", notConfirmed: "Partido aún no confirmado por el local"
     }
   };
   const t = (k, ...a) => { const v = T[LANG][k] !== undefined ? T[LANG][k] : T.en[k]; return typeof v === "function" ? v(...a) : v; };
@@ -231,7 +231,8 @@
     if (isConfirmed(v, ctx || {})) return "green";
     // With a match selected only green (confirmed / club of either team) or grey: other teams' clubs are not blue
     if (ctx && ctx.match && ctx.match.key) return "grey";
-    return v.kind === "pena" ? "blue" : "grey";
+    // Blue only for a club's own venue; a sports bar where a club meets stays grey (the card names the club)
+    return v.kind === "pena" && !v.hasBar ? "blue" : "grey";
   }
 
   // Approximate distance: "~350 m" under 1 km, "~1.2 km" under 10 km, "~14 km" beyond
@@ -246,7 +247,6 @@
     const st = state(v, ctx);
     const badge = st === "green" ? t("badgeConfirmed") : st === "blue" ? t("badgePena") : t("badgeBar");
     const tags = [];
-    if (v.hasBar && v.kind === "pena") tags.push(`<span class="mab-tag bar">${t("tagBar")}</span>`);
     // Supporters clubs that meet at the venue, as a line of the card's description
     const seen = new Set(), clubs = [];
     v.clubs.forEach((c) => {
@@ -268,6 +268,7 @@
       ${tags.length ? `<div class="tags">${tags.join("")}</div>` : ""}
       ${clubs.length ? `<p class="mab-clubs">🛡️ ${t("clubsMeet")} ${clubs.join(" · ")}</p>` : ""}
       ${note ? `<p class="mab-note">${esc(note)}</p>` : ""}
+      ${st === "grey" && ctx && ctx.match && ctx.match.key ? `<p class="mab-pending">${t("notConfirmed")}</p>` : ""}
       ${v.instagram ? `<p class="mab-ig"><a href="${igUrl(v.instagram)}" target="_blank" rel="noopener">@${esc(v.instagram)}</a></p>` : ""}
       <p class="mab-claim"><a href="${link("for-bars")}?venue=${encodeURIComponent(v.slug)}">${t("claim")}</a></p>
     </article>`;
@@ -283,15 +284,18 @@
 
   // 1 confirmed, 2 sports bars in the centre, 3 supporters clubs and the metropolitan area; nearest first inside each group
   // by: "state" (home) = 1 confirmed, 2 featured (when given), 3 official clubs, 4 sports bars; nearest first inside each group.
-  // user = true when "from" is the visitor's location: then 1 confirmed and 2 every other venue, both nearest first,
-  // and each card shows the approximate distance (v.near).
+  // user = true when "from" is the visitor's location: nearest first (with a match selected, 1 confirmed and 2 the rest,
+  // both nearest first), and each card shows the approximate distance (v.near).
   function order(venues, ctx, from, by, featured, user) {
     const c = from || centre(venues);
     venues.forEach((v) => {
       v.distance = c && v.lat != null ? km(c[0], c[1], v.lat, v.lng) : 9999;
       v.near = user && v.distance < 9000 ? v.distance : null;
     });
-    if (user) return venues.slice().sort((a, b) => (state(a, ctx) === "green" ? 0 : 1) - (state(b, ctx) === "green" ? 0 : 1) || a.distance - b.distance);
+    if (user) {
+      const rank = ctx && ctx.match && ctx.match.key ? (v) => (state(v, ctx) === "green" ? 0 : 1) : () => 0;
+      return venues.slice().sort((a, b) => rank(a) - rank(b) || a.distance - b.distance);
+    }
     const group = by === "state"
       ? (v) => { const s = state(v, ctx); return s === "green" ? 0 : (featured && featured.has(v.key) ? 1 : s === "blue" ? 2 : 3); }
       : (v) => state(v, ctx) === "green" ? 0 : (v.kind === "bar" && v.distance <= 8 ? 1 : 2);
