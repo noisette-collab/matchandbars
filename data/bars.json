@@ -17856,7 +17856,7 @@
     "isPena": true,
     "team": "Real Madrid",
     "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna", "2026-12-17|Real Ávila|Real Madrid"]
   },
   {
     "id": "barca-pb-santa-perpetua-mogoda",
@@ -18108,6 +18108,8 @@
   {
     "id": "arsenal-houston-velvet-oak",
     "name": "Houston Gooners (Velvet Oak Tavern)",
+    "venue": "houston-velvet-oak-tavern",
+    "venueName": "Velvet Oak Tavern",
     "city": "Houston",
     "zone": "Upper Kirby",
     "address": "Velvet Oak Tavern, 2221 W Alabama St, Houston, TX 77098",
@@ -22652,5 +22654,47 @@
     "team": "San Francisco 49ers",
     "community": false,
     "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
+  },
+  {
+    "id": "barca-houston-cules-velvet-oak",
+    "name": "Houston Culés (Velvet Oak Tavern)",
+    "venue": "houston-velvet-oak-tavern",
+    "venueName": "Velvet Oak Tavern",
+    "city": "Houston",
+    "zone": "Upper Kirby",
+    "address": "Velvet Oak Tavern, 2221 W Alabama St, Houston, TX 77098",
+    "sports": ["football"],
+    "lat": 29.73846,
+    "lng": -95.41338,
+    "maps": "https://maps.google.com/?q=Velvet+Oak+Tavern+2221+W+Alabama+St+Houston",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Barcelona matches",
+    "notes": "Houston Culés, FC Barcelona supporters club in Houston. Watch party at Velvet Oak Tavern in Upper Kirby for Real Zaragoza vs Barcelona (Copa del Rey) on Tue 15 Dec 2026, 2 PM Houston time.",
+    "notesEs": "Houston Culés, peña del FC Barcelona en Houston. Quedada en Velvet Oak Tavern, en Upper Kirby, para el Real Zaragoza - Barcelona de Copa del Rey del martes 15 de diciembre de 2026, a las 14:00 hora de Houston.",
+    "source": "Instagram flyer (Houston Culés); Velvet Oak Tavern listings",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": ["2026-12-15|Real Zaragoza|Barcelona"]
+  },
+  {
+    "id": "bvb-la-german-american-club",
+    "name": "BVB Fan Club Los Angeles (German American Club)",
+    "city": "Santa Monica",
+    "zone": "Lincoln Blvd",
+    "address": "1843 Lincoln Blvd, Santa Monica, CA 90404 (German American Club)",
+    "sports": ["football"],
+    "lat": 34.0085,
+    "lng": -118.4868,
+    "maps": "https://maps.google.com/?q=German+American+Club+1843+Lincoln+Blvd+Santa+Monica",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "BVB Fan Club Los Angeles watch party at the German American Club of Santa Monica for RB Leipzig vs Borussia Dortmund on Sat 19 Dec 2026, 9:30 AM LA time. Approximate pin.",
+    "notesEs": "Quedada del BVB Fan Club Los Angeles en el German American Club de Santa Monica para el RB Leipzig - Borussia Dortmund del sábado 19 de diciembre de 2026, a las 9:30 hora de Los Ángeles. Ubicación aproximada.",
+    "source": "Instagram flyer (BVB Fan Club Los Angeles); santamonica.com",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false,
+    "confirmedMatches": ["2026-12-19|RB Leipzig|Borussia Dortmund"]
   }
 ]
