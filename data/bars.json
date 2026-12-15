@@ -1160,6 +1160,7 @@
     "sports": ["football"],
     "lat": 36.598,
     "lng": -4.535,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Plaza+de+la+Mezquita+Arroyo+de+la+Miel",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Atlético Madrid matches",
@@ -1240,6 +1241,7 @@
     "sports": ["football"],
     "lat": 38.448,
     "lng": -6.382,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Calle+Gévora+Los+Santos+de+Maimona",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Atlético Madrid matches",
@@ -1260,6 +1262,7 @@
     "sports": ["football"],
     "lat": 40.408,
     "lng": -3.052,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Calle+Virgen+de+las+Angustias+Escariche",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Atlético Madrid matches",
@@ -4102,6 +4105,7 @@
   "sports": ["football"],
   "lat": 35.8900,
   "lng": 14.4900,
+  "approx": true,
   "maps": "https://maps.google.com/?q=Ħamrun+Spartans+Bar+Triq+San+Gejtanu+Hamrun+Malta",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Manchester City matches",
@@ -4804,6 +4808,7 @@
   "sports": ["football"],
   "lat": 36.5950,
   "lng": -4.5200,
+  "approx": true,
   "maps": "https://maps.google.com/?q=Bar+Winston+Puerto+Marina+Benalmádena",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Everton matches",
@@ -5000,6 +5005,8 @@
 {
   "id": "everton-sydney-cheers",
   "name": "Everton Supporters Club Australia (Cheers Bar & Grill)",
+  "venue": "sydney-cheers-bar-grill",
+  "venueName": "Cheers Bar & Grill",
   "city": "Sydney",
   "zone": "Oceania",
   "address": "561 George Street, Sydney NSW 2000 (Cheers Bar & Grill)",
@@ -5020,6 +5027,8 @@
 {
   "id": "everton-sydney-scruffy",
   "name": "Everton Supporters Club Australia (Scruffy Murphy's Irish Bar)",
+  "venue": "sydney-scruffy-murphy-s",
+  "venueName": "Scruffy Murphy's",
   "city": "Sydney",
   "zone": "Oceania",
   "address": "43-57 Goulburn Street, Haymarket, Sydney NSW 2000 (Scruffy Murphy's)",
@@ -9722,8 +9731,9 @@
     "sports": [
       "football"
     ],
-    "lat": 39.59,
-    "lng": 2.65,
+    "lat": 39.605751,
+    "lng": 2.67865,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Sa+Indioteria+Palma",
     "tags": [
       "football",
@@ -9750,6 +9760,7 @@
     ],
     "lat": 37.18,
     "lng": -5.78,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Utrera+Sevilla",
     "tags": [
       "football",
@@ -9775,6 +9786,7 @@
     ],
     "lat": 37.87,
     "lng": -6.08,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Almaden+de+la+Plata",
     "tags": [
       "football",
@@ -9857,6 +9869,7 @@
     ],
     "lat": 51.51,
     "lng": -0.13,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Sports+Cafe+London",
     "tags": [
       "football",
@@ -9881,6 +9894,7 @@
     ],
     "lat": 48.86,
     "lng": 2.35,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Paris",
     "tags": [
       "football",
@@ -9905,6 +9919,7 @@
     ],
     "lat": 41.39,
     "lng": 2.17,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Barcelona",
     "tags": [
       "football",
@@ -9929,6 +9944,7 @@
     ],
     "lat": 39.47,
     "lng": -0.37,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Valencia",
     "tags": [
       "football",
@@ -9977,6 +9993,7 @@
     ],
     "lat": 40.42,
     "lng": -3.71,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Madrid",
     "tags": [
       "football",
@@ -10000,6 +10017,7 @@
     ],
     "lat": 40.41,
     "lng": -3.69,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Madrid",
     "tags": [
       "football",
@@ -10024,6 +10042,7 @@
     ],
     "lat": 40.39,
     "lng": -3.76,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Campamento+Madrid",
     "tags": [
       "football",
@@ -10047,6 +10066,7 @@
     ],
     "lat": 40.43,
     "lng": -3.7,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Madrid",
     "tags": [
       "football",
@@ -10070,6 +10090,7 @@
     ],
     "lat": 40.3,
     "lng": -3.73,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Getafe",
     "tags": [
       "football",
@@ -10094,6 +10115,7 @@
     ],
     "lat": 40.32,
     "lng": -3.86,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Mostoles",
     "tags": [
       "football",
@@ -10107,18 +10129,18 @@
   },
   {
     "id": "mad-alcala",
-    "name": "Peña Alcalaína",
+    "name": "Peña Madridista Alcalaína (Bar Nino)",
     "city": "Madrid",
     "isPena": true,
     "team": "Real Madrid",
     "zone": "Alcalá de Henares",
-    "address": "Alcalá de Henares",
+    "address": "Calle Mayor, 70, 28801 Alcalá de Henares (Bar Nino)",
     "sports": [
       "football"
     ],
-    "lat": 40.48,
-    "lng": -3.36,
-    "maps": "https://maps.google.com/?q=Alcala+de+Henares",
+    "lat": 40.481703,
+    "lng": -3.368186,
+    "maps": "https://maps.google.com/?q=Calle+Mayor,+70,+28801+Alcal%C3%A1+de+Henares",
     "tags": [
       "football",
       "madrid"
@@ -10142,6 +10164,7 @@
     ],
     "lat": 40.4,
     "lng": -3.68,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Madrid",
     "tags": [
       "football",
@@ -10163,6 +10186,7 @@
     ],
     "lat": 41.28,
     "lng": 1.98,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Castelldefels",
     "tags": [
       "football",
@@ -10182,13 +10206,13 @@
     "name": "Penya Barcelonista Viladecans",
     "city": "Barcelona",
     "zone": "Viladecans",
-    "address": "Viladecans",
+    "address": "Carrer de Pi i Margall, 3, 08840 Viladecans",
     "sports": [
       "football"
     ],
-    "lat": 41.32,
-    "lng": 2.02,
-    "maps": "https://maps.google.com/?q=Viladecans",
+    "lat": 41.314392,
+    "lng": 2.018328,
+    "maps": "https://maps.google.com/?q=Carrer+de+Pi+i+Margall,+3,+08840+Viladecans",
     "tags": [
       "football",
       "barca"
@@ -10207,13 +10231,13 @@
     "name": "Penya Barcelonista Mataró",
     "city": "Barcelona",
     "zone": "Mataró",
-    "address": "Mataró",
+    "address": "Carrer d'Argentona, 14, 08302 Mataró",
     "sports": [
       "football"
     ],
-    "lat": 41.54,
-    "lng": 2.44,
-    "maps": "https://maps.google.com/?q=Mataro",
+    "lat": 41.540794,
+    "lng": 2.441448,
+    "maps": "https://maps.google.com/?q=Carrer+d%27Argentona,+14,+08302+Matar%C3%B3",
     "tags": [
       "football",
       "barca"
@@ -10238,6 +10262,7 @@
     ],
     "lat": 41.51,
     "lng": 2.35,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Premia+de+Dalt",
     "tags": [
       "football",
@@ -10263,6 +10288,7 @@
     ],
     "lat": 41.94,
     "lng": 2.31,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Folgueroles",
     "tags": [
       "football",
@@ -10279,16 +10305,16 @@
   },
   {
     "id": "girona-pb",
-    "name": "Penya Barcelonista Girona",
+    "name": "Penya Barcelonista Girona (Bar Vitrall)",
     "city": "Girona",
     "zone": "Girona",
-    "address": "Girona",
+    "address": "Avinguda de Sant Narcís, 100, 17005 Girona (Bar Vitrall)",
     "sports": [
       "football"
     ],
-    "lat": 41.98,
-    "lng": 2.82,
-    "maps": "https://maps.google.com/?q=Girona",
+    "lat": 41.969727,
+    "lng": 2.811246,
+    "maps": "https://maps.google.com/?q=Avinguda+de+Sant+Narc%C3%ADs,+100,+17005+Girona",
     "tags": [
       "football",
       "barca"
@@ -10313,6 +10339,7 @@
     ],
     "lat": 41.12,
     "lng": 1.25,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Tarragona",
     "tags": [
       "football",
@@ -10338,6 +10365,7 @@
     ],
     "lat": 41.62,
     "lng": 0.62,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Lleida",
     "tags": [
       "football",
@@ -10354,19 +10382,18 @@
   },
   {
     "id": "lfc-brooklyn",
-    "name": "OLSC Brooklyn",
+    "name": "OLSC Brooklyn (The Monro Pub)",
     "city": "New York",
     "isPena": true,
     "team": "Liverpool",
     "zone": "Brooklyn",
-    "barrio": "Park Slope",
-    "address": "The Monro Pub, Park Slope",
+    "address": "481 5th Ave, Brooklyn, NY 11215 (The Monro Pub)",
     "sports": [
       "football"
     ],
-    "lat": 40.67,
-    "lng": -73.98,
-    "maps": "https://maps.google.com/?q=The+Monro+Park+Slope",
+    "lat": 40.667675,
+    "lng": -73.987248,
+    "maps": "https://maps.google.com/?q=481+5th+Ave,+Brooklyn,+NY+11215",
     "tags": [
       "football",
       "liverpool"
@@ -10378,44 +10405,19 @@
     "source": "Liverpool FC"
   },
   {
-    "id": "lfc-paris",
-    "name": "OLSC France (Paris)",
-    "city": "Paris",
-    "isPena": true,
-    "team": "Liverpool",
-    "zone": "Paris",
-    "address": "The Kop Bar / The Lush Bar",
-    "sports": [
-      "football"
-    ],
-    "lat": 48.89,
-    "lng": 2.34,
-    "maps": "https://maps.google.com/?q=The+Kop+Bar+Paris",
-    "tags": [
-      "football",
-      "liverpool"
-    ],
-    "club": "liverpool",
-    "bestFor": "Liverpool",
-    "notes": "Official LFC Supporters Club France.",
-    "notesEs": "Peña oficial del Liverpool en Francia (LFC Supporters Club).",
-    "source": "Liverpool FC",
-    "web": "https://www.liverpoolfrance.com"
-  },
-  {
     "id": "lfc-barcelona",
-    "name": "OLSC Barcelona",
+    "name": "OLSC Barcelona (The James Joyce)",
     "city": "Barcelona",
     "isPena": true,
     "team": "Liverpool",
     "zone": "Barcelona",
-    "address": "Barcelona",
+    "address": "Carrer de Casp, 92, 08010 Barcelona (The James Joyce)",
     "sports": [
       "football"
     ],
-    "lat": 41.39,
-    "lng": 2.17,
-    "maps": "https://maps.google.com/?q=Barcelona",
+    "lat": 41.393627,
+    "lng": 2.176602,
+    "maps": "https://maps.google.com/?q=Carrer+de+Casp,+92,+08010+Barcelona",
     "tags": [
       "football",
       "liverpool"
@@ -10461,13 +10463,13 @@
     "isPena": true,
     "team": "Bayern",
     "zone": "London",
-    "address": "Bermondsey Bierkeller",
+    "address": "2-4 Tooley St, London SE1 2SY (Bermondsey Bierkeller)",
     "sports": [
       "football"
     ],
-    "lat": 51.5,
-    "lng": -0.08,
-    "maps": "https://maps.google.com/?q=Bermondsey+Bierkeller+London",
+    "lat": 51.504278,
+    "lng": -0.082102,
+    "maps": "https://maps.google.com/?q=2-4+Tooley+St,+London+SE1+2SY",
     "tags": [
       "football",
       "bayern"
@@ -10480,18 +10482,18 @@
   },
   {
     "id": "lfc-japan",
-    "name": "OLSC Japan",
+    "name": "OLSC Japan (Public House Epilogue)",
     "city": "Tokyo",
     "isPena": true,
     "team": "Liverpool",
     "zone": "Tokyo",
-    "address": "Epilogue, Tokyo",
+    "address": "Ebisu 1-6-3, General Bldg Ebisu East B1F, Shibuya, Tokyo 150-0013 (Public House Epilogue)",
     "sports": [
       "football"
     ],
-    "lat": 35.65,
-    "lng": 139.71,
-    "maps": "https://maps.google.com/?q=Epilogue+Tokyo",
+    "lat": 35.646295,
+    "lng": 139.714385,
+    "maps": "https://maps.google.com/?q=Ebisu+1-6-3,+General+Bldg+Ebisu+East+B1F,+Shibuya,+Tokyo+150-0013",
     "tags": [
       "football",
       "liverpool"
@@ -10505,18 +10507,20 @@
   },
   {
     "id": "lfc-sydney",
-    "name": "OLSC Sydney",
+    "name": "OLSC New South Wales (Cheers Bar)",
+    "venue": "sydney-cheers-bar-grill",
+    "venueName": "Cheers Bar & Grill",
     "city": "Sydney",
     "isPena": true,
     "team": "Liverpool",
     "zone": "Sydney",
-    "address": "Sydney",
+    "address": "561 George Street, Sydney NSW 2000 (Cheers Bar & Grill)",
     "sports": [
       "football"
     ],
-    "lat": -33.87,
-    "lng": 151.21,
-    "maps": "https://maps.google.com/?q=Sydney",
+    "lat": -33.87664,
+    "lng": 151.20596,
+    "maps": "https://maps.google.com/?q=561+George+Street,+Sydney+NSW+2000",
     "tags": [
       "football",
       "liverpool"
@@ -10529,18 +10533,18 @@
   },
   {
     "id": "lfc-melbourne",
-    "name": "OLSC Melbourne",
+    "name": "OLSC Melbourne (The Imperial Hotel)",
     "city": "Melbourne",
     "isPena": true,
     "team": "Liverpool",
     "zone": "Melbourne",
-    "address": "Melbourne",
+    "address": "2-8 Bourke St, Melbourne VIC 3000 (The Imperial Hotel)",
     "sports": [
       "football"
     ],
-    "lat": -37.81,
-    "lng": 144.96,
-    "maps": "https://maps.google.com/?q=Melbourne",
+    "lat": -37.81127,
+    "lng": 144.972707,
+    "maps": "https://maps.google.com/?q=2-8+Bourke+St,+Melbourne+VIC+3000",
     "tags": [
       "football",
       "liverpool"
@@ -10746,18 +10750,18 @@
   },
   {
     "id": "lfc-toronto",
-    "name": "OLSC Toronto",
+    "name": "OLSC Toronto (Elephant & Castle)",
     "city": "Toronto",
     "isPena": true,
     "team": "Liverpool",
     "zone": "Toronto",
-    "address": "Toronto",
+    "address": "212 King St W, Toronto, ON M5H 1K5 (Elephant & Castle)",
     "sports": [
       "football"
     ],
-    "lat": 43.65,
-    "lng": -79.38,
-    "maps": "https://maps.google.com/?q=Toronto",
+    "lat": 43.647677,
+    "lng": -79.386461,
+    "maps": "https://maps.google.com/?q=212+King+St+W,+Toronto,+ON+M5H+1K5",
     "tags": [
       "football",
       "liverpool"
@@ -10770,18 +10774,20 @@
   },
   {
     "id": "lfc-chicago",
-    "name": "OLSC Chicago",
+    "name": "OLSC Chicago (A.J. Hudson's Public House)",
+    "venue": "chicago-a-j-hudson-s-public-house",
+    "venueName": "A.J. Hudson's Public House",
     "city": "Chicago",
     "isPena": true,
     "team": "Liverpool",
     "zone": "Chicago",
-    "address": "Chicago",
+    "address": "3801 N Ashland Ave, Chicago, IL 60613 (A.J. Hudson's Public House)",
     "sports": [
       "football"
     ],
-    "lat": 41.88,
-    "lng": -87.63,
-    "maps": "https://maps.google.com/?q=Chicago",
+    "lat": 41.9508,
+    "lng": -87.6687,
+    "maps": "https://maps.google.com/?q=3801+N+Ashland+Ave,+Chicago,+IL+60613",
     "tags": [
       "football",
       "liverpool"
@@ -10805,6 +10811,7 @@
     ],
     "lat": 52.52,
     "lng": 13.4,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Berlin",
     "tags": [
       "football",
@@ -10829,6 +10836,7 @@
     ],
     "lat": 53.35,
     "lng": -6.26,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Dublin",
     "tags": [
       "football",
@@ -10853,6 +10861,7 @@
     ],
     "lat": 52.37,
     "lng": 4.9,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Amsterdam",
     "tags": [
       "football",
@@ -10866,18 +10875,18 @@
   },
   {
     "id": "lfc-singapore",
-    "name": "OLSC Singapore",
+    "name": "OLSC Singapore (Four Points by Sheraton Riverview)",
     "city": "Singapore",
     "isPena": true,
     "team": "Liverpool",
     "zone": "Singapore",
-    "address": "Singapore",
+    "address": "382 Havelock Road, Singapore 169629 (Four Points by Sheraton Riverview)",
     "sports": [
       "football"
     ],
-    "lat": 1.35,
-    "lng": 103.82,
-    "maps": "https://maps.google.com/?q=Singapore",
+    "lat": 1.289386,
+    "lng": 103.836602,
+    "maps": "https://maps.google.com/?q=382+Havelock+Road,+Singapore+169629",
     "tags": [
       "football",
       "liverpool"
@@ -10901,6 +10910,7 @@
     ],
     "lat": 35.68,
     "lng": 139.69,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Tokyo",
     "tags": [
       "football",
@@ -10915,18 +10925,20 @@
   },
   {
     "id": "mu-sydney",
-    "name": "Man United Sydney",
+    "name": "MUSC New South Wales (Scruffy Murphy's)",
+    "venue": "sydney-scruffy-murphy-s",
+    "venueName": "Scruffy Murphy's",
     "city": "Sydney",
     "isPena": true,
     "team": "Manchester United",
     "zone": "Sydney",
-    "address": "Sydney",
+    "address": "43-49 Goulburn Street, Haymarket, Sydney NSW 2000 (Scruffy Murphy's)",
     "sports": [
       "football"
     ],
-    "lat": -33.87,
-    "lng": 151.21,
-    "maps": "https://maps.google.com/?q=Sydney",
+    "lat": -33.879,
+    "lng": 151.205,
+    "maps": "https://maps.google.com/?q=43-49+Goulburn+Street,+Haymarket,+Sydney+NSW+2000",
     "tags": [
       "football",
       "manutd"
@@ -10950,6 +10962,7 @@
     ],
     "lat": 43.65,
     "lng": -79.38,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Toronto",
     "tags": [
       "football",
@@ -10959,30 +10972,6 @@
     "bestFor": "Manchester United",
     "notes": "Manchester United supporters club Toronto.",
     "notesEs": "Peña del Manchester United en Toronto.",
-    "source": "Man United"
-  },
-  {
-    "id": "mu-chicago",
-    "name": "Man United Chicago",
-    "city": "Chicago",
-    "isPena": true,
-    "team": "Manchester United",
-    "zone": "Chicago",
-    "address": "Chicago",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.88,
-    "lng": -87.63,
-    "maps": "https://maps.google.com/?q=Chicago",
-    "tags": [
-      "football",
-      "manutd"
-    ],
-    "club": "manutd",
-    "bestFor": "Manchester United",
-    "notes": "Manchester United supporters club Chicago.",
-    "notesEs": "Peña del Manchester United en Chicago.",
     "source": "Man United"
   },
   {
@@ -10998,6 +10987,7 @@
     ],
     "lat": 53.35,
     "lng": -6.26,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Dublin",
     "tags": [
       "football",
@@ -11011,18 +11001,18 @@
   },
   {
     "id": "mu-singapore",
-    "name": "Man United Singapore",
+    "name": "MUSC Singapore (Harry's Bar Boat Quay)",
     "city": "Singapore",
     "isPena": true,
     "team": "Manchester United",
     "zone": "Singapore",
-    "address": "Singapore",
+    "address": "28 Boat Quay, Singapore 049818 (Harry's Bar)",
     "sports": [
       "football"
     ],
-    "lat": 1.35,
-    "lng": 103.82,
-    "maps": "https://maps.google.com/?q=Singapore",
+    "lat": 1.285924,
+    "lng": 103.849889,
+    "maps": "https://maps.google.com/?q=28+Boat+Quay,+Singapore+049818",
     "tags": [
       "football",
       "manutd"
@@ -11046,6 +11036,7 @@
     ],
     "lat": 22.32,
     "lng": 114.17,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Hong+Kong",
     "tags": [
       "football",
@@ -11055,30 +11046,6 @@
     "bestFor": "Manchester United",
     "notes": "Manchester United supporters club Hong Kong.",
     "notesEs": "Peña del Manchester United en Hong Kong.",
-    "source": "Man United"
-  },
-  {
-    "id": "mu-losangeles",
-    "name": "Man United Los Angeles",
-    "city": "Los Angeles",
-    "isPena": true,
-    "team": "Manchester United",
-    "zone": "Los Angeles",
-    "address": "Los Angeles",
-    "sports": [
-      "football"
-    ],
-    "lat": 34.05,
-    "lng": -118.24,
-    "maps": "https://maps.google.com/?q=Los+Angeles",
-    "tags": [
-      "football",
-      "manutd"
-    ],
-    "club": "manutd",
-    "bestFor": "Manchester United",
-    "notes": "Manchester United supporters club Los Angeles.",
-    "notesEs": "Peña del Manchester United en Los Ángeles.",
     "source": "Man United"
   },
   {
@@ -11094,6 +11061,7 @@
     ],
     "lat": 48.86,
     "lng": 2.35,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Paris",
     "tags": [
       "football",
@@ -11118,6 +11086,7 @@
     ],
     "lat": 40.42,
     "lng": -3.7,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Madrid",
     "tags": [
       "football",
@@ -11142,6 +11111,7 @@
     ],
     "lat": 35.68,
     "lng": 139.69,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Tokyo",
     "tags": [
       "football",
@@ -11167,6 +11137,7 @@
     ],
     "lat": -33.87,
     "lng": 151.21,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Sydney",
     "tags": [
       "football",
@@ -11191,6 +11162,7 @@
     ],
     "lat": 43.65,
     "lng": -79.38,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Toronto",
     "tags": [
       "football",
@@ -11204,18 +11176,18 @@
   },
   {
     "id": "bayern-chicago",
-    "name": "FC Bayern Chicago",
+    "name": "Chicago Supporters FC Bayern (Cleos Bar & Grill)",
     "city": "Chicago",
     "isPena": true,
     "team": "Bayern",
     "zone": "Chicago",
-    "address": "Chicago",
+    "address": "1935 W Chicago Ave, Chicago, IL 60622 (Cleos Bar & Grill)",
     "sports": [
       "football"
     ],
-    "lat": 41.88,
-    "lng": -87.63,
-    "maps": "https://maps.google.com/?q=Chicago",
+    "lat": 41.895772,
+    "lng": -87.675982,
+    "maps": "https://maps.google.com/?q=1935+W+Chicago+Ave,+Chicago,+IL+60622",
     "tags": [
       "football",
       "bayern"
@@ -11239,6 +11211,7 @@
     ],
     "lat": 48.86,
     "lng": 2.35,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Paris",
     "tags": [
       "football",
@@ -11263,6 +11236,7 @@
     ],
     "lat": 40.42,
     "lng": -3.7,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Madrid",
     "tags": [
       "football",
@@ -11287,6 +11261,7 @@
     ],
     "lat": 1.35,
     "lng": 103.82,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Singapore",
     "tags": [
       "football",
@@ -11311,6 +11286,7 @@
     ],
     "lat": 22.32,
     "lng": 114.17,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Hong+Kong",
     "tags": [
       "football",
@@ -11324,18 +11300,18 @@
   },
   {
     "id": "bayern-losangeles",
-    "name": "FC Bayern Los Angeles",
+    "name": "FC Bayern München Los Angeles (Tom's Urban)",
     "city": "Los Angeles",
     "isPena": true,
     "team": "Bayern",
     "zone": "Los Angeles",
-    "address": "Los Angeles",
+    "address": "1011 S Figueroa St, Los Angeles, CA 90015 (Tom's Urban)",
     "sports": [
       "football"
     ],
-    "lat": 34.05,
-    "lng": -118.24,
-    "maps": "https://maps.google.com/?q=Los+Angeles",
+    "lat": 34.044609,
+    "lng": -118.264422,
+    "maps": "https://maps.google.com/?q=1011+S+Figueroa+St,+Los+Angeles,+CA+90015",
     "tags": [
       "football",
       "bayern"
@@ -11359,6 +11335,7 @@
     ],
     "lat": 52.52,
     "lng": 13.4,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Berlin",
     "tags": [
       "football",
@@ -11381,6 +11358,7 @@
     ],
     "lat": 35.68,
     "lng": 139.69,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Tokyo",
     "tags": [
       "football",
@@ -11408,6 +11386,7 @@
     ],
     "lat": 35.68,
     "lng": 139.69,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Tokyo",
     "tags": [
       "football",
@@ -12060,6 +12039,7 @@
     ],
     "lat": 37.625,
     "lng": -0.996,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Penya+Barcelonista+de+Cartagena+Cartagena",
     "tags": [
       "football",
@@ -13442,6 +13422,7 @@
     ],
     "lat": 27.951,
     "lng": -82.457,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Madridistas+Tampa+Bay+Tampa Bay",
     "tags": [
       "football",
@@ -13467,60 +13448,10 @@
     "sports": [
       "football"
     ],
-    "lat": 40.474,
-    "lng": -3.688,
+    "lat": 40.458987,
+    "lng": -3.676129,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+Chamartín+Madrid",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-6",
-    "name": "Peña Madridista de Vallecas",
-    "city": "Madrid",
-    "zone": "Vallecas, Madrid",
-    "barrio": "Vallecas",
-    "address": "Vallecas, Madrid",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.385,
-    "lng": -3.661,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+de+Vallecas+Madrid",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-8",
-    "name": "Peña Madridista New York",
-    "city": "New York",
-    "zone": "New York, USA",
-    "address": "New York, USA",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.713,
-    "lng": -74.006,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+New+York+New York",
     "tags": [
       "football",
       "peña",
@@ -13545,6 +13476,7 @@
     ],
     "lat": 41.387,
     "lng": 2.168,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+Barcelona+Barcelona",
     "tags": [
       "football",
@@ -13570,6 +13502,7 @@
     ],
     "lat": 39.47,
     "lng": -0.377,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+Valencia+Valencia",
     "tags": [
       "football",
@@ -13595,6 +13528,7 @@
     ],
     "lat": 25.762,
     "lng": -80.192,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+Miami+Miami",
     "tags": [
       "football",
@@ -13614,13 +13548,13 @@
     "name": "Peña Madridista México",
     "city": "Mexico City",
     "zone": "Ciudad de México",
-    "address": "Ciudad de México",
+    "address": "Calle Cozumel, 60, Roma Norte, 06700 Ciudad de México",
     "sports": [
       "football"
     ],
-    "lat": 19.433,
-    "lng": -99.133,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+México+Mexico City",
+    "lat": 19.41814,
+    "lng": -99.170534,
+    "maps": "https://maps.google.com/?q=Calle+Cozumel,+60,+Roma+Norte,+06700+Ciudad+de+M%C3%A9xico",
     "tags": [
       "football",
       "peña",
@@ -13645,6 +13579,7 @@
     ],
     "lat": 37.389,
     "lng": -5.984,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+de+Sevilla+Sevilla",
     "tags": [
       "football",
@@ -13670,6 +13605,7 @@
     ],
     "lat": 43.263,
     "lng": -2.935,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+de+Bilbao+Bilbao",
     "tags": [
       "football",
@@ -13695,6 +13631,7 @@
     ],
     "lat": 36.721,
     "lng": -4.421,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+de+Málaga+Málaga",
     "tags": [
       "football",
@@ -13720,6 +13657,7 @@
     ],
     "lat": 41.649,
     "lng": -0.889,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+de+Zaragoza+Zaragoza",
     "tags": [
       "football",
@@ -13746,32 +13684,8 @@
     ],
     "lat": 38.722,
     "lng": -9.139,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+de+Lisboa+Lisbon",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-18",
-    "name": "Peña Madridista de París",
-    "city": "Paris",
-    "zone": "Paris, France",
-    "address": "Paris, France",
-    "sports": [
-      "football"
-    ],
-    "lat": 48.857,
-    "lng": 2.352,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+de+París+Paris",
     "tags": [
       "football",
       "peña",
@@ -13797,6 +13711,7 @@
     ],
     "lat": 41.903,
     "lng": 12.496,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+de+Roma+Rome",
     "tags": [
       "football",
@@ -13822,6 +13737,7 @@
     ],
     "lat": -34.603,
     "lng": -58.382,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+de+Buenos+Aires+Buenos Aires",
     "tags": [
       "football",
@@ -13875,6 +13791,7 @@
     ],
     "lat": -23.551,
     "lng": -46.633,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+de+São+Paulo+São Paulo",
     "tags": [
       "football",
@@ -13900,6 +13817,7 @@
     ],
     "lat": 4.711,
     "lng": -74.072,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Peña+Madridista+de+Bogotá+Bogotá",
     "tags": [
       "football",
@@ -14537,6 +14455,7 @@
     ],
     "lat": 22.145,
     "lng": -80.436,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Cienfuegos+Cuba",
     "tags": [
       "football",
@@ -14564,6 +14483,7 @@
     ],
     "lat": 45.357,
     "lng": 10.139,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Manerbio+Brescia+Italy",
     "tags": [
       "football",
@@ -14591,6 +14511,7 @@
     ],
     "lat": 41.239,
     "lng": 0.333,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Fayón+Zaragoza",
     "tags": [
       "football",
@@ -14726,6 +14647,7 @@
     ],
     "lat": 40.03,
     "lng": -6.09,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Bar+Valcorchero+Plasencia",
     "tags": [
       "football",
@@ -14868,6 +14790,7 @@
     ],
     "lat": 38.875,
     "lng": -6.77,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Talavera+la+Real+Badajoz",
     "tags": [
       "football",
@@ -14977,30 +14900,6 @@
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
   },
   {
-    "id": "lfc-atlanta",
-    "name": "OLSC Atlanta",
-    "city": "Atlanta",
-    "zone": "Buckhead",
-    "address": "Fado Irish Pub",
-    "sports": [
-      "football"
-    ],
-    "lat": 33.848,
-    "lng": -84.373,
-    "maps": "https://maps.google.com/?q=Fado+Irish+Pub+Buckhead+Atlanta",
-    "isPena": true,
-    "team": "Liverpool",
-    "notes": "Official OLSC Atlanta.",
-    "notesEs": "OLSC Atlanta oficial.",
-    "source": "Official OLSC",
-    "tags": [
-      "football",
-      "liverpool",
-      "peña"
-    ],
-  "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
-  },
-  {
     "id": "lfc-oslo",
     "name": "OLSC Oslo",
     "city": "Oslo",
@@ -15011,6 +14910,7 @@
     ],
     "lat": 59.913,
     "lng": 10.752,
+    "approx": true,
     "maps": "https://maps.google.com/?q=OLSC+Oslo",
     "isPena": true,
     "team": "Liverpool",
@@ -15035,6 +14935,7 @@
     ],
     "lat": 59.329,
     "lng": 18.068,
+    "approx": true,
     "maps": "https://maps.google.com/?q=OLSC+Stockholm",
     "isPena": true,
     "team": "Liverpool",
@@ -15050,16 +14951,16 @@
   },
   {
     "id": "lfc-dubai",
-    "name": "OLSC Dubai",
+    "name": "Dubai Reds (McGettigan's JLT)",
     "city": "Dubai",
     "zone": "Central",
-    "address": "Dubai",
+    "address": "Bonnington Hotel, Cluster J, Jumeirah Lakes Towers, Dubai (McGettigan's JLT)",
     "sports": [
       "football"
     ],
-    "lat": 25.204,
-    "lng": 55.27,
-    "maps": "https://maps.google.com/?q=OLSC+Dubai",
+    "lat": 25.067366,
+    "lng": 55.141906,
+    "maps": "https://maps.google.com/?q=Bonnington+Hotel,+Cluster+J,+Jumeirah+Lakes+Towers,+Dubai",
     "isPena": true,
     "team": "Liverpool",
     "notes": "Official OLSC Dubai.",
@@ -15074,16 +14975,16 @@
   },
   {
     "id": "lfc-la",
-    "name": "OLSC Los Angeles",
+    "name": "OLSC Los Angeles (The Irish Times)",
     "city": "Los Angeles",
     "zone": "Central",
-    "address": "Los Angeles",
+    "address": "3267 Motor Ave, Los Angeles, CA 90034 (The Irish Times)",
     "sports": [
       "football"
     ],
-    "lat": 34.052,
-    "lng": -118.244,
-    "maps": "https://maps.google.com/?q=OLSC+Los+Angeles",
+    "lat": 34.029541,
+    "lng": -118.411063,
+    "maps": "https://maps.google.com/?q=3267+Motor+Ave,+Los+Angeles,+CA+90034",
     "isPena": true,
     "team": "Liverpool",
     "notes": "Official OLSC Los Angeles.",
@@ -15098,16 +14999,16 @@
   },
   {
     "id": "lfc-houston",
-    "name": "OLSC Houston",
+    "name": "OLSC Houston (Hugh O'Connor's at Marq'E)",
     "city": "Houston",
     "zone": "Central",
-    "address": "Houston",
+    "address": "7620 Katy Fwy, Houston, TX 77024 (Hugh O'Connor's)",
     "sports": [
       "football"
     ],
-    "lat": 29.76,
-    "lng": -95.37,
-    "maps": "https://maps.google.com/?q=OLSC+Houston",
+    "lat": 29.785333,
+    "lng": -95.463585,
+    "maps": "https://maps.google.com/?q=7620+Katy+Fwy,+Houston,+TX+77024",
     "isPena": true,
     "team": "Liverpool",
     "notes": "Official OLSC Houston.",
@@ -15122,16 +15023,16 @@
   },
   {
     "id": "lfc-seattle",
-    "name": "OLSC Seattle",
+    "name": "OLSC Seattle (The Westy Roosevelt)",
     "city": "Seattle",
     "zone": "Central",
-    "address": "Seattle",
+    "address": "1215 NE 65th St, Seattle, WA 98115 (The Westy Roosevelt)",
     "sports": [
       "football"
     ],
-    "lat": 47.606,
-    "lng": -122.332,
-    "maps": "https://maps.google.com/?q=OLSC+Seattle",
+    "lat": 47.675705,
+    "lng": -122.315005,
+    "maps": "https://maps.google.com/?q=1215+NE+65th+St,+Seattle,+WA+98115",
     "isPena": true,
     "team": "Liverpool",
     "notes": "Official OLSC Seattle.",
@@ -15146,16 +15047,16 @@
   },
   {
     "id": "lfc-boston",
-    "name": "OLSC Boston",
+    "name": "OLSC Boston (The Phoenix Landing)",
     "city": "Boston",
     "zone": "Central",
-    "address": "Boston",
+    "address": "512 Massachusetts Ave, Cambridge, MA 02139 (The Phoenix Landing)",
     "sports": [
       "football"
     ],
-    "lat": 42.36,
-    "lng": -71.059,
-    "maps": "https://maps.google.com/?q=OLSC+Boston",
+    "lat": 42.364091,
+    "lng": -71.101882,
+    "maps": "https://maps.google.com/?q=512+Massachusetts+Ave,+Cambridge,+MA+02139",
     "isPena": true,
     "team": "Liverpool",
     "notes": "Official OLSC Boston.",
@@ -15259,6 +15160,7 @@
     ],
     "lat": 53.48,
     "lng": -2.242,
+    "approx": true,
     "maps": "https://maps.google.com/?q=MUSC+Manchester",
     "isPena": true,
     "team": "Manchester United",
@@ -15283,6 +15185,7 @@
     ],
     "lat": 53.349,
     "lng": -6.26,
+    "approx": true,
     "maps": "https://maps.google.com/?q=MUSC+Ireland",
     "isPena": true,
     "team": "Manchester United",
@@ -15298,16 +15201,16 @@
   },
   {
     "id": "mu-colorado",
-    "name": "USA – Colorado MUSC",
+    "name": "Colorado MUSC (The British Bulldog)",
     "city": "Denver",
     "zone": "Central",
-    "address": "Colorado",
+    "address": "2052 Stout St, Denver, CO 80205 (The British Bulldog)",
     "sports": [
       "football"
     ],
-    "lat": 39.739,
-    "lng": -104.99,
-    "maps": "https://maps.google.com/?q=MUSC+Colorado",
+    "lat": 39.750164,
+    "lng": -104.987068,
+    "maps": "https://maps.google.com/?q=2052+Stout+St,+Denver,+CO+80205",
     "isPena": true,
     "team": "Manchester United",
     "notes": "Official MUSC Colorado.",
@@ -15331,6 +15234,7 @@
     ],
     "lat": 43.038,
     "lng": -87.907,
+    "approx": true,
     "maps": "https://maps.google.com/?q=MUSC+Milwaukee",
     "isPena": true,
     "team": "Manchester United",
@@ -15355,6 +15259,7 @@
     ],
     "lat": -37.814,
     "lng": 144.963,
+    "approx": true,
     "maps": "https://maps.google.com/?q=MUSC+Melbourne",
     "isPena": true,
     "team": "Manchester United",
@@ -15379,6 +15284,7 @@
     ],
     "lat": 25.204,
     "lng": 55.27,
+    "approx": true,
     "maps": "https://maps.google.com/?q=MUSC+Dubai",
     "isPena": true,
     "team": "Manchester United",

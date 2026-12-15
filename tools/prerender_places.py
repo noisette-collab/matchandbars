@@ -70,6 +70,7 @@ TX = {
         "footCities": "Sports bars by city", "footTeams": "Supporters clubs by team", "footWhere": "Where to watch your team",
         "teamIn": "{label} in {city}",
         "legal": "Legal notice, privacy and image credits",
+        "approx": "approximate location",
     },
     "es": {
         "badgePena": "🔵 Peña oficial", "badgeBar": "⚪ Bar deportivo", "tagBar": "🍺 Bar deportivo", "clubsMeet": "Peñas que se reúnen aquí:", "map": "📍 Mapa",
@@ -85,6 +86,7 @@ TX = {
         "footCities": "Bares deportivos por ciudad", "footTeams": "Peñas por equipo", "footWhere": "Dónde ver a tu equipo",
         "teamIn": "{label} en {city}",
         "legal": "Aviso legal, privacidad y créditos de imágenes",
+        "approx": "ubicación aproximada",
     },
 }
 
@@ -187,6 +189,7 @@ def group_venues(records):
         if better:
             v["_src"] = b
             v["address"] = b.get("address") or v["address"]
+            v["approx"] = bool(b.get("approx"))
             if has_coords(b):
                 v["lat"], v["lng"] = b["lat"], b["lng"]
             v["maps"] = maps_url(b)
@@ -251,6 +254,8 @@ def venue_card(v, lang):
         clubs.append(f'<a href="{page}">{esc(label)}</a>' if page else esc(label))
     tags += [f'<span class="tag">{esc(SPORT_NAMES[lang].get(s, s))}</span>' for s in v["sports"]]
     where = (f"<strong>{esc(v['barrio'])}</strong> · " if v["barrio"] else "") + esc(v["address"] or v["city"])
+    if v.get("approx"):
+        where += f' <span class="mab-approx">({tx(lang, "approx")})</span>'
     note = v["notesEs"] if lang == "es" else v["notes"]
     ig = f'\n      <p class="mab-ig"><a href="https://www.instagram.com/{esc(v["instagram"])}/" target="_blank" rel="noopener">@{esc(v["instagram"])}</a></p>' if v["instagram"] else ""
     return (f'\n    <article class="card mab-card st-{st}" data-venue="{esc(v["key"])}">'
@@ -282,7 +287,7 @@ def json_ld(name, venues, lang="en"):
             "item": {k: x for k, x in {
                 "@type": "BarOrPub", "name": v["name"],
                 "address": {"@type": "PostalAddress", "streetAddress": v["address"], "addressLocality": v["city"]},
-                "geo": {"@type": "GeoCoordinates", "latitude": v["lat"], "longitude": v["lng"]} if v["lat"] is not None else None,
+                "geo": {"@type": "GeoCoordinates", "latitude": v["lat"], "longitude": v["lng"]} if v["lat"] is not None and not v.get("approx") else None,
                 "url": v["web"] or None,
                 "hasMap": v["maps"],
                 "sameAs": f'https://www.instagram.com/{v["instagram"]}/' if v["instagram"] else None,

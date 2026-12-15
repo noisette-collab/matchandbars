@@ -225,6 +225,7 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; color: var(--m
 .mab-tag.club { background: #e3edff; color: #1d4fa8; }
 a.mab-tag.club:hover { text-decoration: underline; }
 .mab-note { color: #444; font-size: .9rem; line-height: 1.45; margin: 0; }
+.mab-approx { color: #888; font-size: .85em; font-style: italic; }
 .mab-clubs { color: #1d4fa8; font-size: .9rem; line-height: 1.45; margin: 0; }
 .mab-clubs a { color: inherit; }
 .mab-ig { margin: 0; font-size: .9rem; }

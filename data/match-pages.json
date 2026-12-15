@@ -160,7 +160,7 @@
     "competition": "Carabao Cup",
     "city": "Paris",
     "page": "liverpool-vs-bournemouth-in-paris.html",
-    "venues": 5,
+    "venues": 4,
     "confirmed": 0
   },
   {
@@ -178,23 +178,6 @@
     "page": "liverpool-vs-bournemouth-in-london.html",
     "venues": 3,
     "confirmed": 0
-  },
-  {
-    "match": "2026-12-16|Liverpool|Bournemouth",
-    "home": "Liverpool",
-    "away": "Bournemouth",
-    "teams": [
-      "Liverpool",
-      "Bournemouth"
-    ],
-    "date": "2026-12-16",
-    "time": "20:00",
-    "competition": "Carabao Cup",
-    "city": "Atlanta",
-    "page": "liverpool-vs-bournemouth-in-atlanta.html",
-    "venues": 2,
-    "confirmed": 0,
-    "noindex": true
   },
   {
     "match": "2026-12-16|Liverpool|Bournemouth",
@@ -311,24 +294,8 @@
     "competition": "Copa del Rey",
     "city": "Madrid",
     "page": "real-avila-vs-real-madrid-in-madrid.html",
-    "venues": 16,
+    "venues": 15,
     "confirmed": 0
-  },
-  {
-    "match": "2026-12-17|Real Ávila|Real Madrid",
-    "home": "Real Ávila",
-    "away": "Real Madrid",
-    "teams": [
-      "Real Ávila",
-      "Real Madrid"
-    ],
-    "date": "2026-12-17",
-    "time": "20:00",
-    "competition": "Copa del Rey",
-    "city": "New York",
-    "page": "real-avila-vs-real-madrid-in-new-york.html",
-    "venues": 4,
-    "confirmed": 1
   },
   {
     "match": "2026-12-17|Real Ávila|Real Madrid",
@@ -357,11 +324,10 @@
     "date": "2026-12-17",
     "time": "20:00",
     "competition": "Copa del Rey",
-    "city": "Paris",
-    "page": "real-avila-vs-real-madrid-in-paris.html",
-    "venues": 2,
-    "confirmed": 0,
-    "noindex": true
+    "city": "New York",
+    "page": "real-avila-vs-real-madrid-in-new-york.html",
+    "venues": 3,
+    "confirmed": 1
   },
   {
     "match": "2026-12-17|Real Ávila|Real Madrid",
@@ -442,7 +408,7 @@
     "competition": "Premier League",
     "city": "Paris",
     "page": "liverpool-vs-tottenham-in-paris.html",
-    "venues": 5,
+    "venues": 4,
     "confirmed": 0
   },
   {
@@ -460,23 +426,6 @@
     "page": "liverpool-vs-tottenham-in-london.html",
     "venues": 3,
     "confirmed": 0
-  },
-  {
-    "match": "2026-12-19|Liverpool|Tottenham",
-    "home": "Liverpool",
-    "away": "Tottenham",
-    "teams": [
-      "Liverpool",
-      "Tottenham"
-    ],
-    "date": "2026-12-19",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Atlanta",
-    "page": "liverpool-vs-tottenham-in-atlanta.html",
-    "venues": 2,
-    "confirmed": 0,
-    "noindex": true
   },
   {
     "match": "2026-12-19|Liverpool|Tottenham",

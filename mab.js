@@ -30,7 +30,8 @@
       legendBlue: "Blue: official supporters club / peña (when no match is selected)",
       legendGray: "Grey: sports bar, or not confirmed for the selected match",
       legendGreen: "Green: confirmed for the selected match or this round",
-      typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search"
+      typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
+      approx: "approximate location"
     },
     es: {
       confirmed: "Confirmado", pena: "Peña oficial", bar: "Bar deportivo",
@@ -49,7 +50,8 @@
       legendBlue: "Azul: peña oficial / supporters club (sin partido elegido)",
       legendGray: "Gris: bar deportivo, o sin confirmar para el partido elegido",
       legendGreen: "Verde: confirmado para el partido elegido o esta jornada",
-      typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar"
+      typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
+      approx: "ubicación aproximada"
     }
   };
   const t = (k, ...a) => { const v = T[LANG][k] !== undefined ? T[LANG][k] : T.en[k]; return typeof v === "function" ? v(...a) : v; };
@@ -130,6 +132,7 @@
       if (better) {
         v._src = b;
         v.address = b.address || v.address;
+        v.approx = !!b.approx;
         if (hasCoords(b)) { v.lat = b.lat; v.lng = b.lng; }
         v.maps = mapsUrl(b);
       }
@@ -253,7 +256,8 @@
     });
     [...v.sports].forEach((s) => tags.push(`<span class="tag">${esc(t("sportName")[s] || s)}</span>`));
     const dist = typeof v.near === "number" ? `<span class="mab-dist">${distLabel(v.near)}</span> · ` : "";
-    const where = (v.barrio ? `<strong>${esc(v.barrio)}</strong> · ` : "") + esc(v.address || v.city);
+    const where = (v.barrio ? `<strong>${esc(v.barrio)}</strong> · ` : "") + esc(v.address || v.city)
+      + (v.approx ? ` <span class="mab-approx">(${t("approx")})</span>` : "");
     const note = opts.notes !== false && (LANG === "es" ? (v.notesEs || "") : v.notes);
     return `
     <article class="card mab-card st-${st}" data-venue="${esc(v.key)}">
@@ -442,7 +446,8 @@
       pts.forEach((v) => {
         const s = state(v, c);
         const m = L.marker([v.lat, v.lng], { icon: iconFor(s), zIndexOffset: s === "green" ? 1000 : s === "blue" ? 500 : 0 });
-        m.bindPopup(`<strong>${esc(v.name)}</strong><br>${v.barrio ? esc(v.barrio) + " · " : ""}${esc(v.address || v.city)}`);
+        m.bindPopup(`<strong>${esc(v.name)}</strong><br>${v.barrio ? esc(v.barrio) + " · " : ""}${esc(v.address || v.city)}`
+          + (v.approx ? `<br><em>${t("approx")}</em>` : ""));
         layer.addLayer(m);
       });
       if (!fitted && pts.length) {
