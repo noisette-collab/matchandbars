@@ -117,18 +117,30 @@
     // as soon as the real list is drawn, so only one list is ever shown under the map
     const fixed = $("home-featured");
     if (fixed) fixed.remove();
-    const from = scope.kind === "near" ? scope.pos : (userPos || null);
+    // Distances on the cards only from a real location (GPS), never from the approximate IP city
+    const from = scope.kind === "near" && !scope.approx ? scope.pos : (userPos || null);
     list = M.mountList($("home-list"), items, {
       ctx, pageSize: 18, orderBy: "state", featured: scope.kind === "all" ? featured : null,
       search: false, near: false, areas: scope.kind === "city",
       onChange: (shown) => { if (mapApi) mapApi.update(shown, ctx); }
     });
     if (from) list.setFrom(from);
+    syncView();
     if (mapApi && refit) {
       if (scope.kind === "near") fitNear();
       else if (scope.kind === "all" && !ctx.match) mapApi.map.setView([30, 0], 2);
       else mapApi.refit(items);
     }
+  }
+
+  // The cards under the map are the venues in the current map view (zoom 4 or closer; the whole world shows them all):
+  // no match, nearest to the visitor (or to the map centre) first; with a match, confirmed first, then the rest
+  function syncView() {
+    if (!list || !mapApi) return;
+    const map = mapApi.map;
+    if (map.getZoom() < 4) return list.setView(null);
+    const b = map.getBounds(), c = map.getCenter();
+    list.setView({ inside: (v) => v.lat != null && b.contains([v.lat, v.lng]), centre: [c.lat, c.lng] });
   }
 
   // Around the visitor: their point plus the 10 nearest venues
@@ -145,6 +157,7 @@
     return M.loadCluster().then(() => {
       mapApi = M.drawMap($("map"), pool(), ctx, { refit: false, maxZoom: 14 });
       if (mapApi && scope.kind === "all") mapApi.map.setView([30, 0], 2);
+      if (mapApi) mapApi.map.on("moveend", syncView);
       if (list) list.redraw();
     });
   }

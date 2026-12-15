@@ -52,7 +52,7 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 |---|---|
 | `index.html` | Home en 4 bloques: hero (buscador, chips, selectores), «Confirmados para esta jornada», explorador por ciudad y equipo, banner para bares; mapa diferido |
 | `styles.css` | Estilos globales compartidos |
-| `app.js` | Home (`/` y `/es/`): arranca cerca del visitante (GPS si ya hay permiso, si no la ciudad aproximada de `/api/geo`, sin pedir permiso) con la lista por km; buscador (ciudad o bar), chips, selector de partido y ciudad, bloque «Confirmados para esta jornada» (también resultados), mapa diferido, contadores del explorador |
+| `app.js` | Home (`/` y `/es/`): arranca cerca del visitante (GPS si ya hay permiso, si no la ciudad aproximada de `/api/geo`, sin pedir permiso); las fichas son los locales de la vista actual del mapa (desde zoom 4), por km (con partido: verdes y luego grises); buscador (ciudad o bar), chips, selector de partido y ciudad, bloque «Confirmados para esta jornada» (también resultados), mapa diferido, contadores del explorador |
 | `mab.js` | Componente compartido de locales: agrupación por `venue`, 3 estados, tarjeta, barra de filtros (deporte, barrio, búsqueda y «Solo verdes» con partido elegido) con contador, orden, paginación, mapa con clusters (Leaflet.markercluster 1.5.3; fondo de OpenStreetMap; Stadia Maps se quitó porque sin dominio autenticado devuelve 401 con una imagen de error que Leaflet no detecta), textos EN/ES. Cargar antes de `app.js` / `places.js` |
 | `places.js` | Páginas de ciudad, equipo, equipo-en-ciudad y partido grande (usa `mab.js`, bilingüe) |
 | `fb-quick.js` | Formulario rápido de `for-bars.html` (3 campos → Supabase `venue_claims`) y botón de WhatsApp (`/api/whatsapp`) |
