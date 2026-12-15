@@ -22855,5 +22855,25 @@
     "team": "Manchester City",
     "community": false,
     "confirmedMatches": ["2026-12-15|Manchester City|Bradford City"]
+  },
+  {
+    "id": "barca-san-diego-penya-novo-brazil-otay",
+    "name": "Penya Blaugrana San Diego (Novo Brazil Brewing Otay Ranch)",
+    "city": "San Diego",
+    "zone": "Chula Vista (Otay Ranch)",
+    "address": "Novo Brazil Brewing, 2015 Birch Rd #1017, Chula Vista, CA 91915",
+    "sports": ["football"],
+    "lat": 32.62339,
+    "lng": -116.96713,
+    "maps": "https://maps.google.com/?q=Novo+Brazil+Brewing+2015+Birch+Rd+1017+Chula+Vista",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Barcelona matches",
+    "notes": "Penya Blaugrana San Diego, official FC Barcelona penya in San Diego County. Watches Barça matches at Novo Brazil Brewing in Otay Ranch, Chula Vista.",
+    "notesEs": "Penya Blaugrana San Diego, peña oficial del FC Barcelona en el condado de San Diego. Ve los partidos del Barça en Novo Brazil Brewing, en Otay Ranch (Chula Vista).",
+    "source": "penyasd.com; Instagram flyer (Penya Blaugrana San Diego); OpenStreetMap",
+    "web": "https://penyasd.com",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
   }
 ]
