@@ -22752,5 +22752,24 @@
     "team": "Liverpool",
     "community": false,
     "confirmedMatches": ["2026-12-16|Liverpool|Bournemouth"]
+  },
+  {
+    "id": "sterling-heights-sidecar-slider-bar",
+    "name": "Sidecar Slider Bar (Sterling Heights)",
+    "city": "Sterling Heights",
+    "zone": "Hayes Rd (Metro Detroit)",
+    "address": "44935 Hayes Rd, Sterling Heights, MI 48313",
+    "sports": ["nfl", "football"],
+    "lat": 42.62661,
+    "lng": -82.97338,
+    "maps": "https://maps.google.com/?q=Sidecar+Slider+Bar+44935+Hayes+Rd+Sterling+Heights",
+    "instagram": "@sidecarsterling",
+    "tags": ["nfl", "sports bar"],
+    "bestFor": "NFL games",
+    "notes": "Slider bar in Sterling Heights, in Metro Detroit, that shows NFL games such as Monday Night Football.",
+    "notesEs": "Bar de sliders en Sterling Heights, en el área de Detroit, que pone partidos de la NFL como el Monday Night Football.",
+    "source": "Instagram @sidecarsterling; OpenStreetMap",
+    "isPena": false,
+    "community": false
   }
 ]
