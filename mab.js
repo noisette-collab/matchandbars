@@ -396,12 +396,37 @@
     return icons[st];
   }
 
+  // Base map: Stadia Maps (authenticated by domain, no key in the code) with
+  // OpenStreetMap as fallback if Stadia fails (quota, domain not registered, outage).
+  const OSM_TILES = "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png";
+  const OSM_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
+  const STADIA_TILES = "https://tiles.stadiamaps.com/tiles/osm_bright/{z}/{x}/{y}{r}.png";
+  const STADIA_ATTR = '&copy; <a href="https://stadiamaps.com/" target="_blank" rel="noopener">Stadia Maps</a> &copy; <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> ' + OSM_ATTR;
+  let stadiaFailed = false;
+  function osmLayer(map) {
+    return L.tileLayer(OSM_TILES, { attribution: OSM_ATTR, maxZoom: 19 }).addTo(map);
+  }
+  function baseLayer(map) {
+    if (stadiaFailed) return osmLayer(map);
+    const layer = L.tileLayer(STADIA_TILES, { attribution: STADIA_ATTR, maxZoom: 20 });
+    let errors = 0; // consecutive failed tiles
+    layer.on("tileload", () => { errors = 0; });
+    layer.on("tileerror", () => {
+      errors++;
+      if (stadiaFailed || errors < 4) return;
+      stadiaFailed = true;
+      map.removeLayer(layer);
+      osmLayer(map);
+    });
+    return layer.addTo(map);
+  }
+
   // Draws the venues; returns { map, update(venues, ctx), you(lat, lng) }
   function drawMap(el, venues, ctx, opts) {
     if (typeof L === "undefined" || !el) return null;
     opts = opts || {};
     const map = L.map(el, { scrollWheelZoom: false });
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap" }).addTo(map);
+    baseLayer(map);
     const layer = (typeof L.markerClusterGroup === "function" && opts.cluster !== false)
       ? L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 45, spiderfyOnMaxZoom: true })
       : L.layerGroup();
