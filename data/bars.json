@@ -3687,13 +3687,15 @@
 {
   "id": "lfc-sandon-anfield",
   "name": "The Sandon Complex",
+  "venue": "liverpool-the-sandon",
+  "venueName": "The Sandon",
   "city": "Liverpool",
   "zone": "Europe",
   "barrio": "Anfield",
   "address": "166-182 Oakfield Road, Anfield, Liverpool L4 0UH",
   "sports": ["football"],
-  "lat": 53.4310,
-  "lng": -2.9580,
+  "lat": 53.428664,
+  "lng": -2.958793,
   "maps": "https://maps.google.com/?q=The+Sandon+Oakfield+Road+Anfield+Liverpool",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Liverpool matches",
@@ -4012,6 +4014,7 @@
   "sports": ["football"],
   "lat": 28.0520,
   "lng": -16.7070,
+  "approx": true,
   "maps": "https://maps.google.com/?q=Blue+Terrace+Bar+Los+Cristianos+Tenerife",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Manchester City matches",
@@ -4251,11 +4254,11 @@
   "city": "Manchester",
   "zone": "Europe",
   "barrio": "Gay Village",
-  "address": "Chorlton Street, Manchester M1 3HN (The Church Inn / formerly Churchills)",
+  "address": "37 Chorlton Street, Manchester M1 3HN (The Church, formerly Churchills)",
   "sports": ["football"],
-  "lat": 53.4780,
-  "lng": -2.2360,
-  "maps": "https://maps.google.com/?q=The+Church+Inn+Chorlton+Street+Manchester",
+  "lat": 53.477698,
+  "lng": -2.236042,
+  "maps": "https://maps.google.com/?q=The+Church,+37+Chorlton+Street,+Manchester+M1+3HN",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Manchester City matches",
   "notes": "Official OSC coach pickup and meeting point in Manchester city centre.",
@@ -5091,8 +5094,8 @@
   "zone": "South America",
   "address": "Av. Padre Hurtado s/n, Viña del Mar, Región de Valparaíso, Chile",
   "sports": ["football"],
-  "lat": -33.0240,
-  "lng": -71.5510,
+  "lat": -33.014447,
+  "lng": -71.534145,
   "maps": "https://maps.google.com/?q=Estadio+Sausalito+Viña+del+Mar",
   "tags": ["football", "stadium"],
   "bestFor": "football",
@@ -5481,8 +5484,8 @@
   "zone": "Europe",
   "address": "Bluebell Ln, Pandy, Wrexham LL12 8EE (Gresford Colliery Club)",
   "sports": ["football"],
-  "lat": 53.0830,
-  "lng": -2.9750,
+  "lat": 53.072273,
+  "lng": -2.990392,
   "maps": "https://maps.google.com/?q=Gresford+Colliery+Club+Bluebell+Ln+Wrexham",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Everton matches",
@@ -6455,6 +6458,7 @@
     ],
     "lat": 51.507,
     "lng": -0.023,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Slug+&+Lettuce+West+India+West+India+Quay+London",
     "tags": [
       "football"
@@ -7012,6 +7016,7 @@
     ],
     "lat": 40.432,
     "lng": -3.7,
+    "approx": true,
     "maps": "https://maps.google.com/?q=O'Connell's+C.+de+Sagasta+Madrid",
     "tags": [
       "football",
@@ -7090,6 +7095,7 @@
     ],
     "lat": 40.435,
     "lng": -3.717,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Shamrock+C.+de+la+Princesa+Madrid",
     "tags": [
       "football",
@@ -7366,6 +7372,7 @@
     ],
     "lat": 52.54,
     "lng": 13.409,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Wildes+Kastanienallee+Berlin",
     "tags": [
       "football"
@@ -7618,6 +7625,7 @@
     ],
     "lat": 41.893,
     "lng": 12.501,
+    "approx": true,
     "maps": "https://maps.google.com/?q=The+Rush+Via+Merulana+Rome",
     "tags": [
       "football"
@@ -8364,6 +8372,7 @@
     ],
     "lat": 48.134,
     "lng": 11.571,
+    "approx": true,
     "maps": "https://maps.google.com/?q=Eden+Bar+Am+Einlass+Munich",
     "tags": [
       "football"
@@ -15321,8 +15330,8 @@
       "football",
       "premier league"
     ],
-    "lat": 53.395,
-    "lng": -2.981,
+    "lat": 53.393945,
+    "lng": -2.978308,
     "maps": "https://maps.google.com/?q=BOXPARK+Liverpool+Cains+Brewery+Village",
     "notes": "Large modern venue with huge screens and street food. Excellent for big matches.",
     "notesEs": "Gran local moderno con pantallas enormes y comida callejera. Ideal para los partidos grandes.",
@@ -15556,15 +15565,17 @@
   {
     "id": "the-sandon",
     "name": "The Sandon",
+    "venue": "liverpool-the-sandon",
+    "venueName": "The Sandon",
     "city": "Liverpool",
     "zone": "Anfield area",
-    "address": "Anfield area",
+    "address": "166-182 Oakfield Road, Anfield, Liverpool L4 0UH",
     "sports": [
       "football"
     ],
-    "lat": 53.431,
-    "lng": -2.958,
-    "maps": "https://maps.google.com/?q=The+Sandon+Liverpool",
+    "lat": 53.428664,
+    "lng": -2.958793,
+    "maps": "https://maps.google.com/?q=The+Sandon,+166-182+Oakfield+Road,+Liverpool+L4+0UH",
     "notes": "Historic pub where Liverpool FC was founded. Strong LFC atmosphere.",
     "notesEs": "Pub histórico donde se fundó el Liverpool FC. Mucho ambiente red.",
     "source": "Public guides",
@@ -15718,25 +15729,6 @@
     ]
   },
   {
-    "id": "portland-mcr",
-    "name": "Portland MCR",
-    "city": "Manchester",
-    "zone": "Near Northern Quarter",
-    "address": "Portland Street",
-    "sports": [
-      "football"
-    ],
-    "lat": 53.479,
-    "lng": -2.24,
-    "maps": "https://maps.google.com/?q=Portland+MCR+Manchester",
-    "notes": "Good option with food and screens close to the Northern Quarter.",
-    "notesEs": "Buena opción con comida y pantallas cerca del Northern Quarter.",
-    "source": "Public guides",
-    "tags": [
-      "football"
-    ]
-  },
-  {
     "id": "sawyers-arms",
     "name": "Sawyers Arms",
     "city": "Manchester",
@@ -15761,13 +15753,13 @@
     "name": "Freight Island",
     "city": "Manchester",
     "zone": "City Centre",
-    "address": "City Centre",
+    "address": "Depot Mayfield, 11 Baring Street, Manchester M1 2PY",
     "sports": [
       "football"
     ],
-    "lat": 53.478,
-    "lng": -2.243,
-    "maps": "https://maps.google.com/?q=Freight+Island+Manchester",
+    "lat": 53.475217,
+    "lng": -2.227186,
+    "maps": "https://maps.google.com/?q=Freight+Island,+11+Baring+Street,+Manchester+M1+2PY",
     "notes": "Huge venue with dedicated fan zone and many screens.",
     "notesEs": "Local enorme con zona de aficionados y muchas pantallas.",
     "source": "Public guides",
@@ -15800,13 +15792,13 @@
     "name": "Walkabout",
     "city": "Manchester",
     "zone": "Printworks",
-    "address": "Printworks",
+    "address": "27 Withy Grove (Printworks), Manchester M4 2BS",
     "sports": [
       "football"
     ],
-    "lat": 53.485,
-    "lng": -2.243,
-    "maps": "https://maps.google.com/?q=Walkabout+Manchester+Printworks",
+    "lat": 53.485183,
+    "lng": -2.240213,
+    "maps": "https://maps.google.com/?q=Walkabout,+27+Withy+Grove,+Manchester+M4+2BS",
     "notes": "Australian-themed sports bar with many screens.",
     "notesEs": "Bar deportivo de temática australiana con muchas pantallas.",
     "source": "Public guides",
@@ -15819,13 +15811,13 @@
     "name": "Bishop Blaize",
     "city": "Manchester",
     "zone": "Near Old Trafford",
-    "address": "Near Old Trafford",
+    "address": "708 Chester Road, Stretford, Manchester M32 0SF",
     "sports": [
       "football"
     ],
-    "lat": 53.463,
-    "lng": -2.291,
-    "maps": "https://maps.google.com/?q=Bishop+Blaize+Manchester",
+    "lat": 53.461234,
+    "lng": -2.28916,
+    "maps": "https://maps.google.com/?q=The+Bishop+Blaize,+708+Chester+Road,+Stretford+M32+0SF",
     "notes": "Classic pre-match pub close to Old Trafford. Strong United atmosphere on match days.",
     "notesEs": "Pub clásico para antes del partido cerca de Old Trafford. Mucho ambiente del United los días de partido.",
     "source": "Public guides",
