@@ -4456,7 +4456,7 @@
 },
   {
   "id": "manutd-sacramento-zebra",
-  "name": "The Zebra Club (Manchester United)",
+  "name": "River City Red Devils (The Zebra Club)",
   "city": "Sacramento",
   "zone": "North America",
   "address": "1900 P St, Sacramento, CA 95811 (The Zebra Club)",
@@ -4466,13 +4466,14 @@
   "maps": "https://maps.google.com/?q=The+Zebra+Club+1900+P+St+Sacramento",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Manchester United matches",
-  "notes": "Known Premier League hub for Manchester United fans in Sacramento. Sports bar with multiple screens.",
-  "notesEs": "Conocido punto de encuentro de la afición del Manchester United en Sacramento para la Premier League. Bar deportivo con muchas pantallas.",
-  "source": "Match & Bars supporters clubs",
+  "notes": "River City Red Devils, Manchester United supporters club in Sacramento, watch matches at The Zebra Club, a sports bar with multiple screens (Arsenal vs Manchester United on Sun 20 Dec 2026, 8:30 AM Sacramento time).",
+  "notesEs": "River City Red Devils, peña del Manchester United en Sacramento, ve los partidos en The Zebra Club, bar deportivo con muchas pantallas (Arsenal - Manchester United el domingo 20 de diciembre de 2026, a las 8:30 hora de Sacramento).",
+  "source": "Match & Bars supporters clubs; Instagram flyer (@rivercityreddevils)",
+  "instagram": "@rivercityreddevils",
   "isPena": true,
   "team": "Manchester United",
   "community": true,
-  "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
+  "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United"]
 },
   {
   "id": "leeds-losangeles-obriens",
@@ -22704,5 +22705,27 @@
     "isPena": false,
     "community": false,
     "confirmedMatches": ["2026-12-15|Manchester City|Bradford City", "2026-12-16|Crystal Palace|Sunderland", "2026-12-16|Liverpool|Bournemouth", "2026-12-17|Fleetwood Town|Everton", "2026-12-18|Los Angeles Chargers|San Francisco 49ers", "2026-12-19|Bournemouth|Coventry", "2026-12-19|Leeds|Fulham", "2026-12-19|Manchester City|Hull", "2026-12-19|Liverpool|Tottenham", "2026-12-20|Brighton|Ipswich", "2026-12-20|Nottingham Forest|Everton", "2026-12-20|Sunderland|Crystal Palace", "2026-12-20|Arsenal|Manchester United"]
+  },
+  {
+    "id": "barca-london-pbl-three-lanterns",
+    "name": "Penya Blaugrana London (The Three Lanterns)",
+    "city": "London",
+    "zone": "Leicester Square",
+    "address": "The Three Lanterns, 5 Lisle Street, London WC2H 7BG",
+    "sports": ["football"],
+    "lat": 51.5113,
+    "lng": -0.1313,
+    "maps": "https://maps.google.com/?q=The+Three+Lanterns+5+Lisle+Street+London+WC2H+7BG",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Barcelona matches",
+    "notes": "Official FC Barcelona penya (Penya Blaugrana London). Real Zaragoza vs Barcelona (Copa del Rey) on Tue 15 Dec 2026 at 8 PM UK time at The Three Lanterns, Leicester Square: free round of drinks at 19:30 and 10% off food and drinks for penya members.",
+    "notesEs": "Penya oficial del FC Barcelona (Penya Blaugrana London). Real Zaragoza - Barcelona (Copa del Rey) el martes 15 de diciembre de 2026 a las 20:00 hora de Reino Unido en The Three Lanterns, en Leicester Square: ronda gratis a las 19:30 y un 10% de descuento en comida y bebida para los socios.",
+    "source": "Instagram story (@penyablaugranalondon); CAMRA WhatPub",
+    "instagram": "@penyablaugranalondon",
+    "web": "https://pblondon.org/",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false,
+    "confirmedMatches": ["2026-12-15|Real Zaragoza|Barcelona"]
   }
 ]
