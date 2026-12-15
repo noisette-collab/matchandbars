@@ -22532,6 +22532,8 @@
   {
     "id": "portland-kells-brew-pub",
     "name": "Kells Brew Pub",
+    "venue": "portland-kells-brew-pub",
+    "venueName": "Kells Brew Pub",
     "city": "Portland",
     "zone": "Northwest District",
     "address": "210 NW 21st Ave, Portland, OR 97209",
@@ -22727,5 +22729,28 @@
     "team": "Barcelona",
     "community": false,
     "confirmedMatches": ["2026-12-15|Real Zaragoza|Barcelona"]
+  },
+  {
+    "id": "liverpool-portland-rose-city-reds-kells",
+    "name": "Rose City Reds (Kells Brew Pub)",
+    "venue": "portland-kells-brew-pub",
+    "venueName": "Kells Brew Pub",
+    "city": "Portland",
+    "zone": "Northwest District",
+    "address": "210 NW 21st Ave, Portland, OR 97209 (Kells Brew Pub)",
+    "sports": ["football"],
+    "lat": 45.52447,
+    "lng": -122.69415,
+    "maps": "https://maps.google.com/?q=Kells+Brew+Pub+210+NW+21st+Ave+Portland",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Liverpool matches",
+    "notes": "Rose City Reds, Liverpool supporters club in Portland, Oregon. Match days at Kells Brew Pub (Liverpool vs Bournemouth, Carabao Cup quarter-final, on Wed 16 Dec 2026 at 12:00 PM Portland time).",
+    "notesEs": "Rose City Reds, peña del Liverpool en Portland (Oregón). Ven los partidos en Kells Brew Pub (Liverpool - Bournemouth, cuartos de la Carabao Cup, el miércoles 16 de diciembre de 2026 a las 12:00, hora de Portland).",
+    "source": "Instagram story (@rosecityreds)",
+    "instagram": "@rosecityreds",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": ["2026-12-16|Liverpool|Bournemouth"]
   }
 ]
