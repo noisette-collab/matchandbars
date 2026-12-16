@@ -444,6 +444,23 @@
     "date": "2026-12-17",
     "time": "20:00",
     "competition": "Copa del Rey",
+    "city": "Los Angeles",
+    "page": "real-avila-vs-real-madrid-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-17|Real Ávila|Real Madrid",
+    "home": "Real Ávila",
+    "away": "Real Madrid",
+    "teams": [
+      "Real Ávila",
+      "Real Madrid"
+    ],
+    "date": "2026-12-17",
+    "time": "20:00",
+    "competition": "Copa del Rey",
     "city": "Providence",
     "page": "real-avila-vs-real-madrid-in-providence.html",
     "venues": 2,
@@ -1262,6 +1279,23 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
+    "city": "Memphis",
+    "page": "arsenal-vs-manchester-united-in-memphis.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
     "city": "Milwaukee",
     "page": "arsenal-vs-manchester-united-in-milwaukee.html",
     "venues": 2,
@@ -1366,6 +1400,121 @@
     "competition": "Premier League",
     "city": "Washington",
     "page": "arsenal-vs-manchester-united-in-washington.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Madrid",
+    "page": "deportivo-vs-real-madrid-in-madrid.html",
+    "venues": 18,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Barcelona",
+    "page": "deportivo-vs-real-madrid-in-barcelona.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Los Angeles",
+    "page": "deportivo-vs-real-madrid-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 2
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "New York",
+    "page": "deportivo-vs-real-madrid-in-new-york.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Providence",
+    "page": "deportivo-vs-real-madrid-in-providence.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "San Antonio",
+    "page": "deportivo-vs-real-madrid-in-san-antonio.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Valencia",
+    "page": "deportivo-vs-real-madrid-in-valencia.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true

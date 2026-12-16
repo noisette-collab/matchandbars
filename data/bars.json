@@ -4432,7 +4432,7 @@
   "isPena": true,
   "team": "Manchester City",
   "community": true,
-  "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
+  "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea", "2026-12-19|Manchester City|Hull"]
 },
   {
   "id": "mancity-philadelphia-mcfcphilly",
@@ -29031,5 +29031,155 @@
     "notesEs": "Pizzería que acoge watch parties de los 49ers con la sección local de la Niner Empire: ofertas de comida, sorteos y música en ambiente familiar.",
     "source": "Instagram flyer (@714ninerempire); OpenStreetMap",
     "isPena": false
+  },
+  {
+    "id": "la-silver-lake-united",
+    "name": "Silver Lake United",
+    "venue": "la-silver-lake-united",
+    "venueName": "Silver Lake United",
+    "city": "Los Angeles",
+    "zone": "Silver Lake",
+    "address": "Silver Lake United, 2630 Hyperion Ave, Los Angeles, CA 90027",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.10621,
+    "lng": -118.27223,
+    "maps": "https://maps.google.com/?q=Silver+Lake+United+2630+Hyperion+Ave+Los+Angeles",
+    "instagram": "@silverlakeunited",
+    "tags": [
+      "football",
+      "soccer bar"
+    ],
+    "bestFor": "Football (soccer) matches",
+    "notes": "Neighborhood soccer bar and café in Silver Lake, open daily from 9 AM (hours vary). Home of the Peña Madridista Inmortales.",
+    "notesEs": "Bar y cafetería de fútbol de barrio en Silver Lake, abierto todos los días desde las 9:00 (el horario varía). Sede de la Peña Madridista Inmortales.",
+    "source": "Instagram @silverlakeunited",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-20|Deportivo|Real Madrid"
+    ]
+  },
+  {
+    "id": "rm-la-inmortales-silver-lake-united",
+    "name": "Peña Madridista Inmortales (Silver Lake United)",
+    "venue": "la-silver-lake-united",
+    "venueName": "Silver Lake United",
+    "city": "Los Angeles",
+    "zone": "Silver Lake",
+    "address": "Silver Lake United, 2630 Hyperion Ave, Los Angeles, CA 90027",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.10621,
+    "lng": -118.27223,
+    "maps": "https://maps.google.com/?q=Silver+Lake+United+2630+Hyperion+Ave+Los+Angeles",
+    "instagram": "@madridistasinmortales1902",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista Inmortales, Real Madrid supporters club in Los Angeles. Holiday gathering at Silver Lake United for Deportivo vs Real Madrid on Sun 20 Dec 2026, 12:00 PM (Los Angeles time).",
+    "notesEs": "Peña Madridista Inmortales, peña del Real Madrid en Los Ángeles. Quedada navideña en Silver Lake United para el Deportivo - Real Madrid el domingo 20 de diciembre de 2026, a las 12:00 (hora de Los Ángeles).",
+    "source": "Instagram @madridistasinmortales1902, @silverlakeunited",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Deportivo|Real Madrid"
+    ]
+  },
+  {
+    "id": "memphis-brass-door",
+    "name": "The Brass Door",
+    "venue": "memphis-brass-door",
+    "venueName": "The Brass Door",
+    "city": "Memphis",
+    "zone": "Downtown",
+    "address": "The Brass Door, 152 Madison Ave, Memphis, TN 38103",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.14491,
+    "lng": -90.05095,
+    "maps": "https://maps.google.com/?q=The+Brass+Door+152+Madison+Ave+Memphis",
+    "instagram": "@brassdoormemphis",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "Premier League matches",
+    "notes": "Irish pub in downtown Memphis, official pub of the Memphis Gooners (Arsenal).",
+    "notesEs": "Pub irlandés en el centro de Memphis, pub oficial de los Memphis Gooners (Arsenal).",
+    "source": "Instagram @brassdoormemphis, @memphisgooners",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "arsenal-memphis-gooners-brass-door",
+    "name": "Memphis Gooners (The Brass Door)",
+    "venue": "memphis-brass-door",
+    "venueName": "The Brass Door",
+    "city": "Memphis",
+    "zone": "Downtown",
+    "address": "The Brass Door, 152 Madison Ave, Memphis, TN 38103",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.14491,
+    "lng": -90.05095,
+    "maps": "https://maps.google.com/?q=The+Brass+Door+152+Madison+Ave+Memphis",
+    "instagram": "@memphisgooners",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Memphis Gooners, Arsenal supporters club (Arsenal America). Match day at their official pub, The Brass Door: Arsenal vs Manchester United on Sun 20 Dec 2026, 10:30 AM (Memphis time).",
+    "notesEs": "Memphis Gooners, peña del Arsenal (Arsenal America). Día de partido en su pub oficial, The Brass Door: Arsenal - Manchester United el domingo 20 de diciembre de 2026, a las 10:30 (hora de Memphis).",
+    "source": "Instagram @memphisgooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "niners-philly-faithful-pulaski-hall",
+    "name": "Faithful Philly 49ers (Pulaski Hall)",
+    "venue": "philadelphia-pulaski-hall",
+    "venueName": "Pulaski Hall",
+    "city": "Philadelphia",
+    "zone": "Nicetown",
+    "address": "Pulaski Hall, 1653 W Hunting Park Ave, Philadelphia, PA 19140",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 40.01584,
+    "lng": -75.15485,
+    "maps": "https://maps.google.com/?q=Pulaski+Hall+1653+W+Hunting+Park+Ave+Philadelphia",
+    "instagram": "@faithful_philly_49ers",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "Faithful Philly 49ers, San Francisco 49ers fan club in Philadelphia. Thursday Night Football watch party at Pulaski Hall: 49ers vs Chargers on Thu 17 Dec 2026, kickoff 8:15 PM (Philadelphia time).",
+    "notesEs": "Faithful Philly 49ers, peña de los San Francisco 49ers en Filadelfia. Watch party del Thursday Night Football en Pulaski Hall: 49ers - Chargers el jueves 17 de diciembre de 2026, a las 20:15 (hora de Filadelfia).",
+    "source": "Instagram @faithful_philly_49ers",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
   }
 ]
