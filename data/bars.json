@@ -9773,10 +9773,12 @@
     ],
     "club": "madrid",
     "bestFor": "Real Madrid",
-    "notes": "Official Real Madrid supporters club in New York.",
-    "notesEs": "Peña oficial del Real Madrid en Nueva York.",
+    "notes": "Official Real Madrid supporters club in New York. Watch parties at The Playwright Irish Pub (27 W 35th St, between 5th and 6th Ave). Copa del Rey round of 32: Real Ávila vs Real Madrid on Thu 17 Dec 2026, 3:00 PM (New York time).",
+    "notesEs": "Peña oficial del Real Madrid en Nueva York. Ven los partidos en The Playwright Irish Pub (27 W 35th St, entre la 5.ª y la 6.ª avenida). Dieciseisavos de la Copa del Rey: Real Ávila - Real Madrid el jueves 17 de diciembre de 2026 a las 15:00 (hora de Nueva York).",
     "source": "Peña Madridista NYC",
-    "web": "https://www.madridistasnyc.com"
+    "instagram": "@madridistas.nyc",
+    "web": "https://www.madridistasnyc.com",
+    "confirmedMatches": ["2026-12-17|Real Ávila|Real Madrid"]
   },
   {
     "id": "madrid-pena-london",
@@ -14981,7 +14983,7 @@
       "peña"
     ],
     "confirmedMatches": [
-      "2026-12-02|Liverpool|Sunderland", "2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+      "2026-12-02|Liverpool|Sunderland", "2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-16|Liverpool|Bournemouth"]
   },
   {
     "id": "mu-ny-smithfield",
@@ -17616,14 +17618,14 @@
       "fan club"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "Tallahassee United, official Manchester United supporters club. Champions League: Manchester United vs RB Leipzig on Tue 8 Dec 2026, 3:00 PM (Eastern time), at 7th Hill Taproom.",
-    "notesEs": "Tallahassee United, peña oficial del Manchester United. Champions League: Manchester United - RB Leipzig el martes 8 de diciembre de 2026 a las 15:00 (hora del este), en 7th Hill Taproom.",
+    "notes": "Tallahassee United, official Manchester United supporters club. Champions League: Manchester United vs RB Leipzig on Tue 8 Dec 2026, 3:00 PM (Eastern time), at 7th Hill Taproom. Premier League: Arsenal vs Manchester United on Sun 20 Dec 2026, 11:30 AM (Eastern time), at 7th Hill Taproom.",
+    "notesEs": "Tallahassee United, peña oficial del Manchester United. Champions League: Manchester United - RB Leipzig el martes 8 de diciembre de 2026 a las 15:00 (hora del este), en 7th Hill Taproom. Premier League: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 11:30 (hora del este), en 7th Hill Taproom.",
     "source": "Instagram @manunitedtally",
     "instagram": "@manunitedtally",
     "isPena": true,
     "team": "Manchester United",
     "community": false,
-    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
+    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United"]
   },
   {
     "id": "realmadrid-brooklyn-mcmahons",
@@ -17951,15 +17953,15 @@
       "fan club"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Alamo City Arsenal, official Arsenal America branch in San Antonio. Watch parties at Broadway 5050 in Alamo Heights. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 2:00 PM kick-off (San Antonio time).",
-    "notesEs": "Alamo City Arsenal, sección oficial de Arsenal America en San Antonio. Ven los partidos en Broadway 5050, en Alamo Heights. Champions League: Arsenal - Real Madrid el miércoles 9 de diciembre de 2026 a las 14:00 (hora de San Antonio).",
+    "notes": "Alamo City Arsenal, official Arsenal America branch in San Antonio. Watch parties at Broadway 5050 in Alamo Heights. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 2:00 PM kick-off (San Antonio time). Premier League: Arsenal vs Manchester United on Sun 20 Dec 2026, 10:30 AM (San Antonio time).",
+    "notesEs": "Alamo City Arsenal, sección oficial de Arsenal America en San Antonio. Ven los partidos en Broadway 5050, en Alamo Heights. Champions League: Arsenal - Real Madrid el miércoles 9 de diciembre de 2026 a las 14:00 (hora de San Antonio). Premier League: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 10:30 (hora de San Antonio).",
     "source": "Instagram @alamocityarsenal",
     "instagram": "@alamocityarsenal",
     "isPena": true,
     "team": "Arsenal",
     "community": false,
     "confirmedMatches": [
-      "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+      "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-20|Arsenal|Manchester United"]
   },
   {
     "id": "realmadrid-sanantonio-ojoslocos",
@@ -20165,14 +20167,14 @@
       "fan club"
     ],
     "bestFor": "Leeds United matches",
-    "notes": "Leeds United Miami-FTL supporters club (the South Florida Whites). Watch parties at Waxy's Irish Pub.",
-    "notesEs": "Leeds United Miami-FTL, peña del Leeds (los South Florida Whites). Ven los partidos en Waxy's Irish Pub.",
+    "notes": "Leeds United Miami-FTL supporters club (the South Florida Whites). Watch parties at Waxy's Irish Pub. Premier League: Leeds United vs Fulham on Sat 19 Dec 2026, 10:00 AM (Fort Lauderdale time).",
+    "notesEs": "Leeds United Miami-FTL, peña del Leeds (los South Florida Whites). Ven los partidos en Waxy's Irish Pub. Premier League: Leeds United - Fulham el sábado 19 de diciembre de 2026 a las 10:00 (hora de Fort Lauderdale).",
     "source": "Instagram @lufcmiami_ftl",
     "instagram": "@lufcmiami_ftl",
     "isPena": true,
     "team": "Leeds United",
     "community": false,
-    "confirmedMatches": ["2026-12-12|Liverpool|Leeds"]
+    "confirmedMatches": ["2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham"]
   },
   {
     "id": "arsenal-pune-antisocial",
@@ -20771,6 +20773,8 @@
   {
     "id": "realmadrid-seattle-george-dragon",
     "name": "Peña Madridista Seattle (George & Dragon Pub)",
+    "venue": "seattle-george-dragon-pub",
+    "venueName": "The George & Dragon Pub",
     "city": "Seattle",
     "zone": "Fremont",
     "address": "The George & Dragon Pub, 206 N 36th St, Seattle, WA 98103 (Fremont)",
@@ -20981,12 +20985,13 @@
       "wall-to-wall tvs"
     ],
     "bestFor": "NFL Sundays, Thursday and Monday Night Football",
-    "notes": "South Beach sports bar and cocktail lounge with wall-to-wall TVs: NFL Sundays on every screen, Thursday and Monday Night Football, college football on Saturdays. Also home of the Liverpool supporters club in Miami.",
-    "notesEs": "Bar deportivo y coctelería en South Beach con teles por todas partes: domingos de NFL en todas las pantallas, Thursday y Monday Night Football y fútbol universitario los sábados. También es la sede de la peña del Liverpool en Miami.",
+    "notes": "South Beach sports bar and cocktail lounge with wall-to-wall TVs: NFL Sundays on every screen, Thursday and Monday Night Football, college football on Saturdays. Also home of the Liverpool supporters club in Miami. Carabao Cup quarter-final Liverpool vs Bournemouth on Wed 16 Dec 2026, 3:00 PM ET.",
+    "notesEs": "Bar deportivo y coctelería en South Beach con teles por todas partes: domingos de NFL en todas las pantallas, Thursday y Monday Night Football y fútbol universitario los sábados. También es la sede de la peña del Liverpool en Miami. Cuartos de la Carabao Cup: Liverpool - Bournemouth el miércoles 16 de diciembre de 2026 a las 15:00 (hora del este).",
     "source": "mickeyburkes.com; Instagram @mickeyburkesmiami",
     "web": "https://mickeyburkes.com",
     "instagram": "@mickeyburkesmiami",
-    "isPena": false
+    "isPena": false,
+    "confirmedMatches": ["2026-12-16|Liverpool|Bournemouth"]
   },
   {
     "id": "london-boxpark-shoreditch",
@@ -28106,5 +28111,189 @@
     "bestFor": "football",
     "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
     "source": "Public guides; OpenStreetMap"
+  },
+  {
+    "id": "bvb-seattle-cascadia-dortmund-george-dragon",
+    "name": "Cascadia Dortmund (George & Dragon Pub)",
+    "venue": "seattle-george-dragon-pub",
+    "venueName": "The George & Dragon Pub",
+    "city": "Seattle",
+    "zone": "Fremont",
+    "address": "The George & Dragon Pub, 206 N 36th St, Seattle, WA 98103 (Fremont)",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.65303,
+    "lng": -122.356147,
+    "maps": "https://maps.google.com/?q=George+and+Dragon+Pub+206+N+36th+St+Seattle",
+    "instagram": "@cascadiadortmund",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "bundesliga"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Cascadia Dortmund, Borussia Dortmund fan club in Seattle (since 2015). Bundesliga watch party at The George & Dragon Pub in Fremont: RB Leipzig vs Borussia Dortmund on Sat 19 Dec 2026, 9:30 AM kick-off (Seattle time), last game before the winter break. All fans welcome.",
+    "notesEs": "Cascadia Dortmund, peña del Borussia Dortmund en Seattle (desde 2015). Watch party de Bundesliga en The George & Dragon Pub, en Fremont: RB Leipzig - Borussia Dortmund el sábado 19 de diciembre de 2026 a las 9:30 (hora de Seattle), último partido antes del parón invernal. Abierto a todos los aficionados.",
+    "source": "Instagram flyer (@cascadiadortmund)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|RB Leipzig|Borussia Dortmund"
+    ]
+  },
+  {
+    "id": "river-berlin-tante-kathe",
+    "name": "Filial River Plate Berlín (Tante Käthe)",
+    "city": "Berlin",
+    "zone": "Prenzlauer Berg",
+    "barrio": "Brunnenviertel",
+    "address": "Sportbar Tante Käthe, Bernauer Str. 63-64, 13355 Berlin",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.5404473,
+    "lng": 13.4030041,
+    "maps": "https://maps.google.com/?q=Tante+K%C3%A4the+Bernauer+Str.+63-64+13355+Berlin",
+    "instagram": "@riverplateberlin",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "river plate"
+    ],
+    "bestFor": "River Plate matches",
+    "notes": "Filial River Plate Berlin, River Plate supporters' branch in Berlin. Watch party at Sportbar Tante Käthe (Bernauer Str. 63-64) for the Trofeo de Campeones final, River Plate vs Belgrano, on Sat 19 Dec 2026. Sign up on the branch's WhatsApp group; branch merchandise on sale.",
+    "notesEs": "Filial River Plate Berlín, peña de River Plate en Berlín. Ven la final del Trofeo de Campeones, River Plate - Belgrano, el sábado 19 de diciembre de 2026 en la Sportbar Tante Käthe (Bernauer Str. 63-64). Hay que apuntarse en el grupo de WhatsApp de la filial; venden merchandising de la filial.",
+    "source": "Instagram flyer (@riverplateberlin); OpenStreetMap",
+    "isPena": true,
+    "team": "River Plate",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-19|River Plate|Belgrano"
+    ]
+  },
+  {
+    "id": "manutd-tampa-macdintons",
+    "name": "Manchester United Supporters of Tampa (MacDinton's Irish Pub)",
+    "city": "Tampa",
+    "zone": "SoHo (South Howard)",
+    "address": "MacDinton's Irish Pub & Restaurant, 405 S Howard Ave, Tampa, FL 33606",
+    "sports": [
+      "football"
+    ],
+    "lat": 27.9404753,
+    "lng": -82.4832235,
+    "maps": "https://maps.google.com/?q=MacDinton%27s+Irish+Pub+405+S+Howard+Ave+Tampa+FL",
+    "instagram": "@mufctampa",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "manchester united"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Manchester United Supporters of Tampa (official supporters club). Premier League watch parties at MacDinton's Irish Pub in the SoHo district (Instagram @macdintonsirishpub).",
+    "notesEs": "Manchester United Supporters of Tampa (peña oficial del Manchester United). Ven los partidos de la Premier League en MacDinton's Irish Pub, en el barrio de SoHo (Instagram @macdintonsirishpub).",
+    "source": "Instagram flyer (@mufctampa); Instagram @macdintonsirishpub; OpenStreetMap",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false
+  },
+  {
+    "id": "niners-mexico-club-49ers-al-bat",
+    "name": "Club 49ers México (Al Bat)",
+    "city": "Mexico City",
+    "zone": "Paseo de la Reforma",
+    "address": "Al Bat, Av. Paseo de la Reforma 227, Ciudad de México (frente a Reforma 222)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 19.42945,
+    "lng": -99.16125,
+    "maps": "https://maps.google.com/?q=Al+Bat+Paseo+de+la+Reforma+227+Ciudad+de+Mexico",
+    "instagram": "@club49ersmexico",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "Club 49ers México, San Francisco 49ers fan club in Mexico City. Watch party at Al Bat sports bar on Paseo de la Reforma (opposite Reforma 222): Chargers vs 49ers (week 15) on Thu 17 Dec 2026 at 7:15 PM (Mexico City time). Family atmosphere.",
+    "notesEs": "Club 49ers México, peña de los San Francisco 49ers en Ciudad de México. Watch party en el bar deportivo Al Bat, en Paseo de la Reforma (frente a Reforma 222): Chargers - 49ers (semana 15) el jueves 17 de diciembre de 2026 a las 19:15 (hora de Ciudad de México). Ambiente familiar.",
+    "source": "Instagram flyer (@club49ersmexico); pin approximate (OpenStreetMap, Reforma 222)",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "arsenal-fort-lauderdale-armoury-waxys",
+    "name": "Fort Lauderdale Armoury (Waxy's Irish Pub)",
+    "venue": "fort-lauderdale-waxys-irish-pub",
+    "venueName": "Waxy's Irish Pub",
+    "city": "Fort Lauderdale",
+    "zone": "Florida",
+    "address": "1095 SE 17th St, Fort Lauderdale, FL 33316 (Waxy's Irish Pub)",
+    "sports": [
+      "football"
+    ],
+    "lat": 26.10061,
+    "lng": -80.13198,
+    "maps": "https://maps.google.com/?q=Waxy%27s+Irish+Pub+1095+SE+17th+St+Fort+Lauderdale",
+    "instagram": "@fllgooners",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Fort Lauderdale Armoury (est. 2021), Arsenal supporters club. Watch parties at Waxy's Irish Pub: Arsenal vs Manchester United on Sun 20 Dec 2026, 11:30 AM kick-off (Fort Lauderdale time), shared with the Broward Reds (Man United).",
+    "notesEs": "Fort Lauderdale Armoury (fundada en 2021), peña del Arsenal. Ven los partidos en Waxy's Irish Pub: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 11:30 (hora de Fort Lauderdale), compartido con los Broward Reds (Manchester United).",
+    "source": "Instagram flyer (@fllgooners)",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "manutd-broward-reds-waxys",
+    "name": "Broward Reds (Waxy's Irish Pub)",
+    "venue": "fort-lauderdale-waxys-irish-pub",
+    "venueName": "Waxy's Irish Pub",
+    "city": "Fort Lauderdale",
+    "zone": "Florida",
+    "address": "1095 SE 17th St, Fort Lauderdale, FL 33316 (Waxy's Irish Pub)",
+    "sports": [
+      "football"
+    ],
+    "lat": 26.10061,
+    "lng": -80.13198,
+    "maps": "https://maps.google.com/?q=Waxy%27s+Irish+Pub+1095+SE+17th+St+Fort+Lauderdale",
+    "instagram": "@thebrowardreds",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "manchester united"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Broward Reds, Manchester United supporters in Broward County. Watching Arsenal vs Manchester United at Waxy's Irish Pub on Sun 20 Dec 2026, 11:30 AM kick-off (Fort Lauderdale time), alongside the Fort Lauderdale Armoury.",
+    "notesEs": "Broward Reds, peña del Manchester United en el condado de Broward. Ven el Arsenal - Manchester United en Waxy's Irish Pub el domingo 20 de diciembre de 2026 a las 11:30 (hora de Fort Lauderdale), junto a la Fort Lauderdale Armoury.",
+    "source": "Instagram @fllgooners (watch party post mentioning @thebrowardreds)",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
   }
 ]

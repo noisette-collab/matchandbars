@@ -345,6 +345,23 @@
     "date": "2026-12-16",
     "time": "20:00",
     "competition": "Carabao Cup",
+    "city": "Miami",
+    "page": "liverpool-vs-bournemouth-in-miami.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-16|Liverpool|Bournemouth",
+    "home": "Liverpool",
+    "away": "Bournemouth",
+    "teams": [
+      "Liverpool",
+      "Bournemouth"
+    ],
+    "date": "2026-12-16",
+    "time": "20:00",
+    "competition": "Carabao Cup",
     "city": "Portland",
     "page": "liverpool-vs-bournemouth-in-portland.html",
     "venues": 2,
@@ -414,7 +431,7 @@
     "city": "New York",
     "page": "real-avila-vs-real-madrid-in-new-york.html",
     "venues": 3,
-    "confirmed": 1
+    "confirmed": 2
   },
   {
     "match": "2026-12-17|Real Ávila|Real Madrid",
@@ -481,7 +498,7 @@
     "city": "Fort Lauderdale",
     "page": "leeds-vs-fulham-in-fort-lauderdale.html",
     "venues": 2,
-    "confirmed": 1,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -942,6 +959,22 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
+    "city": "Fort Lauderdale",
+    "page": "arsenal-vs-manchester-united-in-fort-lauderdale.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
     "city": "New York",
     "page": "arsenal-vs-manchester-united-in-new-york.html",
     "venues": 3,
@@ -1232,6 +1265,23 @@
     "competition": "Premier League",
     "city": "Singapore",
     "page": "arsenal-vs-manchester-united-in-singapore.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Tampa",
+    "page": "arsenal-vs-manchester-united-in-tampa.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true
