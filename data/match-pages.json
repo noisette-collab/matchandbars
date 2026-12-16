@@ -278,6 +278,23 @@
     "date": "2026-12-16",
     "time": "20:00",
     "competition": "Carabao Cup",
+    "city": "Dublin",
+    "page": "liverpool-vs-bournemouth-in-dublin.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-16|Liverpool|Bournemouth",
+    "home": "Liverpool",
+    "away": "Bournemouth",
+    "teams": [
+      "Liverpool",
+      "Bournemouth"
+    ],
+    "date": "2026-12-16",
+    "time": "20:00",
+    "competition": "Carabao Cup",
     "city": "Fort Lauderdale",
     "page": "liverpool-vs-bournemouth-in-fort-lauderdale.html",
     "venues": 2,
@@ -598,6 +615,23 @@
     "page": "liverpool-vs-tottenham-in-columbus.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-19|Liverpool|Tottenham",
+    "home": "Liverpool",
+    "away": "Tottenham",
+    "teams": [
+      "Liverpool",
+      "Tottenham"
+    ],
+    "date": "2026-12-19",
+    "time": "17:30",
+    "competition": "Premier League",
+    "city": "Dublin",
+    "page": "liverpool-vs-tottenham-in-dublin.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {

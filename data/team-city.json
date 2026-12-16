@@ -201,6 +201,12 @@
   },
   {
     "team": "Liverpool",
+    "city": "Dublin",
+    "page": "liverpool-in-dublin.html",
+    "clubs": 2
+  },
+  {
+    "team": "Liverpool",
     "city": "Rome",
     "page": "liverpool-in-rome.html",
     "clubs": 2
@@ -487,13 +493,6 @@
     "team": "Liverpool",
     "city": "Chicago",
     "page": "liverpool-in-chicago.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Liverpool",
-    "city": "Dublin",
-    "page": "liverpool-in-dublin.html",
     "clubs": 1,
     "noindex": true
   },

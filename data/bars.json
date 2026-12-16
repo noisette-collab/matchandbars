@@ -23176,5 +23176,27 @@
     "source": "Google Maps (Trattoria Nico); OpenStreetMap",
     "isPena": false,
     "community": false
+  },
+  {
+    "id": "liverpool-ynwa-irish-reds-lysters",
+    "name": "YNWA Irish Reds (Lyster's Bar)",
+    "city": "Dublin",
+    "zone": "Harold's Cross (Dublin 6W)",
+    "address": "Lyster's Bar, 236-238 Harold's Cross Rd, Harold's Cross, Dublin 6W, D6W RF44",
+    "sports": ["football"],
+    "lat": 53.3174,
+    "lng": -6.2801,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Lyster's+Bar+236+Harold's+Cross+Rd+Dublin",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Liverpool matches",
+    "notes": "YNWA Irish Reds, Liverpool supporters club in Dublin. Liverpool vs Tottenham on Sat 19 Dec 2026 at 5:30 PM at Lyster's Bar, with a Christmas collection for the Dublin 12 Foodbank.",
+    "notesEs": "YNWA Irish Reds, peña del Liverpool en Dublín. Liverpool - Tottenham el sábado 19 de diciembre de 2026 a las 17:30 en Lyster's Bar, con recogida navideña para el banco de alimentos Dublin 12 Foodbank.",
+    "source": "Instagram flyer (@ynwa_irish_reds); Google Maps (Lyster's Bar); OpenStreetMap",
+    "instagram": "@ynwa_irish_reds",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": ["2026-12-19|Liverpool|Tottenham"]
   }
 ]
