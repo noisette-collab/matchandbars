@@ -22841,14 +22841,14 @@
     "maps": "https://maps.google.com/?q=Amity+Hall+Downtown+80+W+3rd+St+New+York",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Manchester City matches",
-    "notes": "New York Sky Blues, Manchester City supporters club. Manchester City vs Bradford City (Carabao Cup quarter-final) on Tue 15 Dec 2026 at 3 PM New York time at Amity Hall Downtown.",
-    "notesEs": "New York Sky Blues, peña del Manchester City. Manchester City - Bradford City (cuartos de la Carabao Cup) el martes 15 de diciembre de 2026 a las 15:00 hora de Nueva York en Amity Hall Downtown.",
+    "notes": "New York Sky Blues, Manchester City supporters club. Manchester City vs Bradford City (Carabao Cup quarter-final) on Tue 15 Dec 2026 at 3 PM New York time at Amity Hall Downtown. Premier League: Manchester City vs Hull City on Sat 19 Dec 2026, 10:00 AM New York time, at Amity Hall Downtown.",
+    "notesEs": "New York Sky Blues, peña del Manchester City. Manchester City - Bradford City (cuartos de la Carabao Cup) el martes 15 de diciembre de 2026 a las 15:00 hora de Nueva York en Amity Hall Downtown. Premier League: Manchester City - Hull City el sábado 19 de diciembre de 2026 a las 10:00 hora de Nueva York, en Amity Hall Downtown.",
     "source": "Instagram flyer (@newyorkskyblues)",
     "instagram": "@newyorkskyblues",
     "isPena": true,
     "team": "Manchester City",
     "community": false,
-    "confirmedMatches": ["2026-12-15|Manchester City|Bradford City"]
+    "confirmedMatches": ["2026-12-15|Manchester City|Bradford City", "2026-12-19|Manchester City|Hull"]
   },
   {
     "id": "barca-san-diego-penya-novo-brazil-otay",
@@ -28559,5 +28559,34 @@
     "confirmedMatches": [
       "2026-12-19|Philadelphia Eagles|Seattle Seahawks"
     ]
+  },
+  {
+    "id": "manutd-colorado-springs-red-devils-brit-pub",
+    "name": "Colorado Springs Red Devils (The Brit Pub)",
+    "venue": "colorado-springs-brit-pub",
+    "venueName": "The Brit Pub",
+    "city": "Colorado Springs",
+    "zone": "Downtown",
+    "address": "The Brit Pub, 645 S Sierra Madre St, Suite 100, Colorado Springs, CO 80903",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.825077,
+    "lng": -104.829272,
+    "maps": "https://maps.google.com/?q=The+Brit+Pub+645+S+Sierra+Madre+St+Colorado+Springs",
+    "instagram": "@coloradospringsreddevils",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "manchester united"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Colorado Springs Red Devils, Manchester United supporters club. Watch parties at The Brit Pub (@thebritpub), a British pub with imported ales downtown.",
+    "notesEs": "Colorado Springs Red Devils, peña del Manchester United. Ven los partidos en The Brit Pub (@thebritpub), un pub británico con cervezas importadas en el centro.",
+    "source": "Instagram @coloradospringsreddevils / @thebritpub; OpenStreetMap",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false
   }
 ]
