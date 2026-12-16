@@ -188,7 +188,7 @@
       rest("venue_confirmations?select=bar_id,scope,competition,match_key,expires_at&expires_at=gt." + encodeURIComponent(now)),
       rest("match_confirmations?select=bar_id,match_key"),
       // Approved for-bars profiles: only the public fields shown on the card
-      rest("bar_profiles?select=bar_id,website,instagram,screens&approved=is.true&bar_id=not.is.null")
+      rest("bar_profiles_public?select=bar_id,website,instagram,screens&bar_id=not.is.null")
     ]).then(([rounds, matches, profs]) => {
       roundConf = new Map();
       (Array.isArray(rounds) ? rounds : []).forEach((r) => { (roundConf.get(r.bar_id) || roundConf.set(r.bar_id, []).get(r.bar_id)).push(r); });
