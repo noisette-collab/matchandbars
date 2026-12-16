@@ -30,7 +30,8 @@
     "city": "Barcelona",
     "page": "real-zaragoza-vs-barcelona-in-barcelona.html",
     "venues": 11,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-15|Real Zaragoza|Barcelona",
@@ -46,7 +47,8 @@
     "city": "London",
     "page": "real-zaragoza-vs-barcelona-in-london.html",
     "venues": 4,
-    "confirmed": 1
+    "confirmed": 1,
+    "noindex": true
   },
   {
     "match": "2026-12-15|Real Zaragoza|Barcelona",
@@ -62,7 +64,8 @@
     "city": "Madrid",
     "page": "real-zaragoza-vs-barcelona-in-madrid.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-15|Manchester City|Bradford City",
@@ -78,7 +81,8 @@
     "city": "Manchester",
     "page": "manchester-city-vs-bradford-city-in-manchester.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-15|Real Zaragoza|Barcelona",
@@ -759,6 +763,375 @@
     "competition": "La Liga",
     "city": "Sevilla",
     "page": "barcelona-vs-real-sociedad-in-sevilla.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "arsenal-vs-manchester-united-in-london.html",
+    "venues": 5,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Chicago",
+    "page": "arsenal-vs-manchester-united-in-chicago.html",
+    "venues": 4,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Bandung",
+    "page": "arsenal-vs-manchester-united-in-bandung.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Dublin",
+    "page": "arsenal-vs-manchester-united-in-dublin.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "arsenal-vs-manchester-united-in-new-york.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Atlanta",
+    "page": "arsenal-vs-manchester-united-in-atlanta.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "arsenal-vs-manchester-united-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Belgrade",
+    "page": "arsenal-vs-manchester-united-in-belgrade.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Bengaluru",
+    "page": "arsenal-vs-manchester-united-in-bengaluru.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Charlotte",
+    "page": "arsenal-vs-manchester-united-in-charlotte.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Denver",
+    "page": "arsenal-vs-manchester-united-in-denver.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Dubai",
+    "page": "arsenal-vs-manchester-united-in-dubai.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Houston",
+    "page": "arsenal-vs-manchester-united-in-houston.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Las Vegas",
+    "page": "arsenal-vs-manchester-united-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Los Angeles",
+    "page": "arsenal-vs-manchester-united-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Madrid",
+    "page": "arsenal-vs-manchester-united-in-madrid.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Milwaukee",
+    "page": "arsenal-vs-manchester-united-in-milwaukee.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Paris",
+    "page": "arsenal-vs-manchester-united-in-paris.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Sacramento",
+    "page": "arsenal-vs-manchester-united-in-sacramento.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Seattle",
+    "page": "arsenal-vs-manchester-united-in-seattle.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Singapore",
+    "page": "arsenal-vs-manchester-united-in-singapore.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Washington",
+    "page": "arsenal-vs-manchester-united-in-washington.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true

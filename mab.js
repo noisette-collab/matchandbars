@@ -31,7 +31,7 @@
       legendGray: "Not confirmed yet",
       legendGreen: "Confirmed for the match",
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
-      web: "Website", approx: "approximate location", notConfirmed: "Match not yet confirmed by the venue",
+      web: "Website", approx: "approximate location", notConfirmed: "Not confirmed yet: check with the venue",
       ctaCity: (c) => `Pick a match and see who's showing it in ${c}`, ctaTeam: (t) => `See every ${t} club on the map`,
       ctaTeamCity: (t, c) => `${t} clubs and bars in ${c} on the map`, ctaSub: "Interactive map: choose a match and confirmed venues turn green"
     },
@@ -53,7 +53,7 @@
       legendGray: "Sin confirmar todavía",
       legendGreen: "Confirmado para el partido",
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
-      web: "Web", approx: "ubicación aproximada", notConfirmed: "Partido aún no confirmado por el local",
+      web: "Web", approx: "ubicación aproximada", notConfirmed: "Sin confirmar: pregúntale al local",
       ctaCity: (c) => `Elige un partido y mira quién lo pone en ${c}`, ctaTeam: (t) => `Ver todas las peñas del ${t} en el mapa`,
       ctaTeamCity: (t, c) => `Peñas y bares del ${t} en ${c}, en el mapa`, ctaSub: "Mapa interactivo: elige un partido y los locales confirmados se ponen en verde"
     }
