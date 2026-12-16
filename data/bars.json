@@ -3214,13 +3214,14 @@
   "maps": "https://maps.google.com/?q=Hudson+Grille+6317+Roswell+Rd+NE+Sandy+Springs",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Real Madrid matches",
-  "notes": "Official meeting point of Peña Madridista Atlanta. Watch parties at Hudson Grille Sandy Springs.",
-  "notesEs": "Punto de encuentro oficial de la Peña Madridista Atlanta. Ven los partidos en Hudson Grille Sandy Springs.",
-  "source": "Match & Bars peñas",
+  "notes": "Official meeting point of Peña Madridista Atlanta. Watch parties at Hudson Grille Sandy Springs. Copa del Rey round of 32: Real Ávila vs Real Madrid on Thu 17 Dec 2026, 3:00 PM (Atlanta time).",
+  "notesEs": "Punto de encuentro oficial de la Peña Madridista Atlanta. Ven los partidos en Hudson Grille Sandy Springs. Dieciseisavos de la Copa del Rey: Real Ávila - Real Madrid el jueves 17 de diciembre de 2026 a las 15:00 (hora de Atlanta).",
+  "source": "Match & Bars peñas; Instagram @madridistasatl",
+  "instagram": "@madridistasatl",
   "isPena": true,
   "team": "Real Madrid",
   "community": true,
-  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna", "2026-12-17|Real Ávila|Real Madrid"]
 },
   {
   "id": "realmadrid-charlotte-dilworth",
@@ -19282,14 +19283,14 @@
       "fan club"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "MUFC Birmingham, Manchester United supporters club in Birmingham, Alabama.",
-    "notesEs": "MUFC Birmingham, peña del Manchester United en Birmingham (Alabama).",
+    "notes": "MUFC Birmingham, Manchester United supporters club in Birmingham, Alabama. Premier League: Arsenal vs Manchester United on Sun 20 Dec 2026, 10:30 AM (Birmingham time), at Crestwood Tavern.",
+    "notesEs": "MUFC Birmingham, peña del Manchester United en Birmingham (Alabama). Premier League: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 10:30 (hora de Birmingham), en Crestwood Tavern.",
     "source": "Instagram @mufcbham",
     "instagram": "@mufcbham",
     "isPena": true,
     "team": "Manchester United",
     "community": false,
-    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
+    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United"]
   },
   {
     "id": "tottenham-birmingham-al-harrington",
@@ -28502,6 +28503,61 @@
     "isPena": false,
     "confirmedMatches": [
       "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "arsenal-raleigh-oak-city-pearl-peril",
+    "name": "Oak City Arsenal (Pearl & Peril)",
+    "venue": "raleigh-pearl-peril",
+    "venueName": "Pearl & Peril",
+    "city": "Raleigh",
+    "zone": "Glenwood South",
+    "address": "Pearl & Peril, 322 Glenwood Ave, Raleigh, NC 27603",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.784395,
+    "lng": -78.64727,
+    "maps": "https://maps.google.com/?q=Pearl+and+Peril+322+Glenwood+Ave+Raleigh+NC",
+    "instagram": "@oakcityarsenal",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Oak City Arsenal, Arsenal supporters club in Raleigh (North Carolina). Matchday watch parties at Pearl & Peril in Glenwood South.",
+    "notesEs": "Oak City Arsenal, peña del Arsenal en Raleigh (Carolina del Norte). Ven los partidos en Pearl & Peril, en Glenwood South.",
+    "source": "Instagram @oakcityarsenal",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
+  },
+  {
+    "id": "west-chester-kildares",
+    "name": "Kildare's Irish Pub",
+    "city": "West Chester",
+    "zone": "Pennsylvania",
+    "address": "18 W Gay St, West Chester, PA 19380",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 39.960057,
+    "lng": -75.605473,
+    "maps": "https://maps.google.com/?q=Kildare%27s+18+W+Gay+St+West+Chester+PA",
+    "instagram": "@kildarespubwc",
+    "tags": [
+      "nfl",
+      "irish pub"
+    ],
+    "bestFor": "Philadelphia Eagles games",
+    "notes": "Irish pub in downtown West Chester (est. 2003) that shows the Eagles. Philadelphia Eagles vs Seattle Seahawks on Sat 19 Dec 2026, 5:00 PM kick-off (Eastern time), with drink and wing specials and a signed Saquon Barkley jersey giveaway.",
+    "notesEs": "Pub irlandés en el centro de West Chester (desde 2003) que emite a los Eagles. Philadelphia Eagles - Seattle Seahawks el sábado 19 de diciembre de 2026 a las 17:00 (hora del este), con ofertas de bebida y alitas y sorteo de una camiseta firmada de Saquon Barkley.",
+    "source": "Instagram @kildarespubwc",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-19|Philadelphia Eagles|Seattle Seahawks"
     ]
   }
 ]
