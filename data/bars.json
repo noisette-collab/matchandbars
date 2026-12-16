@@ -10517,10 +10517,12 @@
     "isPena": true,
     "team": "Liverpool",
     "community": true,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto"]
+    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-16|Liverpool|Bournemouth"]
   },
   {
     "id": "lfc-olsc-columbus-parsons-north",
+    "venue": "columbus-parsons-north-brewing",
+    "venueName": "Parsons North Brewing Co.",
     "name": "OLSC Columbus (Parsons North Brewing Co.)",
     "city": "Columbus",
     "zone": "Schumacher Place",
@@ -10538,7 +10540,7 @@
     "isPena": true,
     "team": "Liverpool",
     "community": true,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto"]
+    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-16|Liverpool|Bournemouth"]
   },
   {
     "id": "arsenal-stlouis-gateway-gooners-brickline",
@@ -22039,7 +22041,7 @@
     "isPena": true,
     "team": "Leeds United",
     "community": true,
-    "confirmedMatches": ["2026-12-12|Liverpool|Leeds"]
+    "confirmedMatches": ["2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham"]
   },
   {
     "id": "newark-njit-highlander-pub",
@@ -23169,5 +23171,176 @@
     "confirmedMatches": [
       "2026-12-19|Stade Français|Stade Toulousain"
     ]
+  },
+  {
+    "id": "madrid-la-33-taps-dtla",
+    "name": "Peña Madridista Los Angeles (33 Taps DTLA)",
+    "city": "Los Angeles",
+    "zone": "Downtown",
+    "barrio": "South Park",
+    "address": "33 Taps DTLA, 1240 S Figueroa St, Los Angeles, CA 90015",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.040614,
+    "lng": -118.2672963,
+    "maps": "https://maps.google.com/?q=33+Taps+DTLA+1240+S+Figueroa+St+Los+Angeles",
+    "web": "https://www.realmadridlosangeles.com",
+    "instagram": "@realmadrid.losangeles",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "real madrid"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista Los Angeles (RMLA, est. 2011), Real Madrid supporters club in LA. Watch parties at 33 Taps DTLA on South Figueroa Street, in Downtown's South Park.",
+    "notesEs": "Peña Madridista Los Angeles (RMLA, fundada en 2011), peña del Real Madrid en Los Ángeles. Ven los partidos en 33 Taps DTLA, en South Figueroa Street (South Park, Downtown).",
+    "source": "Instagram flyer (@realmadrid.losangeles); OpenStreetMap",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": true
+  },
+  {
+    "id": "spurs-queens-rivercrest",
+    "name": "Queens Spurs (Rivercrest)",
+    "city": "New York",
+    "zone": "Astoria",
+    "barrio": "Astoria",
+    "address": "Rivercrest, 33-15 Ditmars Blvd, Astoria, NY 11105",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.7751061,
+    "lng": -73.9089946,
+    "maps": "https://maps.google.com/?q=Rivercrest+33-15+Ditmars+Blvd+Astoria+NY",
+    "web": "https://www.rivercrestny.com",
+    "instagram": "@spursqueens",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "tottenham"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Queens Spurs, official Tottenham Hotspur supporters club in Queens. Watch parties at Rivercrest (craft beer and cocktails) on Ditmars Boulevard in Astoria, with drink specials and a brunch menu on match days.",
+    "notesEs": "Queens Spurs, peña oficial del Tottenham Hotspur en Queens. Ven los partidos en Rivercrest (cerveza artesana y cócteles), en Ditmars Boulevard (Astoria), con ofertas de bebida y menú de brunch los días de partido.",
+    "source": "Instagram (@spursqueens, @rivercrestnyc); Tottenham Hotspur supporters clubs; OpenStreetMap",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": true
+  },
+  {
+    "id": "arsenal-pikes-peak-gooners-urban-animal",
+    "name": "Pikes Peak Gooners (Urban Animal Downtown)",
+    "city": "Colorado Springs",
+    "zone": "Downtown",
+    "address": "Urban Animal Beer Co, 521 S Tejon St, Colorado Springs, CO 80903",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.8260086,
+    "lng": -104.823731,
+    "maps": "https://maps.google.com/?q=Urban+Animal+Beer+Co+521+S+Tejon+St+Colorado+Springs",
+    "instagram": "@pikespeakgooners",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Pikes Peak Gooners (est. 2017), Arsenal supporters club in Colorado Springs. Match watch parties at Urban Animal Beer Co on South Tejon Street, downtown.",
+    "notesEs": "Pikes Peak Gooners (fundada en 2017), peña del Arsenal en Colorado Springs. Ven los partidos en Urban Animal Beer Co, en South Tejon Street (centro).",
+    "source": "Instagram flyer (@pikespeakgooners); OpenStreetMap",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true
+  },
+  {
+    "id": "arsenal-st-pete-gooners-dublin-drop",
+    "name": "St. Pete Gooners (Dublin Drop)",
+    "city": "St. Petersburg",
+    "zone": "Downtown",
+    "address": "Dublin Drop, 129 1st Ave N, St. Petersburg, FL 33701",
+    "sports": [
+      "football"
+    ],
+    "lat": 27.7721997,
+    "lng": -82.6344953,
+    "maps": "https://maps.google.com/?q=Dublin+Drop+129+1st+Ave+N+St+Petersburg+FL",
+    "instagram": "@stpetegooners",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "St. Pete Gooners, Arsenal supporters club in St. Petersburg (Florida). Their home is Dublin Drop on 1st Avenue North, downtown.",
+    "notesEs": "St. Pete Gooners, peña del Arsenal en St. Petersburg (Florida). Su sede es Dublin Drop, en 1st Avenue North (centro).",
+    "source": "Instagram flyer (@stpetegooners); OpenStreetMap",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true
+  },
+  {
+    "id": "niners-san-luis-potosi-vic",
+    "name": "49ers San Luis Potosí (VIC)",
+    "city": "San Luis Potosí",
+    "zone": "Av. Nereo Rodríguez Barragán",
+    "address": "VIC, Av. Nereo Rodríguez Barragán 1339, San Luis Potosí, S.L.P., Mexico",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 22.1549,
+    "lng": -101.0028,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=VIC+Nereo+Rodr%C3%ADguez+Barrag%C3%A1n+1339+San+Luis+Potos%C3%AD",
+    "instagram": "@club_49ers_slp",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "San Francisco 49ers games",
+    "notes": "49ers San Luis Potosí, San Francisco 49ers fan club (est. 2016, part of 49ers Chapters México). Watch party at VIC on Av. Nereo Rodríguez Barragán for Chargers vs 49ers on Thu 17 Dec 2026, 7:15 PM local time.",
+    "notesEs": "49ers San Luis Potosí, peña de los San Francisco 49ers (fundada en 2016, parte de 49ers Chapters México). Quedada en VIC, en la Av. Nereo Rodríguez Barragán, para el Chargers - 49ers del jueves 17 de diciembre de 2026, a las 19:15 hora local.",
+    "source": "Instagram flyer (@club_49ers_slp, @49erschaptersmexico)",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "boro-columbus-parsons-north",
+    "name": "Boro Columbus (Parsons North Brewing Co.)",
+    "venue": "columbus-parsons-north-brewing",
+    "venueName": "Parsons North Brewing Co.",
+    "city": "Columbus",
+    "zone": "Schumacher Place",
+    "address": "Parsons North Brewing Co., 685 Parsons Ave, Columbus, OH 43206",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.9496218,
+    "lng": -82.9826552,
+    "maps": "https://maps.google.com/?q=Parsons+North+Brewing+685+Parsons+Ave+Columbus+OH",
+    "instagram": "@borocolumbus",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "middlesbrough"
+    ],
+    "bestFor": "Middlesbrough matches",
+    "notes": "Boro Columbus, Middlesbrough supporters club in Columbus (Ohio). Watch parties at Parsons North Brewing Co. on Parsons Avenue, which also has The Den event space next door (689 Parsons Ave).",
+    "notesEs": "Boro Columbus, peña del Middlesbrough en Columbus (Ohio). Ven los partidos en Parsons North Brewing Co., en Parsons Avenue, que tiene al lado el espacio para eventos The Den (689 Parsons Ave).",
+    "source": "Instagram (@borocolumbus, @parsons_north, @the_den_at_parsons_north); OpenStreetMap",
+    "isPena": true,
+    "team": "Middlesbrough",
+    "community": true
   }
 ]
