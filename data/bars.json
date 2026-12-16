@@ -2,6 +2,8 @@
   {
     "id": "atletico-belushis-canal-paris",
     "name": "Belushi's Canal Bar (Peña Rojiblanca Francesa)",
+    "venue": "paris-belushi-s-canal",
+    "venueName": "Belushi's Paris Canal",
     "city": "Paris",
     "zone": "Europe",
     "barrio": "19e arrondissement",
@@ -2935,14 +2937,14 @@
   "maps": "https://maps.google.com/?q=Liv%27s+Tavern+1113+S+Charles+St+Baltimore",
   "tags": ["football", "peña", "fan club", "arsenal"],
   "bestFor": "Arsenal matches",
-  "notes": "Charm City Gooners, Arsenal supporters club in Baltimore. Watch parties at Liv's Tavern in Federal Hill. Holiday party with Arsenal vs Manchester United on Sun 20 Dec 2026 (doors 9:45 AM, kick-off 11:30 AM Baltimore time).",
-  "notesEs": "Charm City Gooners, peña del Arsenal en Baltimore. Ven los partidos en Liv's Tavern, en Federal Hill. Fiesta de Navidad con el Arsenal - Manchester United el domingo 20 de diciembre de 2026 (puertas a las 9:45, partido a las 11:30 hora de Baltimore).",
+  "notes": "Charm City Gooners, Arsenal supporters club in Baltimore. Watch parties at Liv's Tavern in Federal Hill.",
+  "notesEs": "Charm City Gooners, peña del Arsenal en Baltimore. Ven los partidos en Liv's Tavern, en Federal Hill.",
   "source": "Instagram @charmcitygooners",
   "instagram": "@charmcitygooners",
   "isPena": true,
   "team": "Arsenal",
   "community": true,
-  "confirmedMatches": ["2026-12-06|Tottenham|Arsenal", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-20|Arsenal|Manchester United"]
+  "confirmedMatches": ["2026-12-06|Tottenham|Arsenal", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
   {
   "id": "arsenal-pittsburgh-cork-harbour",
@@ -3744,13 +3746,13 @@
   "maps": "https://maps.google.com/?q=Taggy's+Bar+21+Anfield+Road+Liverpool+L4+0TE",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Liverpool matches",
-  "notes": "Taggy's, the family-run bar and beer garden of Hotel Tia, a few minutes' walk from Anfield: LFC decor, outdoor screen and live music on match days.",
-  "notesEs": "Taggy's, el bar familiar con terraza del Hotel Tia, a pocos minutos a pie de Anfield: decoración del LFC, pantalla exterior y música en directo los días de partido.",
+  "notes": "Taggy's, the family-run bar and beer garden of Hotel Tia, a few minutes' walk from Anfield: LFC decor, outdoor screen and live music on match days. Liverpool vs Bournemouth (Carabao Cup quarter-final) on Wed 16 Dec 2026: open from 15:00, food from 16:00, Andy Hodgson live at 18:00, match on TV at 20:00.",
+  "notesEs": "Taggy's, el bar familiar con terraza del Hotel Tia, a pocos minutos a pie de Anfield: decoración del LFC, pantalla exterior y música en directo los días de partido. Liverpool - Bournemouth (cuartos de la Carabao Cup) el miércoles 16 de diciembre de 2026: abre a las 15:00, cocina desde las 16:00, Andy Hodgson en directo a las 18:00 y el partido en la tele a las 20:00.",
   "source": "Match & Bars supporters clubs",
   "isPena": true,
   "team": "Liverpool",
   "community": true,
-  "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+  "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-16|Liverpool|Bournemouth"]
 },
 {
   "id": "lfc-slaughter-house",
@@ -10156,9 +10158,9 @@
   {
     "id": "bcn-mataro",
     "name": "Penya Barcelonista Mataró",
-    "city": "Barcelona",
-    "zone": "Mataró",
-    "address": "Carrer d'Argentona, 14, 08302 Mataró",
+    "city": "Mataró",
+    "zone": "Maresme",
+    "address": "Carrer d'Argentona, 14, 1r, 08302 Mataró",
     "sports": [
       "football"
     ],
@@ -10171,9 +10173,10 @@
     ],
     "club": "barca",
     "bestFor": "Barça",
-    "notes": "FC Barcelona penya in Mataró.",
-    "notesEs": "Penya del FC Barcelona en Mataró.",
-    "source": "Penya",
+    "notes": "FC Barcelona penya in Mataró, founded in 1961, with its seat on the first floor of Carrer d'Argentona 14. Members' Christmas get-together on Sun 20 Dec 2026 at 18:00 at Restaurant Caliu (Via Europa 26, local 1).",
+    "notesEs": "Penya del FC Barcelona en Mataró, fundada en 1961, con sede en el primer piso del Carrer d'Argentona 14. Pica-pica de Navidad para socios el domingo 20 de diciembre de 2026 a las 18:00 en el Restaurant Caliu (Via Europa 26, local 1).",
+    "source": "Penya; confederaciopenyes.cat; Instagram @penyabarcelonistamataro",
+    "instagram": "@penyabarcelonistamataro",
     "isPena": true,
     "team": "Barcelona",
     "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
@@ -13698,14 +13701,14 @@
       "irish pub"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Arsenal Argentina, the Buenos Aires Gooners. Premier League screenings at Sullivan's Irish Pub in Palermo Soho, e.g. Check @arsenalargentina for the next screening. Approximate pin.",
-    "notesEs": "Arsenal Argentina, los Gooners de Buenos Aires. Consulta @arsenalargentina para la próxima proyección. Ubicación aproximada.",
+    "notes": "Arsenal Argentina, the Buenos Aires Gooners. Premier League screenings at Sullivan's Irish Pub (Borges 1702, Palermo Soho), open to everyone. Arsenal vs Manchester United on Sun 20 Dec 2026, meeting from 13:00 (Buenos Aires time). Check @arsenalargentina for the next screening. Approximate pin.",
+    "notesEs": "Arsenal Argentina, los Gooners de Buenos Aires. Ven la Premier en Sullivan's Irish Pub (Borges 1702, Palermo Soho), abierto a todo el público. Arsenal - Manchester United el domingo 20 de diciembre de 2026, quedada desde las 13:00 (hora de Buenos Aires). Consulta @arsenalargentina para la próxima proyección. Ubicación aproximada.",
     "source": "Instagram @arsenalargentina",
     "instagram": "@arsenalargentina",
     "isPena": true,
     "team": "Arsenal",
     "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-20|Arsenal|Manchester United"]
   },
   {
     "id": "madrid-21",
@@ -17264,14 +17267,15 @@
       "dj"
     ],
     "bestFor": "49ers games",
-    "notes": "Also hosts Penya Barcelonista San Francisco watch parties.",
-    "notesEs": "También acoge las quedadas de la Penya Barcelonista San Francisco.",
+    "notes": "Also hosts Penya Barcelonista San Francisco watch parties. 49ers vs Chargers DJ watch party on Thu 17 Dec 2026: doors at 4 PM, $5 cover, big wall screens and complimentary snacks.",
+    "notesEs": "También acoge las quedadas de la Penya Barcelonista San Francisco. Watch party con DJ del 49ers - Chargers el jueves 17 de diciembre de 2026: abre a las 16:00, entrada de 5 $, pantallas gigantes y picoteo gratis.",
     "source": "Instagram @copacabanasf",
     "instagram": "@copacabanasf",
     "isPena": false,
     "community": true,
     "confirmedMatches": [
-      "2026-12-06|New York Giants|San Francisco 49ers"
+      "2026-12-06|New York Giants|San Francisco 49ers",
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
     ]
   },
   {
@@ -18449,14 +18453,14 @@
       "fan club"
     ],
     "bestFor": "San Francisco 49ers games",
-    "notes": "San Francisco 49ers fan club in Panama. Pin at street level (Calle 70, San Francisco). 49ers vs Chargers on Thu 17 Dec 2026 from 8 PM Panama time, with prizes for 49ers fans.",
-    "notesEs": "Peña de los San Francisco 49ers en Panamá. Ubicación a pie de calle (Calle 70, San Francisco). 49ers - Chargers el jueves 17 de diciembre de 2026 desde las 20:00 hora de Panamá, con premios para los fans de los 49ers.",
+    "notes": "San Francisco 49ers fan club in Panama. Pin at street level (Calle 70, San Francisco).",
+    "notesEs": "Ubicación a pie de calle (Calle 70, San Francisco).",
     "source": "Instagram @49erspanama",
     "instagram": "@49erspanama",
     "isPena": true,
     "team": "San Francisco 49ers",
     "community": false,
-    "confirmedMatches": ["2026-12-13|San Francisco 49ers|Los Angeles Rams", "2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
+    "confirmedMatches": ["2026-12-13|San Francisco 49ers|Los Angeles Rams"]
   },
   {
     "id": "barca-bogota-sombrillas",
@@ -19408,8 +19412,6 @@
   {
     "id": "gvl-new-realm",
     "name": "New Realm Brewing Co. (Greenville)",
-    "venue": "greenville-new-realm-brewing",
-    "venueName": "New Realm Brewing Co.",
     "city": "Greenville",
     "zone": "South Carolina",
     "address": "912 S Main St, Greenville, SC 29601",
@@ -19423,11 +19425,16 @@
       "football"
     ],
     "bestFor": "Premier League",
-    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC), home of the Greenville Reds (Liverpool). Week of 14 Dec 2026: Liverpool vs Bournemouth (Carabao Cup) Wed 16 Dec 3:00 PM and Liverpool vs Tottenham Sat 19 Dec 12:30 PM (Eastern time).",
-    "notesEs": "Parte de la red de pubs GVL Football Fanatix (Greenville, Carolina del Sur), sede de los Greenville Reds (Liverpool). Semana del 14 de diciembre de 2026: Liverpool - Bournemouth (Carabao Cup) el miércoles 16 a las 15:00 y Liverpool - Tottenham el sábado 19 a las 12:30 (hora del este de EE. UU.).",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 7 Dec 2026: Liverpool vs Porto (Champions League) Wed 9 Dec 3:00 PM and Liverpool vs Leeds Sat 12 Dec 10:00 AM (Eastern time).",
+    "notesEs": "Parte de la red de pubs GVL Football Fanatix (Greenville, Carolina del Sur).",
     "source": "Instagram @gvlfanatix",
     "instagram": "@gvlfanatix",
-    "confirmedMatches": ["2026-12-02|Liverpool|Sunderland", "2026-12-05|Chelsea|Liverpool", "2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-16|Liverpool|Bournemouth", "2026-12-19|Liverpool|Tottenham"]
+    "confirmedMatches": [
+      "2026-12-02|Liverpool|Sunderland",
+      "2026-12-05|Chelsea|Liverpool",
+      "2026-12-09|Liverpool|Porto",
+      "2026-12-12|Liverpool|Leeds"
+    ]
   },
   {
     "id": "gvl-bullwinkles",
@@ -19445,11 +19452,16 @@
       "football"
     ],
     "bestFor": "Premier League",
-    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Arsenal vs Manchester United on Sun 20 Dec 2026 at 11:30 AM (Eastern time).",
-    "notesEs": "Parte de la red de pubs GVL Football Fanatix (Greenville, Carolina del Sur). Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 11:30 (hora del este de EE. UU.).",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 7 Dec 2026: Man Utd vs RB Leipzig (Champions League) Tue 8 Dec 3:00 PM and Crystal Palace vs Man Utd Sun 13 Dec 2:00 PM (Eastern time).",
+    "notesEs": "Parte de la red de pubs GVL Football Fanatix (Greenville, Carolina del Sur).",
     "source": "Instagram @gvlfanatix",
     "instagram": "@gvlfanatix",
-    "confirmedMatches": ["2026-12-02|Newcastle|Manchester United", "2026-12-05|Manchester United|Coventry", "2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United"]
+    "confirmedMatches": [
+      "2026-12-02|Newcastle|Manchester United",
+      "2026-12-05|Manchester United|Coventry",
+      "2026-12-08|Manchester United|RB Leipzig",
+      "2026-12-13|Crystal Palace|Manchester United"
+    ]
   },
   {
     "id": "gvl-bridgeway",
@@ -19469,11 +19481,15 @@
       "football"
     ],
     "bestFor": "Premier League",
-    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Liverpool vs Tottenham on Sat 19 Dec 2026 at 12:30 PM (Eastern time).",
-    "notesEs": "Parte de la red de pubs GVL Football Fanatix (Greenville, Carolina del Sur). Liverpool - Tottenham el sábado 19 de diciembre de 2026 a las 12:30 (hora del este de EE. UU.).",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC).",
+    "notesEs": "Parte de la red de pubs GVL Football Fanatix (Greenville, Carolina del Sur).",
     "source": "Instagram @gvlfanatix",
     "instagram": "@gvlfanatix",
-    "confirmedMatches": ["2026-12-03|Tottenham|Fulham", "2026-12-06|Tottenham|Arsenal", "2026-12-14|Hull|Tottenham", "2026-12-19|Liverpool|Tottenham"]
+    "confirmedMatches": [
+      "2026-12-03|Tottenham|Fulham",
+      "2026-12-06|Tottenham|Arsenal",
+      "2026-12-14|Hull|Tottenham"
+    ]
   },
   {
     "id": "gvl-smileys-roxx",
@@ -19743,14 +19759,14 @@
       "fan club"
     ],
     "bestFor": "49ers games",
-    "notes": "DFW Niner Empire, San Francisco 49ers fan club in Dallas–Fort Worth. 49ers vs Chargers (Thursday Night Football) watch party on Thu 17 Dec 2026, kick-off 7 PM Dallas time.",
-    "notesEs": "DFW Niner Empire, club de aficionados de los San Francisco 49ers en Dallas–Fort Worth. 49ers - Chargers (Thursday Night Football) el jueves 17 de diciembre de 2026 a las 19:00 hora de Dallas.",
+    "notes": "DFW Niner Empire, San Francisco 49ers fan club in Dallas–Fort Worth.",
+    "notesEs": "DFW Niner Empire, club de aficionados de los San Francisco 49ers en Dallas–Fort Worth.",
     "source": "Instagram @ninerempiredfw, @theninerempire",
     "instagram": "@ninerempiredfw",
     "isPena": true,
     "team": "San Francisco 49ers",
     "community": false,
-    "confirmedMatches": ["2026-12-13|San Francisco 49ers|Los Angeles Rams", "2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
+    "confirmedMatches": ["2026-12-13|San Francisco 49ers|Los Angeles Rams"]
   },
   {
     "id": "niner-empire-tampa-beef-obradys",
@@ -19911,14 +19927,14 @@
       "fan club"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Arsenal Bangalore supporters. Arsenal vs Manchester United watch party on Sun 20 Dec 2026 at 10 PM IST (registration via WTF!, limited seats).",
-    "notesEs": "Aficionados del Arsenal en Bangalore. Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 22:00 hora de India (inscripción en WTF!, plazas limitadas).",
+    "notes": "Arsenal Bangalore supporters.",
+    "notesEs": "Aficionados del Arsenal en Bangalore.",
     "source": "Instagram @arsenalbangalore",
     "instagram": "@arsenalbangalore",
     "isPena": true,
     "team": "Arsenal",
     "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-20|Arsenal|Manchester United"]
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
   },
   {
     "id": "liverpool-bigreds-serang-coffee-rider",
@@ -20792,7 +20808,8 @@
     "isPena": true,
     "team": "Arsenal",
     "community": false,
-    "confirmedMatches": ["2026-12-06|Tottenham|Arsenal", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-20|Arsenal|Manchester United"]
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
   },
   {
     "id": "realmadrid-seattle-george-dragon",
@@ -22880,13 +22897,14 @@
     "maps": "https://maps.google.com/?q=Novo+Brazil+Brewing+2015+Birch+Rd+1017+Chula+Vista",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Barcelona matches",
-    "notes": "Penya Blaugrana San Diego, official FC Barcelona penya in San Diego County. Watches Barça matches at Novo Brazil Brewing in Otay Ranch, Chula Vista.",
-    "notesEs": "Penya Blaugrana San Diego, peña oficial del FC Barcelona en el condado de San Diego. Ve los partidos del Barça en Novo Brazil Brewing, en Otay Ranch (Chula Vista).",
+    "notes": "Penya Blaugrana San Diego, official FC Barcelona penya in San Diego County. Watches Barça matches at Novo Brazil Brewing in Otay Ranch, Chula Vista: Barcelona vs Real Sociedad on Sat 19 Dec 2026 at 12:00 PM (San Diego time).",
+    "notesEs": "Penya Blaugrana San Diego, peña oficial del FC Barcelona en el condado de San Diego. Ve los partidos del Barça en Novo Brazil Brewing, en Otay Ranch (Chula Vista): Barcelona - Real Sociedad el sábado 19 de diciembre de 2026 a las 12:00 (hora de San Diego).",
     "source": "penyasd.com; Instagram flyer (Penya Blaugrana San Diego); OpenStreetMap",
     "web": "https://penyasd.com",
     "isPena": true,
     "team": "Barcelona",
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-19|Barcelona|Real Sociedad"]
   },
   {
     "id": "las-vegas-jackpot-bar-grill-jones",
@@ -22950,253 +22968,211 @@
     "community": false
   },
   {
-    "id": "arsenal-st-pete-gooners-dublin-drop",
-    "name": "St Pete Gooners (Dublin Drop)",
-    "city": "St. Petersburg",
-    "zone": "Downtown",
-    "address": "Dublin Drop, 129 1st Ave N, St. Petersburg, FL 33701",
-    "sports": ["football"],
-    "lat": 27.7722,
-    "lng": -82.6345,
-    "maps": "https://maps.google.com/?q=Dublin+Drop+129+1st+Ave+N+St.+Petersburg+FL",
-    "tags": ["football", "peña", "fan club"],
-    "bestFor": "Arsenal matches",
-    "notes": "St Pete Gooners, Arsenal supporters club in St. Petersburg (Florida). Their home is the Dublin Drop Irish bar in downtown St. Pete.",
-    "notesEs": "St Pete Gooners, peña del Arsenal en St. Petersburg (Florida). Su sede es el bar irlandés Dublin Drop, en el centro de St. Pete.",
-    "source": "Instagram flyer (@stpetegooners); OpenStreetMap",
-    "instagram": "@stpetegooners",
+    "id": "chelsea-detroit-motor-city-blues-royal-oak-brewery",
+    "name": "Motor City Blues (The Royal Oak Brewery)",
+    "city": "Royal Oak",
+    "zone": "Downtown Royal Oak (Metro Detroit)",
+    "address": "The Royal Oak Brewery, 215 E 4th St, Royal Oak, MI 48067",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.48745,
+    "lng": -83.1423,
+    "maps": "https://maps.google.com/?q=The+Royal+Oak+Brewery+215+E+4th+St+Royal+Oak+MI",
+    "instagram": "@motorcityblues_cfc",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Motor City Blues, Chelsea supporters club in Metro Detroit. Match meetups at The Royal Oak Brewery: Chelsea vs Aston Villa on Mon 21 Dec 2026, kick-off 3:00 PM ET.",
+    "notesEs": "Motor City Blues, peña del Chelsea en el área de Detroit. Quedadas en The Royal Oak Brewery: Chelsea - Aston Villa el lunes 21 de diciembre de 2026, a las 15:00 hora del este de EE. UU.",
+    "source": "Instagram flyer (@motorcityblues_cfc); OpenStreetMap",
     "isPena": true,
-    "team": "Arsenal",
-    "community": false
-  },
-  {
-    "id": "acmilan-club-boston-ducali",
-    "name": "Milan Club Boston (Ducali Pizzeria & Bar)",
-    "city": "Boston",
-    "zone": "North End",
-    "address": "Ducali Pizzeria & Bar, 289 Causeway St, Boston, MA 02114",
-    "sports": ["football"],
-    "lat": 42.36706,
-    "lng": -71.05814,
-    "maps": "https://maps.google.com/?q=Ducali+Pizzeria+289+Causeway+St+Boston",
-    "tags": ["football", "peña", "fan club"],
-    "bestFor": "AC Milan matches",
-    "notes": "Milan Club Boston, AC Milan supporters club. Matchday special at Ducali in the North End: AC Milan vs Como (Serie A) on Sat 19 Dec 2026 at 12:00 PM Boston time.",
-    "notesEs": "Milan Club Boston, peña del AC Milan. Ven el partido en Ducali, en el North End: AC Milan - Como (Serie A) el sábado 19 de diciembre de 2026 a las 12:00 hora de Boston.",
-    "source": "Instagram flyer (Milan Club Boston); OpenStreetMap",
-    "isPena": true,
-    "team": "AC Milan",
+    "team": "Chelsea",
     "community": false,
-    "confirmedMatches": ["2026-12-19|AC Milan|Como"]
+    "confirmedMatches": [
+      "2026-12-21|Chelsea|Aston Villa"
+    ]
   },
   {
-    "id": "tokyo-sports-bar-fiori-shinjuku",
-    "name": "Sports Bar Fiori",
-    "city": "Tokyo",
-    "zone": "Shinjuku-sanchome",
-    "address": "Shinjuku Q Flat Bldg 2F, 5-4-1 Shinjuku, Shinjuku-ku, Tokyo 160-0022",
-    "sports": ["football", "nfl"],
-    "lat": 35.6926,
-    "lng": 139.7072,
+    "id": "bvb-cincinnati-rhinehaus-otr",
+    "name": "BVB Cincy (Rhinehaus OTR)",
+    "city": "Cincinnati",
+    "zone": "Over-the-Rhine",
+    "address": "Rhinehaus, 119 E 12th St, Cincinnati, OH 45202",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.10854,
+    "lng": -84.51245,
+    "maps": "https://maps.google.com/?q=Rhinehaus+119+E+12th+St+Cincinnati",
+    "instagram": "@bvbcincy",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "BVB Cincy, Borussia Dortmund supporters club in Cincinnati. Watch parties at Rhinehaus in Over-the-Rhine: RB Leipzig vs Borussia Dortmund on Sat 19 Dec 2026 at 12:30 PM (Cincinnati time), their last watch party of 2026.",
+    "notesEs": "BVB Cincy, peña del Borussia Dortmund en Cincinnati. Quedadas en Rhinehaus, en Over-the-Rhine: RB Leipzig - Borussia Dortmund el sábado 19 de diciembre de 2026 a las 12:30 (hora de Cincinnati), su última quedada de 2026.",
+    "source": "Instagram flyer (@bvbcincy); OpenStreetMap",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|RB Leipzig|Borussia Dortmund"
+    ]
+  },
+  {
+    "id": "niner-empire-mexicali-cerveza-valle",
+    "name": "Niner Empire Mexicali (Cerveza Valle)",
+    "city": "Mexicali",
+    "zone": "Col. Compuertas",
+    "address": "Cerveza Valle, Av. República de Chile 998, Col. Compuertas, Mexicali, B.C., Mexico",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 32.66455,
+    "lng": -115.43471,
     "approx": true,
-    "maps": "https://maps.google.com/?q=Fiori+5-4-1+Shinjuku+Shinjuku-ku+Tokyo",
-    "tags": ["football", "nfl", "sports bar"],
-    "bestFor": "NFL and football",
-    "notes": "Sports bar near Shinjuku-sanchome station. NFL game watch party: New England Patriots at New York Jets on Mon 28 Dec 2026 at 3:00 AM Tokyo time.",
-    "notesEs": "Bar deportivo junto a la estación de Shinjuku-sanchome. Quedada para ver la NFL: New England Patriots en New York Jets el lunes 28 de diciembre de 2026 a las 3:00 hora de Tokio.",
-    "source": "Instagram flyer (Sports Bar Fiori); Time Out Tokyo; AutoReserve",
-    "isPena": false,
-    "community": false,
-    "confirmedMatches": ["2026-12-27|New York Jets|New England Patriots"]
-  },
-  {
-    "id": "lazio-club-miami-leinster",
-    "name": "Lazio Club Miami (The Leinster)",
-    "city": "Miami",
-    "zone": "Omni / Arts & Entertainment District",
-    "address": "The Leinster Irish Pub, 1600 NE 1st Ave, Miami, FL 33132",
-    "sports": ["football"],
-    "lat": 25.79071,
-    "lng": -80.19243,
-    "maps": "https://maps.google.com/?q=The+Leinster+1600+NE+1st+Ave+Miami",
-    "tags": ["football", "peña", "fan club"],
-    "bestFor": "Lazio matches",
-    "notes": "Lazio Club Miami, SS Lazio supporters club. Frosinone vs Lazio (Serie A) on Fri 18 Dec 2026 at 12:30 PM Miami time at The Leinster Irish pub.",
-    "notesEs": "Lazio Club Miami, peña de la SS Lazio. Frosinone - Lazio (Serie A) el viernes 18 de diciembre de 2026 a las 12:30 hora de Miami en el pub irlandés The Leinster.",
-    "source": "Instagram flyer (@lazio_club_miami); Instagram @theleinstermiami; OpenStreetMap",
-    "instagram": "@lazio_club_miami",
-    "isPena": true,
-    "team": "Lazio",
-    "community": false,
-    "confirmedMatches": ["2026-12-18|Frosinone|Lazio"]
-  },
-  {
-    "id": "sunderland-nasa-baton-rouge-pelican-to-mars",
-    "name": "Sunderland AFC NASA – Louisiana (Pelican to Mars)",
-    "city": "Baton Rouge",
-    "zone": "Mid City (Government St)",
-    "address": "Pelican to Mars, 2678 Government St, Baton Rouge, LA 70806",
-    "sports": ["football"],
-    "lat": 30.44366,
-    "lng": -91.16056,
-    "maps": "https://maps.google.com/?q=Pelican+to+Mars+2678+Government+St+Baton+Rouge",
-    "tags": ["football", "peña", "fan club"],
-    "bestFor": "Sunderland matches",
-    "notes": "Sunderland AFC North American Supporters Association (NASA) in Louisiana. Crystal Palace vs Sunderland (Carabao Cup quarter-final) on Wed 16 Dec 2026 at 1:30 PM Baton Rouge time at Pelican to Mars.",
-    "notesEs": "Peña del Sunderland AFC en Luisiana (North American Supporters Association, NASA). Crystal Palace - Sunderland (cuartos de la Carabao Cup) el miércoles 16 de diciembre de 2026 a las 13:30 hora de Baton Rouge en Pelican to Mars.",
-    "source": "Instagram flyer (@safc_nasa); OpenStreetMap",
-    "instagram": "@safc_nasa",
-    "isPena": true,
-    "team": "Sunderland",
-    "community": false,
-    "confirmedMatches": ["2026-12-16|Crystal Palace|Sunderland"]
-  },
-  {
-    "id": "denver-esters-oneida-park",
-    "name": "Esters Oneida Park",
-    "city": "Denver",
-    "zone": "Park Hill",
-    "address": "2201 Oneida St, Denver, CO 80207",
-    "sports": ["football"],
-    "lat": 39.75003,
-    "lng": -104.90844,
-    "maps": "https://maps.google.com/?q=Esters+Oneida+Park+2201+Oneida+St+Denver",
-    "tags": ["football", "sports bar"],
-    "bestFor": "Premier League and Tottenham matches",
-    "notes": "Neighbourhood pub in Park Hill. Colorado Spurs watch party for Liverpool vs Tottenham on Sat 19 Dec 2026 (doors 10 AM, kick-off 10:30 AM Denver time), food and drink served.",
-    "notesEs": "Pub de barrio en Park Hill. Los Colorado Spurs ven aquí el Liverpool - Tottenham el sábado 19 de diciembre de 2026 (puertas a las 10:00, partido a las 10:30 hora de Denver), con comida y bebida.",
-    "source": "Instagram flyer (@coloradospurs1882); OpenStreetMap",
-    "isPena": false,
-    "community": false,
-    "confirmedMatches": ["2026-12-19|Liverpool|Tottenham"]
-  },
-  {
-    "id": "liverpool-greenville-reds-new-realm",
-    "name": "Greenville Reds (New Realm Brewing)",
-    "venue": "greenville-new-realm-brewing",
-    "venueName": "New Realm Brewing Co.",
-    "city": "Greenville",
-    "zone": "South Carolina",
-    "address": "New Realm Brewing Co., 912 S Main St, Greenville, SC 29601",
-    "sports": ["football"],
-    "lat": 34.84387,
-    "lng": -82.40764,
-    "maps": "https://maps.google.com/?q=New+Realm+Brewing+912+S+Main+St+Greenville+SC",
-    "tags": ["football", "peña", "fan club"],
-    "bestFor": "Liverpool matches",
-    "notes": "Greenville Reds, Liverpool supporters in Greenville (SC). Their home is New Realm Brewing, part of the GVL Football Fanatix pub network.",
-    "notesEs": "Greenville Reds, peña del Liverpool en Greenville (Carolina del Sur). Su sede es New Realm Brewing, de la red de pubs GVL Football Fanatix.",
-    "source": "Instagram @gvlfanatix (@greenville_reds)",
-    "instagram": "@greenville_reds",
-    "isPena": true,
-    "team": "Liverpool",
-    "community": false,
-    "confirmedMatches": ["2026-12-16|Liverpool|Bournemouth", "2026-12-19|Liverpool|Tottenham"]
-  },
-  {
-    "id": "niner-empire-cancun-wings-fc-playa",
-    "name": "Niner Empire Cancún & Riviera Maya (Wings FC Playa del Carmen)",
-    "city": "Playa del Carmen",
-    "zone": "Real Ibiza (Public Market)",
-    "address": "Wings FC, Public Market, Av. CTM, Real Ibiza, 77723 Playa del Carmen, Q.R.",
-    "sports": ["nfl"],
-    "lat": 20.66137,
-    "lng": -87.09747,
-    "maps": "https://maps.google.com/?q=Public+Market+Av.+CTM+Playa+del+Carmen",
-    "tags": ["nfl", "peña", "fan club"],
+    "maps": "https://maps.google.com/?q=Cerveza+Valle+Republica+de+Chile+998+Mexicali",
+    "instagram": "@ninerempiremxl",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
     "bestFor": "San Francisco 49ers games",
-    "notes": "Niner Empire Cancún & Riviera Maya, San Francisco 49ers fan club (49ers Chapters México). Chargers vs 49ers watch party on Thu 17 Dec 2026 from 8 PM Cancún time at Wings FC (also at Wings FC Master Plaza, Av. 135, Cancún).",
-    "notesEs": "Niner Empire Cancún & Riviera Maya, peña de los San Francisco 49ers (49ers Chapters México). Chargers - 49ers el jueves 17 de diciembre de 2026 desde las 20:00 hora de Cancún en Wings FC (también en Wings FC Master Plaza, Av. 135, Cancún).",
-    "source": "Instagram flyer (@niner_empire_cancun); Wanderlog (Google Maps pin of Public Market)",
-    "instagram": "@niner_empire_cancun",
+    "notes": "Niner Empire Mexicali, San Francisco 49ers fan club. Watch party at Cerveza Valle for 49ers at Chargers on Thu 17 Dec 2026, 5:15 PM Mexicali time. Approximate pin (Av. República de Chile).",
+    "notesEs": "Niner Empire Mexicali, peña de los San Francisco 49ers. Quedada en Cerveza Valle para el Chargers - 49ers del jueves 17 de diciembre de 2026, a las 17:15 hora de Mexicali. Ubicación aproximada (Av. República de Chile).",
+    "source": "Instagram flyer (@ninerempiremxl); OpenStreetMap",
     "isPena": true,
     "team": "San Francisco 49ers",
     "community": false,
-    "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
   },
   {
-    "id": "niner-empire-cancun-wings-fc-master-plaza",
-    "name": "Niner Empire Cancún & Riviera Maya (Wings FC Master Plaza)",
-    "city": "Cancún",
-    "zone": "Av. 135 (Master Plaza)",
-    "address": "Wings FC, Master Plaza, Av. 135, 77536 Cancún, Q.R.",
-    "sports": ["nfl"],
-    "lat": 21.1145,
-    "lng": -86.8828,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Wings+FC+Master+Plaza+Av.+135+Cancún",
-    "tags": ["nfl", "peña", "fan club"],
+    "id": "niners-monterrey-bww-insurgentes",
+    "name": "49ers Monterrey (Buffalo Wild Wings Insurgentes)",
+    "city": "Monterrey",
+    "zone": "Vista Hermosa",
+    "address": "Buffalo Wild Wings, Av. Insurgentes 3961, Local 5, Col. Vista Hermosa, Monterrey, N.L., Mexico",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 25.68321,
+    "lng": -100.3553,
+    "maps": "https://maps.google.com/?q=Buffalo+Wild+Wings+Av+Insurgentes+3961+Monterrey",
+    "instagram": "@49ersmonterrey",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
     "bestFor": "San Francisco 49ers games",
-    "notes": "Niner Empire Cancún & Riviera Maya, San Francisco 49ers fan club (49ers Chapters México). Chargers vs 49ers watch party on Thu 17 Dec 2026 from 8 PM Cancún time at Wings FC Master Plaza.",
-    "notesEs": "Niner Empire Cancún & Riviera Maya, peña de los San Francisco 49ers (49ers Chapters México). Chargers - 49ers el jueves 17 de diciembre de 2026 desde las 20:00 hora de Cancún en Wings FC Master Plaza.",
-    "source": "Instagram flyer (@niner_empire_cancun); OpenStreetMap (Av. 135, CP 77536)",
-    "instagram": "@niner_empire_cancun",
+    "notes": "49ers Monterrey, San Francisco 49ers fan club (10 years in 2026, part of Niner Empire and 49ers Chapters México). Watch party at Buffalo Wild Wings on Av. Insurgentes for Chargers vs 49ers on Thu 17 Dec 2026, 7:15 PM Monterrey time.",
+    "notesEs": "49ers Monterrey, peña de los San Francisco 49ers (10 años en 2026, parte de Niner Empire y 49ers Chapters México). Quedada en el Buffalo Wild Wings de Av. Insurgentes para el Chargers - 49ers del jueves 17 de diciembre de 2026, a las 19:15 hora de Monterrey.",
+    "source": "Instagram flyer (@49ersmonterrey); OpenStreetMap",
     "isPena": true,
     "team": "San Francisco 49ers",
     "community": false,
-    "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
   },
   {
-    "id": "niner-empire-sonora-obeerline-hermosillo",
-    "name": "Niner Empire Sonora (OBeer Line Sports Bar)",
-    "city": "Hermosillo",
-    "zone": "Centro",
-    "address": "OBeer Line, Blvr. Abelardo L. Rodríguez 135-A, Centro, 83000 Hermosillo, Son.",
-    "sports": ["nfl", "football"],
-    "lat": 29.09778,
-    "lng": -110.95099,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=OBeer+Line+Blvr.+Abelardo+L.+Rodríguez+135-A+Hermosillo",
-    "tags": ["nfl", "peña", "fan club"],
+    "id": "niner-empire-san-antonio-wetmore-beach-house",
+    "name": "San Antonio Niner Empire (Wetmore Beach House)",
+    "city": "San Antonio",
+    "zone": "North Central (Wetmore Rd)",
+    "address": "Wetmore Beach House, 12329 Wetmore Rd, San Antonio, TX 78247",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 29.55303,
+    "lng": -98.42882,
+    "maps": "https://maps.google.com/?q=Wetmore+Beach+House+12329+Wetmore+Rd+San+Antonio",
+    "instagram": "@theninerempire",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
     "bestFor": "San Francisco 49ers games",
-    "notes": "Niner Empire Sonora, San Francisco 49ers fan club in Hermosillo. 49ers vs Chargers watch party on Thu 17 Dec 2026 at 6:15 PM Hermosillo time at OBeer Line Sports Bar, with live rock band Delorean after the game.",
-    "notesEs": "Niner Empire Sonora, peña de los San Francisco 49ers en Hermosillo. 49ers - Chargers el jueves 17 de diciembre de 2026 a las 18:15 hora de Hermosillo en OBeer Line Sports Bar, con el grupo de rock Delorean en directo al terminar.",
-    "source": "Instagram flyer (@niner.empire.sonora); Google Maps (OBeer Line); OpenStreetMap",
-    "instagram": "@niner.empire.sonora",
+    "notes": "San Antonio Niner Empire (210), San Francisco 49ers fan club. Thursday Night Football at Wetmore Beach House: 49ers vs Chargers on Thu 17 Dec 2026, kick-off 7:15 PM CST, with drink specials, DJ, big screens and a raffle; family friendly.",
+    "notesEs": "San Antonio Niner Empire (210), peña de los San Francisco 49ers. Thursday Night Football en Wetmore Beach House: 49ers - Chargers el jueves 17 de diciembre de 2026, a las 19:15 hora de San Antonio, con ofertas de bebida, DJ, pantallas grandes y sorteo; apto para familias.",
+    "source": "Instagram flyer (@theninerempire); OpenStreetMap",
     "isPena": true,
     "team": "San Francisco 49ers",
     "community": false,
-    "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
   },
   {
-    "id": "bcn-trattoria-nico-napols",
-    "name": "Trattoria Nico",
-    "city": "Barcelona",
-    "zone": "Eixample",
-    "barrio": "la Dreta de l'Eixample",
-    "address": "Carrer de Nàpols, 217, Eixample, 08013 Barcelona",
-    "sports": ["football"],
-    "lat": 41.3996,
-    "lng": 2.17365,
-    "maps": "https://maps.google.com/?q=Trattoria+Nico+Carrer+de+Nàpols+217+Barcelona",
-    "tags": ["football", "restaurant"],
-    "bestFor": "football",
-    "notes": "Italian trattoria in the Eixample (Grupo Damasco), open until 2 AM. Confirm the fixture with the venue.",
-    "notesEs": "Trattoria italiana en el Eixample (Grupo Damasco), abierta hasta las 2:00. Confirma el partido con el local.",
-    "source": "Google Maps (Trattoria Nico); OpenStreetMap",
+    "id": "indianapolis-toms-watch-bar",
+    "name": "Tom's Watch Bar Indianapolis",
+    "city": "Indianapolis",
+    "zone": "Downtown (near Lucas Oil Stadium)",
+    "address": "140 S Illinois St, Indianapolis, IN 46225",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 39.76476,
+    "lng": -86.16051,
+    "maps": "https://maps.google.com/?q=Tom's+Watch+Bar+140+S+Illinois+St+Indianapolis",
+    "web": "https://tomswatchbar.com",
+    "tags": [
+      "nfl",
+      "sports bar",
+      "big screens"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Downtown sports bar a few blocks from Lucas Oil Stadium. Project Game-Dey and Fans of Cincy Travel hold a Bengals pre-game party here on Sat 26 Dec 2026, 12:30-3:30 PM, before Bengals at Colts (4:30 PM ET).",
+    "notesEs": "Bar deportivo del centro, a pocas calles del Lucas Oil Stadium. Project Game-Dey y Fans of Cincy Travel organizan aquí una fiesta previa de los Bengals el sábado 26 de diciembre de 2026, de 12:30 a 15:30, antes del Colts - Bengals (16:30 hora del este de EE. UU.).",
+    "source": "Instagram flyer (@projectgamedey); downtownindy.org; colts.com; OpenStreetMap",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-26|Indianapolis Colts|Cincinnati Bengals"
+    ]
   },
   {
-    "id": "liverpool-ynwa-irish-reds-lysters",
-    "name": "YNWA Irish Reds (Lyster's Bar)",
-    "city": "Dublin",
-    "zone": "Harold's Cross (Dublin 6W)",
-    "address": "Lyster's Bar, 236-238 Harold's Cross Rd, Harold's Cross, Dublin 6W, D6W RF44",
-    "sports": ["football"],
-    "lat": 53.3174,
-    "lng": -6.2801,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Lyster's+Bar+236+Harold's+Cross+Rd+Dublin",
-    "tags": ["football", "peña", "fan club"],
-    "bestFor": "Liverpool matches",
-    "notes": "YNWA Irish Reds, Liverpool supporters club in Dublin. Liverpool vs Tottenham on Sat 19 Dec 2026 at 5:30 PM at Lyster's Bar, with a Christmas collection for the Dublin 12 Foodbank.",
-    "notesEs": "YNWA Irish Reds, peña del Liverpool en Dublín. Liverpool - Tottenham el sábado 19 de diciembre de 2026 a las 17:30 en Lyster's Bar, con recogida navideña para el banco de alimentos Dublin 12 Foodbank.",
-    "source": "Instagram flyer (@ynwa_irish_reds); Google Maps (Lyster's Bar); OpenStreetMap",
-    "instagram": "@ynwa_irish_reds",
-    "isPena": true,
-    "team": "Liverpool",
+    "id": "paris-belushis-canal",
+    "name": "Belushi's Paris Canal",
+    "venue": "paris-belushi-s-canal",
+    "venueName": "Belushi's Paris Canal",
+    "city": "Paris",
+    "zone": "Europe",
+    "barrio": "19e arrondissement",
+    "address": "159 Rue de Crimée, 75019 Paris",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 48.88859,
+    "lng": 2.37896,
+    "maps": "https://maps.google.com/?q=Belushi's+Paris+Canal+159+Rue+de+Crimée+75019+Paris",
+    "web": "https://www.belushis.com",
+    "instagram": "@belushis_pariscanal",
+    "tags": [
+      "football",
+      "rugby",
+      "sports bar"
+    ],
+    "bestFor": "Football and rugby",
+    "notes": "Bar by the Bassin de la Villette with 9 screens that shows football and rugby: Stade Français vs Stade Toulousain (Top 14) on Sat 19 Dec 2026 at 21:00.",
+    "notesEs": "Bar junto al Bassin de la Villette con 9 pantallas que pone fútbol y rugby: Stade Français - Stade Toulousain (Top 14) el sábado 19 de diciembre de 2026 a las 21:00.",
+    "source": "Instagram flyer (@belushis_pariscanal)",
+    "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-19|Liverpool|Tottenham"]
+    "confirmedMatches": [
+      "2026-12-19|Stade Français|Stade Toulousain"
+    ]
   }
 ]

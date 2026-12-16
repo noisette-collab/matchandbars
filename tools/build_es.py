@@ -294,7 +294,7 @@ def build(dump=False):
 def write_sitemap(es_set):
     p = ROOT / "sitemap.xml"
     text = p.read_text(encoding="utf-8")
-    text = re.sub(r"\s*<url>\s*<loc>https://www\.matchandbars\.com/es/[^<]*</loc>.*?</url>", "", text, flags=re.S)
+    text = re.sub(r"\s*<url>\s*<loc>https://www\.matchandbars\.com/es(?:/[^<]*)?</loc>.*?</url>", "", text, flags=re.S)
     locs = re.findall(r"<loc>https://www\.matchandbars\.com/([^<]*)</loc>", text)
     add = ""
     for loc in locs:

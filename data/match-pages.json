@@ -29,7 +29,7 @@
     "competition": "Copa del Rey",
     "city": "Barcelona",
     "page": "real-zaragoza-vs-barcelona-in-barcelona.html",
-    "venues": 11,
+    "venues": 10,
     "confirmed": 0,
     "noindex": true
   },
@@ -149,7 +149,7 @@
     "city": "Liverpool",
     "page": "liverpool-vs-bournemouth-in-liverpool.html",
     "venues": 6,
-    "confirmed": 1
+    "confirmed": 2
   },
   {
     "match": "2026-12-16|Liverpool|Bournemouth",
@@ -278,44 +278,10 @@
     "date": "2026-12-16",
     "time": "20:00",
     "competition": "Carabao Cup",
-    "city": "Dublin",
-    "page": "liverpool-vs-bournemouth-in-dublin.html",
-    "venues": 2,
-    "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-16|Liverpool|Bournemouth",
-    "home": "Liverpool",
-    "away": "Bournemouth",
-    "teams": [
-      "Liverpool",
-      "Bournemouth"
-    ],
-    "date": "2026-12-16",
-    "time": "20:00",
-    "competition": "Carabao Cup",
     "city": "Fort Lauderdale",
     "page": "liverpool-vs-bournemouth-in-fort-lauderdale.html",
     "venues": 2,
     "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-16|Liverpool|Bournemouth",
-    "home": "Liverpool",
-    "away": "Bournemouth",
-    "teams": [
-      "Liverpool",
-      "Bournemouth"
-    ],
-    "date": "2026-12-16",
-    "time": "20:00",
-    "competition": "Carabao Cup",
-    "city": "Greenville",
-    "page": "liverpool-vs-bournemouth-in-greenville.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
@@ -628,44 +594,10 @@
     "date": "2026-12-19",
     "time": "17:30",
     "competition": "Premier League",
-    "city": "Dublin",
-    "page": "liverpool-vs-tottenham-in-dublin.html",
-    "venues": 2,
-    "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-19|Liverpool|Tottenham",
-    "home": "Liverpool",
-    "away": "Tottenham",
-    "teams": [
-      "Liverpool",
-      "Tottenham"
-    ],
-    "date": "2026-12-19",
-    "time": "17:30",
-    "competition": "Premier League",
     "city": "Fort Lauderdale",
     "page": "liverpool-vs-tottenham-in-fort-lauderdale.html",
     "venues": 2,
     "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-19|Liverpool|Tottenham",
-    "home": "Liverpool",
-    "away": "Tottenham",
-    "teams": [
-      "Liverpool",
-      "Tottenham"
-    ],
-    "date": "2026-12-19",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Greenville",
-    "page": "liverpool-vs-tottenham-in-greenville.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
@@ -713,27 +645,27 @@
     "date": "2026-12-19",
     "time": "17:30",
     "competition": "Premier League",
-    "city": "Mauldin",
-    "page": "liverpool-vs-tottenham-in-mauldin.html",
-    "venues": 2,
-    "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-19|Liverpool|Tottenham",
-    "home": "Liverpool",
-    "away": "Tottenham",
-    "teams": [
-      "Liverpool",
-      "Tottenham"
-    ],
-    "date": "2026-12-19",
-    "time": "17:30",
-    "competition": "Premier League",
     "city": "Rome",
     "page": "liverpool-vs-tottenham-in-rome.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-19|RB Leipzig|Borussia Dortmund",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "teams": [
+      "RB Leipzig",
+      "Borussia Dortmund"
+    ],
+    "date": "2026-12-19",
+    "time": "17:30",
+    "competition": "Bundesliga",
+    "city": "Santa Monica",
+    "page": "rb-leipzig-vs-borussia-dortmund-in-santa-monica.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -749,7 +681,7 @@
     "competition": "La Liga",
     "city": "Barcelona",
     "page": "barcelona-vs-real-sociedad-in-barcelona.html",
-    "venues": 11,
+    "venues": 10,
     "confirmed": 0
   },
   {
@@ -997,7 +929,7 @@
     "city": "Bengaluru",
     "page": "arsenal-vs-manchester-united-in-bengaluru.html",
     "venues": 2,
-    "confirmed": 1,
+    "confirmed": 0,
     "noindex": true
   },
   {

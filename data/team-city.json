@@ -9,7 +9,7 @@
     "team": "Barcelona",
     "city": "Barcelona",
     "page": "barca-in-barcelona.html",
-    "clubs": 11
+    "clubs": 10
   },
   {
     "team": "Atlético Madrid",
@@ -197,12 +197,6 @@
     "team": "Liverpool",
     "city": "Berlin",
     "page": "liverpool-in-berlin.html",
-    "clubs": 2
-  },
-  {
-    "team": "Liverpool",
-    "city": "Dublin",
-    "page": "liverpool-in-dublin.html",
     "clubs": 2
   },
   {
@@ -493,6 +487,13 @@
     "team": "Liverpool",
     "city": "Chicago",
     "page": "liverpool-in-chicago.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Dublin",
+    "page": "liverpool-in-dublin.html",
     "clubs": 1,
     "noindex": true
   },
