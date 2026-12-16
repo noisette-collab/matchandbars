@@ -10158,9 +10158,9 @@
   {
     "id": "bcn-mataro",
     "name": "Penya Barcelonista Mataró",
-    "city": "Barcelona",
-    "zone": "Mataró",
-    "address": "Carrer d'Argentona, 14, 08302 Mataró",
+    "city": "Mataró",
+    "zone": "Maresme",
+    "address": "Carrer d'Argentona, 14, 1r, 08302 Mataró",
     "sports": [
       "football"
     ],
@@ -10173,9 +10173,10 @@
     ],
     "club": "barca",
     "bestFor": "Barça",
-    "notes": "FC Barcelona penya in Mataró.",
-    "notesEs": "Penya del FC Barcelona en Mataró.",
-    "source": "Penya",
+    "notes": "FC Barcelona penya in Mataró, founded in 1961, with its seat on the first floor of Carrer d'Argentona 14. Members' Christmas get-together on Sun 20 Dec 2026 at 18:00 at Restaurant Caliu (Via Europa 26, local 1).",
+    "notesEs": "Penya del FC Barcelona en Mataró, fundada en 1961, con sede en el primer piso del Carrer d'Argentona 14. Pica-pica de Navidad para socios el domingo 20 de diciembre de 2026 a las 18:00 en el Restaurant Caliu (Via Europa 26, local 1).",
+    "source": "Penya; confederaciopenyes.cat; Instagram @penyabarcelonistamataro",
+    "instagram": "@penyabarcelonistamataro",
     "isPena": true,
     "team": "Barcelona",
     "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
