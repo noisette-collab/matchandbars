@@ -23135,5 +23135,27 @@
     "team": "San Francisco 49ers",
     "community": false,
     "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
+  },
+  {
+    "id": "niner-empire-sonora-obeerline-hermosillo",
+    "name": "Niner Empire Sonora (OBeer Line Sports Bar)",
+    "city": "Hermosillo",
+    "zone": "Centro",
+    "address": "OBeer Line, Blvr. Abelardo L. Rodríguez 135-A, Centro, 83000 Hermosillo, Son.",
+    "sports": ["nfl", "football"],
+    "lat": 29.09778,
+    "lng": -110.95099,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=OBeer+Line+Blvr.+Abelardo+L.+Rodríguez+135-A+Hermosillo",
+    "tags": ["nfl", "peña", "fan club"],
+    "bestFor": "San Francisco 49ers games",
+    "notes": "Niner Empire Sonora, San Francisco 49ers fan club in Hermosillo. 49ers vs Chargers watch party on Thu 17 Dec 2026 at 6:15 PM Hermosillo time at OBeer Line Sports Bar, with live rock band Delorean after the game.",
+    "notesEs": "Niner Empire Sonora, peña de los San Francisco 49ers en Hermosillo. 49ers - Chargers el jueves 17 de diciembre de 2026 a las 18:15 hora de Hermosillo en OBeer Line Sports Bar, con el grupo de rock Delorean en directo al terminar.",
+    "source": "Instagram flyer (@niner.empire.sonora); Google Maps (OBeer Line); OpenStreetMap",
+    "instagram": "@niner.empire.sonora",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
   }
 ]
