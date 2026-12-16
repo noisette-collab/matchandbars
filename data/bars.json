@@ -6650,6 +6650,7 @@
     "lat": 48.85228,
     "lng": 2.33455,
     "maps": "https://maps.google.com/?q=The+Frog+&+Princess+9+Rue+Princesse+Paris",
+    "web": "https://www.frogpubs.com/fr/pub-princess-paris.php",
     "tags": [
       "football",
       "rugby",
@@ -6675,6 +6676,7 @@
     "lat": 48.86441,
     "lng": 2.35024,
     "maps": "https://maps.google.com/?q=The+Frog+&+Rosbif+116+Rue+Saint-Denis+Paris",
+    "web": "https://www.frogpubs.com/pub-the-frog-rosbif-paris-1.php",
     "tags": [
       "football",
       "rugby"
@@ -6726,6 +6728,7 @@
     "lat": 48.84686,
     "lng": 2.3477,
     "maps": "https://maps.google.com/?q=The+Bombardier+2+Place+du+Panthéon+Paris",
+    "web": "https://www.bombardierpub.fr/",
     "tags": [
       "football",
       "rugby"
@@ -7110,6 +7113,7 @@
     "lat": 52.522444,
     "lng": 13.401561,
     "maps": "https://maps.google.com/?q=Kilkenny+Irish+Pub,+Am+Zwirngraben+17-20,+10178+Berlin",
+    "web": "https://www.kilkenny-pub.de/",
     "tags": [
       "football",
       "rugby"
@@ -7180,6 +7184,7 @@
     "lat": 52.4895,
     "lng": 13.38535,
     "maps": "https://maps.google.com/?q=Blarney+Pub+Methfesselstraße+4+Berlin",
+    "web": "https://blarney-pub.de/",
     "tags": [
       "football"
     ],
@@ -7223,6 +7228,7 @@
     "lat": 52.52021,
     "lng": 13.34434,
     "maps": "https://maps.google.com/?q=The+Lir+Flensburger+Straße+7+Berlin",
+    "web": "https://www.thelir.de/",
     "tags": [
       "football",
       "rugby"
@@ -7458,6 +7464,7 @@
     "lat": 41.89473,
     "lng": 12.49194,
     "maps": "https://maps.google.com/?q=Finnegan+Irish+Pub+Via+Leonina+66+Roma",
+    "web": "https://www.finneganpub.com/",
     "tags": [
       "football",
       "rugby"
@@ -7856,6 +7863,8 @@
     "lat": 53.347,
     "lng": -6.2585,
     "maps": "https://maps.google.com/?q=River+Bar+2-12+Aston+Quay+Dublin",
+    "web": "https://riverbar.ie/",
+    "instagram": "riverbardublin",
     "tags": [
       "football",
       "rugby",
@@ -7881,6 +7890,7 @@
     "lat": 53.35252,
     "lng": -6.2611,
     "maps": "https://maps.google.com/?q=Murray's+Bar+33-34+Upper+O'Connell+Street+Dublin",
+    "web": "https://www.murraysbar.ie/",
     "tags": [
       "football",
       "rugby",
@@ -8123,6 +8133,7 @@
     "lat": 48.13791,
     "lng": 11.57387,
     "maps": "https://maps.google.com/?q=Andechser+am+Dom+Frauenplatz+7+80331+München",
+    "web": "https://www.andechser-am-dom.de/",
     "tags": [
       "football"
     ],
@@ -8143,6 +8154,7 @@
     "lat": 48.1435,
     "lng": 11.5515,
     "maps": "https://maps.google.com/?q=Augustiner-Keller+Arnulfstraße+52+Munich",
+    "web": "https://www.augustinerkeller.de/de",
     "tags": [
       "football"
     ],
@@ -8163,6 +8175,7 @@
     "lat": 48.13452,
     "lng": 11.59489,
     "maps": "https://maps.google.com/?q=Hofbräukeller+Innere+Wiener+Straße+19+81667+München",
+    "web": "https://www.hofbraeukeller.de/",
     "tags": [
       "football"
     ],
@@ -8656,26 +8669,6 @@
     ]
   },
   {
-    "id": "ny-nevada",
-    "name": "Nevada Smith's",
-    "city": "New York",
-    "zone": "East Village",
-    "barrio": "East Village",
-    "address": "74 3rd Avenue",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.73169,
-    "lng": -73.98858,
-    "maps": "https://maps.google.com/?q=Nevada+Smith's+74+3rd+Avenue+New+York",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
     "id": "ny-session",
     "name": "Session 73",
     "city": "New York",
@@ -8959,6 +8952,7 @@
     "lat": 48.85179,
     "lng": 2.33769,
     "maps": "https://maps.google.com/?q=The+Moose+16+Rue+des+Quatre+Vents+Paris",
+    "web": "https://www.mooseparis.com/",
     "tags": [
       "nfl",
       "nba",
@@ -15538,6 +15532,7 @@
     "lat": 53.48378,
     "lng": -2.23463,
     "maps": "https://maps.google.com/?q=Tib+Street+Tavern+74+Tib+St+Manchester",
+    "web": "https://www.tibstreettavern.co.uk/",
     "notes": "Popular sports pub in the Northern Quarter. Book for big games.",
     "notesEs": "Pub deportivo popular en el Northern Quarter. Reserva para los partidos grandes.",
     "source": "Public guides",
