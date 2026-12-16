@@ -23113,5 +23113,27 @@
     "team": "San Francisco 49ers",
     "community": false,
     "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
+  },
+  {
+    "id": "niner-empire-cancun-wings-fc-master-plaza",
+    "name": "Niner Empire Cancún & Riviera Maya (Wings FC Master Plaza)",
+    "city": "Cancún",
+    "zone": "Av. 135 (Master Plaza)",
+    "address": "Wings FC, Master Plaza, Av. 135, 77536 Cancún, Q.R.",
+    "sports": ["nfl"],
+    "lat": 21.1145,
+    "lng": -86.8828,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Wings+FC+Master+Plaza+Av.+135+Cancún",
+    "tags": ["nfl", "peña", "fan club"],
+    "bestFor": "San Francisco 49ers games",
+    "notes": "Niner Empire Cancún & Riviera Maya, San Francisco 49ers fan club (49ers Chapters México). Chargers vs 49ers watch party on Thu 17 Dec 2026 from 8 PM Cancún time at Wings FC Master Plaza.",
+    "notesEs": "Niner Empire Cancún & Riviera Maya, peña de los San Francisco 49ers (49ers Chapters México). Chargers - 49ers el jueves 17 de diciembre de 2026 desde las 20:00 hora de Cancún en Wings FC Master Plaza.",
+    "source": "Instagram flyer (@niner_empire_cancun); OpenStreetMap (Av. 135, CP 77536)",
+    "instagram": "@niner_empire_cancun",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
   }
 ]
