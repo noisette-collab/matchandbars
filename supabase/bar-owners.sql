@@ -54,9 +54,18 @@ for each row execute function public.bar_profiles_guard();
 alter table public.bar_profiles enable row level security;
 alter table public.match_confirmations enable row level security;
 
+-- La fila completa (contacto, verificación…) solo la ven el propio bar y el admin.
+-- La web pública lee los campos públicos de los bares aprobados en la vista bar_profiles_public (al final).
 drop policy if exists "profiles read" on public.bar_profiles;
 create policy "profiles read" on public.bar_profiles for select
-  using (approved or user_id = auth.uid() or public.mab_is_admin());
+  using (user_id = auth.uid() or public.mab_is_admin());
+
+-- ¿Ficha aprobada? Sin pasar por la RLS de bar_profiles (que ya no deja ver filas ajenas).
+create or replace function public.mab_profile_approved(p_user uuid, p_bar text) returns boolean
+language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.bar_profiles p where p.user_id = p_user and p.bar_id = p_bar and p.approved)
+$$;
+grant execute on function public.mab_profile_approved(uuid, text) to anon, authenticated;
 drop policy if exists "profiles insert own" on public.bar_profiles;
 create policy "profiles insert own" on public.bar_profiles for insert
   with check (user_id = auth.uid());
@@ -71,12 +80,8 @@ create policy "profiles delete own or admin" on public.bar_profiles for delete
 drop policy if exists "confirmations read" on public.match_confirmations;
 create policy "confirmations read" on public.match_confirmations for select
   using (
-    user_id = auth.uid() or public.mab_is_admin() or exists (
-      select 1 from public.bar_profiles p
-      where p.user_id = match_confirmations.user_id
-        and p.bar_id = match_confirmations.bar_id
-        and p.approved
-    )
+    user_id = auth.uid() or public.mab_is_admin()
+    or public.mab_profile_approved(match_confirmations.user_id, match_confirmations.bar_id)
   );
 drop policy if exists "confirmations insert own" on public.match_confirmations;
 create policy "confirmations insert own" on public.match_confirmations for insert
@@ -122,3 +127,13 @@ alter table public.match_confirmations
 drop policy if exists "confirmations update own" on public.match_confirmations;
 create policy "confirmations update own" on public.match_confirmations for update
   using (user_id = auth.uid());
+
+-- Campos públicos de los bares aprobados (sin contacto ni verificación). La vista no usa la RLS del que
+-- consulta (security_invoker = false): solo expone estas columnas y solo de fichas aprobadas.
+create or replace view public.bar_profiles_public with (security_invoker = false) as
+  select bar_id, bar_name, city, address, lat, lng, screens, favorite_teams, projector, terrace_screen, capacity,
+         food, platforms, other_sports, languages, accessible, kids, dogs, opening_hours, early_opening,
+         booking_url, instagram, website, supporters_club
+  from public.bar_profiles
+  where approved;
+grant select on public.bar_profiles_public to anon, authenticated;

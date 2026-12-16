@@ -276,7 +276,9 @@ def venue_card(v, lang):
     if v.get("approx"):
         where += f' <span class="mab-approx">({tx(lang, "approx")})</span>'
     note = v["notesEs"] if lang == "es" else v["notes"]
-    ig = f'\n      <p class="mab-ig"><a href="https://www.instagram.com/{esc(v["instagram"])}/" target="_blank" rel="noopener">@{esc(v["instagram"])}</a></p>' if v["instagram"] else ""
+    links = ([f'<a href="{esc(v["web"])}" target="_blank" rel="noopener">🌐 {"Web" if lang == "es" else "Website"}</a>'] if v["web"] else []) \
+        + ([f'<a href="https://www.instagram.com/{esc(v["instagram"])}/" target="_blank" rel="noopener">@{esc(v["instagram"])}</a>'] if v["instagram"] else [])
+    ig = f'\n      <p class="mab-ig">{" · ".join(links)}</p>' if links else ""
     return (f'\n    <article class="card mab-card st-{st}" data-venue="{esc(v["key"])}">'
             f'\n      <div class="mab-head"><h3>{esc(v["name"])}</h3><span class="mab-badge st-{st}">{badge}</span></div>'
             f'\n      <p class="meta">{where} · <a class="mab-maplink" href="{esc(v["maps"])}" target="_blank" rel="noopener">{tx(lang, "map")}</a></p>'

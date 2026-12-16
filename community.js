@@ -37,7 +37,7 @@ let barProfiles = {};
 async function loadBarConfirmations() {
   const [c, p] = await Promise.all([
     sb.from("match_confirmations").select("bar_id,match_key,sound,booking_url,min_spend,offer,crowd"),
-    sb.from("bar_profiles").select("bar_id,bar_name,city,address,lat,lng,screens,favorite_teams,projector,terrace_screen,capacity,food,platforms,other_sports,languages,accessible,kids,dogs,opening_hours,early_opening,booking_url,instagram,website,supporters_club").eq("approved", true),
+    sb.from("bar_profiles_public").select("bar_id,bar_name,city,address,lat,lng,screens,favorite_teams,projector,terrace_screen,capacity,food,platforms,other_sports,languages,accessible,kids,dogs,opening_hours,early_opening,booking_url,instagram,website,supporters_club"),
   ]);
   barConfirmations = {};
   (c.data || []).forEach((row) => { (barConfirmations[row.match_key] = barConfirmations[row.match_key] || new Map()).set(row.bar_id, row); });
