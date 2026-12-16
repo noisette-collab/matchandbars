@@ -16,14 +16,16 @@
       nearTitle: "Venues near you", nearCity: (c) => `Venues near ${c}`, resultsTitle: (q) => `Results for “${q}”`,
       teamTitle: (t, c) => `${t} clubs and bars` + (c ? ` in ${c}` : ""), sportTitle: (sp, c) => `Venues that show ${sp}` + (c ? ` in ${c}` : ""),
       geoAsk: "Asking for your location… allow it in the browser.", geoNo: "This browser cannot share your location. Here are the featured venues.",
-      geoOk: "Showing the venues nearest to you.", geoBlocked: "Location not shared. Here are the featured venues."
+      geoOk: "Showing the venues nearest to you.", geoBlocked: "Location not shared. Here are the featured venues.",
+      geoApprox: (c) => `Approximate location${c ? ": " + c : ""}. Not there? Tap 📍 Near me.`
     },
     es: {
       featuredTitle: "Locales destacados", confFor: (m) => `Locales para el ${m}`, cityTitle: (c) => `Bares deportivos y peñas en ${c}`,
       nearTitle: "Locales cerca de ti", nearCity: (c) => `Locales cerca de ${c}`, resultsTitle: (q) => `Resultados para «${q}»`,
       teamTitle: (t, c) => `Peñas y bares del ${t}` + (c ? ` en ${c}` : ""), sportTitle: (sp, c) => `Locales que ponen ${sp}` + (c ? ` en ${c}` : ""),
       geoAsk: "Pidiendo tu ubicación… permítela en el navegador.", geoNo: "Este navegador no puede compartir la ubicación. Aquí tienes los locales destacados.",
-      geoOk: "Mostrando los locales más cercanos.", geoBlocked: "No has compartido la ubicación. Aquí tienes los locales destacados."
+      geoOk: "Mostrando los locales más cercanos.", geoBlocked: "No has compartido la ubicación. Aquí tienes los locales destacados.",
+      geoApprox: (c) => `Ubicación aproximada${c ? ": " + c : ""}. ¿No estás ahí? Pulsa 📍 Cerca de mí.`
     }
   };
   const tx = (k, ...a) => { const v = TX[LANG][k]; return typeof v === "function" ? v(...a) : v; };
@@ -165,11 +167,12 @@
     if (typeof L === "undefined") return Promise.resolve();
     return M.loadCluster().then(() => {
       mapApi = M.drawMap($("map"), pool(), ctx, { refit: false, maxZoom: 14 });
+      // Listen before the first move, so the cards follow the map from the start
+      if (mapApi) mapApi.map.on("moveend", syncView);
       if (mapApi && scope.kind === "all") mapApi.map.setView([30, 0], 2);
       // The location may have arrived before the map: open straight on it
       if (mapApi && scope.kind === "near") { fitNear(); if (!scope.approx) mapApi.you(scope.pos[0], scope.pos[1]); }
-      if (mapApi) mapApi.map.on("moveend", syncView);
-      if (list) list.redraw();
+      syncView();
     });
   }
 
@@ -203,7 +206,7 @@
     setStatus(tx("geoAsk"));
     navigator.geolocation.getCurrentPosition((pos) => {
       userPos = [pos.coords.latitude, pos.coords.longitude];
-      remember(userPos, "");
+      remember(userPos, "", "gps");
       $("q").value = "";
       scope = { kind: "near", pos: userPos };
       setStatus(tx("geoOk"));
@@ -228,10 +231,11 @@
       navigator.geolocation.getCurrentPosition((p) => ok([p.coords.latitude, p.coords.longitude]), () => ok(null), { timeout: 10000, maximumAge: 600000 })
     )).catch(() => null);
   }
-  // The last location (GPS or IP city) is kept only in this browser (localStorage, 30 days), so the next visit
-  // opens on it at once, even if the IP lookup is blocked or the GPS is slow
-  function remember(pos, city) {
-    try { localStorage.setItem("mab-pos", JSON.stringify({ lat: pos[0], lng: pos[1], city: city || "", t: Date.now() })); } catch (e) { /* private mode */ }
+  // The last location is kept only in this browser (localStorage, 30 days), so the next visit opens on it at once,
+  // even if the IP lookup is blocked or the GPS is slow. A GPS fix wins over the IP city; a remembered IP city is
+  // only a placeholder that today's IP city replaces (mobile networks often place the IP in another city)
+  function remember(pos, city, src) {
+    try { localStorage.setItem("mab-pos", JSON.stringify({ lat: pos[0], lng: pos[1], city: city || "", src, t: Date.now() })); } catch (e) { /* private mode */ }
   }
   function recall() {
     try {
@@ -244,6 +248,7 @@
     if (scope.kind !== "all" && !(scope.kind === "near" && scope.approx)) return;
     if (!approx) userPos = pos;
     scope = { kind: "near", pos, city, approx };
+    setStatus(approx ? tx("geoApprox", city) : "");
     render(true);
     if (mapApi && !approx) mapApi.you(pos[0], pos[1]);
   }
@@ -343,11 +348,11 @@
       const last = recall();
       if (last) goNear([last.lat, last.lng], last.city, true);
       ipGeo.then((g) => {
-        if (last || typeof g.lat !== "number" || typeof g.lng !== "number") return;
+        if ((last && last.src === "gps") || typeof g.lat !== "number" || typeof g.lng !== "number") return;
         goNear([g.lat, g.lng], g.city || "", true);
-        remember([g.lat, g.lng], g.city || "");
+        remember([g.lat, g.lng], g.city || "", "ip");
       });
-      gps().then((p) => { if (p) { goNear(p, "", false); remember(p, ""); } });
+      gps().then((p) => { if (p) { goNear(p, "", false); remember(p, "", "gps"); } });
     }
     initMatchSelector(fixtures);
     if (!params.get("match")) render(false);
