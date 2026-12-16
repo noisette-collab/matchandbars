@@ -1155,7 +1155,7 @@
     "isPena": true,
     "team": "River Plate",
     "community": true,
-    "confirmedMatches": ["2026-12-12|River Plate|Rosario Central"]
+    "confirmedMatches": ["2026-12-12|River Plate|Rosario Central", "2026-12-19|River Plate|Belgrano"]
   },
   {
     "id": "atletico-al-andalus-benalmadena",
@@ -10562,7 +10562,7 @@
     "isPena": true,
     "team": "Arsenal",
     "community": true,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-20|Arsenal|Manchester United"]
   },
   {
     "id": "arsenal-serbia-old-town-gastro-bar-belgrade",
@@ -19783,14 +19783,14 @@
       "fan club"
     ],
     "bestFor": "49ers games",
-    "notes": "Niner Empire Tampa FL Chapter, San Francisco 49ers fan club. Watch party at Beef 'O' Brady's Forest Hills: 49ers vs Rams on Sun 13 Dec 2026, pregame 3:05 PM, kick-off 4:25 PM (Tampa time). Black jersey event with raffle prizes.",
-    "notesEs": "Niner Empire Tampa FL Chapter, club de aficionados de los San Francisco 49ers. Watch party en Beef 'O' Brady's Forest Hills: 49ers - Rams el domingo 13 de diciembre de 2026, previa a las 15:05 y saque a las 16:25 (hora de Tampa). Evento de camiseta negra con sorteo de premios.",
+    "notes": "Niner Empire Tampa FL Chapter, San Francisco 49ers fan club. Watch party at Beef 'O' Brady's Forest Hills: 49ers vs Rams on Sun 13 Dec 2026, pregame 3:05 PM, kick-off 4:25 PM (Tampa time). Black jersey event with raffle prizes. Next: Chargers vs 49ers on Thu 17 Dec 2026, pregame 7:00 PM, kick-off 8:15 PM (white jersey event with music and raffle).",
+    "notesEs": "Niner Empire Tampa FL Chapter, club de aficionados de los San Francisco 49ers. Watch party en Beef 'O' Brady's Forest Hills: 49ers - Rams el domingo 13 de diciembre de 2026, previa a las 15:05 y saque a las 16:25 (hora de Tampa). Evento de camiseta negra con sorteo de premios. Próxima: Chargers - 49ers el jueves 17 de diciembre de 2026, previa a las 19:00 y saque a las 20:15 (evento de camiseta blanca con música y sorteo).",
     "source": "Instagram @tampaninerempire",
     "instagram": "@tampaninerempire",
     "isPena": true,
     "team": "San Francisco 49ers",
     "community": false,
-    "confirmedMatches": ["2026-12-13|San Francisco 49ers|Los Angeles Rams"]
+    "confirmedMatches": ["2026-12-13|San Francisco 49ers|Los Angeles Rams", "2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
   },
   {
     "id": "royal-ramily-la-the-liberties",
@@ -20154,7 +20154,7 @@
     "isPena": true,
     "team": "Liverpool",
     "community": false,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-16|Liverpool|Bournemouth"]
   },
   {
     "id": "forest-south-florida-waxys",
@@ -23341,6 +23341,154 @@
     "source": "Instagram (@borocolumbus, @parsons_north, @the_den_at_parsons_north); OpenStreetMap",
     "isPena": true,
     "team": "Middlesbrough",
+    "community": true
+  },
+  {
+    "id": "lfc-olsc-dc-queen-vic",
+    "name": "OLSC Washington D.C. (The Queen Vic)",
+    "city": "Washington",
+    "zone": "H Street NE",
+    "address": "The Queen Vic, 1206 H St NE, Washington, DC 20002",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.9003573,
+    "lng": -76.9898735,
+    "maps": "https://maps.google.com/?q=The+Queen+Vic+1206+H+St+NE+Washington+DC",
+    "instagram": "@olscwashingtondc",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "liverpool"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Official Liverpool Supporters Club Washington D.C. (LFCDC). Watches matches at The Queen Vic, a British pub on H Street NE; also meets at Crystal City Sports Pub (Arlington) and The Barking Dog (Bethesda).",
+    "notesEs": "Peña oficial del Liverpool en Washington D.C. (LFCDC). Ve los partidos en The Queen Vic, pub británico de H Street NE; también se reúne en Crystal City Sports Pub (Arlington) y The Barking Dog (Bethesda).",
+    "source": "Instagram flyer (@olscwashingtondc); OpenStreetMap",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-16|Liverpool|Bournemouth"
+    ]
+  },
+  {
+    "id": "lfc-olsc-dc-crystal-city-sports-pub",
+    "name": "OLSC Washington D.C. (Crystal City Sports Pub)",
+    "city": "Washington",
+    "zone": "Crystal City, Arlington VA",
+    "address": "Crystal City Sports Pub, 529 23rd St S, Arlington, VA 22202",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.853563,
+    "lng": -77.0543145,
+    "maps": "https://maps.google.com/?q=Crystal+City+Sports+Pub+529+23rd+St+S+Arlington+VA",
+    "instagram": "@olscwashingtondc",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "liverpool"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Official Liverpool Supporters Club Washington D.C. (LFCDC) also watches matches on the main level of Crystal City Sports Pub in Arlington.",
+    "notesEs": "La peña oficial del Liverpool en Washington D.C. (LFCDC) también ve los partidos en la planta principal de Crystal City Sports Pub, en Arlington.",
+    "source": "Instagram flyer (@olscwashingtondc); OpenStreetMap",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-16|Liverpool|Bournemouth"
+    ]
+  },
+  {
+    "id": "lfc-olsc-dc-barking-dog-bethesda",
+    "name": "OLSC Washington D.C. (The Barking Dog, Bethesda)",
+    "city": "Washington",
+    "zone": "Bethesda, MD",
+    "address": "The Barking Dog, 4723 Elm St, Bethesda, MD 20814",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.9823022,
+    "lng": -77.0952358,
+    "maps": "https://maps.google.com/?q=The+Barking+Dog+4723+Elm+St+Bethesda+MD",
+    "instagram": "@olscwashingtondc",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "liverpool"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Official Liverpool Supporters Club Washington D.C. (LFCDC) also watches matches at The Barking Dog on Elm Street, Bethesda Row.",
+    "notesEs": "La peña oficial del Liverpool en Washington D.C. (LFCDC) también ve los partidos en The Barking Dog, en Elm Street (Bethesda Row).",
+    "source": "Instagram flyer (@olscwashingtondc); OpenStreetMap",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-16|Liverpool|Bournemouth"
+    ]
+  },
+  {
+    "id": "spurs-boston-longcross-medford",
+    "name": "Boston Spurs (LongCross Bar + Kitchen)",
+    "city": "Boston",
+    "zone": "Medford",
+    "address": "LongCross Bar + Kitchen, 501 Fellsway, Medford, MA 02155",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.4035099,
+    "lng": -71.0816067,
+    "maps": "https://maps.google.com/?q=LongCross+Bar+Kitchen+501+Fellsway+Medford+MA",
+    "instagram": "@thfcboston",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "tottenham"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Boston Spurs (est. 2006), Tottenham Hotspur supporters club in Boston. Watch party at LongCross Bar + Kitchen in Medford for Liverpool vs Spurs on Sat 19 Dec 2026: doors 10:00 AM, kick-off 12:30 PM.",
+    "notesEs": "Boston Spurs (fundada en 2006), peña del Tottenham Hotspur en Boston. Quedada en LongCross Bar + Kitchen, en Medford, para el Liverpool - Tottenham del sábado 19 de diciembre de 2026: abre a las 10:00 y el partido empieza a las 12:30.",
+    "source": "Instagram flyer (@thfcboston); OpenStreetMap",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "arsenal-baghdad-cafe-ajwaa-mariam",
+    "name": "Arsenal Iraq Supporters (Café Ajwaa Mariam, Karrada)",
+    "city": "Baghdad",
+    "zone": "Karrada Mariam",
+    "address": "Café Ajwaa Mariam (كافيه اجواء مريم), Karrada Mariam, near the Salhiya buildings, Baghdad, Iraq",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.310545,
+    "lng": 44.4078433,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=%D9%83%D8%A7%D9%81%D9%8A%D9%87+%D8%A7%D8%AC%D9%88%D8%A7%D8%A1+%D9%85%D8%B1%D9%8A%D9%85+%D9%83%D8%B1%D8%A7%D8%AF%D8%A9+%D9%85%D8%B1%D9%8A%D9%85+%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
+    "instagram": "@arsenaliraq",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Iraq supporters association (رابطة ارسنال العراق) also gathers at Café Ajwaa Mariam in Karrada Mariam, near the Salhiya buildings, for big matches such as the North London derby.",
+    "notesEs": "La peña del Arsenal en Irak (رابطة ارسنال العراق) también se reúne en el Café Ajwaa Mariam, en Karrada Mariam, junto a los edificios de Salhiya, para los partidos grandes como el derbi del norte de Londres.",
+    "source": "Instagram flyer (@arsenaliraq); OpenStreetMap",
+    "isPena": true,
+    "team": "Arsenal",
     "community": true
   }
 ]
