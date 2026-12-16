@@ -2,6 +2,8 @@
   {
     "id": "atletico-belushis-canal-paris",
     "name": "Belushi's Canal Bar (Peña Rojiblanca Francesa)",
+    "venue": "paris-belushi-s-canal",
+    "venueName": "Belushi's Paris Canal",
     "city": "Paris",
     "zone": "Europe",
     "barrio": "19e arrondissement",
@@ -3744,13 +3746,13 @@
   "maps": "https://maps.google.com/?q=Taggy's+Bar+21+Anfield+Road+Liverpool+L4+0TE",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Liverpool matches",
-  "notes": "Taggy's, the family-run bar and beer garden of Hotel Tia, a few minutes' walk from Anfield: LFC decor, outdoor screen and live music on match days.",
-  "notesEs": "Taggy's, el bar familiar con terraza del Hotel Tia, a pocos minutos a pie de Anfield: decoración del LFC, pantalla exterior y música en directo los días de partido.",
+  "notes": "Taggy's, the family-run bar and beer garden of Hotel Tia, a few minutes' walk from Anfield: LFC decor, outdoor screen and live music on match days. Liverpool vs Bournemouth (Carabao Cup quarter-final) on Wed 16 Dec 2026: open from 15:00, food from 16:00, Andy Hodgson live at 18:00, match on TV at 20:00.",
+  "notesEs": "Taggy's, el bar familiar con terraza del Hotel Tia, a pocos minutos a pie de Anfield: decoración del LFC, pantalla exterior y música en directo los días de partido. Liverpool - Bournemouth (cuartos de la Carabao Cup) el miércoles 16 de diciembre de 2026: abre a las 15:00, cocina desde las 16:00, Andy Hodgson en directo a las 18:00 y el partido en la tele a las 20:00.",
   "source": "Match & Bars supporters clubs",
   "isPena": true,
   "team": "Liverpool",
   "community": true,
-  "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+  "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-16|Liverpool|Bournemouth"]
 },
 {
   "id": "lfc-slaughter-house",
@@ -10156,9 +10158,9 @@
   {
     "id": "bcn-mataro",
     "name": "Penya Barcelonista Mataró",
-    "city": "Barcelona",
-    "zone": "Mataró",
-    "address": "Carrer d'Argentona, 14, 08302 Mataró",
+    "city": "Mataró",
+    "zone": "Maresme",
+    "address": "Carrer d'Argentona, 14, 1r, 08302 Mataró",
     "sports": [
       "football"
     ],
@@ -10171,9 +10173,10 @@
     ],
     "club": "barca",
     "bestFor": "Barça",
-    "notes": "FC Barcelona penya in Mataró.",
-    "notesEs": "Penya del FC Barcelona en Mataró.",
-    "source": "Penya",
+    "notes": "FC Barcelona penya in Mataró, founded in 1961, with its seat on the first floor of Carrer d'Argentona 14. Members' Christmas get-together on Sun 20 Dec 2026 at 18:00 at Restaurant Caliu (Via Europa 26, local 1).",
+    "notesEs": "Penya del FC Barcelona en Mataró, fundada en 1961, con sede en el primer piso del Carrer d'Argentona 14. Pica-pica de Navidad para socios el domingo 20 de diciembre de 2026 a las 18:00 en el Restaurant Caliu (Via Europa 26, local 1).",
+    "source": "Penya; confederaciopenyes.cat; Instagram @penyabarcelonistamataro",
+    "instagram": "@penyabarcelonistamataro",
     "isPena": true,
     "team": "Barcelona",
     "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
@@ -13698,14 +13701,14 @@
       "irish pub"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Arsenal Argentina, the Buenos Aires Gooners. Premier League screenings at Sullivan's Irish Pub in Palermo Soho, e.g. Check @arsenalargentina for the next screening. Approximate pin.",
-    "notesEs": "Arsenal Argentina, los Gooners de Buenos Aires. Consulta @arsenalargentina para la próxima proyección. Ubicación aproximada.",
+    "notes": "Arsenal Argentina, the Buenos Aires Gooners. Premier League screenings at Sullivan's Irish Pub (Borges 1702, Palermo Soho), open to everyone. Arsenal vs Manchester United on Sun 20 Dec 2026, meeting from 13:00 (Buenos Aires time). Check @arsenalargentina for the next screening. Approximate pin.",
+    "notesEs": "Arsenal Argentina, los Gooners de Buenos Aires. Ven la Premier en Sullivan's Irish Pub (Borges 1702, Palermo Soho), abierto a todo el público. Arsenal - Manchester United el domingo 20 de diciembre de 2026, quedada desde las 13:00 (hora de Buenos Aires). Consulta @arsenalargentina para la próxima proyección. Ubicación aproximada.",
     "source": "Instagram @arsenalargentina",
     "instagram": "@arsenalargentina",
     "isPena": true,
     "team": "Arsenal",
     "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-20|Arsenal|Manchester United"]
   },
   {
     "id": "madrid-21",
@@ -17264,14 +17267,15 @@
       "dj"
     ],
     "bestFor": "49ers games",
-    "notes": "Also hosts Penya Barcelonista San Francisco watch parties.",
-    "notesEs": "También acoge las quedadas de la Penya Barcelonista San Francisco.",
+    "notes": "Also hosts Penya Barcelonista San Francisco watch parties. 49ers vs Chargers DJ watch party on Thu 17 Dec 2026: doors at 4 PM, $5 cover, big wall screens and complimentary snacks.",
+    "notesEs": "También acoge las quedadas de la Penya Barcelonista San Francisco. Watch party con DJ del 49ers - Chargers el jueves 17 de diciembre de 2026: abre a las 16:00, entrada de 5 $, pantallas gigantes y picoteo gratis.",
     "source": "Instagram @copacabanasf",
     "instagram": "@copacabanasf",
     "isPena": false,
     "community": true,
     "confirmedMatches": [
-      "2026-12-06|New York Giants|San Francisco 49ers"
+      "2026-12-06|New York Giants|San Francisco 49ers",
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
     ]
   },
   {
@@ -22893,13 +22897,14 @@
     "maps": "https://maps.google.com/?q=Novo+Brazil+Brewing+2015+Birch+Rd+1017+Chula+Vista",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Barcelona matches",
-    "notes": "Penya Blaugrana San Diego, official FC Barcelona penya in San Diego County. Watches Barça matches at Novo Brazil Brewing in Otay Ranch, Chula Vista.",
-    "notesEs": "Penya Blaugrana San Diego, peña oficial del FC Barcelona en el condado de San Diego. Ve los partidos del Barça en Novo Brazil Brewing, en Otay Ranch (Chula Vista).",
+    "notes": "Penya Blaugrana San Diego, official FC Barcelona penya in San Diego County. Watches Barça matches at Novo Brazil Brewing in Otay Ranch, Chula Vista: Barcelona vs Real Sociedad on Sat 19 Dec 2026 at 12:00 PM (San Diego time).",
+    "notesEs": "Penya Blaugrana San Diego, peña oficial del FC Barcelona en el condado de San Diego. Ve los partidos del Barça en Novo Brazil Brewing, en Otay Ranch (Chula Vista): Barcelona - Real Sociedad el sábado 19 de diciembre de 2026 a las 12:00 (hora de San Diego).",
     "source": "penyasd.com; Instagram flyer (Penya Blaugrana San Diego); OpenStreetMap",
     "web": "https://penyasd.com",
     "isPena": true,
     "team": "Barcelona",
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-19|Barcelona|Real Sociedad"]
   },
   {
     "id": "las-vegas-jackpot-bar-grill-jones",
@@ -22961,5 +22966,213 @@
     "source": "Instagram flyer (Sandbar); sandbarsportsgrill.com; Wanderlog (Google Maps pin)",
     "isPena": false,
     "community": false
+  },
+  {
+    "id": "chelsea-detroit-motor-city-blues-royal-oak-brewery",
+    "name": "Motor City Blues (The Royal Oak Brewery)",
+    "city": "Royal Oak",
+    "zone": "Downtown Royal Oak (Metro Detroit)",
+    "address": "The Royal Oak Brewery, 215 E 4th St, Royal Oak, MI 48067",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.48745,
+    "lng": -83.1423,
+    "maps": "https://maps.google.com/?q=The+Royal+Oak+Brewery+215+E+4th+St+Royal+Oak+MI",
+    "instagram": "@motorcityblues_cfc",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Motor City Blues, Chelsea supporters club in Metro Detroit. Match meetups at The Royal Oak Brewery: Chelsea vs Aston Villa on Mon 21 Dec 2026, kick-off 3:00 PM ET.",
+    "notesEs": "Motor City Blues, peña del Chelsea en el área de Detroit. Quedadas en The Royal Oak Brewery: Chelsea - Aston Villa el lunes 21 de diciembre de 2026, a las 15:00 hora del este de EE. UU.",
+    "source": "Instagram flyer (@motorcityblues_cfc); OpenStreetMap",
+    "isPena": true,
+    "team": "Chelsea",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-21|Chelsea|Aston Villa"
+    ]
+  },
+  {
+    "id": "bvb-cincinnati-rhinehaus-otr",
+    "name": "BVB Cincy (Rhinehaus OTR)",
+    "city": "Cincinnati",
+    "zone": "Over-the-Rhine",
+    "address": "Rhinehaus, 119 E 12th St, Cincinnati, OH 45202",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.10854,
+    "lng": -84.51245,
+    "maps": "https://maps.google.com/?q=Rhinehaus+119+E+12th+St+Cincinnati",
+    "instagram": "@bvbcincy",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "BVB Cincy, Borussia Dortmund supporters club in Cincinnati. Watch parties at Rhinehaus in Over-the-Rhine: RB Leipzig vs Borussia Dortmund on Sat 19 Dec 2026 at 12:30 PM (Cincinnati time), their last watch party of 2026.",
+    "notesEs": "BVB Cincy, peña del Borussia Dortmund en Cincinnati. Quedadas en Rhinehaus, en Over-the-Rhine: RB Leipzig - Borussia Dortmund el sábado 19 de diciembre de 2026 a las 12:30 (hora de Cincinnati), su última quedada de 2026.",
+    "source": "Instagram flyer (@bvbcincy); OpenStreetMap",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|RB Leipzig|Borussia Dortmund"
+    ]
+  },
+  {
+    "id": "niner-empire-mexicali-cerveza-valle",
+    "name": "Niner Empire Mexicali (Cerveza Valle)",
+    "city": "Mexicali",
+    "zone": "Col. Compuertas",
+    "address": "Cerveza Valle, Av. República de Chile 998, Col. Compuertas, Mexicali, B.C., Mexico",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 32.66455,
+    "lng": -115.43471,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Cerveza+Valle+Republica+de+Chile+998+Mexicali",
+    "instagram": "@ninerempiremxl",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "San Francisco 49ers games",
+    "notes": "Niner Empire Mexicali, San Francisco 49ers fan club. Watch party at Cerveza Valle for 49ers at Chargers on Thu 17 Dec 2026, 5:15 PM Mexicali time. Approximate pin (Av. República de Chile).",
+    "notesEs": "Niner Empire Mexicali, peña de los San Francisco 49ers. Quedada en Cerveza Valle para el Chargers - 49ers del jueves 17 de diciembre de 2026, a las 17:15 hora de Mexicali. Ubicación aproximada (Av. República de Chile).",
+    "source": "Instagram flyer (@ninerempiremxl); OpenStreetMap",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "niners-monterrey-bww-insurgentes",
+    "name": "49ers Monterrey (Buffalo Wild Wings Insurgentes)",
+    "city": "Monterrey",
+    "zone": "Vista Hermosa",
+    "address": "Buffalo Wild Wings, Av. Insurgentes 3961, Local 5, Col. Vista Hermosa, Monterrey, N.L., Mexico",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 25.68321,
+    "lng": -100.3553,
+    "maps": "https://maps.google.com/?q=Buffalo+Wild+Wings+Av+Insurgentes+3961+Monterrey",
+    "instagram": "@49ersmonterrey",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "San Francisco 49ers games",
+    "notes": "49ers Monterrey, San Francisco 49ers fan club (10 years in 2026, part of Niner Empire and 49ers Chapters México). Watch party at Buffalo Wild Wings on Av. Insurgentes for Chargers vs 49ers on Thu 17 Dec 2026, 7:15 PM Monterrey time.",
+    "notesEs": "49ers Monterrey, peña de los San Francisco 49ers (10 años en 2026, parte de Niner Empire y 49ers Chapters México). Quedada en el Buffalo Wild Wings de Av. Insurgentes para el Chargers - 49ers del jueves 17 de diciembre de 2026, a las 19:15 hora de Monterrey.",
+    "source": "Instagram flyer (@49ersmonterrey); OpenStreetMap",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "niner-empire-san-antonio-wetmore-beach-house",
+    "name": "San Antonio Niner Empire (Wetmore Beach House)",
+    "city": "San Antonio",
+    "zone": "North Central (Wetmore Rd)",
+    "address": "Wetmore Beach House, 12329 Wetmore Rd, San Antonio, TX 78247",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 29.55303,
+    "lng": -98.42882,
+    "maps": "https://maps.google.com/?q=Wetmore+Beach+House+12329+Wetmore+Rd+San+Antonio",
+    "instagram": "@theninerempire",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "San Francisco 49ers games",
+    "notes": "San Antonio Niner Empire (210), San Francisco 49ers fan club. Thursday Night Football at Wetmore Beach House: 49ers vs Chargers on Thu 17 Dec 2026, kick-off 7:15 PM CST, with drink specials, DJ, big screens and a raffle; family friendly.",
+    "notesEs": "San Antonio Niner Empire (210), peña de los San Francisco 49ers. Thursday Night Football en Wetmore Beach House: 49ers - Chargers el jueves 17 de diciembre de 2026, a las 19:15 hora de San Antonio, con ofertas de bebida, DJ, pantallas grandes y sorteo; apto para familias.",
+    "source": "Instagram flyer (@theninerempire); OpenStreetMap",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "indianapolis-toms-watch-bar",
+    "name": "Tom's Watch Bar Indianapolis",
+    "city": "Indianapolis",
+    "zone": "Downtown (near Lucas Oil Stadium)",
+    "address": "140 S Illinois St, Indianapolis, IN 46225",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 39.76476,
+    "lng": -86.16051,
+    "maps": "https://maps.google.com/?q=Tom's+Watch+Bar+140+S+Illinois+St+Indianapolis",
+    "web": "https://tomswatchbar.com",
+    "tags": [
+      "nfl",
+      "sports bar",
+      "big screens"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Downtown sports bar a few blocks from Lucas Oil Stadium. Project Game-Dey and Fans of Cincy Travel hold a Bengals pre-game party here on Sat 26 Dec 2026, 12:30-3:30 PM, before Bengals at Colts (4:30 PM ET).",
+    "notesEs": "Bar deportivo del centro, a pocas calles del Lucas Oil Stadium. Project Game-Dey y Fans of Cincy Travel organizan aquí una fiesta previa de los Bengals el sábado 26 de diciembre de 2026, de 12:30 a 15:30, antes del Colts - Bengals (16:30 hora del este de EE. UU.).",
+    "source": "Instagram flyer (@projectgamedey); downtownindy.org; colts.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-26|Indianapolis Colts|Cincinnati Bengals"
+    ]
+  },
+  {
+    "id": "paris-belushis-canal",
+    "name": "Belushi's Paris Canal",
+    "venue": "paris-belushi-s-canal",
+    "venueName": "Belushi's Paris Canal",
+    "city": "Paris",
+    "zone": "Europe",
+    "barrio": "19e arrondissement",
+    "address": "159 Rue de Crimée, 75019 Paris",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 48.88859,
+    "lng": 2.37896,
+    "maps": "https://maps.google.com/?q=Belushi's+Paris+Canal+159+Rue+de+Crimée+75019+Paris",
+    "web": "https://www.belushis.com",
+    "instagram": "@belushis_pariscanal",
+    "tags": [
+      "football",
+      "rugby",
+      "sports bar"
+    ],
+    "bestFor": "Football and rugby",
+    "notes": "Bar by the Bassin de la Villette with 9 screens that shows football and rugby: Stade Français vs Stade Toulousain (Top 14) on Sat 19 Dec 2026 at 21:00.",
+    "notesEs": "Bar junto al Bassin de la Villette con 9 pantallas que pone fútbol y rugby: Stade Français - Stade Toulousain (Top 14) el sábado 19 de diciembre de 2026 a las 21:00.",
+    "source": "Instagram flyer (@belushis_pariscanal)",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|Stade Français|Stade Toulousain"
+    ]
   }
 ]

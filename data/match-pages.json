@@ -29,7 +29,7 @@
     "competition": "Copa del Rey",
     "city": "Barcelona",
     "page": "real-zaragoza-vs-barcelona-in-barcelona.html",
-    "venues": 11,
+    "venues": 10,
     "confirmed": 0,
     "noindex": true
   },
@@ -149,7 +149,7 @@
     "city": "Liverpool",
     "page": "liverpool-vs-bournemouth-in-liverpool.html",
     "venues": 6,
-    "confirmed": 1
+    "confirmed": 2
   },
   {
     "match": "2026-12-16|Liverpool|Bournemouth",
@@ -652,6 +652,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-19|RB Leipzig|Borussia Dortmund",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "teams": [
+      "RB Leipzig",
+      "Borussia Dortmund"
+    ],
+    "date": "2026-12-19",
+    "time": "17:30",
+    "competition": "Bundesliga",
+    "city": "Santa Monica",
+    "page": "rb-leipzig-vs-borussia-dortmund-in-santa-monica.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
     "match": "2026-12-19|Barcelona|Real Sociedad",
     "home": "Barcelona",
     "away": "Real Sociedad",
@@ -664,7 +681,7 @@
     "competition": "La Liga",
     "city": "Barcelona",
     "page": "barcelona-vs-real-sociedad-in-barcelona.html",
-    "venues": 11,
+    "venues": 10,
     "confirmed": 0
   },
   {
