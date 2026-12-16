@@ -149,7 +149,7 @@
     "city": "Liverpool",
     "page": "liverpool-vs-bournemouth-in-liverpool.html",
     "venues": 6,
-    "confirmed": 1
+    "confirmed": 2
   },
   {
     "match": "2026-12-16|Liverpool|Bournemouth",
@@ -649,6 +649,23 @@
     "page": "liverpool-vs-tottenham-in-rome.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-19|RB Leipzig|Borussia Dortmund",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "teams": [
+      "RB Leipzig",
+      "Borussia Dortmund"
+    ],
+    "date": "2026-12-19",
+    "time": "17:30",
+    "competition": "Bundesliga",
+    "city": "Santa Monica",
+    "page": "rb-leipzig-vs-borussia-dortmund-in-santa-monica.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
