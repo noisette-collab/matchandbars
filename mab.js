@@ -31,7 +31,7 @@
       legendGray: "Not confirmed yet",
       legendGreen: "Confirmed for the match",
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
-      approx: "approximate location", notConfirmed: "Match not yet confirmed by the venue",
+      web: "Website", approx: "approximate location", notConfirmed: "Match not yet confirmed by the venue",
       ctaCity: (c) => `Pick a match and see who's showing it in ${c}`, ctaTeam: (t) => `See every ${t} club on the map`,
       ctaTeamCity: (t, c) => `${t} clubs and bars in ${c} on the map`, ctaSub: "Interactive map: choose a match and confirmed venues turn green"
     },
@@ -53,7 +53,7 @@
       legendGray: "Sin confirmar todavía",
       legendGreen: "Confirmado para el partido",
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
-      approx: "ubicación aproximada", notConfirmed: "Partido aún no confirmado por el local",
+      web: "Web", approx: "ubicación aproximada", notConfirmed: "Partido aún no confirmado por el local",
       ctaCity: (c) => `Elige un partido y mira quién lo pone en ${c}`, ctaTeam: (t) => `Ver todas las peñas del ${t} en el mapa`,
       ctaTeamCity: (t, c) => `Peñas y bares del ${t} en ${c}, en el mapa`, ctaSub: "Mapa interactivo: elige un partido y los locales confirmados se ponen en verde"
     }
@@ -282,7 +282,7 @@
       ${clubs.length ? `<p class="mab-clubs">🛡️ ${t("clubsMeet")} ${clubs.join(" · ")}</p>` : ""}
       ${note ? `<p class="mab-note">${esc(note)}</p>` : ""}
       ${st === "grey" && ctx && ctx.match && ctx.match.key ? `<p class="mab-pending">${t("notConfirmed")}</p>` : ""}
-      ${v.instagram ? `<p class="mab-ig"><a href="${igUrl(v.instagram)}" target="_blank" rel="noopener">@${esc(v.instagram)}</a></p>` : ""}
+      ${v.web || v.instagram ? `<p class="mab-ig">${[v.web ? `<a href="${esc(v.web)}" target="_blank" rel="noopener">🌐 ${t("web")}</a>` : "", v.instagram ? `<a href="${igUrl(v.instagram)}" target="_blank" rel="noopener">@${esc(v.instagram)}</a>` : ""].filter(Boolean).join(" · ")}</p>` : ""}
       <p class="mab-claim"><a href="${link("for-bars")}?venue=${encodeURIComponent(v.slug)}">${t("claim")}</a></p>
     </article>`;
   }
