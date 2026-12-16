@@ -136,6 +136,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-15|Real Zaragoza|Barcelona",
+    "home": "Real Zaragoza",
+    "away": "Barcelona",
+    "teams": [
+      "Real Zaragoza",
+      "Barcelona"
+    ],
+    "date": "2026-12-15",
+    "time": "20:00",
+    "competition": "Copa del Rey",
+    "city": "Tarragona",
+    "page": "real-zaragoza-vs-barcelona-in-tarragona.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
     "match": "2026-12-16|Liverpool|Bournemouth",
     "home": "Liverpool",
     "away": "Bournemouth",
@@ -364,7 +381,7 @@
     "competition": "Copa del Rey",
     "city": "Madrid",
     "page": "real-avila-vs-real-madrid-in-madrid.html",
-    "venues": 15,
+    "venues": 18,
     "confirmed": 0
   },
   {
@@ -834,6 +851,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-19|Barcelona|Real Sociedad",
+    "home": "Barcelona",
+    "away": "Real Sociedad",
+    "teams": [
+      "Barcelona",
+      "Real Sociedad"
+    ],
+    "date": "2026-12-19",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Tarragona",
+    "page": "barcelona-vs-real-sociedad-in-tarragona.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
     "match": "2026-12-20|Arsenal|Manchester United",
     "home": "Arsenal",
     "away": "Manchester United",
@@ -961,7 +995,7 @@
     "city": "Barcelona",
     "page": "arsenal-vs-manchester-united-in-barcelona.html",
     "venues": 2,
-    "confirmed": 0,
+    "confirmed": 1,
     "noindex": true
   },
   {
