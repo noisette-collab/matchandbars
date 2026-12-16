@@ -218,6 +218,12 @@
     "clubs": 2
   },
   {
+    "team": "Real Madrid",
+    "city": "Los Angeles",
+    "page": "realmadrid-in-los-angeles.html",
+    "clubs": 2
+  },
+  {
     "team": "Arsenal",
     "city": "Barcelona",
     "page": "arsenal-in-barcelona.html",
@@ -655,13 +661,6 @@
     "team": "Real Madrid",
     "city": "London",
     "page": "realmadrid-in-london.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Real Madrid",
-    "city": "Los Angeles",
-    "page": "realmadrid-in-los-angeles.html",
     "clubs": 1,
     "noindex": true
   },
