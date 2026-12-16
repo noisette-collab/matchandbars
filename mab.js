@@ -31,7 +31,7 @@
       legendGray: "Not confirmed yet",
       legendGreen: "Confirmed for the match",
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
-      web: "Website", approx: "approximate location", notConfirmed: "Not confirmed yet: check with the venue",
+      web: "Website", screens: (n) => n === 1 ? "1 screen" : n + " screens", approx: "approximate location", notConfirmed: "Not confirmed yet: check with the venue",
       ctaCity: (c) => `Pick a match and see who's showing it in ${c}`, ctaTeam: (t) => `See every ${t} club on the map`,
       ctaTeamCity: (t, c) => `${t} clubs and bars in ${c} on the map`, ctaSub: "Interactive map: choose a match and confirmed venues turn green"
     },
@@ -53,7 +53,7 @@
       legendGray: "Sin confirmar todavía",
       legendGreen: "Confirmado para el partido",
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
-      web: "Web", approx: "ubicación aproximada", notConfirmed: "Sin confirmar: pregúntale al local",
+      web: "Web", screens: (n) => n === 1 ? "1 pantalla" : n + " pantallas", approx: "ubicación aproximada", notConfirmed: "Sin confirmar: pregúntale al local",
       ctaCity: (c) => `Elige un partido y mira quién lo pone en ${c}`, ctaTeam: (t) => `Ver todas las peñas del ${t} en el mapa`,
       ctaTeamCity: (t, c) => `Peñas y bares del ${t} en ${c}, en el mapa`, ctaSub: "Mapa interactivo: elige un partido y los locales confirmados se ponen en verde"
     }
@@ -173,6 +173,7 @@
   const SUPA_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR6aG54emV1ZWlydGlhc3F6eG1qIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTA1OTM5MjAsImV4cCI6MjEwNjE2OTkyMH0.FvhtDABkjF3-XEH9VtHUvxLjG2iASSz7VJiegluj-og";
   let roundConf = new Map();   // venue key -> [{scope, competition, match_key, expires_at}]
   let matchConf = new Map();   // match key -> Set(bar id)
+  let profiles = new Map();    // bar id -> approved for-bars profile {website, instagram, screens}
   let confPromise = null;
 
   function rest(path) {
@@ -185,12 +186,16 @@
     const now = new Date().toISOString();
     confPromise = Promise.all([
       rest("venue_confirmations?select=bar_id,scope,competition,match_key,expires_at&expires_at=gt." + encodeURIComponent(now)),
-      rest("match_confirmations?select=bar_id,match_key")
-    ]).then(([rounds, matches]) => {
+      rest("match_confirmations?select=bar_id,match_key"),
+      // Approved for-bars profiles: only the public fields shown on the card
+      rest("bar_profiles?select=bar_id,website,instagram,screens&approved=is.true&bar_id=not.is.null")
+    ]).then(([rounds, matches, profs]) => {
       roundConf = new Map();
       (Array.isArray(rounds) ? rounds : []).forEach((r) => { (roundConf.get(r.bar_id) || roundConf.set(r.bar_id, []).get(r.bar_id)).push(r); });
       matchConf = new Map();
       (Array.isArray(matches) ? matches : []).forEach((r) => { (matchConf.get(r.match_key) || matchConf.set(r.match_key, new Set()).get(r.match_key)).add(r.bar_id); });
+      profiles = new Map();
+      (Array.isArray(profs) ? profs : []).forEach((r) => profiles.set(r.bar_id, r));
     });
     return confPromise;
   }
@@ -274,6 +279,11 @@
     const where = (v.barrio ? `<strong>${esc(v.barrio)}</strong> · ` : "") + esc(v.address || v.city)
       + (v.approx ? ` <span class="mab-approx">(${t("approx")})</span>` : "");
     const note = opts.notes !== false && (LANG === "es" ? (v.notesEs || "") : v.notes);
+    // Data the venue gave in for-bars (approved by the admin) fills what bars.json lacks
+    const prof = v.records.map((b) => profiles.get(b.id)).find(Boolean) || {};
+    const web = v.web || (/^https:\/\//i.test(prof.website || "") ? prof.website : "");
+    const ig = v.instagram || igHandle(prof.instagram);
+    if (prof.screens > 0) tags.push(`<span class="tag">📺 ${t("screens", prof.screens)}</span>`);
     return `
     <article class="card mab-card st-${st}" data-venue="${esc(v.key)}">
       <div class="mab-head"><h3>${esc(v.name)}</h3><span class="mab-badge st-${st}">${badge}</span></div>
@@ -282,7 +292,7 @@
       ${clubs.length ? `<p class="mab-clubs">🛡️ ${t("clubsMeet")} ${clubs.join(" · ")}</p>` : ""}
       ${note ? `<p class="mab-note">${esc(note)}</p>` : ""}
       ${st === "grey" && ctx && ctx.match && ctx.match.key ? `<p class="mab-pending">${t("notConfirmed")}</p>` : ""}
-      ${v.web || v.instagram ? `<p class="mab-ig">${[v.web ? `<a href="${esc(v.web)}" target="_blank" rel="noopener">🌐 ${t("web")}</a>` : "", v.instagram ? `<a href="${igUrl(v.instagram)}" target="_blank" rel="noopener">@${esc(v.instagram)}</a>` : ""].filter(Boolean).join(" · ")}</p>` : ""}
+      ${web || ig ? `<p class="mab-ig">${[web ? `<a href="${esc(web)}" target="_blank" rel="noopener">🌐 ${t("web")}</a>` : "", ig ? `<a href="${igUrl(ig)}" target="_blank" rel="noopener">@${esc(ig)}</a>` : ""].filter(Boolean).join(" · ")}</p>` : ""}
       <p class="mab-claim"><a href="${link("for-bars")}?venue=${encodeURIComponent(v.slug)}">${t("claim")}</a></p>
     </article>`;
   }
