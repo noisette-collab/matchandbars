@@ -23157,5 +23157,24 @@
     "team": "San Francisco 49ers",
     "community": false,
     "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
+  },
+  {
+    "id": "bcn-trattoria-nico-napols",
+    "name": "Trattoria Nico",
+    "city": "Barcelona",
+    "zone": "Eixample",
+    "barrio": "la Dreta de l'Eixample",
+    "address": "Carrer de Nàpols, 217, Eixample, 08013 Barcelona",
+    "sports": ["football"],
+    "lat": 41.3996,
+    "lng": 2.17365,
+    "maps": "https://maps.google.com/?q=Trattoria+Nico+Carrer+de+Nàpols+217+Barcelona",
+    "tags": ["football", "restaurant"],
+    "bestFor": "football",
+    "notes": "Italian trattoria in the Eixample (Grupo Damasco), open until 2 AM. Confirm the fixture with the venue.",
+    "notesEs": "Trattoria italiana en el Eixample (Grupo Damasco), abierta hasta las 2:00. Confirma el partido con el local.",
+    "source": "Google Maps (Trattoria Nico); OpenStreetMap",
+    "isPena": false,
+    "community": false
   }
 ]
