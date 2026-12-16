@@ -303,6 +303,13 @@
   },
   {
     "team": "Barcelona",
+    "city": "Bilbao",
+    "page": "barca-in-bilbao.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Barcelona",
     "city": "Dublin",
     "page": "barca-in-dublin.html",
     "clubs": 1,
@@ -618,6 +625,13 @@
   },
   {
     "team": "Real Madrid",
+    "city": "Bilbao",
+    "page": "realmadrid-in-bilbao.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
     "city": "Lisbon",
     "page": "realmadrid-in-lisbon.html",
     "clubs": 1,
@@ -669,6 +683,13 @@
     "team": "Real Madrid",
     "city": "Toronto",
     "page": "realmadrid-in-toronto.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
+    "city": "Zaragoza",
+    "page": "realmadrid-in-zaragoza.html",
     "clubs": 1,
     "noindex": true
   },
