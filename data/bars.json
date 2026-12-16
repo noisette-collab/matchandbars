@@ -4445,13 +4445,13 @@
   "maps": "https://maps.google.com/?q=Tir+Na+Nog+1600+Arch+St+Philadelphia",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Manchester City matches",
-  "notes": "Official meeting point of MCFC Philly supporters club. Watch parties at Tir Na Nog Irish Pub.",
-  "notesEs": "Punto de encuentro oficial de la peña MCFC Philly. Ven los partidos en Tir Na Nog Irish Pub.",
-  "source": "Match & Bars supporters clubs",
+  "notes": "Official meeting point of MCFC Philly supporters club. Watch parties at Tir Na Nog Irish Pub. Premier League: Manchester City vs Hull City on Sat 19 Dec 2026, 10:00 AM (Philadelphia time).",
+  "notesEs": "Punto de encuentro oficial de la peña MCFC Philly. Ven los partidos en Tir Na Nog Irish Pub. Premier League: Manchester City - Hull City el sábado 19 de diciembre de 2026 a las 10:00 (hora de Filadelfia).",
+  "source": "Match & Bars supporters clubs; Instagram @mcfcphilly",
   "isPena": true,
   "team": "Manchester City",
   "community": true,
-  "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
+  "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea", "2026-12-19|Manchester City|Hull"]
 },
   {
   "id": "manutd-sacramento-zebra",
@@ -17589,14 +17589,14 @@
       "fan club"
     ],
     "bestFor": "Manchester City matches",
-    "notes": "Manchester City supporters club in Tallahassee. Confirm the fixture with the club.",
-    "notesEs": "Peña del Manchester City en Tallahassee. Confirma el partido con la peña.",
+    "notes": "Tallahassee Cityzens, Manchester City supporters club in Tallahassee. Premier League: Manchester City vs Hull City on Sat 19 Dec 2026, 10:00 AM (Eastern time), at 7th Hill Taproom.",
+    "notesEs": "Tallahassee Cityzens, peña del Manchester City en Tallahassee. Premier League: Manchester City - Hull City el sábado 19 de diciembre de 2026 a las 10:00 (hora del este), en 7th Hill Taproom.",
     "source": "Instagram @mcfctallahassee",
     "instagram": "@mcfctallahassee",
     "isPena": true,
     "team": "Manchester City",
     "community": false,
-    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
+    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea", "2026-12-19|Manchester City|Hull"]
   },
   {
     "id": "manutd-tallahassee-7thhill",
@@ -17743,6 +17743,8 @@
   {
     "id": "chelsea-mumbai-dave-busters",
     "name": "Chelsea India Supporters Club – Mumbai (Dave & Buster's)",
+    "venue": "mumbai-dave-busters-infiniti-andheri",
+    "venueName": "Dave & Buster's (Infiniti Mall, Andheri West)",
     "city": "Mumbai",
     "zone": "Andheri West",
     "address": "Dave & Buster's, Infiniti Mall, Andheri West, Mumbai 400053",
@@ -28292,6 +28294,212 @@
     "isPena": true,
     "team": "Manchester United",
     "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "arsenal-oakland-east-bay-gooners",
+    "name": "East Bay Gooners (Oakland Athletic Club)",
+    "venue": "oakland-athletic-club",
+    "venueName": "Oakland Athletic Club",
+    "city": "Oakland",
+    "zone": "Downtown Oakland",
+    "address": "Oakland Athletic Club, 59 Grand Ave, Oakland, CA 94612",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.811283,
+    "lng": -122.265648,
+    "maps": "https://maps.google.com/?q=Oakland+Athletic+Club+59+Grand+Ave+Oakland+CA",
+    "instagram": "@eastbaygooners",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "East Bay Gooners, Arsenal supporters club in Oakland. Watch parties at the Oakland Athletic Club: Arsenal vs Manchester United on Sun 20 Dec 2026, doors 6:45 AM, kick-off 8:30 AM (Oakland time).",
+    "notesEs": "East Bay Gooners, peña del Arsenal en Oakland. Ven los partidos en el Oakland Athletic Club: Arsenal - Manchester United el domingo 20 de diciembre de 2026, apertura a las 6:45 y saque a las 8:30 (hora de Oakland).",
+    "source": "Instagram @eastbaygooners / @oakathclub; OpenStreetMap",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "tottenham-long-island-spurs-lark",
+    "name": "Long Island Spurs (The Lark Pub & Grub)",
+    "venue": "east-northport-lark-pub-grub",
+    "venueName": "The Lark Pub & Grub",
+    "city": "East Northport",
+    "zone": "Long Island",
+    "address": "The Lark Pub & Grub, 93 Larkfield Rd, East Northport, NY 11731",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.879312,
+    "lng": -73.325231,
+    "maps": "https://maps.google.com/?q=The+Lark+Pub+and+Grub+93+Larkfield+Rd+East+Northport+NY",
+    "instagram": "@long_island_spurs",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "tottenham"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Long Island Spurs, official Tottenham Hotspur supporters club. Watch parties at The Lark Pub & Grub (@thelarkpubandgrub), a craft-beer pub with 22 rotating taps: Liverpool vs Tottenham on Sat 19 Dec 2026, 12:30 PM kick-off (New York time).",
+    "notesEs": "Long Island Spurs, peña oficial del Tottenham Hotspur. Ven los partidos en The Lark Pub & Grub (@thelarkpubandgrub), un pub de cerveza artesana con 22 grifos rotativos: Liverpool - Tottenham el sábado 19 de diciembre de 2026 a las 12:30 (hora de Nueva York).",
+    "source": "Instagram @long_island_spurs / @thelarkpubandgrub; OpenStreetMap",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "manutd-columbus-red-devils-city-tavern",
+    "name": "Columbus Red Devils (City Tavern)",
+    "venue": "columbus-city-tavern",
+    "venueName": "City Tavern",
+    "city": "Columbus",
+    "zone": "Italian Village",
+    "address": "City Tavern, 697 N 4th St, Columbus, OH 43215",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.977462,
+    "lng": -82.99811,
+    "maps": "https://maps.google.com/?q=City+Tavern+697+N+4th+St+Columbus+OH",
+    "instagram": "@reddevilscolumbus",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "manchester united"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Columbus Red Devils, Manchester United supporters club in Columbus (Ohio). Watch parties at City Tavern in Italian Village: Arsenal vs Manchester United on Sun 20 Dec 2026, 11:30 AM (Columbus time).",
+    "notesEs": "Columbus Red Devils, peña del Manchester United en Columbus (Ohio). Ven los partidos en City Tavern, en Italian Village: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 11:30 (hora de Columbus).",
+    "source": "Instagram @reddevilscolumbus; OpenStreetMap",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "bcn-shamrock-tallers",
+    "name": "The Shamrock",
+    "city": "Barcelona",
+    "zone": "El Raval",
+    "barrio": "Ciutat Vella",
+    "address": "Carrer dels Tallers, 72",
+    "sports": [
+      "rugby"
+    ],
+    "lat": 41.385063,
+    "lng": 2.166101,
+    "maps": "https://maps.google.com/?q=The+Shamrock+Carrer+dels+Tallers+72+Barcelona",
+    "instagram": "@theshamrockbarcelona",
+    "tags": [
+      "rugby",
+      "irish pub"
+    ],
+    "bestFor": "rugby internationals",
+    "notes": "Irish pub in El Raval that shows the autumn rugby internationals live (Nations Championship 2026: Ireland, Scotland, England, Wales, France and Italy).",
+    "notesEs": "Pub irlandés en el Raval que emite en directo los test de rugby de otoño (Nations Championship 2026: Irlanda, Escocia, Inglaterra, Gales, Francia e Italia).",
+    "source": "Instagram @theshamrockbarcelona; OpenStreetMap",
+    "isPena": false
+  },
+  {
+    "id": "tottenham-milwaukee-spurs-three-lions",
+    "name": "Milwaukee Spurs (Three Lions Pub)",
+    "venue": "shorewood-three-lions-pub",
+    "venueName": "Three Lions Pub",
+    "city": "Milwaukee",
+    "zone": "Shorewood",
+    "address": "Three Lions Pub, 4515 N Oakland Ave, Shorewood, WI 53211",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.098753,
+    "lng": -87.887598,
+    "maps": "https://maps.google.com/?q=Three+Lions+Pub+4515+N+Oakland+Ave+Shorewood+WI",
+    "instagram": "@mkespurs",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "tottenham"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Milwaukee Spurs (est. 2014), Tottenham Hotspur supporters club. Watch parties at the Three Lions Pub in Shorewood: Liverpool vs Tottenham on Sat 19 Dec 2026, 11:30 AM (Milwaukee time).",
+    "notesEs": "Milwaukee Spurs (fundada en 2014), peña del Tottenham Hotspur. Ven los partidos en el Three Lions Pub, en Shorewood: Liverpool - Tottenham el sábado 19 de diciembre de 2026 a las 11:30 (hora de Milwaukee).",
+    "source": "Instagram @mkespurs; OpenStreetMap",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "vancouver-mangos-kitchen-bar",
+    "name": "Mangos Kitchen Bar",
+    "city": "Vancouver",
+    "zone": "Granville Entertainment District",
+    "address": "1180 Howe St, Vancouver, BC",
+    "sports": [
+      "football"
+    ],
+    "lat": 49.278138,
+    "lng": -123.126318,
+    "maps": "https://maps.google.com/?q=Mangos+Kitchen+Bar+1180+Howe+St+Vancouver",
+    "instagram": "@mangosvancouver",
+    "tags": [
+      "football",
+      "latin american"
+    ],
+    "bestFor": "Whitecaps and big football matches",
+    "notes": "Latin American restaurant, bar and dance venue downtown. MLS Cup final watch party: Vancouver Whitecaps vs New England Revolution on Fri 18 Dec 2026, 7:00 PM (Vancouver time); reservations from 6 PM.",
+    "notesEs": "Restaurante latinoamericano, bar y sala de baile en el centro. Final de la MLS Cup: Vancouver Whitecaps - New England Revolution el viernes 18 de diciembre de 2026 a las 19:00 (hora de Vancouver); reservas desde las 18:00.",
+    "source": "Instagram @mangosvancouver; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-19|Vancouver Whitecaps|New England Revolution"
+    ]
+  },
+  {
+    "id": "mumbai-dave-busters-infiniti-andheri",
+    "name": "Dave & Buster's (Infiniti Mall, Andheri West)",
+    "venue": "mumbai-dave-busters-infiniti-andheri",
+    "venueName": "Dave & Buster's (Infiniti Mall, Andheri West)",
+    "city": "Mumbai",
+    "zone": "Andheri West",
+    "address": "Dave & Buster's, Infiniti Mall, Andheri West, Mumbai 400053",
+    "sports": [
+      "football"
+    ],
+    "lat": 19.14128,
+    "lng": 72.83095,
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Infiniti+Mall+Andheri+West+Mumbai",
+    "instagram": "@wtfofficial.in",
+    "tags": [
+      "football",
+      "big screen"
+    ],
+    "bestFor": "Premier League screenings",
+    "notes": "Big-screen match screenings with WTF! WhatheFootball. Arsenal vs Manchester United on Sun 20 Dec 2026, from 9:00 PM (Mumbai time); registration on WTF.",
+    "notesEs": "Proyecciones de partidos en pantalla grande con WTF! WhatheFootball. Arsenal - Manchester United el domingo 20 de diciembre de 2026, desde las 21:00 (hora de Bombay); inscripción en WTF.",
+    "source": "Instagram @wtfofficial.in",
+    "isPena": false,
     "confirmedMatches": [
       "2026-12-20|Arsenal|Manchester United"
     ]

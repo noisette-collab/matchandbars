@@ -485,6 +485,22 @@
     "noindex": true
   },
   {
+    "match": "2026-12-19|Manchester City|Hull",
+    "home": "Manchester City",
+    "away": "Hull",
+    "teams": [
+      "Manchester City",
+      "Hull"
+    ],
+    "date": "2026-12-19",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "Manchester",
+    "page": "manchester-city-vs-hull-in-manchester.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
     "match": "2026-12-19|Leeds|Fulham",
     "home": "Leeds",
     "away": "Fulham",
