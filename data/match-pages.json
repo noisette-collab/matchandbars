@@ -485,6 +485,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-18|Los Angeles Chargers|San Francisco 49ers",
+    "home": "Los Angeles Chargers",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Los Angeles Chargers",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-18",
+    "time": "01:15",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "los-angeles-chargers-vs-san-francisco-49ers-in-mexico-city.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
     "match": "2026-12-19|Manchester City|Hull",
     "home": "Manchester City",
     "away": "Hull",
@@ -1147,6 +1164,23 @@
     "page": "arsenal-vs-manchester-united-in-dubai.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Fresno",
+    "page": "arsenal-vs-manchester-united-in-fresno.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
