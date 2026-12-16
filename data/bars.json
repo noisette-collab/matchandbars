@@ -17256,8 +17256,8 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya. Its watch parties are at La Taberna Giralda, \"the home of Barça in Miami\". Announced Barcelona vs Manchester City (Champions League, Tue 8 Dec 2026) at La Taberna Giralda at 3:00 PM on its Instagram (@barca305miami).",
-    "notesEs": "Penya oficial del FC Barcelona. Sus quedadas son en La Taberna Giralda, «la casa del Barça en Miami». Anunció el Barcelona - Manchester City (Champions League, martes 8 de diciembre de 2026) en La Taberna Giralda a las 15:00 en su Instagram (@barca305miami).",
+    "notes": "Official FC Barcelona penya. Its watch parties are at La Taberna Giralda, \"the home of Barça in Miami\". Announced Barcelona vs Manchester City (Champions League, Tue 8 Dec 2026) at La Taberna Giralda at 3:00 PM on its Instagram (@barca305miami). LaLiga: Barcelona vs Real Sociedad on Sat 19 Dec 2026, 3:00 PM (Miami time).",
+    "notesEs": "Penya oficial del FC Barcelona. Sus quedadas son en La Taberna Giralda, «la casa del Barça en Miami». Anunció el Barcelona - Manchester City (Champions League, martes 8 de diciembre de 2026) en La Taberna Giralda a las 15:00 en su Instagram (@barca305miami). LaLiga: Barcelona - Real Sociedad el sábado 19 de diciembre de 2026 a las 15:00 (hora de Miami).",
     "source": "https://pbdmd.wildapricot.org/Blog/13565046",
     "web": "https://pbdmd.wildapricot.org/",
     "instagram": "@barca305miami",
@@ -17265,7 +17265,7 @@
     "team": "Barcelona",
     "community": false,
     "confirmedMatches": [
-      "2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
+      "2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona", "2026-12-19|Barcelona|Real Sociedad"]
   },
   {
     "id": "barca-dallas-lifes-good",
@@ -18069,15 +18069,15 @@
       "fan club"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Durham Region Arsenal Supporters, Arsenal supporters club east of Toronto. Watch parties at Hardy John's Bar & Grill in Oshawa. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Toronto time); reservations by phone.",
-    "notesEs": "Durham Region Arsenal Supporters, peña del Arsenal al este de Toronto. Ven los partidos en Hardy John's Bar & Grill, en Oshawa. Champions League: Arsenal - Real Madrid el miércoles 9 de diciembre de 2026 a las 15:00 (hora de Toronto); reservas por teléfono.",
+    "notes": "Durham Region Arsenal Supporters, Arsenal supporters club east of Toronto. Watch parties at Hardy John's Bar & Grill in Oshawa. Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 3:00 PM kick-off (Toronto time); reservations by phone. Premier League: Arsenal vs Manchester United on Sun 20 Dec 2026, 11:30 AM (Toronto time).",
+    "notesEs": "Durham Region Arsenal Supporters, peña del Arsenal al este de Toronto. Ven los partidos en Hardy John's Bar & Grill, en Oshawa. Champions League: Arsenal - Real Madrid el miércoles 9 de diciembre de 2026 a las 15:00 (hora de Toronto); reservas por teléfono. Premier League: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 11:30 (hora de Toronto).",
     "source": "Instagram @durhamregionarsenal",
     "instagram": "@durhamregionarsenal",
     "isPena": true,
     "team": "Arsenal",
     "community": false,
     "confirmedMatches": [
-      "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+      "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-20|Arsenal|Manchester United"]
   },
   {
     "id": "realmadrid-lasvegas-general-admission",
@@ -22812,6 +22812,8 @@
   {
     "id": "arsenal-nola-gooners-finn-mccools",
     "name": "NOLA Gooners (Finn McCool's Irish Pub)",
+    "venue": "new-orleans-finn-mccools",
+    "venueName": "Finn McCool's Irish Pub",
     "city": "New Orleans",
     "zone": "Mid-City",
     "address": "Finn McCool's Irish Pub, 3701 Banks St, New Orleans, LA 70119",
@@ -28838,5 +28840,196 @@
     "confirmedMatches": [
       "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
     ]
+  },
+  {
+    "id": "niners-mexico-mina49-gallo-cervecero",
+    "name": "Mina 49 MX (Gallo Cervecero Sports Bar)",
+    "venue": "cdmx-gallo-cervecero-insurgentes",
+    "venueName": "Gallo Cervecero Sports Bar",
+    "city": "Mexico City",
+    "zone": "Santa María la Ribera",
+    "address": "Gallo Cervecero Sports Bar, Av. Insurgentes Nte. 14A, Santa María la Ribera, Cuauhtémoc, Ciudad de México",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 19.44055,
+    "lng": -99.15605,
+    "maps": "https://maps.google.com/?q=Av.+Insurgentes+Norte+14A,+Santa+Maria+la+Ribera,+Cuauhtemoc,+CDMX",
+    "instagram": "@mina49.mx",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "Mina 49 MX, San Francisco 49ers fan club in Mexico City (Niner Empire). Watch party at Gallo Cervecero Sports Bar, at the start of Insurgentes Norte in Santa María la Ribera: Chargers vs 49ers on Thu 17 Dec 2026, from 7:00 PM (Mexico City time).",
+    "notesEs": "Mina 49 MX, peña de los San Francisco 49ers en Ciudad de México (Niner Empire). Watch party en Gallo Cervecero Sports Bar, al principio de Insurgentes Norte, en Santa María la Ribera: Chargers - 49ers el jueves 17 de diciembre de 2026, desde las 19:00 (hora de Ciudad de México).",
+    "source": "Instagram flyer (@mina49.mx); pin on the first block of Av. Insurgentes Norte, Santa María la Ribera side (OpenStreetMap)",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "lfc-olsc-new-orleans-finn-mccools",
+    "name": "OLSC New Orleans (Finn McCool's Irish Pub)",
+    "venue": "new-orleans-finn-mccools",
+    "venueName": "Finn McCool's Irish Pub",
+    "city": "New Orleans",
+    "zone": "Mid-City",
+    "address": "Finn McCool's Irish Pub, 3701 Banks St, New Orleans, LA 70119",
+    "sports": [
+      "football"
+    ],
+    "lat": 29.96957,
+    "lng": -90.09916,
+    "maps": "https://maps.google.com/?q=Finn+McCool's+Irish+Pub+3701+Banks+St+New+Orleans",
+    "instagram": "@olscneworleans",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "liverpool"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Official Liverpool Supporters Club New Orleans. Match days at Finn McCool's Irish Pub in Mid-City.",
+    "notesEs": "Peña oficial del Liverpool en Nueva Orleans. Ven los partidos en Finn McCool's Irish Pub, en Mid-City.",
+    "source": "Instagram @olscneworleans",
+    "team": "Liverpool",
+    "isPena": true,
+    "community": false
+  },
+  {
+    "id": "lfc-olsc-hungary-pecs-mozaiq",
+    "name": "OLSC Hungary – Pécs (Café MozaIQ)",
+    "city": "Pécs",
+    "zone": "Egyetemváros",
+    "address": "Café MozaIQ, Hungária utca, Pécs, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.073363,
+    "lng": 18.21371,
+    "maps": "https://maps.google.com/?q=Cafe+Mozaiq+Hungaria+utca+Pecs",
+    "instagram": "@olsc_hungary",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "liverpool"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Official Liverpool Supporters Club Hungary: match screenings in Pécs at Café MozaIQ.",
+    "notesEs": "Peña oficial del Liverpool en Hungría: proyecciones en Pécs, en Café MozaIQ.",
+    "source": "Instagram @olsc_hungary; OpenStreetMap",
+    "team": "Liverpool",
+    "isPena": true,
+    "community": false
+  },
+  {
+    "id": "lfc-olsc-hungary-debrecen-teniszke",
+    "name": "OLSC Hungary – Debrecen (Teniszke)",
+    "city": "Debrecen",
+    "zone": "Egyetemváros",
+    "address": "Teniszke, Dóczy József utca, Debrecen, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.554987,
+    "lng": 21.616907,
+    "maps": "https://maps.google.com/?q=Teniszke+Doczy+Jozsef+utca+Debrecen",
+    "instagram": "@olsc_hungary",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "liverpool"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Official Liverpool Supporters Club Hungary: match screenings in Debrecen at the Teniszke pub.",
+    "notesEs": "Peña oficial del Liverpool en Hungría: proyecciones en Debrecen, en el pub Teniszke.",
+    "source": "Instagram @olsc_hungary; OpenStreetMap",
+    "team": "Liverpool",
+    "isPena": true,
+    "community": false
+  },
+  {
+    "id": "lfc-olsc-hungary-szekelyudvarhely-kalapos",
+    "name": "OLSC Hungary – Székelyudvarhely (Kalapos Gasztro Pub)",
+    "city": "Odorheiu Secuiesc",
+    "zone": "Székelyudvarhely (Romania)",
+    "address": "Kalapos Gasztro Pub, Strada Bethlen Gábor, Odorheiu Secuiesc (Székelyudvarhely), Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.304243,
+    "lng": 25.297642,
+    "maps": "https://maps.google.com/?q=Kalapos+Odorheiu+Secuiesc",
+    "instagram": "@olsc_hungary",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "liverpool"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Official Liverpool Supporters Club Hungary: match screenings in Székelyudvarhely (Odorheiu Secuiesc, Romania) at Kalapos Gasztro Pub.",
+    "notesEs": "Peña oficial del Liverpool en Hungría: proyecciones en Székelyudvarhely (Odorheiu Secuiesc, Rumanía), en Kalapos Gasztro Pub.",
+    "source": "Instagram @olsc_hungary; OpenStreetMap",
+    "team": "Liverpool",
+    "isPena": true,
+    "community": false
+  },
+  {
+    "id": "lfc-olsc-hungary-budapest-fat-mos",
+    "name": "OLSC Hungary – Budapest (Fat Mo's Music Pub)",
+    "city": "Budapest",
+    "zone": "Belváros (V. kerület)",
+    "address": "Fat Mo's Music Pub Restaurant, Nyáry Pál utca 11, 1056 Budapest",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.490699,
+    "lng": 19.056001,
+    "maps": "https://maps.google.com/?q=Fat+Mo%27s+Nyary+Pal+utca+11+Budapest",
+    "instagram": "@olsc_hungary",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "liverpool"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Official Liverpool Supporters Club Hungary: match screenings in Budapest at Fat Mo's Music Pub Restaurant, in the city centre.",
+    "notesEs": "Peña oficial del Liverpool en Hungría: proyecciones en Budapest, en Fat Mo's Music Pub Restaurant, en el centro.",
+    "source": "Instagram @olsc_hungary; OpenStreetMap",
+    "team": "Liverpool",
+    "isPena": true,
+    "community": false
+  },
+  {
+    "id": "moreno-valley-dough-bowl-pizza",
+    "name": "Dough Bowl Pizza",
+    "city": "Moreno Valley",
+    "zone": "Inland Empire",
+    "address": "24775 Alessandro Blvd, Moreno Valley, CA 92553",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 33.917219,
+    "lng": -117.230059,
+    "maps": "https://maps.google.com/?q=Dough+Bowl+Pizza+24775+Alessandro+Blvd+Moreno+Valley",
+    "tags": [
+      "nfl",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "Pizza place that hosts 49ers watch parties with the local Niner Empire chapter: food specials, raffles and music in a family environment.",
+    "notesEs": "Pizzería que acoge watch parties de los 49ers con la sección local de la Niner Empire: ofertas de comida, sorteos y música en ambiente familiar.",
+    "source": "Instagram flyer (@714ninerempire); OpenStreetMap",
+    "isPena": false
   }
 ]
