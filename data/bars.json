@@ -28588,5 +28588,255 @@
     "isPena": true,
     "team": "Manchester United",
     "community": false
+  },
+  {
+    "id": "niners-dc-niner-empire-town-tavern",
+    "name": "DC Niner Empire (The Town Tavern)",
+    "venue": "dc-town-tavern-adams-morgan",
+    "venueName": "The Town Tavern",
+    "city": "Washington",
+    "zone": "Adams Morgan",
+    "address": "The Town Tavern, 2323 18th St NW, Washington, DC 20009",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 38.920311,
+    "lng": -77.041629,
+    "maps": "https://maps.google.com/?q=Town+Tavern+2323+18th+St+NW+Washington+DC",
+    "instagram": "@dcninerempire",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "DC Niner Empire, San Francisco 49ers fan club in Washington. Game watch at The Town Tavern in Adams Morgan: Chargers vs 49ers (Thursday Night Football) on Thu 17 Dec 2026, 8:15 PM ET kick-off, with drink specials for Niner fans.",
+    "notesEs": "DC Niner Empire, peña de los San Francisco 49ers en Washington. Ven el partido en The Town Tavern, en Adams Morgan: Chargers - 49ers (Thursday Night Football) el jueves 17 de diciembre de 2026 a las 20:15 (hora del este), con ofertas de bebida para los aficionados de los Niners.",
+    "source": "Instagram @dcninerempire; OpenStreetMap",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "arsenal-fresno-gooners-summer-fox-tower",
+    "name": "Fresno Gooners (Summer Fox Brewing – Tower)",
+    "venue": "fresno-summer-fox-tower",
+    "venueName": "Summer Fox Brewing – Tower",
+    "city": "Fresno",
+    "zone": "Tower District",
+    "address": "Summer Fox Brewing – Tower, 1426 N Van Ness Ave, Fresno, CA 93728",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.761747,
+    "lng": -119.798809,
+    "maps": "https://maps.google.com/?q=Summer+Fox+Brewing+Tower+1426+N+Van+Ness+Ave+Fresno",
+    "instagram": "@fresnogooners",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Fresno Gooners, Arsenal supporters club in Fresno. Watch parties at Summer Fox Brewing in the Tower District (@summerfoxtowerdistrict): Arsenal vs Manchester United on Sun 20 Dec 2026, 8:30 AM (Fresno time); all fans and ages welcome.",
+    "notesEs": "Fresno Gooners, peña del Arsenal en Fresno. Ven los partidos en Summer Fox Brewing, en el Tower District (@summerfoxtowerdistrict): Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 8:30 (hora de Fresno); abierto a todos los aficionados y edades.",
+    "source": "Instagram @fresnogooners; OpenStreetMap",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "rangers-ny-big-apple-bears-district-tap-house",
+    "name": "Big Apple Bears (District Tap House)",
+    "venue": "ny-district-tap-house",
+    "venueName": "District Tap House",
+    "city": "New York",
+    "zone": "Garment District",
+    "address": "District Tap House, 246 W 38th St, New York, NY 10018 (between 7th & 8th Ave)",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.754089,
+    "lng": -73.990435,
+    "maps": "https://maps.google.com/?q=District+Tap+House+246+W+38th+St+New+York",
+    "instagram": "@big_apple_bears",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "rangers"
+    ],
+    "bestFor": "Rangers matches",
+    "notes": "Big Apple Bears, Rangers FC supporters club in New York. Watch parties at District Tap House, five minutes from Times Square: Rangers vs Hearts (Scottish Premiership) on Sun 20 Dec 2026, 9:30 AM (doors 9:00 AM); $5 per adult, under-18s free.",
+    "notesEs": "Big Apple Bears, peña del Rangers FC en Nueva York. Ven los partidos en District Tap House, a cinco minutos de Times Square: Rangers - Hearts (liga escocesa) el domingo 20 de diciembre de 2026 a las 9:30 (apertura a las 9:00); 5 $ por adulto, menores de 18 gratis.",
+    "source": "Instagram @big_apple_bears / @district.tap.house; OpenStreetMap",
+    "isPena": true,
+    "team": "Rangers",
+    "community": false
+  },
+  {
+    "id": "arsenal-maine-gooners-dock-fore",
+    "name": "Maine Gooners (Dock Fore)",
+    "venue": "portland-me-dock-fore",
+    "venueName": "Dock Fore",
+    "city": "Portland (Maine)",
+    "zone": "Old Port",
+    "address": "Dock Fore, 336 Fore St, Portland, ME 04101",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.656797,
+    "lng": -70.251843,
+    "maps": "https://maps.google.com/?q=Dock+Fore+336+Fore+St+Portland+ME",
+    "instagram": "@mainegooners",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "arsenal"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Maine Gooners (est. 2022), Arsenal supporters club in Portland, Maine. Watch parties at Dock Fore on Fore Street.",
+    "notesEs": "Maine Gooners (fundada en 2022), peña del Arsenal en Portland (Maine). Ven los partidos en Dock Fore, en Fore Street.",
+    "source": "Instagram @mainegooners; OpenStreetMap",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
+  },
+  {
+    "id": "chargers-phoenix-bolt-pride-602-native-grill",
+    "name": "Bolt Pride 602 (Native Grill and Wings Ahwatukee)",
+    "venue": "phoenix-native-grill-wings-ray-rd",
+    "venueName": "Native Grill and Wings",
+    "city": "Phoenix",
+    "zone": "Ahwatukee Foothills",
+    "address": "Native Grill and Wings, 5030 E Ray Rd, Phoenix, AZ 85044",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 33.32177,
+    "lng": -111.975699,
+    "maps": "https://maps.google.com/?q=Native+Grill+and+Wings+5030+E+Ray+Rd+Phoenix",
+    "instagram": "@boltpride602",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "chargers"
+    ],
+    "bestFor": "Chargers games",
+    "notes": "Bolt Pride 602, Los Angeles Chargers fan club in Phoenix. Thursday Night Football watch party on the patio at Native Grill and Wings: Chargers vs 49ers on Thu 17 Dec 2026, 6:15 PM kick-off (Phoenix time), with a toy drive.",
+    "notesEs": "Bolt Pride 602, peña de Los Angeles Chargers en Phoenix. Watch party del Thursday Night Football en la terraza de Native Grill and Wings: Chargers - 49ers el jueves 17 de diciembre de 2026 a las 18:15 (hora de Phoenix), con recogida de juguetes.",
+    "source": "Instagram @boltpride602; OpenStreetMap",
+    "isPena": true,
+    "team": "Los Angeles Chargers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "leeds-raleigh-durham-trali",
+    "name": "LUFC Raleigh-Durham (TraLi Irish Pub Brier Creek)",
+    "venue": "raleigh-trali-irish-pub-brier-creek",
+    "venueName": "TraLi Irish Pub",
+    "city": "Raleigh",
+    "zone": "Brier Creek",
+    "address": "TraLi Irish Pub, 10370 Moncreiffe Rd, Suite 109, Raleigh, NC 27617",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.899921,
+    "lng": -78.792097,
+    "maps": "https://maps.google.com/?q=TraLi+Irish+Pub+10370+Moncreiffe+Rd+Raleigh",
+    "instagram": "@lufcraleighdurham",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "leeds united"
+    ],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United Raleigh-Durham supporters club. Watch parties at TraLi Irish Pub in Brier Creek: Leeds United vs Fulham on Sat 19 Dec 2026, 10:00 AM ET.",
+    "notesEs": "Peña del Leeds United de Raleigh-Durham. Ven los partidos en TraLi Irish Pub, en Brier Creek: Leeds United - Fulham el sábado 19 de diciembre de 2026 a las 10:00 (hora del este).",
+    "source": "Instagram @lufcraleighdurham / @traliirishpub; OpenStreetMap",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|Leeds|Fulham"
+    ]
+  },
+  {
+    "id": "cowboys-mexico-banda-vaquera-rebel-wings",
+    "name": "La Banda Vaquera (Rebel Wings Portal Centro)",
+    "venue": "cdmx-rebel-wings-portal-centro",
+    "venueName": "Rebel Wings Portal Centro",
+    "city": "Mexico City",
+    "zone": "Tránsito",
+    "address": "Rebel Wings, Portal Centro, Lorenzo Boturini 258, Col. Tránsito, Ciudad de México",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 19.418949,
+    "lng": -99.130619,
+    "maps": "https://maps.google.com/?q=Rebel+Wings+Portal+Centro+Lorenzo+Boturini+258+CDMX",
+    "instagram": "@labandavaquera",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "cowboys"
+    ],
+    "bestFor": "Dallas Cowboys games",
+    "notes": "La Banda Vaquera (est. 2016), Dallas Cowboys fan club in Mexico City. Christmas posada and watch party at Rebel Wings in Portal Centro: Rams vs Cowboys on Sun 20 Dec 2026, meet at 2:30 PM, kick-off 3:30 PM (Mexico City time), with prizes.",
+    "notesEs": "La Banda Vaquera (fundada en 2016), peña de los Dallas Cowboys en Ciudad de México. Posada navideña y watch party en Rebel Wings de Portal Centro: Rams - Cowboys el domingo 20 de diciembre de 2026, cita a las 14:30 y kickoff a las 15:30 (hora de Ciudad de México), con premios.",
+    "source": "Instagram @comunidadnflmxesto (@labandavaquera); OpenStreetMap",
+    "isPena": true,
+    "team": "Dallas Cowboys",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Los Angeles Rams|Dallas Cowboys"
+    ]
+  },
+  {
+    "id": "niners-thornton-front-range-main-event",
+    "name": "Front Range Niner Empire (Main Event Thornton)",
+    "venue": "thornton-main-event",
+    "venueName": "Main Event",
+    "city": "Thornton",
+    "zone": "Denver metro",
+    "address": "Main Event, 580 E 144th Ave, Thornton, CO 80023",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 39.956806,
+    "lng": -104.979322,
+    "maps": "https://maps.google.com/?q=Main+Event+580+E+144th+Ave+Thornton+CO",
+    "instagram": "@theninerempire",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "Front Range Niner Empire, San Francisco 49ers fan club in the Denver area. Watch party at Main Event in Thornton: Chargers vs 49ers on Thu 17 Dec 2026, 6:15 PM MT, with an ugly Christmas sweater raffle.",
+    "notesEs": "Front Range Niner Empire, peña de los San Francisco 49ers en la zona de Denver. Watch party en Main Event, en Thornton: Chargers - 49ers el jueves 17 de diciembre de 2026 a las 18:15 (hora de las Montañas), con sorteo para quien lleve jersey navideño.",
+    "source": "Instagram @theninerempire; OpenStreetMap",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
   }
 ]
