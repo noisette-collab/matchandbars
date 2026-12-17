@@ -9731,31 +9731,6 @@
     "confirmedMatches": ["2026-12-17|Real Ávila|Real Madrid"]
   },
   {
-    "id": "madrid-pena-london",
-    "name": "Real Madrid Central London",
-    "city": "London",
-    "isPena": true,
-    "team": "Real Madrid",
-    "zone": "Central London",
-    "address": "Sports Café area",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.51,
-    "lng": -0.13,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Sports+Cafe+London",
-    "tags": [
-      "football",
-      "madrid"
-    ],
-    "club": "madrid",
-    "bestFor": "Real Madrid",
-    "notes": "Official Real Madrid supporters club in London.",
-    "notesEs": "Peña oficial del Real Madrid en Londres.",
-    "source": "Real Madrid"
-  },
-  {
     "id": "madrid-pena-paris",
     "name": "Peña Madridista Paris",
     "city": "Paris",
@@ -9777,31 +9752,6 @@
     "bestFor": "Real Madrid",
     "notes": "Official Real Madrid supporters club in Paris.",
     "notesEs": "Peña oficial del Real Madrid en París.",
-    "source": "Real Madrid"
-  },
-  {
-    "id": "madrid-pena-barcelona",
-    "name": "Peña El Centenario (Barcelona)",
-    "city": "Barcelona",
-    "isPena": true,
-    "team": "Real Madrid",
-    "zone": "Barcelona",
-    "address": "Barcelona",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.39,
-    "lng": 2.17,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Barcelona",
-    "tags": [
-      "football",
-      "madrid"
-    ],
-    "club": "madrid",
-    "bestFor": "Real Madrid",
-    "notes": "Official Real Madrid supporters club in Barcelona.",
-    "notesEs": "Peña oficial del Real Madrid en Barcelona.",
     "source": "Real Madrid"
   },
   {
@@ -9850,30 +9800,6 @@
     "bestFor": "Real Madrid",
     "notes": "Official Real Madrid supporters club (peña) in Madrid (city).",
     "notesEs": "Peña oficial del Real Madrid en Madrid (ciudad).",
-    "source": "Real Madrid"
-  },
-  {
-    "id": "mad-centenario",
-    "name": "Peña Centenario Blanco",
-    "city": "Madrid",
-    "isPena": true,
-    "team": "Real Madrid",
-    "zone": "Madrid",
-    "address": "Madrid",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.42,
-    "lng": -3.71,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Madrid",
-    "tags": [
-      "football",
-      "madrid"
-    ],
-    "club": "madrid",
-    "bestFor": "Real Madrid",
-    "notes": "Official Real Madrid supporters club (peña) in Madrid.",
     "source": "Real Madrid"
   },
   {

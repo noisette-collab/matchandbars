@@ -3,7 +3,7 @@
     "team": "Real Madrid",
     "city": "Madrid",
     "page": "realmadrid-in-madrid.html",
-    "clubs": 17
+    "clubs": 16
   },
   {
     "team": "Barcelona",
@@ -66,12 +66,6 @@
     "clubs": 4
   },
   {
-    "team": "Real Madrid",
-    "city": "Barcelona",
-    "page": "realmadrid-in-barcelona.html",
-    "clubs": 4
-  },
-  {
     "team": "Arsenal",
     "city": "Chicago",
     "page": "arsenal-in-chicago.html",
@@ -125,6 +119,12 @@
     "team": "Manchester City",
     "city": "Manchester",
     "page": "manchester-city-in-manchester.html",
+    "clubs": 3
+  },
+  {
+    "team": "Real Madrid",
+    "city": "Barcelona",
+    "page": "realmadrid-in-barcelona.html",
     "clubs": 3
   },
   {
@@ -688,13 +688,6 @@
     "team": "Real Madrid",
     "city": "Bilbao",
     "page": "realmadrid-in-bilbao.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Real Madrid",
-    "city": "London",
-    "page": "realmadrid-in-london.html",
     "clubs": 1,
     "noindex": true
   },
