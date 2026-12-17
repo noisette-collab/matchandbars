@@ -17285,14 +17285,14 @@
       "fan club"
     ],
     "bestFor": "Barcelona matches",
-    "notes": "Official FC Barcelona penya. Life's Good Bar & Grill is its home bar for every Barça match. Confirm the fixture with the penya.",
-    "notesEs": "Penya oficial del FC Barcelona. Life's Good Bar & Grill es su bar para todos los partidos del Barça. Confirma el partido con la penya.",
+    "notes": "Official FC Barcelona penya. Life's Good Bar & Grill is its home bar for every Barça match. Matchday & Christmas party: Barcelona vs Real Sociedad on Sat 19 Dec 2026, 2:00 PM (Dallas time), with raffles. Confirm the fixture with the penya.",
+    "notesEs": "Penya oficial del FC Barcelona. Life's Good Bar & Grill es su bar para todos los partidos del Barça. Fiesta de Navidad y día de partido: Barcelona - Real Sociedad el sábado 19 de diciembre de 2026 a las 14:00 (hora de Dallas), con sorteos. Confirma el partido con la penya.",
     "source": "https://www.penyabarcadallas.com/about",
     "web": "https://www.penyabarcadallas.com/",
     "isPena": true,
     "team": "Barcelona",
     "community": false,
-    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona", "2026-12-15|Real Zaragoza|Barcelona"]
+    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona", "2026-12-15|Real Zaragoza|Barcelona", "2026-12-19|Barcelona|Real Sociedad"]
   },
   {
     "id": "barca-austin-lous",
@@ -18097,15 +18097,15 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club. Watch parties at General Admission (UnCommons, southwest Las Vegas). Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 12:00 PM kick-off (Las Vegas time).",
-    "notesEs": "Peña Madridista of Las Vegas, peña del Real Madrid. Ven los partidos en General Admission (UnCommons, suroeste de Las Vegas). Champions League: Arsenal - Real Madrid el miércoles 9 de diciembre de 2026 a las 12:00 (hora de Las Vegas).",
+    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club. Watch parties at General Admission (UnCommons, southwest Las Vegas). Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 12:00 PM kick-off (Las Vegas time). Copa del Rey round of 32: Real Ávila vs Real Madrid on Thu 17 Dec 2026, 12:00 PM (Las Vegas time).",
+    "notesEs": "Peña Madridista of Las Vegas, peña del Real Madrid. Ven los partidos en General Admission (UnCommons, suroeste de Las Vegas). Champions League: Arsenal - Real Madrid el miércoles 9 de diciembre de 2026 a las 12:00 (hora de Las Vegas). Dieciseisavos de la Copa del Rey: Real Ávila - Real Madrid el jueves 17 de diciembre de 2026 a las 12:00 (hora de Las Vegas).",
     "source": "Instagram @madridismo_lasvegas",
     "instagram": "@madridismo_lasvegas",
     "isPena": true,
     "team": "Real Madrid",
     "community": false,
     "confirmedMatches": [
-      "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
+      "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna", "2026-12-17|Real Ávila|Real Madrid"]
   },
   {
     "id": "chelsea-houston-blues-mcelroys",
@@ -29052,12 +29052,13 @@
       "soccer bar"
     ],
     "bestFor": "Football (soccer) matches",
-    "notes": "Neighborhood soccer bar and café in Silver Lake, open daily from 9 AM (hours vary). Home of the Peña Madridista Inmortales.",
-    "notesEs": "Bar y cafetería de fútbol de barrio en Silver Lake, abierto todos los días desde las 9:00 (el horario varía). Sede de la Peña Madridista Inmortales.",
+    "notes": "Neighborhood soccer bar and café in Silver Lake, open daily from 9 AM (hours vary). Home of the Peña Madridista Inmortales. Seahawks watch party (Citrus Room x Britt's Kitchen, DJ Syade): Eagles vs Seahawks on Sat 19 Dec 2026 from 1:00 PM (Los Angeles time).",
+    "notesEs": "Bar y cafetería de fútbol de barrio en Silver Lake, abierto todos los días desde las 9:00 (el horario varía). Sede de la Peña Madridista Inmortales. Watch party de los Seahawks (Citrus Room x Britt's Kitchen, DJ Syade): Eagles - Seahawks el sábado 19 de diciembre de 2026 desde las 13:00 (hora de Los Ángeles).",
     "source": "Instagram @silverlakeunited",
     "isPena": false,
     "confirmedMatches": [
-      "2026-12-20|Deportivo|Real Madrid"
+      "2026-12-20|Deportivo|Real Madrid",
+      "2026-12-19|Philadelphia Eagles|Seattle Seahawks"
     ]
   },
   {
@@ -29180,6 +29181,182 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "fortcollins-horse-dragon",
+    "name": "Horse & Dragon Brewing",
+    "venue": "fortcollins-horse-dragon",
+    "venueName": "Horse & Dragon Brewing",
+    "city": "Fort Collins",
+    "zone": "Fort Collins",
+    "address": "Horse & Dragon Brewing, 124 Racquette Dr, Fort Collins, CO 80524",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.58968,
+    "lng": -105.0456,
+    "maps": "https://maps.google.com/?q=Horse+%26+Dragon+Brewing+124+Racquette+Dr+Fort+Collins",
+    "tags": [
+      "football",
+      "brewery"
+    ],
+    "bestFor": "Premier League matches",
+    "notes": "Brewery in Fort Collins, home of the FoCo Gooners (Arsenal) match days.",
+    "notesEs": "Cervecería en Fort Collins, donde los FoCo Gooners (Arsenal) ven los partidos.",
+    "source": "Instagram @foco_gooners; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "arsenal-foco-gooners-horse-dragon",
+    "name": "FoCo Gooners (Horse & Dragon Brewing)",
+    "venue": "fortcollins-horse-dragon",
+    "venueName": "Horse & Dragon Brewing",
+    "city": "Fort Collins",
+    "zone": "Fort Collins",
+    "address": "Horse & Dragon Brewing, 124 Racquette Dr, Fort Collins, CO 80524",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.58968,
+    "lng": -105.0456,
+    "maps": "https://maps.google.com/?q=Horse+%26+Dragon+Brewing+124+Racquette+Dr+Fort+Collins",
+    "instagram": "@foco_gooners",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "FoCo Gooners, Arsenal supporters club in Fort Collins. Derby day at Horse & Dragon Brewing: Arsenal vs Manchester United on Sun 20 Dec 2026, kick-off 9:30 AM (Fort Collins time).",
+    "notesEs": "FoCo Gooners, peña del Arsenal en Fort Collins. Día de derbi en Horse & Dragon Brewing: Arsenal - Manchester United el domingo 20 de diciembre de 2026, a las 9:30 (hora de Fort Collins).",
+    "source": "Instagram @foco_gooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "greensboro-kickback-jacks-battleground",
+    "name": "Kickback Jack's (Battleground Ave)",
+    "venue": "greensboro-kickback-jacks-battleground",
+    "venueName": "Kickback Jack's",
+    "city": "Greensboro",
+    "zone": "Lake Daniel",
+    "address": "Kickback Jack's, 1600 Battleground Ave, Greensboro, NC 27408",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 36.08982,
+    "lng": -79.80972,
+    "maps": "https://maps.google.com/?q=Kickback+Jack%27s+1600+Battleground+Ave+Greensboro",
+    "tags": [
+      "nfl",
+      "sports bar"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Sports bar and grill in Greensboro, home of the Niner Empire North Carolina Triad Chapter (49ers) watch parties.",
+    "notesEs": "Bar deportivo y grill en Greensboro, donde la Niner Empire North Carolina Triad Chapter (49ers) organiza sus watch parties.",
+    "source": "Instagram @theninerempire; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "niners-greensboro-niner-empire-triad-kickback-jacks",
+    "name": "Niner Empire NC Triad Chapter (Kickback Jack's)",
+    "venue": "greensboro-kickback-jacks-battleground",
+    "venueName": "Kickback Jack's",
+    "city": "Greensboro",
+    "zone": "Lake Daniel",
+    "address": "Kickback Jack's, 1600 Battleground Ave, Greensboro, NC 27408",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 36.08982,
+    "lng": -79.80972,
+    "maps": "https://maps.google.com/?q=Kickback+Jack%27s+1600+Battleground+Ave+Greensboro",
+    "instagram": "@theninerempire",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "Niner Empire North Carolina Triad Chapter, San Francisco 49ers fan club. Thursday Night Football watch party at Kickback Jack's: 49ers vs Chargers on Thu 17 Dec 2026, 8:00 PM (Greensboro time).",
+    "notesEs": "Niner Empire North Carolina Triad Chapter, peña de los San Francisco 49ers. Watch party del Thursday Night Football en Kickback Jack's: 49ers - Chargers el jueves 17 de diciembre de 2026, a las 20:00 (hora de Greensboro).",
+    "source": "Instagram @theninerempire",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "miami-normans-tavern",
+    "name": "Norman's Tavern",
+    "venue": "miami-normans-tavern",
+    "venueName": "Norman's Tavern",
+    "city": "Miami",
+    "zone": "Miami Beach (North Beach)",
+    "address": "Norman's Tavern, 6770 Collins Ave, Miami Beach, FL 33141",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 25.85181,
+    "lng": -80.1205,
+    "maps": "https://maps.google.com/?q=Norman%27s+Tavern+6770+Collins+Ave+Miami+Beach",
+    "instagram": "@normanstavern",
+    "tags": [
+      "sports bar"
+    ],
+    "bestFor": "Sports on TV",
+    "notes": "Sports bar and restaurant in Miami Beach since 1970. Home of the Lazio Club Miami match days.",
+    "notesEs": "Bar deportivo y restaurante en Miami Beach desde 1970. Aquí ve los partidos el Lazio Club Miami.",
+    "source": "Instagram @normanstavern, @lazio_club_miami; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-18|Frosinone|Lazio"
+    ]
+  },
+  {
+    "id": "lazio-club-miami-normans-tavern",
+    "name": "Lazio Club Miami (Norman's Tavern)",
+    "venue": "miami-normans-tavern",
+    "venueName": "Norman's Tavern",
+    "city": "Miami",
+    "zone": "Miami Beach (North Beach)",
+    "address": "Norman's Tavern, 6770 Collins Ave, Miami Beach, FL 33141",
+    "sports": [
+      "football"
+    ],
+    "lat": 25.85181,
+    "lng": -80.1205,
+    "maps": "https://maps.google.com/?q=Norman%27s+Tavern+6770+Collins+Ave+Miami+Beach",
+    "instagram": "@lazio_club_miami",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Lazio matches",
+    "notes": "Lazio Club Miami, S.S. Lazio supporters club. Watch party at Norman's Tavern: Frosinone vs Lazio on Fri 18 Dec 2026, 12:30 PM (Miami time); Laziali visiting Miami welcome.",
+    "notesEs": "Lazio Club Miami, peña de la S.S. Lazio. Quedada en Norman's Tavern: Frosinone - Lazio el viernes 18 de diciembre de 2026, a las 12:30 (hora de Miami); bienvenidos también los laziales de vacaciones en Miami.",
+    "source": "Instagram @lazio_club_miami",
+    "isPena": true,
+    "team": "Lazio",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Frosinone|Lazio"
     ]
   }
 ]
