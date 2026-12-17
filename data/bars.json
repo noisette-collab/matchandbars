@@ -6478,14 +6478,14 @@
     "name": "The O2 Sports Bar",
     "city": "London",
     "zone": "Greenwich",
-    "address": "Peninsula Square",
+    "address": "Peninsula Square, London SE10 0DX, UK",
     "sports": [
       "football",
       "cricket",
       "nfl"
     ],
-    "lat": 51.503,
-    "lng": 0.0032,
+    "lat": 51.50415,
+    "lng": 0.00333,
     "maps": "https://maps.google.com/?q=The+O2+Sports+Bar+Peninsula+Square+London",
     "tags": [
       "football",
@@ -7829,8 +7829,8 @@
       "cricket",
       "nfl"
     ],
-    "lat": 53.3398,
-    "lng": -6.2612,
+    "lat": 53.3401,
+    "lng": -6.26161,
     "maps": "https://maps.google.com/?q=Sinnotts+Bar+South+King+Street+Dublin",
     "tags": [
       "football",
@@ -8388,13 +8388,13 @@
     "name": "The Cork & Company",
     "city": "Lisbon",
     "zone": "Chiado",
-    "address": "Rua Nova da Trindade",
+    "address": "R. das Salgadeiras 6, 1200-396 Lisboa, Portugal",
     "sports": [
       "football",
       "rugby"
     ],
-    "lat": 38.7108,
-    "lng": -9.1425,
+    "lat": 38.71103,
+    "lng": -9.14399,
     "maps": "https://maps.google.com/?q=The+Cork+&+Company+Rua+Nova+da+Trindade+Lisbon",
     "tags": [
       "football",
@@ -9229,12 +9229,12 @@
     "name": "Temple Bar Avinyó",
     "city": "Barcelona",
     "zone": "El Gòtic",
-    "address": "Carrer d'Avinyó",
+    "address": "Carrer d'Avinyó, 9, Ciutat Vella, 08002 Barcelona, Spain",
     "sports": [
       "football"
     ],
-    "lat": 41.3801,
-    "lng": 2.1768,
+    "lat": 41.38134,
+    "lng": 2.17634,
     "maps": "https://maps.google.com/?q=Temple+Bar+Avinyo+Barcelona",
     "tags": [
       "football"
@@ -9700,7 +9700,7 @@
     "name": "Peña Barcelonista PSV Almadén de la Plata",
     "city": "Sevilla",
     "zone": "Almadén de la Plata",
-    "address": "Almadén de la Plata",
+    "address": "C. Huerta del Pilar, S / N, 41420 Almadén de la Plata, Sevilla, Spain",
     "sports": [
       "football"
     ],
@@ -9809,13 +9809,12 @@
     "isPena": true,
     "team": "Real Madrid",
     "zone": "Paris",
-    "address": "Paris",
+    "address": "Au Pot de Rome, 101 Rue de Rome, 75017 Paris, France",
     "sports": [
       "football"
     ],
-    "lat": 48.86,
-    "lng": 2.35,
-    "approx": true,
+    "lat": 48.88388,
+    "lng": 2.31843,
     "maps": "https://maps.google.com/?q=Paris",
     "tags": [
       "football",
@@ -11266,13 +11265,12 @@
     "name": "Penya Barcelonista Japan",
     "city": "Tokyo",
     "zone": "Tokyo",
-    "address": "Tokyo",
+    "address": "Japan, 〒150-0047 Tokyo, Shibuya, Kamiyamachō, 11−１７ 日興パレス渋谷504号室",
     "sports": [
       "football"
     ],
-    "lat": 35.68,
-    "lng": 139.69,
-    "approx": true,
+    "lat": 35.66368,
+    "lng": 139.69389,
     "maps": "https://maps.google.com/?q=Tokyo",
     "tags": [
       "football",
@@ -11650,12 +11648,12 @@
     "name": "Champions Sportsbar",
     "city": "Frankfurt",
     "zone": "Sachsenhausen",
-    "address": "Near Schweizer Platz",
+    "address": "Champions, Hamburger Allee 2, 60486 Frankfurt am Main, Germany",
     "sports": [
       "football"
     ],
-    "lat": 50.1025,
-    "lng": 8.685,
+    "lat": 50.11465,
+    "lng": 8.65064,
     "maps": "https://maps.google.com/?q=Champions+Sportsbar+Frankfurt",
     "tags": [
       "football"
@@ -11778,12 +11776,12 @@
     "name": "O'Reilly's Düsseldorf",
     "city": "Düsseldorf",
     "zone": "City Centre",
-    "address": "Near Hauptbahnhof",
+    "address": "Mutter-Ey-Straße 1, 40213 Düsseldorf-Stadtbezirk 1, Germany",
     "sports": [
       "football"
     ],
-    "lat": 51.22,
-    "lng": 6.7945,
+    "lat": 51.22711,
+    "lng": 6.7755,
     "maps": "https://maps.google.com/?q=O'Reilly's+Düsseldorf",
     "tags": [
       "football"
@@ -11923,12 +11921,12 @@
     "name": "Penya Blaugrana de Guadalajara",
     "city": "Guadalajara",
     "zone": "Spain",
-    "address": "Guadalajara, Spain",
+    "address": "C. del Chorrón, 19002 Guadalajara, Spain",
     "sports": [
       "football"
     ],
-    "lat": 40.6333,
-    "lng": -3.1667,
+    "lat": 40.6313,
+    "lng": -3.16026,
     "maps": "https://maps.google.com/?q=Penya+Blaugrana+de+Guadalajara+Guadalajara",
     "tags": [
       "football",
@@ -12128,12 +12126,12 @@
     "name": "Madridistas NYC",
     "city": "New York",
     "zone": "USA",
-    "address": "New York, USA",
+    "address": "27 W 35th St, New York, NY 10018, USA",
     "sports": [
       "football"
     ],
-    "lat": 40.7282,
-    "lng": -73.9942,
+    "lat": 40.74987,
+    "lng": -73.98536,
     "maps": "https://maps.google.com/?q=Madridistas+NYC+New York",
     "tags": [
       "football",
@@ -12206,12 +12204,12 @@
     "name": "Peña Madridista Filipinas",
     "city": "Manila",
     "zone": "Philippines",
-    "address": "Manila, Philippines",
+    "address": "36 Imperial, Quezon City, Metro Manila, Philippines",
     "sports": [
       "football"
     ],
-    "lat": 14.5995,
-    "lng": 120.9842,
+    "lat": 14.62479,
+    "lng": 121.0527,
     "maps": "https://maps.google.com/?q=Peña+Madridista+Filipinas+Manila",
     "tags": [
       "football",
@@ -13435,13 +13433,12 @@
     "name": "Peña Madridista Miami",
     "city": "Miami",
     "zone": "Miami, USA",
-    "address": "Miami, USA",
+    "address": "919 Brickell Ave, Miami, FL 33131, USA",
     "sports": [
       "football"
     ],
-    "lat": 25.762,
-    "lng": -80.192,
-    "approx": true,
+    "lat": 25.76513,
+    "lng": -80.19063,
     "maps": "https://maps.google.com/?q=Peña+Madridista+Miami+Miami",
     "tags": [
       "football",
@@ -14172,12 +14169,12 @@
     "name": "Shamrock Storehouse",
     "city": "Vancouver",
     "zone": "Canada",
-    "address": "Vancouver, BC, Canada",
+    "address": "1184 Denman St #102, Vancouver, BC V6G 2M9, Canada",
     "sports": [
       "football"
     ],
-    "lat": 49.2827,
-    "lng": -123.1207,
+    "lat": 49.28738,
+    "lng": -123.14136,
     "maps": "https://maps.google.com/?q=Shamrock+Storehouse+Vancouver",
     "tags": [
       "football",
@@ -14446,7 +14443,7 @@
     "name": "Peña Barcelonista de Cienfuegos",
     "city": "Cienfuegos",
     "zone": "Cuba",
-    "address": "Cienfuegos, Cuba (meet at Benny Moré)",
+    "address": "4GWW+RV2, Cienfuegos, Cuba",
     "sports": [
       "football"
     ],
@@ -14473,11 +14470,11 @@
     "name": "Penya Barcelonista Manerbio BS",
     "city": "Manerbio",
     "zone": "Brescia, Italy",
-    "address": "Manerbio, Brescia, Italy",
+    "address": "Via Piave, 20, 25025 Manerbio BS, Italy",
     "sports": [
       "football"
     ],
-    "lat": 45.35191,
+    "lat": 45.3519,
     "lng": 10.14129,
     "maps": "https://maps.google.com/?q=Manerbio+Brescia+Italy",
     "tags": [
@@ -18955,12 +18952,12 @@
     "venueName": "Kopi Nako Bogor Selatan",
     "city": "Bogor",
     "zone": "Bogor Selatan",
-    "address": "Kopi Nako Bogor Selatan, Batu Tulis, Bogor Selatan, Bogor, West Java, Indonesia",
+    "address": "Jl. Kp. Wates, RT.003/RW.005, Cibanon, Kec. Sukaraja, Kabupaten Bogor, Jawa Barat 16710, Indonesia",
     "sports": [
       "football"
     ],
-    "lat": -6.62324,
-    "lng": 106.809,
+    "lat": -6.61803,
+    "lng": 106.83461,
     "maps": "https://maps.google.com/?q=Kopi+Nako+Batu+Tulis+Bogor+Selatan",
     "tags": [
       "football",
@@ -19065,12 +19062,12 @@
     "venueName": "Kopi Nako Bogor Selatan",
     "city": "Bogor",
     "zone": "Bogor Selatan",
-    "address": "Kopi Nako Bogor Selatan, Batu Tulis, Bogor Selatan, Bogor, West Java, Indonesia",
+    "address": "Jl. Kp. Wates, RT.003/RW.005, Cibanon, Kec. Sukaraja, Kabupaten Bogor, Jawa Barat 16710, Indonesia",
     "sports": [
       "football"
     ],
-    "lat": -6.62324,
-    "lng": 106.809,
+    "lat": -6.61803,
+    "lng": 106.83461,
     "maps": "https://maps.google.com/?q=Kopi+Nako+Batu+Tulis+Bogor+Selatan",
     "tags": [
       "football",
@@ -24535,9 +24532,8 @@
     "zone": "Camargo",
     "address": "C.C. Bahía Real, Calle Enrique Gran, 2, 39600 Maliaño (Camargo)",
     "sports": ["football"],
-    "lat": 43.42418,
-    "lng": -3.83857,
-    "approx": true,
+    "lat": 43.42634,
+    "lng": -3.84021,
     "maps": "https://maps.google.com/?q=Pause%26Play+Bah%C3%ADa+Real+C.C.+Bah%C3%ADa+Real,+Calle+Enrique+Gran,+2,+39600+Malia%C3%B1o+",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -30279,12 +30275,12 @@
     "name": "Linekers Bar",
     "city": "Playa de las Américas",
     "zone": "Canary Islands",
-    "address": "Centro Comercial Starco, Avenida Rafael Puig, Playa de las Américas",
+    "address": "Av. Arquitecto Gómez Cuesta, 38660 Arona, Santa Cruz de Tenerife, Spain",
     "sports": [
       "football"
     ],
-    "lat": 28.06546,
-    "lng": -16.73042,
+    "lat": 28.0655,
+    "lng": -16.73038,
     "maps": "https://maps.google.com/?q=Linekers+Bar+Centro+Comercial+Starco,+Avenida+Rafael+Puig,+Playa+de+las+Am%C3%A9ricas",
     "tags": [
       "football",
@@ -30323,7 +30319,7 @@
     "name": "Yolo Sports Bar Playa de las Américas",
     "city": "Playa de las Américas",
     "zone": "Canary Islands",
-    "address": "Playa de las Américas, Arona. Dirección exacta pendiente de confirmar",
+    "address": "C. Noelia Afonso Cabrera, 38660 Playa de las Américas, Santa Cruz de Tenerife, Spain",
     "sports": [
       "football"
     ],
@@ -30433,7 +30429,7 @@
     "name": "The Horseshoe La Herradura",
     "city": "Adeje",
     "zone": "Canary Islands",
-    "address": "Playa Paraíso, Adeje",
+    "address": "Av. Adeje 300, Loc 3/4, 38678 Santa Cruz de Tenerife, Spain",
     "sports": [
       "football"
     ],
@@ -30455,12 +30451,12 @@
     "name": "The Heath",
     "city": "Costa Adeje",
     "zone": "Canary Islands",
-    "address": "Costa Adeje, Tenerife. Dirección exacta pendiente de confirmar",
+    "address": "C. Helsinki, 22, 38679 Costa Adeje, Santa Cruz de Tenerife, Spain",
     "sports": [
       "football"
     ],
-    "lat": 28.09196,
-    "lng": -16.73019,
+    "lat": 28.09182,
+    "lng": -16.73025,
     "maps": "https://maps.google.com/?q=The+Heath+Costa+Adeje,+Tenerife.+Direcci%C3%B3n+exacta+pendiente+de+confirmar",
     "tags": [
       "football",
@@ -30483,7 +30479,6 @@
     ],
     "lat": 28.02957,
     "lng": -16.6014,
-    "approx": true,
     "maps": "https://maps.google.com/?q=The+Spoons+Oasis,+Golf+del+Sur,+38639,+Tenerife",
     "tags": [
       "football",
@@ -30500,7 +30495,7 @@
     "name": "Grandee O'Donnells",
     "city": "Golf del Sur",
     "zone": "Canary Islands",
-    "address": "Avenida J. M. Galván Bello, s/n, Oasis del Sur, Golf del Sur",
+    "address": "Av. J.M. Galván Bello, s/n, 38639 Oasis del Sur, Santa Cruz de Tenerife, Spain",
     "sports": [
       "football"
     ],
@@ -30566,13 +30561,12 @@
     "name": "Sport Bar Cervecería",
     "city": "Costa Adeje",
     "zone": "Canary Islands",
-    "address": "Costa Adeje, Tenerife. Dirección exacta pendiente",
+    "address": "38679 Costa Adeje, Santa Cruz de Tenerife, Spain",
     "sports": [
       "football"
     ],
     "lat": 28.0931,
     "lng": -16.74674,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Sport+Bar+Cervecer%C3%ADa+Costa+Adeje,+Tenerife.+Direcci%C3%B3n+exacta+pendiente",
     "tags": [
       "football",
@@ -30589,12 +30583,12 @@
     "name": "Yordy's Sports Bar",
     "city": "Arona",
     "zone": "Canary Islands",
-    "address": "Arona, Tenerife. Dirección exacta pendiente",
+    "address": "CC Veronicas 3, Av. Rafael Puig Lluvina, 7, 38650 Arona, Santa Cruz de Tenerife, Spain",
     "sports": [
       "football"
     ],
     "lat": 28.06533,
-    "lng": -16.73189,
+    "lng": -16.73196,
     "maps": "https://maps.google.com/?q=Yordy's+Sports+Bar+Arona,+Tenerife.+Direcci%C3%B3n+exacta+pendiente",
     "tags": [
       "football",
@@ -30634,12 +30628,12 @@
     "name": "Hard Rock Cafe Tenerife",
     "city": "Playa de las Américas",
     "zone": "Canary Islands",
-    "address": "Pirámide de Arona, Avenida de las Américas, s/n, Playa de las Américas",
+    "address": "Pirámide de Arona, Av. las Américas, s/n, 38660 Playa de las Américas, Santa Cruz de Tenerife, Spain",
     "sports": [
       "football"
     ],
-    "lat": 28.05456,
-    "lng": -16.73121,
+    "lat": 28.05477,
+    "lng": -16.73116,
     "maps": "https://maps.google.com/?q=Hard+Rock+Cafe+Tenerife+Pir%C3%A1mide+de+Arona,+Avenida+de+las+Am%C3%A9ricas,+s%2Fn,+Playa+de+las+Am%C3%A9ricas",
     "tags": [
       "football",
@@ -30990,9 +30984,8 @@
     "sports": [
       "football"
     ],
-    "lat": 27.75177,
-    "lng": -15.57589,
-    "approx": true,
+    "lat": 27.75172,
+    "lng": -15.57569,
     "maps": "https://maps.google.com/?q=Sports+Bar+Game+On+Avenida+de+Francia,+Playa+del+Ingl%C3%A9s,+35100+Maspalomas",
     "tags": [
       "football",
@@ -31097,7 +31090,7 @@
     "name": "The Shamrock Irish Bar",
     "city": "Puerto del Carmen",
     "zone": "Canary Islands",
-    "address": "Puerto Viejo, zona del casco antiguo de Puerto del Carmen",
+    "address": "C. Roque Nublo, 11, 35510 Puerto del Carmen, Las Palmas, Spain",
     "sports": [
       "football"
     ],
@@ -31125,7 +31118,6 @@
     ],
     "lat": 28.92008,
     "lng": -13.64502,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Bar+67+Avenida+de+las+Playas,+Puerto+del+Carmen,+35510",
     "tags": [
       "football",
@@ -31187,7 +31179,7 @@
     "name": "The Irish Viking",
     "city": "Puerto del Carmen",
     "zone": "Canary Islands",
-    "address": "Puerto del Carmen, zona de New Town, Lanzarote",
+    "address": "C. Doramas, 8, 35510 Tías, Las Palmas, Spain",
     "sports": [
       "football"
     ],
@@ -31231,7 +31223,7 @@
     "name": "The Upper Deck",
     "city": "Puerto del Carmen",
     "zone": "Canary Islands",
-    "address": "Puerto del Carmen, Lanzarote",
+    "address": "Av. de las Playas, 43, 35510 Puerto del Carmen, Las Palmas, Spain",
     "sports": [
       "football"
     ],
@@ -31257,9 +31249,8 @@
     "sports": [
       "football"
     ],
-    "lat": 28.85906,
-    "lng": -13.83642,
-    "approx": true,
+    "lat": 28.85877,
+    "lng": -13.83635,
     "maps": "https://maps.google.com/?q=The+Irish+Anvil+Centro+Comercial+Punta+Limones,+local+31,+35580+Playa+Blanca",
     "tags": [
       "football",
@@ -31343,7 +31334,7 @@
     "name": "Mallorca Sports Bar",
     "city": "Palma de Mallorca",
     "zone": "Balearic Islands",
-    "address": "Estadi Mallorca Son Moix, Camí dels Reis, s/n, Palma",
+    "address": "Camí dels Reis, S.N, Ponent, 07011 Palma, Illes Balears, Spain",
     "sports": [
       "football"
     ],
@@ -31563,13 +31554,12 @@
     "name": "Mucky O'Marras",
     "city": "Alcúdia",
     "zone": "Balearic Islands",
-    "address": "Avenida Pere Mas i Reus, Puerto de Alcúdia",
+    "address": "Av. Pere Mas i Reus, 07400 Alcúdia, Illes Balears, Spain",
     "sports": [
       "football"
     ],
     "lat": 39.83188,
-    "lng": 3.11367,
-    "approx": true,
+    "lng": 3.11366,
     "maps": "https://maps.google.com/?q=Mucky+O'Marras+Avenida+Pere+Mas+i+Reus,+Puerto+de+Alc%C3%BAdia",
     "tags": [
       "football",
@@ -31719,13 +31709,12 @@
     "name": "Pub Carabel",
     "city": "Cala Ferrera",
     "zone": "Balearic Islands",
-    "address": "Avenida Cala d'Or, Cala Ferrera, Felanitx",
+    "address": "Av. Cala d'Or, 07669 Cala Ferrera, Illes Balears, Spain",
     "sports": [
       "football"
     ],
     "lat": 39.37944,
     "lng": 3.23728,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Pub+Carabel+Avenida+Cala+d'Or,+Cala+Ferrera,+Felanitx",
     "tags": [
       "football",
@@ -31786,7 +31775,7 @@
     "name": "The Port Pub",
     "city": "Cala d'Or",
     "zone": "Balearic Islands",
-    "address": "Marina de Cala d'Or",
+    "address": "Carrer del Port Petit, 101, 07660 Cala d'Or, Illes Balears, Spain",
     "sports": [
       "football"
     ],
@@ -31880,7 +31869,6 @@
     ],
     "lat": 39.36419,
     "lng": 3.22487,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Bogart+Music+Bar+Cala+d'Or,+c%C3%B3digo+postal+07660.+Direcci%C3%B3n+exacta+pendiente",
     "tags": [
       "football",
@@ -31919,13 +31907,12 @@
     "name": "Cafeteria Las Palmas",
     "city": "Cala d'Or",
     "zone": "Balearic Islands",
-    "address": "Carrer dels Ravells, Cala d'Or",
+    "address": "Carrer dels Ravells, 07660 Santanyí, Illes Balears, Spain",
     "sports": [
       "football"
     ],
     "lat": 39.37451,
     "lng": 3.23231,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Cafeteria+Las+Palmas+Carrer+dels+Ravells,+Cala+d'Or",
     "tags": [
       "football",
@@ -31942,7 +31929,7 @@
     "name": "Jolly Roger Pub",
     "city": "Cala d'Or",
     "zone": "Balearic Islands",
-    "address": "Marina de Cala d'Or",
+    "address": "Carrer d'en Perico Pomar, 4, 07660 Santanyí, Illes Balears, Spain",
     "sports": [
       "football"
     ],
@@ -31964,13 +31951,12 @@
     "name": "Bobo's Cafe Bar",
     "city": "Cala d'Or",
     "zone": "Balearic Islands",
-    "address": "Centro de Cala d'Or",
+    "address": "Av. de Bèlgica, 07660 Cala Do'r, Illes Balears, Spain",
     "sports": [
       "football"
     ],
     "lat": 39.3734,
     "lng": 3.22891,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Bobo's+Cafe+Bar+Centro+de+Cala+d'Or",
     "tags": [
       "football",
@@ -32031,7 +32017,7 @@
     "name": "Highlander Scottish Pub",
     "city": "Sant Antoni de Portmany",
     "zone": "Balearic Islands",
-    "address": "Zona West End, Sant Antoni de Portmany",
+    "address": "Carrer de Santa Agnès, 14, 07820 Sant Antoni de Portmany, Illes Balears, Spain",
     "sports": [
       "football"
     ],
@@ -32075,12 +32061,12 @@
     "name": "Es Vermell Cafè",
     "city": "Ibiza",
     "zone": "Balearic Islands",
-    "address": "Ibiza ciudad, zona de la estación central de autobuses",
+    "address": "Carrer del Bisbe Abad y Lasierra, 57, 07800 Eivissa, Illes Balears, Spain",
     "sports": [
       "football"
     ],
-    "lat": 38.91338,
-    "lng": 1.42691,
+    "lat": 38.91337,
+    "lng": 1.42692,
     "maps": "https://maps.google.com/?q=Es+Vermell+Caf%C3%A8+Ibiza+ciudad,+zona+de+la+estaci%C3%B3n+central+de+autobuses",
     "tags": [
       "football",
@@ -32097,7 +32083,7 @@
     "name": "The General Sports Bar",
     "city": "Ibiza",
     "zone": "Balearic Islands",
-    "address": "Ibiza. Dirección exacta pendiente de confirmar",
+    "address": "C. d'Astúries, 19b, 07800 Eivissa, Illes Balears, Spain",
     "sports": [
       "football"
     ],
@@ -32345,7 +32331,6 @@
     ],
     "lat": 36.63155,
     "lng": -4.49387,
-    "approx": true,
     "maps": "https://maps.google.com/?q=The+Irish+Table+Av.+de+Benyamina,+29620+Torremolinos,+M%C3%A1laga",
     "tags": [
       "football",
@@ -32390,7 +32375,6 @@
     ],
     "lat": 36.50464,
     "lng": -4.68015,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Biddy+Mulligan's+Blvd.+de+la+Cala,+29649+La+Cala+de+Mijas,+M%C3%A1laga",
     "tags": [
       "football",
@@ -32633,7 +32617,6 @@
     ],
     "lat": 36.56191,
     "lng": -4.60573,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Fibbers+Irish+Bar+P.%C2%BA+Mar%C3%ADtimo+Rey+de+Espa%C3%B1a,+29640+Fuengirola,+M%C3%A1laga",
     "tags": [
       "football",
@@ -32744,7 +32727,6 @@
     ],
     "lat": 36.46545,
     "lng": -5.03114,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Los+Arcos+Bar+%26+Restaurant+Km+167,+C.+Benavista,+29680+Estepona,+M%C3%A1laga,+Espa%C3%B1a",
     "tags": [
       "football",
@@ -33051,9 +33033,8 @@
     "sports": [
       "football"
     ],
-    "lat": 37.261,
-    "lng": -6.945,
-    "approx": true,
+    "lat": 37.26207,
+    "lng": -6.95314,
     "maps": "https://maps.google.com/?q=Sport+Caf%C3%A9+Catedral+Paseo+de+la+Independencia,+23.+21002,+Huelva.",
     "tags": [
       "football",
@@ -33142,7 +33123,6 @@
     ],
     "lat": 36.53435,
     "lng": -6.29641,
-    "approx": true,
     "maps": "https://maps.google.com/?q=O'Connell's+Irish+Pub+Pl.+San+Francisco,+11004+C%C3%A1diz",
     "tags": [
       "football",
@@ -33427,9 +33407,8 @@
     "sports": [
       "football"
     ],
-    "lat": 38.70728,
-    "lng": -9.13636,
-    "approx": true,
+    "lat": 38.70846,
+    "lng": -9.13567,
     "maps": "https://maps.google.com/?q=Museo+de+la+Cerveza+Terreiro+do+Pa%C3%A7o+%E2%80%93+Ala+Nascente+n%C2%BA+62+a+65,+1100-148+Lisboa,+Portugal",
     "tags": [
       "football",
@@ -34068,7 +34047,6 @@
     ],
     "lat": 37.08415,
     "lng": -8.25959,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Arte+Bar+Rua+do+Cerro+Grande,+C.C.+Corpo+Sul,+Fr.+B,+8200-108+Albufeira",
     "tags": [
       "football",
@@ -34089,9 +34067,8 @@
     "sports": [
       "football"
     ],
-    "lat": 37.089,
-    "lng": -8.25,
-    "approx": true,
+    "lat": 37.08501,
+    "lng": -8.26852,
     "maps": "https://maps.google.com/?q=Sharky's+Bar+Marina+de+Albufeira,,+Passeio+do+Ouro+-+Lote+1,+Loja+5,+8200-371+Albufeira",
     "tags": [
       "football",
@@ -34290,7 +34267,6 @@
     ],
     "lat": 37.0785,
     "lng": -8.12202,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Hole+in+One+Pub+%28Vilamoura%29+Marina+de+Vilamoura,+8125-403+Loul%C3%A9",
     "tags": [
       "football",
@@ -34512,7 +34488,6 @@
     ],
     "lat": 37.10052,
     "lng": -8.22768,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Erin's+Isle+R.+do+Parque,+8200-291+Albufeira",
     "tags": [
       "football",
@@ -34709,9 +34684,8 @@
     "sports": [
       "football"
     ],
-    "lat": 37.04902,
-    "lng": -8.06506,
-    "approx": true,
+    "lat": 37.04915,
+    "lng": -8.06532,
     "maps": "https://maps.google.com/?q=The+Wolf+Pra%C3%A7a+Vale+do+Lobo,+Vale+do+Lobo,+8135-034+Almancil,+Portugal",
     "tags": [
       "football",
@@ -34776,9 +34750,8 @@
     "sports": [
       "football"
     ],
-    "lat": 37.74164,
-    "lng": -25.65752,
-    "approx": true,
+    "lat": 37.74176,
+    "lng": -25.65814,
     "maps": "https://maps.google.com/?q=Fullhouse+Sports+Bar+Edif%C3%ADcio+Azor+Hotel,+Avenida+Doutor+Jo%C3%A3o+Bosco+Mota+Amaral,+6,+9500-767+Ponta+Delgada",
     "tags": [
       "football",
