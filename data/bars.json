@@ -9624,33 +9624,6 @@
     "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
   },
   {
-    "id": "palma-indi",
-    "name": "Penya Blaugrana Sa Indioteria",
-    "city": "Palma de Mallorca",
-    "zone": "Sa Indioteria",
-    "address": "Sa Indioteria",
-    "sports": [
-      "football"
-    ],
-    "lat": 39.605751,
-    "lng": 2.67865,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Sa+Indioteria+Palma",
-    "tags": [
-      "football",
-      "barca"
-    ],
-    "club": "barca",
-    "bestFor": "Barça",
-    "notes": "FC Barcelona penya in Palma. Founded in 2002. Website pbsaindioteria.wixsite.com",
-    "notesEs": "Penya del FC Barcelona en Palma. Fundada en 2002. Web pbsaindioteria.wixsite.com",
-    "source": "Penya",
-    "web": "https://pbsaindioteria.wixsite.com",
-    "isPena": true,
-    "team": "Barcelona",
-    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
-  },
-  {
     "id": "sev-utrera",
     "name": "Peña Barcelonista de Utrera",
     "city": "Sevilla",
@@ -9838,13 +9811,12 @@
     "isPena": true,
     "team": "Real Madrid",
     "zone": "Valencia",
-    "address": "Valencia",
+    "address": "C/ Vall d'Albaida, 4 bajo, 46920 Mislata, Valencia",
     "sports": [
       "football"
     ],
-    "lat": 39.47,
-    "lng": -0.37,
-    "approx": true,
+    "lat": 39.47219,
+    "lng": -0.42166,
     "maps": "https://maps.google.com/?q=Valencia",
     "tags": [
       "football",
@@ -9911,13 +9883,12 @@
     "isPena": true,
     "team": "Real Madrid",
     "zone": "Madrid",
-    "address": "Madrid",
+    "address": "Cercado del Arroyo, 4, 28420 Galapagar, Madrid",
     "sports": [
       "football"
     ],
-    "lat": 40.41,
-    "lng": -3.69,
-    "approx": true,
+    "lat": 40.5854,
+    "lng": -3.99987,
     "maps": "https://maps.google.com/?q=Madrid",
     "tags": [
       "football",
@@ -9973,31 +9944,6 @@
     "club": "madrid",
     "bestFor": "Real Madrid",
     "notes": "Official Real Madrid supporters club (peña) in Madrid.",
-    "source": "Real Madrid"
-  },
-  {
-    "id": "mad-getafe",
-    "name": "Peña Madridista Getafe",
-    "city": "Madrid",
-    "isPena": true,
-    "team": "Real Madrid",
-    "zone": "Getafe",
-    "address": "Getafe",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.3,
-    "lng": -3.73,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Getafe",
-    "tags": [
-      "football",
-      "madrid"
-    ],
-    "club": "madrid",
-    "bestFor": "Real Madrid",
-    "notes": "Long-standing Real Madrid supporters club (peña) in Getafe.",
-    "notesEs": "Peña veterana del Real Madrid en Getafe.",
     "source": "Real Madrid"
   },
   {
@@ -10717,56 +10663,6 @@
     "source": "Liverpool FC"
   },
   {
-    "id": "lfc-dublin",
-    "name": "OLSC Dublin",
-    "city": "Dublin",
-    "isPena": true,
-    "team": "Liverpool",
-    "zone": "Dublin",
-    "address": "Dublin",
-    "sports": [
-      "football"
-    ],
-    "lat": 53.35,
-    "lng": -6.26,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Dublin",
-    "tags": [
-      "football",
-      "liverpool"
-    ],
-    "club": "liverpool",
-    "bestFor": "Liverpool",
-    "notes": "Official LFC Supporters Club Dublin.",
-    "notesEs": "Peña oficial del Liverpool en Dublín (LFC Supporters Club).",
-    "source": "Liverpool FC"
-  },
-  {
-    "id": "lfc-amsterdam",
-    "name": "OLSC Amsterdam",
-    "city": "Amsterdam",
-    "isPena": true,
-    "team": "Liverpool",
-    "zone": "Amsterdam",
-    "address": "Amsterdam",
-    "sports": [
-      "football"
-    ],
-    "lat": 52.37,
-    "lng": 4.9,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Amsterdam",
-    "tags": [
-      "football",
-      "liverpool"
-    ],
-    "club": "liverpool",
-    "bestFor": "Liverpool",
-    "notes": "Official LFC Supporters Club Amsterdam.",
-    "notesEs": "Peña oficial del Liverpool en Ámsterdam (LFC Supporters Club).",
-    "source": "Liverpool FC"
-  },
-  {
     "id": "lfc-singapore",
     "name": "OLSC Singapore (Four Points by Sheraton Riverview)",
     "city": "Singapore",
@@ -10789,32 +10685,6 @@
     "notes": "Official LFC Supporters Club Singapore.",
     "notesEs": "Peña oficial del Liverpool en Singapur (LFC Supporters Club).",
     "source": "Liverpool FC"
-  },
-  {
-    "id": "mu-japan",
-    "name": "MUFC Tokyo",
-    "city": "Tokyo",
-    "isPena": true,
-    "team": "Manchester United",
-    "zone": "Tokyo",
-    "address": "Tokyo",
-    "sports": [
-      "football"
-    ],
-    "lat": 35.68,
-    "lng": 139.69,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Tokyo",
-    "tags": [
-      "football",
-      "manutd"
-    ],
-    "club": "manutd",
-    "bestFor": "Manchester United",
-    "notes": "Official Manchester United supporters club Japan.",
-    "notesEs": "Peña oficial del Manchester United en Japón.",
-    "source": "Man United",
-    "web": "https://www.facebook.com/mufctokyo"
   },
   {
     "id": "mu-sydney",
@@ -35364,5 +35234,145 @@
     "confirmedMatches": [
       "2026-12-20|Deportivo|Real Madrid"
     ]
+  },
+  {
+    "id": "athletic-txopo-aspe",
+    "name": "Peña El Txopo",
+    "city": "Aspe",
+    "zone": "Aspe",
+    "address": "C. La Cruz, 4, 03680 Aspe, Alicante",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.34552,
+    "lng": -0.76527,
+    "maps": "https://maps.google.com/?q=Peña+El+Txopo+C.+La+Cruz,+4,+03680+Aspe,+Alicante",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "athletic"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Athletic Club supporters' club in Aspe (Alicante). Confirm fixture with the club.",
+    "notesEs": "Peña del Athletic Club en Aspe (Alicante). Confirma el partido con la peña.",
+    "source": "AupaAthletic",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": true
+  },
+  {
+    "id": "athletic-txopo-sanbi-barakaldo",
+    "name": "Peña Athletic Txopo Sanbi",
+    "city": "Barakaldo",
+    "zone": "Barakaldo",
+    "address": "Degustación Dastaleku, Elexalde, 2, 48902 Barakaldo, Bizkaia",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.29623,
+    "lng": -2.99671,
+    "maps": "https://maps.google.com/?q=Peña+Athletic+Txopo+Sanbi+Degustación+Dastaleku,+Elexalde,+2,+48902+Barakaldo,+Bizkaia",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "athletic"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Athletic Club supporters' club that meets at Degustación Dastaleku in Barakaldo. Phone: 946 035 180.",
+    "notesEs": "Peña del Athletic Club que se reúne en Degustación Dastaleku, en Barakaldo. Teléfono: 946 035 180.",
+    "source": "AupaAthletic",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": true
+  },
+  {
+    "id": "tokyo-footnik-ebisu",
+    "name": "THE FooTNiK Ebisu",
+    "city": "Tokyo",
+    "zone": "Ebisu",
+    "address": "Asahi Bldg. 1F, 1-11-2 Ebisu, Shibuya, Tokyo 150-0013",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.64662,
+    "lng": 139.71145,
+    "maps": "https://maps.google.com/?q=THE+FooTNiK+Ebisu+Asahi+Bldg.+1F,+1-11-2+Ebisu,+Shibuya,+Tokyo+150-0013",
+    "tags": [
+      "football",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "British-style pub a short walk from Ebisu Station that screens live Premier League matches on a projector, with fish and chips and English pies. Reservations accepted. Phone: +81 3-5795-0144.",
+    "notesEs": "Pub de estilo británico a pocos pasos de la estación de Ebisu que proyecta la Premier League en directo, con fish and chips y pasteles ingleses. Admite reservas. Teléfono: +81 3-5795-0144.",
+    "source": "Google Maps",
+    "isPena": false
+  },
+  {
+    "id": "tokyo-footnik-osaki",
+    "name": "The Footnik Osaki",
+    "city": "Tokyo",
+    "zone": "Osaki",
+    "address": "ThinkPark Plaza 1F, 2-1-1 Osaki, Shinagawa, Tokyo 141-0032",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.6186,
+    "lng": 139.72774,
+    "maps": "https://maps.google.com/?q=The+Footnik+Osaki+ThinkPark+Plaza+1F,+2-1-1+Osaki,+Shinagawa,+Tokyo+141-0032",
+    "tags": [
+      "football",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Sports bar with large screens and house-brewed craft beer; group reservations. Phone: +81 50-5485-7726.",
+    "notesEs": "Bar deportivo con pantallas grandes y cerveza artesana propia; admite reservas de grupo. Teléfono: +81 50-5485-7726.",
+    "source": "Google Maps",
+    "isPena": false
+  },
+  {
+    "id": "tokyo-morris-lamb-chop",
+    "name": "Morris Lamb Chop",
+    "city": "Tokyo",
+    "zone": "Shinjuku",
+    "address": "B1, 3-20-8 Shinjuku, Shinjuku City, Tokyo 160-0022",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.69286,
+    "lng": 139.70304,
+    "maps": "https://maps.google.com/?q=Morris+Lamb+Chop+B1,+3-20-8+Shinjuku,+Shinjuku+City,+Tokyo+160-0022",
+    "tags": [
+      "football",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "British-style basement pub that shows Manchester United and Premier League games, with British ales on tap. Phone: +81 3-5341-4038.",
+    "notesEs": "Pub de estilo británico en un sótano que emite los partidos del Manchester United y la Premier League, con cervezas británicas de barril. Teléfono: +81 3-5341-4038.",
+    "source": "Google Maps",
+    "isPena": false
+  },
+  {
+    "id": "tokyo-man-in-the-moon",
+    "name": "Man In The Moon Irish Pub",
+    "city": "Tokyo",
+    "zone": "Shinbashi",
+    "address": "TKK 2nd Shinbashi Bldg. 1F, 3-15-4 Shinbashi, Minato City, Tokyo 105-0004",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.66538,
+    "lng": 139.75617,
+    "maps": "https://maps.google.com/?q=Man+In+The+Moon+Irish+Pub+TKK+2nd+Shinbashi+Bldg.+1F,+3-15-4+Shinbashi,+Minato+City,+Tokyo+105-0004",
+    "tags": [
+      "football",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Irish pub in Shinbashi listed among Tokyo pubs showing Premier League matches.",
+    "notesEs": "Pub irlandés en Shinbashi que figura entre los pubs de Tokio que emiten la Premier League.",
+    "source": "Google Maps",
+    "isPena": false
   }
 ]

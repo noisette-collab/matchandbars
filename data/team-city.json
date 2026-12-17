@@ -3,7 +3,7 @@
     "team": "Real Madrid",
     "city": "Madrid",
     "page": "realmadrid-in-madrid.html",
-    "clubs": 18
+    "clubs": 17
   },
   {
     "team": "Barcelona",
@@ -371,15 +371,15 @@
   },
   {
     "team": "Barcelona",
-    "city": "Palma de Mallorca",
-    "page": "barca-in-palma-de-mallorca.html",
+    "city": "Paris",
+    "page": "barca-in-paris.html",
     "clubs": 1,
     "noindex": true
   },
   {
     "team": "Barcelona",
-    "city": "Paris",
-    "page": "barca-in-paris.html",
+    "city": "Tokyo",
+    "page": "barca-in-tokyo.html",
     "clubs": 1,
     "noindex": true
   },
@@ -450,6 +450,13 @@
     "team": "Bayern",
     "city": "San Francisco",
     "page": "bayern-in-san-francisco.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Bayern",
+    "city": "Tokyo",
+    "page": "bayern-in-tokyo.html",
     "clubs": 1,
     "noindex": true
   },
@@ -553,13 +560,6 @@
   },
   {
     "team": "Liverpool",
-    "city": "Amsterdam",
-    "page": "liverpool-in-amsterdam.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Liverpool",
     "city": "Benidorm",
     "page": "liverpool-in-benidorm.html",
     "clubs": 1,
@@ -569,13 +569,6 @@
     "team": "Liverpool",
     "city": "Chicago",
     "page": "liverpool-in-chicago.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Liverpool",
-    "city": "Dublin",
-    "page": "liverpool-in-dublin.html",
     "clubs": 1,
     "noindex": true
   },
@@ -618,6 +611,13 @@
     "team": "Liverpool",
     "city": "Munich",
     "page": "liverpool-in-munich.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Tokyo",
+    "page": "liverpool-in-tokyo.html",
     "clubs": 1,
     "noindex": true
   },
@@ -765,6 +765,13 @@
     "team": "Real Madrid",
     "city": "San Francisco",
     "page": "realmadrid-in-san-francisco.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
+    "city": "Tokyo",
+    "page": "realmadrid-in-tokyo.html",
     "clubs": 1,
     "noindex": true
   },
