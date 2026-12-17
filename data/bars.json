@@ -14090,6 +14090,94 @@
     "isPena": false
   },
   {
+    "id": "palamos-ragnarok",
+    "name": "Ragnarok",
+    "city": "Palamós",
+    "zone": "Costa Brava",
+    "address": "Plaça Catalunya, 3, 17230 Palamós",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.84856,
+    "lng": 3.12731,
+    "maps": "https://maps.google.com/?q=Ragnarok+Plaça+Catalunya+3+17230+Palamós",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Bar in Palamós with darts and foosball. Confirm fixture with the venue.",
+    "notesEs": "Bar en Palamós con dardos y futbolín. Confirma el partido con el local.",
+    "source": "Public guides",
+    "isPena": false
+  },
+  {
+    "id": "roses-poker-corner",
+    "name": "El Poker Corner Bar",
+    "city": "Roses",
+    "zone": "Costa Brava",
+    "address": "Av. de Rhode, 193, 17480 Roses",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.26069,
+    "lng": 3.17784,
+    "maps": "https://maps.google.com/?q=El+Poker+Corner+Bar+Av.+de+Rhode+193+Roses",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Bar in Roses. Confirm fixture with the venue.",
+    "notesEs": "Bar en Roses. Confirma el partido con el local.",
+    "source": "Public guides",
+    "isPena": false
+  },
+  {
+    "id": "cadaques-casino",
+    "name": "Bar Casino",
+    "city": "Cadaqués",
+    "zone": "Costa Brava",
+    "address": "Plaça Doctor Trèmols, 1, 17488 Cadaqués",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.28869,
+    "lng": 3.27756,
+    "maps": "https://maps.google.com/?q=Bar+Casino+Plaça+Doctor+Trèmols+1+Cadaqués",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Classic bar in Cadaqués. Confirm fixture with the venue.",
+    "notesEs": "Bar clásico de Cadaqués. Confirma el partido con el local.",
+    "source": "Public guides",
+    "isPena": false
+  },
+  {
+    "id": "cadaques-bar-de-dalt",
+    "name": "Es Bar de Dalt",
+    "city": "Cadaqués",
+    "zone": "Costa Brava",
+    "address": "Carr. de Cap de Creus, 2, 17488 Cadaqués",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.29281,
+    "lng": 3.28069,
+    "maps": "https://maps.google.com/?q=Es+Bar+de+Dalt+Carr.+de+Cap+de+Creus+2+Cadaqués",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Bar and grill with terrace in Cadaqués. Confirm fixture with the venue.",
+    "notesEs": "Bar con terraza y brasa en Cadaqués. Confirma el partido con el local.",
+    "source": "Public guides",
+    "isPena": false
+  },
+  {
     "id": "leeds-shamrock-vancouver",
     "name": "Shamrock Storehouse",
     "city": "Vancouver",
