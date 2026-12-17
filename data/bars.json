@@ -6454,26 +6454,6 @@
     "source": "Public guides"
   },
   {
-    "id": "lon-slug",
-    "name": "Slug & Lettuce West India",
-    "city": "London",
-    "zone": "Canary Wharf",
-    "address": "West India Quay",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.507,
-    "lng": -0.023,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Slug+&+Lettuce+West+India+West+India+Quay+London",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
     "id": "lon-o2",
     "name": "The O2 Sports Bar",
     "city": "London",
@@ -30605,29 +30585,6 @@
     "isPena": false
   },
   {
-    "id": "arona-mcgregors-sports-bar",
-    "name": "McGregors Sports Bar",
-    "city": "Arona",
-    "zone": "Canary Islands",
-    "address": "Arona, Tenerife. Dirección exacta pendiente",
-    "sports": [
-      "football"
-    ],
-    "lat": 28.06559,
-    "lng": -16.73023,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=McGregors+Sports+Bar+Arona,+Tenerife.+Direcci%C3%B3n+exacta+pendiente",
-    "tags": [
-      "football",
-      "sports bar"
-    ],
-    "bestFor": "football",
-    "notes": "Sports bar in Arona. Confirm fixture with the venue.",
-    "notesEs": "Bar deportivo en Arona. Confirma el partido con el local.",
-    "source": "Public guides",
-    "isPena": false
-  },
-  {
     "id": "playa-de-las-a-hard-rock-cafe-tenerife",
     "name": "Hard Rock Cafe Tenerife",
     "city": "Playa de las Américas",
@@ -31160,13 +31117,12 @@
     "name": "The Dubliner Lanzarote",
     "city": "Puerto del Carmen",
     "zone": "Canary Islands",
-    "address": "Puerto del Carmen, Lanzarote. Dirección exacta pendiente de confirmar",
+    "address": "Av. de las Playas (C.C. Marítimo), 35510 Puerto del Carmen, Tías, Lanzarote",
     "sports": [
       "football"
     ],
     "lat": 28.92062,
     "lng": -13.64738,
-    "approx": true,
     "maps": "https://maps.google.com/?q=The+Dubliner+Lanzarote+Puerto+del+Carmen,+Lanzarote.+Direcci%C3%B3n+exacta+pendiente+de+confirmar",
     "tags": [
       "football",
@@ -31315,13 +31271,12 @@
     "name": "Piero's Music Café",
     "city": "Caleta de Fuste",
     "zone": "Canary Islands",
-    "address": "Centro Comercial El Castillo, locales D1-D2, Caleta de Fuste, 35610",
+    "address": "Centro Comercial El Castillo, Local D1-D2, 35610 Caleta de Fuste, Antigua, Fuerteventura",
     "sports": [
       "football"
     ],
-    "lat": 28.39778,
-    "lng": -13.86,
-    "approx": true,
+    "lat": 28.39723,
+    "lng": -13.85964,
     "maps": "https://maps.google.com/?q=Piero's+Music+Caf%C3%A9+Centro+Comercial+El+Castillo,+locales+D1-D2,+Caleta+de+Fuste,+35610",
     "tags": [
       "football",
@@ -31660,29 +31615,6 @@
     "bestFor": "football",
     "notes": "Bar in Can Picafort. Confirm fixture with the venue.",
     "notesEs": "Bar en Can Picafort. Confirma el partido con el local.",
-    "source": "Public guides",
-    "isPena": false
-  },
-  {
-    "id": "cala-millor-sportsman-s-bar",
-    "name": "Sportsman's Bar",
-    "city": "Cala Millor",
-    "zone": "Balearic Islands",
-    "address": "Carrer Platja de Cala Millor, Cala Millor",
-    "sports": [
-      "football"
-    ],
-    "lat": 39.598,
-    "lng": 3.383,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Sportsman's+Bar+Carrer+Platja+de+Cala+Millor,+Cala+Millor",
-    "tags": [
-      "football",
-      "sports bar"
-    ],
-    "bestFor": "football",
-    "notes": "Sports bar in Cala Millor. Confirm fixture with the venue.",
-    "notesEs": "Bar deportivo en Cala Millor. Confirma el partido con el local.",
     "source": "Public guides",
     "isPena": false
   },
@@ -34353,13 +34285,12 @@
     "name": "Oscar's Bar & Kitchen",
     "city": "Vilamoura",
     "zone": "Portugal",
-    "address": "Zona Comercial Vila Sol Vila Sol, 8125-307 Quarteira",
+    "address": "Zona Comercial Vila Sol (Vila Sol Plaza), 8125-307 Quarteira",
     "sports": [
       "football"
     ],
     "lat": 37.08398,
     "lng": -8.08396,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Oscar's+Bar+%26+Kitchen+Zona+Comercial+Vila+Sol+Vila+Sol,+8125-307+Quarteira",
     "tags": [
       "football",
