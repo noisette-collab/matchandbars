@@ -13180,32 +13180,6 @@
     "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-20|Arsenal|Manchester United"]
   },
   {
-    "id": "madrid-22",
-    "name": "Peña Madridista de Bogotá",
-    "city": "Bogotá",
-    "zone": "Bogotá, Colombia",
-    "address": "Bogotá, Colombia",
-    "sports": [
-      "football"
-    ],
-    "lat": 4.711,
-    "lng": -74.072,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+de+Bogotá+Bogotá",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
     "id": "lloret-queen-vic",
     "name": "Queen Vic Terrace Bar",
     "city": "Lloret de Mar",
@@ -14333,43 +14307,17 @@
     "name": "OLSC Oslo",
     "city": "Oslo",
     "zone": "Central",
-    "address": "Oslo",
+    "address": "Andy's Pub, Stortingsgata 8, 0161 Oslo",
     "sports": [
       "football"
     ],
-    "lat": 59.913,
-    "lng": 10.752,
-    "approx": true,
+    "lat": 59.91324,
+    "lng": 10.73742,
     "maps": "https://maps.google.com/?q=OLSC+Oslo",
     "isPena": true,
     "team": "Liverpool",
-    "notes": "Official OLSC Oslo.",
-    "notesEs": "OLSC Oslo oficial.",
-    "source": "Official OLSC",
-    "tags": [
-      "football",
-      "liverpool",
-      "peña"
-    ],
-  "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
-  },
-  {
-    "id": "lfc-stockholm",
-    "name": "OLSC Stockholm",
-    "city": "Stockholm",
-    "zone": "Central",
-    "address": "Stockholm",
-    "sports": [
-      "football"
-    ],
-    "lat": 59.329,
-    "lng": 18.068,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=OLSC+Stockholm",
-    "isPena": true,
-    "team": "Liverpool",
-    "notes": "Official OLSC Stockholm.",
-    "notesEs": "OLSC Stockholm oficial.",
+    "notes": "Liverpool supporters in central Oslo gather at Andy's Pub, which shows live matches on big screens and takes reservations. Phone: +47 22 42 68 46.",
+    "notesEs": "Los aficionados del Liverpool en el centro de Oslo se reúnen en Andy's Pub, que emite los partidos en pantallas grandes y admite reservas. Teléfono: +47 22 42 68 46.",
     "source": "Official OLSC",
     "tags": [
       "football",
@@ -14581,56 +14529,6 @@
   "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
   },
   {
-    "id": "mu-manchester",
-    "name": "Manchester Local MUSC",
-    "city": "Manchester",
-    "zone": "Central",
-    "address": "Manchester",
-    "sports": [
-      "football"
-    ],
-    "lat": 53.48,
-    "lng": -2.242,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=MUSC+Manchester",
-    "isPena": true,
-    "team": "Manchester United",
-    "notes": "Official local MUSC.",
-    "notesEs": "MUSC local oficial.",
-    "source": "Official MUSC",
-    "tags": [
-      "football",
-      "manutd",
-      "peña"
-    ],
-  "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
-  },
-  {
-    "id": "mu-ireland",
-    "name": "Ireland / ROI Clubs",
-    "city": "Dublin",
-    "zone": "Central",
-    "address": "Ireland",
-    "sports": [
-      "football"
-    ],
-    "lat": 53.349,
-    "lng": -6.26,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=MUSC+Ireland",
-    "isPena": true,
-    "team": "Manchester United",
-    "notes": "Official MUSCs in Ireland.",
-    "notesEs": "MUSC oficiales en Irlanda.",
-    "source": "Official MUSC",
-    "tags": [
-      "football",
-      "manutd",
-      "peña"
-    ],
-  "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
-  },
-  {
     "id": "mu-colorado",
     "name": "Colorado MUSC (The British Bulldog)",
     "city": "Denver",
@@ -14655,31 +14553,6 @@
   "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
   },
   {
-    "id": "mu-milwaukee",
-    "name": "USA – Milwaukee MUSC",
-    "city": "Milwaukee",
-    "zone": "Central",
-    "address": "Milwaukee",
-    "sports": [
-      "football"
-    ],
-    "lat": 43.038,
-    "lng": -87.907,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=MUSC+Milwaukee",
-    "isPena": true,
-    "team": "Manchester United",
-    "notes": "Official MUSC Milwaukee.",
-    "notesEs": "MUSC Milwaukee oficial.",
-    "source": "Official MUSC",
-    "tags": [
-      "football",
-      "manutd",
-      "peña"
-    ],
-  "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
-  },
-  {
     "id": "mu-melbourne",
     "name": "Australia – Melbourne MUSC",
     "city": "Melbourne",
@@ -14695,31 +14568,6 @@
     "team": "Manchester United",
     "notes": "Official MUSC Melbourne.",
     "notesEs": "MUSC Melbourne oficial.",
-    "source": "Official MUSC",
-    "tags": [
-      "football",
-      "manutd",
-      "peña"
-    ],
-  "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
-  },
-  {
-    "id": "mu-dubai",
-    "name": "UAE / Dubai MUSC",
-    "city": "Dubai",
-    "zone": "Central",
-    "address": "Dubai",
-    "sports": [
-      "football"
-    ],
-    "lat": 25.204,
-    "lng": 55.27,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=MUSC+Dubai",
-    "isPena": true,
-    "team": "Manchester United",
-    "notes": "Official MUSC Dubai.",
-    "notesEs": "MUSC Dubai oficial.",
     "source": "Official MUSC",
     "tags": [
       "football",
@@ -22988,13 +22836,12 @@
     "name": "Arsenal Iraq Supporters (Café Ajwaa Mariam, Karrada)",
     "city": "Baghdad",
     "zone": "Karrada Mariam",
-    "address": "Café Ajwaa Mariam (كافيه اجواء مريم), Karrada Mariam, near the Salhiya buildings, Baghdad, Iraq",
+    "address": "Restaurant & Café Ajwaa Mariam (مطعم و كافيه اجواء مريم), Karradat Mariam, Al-Salihiya Complex, Al-Hamr Gate, Baghdad",
     "sports": [
       "football"
     ],
-    "lat": 33.310545,
-    "lng": 44.4078433,
-    "approx": true,
+    "lat": 33.32121,
+    "lng": 44.39462,
     "maps": "https://maps.google.com/?q=%D9%83%D8%A7%D9%81%D9%8A%D9%87+%D8%A7%D8%AC%D9%88%D8%A7%D8%A1+%D9%85%D8%B1%D9%8A%D9%85+%D9%83%D8%B1%D8%A7%D8%AF%D8%A9+%D9%85%D8%B1%D9%8A%D9%85+%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
     "instagram": "@arsenaliraq",
     "tags": [
@@ -35129,6 +34976,116 @@
     "bestFor": "Bundesliga",
     "notes": "Sports bar in Mitte that shows Bundesliga matches.",
     "notesEs": "Bar deportivo en Mitte que emite la Bundesliga.",
+    "source": "Google Maps",
+    "isPena": false
+  },
+  {
+    "id": "oslo-andys-pub-frogner",
+    "name": "Andy's Pub Sports Bar",
+    "city": "Oslo",
+    "zone": "Frogner",
+    "address": "Frognerveien 12B, 0263 Oslo",
+    "sports": [
+      "football"
+    ],
+    "lat": 59.91656,
+    "lng": 10.71337,
+    "maps": "https://maps.google.com/?q=Andy's+Pub+Sports+Bar+Frognerveien+12B,+0263+Oslo",
+    "tags": [
+      "football",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Sports bar showing live football. Phone: +47 90 59 27 94.",
+    "notesEs": "Bar deportivo que emite fútbol en directo. Teléfono: +47 90 59 27 94.",
+    "source": "Google Maps",
+    "isPena": false
+  },
+  {
+    "id": "oslo-oreillys",
+    "name": "O'Reillys Irish Pub",
+    "city": "Oslo",
+    "zone": "Grünerløkka",
+    "address": "Markveien 35B, 0554 Oslo",
+    "sports": [
+      "football"
+    ],
+    "lat": 59.92198,
+    "lng": 10.75718,
+    "maps": "https://maps.google.com/?q=O'Reillys+Irish+Pub+Markveien+35B,+0554+Oslo",
+    "tags": [
+      "football",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Irish pub showing live football. Phone: +47 22 37 20 81.",
+    "notesEs": "Pub irlandés que emite fútbol en directo. Teléfono: +47 22 37 20 81.",
+    "source": "Google Maps",
+    "isPena": false
+  },
+  {
+    "id": "sto-auld-dub",
+    "name": "The Auld Dub",
+    "city": "Stockholm",
+    "zone": "Norrmalm",
+    "address": "Holländargatan 1, 111 36 Stockholm",
+    "sports": [
+      "football"
+    ],
+    "lat": 59.33539,
+    "lng": 18.0615,
+    "maps": "https://maps.google.com/?q=The+Auld+Dub+Holländargatan+1,+111+36+Stockholm",
+    "tags": [
+      "football",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Popular football pub for live matches; reservations accepted. Phone: +46 8 679 77 07.",
+    "notesEs": "Pub futbolero popular para ver partidos en directo; admite reservas. Teléfono: +46 8 679 77 07.",
+    "source": "Google Maps",
+    "isPena": false
+  },
+  {
+    "id": "sto-oconnells-gamla-stan",
+    "name": "O'Connell's Irish Pub & Bar Gamla stan",
+    "city": "Stockholm",
+    "zone": "Gamla stan",
+    "address": "Stora Nygatan 21, 111 27 Stockholm",
+    "sports": [
+      "football"
+    ],
+    "lat": 59.32443,
+    "lng": 18.06909,
+    "maps": "https://maps.google.com/?q=O'Connell's+Irish+Pub+&+Bar+Gamla+stan+Stora+Nygatan+21,+111+27+Stockholm",
+    "tags": [
+      "football",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Irish pub in Gamla stan showing live football; reservations accepted. Phone: +46 8 22 30 70.",
+    "notesEs": "Pub irlandés en Gamla stan que emite fútbol en directo; admite reservas. Teléfono: +46 8 22 30 70.",
+    "source": "Google Maps",
+    "isPena": false
+  },
+  {
+    "id": "sto-olearys-tolv",
+    "name": "O'Learys Tolv",
+    "city": "Stockholm",
+    "zone": "Johanneshov",
+    "address": "Arenavägen 69, 121 77 Johanneshov",
+    "sports": [
+      "football"
+    ],
+    "lat": 59.29142,
+    "lng": 18.08316,
+    "maps": "https://maps.google.com/?q=O'Learys+Tolv+Arenavägen+69,+121+77+Johanneshov",
+    "tags": [
+      "football",
+      "premier league"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Large sports bar next to the arenas in Johanneshov; reservations accepted. Phone: +46 20 10 40 00.",
+    "notesEs": "Gran bar deportivo junto a los estadios de Johanneshov; admite reservas. Teléfono: +46 20 10 40 00.",
     "source": "Google Maps",
     "isPena": false
   }
