@@ -191,7 +191,8 @@
     "team": "Everton",
     "city": "Toronto",
     "page": "everton-in-toronto.html",
-    "clubs": 2
+    "clubs": 2,
+    "noindex": true
   },
   {
     "team": "Liverpool",
@@ -434,13 +435,6 @@
     "noindex": true
   },
   {
-    "team": "Bayern",
-    "city": "Toronto",
-    "page": "bayern-in-toronto.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
     "team": "Boca Juniors",
     "city": "Barcelona",
     "page": "boca-in-barcelona.html",
@@ -654,20 +648,6 @@
     "team": "Manchester United",
     "city": "Dublin",
     "page": "manutd-in-dublin.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Manchester United",
-    "city": "Madrid",
-    "page": "manutd-in-madrid.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Manchester United",
-    "city": "Paris",
-    "page": "manutd-in-paris.html",
     "clubs": 1,
     "noindex": true
   },
