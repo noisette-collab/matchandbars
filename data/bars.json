@@ -22751,7 +22751,8 @@
     "notesEs": "Pub irlandés y bar deportivo de barrio en Culver City, incluido en el buscador de bares de la Premier League en EE. UU. Es el pub de los LA Gooners.",
     "source": "Instagram (Joxer D Sports Bar); premierleague.com USA bar finder",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-21|Chelsea|Aston Villa"]
   },
   {
     "id": "barca-sant-climent-bar-la-tortilla",
@@ -22894,12 +22895,14 @@
     "maps": "https://maps.google.com/?q=Joxer+Daly's+11168+Washington+Blvd+Culver+City",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Chelsea matches",
-    "notes": "LA Chelsea, Chelsea supporters club in Los Angeles, watches matches at Joxer Daly's in Culver City.",
-    "notesEs": "LA Chelsea, peña del Chelsea en Los Ángeles, ve los partidos en Joxer Daly's, en Culver City.",
-    "source": "Instagram flyer (LA Chelsea)",
+    "notes": "LA Chelsea, Chelsea supporters club in Los Angeles, watches matches at Joxer Daly's in Culver City. Chelsea vs Aston Villa on Mon 21 Dec 2026 at noon (Los Angeles time), with a club scarf giveaway for a member in attendance.",
+    "notesEs": "LA Chelsea, peña del Chelsea en Los Ángeles, ve los partidos en Joxer Daly's, en Culver City. Chelsea - Aston Villa el lunes 21 de diciembre de 2026 a las 12:00 (hora de Los Ángeles), con sorteo de una bufanda del club entre los socios presentes.",
+    "source": "Instagram flyer (LA Chelsea); Instagram @lachelseablues",
+    "instagram": "@lachelseablues",
     "isPena": true,
     "team": "Chelsea",
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-21|Chelsea|Aston Villa"]
   },
   {
     "id": "arsenal-nola-gooners-finn-mccools",
