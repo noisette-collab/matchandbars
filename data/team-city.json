@@ -164,6 +164,12 @@
     "clubs": 2
   },
   {
+    "team": "Barcelona",
+    "city": "San Francisco",
+    "page": "barca-in-san-francisco.html",
+    "clubs": 2
+  },
+  {
     "team": "Everton",
     "city": "Barcelona",
     "page": "everton-in-barcelona.html",
@@ -283,6 +289,13 @@
     "team": "Arsenal",
     "city": "Rome",
     "page": "arsenal-in-rome.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "San Francisco",
+    "page": "arsenal-in-san-francisco.html",
     "clubs": 1,
     "noindex": true
   },
@@ -435,6 +448,13 @@
   },
   {
     "team": "Bayern",
+    "city": "San Francisco",
+    "page": "bayern-in-san-francisco.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Bayern",
     "city": "Toronto",
     "page": "bayern-in-toronto.html",
     "clubs": 1,
@@ -521,6 +541,13 @@
     "team": "Everton",
     "city": "New York",
     "page": "everton-in-new-york.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Everton",
+    "city": "San Francisco",
+    "page": "everton-in-san-francisco.html",
     "clubs": 1,
     "noindex": true
   },
@@ -731,6 +758,13 @@
     "team": "Real Madrid",
     "city": "Rome",
     "page": "realmadrid-in-rome.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
+    "city": "San Francisco",
+    "page": "realmadrid-in-san-francisco.html",
     "clubs": 1,
     "noindex": true
   },
