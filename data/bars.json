@@ -18185,6 +18185,8 @@
   {
     "id": "chelsea-houston-blues-mcelroys",
     "name": "Houston Blues (Johnny McElroy's Irish Pub & Patio)",
+    "venue": "houston-johnny-mcelroys",
+    "venueName": "Johnny McElroy's Irish Pub & Patio",
     "city": "Houston",
     "zone": "Montrose",
     "address": "Johnny McElroy's Irish Pub & Patio, 1223 Waugh Dr, Houston, TX 77019",
@@ -18730,6 +18732,8 @@
   {
     "id": "manutd-pensacola-sir-richards",
     "name": "MUFC Pensacola (Sir Richard's Public House)",
+    "venue": "pensacola-sir-richards",
+    "venueName": "Sir Richard's Public House",
     "city": "Pensacola",
     "zone": "Florida",
     "address": "Sir Richard's Public House, 2719 E Cervantes St, Pensacola, FL 32503",
@@ -18746,15 +18750,15 @@
       "british pub"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "MUFC Pensacola, Manchester United supporters group in Pensacola. Watch parties at Sir Richard's Public House (@sirrichardspublichouse), with big screens and drink specials during the match.",
-    "notesEs": "MUFC Pensacola, peña del Manchester United en Pensacola. Ven los partidos en Sir Richard's Public House (@sirrichardspublichouse), con pantallas grandes y ofertas de bebida durante el partido.",
+    "notes": "MUFC Pensacola, Manchester United supporters group in Pensacola. Watch parties at Sir Richard's Public House (@sirrichardspublichouse), with big screens and drink specials during the match. Arsenal vs Manchester United on Sun 20 Dec 2026, kick-off 10:30 AM (Pensacola time).",
+    "notesEs": "MUFC Pensacola, peña del Manchester United en Pensacola. Ven los partidos en Sir Richard's Public House (@sirrichardspublichouse), con pantallas grandes y ofertas de bebida durante el partido. Arsenal - Manchester United el domingo 20 de diciembre de 2026, inicio a las 10:30 (hora de Pensacola).",
     "source": "Instagram @mufcpensacola",
     "instagram": "@mufcpensacola",
     "isPena": true,
     "team": "Manchester United",
     "community": false,
     "confirmedMatches": [
-      "2026-12-05|Manchester United|Coventry", "2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
+      "2026-12-05|Manchester United|Coventry", "2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United"]
   },
   {
     "id": "boca-valencia-saints-scholars",
@@ -34797,21 +34801,22 @@
     "venueName": "Flava House",
     "city": "Memphis",
     "zone": "Memphis",
-    "address": "Flava House, 6534 Quince Rd, Memphis, TN 38119",
+    "address": "Flava House, 3279 Kirby Pkwy, Memphis, TN 38115",
     "sports": [
       "nfl"
     ],
-    "lat": 35.06975,
-    "lng": -89.8454,
-    "maps": "https://maps.google.com/?q=Flava+House+6534+Quince+Rd+Memphis+TN",
+    "lat": 35.06047,
+    "lng": -89.84395,
+    "maps": "https://maps.google.com/?q=Flava+House+3279+Kirby+Pkwy+Memphis+TN",
     "tags": [
       "nfl",
       "restaurant"
     ],
     "bestFor": "NFL games",
-    "notes": "Restaurant in Memphis where the M-Town 9ers (San Francisco 49ers fans) hold their NFL watch parties.",
-    "notesEs": "Restaurante en Memphis donde los M-Town 9ers (aficionados de los San Francisco 49ers) organizan sus watch parties de la NFL.",
-    "source": "Instagram @theninerempire; OpenStreetMap",
+    "notes": "Restaurant in Memphis, open daily 11 AM to 10 PM, where the M-Town 9ers (San Francisco 49ers fans) hold their NFL watch parties.",
+    "notesEs": "Restaurante en Memphis, abierto cada día de 11:00 a 22:00, donde los M-Town 9ers (aficionados de los San Francisco 49ers) organizan sus watch parties de la NFL.",
+    "source": "Instagram @theninerempire, @flavahousememphis; OpenStreetMap",
+    "instagram": "@flavahousememphis",
     "isPena": false
   },
   {
@@ -34821,13 +34826,13 @@
     "venueName": "Flava House",
     "city": "Memphis",
     "zone": "Memphis",
-    "address": "Flava House, 6534 Quince Rd, Memphis, TN 38119",
+    "address": "Flava House, 3279 Kirby Pkwy, Memphis, TN 38115",
     "sports": [
       "nfl"
     ],
-    "lat": 35.06975,
-    "lng": -89.8454,
-    "maps": "https://maps.google.com/?q=Flava+House+6534+Quince+Rd+Memphis+TN",
+    "lat": 35.06047,
+    "lng": -89.84395,
+    "maps": "https://maps.google.com/?q=Flava+House+3279+Kirby+Pkwy+Memphis+TN",
     "instagram": "@theninerempire",
     "tags": [
       "nfl",
@@ -35250,5 +35255,210 @@
     "isPena": true,
     "team": "Bayern",
     "community": false
+  },
+  {
+    "id": "houston-johnny-mcelroys",
+    "name": "Johnny McElroy's Irish Pub & Patio",
+    "venue": "houston-johnny-mcelroys",
+    "venueName": "Johnny McElroy's Irish Pub & Patio",
+    "city": "Houston",
+    "zone": "Montrose",
+    "address": "Johnny McElroy's Irish Pub & Patio, 1223 Waugh Dr, Houston, TX 77019",
+    "sports": [
+      "football"
+    ],
+    "lat": 29.7559,
+    "lng": -95.398,
+    "maps": "https://maps.google.com/?q=Johnny+McElroy%27s+Irish+Pub+1223+Waugh+Dr+Houston+TX",
+    "instagram": "@johnnymcelroysirishpub",
+    "web": "https://johnnymcelroys.com/",
+    "tags": [
+      "football",
+      "irish pub",
+      "patio"
+    ],
+    "bestFor": "Premier League matches",
+    "notes": "Irish pub with a dog-friendly patio and 57 taps. Happy hour Mon-Fri 2-7 PM; kid-friendly until 8 PM. Home of Houston Blues (Chelsea supporters).",
+    "notesEs": "Pub irlandés con terraza que admite perros y 57 grifos. Happy hour de lunes a viernes de 14:00 a 19:00; niños bienvenidos hasta las 20:00. Sede de Houston Blues (peña del Chelsea).",
+    "source": "Instagram @johnnymcelroysirishpub",
+    "isPena": false
+  },
+  {
+    "id": "pensacola-sir-richards",
+    "name": "Sir Richard's Public House",
+    "venue": "pensacola-sir-richards",
+    "venueName": "Sir Richard's Public House",
+    "city": "Pensacola",
+    "zone": "Florida",
+    "address": "Sir Richard's Public House, 2719 E Cervantes St, Pensacola, FL 32503",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.42546,
+    "lng": -87.18614,
+    "maps": "https://maps.google.com/?q=Sir+Richard's+Public+House+2719+E+Cervantes+St+Pensacola",
+    "instagram": "@sirrichardspublichouse",
+    "tags": [
+      "football",
+      "british pub"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Full-service British-style bar by Bayou Texar, open since 1966, daily 11 AM to 3 AM. Home of MUFC Pensacola: Arsenal vs Manchester United on Sun 20 Dec 2026, kick-off 10:30 AM (Pensacola time), with drink specials.",
+    "notesEs": "Bar de estilo británico junto al Bayou Texar, abierto desde 1966, todos los días de 11:00 a 3:00. Sede de MUFC Pensacola: Arsenal - Manchester United el domingo 20 de diciembre de 2026, inicio a las 10:30 (hora de Pensacola), con ofertas de bebida.",
+    "source": "Instagram @sirrichardspublichouse, @mufcpensacola",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "la-rivalry-bar-grill",
+    "name": "Rivalry Bar & Grill",
+    "venue": "la-rivalry-bar-grill",
+    "venueName": "Rivalry Bar & Grill",
+    "city": "Los Angeles",
+    "zone": "Beverly Grove",
+    "address": "Rivalry Bar & Grill, 6311 Wilshire Blvd, Los Angeles, CA 90048",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 34.06356,
+    "lng": -118.36586,
+    "maps": "https://maps.google.com/?q=Rivalry+Bar+Grill+6311+Wilshire+Blvd+Los+Angeles",
+    "instagram": "@rivalry.losangeles",
+    "web": "https://www.rivalryla.com/",
+    "tags": [
+      "nfl",
+      "sports bar"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Sports bar in Beverly Grove, open Mon-Wed from 4 PM, Thu-Fri from noon, Sat from 9 AM and Sun from 9:30 AM. Home of Steelers Nation LA: Steelers vs Ravens on Sun 20 Dec 2026, doors 9 AM, kick-off 10 AM (Los Angeles time); street parking is free on Sundays.",
+    "notesEs": "Bar deportivo en Beverly Grove, abierto de lunes a miércoles desde las 16:00, jueves y viernes desde las 12:00, sábados desde las 9:00 y domingos desde las 9:30. Sede de Steelers Nation LA: Steelers - Ravens el domingo 20 de diciembre de 2026, puertas a las 9:00 y kickoff a las 10:00 (hora de Los Ángeles); el aparcamiento en la calle es gratis los domingos.",
+    "source": "Instagram @rivalry.losangeles, @steelersnationla; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-20|Pittsburgh Steelers|Baltimore Ravens"
+    ]
+  },
+  {
+    "id": "steelers-nation-la-rivalry",
+    "name": "Steelers Nation LA (Rivalry Bar & Grill)",
+    "venue": "la-rivalry-bar-grill",
+    "venueName": "Rivalry Bar & Grill",
+    "city": "Los Angeles",
+    "zone": "Beverly Grove",
+    "address": "Rivalry Bar & Grill, 6311 Wilshire Blvd, Los Angeles, CA 90048",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 34.06356,
+    "lng": -118.36586,
+    "maps": "https://maps.google.com/?q=Rivalry+Bar+Grill+6311+Wilshire+Blvd+Los+Angeles",
+    "instagram": "@steelersnationla",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Pittsburgh Steelers games",
+    "notes": "Steelers Nation LA, Los Angeles' official Pittsburgh Steelers fan club, at Rivalry Bar & Grill. Christmas-themed watch party for Steelers vs Ravens on Sun 20 Dec 2026: doors 9 AM, kick-off 10 AM (Los Angeles time). Seating is first come, first served.",
+    "notesEs": "Steelers Nation LA, peña oficial de los Pittsburgh Steelers en Los Ángeles, en Rivalry Bar & Grill. Watch party navideña del Steelers - Ravens el domingo 20 de diciembre de 2026: puertas a las 9:00 y kickoff a las 10:00 (hora de Los Ángeles). Los sitios son por orden de llegada.",
+    "source": "Instagram @steelersnationla",
+    "isPena": true,
+    "team": "Pittsburgh Steelers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Pittsburgh Steelers|Baltimore Ravens"
+    ]
+  },
+  {
+    "id": "london-kerb-sports-bar",
+    "name": "KERB Sports Bar",
+    "venue": "london-kerb-sports-bar",
+    "venueName": "KERB Sports Bar",
+    "city": "London",
+    "zone": "Europe",
+    "barrio": "Spitalfields",
+    "address": "KERB Sports Bar, Old Spitalfields Market, 4 Horner Square, London E1 6EW",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.5196,
+    "lng": -0.07536,
+    "maps": "https://maps.google.com/?q=KERB+Sports+Bar+Old+Spitalfields+Market+London",
+    "instagram": "@kerbsportsbar",
+    "web": "https://kerbsportsbar.com/",
+    "tags": [
+      "football",
+      "sports bar",
+      "karaoke",
+      "pool",
+      "darts"
+    ],
+    "bestFor": "Football matches",
+    "notes": "Sports bar in Old Spitalfields Market run by KERB, with burgers by Banjax, private rooms, karaoke, pool and darts.",
+    "notesEs": "Bar deportivo en Old Spitalfields Market, de KERB, con hamburguesas de Banjax, salas privadas, karaoke, billar y dardos.",
+    "source": "Instagram @kerbsportsbar; OpenStreetMap",
+    "isPena": false
+  },
+  {
+    "id": "vancouver-sapperton-district-taphouse",
+    "name": "Sapperton District Taphouse",
+    "venue": "vancouver-sapperton-district-taphouse",
+    "venueName": "Sapperton District Taphouse",
+    "city": "Vancouver",
+    "zone": "New Westminster",
+    "address": "Sapperton District Taphouse, 421 E Columbia St, New Westminster, BC V3L 3X3",
+    "sports": [
+      "football"
+    ],
+    "lat": 49.22898,
+    "lng": -122.89311,
+    "maps": "https://maps.google.com/?q=Sapperton+District+Taphouse+421+E+Columbia+St+New+Westminster",
+    "instagram": "@sapdistap",
+    "tags": [
+      "football",
+      "gastropub"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Gastropub in Sapperton, New Westminster, open Mon-Thu 3-11 PM and Fri-Sat noon to 1 AM. Headquarters of the British Columbia Peña Madridista: Deportivo vs Real Madrid on Sun 20 Dec 2026, kick-off 12:00 PM (Vancouver time).",
+    "notesEs": "Gastropub en Sapperton, New Westminster, abierto de lunes a jueves de 15:00 a 23:00 y viernes y sábado de 12:00 a 1:00. Sede de la British Columbia Peña Madridista: Deportivo - Real Madrid el domingo 20 de diciembre de 2026, inicio a las 12:00 (hora de Vancouver).",
+    "source": "Instagram @sapdistap, @british.columbia.madridista; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-20|Deportivo|Real Madrid"
+    ]
+  },
+  {
+    "id": "madrid-bc-pena-madridista-sapperton",
+    "name": "British Columbia Peña Madridista (Sapperton District Taphouse)",
+    "venue": "vancouver-sapperton-district-taphouse",
+    "venueName": "Sapperton District Taphouse",
+    "city": "Vancouver",
+    "zone": "New Westminster",
+    "address": "Sapperton District Taphouse, 421 E Columbia St, New Westminster, BC V3L 3X3",
+    "sports": [
+      "football"
+    ],
+    "lat": 49.22898,
+    "lng": -122.89311,
+    "maps": "https://maps.google.com/?q=Sapperton+District+Taphouse+421+E+Columbia+St+New+Westminster",
+    "instagram": "@british.columbia.madridista",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "British Columbia Peña Madridista, Real Madrid supporters club in Metro Vancouver, with its headquarters at Sapperton District Taphouse. Deportivo vs Real Madrid on Sun 20 Dec 2026, kick-off 12:00 PM (Vancouver time); RSVP through the Chant app.",
+    "notesEs": "British Columbia Peña Madridista, peña del Real Madrid en el área de Vancouver, con sede en Sapperton District Taphouse. Deportivo - Real Madrid el domingo 20 de diciembre de 2026, inicio a las 12:00 (hora de Vancouver); confirma asistencia en la app Chant.",
+    "source": "Instagram @british.columbia.madridista",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Deportivo|Real Madrid"
+    ]
   }
 ]

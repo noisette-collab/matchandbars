@@ -1437,6 +1437,23 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
+    "city": "Pensacola",
+    "page": "arsenal-vs-manchester-united-in-pensacola.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
     "city": "Sacramento",
     "page": "arsenal-vs-manchester-united-in-sacramento.html",
     "venues": 2,
@@ -1524,6 +1541,23 @@
     "competition": "NFL",
     "city": "London",
     "page": "pittsburgh-steelers-vs-baltimore-ravens-in-london.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Pittsburgh Steelers|Baltimore Ravens",
+    "home": "Pittsburgh Steelers",
+    "away": "Baltimore Ravens",
+    "teams": [
+      "Pittsburgh Steelers",
+      "Baltimore Ravens"
+    ],
+    "date": "2026-12-20",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "pittsburgh-steelers-vs-baltimore-ravens-in-los-angeles.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -1658,6 +1692,23 @@
     "page": "deportivo-vs-real-madrid-in-valencia.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Vancouver",
+    "page": "deportivo-vs-real-madrid-in-vancouver.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
