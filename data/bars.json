@@ -3553,13 +3553,13 @@
   "maps": "https://maps.google.com/?q=Passyunk+Avenue+22+Leake+St+London",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Pittsburgh Steelers matches",
-  "notes": "Official meeting point of Yinzer Mob UK. Watch parties at Passyunk Avenue.",
-  "notesEs": "Punto de encuentro oficial de Yinzer Mob UK. Ven los partidos en Passyunk Avenue.",
+  "notes": "Official meeting point of Yinzer Mob UK. Watch parties at Passyunk Avenue. London meetup for Steelers vs Ravens on Sun 20 Dec 2026 at The Moretown Belle (Wapping), from 5:30 PM.",
+  "notesEs": "Punto de encuentro oficial de Yinzer Mob UK. Ven los partidos en Passyunk Avenue. Quedada en Londres para el Steelers - Ravens del domingo 20 de diciembre de 2026 en The Moretown Belle (Wapping), desde las 17:30.",
   "source": "Match & Bars supporters clubs",
   "isPena": true,
   "team": "Pittsburgh Steelers",
   "community": true,
-  "confirmedMatches": ["2026-12-15|Jacksonville Jaguars|Pittsburgh Steelers"]
+  "confirmedMatches": ["2026-12-15|Jacksonville Jaguars|Pittsburgh Steelers", "2026-12-20|Pittsburgh Steelers|Baltimore Ravens"]
 },
   {
   "id": "liverpool-bigreds-tangerang",
@@ -20976,6 +20976,8 @@
   {
     "id": "realmadrid-mumbai-3-wise-monkeys",
     "name": "Official Bombay Peña (3 Wise Monkeys Khar)",
+    "venue": "mumbai-3-wise-monkeys-khar",
+    "venueName": "3 Wise Monkeys",
     "city": "Mumbai",
     "zone": "Khar West",
     "address": "3 Wise Monkeys, 12/A Evergreen, 3rd Road, near Khar Station, Khar West, Mumbai",
@@ -22280,6 +22282,8 @@
   {
     "id": "sf-danny-coyles",
     "name": "Danny Coyle's",
+    "venue": "sf-danny-coyles",
+    "venueName": "Danny Coyle's",
     "city": "San Francisco",
     "zone": "Lower Haight",
     "address": "668 Haight St, San Francisco, CA 94117",
@@ -34996,5 +35000,466 @@
     "notesEs": "Bar deportivo en Ponta Delgada. Confirma el partido con el local.",
     "source": "Public guides",
     "isPena": false
+  },
+  {
+    "id": "memphis-flava-house",
+    "name": "Flava House",
+    "venue": "memphis-flava-house",
+    "venueName": "Flava House",
+    "city": "Memphis",
+    "zone": "Memphis",
+    "address": "Flava House, 6534 Quince Rd, Memphis, TN 38119",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 35.06975,
+    "lng": -89.8454,
+    "maps": "https://maps.google.com/?q=Flava+House+6534+Quince+Rd+Memphis+TN",
+    "tags": [
+      "nfl",
+      "restaurant"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Restaurant in Memphis where the M-Town 9ers (San Francisco 49ers fans) hold their NFL watch parties.",
+    "notesEs": "Restaurante en Memphis donde los M-Town 9ers (aficionados de los San Francisco 49ers) organizan sus watch parties de la NFL.",
+    "source": "Instagram @theninerempire; OpenStreetMap",
+    "isPena": false
+  },
+  {
+    "id": "niners-memphis-m-town-9ers-flava-house",
+    "name": "M-Town 9ers (Flava House)",
+    "venue": "memphis-flava-house",
+    "venueName": "Flava House",
+    "city": "Memphis",
+    "zone": "Memphis",
+    "address": "Flava House, 6534 Quince Rd, Memphis, TN 38119",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 35.06975,
+    "lng": -89.8454,
+    "maps": "https://maps.google.com/?q=Flava+House+6534+Quince+Rd+Memphis+TN",
+    "instagram": "@theninerempire",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "M-Town 9ers, San Francisco 49ers fan club in Memphis (Niner Empire). NFL watch parties at Flava House. Confirm the next game with the club.",
+    "notesEs": "M-Town 9ers, peña de los San Francisco 49ers en Memphis (Niner Empire). Watch parties de la NFL en Flava House. Confirma el próximo partido con la peña.",
+    "source": "Instagram @theninerempire",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false
+  },
+  {
+    "id": "minot-buffalo-wings-rings",
+    "name": "Buffalo Wings & Rings (Minot)",
+    "venue": "minot-buffalo-wings-rings",
+    "venueName": "Buffalo Wings & Rings",
+    "city": "Minot",
+    "zone": "Minot",
+    "address": "Buffalo Wings & Rings, 910 24th Ave SW, Minot, ND 58701",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 48.20775,
+    "lng": -101.30617,
+    "maps": "https://maps.google.com/?q=Buffalo+Wings+%26+Rings+910+24th+Ave+SW+Minot+ND",
+    "tags": [
+      "nfl",
+      "sports bar"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Sports bar and wings restaurant in Minot, watch party location of the Magic City 701 49ers.",
+    "notesEs": "Bar deportivo y restaurante de alitas en Minot, donde los Magic City 701 49ers ven los partidos.",
+    "source": "Instagram @theninerempire; OpenStreetMap",
+    "isPena": false
+  },
+  {
+    "id": "niners-minot-magic-city-701-buffalo-wings-rings",
+    "name": "Magic City 701 49ers (Buffalo Wings & Rings)",
+    "venue": "minot-buffalo-wings-rings",
+    "venueName": "Buffalo Wings & Rings",
+    "city": "Minot",
+    "zone": "Minot",
+    "address": "Buffalo Wings & Rings, 910 24th Ave SW, Minot, ND 58701",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 48.20775,
+    "lng": -101.30617,
+    "maps": "https://maps.google.com/?q=Buffalo+Wings+%26+Rings+910+24th+Ave+SW+Minot+ND",
+    "instagram": "@theninerempire",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "Magic City 701 49ers, San Francisco 49ers fan club in Minot, North Dakota (Niner Empire). Watch parties at Buffalo Wings & Rings. Confirm the next game with the club.",
+    "notesEs": "Magic City 701 49ers, peña de los San Francisco 49ers en Minot, Dakota del Norte (Niner Empire). Watch parties en Buffalo Wings & Rings. Confirma el próximo partido con la peña.",
+    "source": "Instagram @theninerempire",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false
+  },
+  {
+    "id": "sandiego-over-the-tap-national-city",
+    "name": "Over The Tap",
+    "venue": "sandiego-over-the-tap-national-city",
+    "venueName": "Over The Tap",
+    "city": "San Diego",
+    "zone": "National City",
+    "address": "Over The Tap, 2424 Hoover Ave #A, National City, CA 91950",
+    "sports": [
+      "football"
+    ],
+    "lat": 32.66086,
+    "lng": -117.10461,
+    "maps": "https://maps.google.com/?q=Over+The+Tap+2424+Hoover+Ave+National+City+CA",
+    "instagram": "@overthetapnc",
+    "web": "https://www.overthetapnc.com/",
+    "tags": [
+      "football",
+      "craft beer"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Craft beer bar in National City (San Diego County), home of the Peña Madridista San Diego watch parties.",
+    "notesEs": "Bar de cerveza artesana en National City (condado de San Diego), donde la Peña Madridista San Diego ve los partidos.",
+    "source": "Instagram @overthetapnc, @sandiegomadridistas; taphunter.com; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-20|Deportivo|Real Madrid"
+    ]
+  },
+  {
+    "id": "realmadrid-pena-madridista-san-diego-over-the-tap",
+    "name": "Peña Madridista San Diego (Over The Tap)",
+    "venue": "sandiego-over-the-tap-national-city",
+    "venueName": "Over The Tap",
+    "city": "San Diego",
+    "zone": "National City",
+    "address": "Over The Tap, 2424 Hoover Ave #A, National City, CA 91950",
+    "sports": [
+      "football"
+    ],
+    "lat": 32.66086,
+    "lng": -117.10461,
+    "maps": "https://maps.google.com/?q=Over+The+Tap+2424+Hoover+Ave+National+City+CA",
+    "instagram": "@sandiegomadridistas",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista San Diego, Real Madrid supporters club. Last watch party of the year at Over The Tap: Deportivo vs Real Madrid on Sun 20 Dec 2026, 12:00 PM (San Diego time).",
+    "notesEs": "Peña Madridista San Diego, peña del Real Madrid. Última watch party del año en Over The Tap: Deportivo - Real Madrid el domingo 20 de diciembre de 2026 a las 12:00 (hora de San Diego).",
+    "source": "Instagram @sandiegomadridistas",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Deportivo|Real Madrid"
+    ]
+  },
+  {
+    "id": "manutd-musc-mumbai-3-wise-monkeys",
+    "name": "MUSC Mumbai (3 Wise Monkeys Khar)",
+    "venue": "mumbai-3-wise-monkeys-khar",
+    "venueName": "3 Wise Monkeys",
+    "city": "Mumbai",
+    "zone": "Khar West",
+    "address": "3 Wise Monkeys, 12/A Evergreen, 3rd Road, near Khar Station, Khar West, Mumbai",
+    "sports": [
+      "football"
+    ],
+    "lat": 19.07127,
+    "lng": 72.839786,
+    "maps": "https://maps.google.com/?q=3+Wise+Monkeys+3rd+Road+Khar+West+Mumbai",
+    "instagram": "@muscmumbai",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Manchester United Supporters Club Mumbai. Match screening at 3 Wise Monkeys Khar: Arsenal vs Manchester United on Sun 20 Dec 2026, 10:00 PM IST; tickets online, table bookings on WhatsApp.",
+    "notesEs": "Manchester United Supporters Club Mumbai. Proyección en 3 Wise Monkeys Khar: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 22:00 IST; entradas online y reservas por WhatsApp.",
+    "source": "Instagram @muscmumbai, @3wisemonkeys_in",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "london-moretown-belle",
+    "name": "The Moretown Belle",
+    "venue": "london-moretown-belle",
+    "venueName": "The Moretown Belle",
+    "city": "London",
+    "zone": "Europe",
+    "barrio": "Wapping",
+    "address": "The Moretown Belle, 5 Thomas More St, London E1W 1YY",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 51.50716,
+    "lng": -0.0675,
+    "maps": "https://maps.google.com/?q=The+Moretown+Belle+5+Thomas+More+St+London+E1W+1YY",
+    "tags": [
+      "nfl",
+      "pub"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Pub in Wapping, near Tower Hill. Yinzer Mob UK (Pittsburgh Steelers fans) London meetup: Steelers vs Ravens on Sun 20 Dec 2026 from 5:30 PM, kick-off 6:00 PM (London time).",
+    "notesEs": "Pub en Wapping, cerca de Tower Hill. Quedada en Londres de Yinzer Mob UK (aficionados de los Pittsburgh Steelers): Steelers - Ravens el domingo 20 de diciembre de 2026 desde las 17:30, inicio a las 18:00 (hora de Londres).",
+    "source": "Instagram @yinzer_mob_uk; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-20|Pittsburgh Steelers|Baltimore Ravens"
+    ]
+  },
+  {
+    "id": "sanjose-spark-social",
+    "name": "SPARK Social San Jose",
+    "venue": "sanjose-spark-social",
+    "venueName": "SPARK Social San Jose",
+    "city": "San Jose",
+    "zone": "Downtown",
+    "address": "SPARK Social, 140 S Montgomery St, San Jose, CA 95110",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 37.33035,
+    "lng": -121.90115,
+    "maps": "https://maps.google.com/?q=SPARK+Social+140+S+Montgomery+St+San+Jose+CA",
+    "instagram": "@sparksocialsanjose",
+    "tags": [
+      "nfl",
+      "food trucks",
+      "bar"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Open-air food truck park with a full bar, open 7 days a week. Thursday Night Football watch party with pop-up market: Chargers vs 49ers on Thu 17 Dec 2026, 3:00-7:00 PM (San Jose time).",
+    "notesEs": "Parque de food trucks al aire libre con bar, abierto todos los días. Watch party del Thursday Night Football con mercadillo: Chargers - 49ers el jueves 17 de diciembre de 2026, de 15:00 a 19:00 (hora de San José).",
+    "source": "Instagram @sparksocialsanjose, @brandonjtam",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "highland-the-belle-bar",
+    "name": "The Belle Bar",
+    "venue": "highland-the-belle-bar",
+    "venueName": "The Belle Bar",
+    "city": "Highland",
+    "zone": "Inland Empire",
+    "address": "The Belle Bar, 6917 Palm Ave, Highland, CA 92346",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 34.12818,
+    "lng": -117.20859,
+    "maps": "https://maps.google.com/?q=The+Belle+Bar+6917+Palm+Ave+Highland+CA",
+    "tags": [
+      "nfl",
+      "bar"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Bar in Highland (Inland Empire), 21+. Hosts the IE 49ers Forever Redlands Chapter watch parties.",
+    "notesEs": "Bar en Highland (Inland Empire), solo mayores de 21. Acoge las watch parties de la IE 49ers Forever Redlands Chapter.",
+    "source": "Instagram @theninerempire; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "niners-ie-49ers-forever-redlands-belle-bar",
+    "name": "IE 49ers Forever Redlands Chapter (The Belle Bar)",
+    "venue": "highland-the-belle-bar",
+    "venueName": "The Belle Bar",
+    "city": "Highland",
+    "zone": "Inland Empire",
+    "address": "The Belle Bar, 6917 Palm Ave, Highland, CA 92346",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 34.12818,
+    "lng": -117.20859,
+    "maps": "https://maps.google.com/?q=The+Belle+Bar+6917+Palm+Ave+Highland+CA",
+    "instagram": "@theninerempire",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "IE 49ers Forever Redlands Chapter, San Francisco 49ers fan club (Niner Empire). Watch party at The Belle Bar: 49ers vs Chargers on Thu 17 Dec 2026, 5:15 PM (local time), with bucket specials and the last day of their toy drive.",
+    "notesEs": "IE 49ers Forever Redlands Chapter, peña de los San Francisco 49ers (Niner Empire). Watch party en The Belle Bar: 49ers - Chargers el jueves 17 de diciembre de 2026 a las 17:15 (hora local), con ofertas de cubos y último día de su recogida de juguetes.",
+    "source": "Instagram @theninerempire",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "stamford-caseys-tavern",
+    "name": "Casey's Tavern",
+    "venue": "stamford-caseys-tavern",
+    "venueName": "Casey's Tavern",
+    "city": "Stamford",
+    "zone": "Northfield",
+    "address": "Casey's Tavern, 85 Woodside St, Stamford, CT 06902",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.06237,
+    "lng": -73.54268,
+    "maps": "https://maps.google.com/?q=Casey%27s+Tavern+85+Woodside+St+Stamford+CT",
+    "tags": [
+      "football",
+      "tavern"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Neighbourhood tavern in Stamford, home of the Stamford Spurs watch parties.",
+    "notesEs": "Taberna de barrio en Stamford, donde los Stamford Spurs ven los partidos.",
+    "source": "Instagram @stamfordspurs; MapQuest; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "tottenham-stamford-spurs-caseys-tavern",
+    "name": "Stamford Spurs (Casey's Tavern)",
+    "venue": "stamford-caseys-tavern",
+    "venueName": "Casey's Tavern",
+    "city": "Stamford",
+    "zone": "Northfield",
+    "address": "Casey's Tavern, 85 Woodside St, Stamford, CT 06902",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.06237,
+    "lng": -73.54268,
+    "maps": "https://maps.google.com/?q=Casey%27s+Tavern+85+Woodside+St+Stamford+CT",
+    "instagram": "@stamfordspurs",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Stamford Spurs, Tottenham Hotspur supporters club in Connecticut. Holiday watch party at Casey's Tavern: Liverpool vs Tottenham on Sat 19 Dec 2026, 12:30 PM (Stamford time), with a toy drive (bring a toy, get a free drink).",
+    "notesEs": "Stamford Spurs, peña del Tottenham Hotspur en Connecticut. Watch party navideña en Casey's Tavern: Liverpool - Tottenham el sábado 19 de diciembre de 2026 a las 12:30 (hora de Stamford), con recogida de juguetes (trae un juguete y te invitan a una bebida).",
+    "source": "Instagram @stamfordspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "cdmx-rebel-wings-portal-centro",
+    "name": "Rebel Wings Portal Centro",
+    "venue": "cdmx-rebel-wings-portal-centro",
+    "venueName": "Rebel Wings Portal Centro",
+    "city": "Mexico City",
+    "zone": "Tránsito",
+    "address": "Rebel Wings Portal Centro, Lorenzo Boturini 258, Col. Tránsito, Cuauhtémoc, 15820 Ciudad de México",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 19.41895,
+    "lng": -99.13062,
+    "maps": "https://maps.google.com/?q=Rebel+Wings+Portal+Centro+Lorenzo+Boturini+258+Ciudad+de+Mexico",
+    "instagram": "@rebelwingsmx",
+    "web": "https://rebelwings.mx/",
+    "tags": [
+      "nfl",
+      "wings",
+      "restaurant"
+    ],
+    "bestFor": "NFL games",
+    "notes": "All-you-can-eat wings restaurant in the Portal Centro mall with giant screens and a kids' area. Home of La Banda Vaquera (Dallas Cowboys fans).",
+    "notesEs": "Restaurante de alitas «todo lo que puedas comer» en la plaza Portal Centro, con pantallas gigantes y área para niños. Sede de La Banda Vaquera (aficionados de los Dallas Cowboys).",
+    "source": "Instagram @rebelwingsmx, @labandavaquera; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-20|Los Angeles Rams|Dallas Cowboys"
+    ]
+  },
+  {
+    "id": "cowboys-cdmx-banda-vaquera-rebel-wings",
+    "name": "La Banda Vaquera (Rebel Wings Portal Centro)",
+    "venue": "cdmx-rebel-wings-portal-centro",
+    "venueName": "Rebel Wings Portal Centro",
+    "city": "Mexico City",
+    "zone": "Tránsito",
+    "address": "Rebel Wings Portal Centro, Lorenzo Boturini 258, Col. Tránsito, Cuauhtémoc, 15820 Ciudad de México",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 19.41895,
+    "lng": -99.13062,
+    "maps": "https://maps.google.com/?q=Rebel+Wings+Portal+Centro+Lorenzo+Boturini+258+Ciudad+de+Mexico",
+    "instagram": "@labandavaquera",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Dallas Cowboys games",
+    "notes": "La Banda Vaquera, Dallas Cowboys fan club in Mexico City (est. 2016). Christmas posada at Rebel Wings Portal Centro: Rams vs Cowboys on Sun 20 Dec 2026, meet at 2:30 PM, kick-off 3:30 PM (Mexico City time), with prizes and raffles.",
+    "notesEs": "La Banda Vaquera, peña de los Dallas Cowboys en Ciudad de México (desde 2016). Gran posada en Rebel Wings Portal Centro: Rams - Cowboys el domingo 20 de diciembre de 2026, cita a las 14:30 y kickoff a las 15:30 (hora de CDMX), con premios y rifas.",
+    "source": "Instagram @labandavaquera",
+    "isPena": true,
+    "team": "Dallas Cowboys",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Los Angeles Rams|Dallas Cowboys"
+    ]
+  },
+  {
+    "id": "bayern-mia-san-francisco-danny-coyles",
+    "name": "Mia San Francisco (Danny Coyle's)",
+    "venue": "sf-danny-coyles",
+    "venueName": "Danny Coyle's",
+    "city": "San Francisco",
+    "zone": "Lower Haight",
+    "address": "668 Haight St, San Francisco, CA 94117",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.77186,
+    "lng": -122.43326,
+    "maps": "https://maps.google.com/?q=Danny+Coyle%27s+668+Haight+St+San+Francisco",
+    "instagram": "@miasanfrancisco",
+    "web": "https://miasanfrancisco.com/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Bayern matches",
+    "notes": "Mia San Francisco, official FC Bayern München fan club in San Francisco (est. 2013). Bundesliga and Champions League watch parties at Danny Coyle's; new fans welcome.",
+    "notesEs": "Mia San Francisco, peña oficial del FC Bayern de Múnich en San Francisco (desde 2013). Ven la Bundesliga y la Champions en Danny Coyle's; los nuevos aficionados son bienvenidos.",
+    "source": "Instagram @miasanfrancisco; miasanfrancisco.com",
+    "isPena": true,
+    "team": "Bayern",
+    "community": false
   }
 ]
