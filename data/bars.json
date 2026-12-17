@@ -10719,13 +10719,12 @@
     "isPena": true,
     "team": "Manchester United",
     "zone": "Toronto",
-    "address": "Toronto",
+    "address": "Madison Avenue Pub, 14 Madison Ave, Toronto, ON M5R 2S1",
     "sports": [
       "football"
     ],
-    "lat": 43.65,
-    "lng": -79.38,
-    "approx": true,
+    "lat": 43.66783,
+    "lng": -79.4033,
     "maps": "https://maps.google.com/?q=Toronto",
     "tags": [
       "football",
@@ -10733,8 +10732,8 @@
     ],
     "club": "manutd",
     "bestFor": "Manchester United",
-    "notes": "Manchester United supporters club Toronto.",
-    "notesEs": "Peña del Manchester United en Toronto.",
+    "notes": "Manchester United Supporters Club Canada (Toronto branch). Meets at Madison Avenue Pub, near Spadina station (Line 2).",
+    "notesEs": "Peña del Manchester United en Toronto (MUSC Canada). Se reúne en el Madison Avenue Pub, junto a la estación de Spadina (línea 2).",
     "source": "Man United"
   },
   {
@@ -10744,13 +10743,12 @@
     "isPena": true,
     "team": "Manchester United",
     "zone": "Dublin",
-    "address": "Dublin",
+    "address": "J.R. Mahon's, 1-2 Burgh Quay, Dublin 2",
     "sports": [
       "football"
     ],
-    "lat": 53.35,
-    "lng": -6.26,
-    "approx": true,
+    "lat": 53.34698,
+    "lng": -6.25814,
     "maps": "https://maps.google.com/?q=Dublin",
     "tags": [
       "football",
@@ -10758,8 +10756,8 @@
     ],
     "club": "manutd",
     "bestFor": "Manchester United",
-    "notes": "Manchester United supporters club Dublin.",
-    "notesEs": "Peña del Manchester United en Dublín.",
+    "notes": "Manchester United Supporters Club Dublin. Has held branch meetings at J.R. Mahon's on Burgh Quay, by O'Connell Bridge.",
+    "notesEs": "Peña del Manchester United en Dublín. Ha celebrado reuniones en J.R. Mahon's, en Burgh Quay, junto al puente O'Connell.",
     "source": "Man United"
   },
   {
@@ -10793,13 +10791,12 @@
     "isPena": true,
     "team": "Manchester United",
     "zone": "Hong Kong",
-    "address": "Hong Kong",
+    "address": "Alo Restobar, Shop A, G/F, 12-13 Shepherd Street, Tai Hang, Hong Kong",
     "sports": [
       "football"
     ],
-    "lat": 22.32,
-    "lng": 114.17,
-    "approx": true,
+    "lat": 22.27823,
+    "lng": 114.19187,
     "maps": "https://maps.google.com/?q=Hong+Kong",
     "tags": [
       "football",
@@ -10807,8 +10804,8 @@
     ],
     "club": "manutd",
     "bestFor": "Manchester United",
-    "notes": "Manchester United supporters club Hong Kong.",
-    "notesEs": "Peña del Manchester United en Hong Kong.",
+    "notes": "Hong Kong Manchester United Supporters Club. Screenings rotate between venues such as Alo Restobar and Buddy Bar (22 School Street) in Tai Hang.",
+    "notesEs": "Peña del Manchester United en Hong Kong. Las retransmisiones van rotando entre locales como Alo Restobar y Buddy Bar (22 School Street), en Tai Hang.",
     "source": "Man United"
   },
   {
@@ -10862,57 +10859,6 @@
     "source": "Man United"
   },
   {
-    "id": "bayern-japan",
-    "name": "Mia San Japan",
-    "city": "Tokyo",
-    "isPena": true,
-    "team": "Bayern",
-    "zone": "Tokyo",
-    "address": "Tokyo",
-    "sports": [
-      "football"
-    ],
-    "lat": 35.68,
-    "lng": 139.69,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Tokyo",
-    "tags": [
-      "football",
-      "bayern"
-    ],
-    "club": "bayern",
-    "bestFor": "Bayern Munich",
-    "notes": "Official FC Bayern Munich fan club Japan.",
-    "notesEs": "Peña oficial del FC Bayern de Múnich en Japón.",
-    "source": "Bayern",
-    "web": "https://x.com/mia_san_japan"
-  },
-  {
-    "id": "bayern-sydney",
-    "name": "FC Bayern Sydney",
-    "city": "Sydney",
-    "isPena": true,
-    "team": "Bayern",
-    "zone": "Sydney",
-    "address": "Sydney",
-    "sports": [
-      "football"
-    ],
-    "lat": -33.87,
-    "lng": 151.21,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Sydney",
-    "tags": [
-      "football",
-      "bayern"
-    ],
-    "club": "bayern",
-    "bestFor": "Bayern Munich",
-    "notes": "FC Bayern fan club Sydney.",
-    "notesEs": "Peña del FC Bayern en Sídney.",
-    "source": "Bayern"
-  },
-  {
     "id": "bayern-toronto",
     "name": "FC Bayern Toronto",
     "city": "Toronto",
@@ -10962,44 +10908,20 @@
     "source": "Bayern"
   },
   {
-    "id": "bayern-paris",
-    "name": "FC Bayern Paris",
-    "city": "Paris",
-    "isPena": true,
-    "team": "Bayern",
-    "zone": "Paris",
-    "address": "Paris",
-    "sports": [
-      "football"
-    ],
-    "lat": 48.86,
-    "lng": 2.35,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Paris",
-    "tags": [
-      "football",
-      "bayern"
-    ],
-    "club": "bayern",
-    "bestFor": "Bayern Munich",
-    "notes": "FC Bayern fan club Paris.",
-    "notesEs": "Peña del FC Bayern en París.",
-    "source": "Bayern"
-  },
-  {
     "id": "bayern-madrid",
     "name": "FC Bayern Madrid",
+    "venue": "madrid-dubliners",
+    "venueName": "Dubliners",
     "city": "Madrid",
     "isPena": true,
     "team": "Bayern",
     "zone": "Madrid",
-    "address": "Madrid",
+    "address": "Dubliners, C. de Espoz y Mina, 7, Centro, 28012 Madrid",
     "sports": [
       "football"
     ],
-    "lat": 40.42,
-    "lng": -3.7,
-    "approx": true,
+    "lat": 40.41583,
+    "lng": -3.70226,
     "maps": "https://maps.google.com/?q=Madrid",
     "tags": [
       "football",
@@ -11007,8 +10929,8 @@
     ],
     "club": "bayern",
     "bestFor": "Bayern Munich",
-    "notes": "FC Bayern fan club Madrid.",
-    "notesEs": "Peña del FC Bayern en Madrid.",
+    "notes": "FC Bayern fans in Madrid meet on matchdays at Dubliners, a minute from Puerta del Sol.",
+    "notesEs": "Los aficionados del Bayern en Madrid se reúnen los días de partido en Dubliners, a un minuto de la Puerta del Sol.",
     "source": "Bayern"
   },
   {
@@ -15630,6 +15552,8 @@
   {
     "id": "mad-dubliners",
     "name": "Dubliners",
+    "venue": "madrid-dubliners",
+    "venueName": "Dubliners",
     "city": "Madrid",
     "zone": "Centro",
     "barrio": "Centro",
