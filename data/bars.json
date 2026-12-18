@@ -35313,5 +35313,95 @@
     "confirmedMatches": [
       "2026-12-19|Liverpool|Tottenham"
     ]
+  },
+  {
+    "id": "west-hartford-gastropark",
+    "name": "GastroPark",
+    "venue": "west-hartford-gastropark",
+    "venueName": "GastroPark",
+    "city": "Hartford",
+    "zone": "Elmwood, West Hartford, CT",
+    "address": "GastroPark, 637 New Park Ave, West Hartford, CT 06110",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.73184,
+    "lng": -72.72586,
+    "maps": "https://maps.google.com/?q=GastroPark+637+New+Park+Ave+West+Hartford+CT",
+    "web": "https://www.thegastropark.com/",
+    "instagram": "@thegastropark",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Outdoor bar and food-truck park in West Hartford with cocktails and craft beer. The Hartford Spurs point Liverpool fans here for Liverpool vs Tottenham on Sat 19 Dec 2026, kick-off 12:30 PM (Eastern time); Spurs fans gather at Upstate Lounge & Cafe.",
+    "notesEs": "Bar al aire libre con food trucks en West Hartford, con cócteles y cerveza artesana. Los Hartford Spurs mandan aquí a los aficionados del Liverpool para el Liverpool - Tottenham del sábado 19 de diciembre de 2026, a las 12:30 (hora del este); los del Tottenham se reúnen en Upstate Lounge & Cafe.",
+    "source": "Instagram @hartfordspurs; Instagram @thegastropark; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "seattle-uptown-hophouse",
+    "name": "Uptown Hophouse",
+    "venue": "seattle-uptown-hophouse",
+    "venueName": "Uptown Hophouse",
+    "city": "Seattle",
+    "zone": "Uptown, Seattle, WA",
+    "address": "Uptown Hophouse, 219 1st Ave N #101, Seattle, WA 98109",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 47.6204,
+    "lng": -122.35559,
+    "maps": "https://maps.google.com/?q=Uptown+Hophouse+219+1st+Ave+N+Seattle",
+    "web": "https://www.uptownhophouse.com/",
+    "instagram": "@uptownhophouse",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Sports pub across from Climate Pledge Arena, open from noon Mon-Sat and from 9:30 AM on Sundays for NFL Sunday Ticket; side room available to reserve. Home of Seattle City Blues: Manchester City vs Hull City on Sat 19 Dec 2026, 7:00 AM (Seattle time).",
+    "notesEs": "Pub deportivo frente al Climate Pledge Arena, abierto desde mediodía de lunes a sábado y desde las 9:30 los domingos para el NFL Sunday Ticket; tiene una sala lateral que se puede reservar. Sede de Seattle City Blues: Manchester City - Hull City el sábado 19 de diciembre de 2026 a las 7:00 (hora de Seattle).",
+    "source": "Instagram @uptownhophouse; Instagram @seattlecityblues; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-19|Manchester City|Hull"
+    ]
+  },
+  {
+    "id": "mancity-seattle-city-blues-uptown-hophouse",
+    "name": "Seattle City Blues (Uptown Hophouse)",
+    "venue": "seattle-uptown-hophouse",
+    "venueName": "Uptown Hophouse",
+    "city": "Seattle",
+    "zone": "Uptown, Seattle, WA",
+    "address": "Uptown Hophouse, 219 1st Ave N #101, Seattle, WA 98109",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.6204,
+    "lng": -122.35559,
+    "maps": "https://maps.google.com/?q=Uptown+Hophouse+219+1st+Ave+N+Seattle",
+    "instagram": "@seattlecityblues",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Seattle City Blues, official Manchester City supporters club in Seattle. Watch party at Uptown Hophouse: Manchester City vs Hull City on Sat 19 Dec 2026, 7:00 AM (Seattle time).",
+    "notesEs": "Seattle City Blues, peña oficial del Manchester City en Seattle. Watch party en Uptown Hophouse: Manchester City - Hull City el sábado 19 de diciembre de 2026 a las 7:00 (hora de Seattle).",
+    "source": "Instagram @seattlecityblues",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|Manchester City|Hull"
+    ]
   }
 ]
