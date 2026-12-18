@@ -4934,12 +4934,14 @@
 {
   "id": "everton-bangkok-sportsman",
   "name": "Bangkok Toffees (The Sportsman Bar & Restaurant)",
+  "venue": "bangkok-the-sportsman",
+  "venueName": "The Sportsman Bar & Restaurant",
   "city": "Bangkok",
   "zone": "Asia",
   "address": "Unit 10/22 Trendy Condominium, Sukhumvit Soi 13, Khlong Toei, Bangkok 10110 (The Sportsman Bar & Restaurant)",
   "sports": ["football"],
-  "lat": 13.7400,
-  "lng": 100.5600,
+  "lat": 13.74149,
+  "lng": 100.55767,
   "maps": "https://maps.google.com/?q=The+Sportsman+Bar+Sukhumvit+Soi+13+Bangkok",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Everton matches",
@@ -16666,23 +16668,25 @@
   {
   "id": "barca-denver-tavernblake",
   "name": "Penya Barça Denver (The Tavern on Blake)",
+  "venue": "denver-tavern-on-blake",
+  "venueName": "The Tavern on Blake",
   "city": "Denver",
   "zone": "North America",
   "address": "2301 Blake Street #200, Denver, CO 80205 (The Tavern on Blake)",
   "sports": ["football"],
-  "lat": 39.7545,
-  "lng": -104.9920,
+  "lat": 39.75757,
+  "lng": -104.99062,
   "maps": "https://maps.google.com/?q=The+Tavern+on+Blake+2301+Blake+Street+Denver",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "FC Barcelona matches",
-  "notes": "Official meeting point of Penya Barça Denver. Watch parties at The Tavern on Blake. Barça vs Manchester City on Tue 8 Dec 2026, 1 PM Denver time: joint watch party with Mile High Cityzens, the Man City penya (Instagram @milehighcityzens, 6 Dec).",
-  "notesEs": "Punto de encuentro oficial de la Penya Barça Denver. Ven los partidos en The Tavern on Blake. Barça - Manchester City el martes 8 de diciembre de 2026 a las 13:00 (hora de Denver): quedada conjunta con Mile High Cityzens, la peña del Man City (Instagram @milehighcityzens, 6 de diciembre).",
+  "notes": "Official meeting point of Penya Barça Denver. Watch parties at The Tavern on Blake. Barça vs Manchester City on Tue 8 Dec 2026, 1 PM Denver time: joint watch party with Mile High Cityzens, the Man City penya (Instagram @milehighcityzens, 6 Dec). Next: Barça vs Real Sociedad on Sat 19 Dec 2026, 1:00 PM Denver time (Instagram @denverfcb).",
+  "notesEs": "Punto de encuentro oficial de la Penya Barça Denver. Ven los partidos en The Tavern on Blake. Barça - Manchester City el martes 8 de diciembre de 2026 a las 13:00 (hora de Denver): quedada conjunta con Mile High Cityzens, la peña del Man City (Instagram @milehighcityzens, 6 de diciembre). Próximo: Barça - Real Sociedad el sábado 19 de diciembre de 2026 a las 13:00 (hora de Denver) (Instagram @denverfcb).",
   "source": "Match & Bars peñas",
   "isPena": true,
   "team": "Barcelona",
   "community": true,
   "confirmedMatches": [
-    "2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
+    "2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona", "2026-12-19|Barcelona|Real Sociedad"]
 },
   {
     "id": "barca-elpaso-mexa",
@@ -21614,6 +21618,8 @@
   {
     "id": "philadelphia-kite-and-key",
     "name": "Kite & Key",
+    "venue": "philadelphia-kite-and-key",
+    "venueName": "Kite & Key",
     "city": "Philadelphia",
     "zone": "Fairmount",
     "address": "1836 Callowhill St, Philadelphia, PA 19130",
@@ -21623,11 +21629,14 @@
     "maps": "https://maps.google.com/?q=Kite+and+Key+1836+Callowhill+St+Philadelphia",
     "tags": ["football", "premier league"],
     "bestFor": "Newcastle United matches",
-    "notes": "Tavern in Philadelphia that hosts Newcastle United match days (Tyne-Wear derby on 6 Dec and Newcastle vs Ipswich on 12 Dec 2026).",
-    "notesEs": "Taberna de Filadelfia que acoge los partidos del Newcastle United (el derbi Tyne-Wear del 6 de diciembre y el Newcastle - Ipswich del 12 de diciembre de 2026).",
-    "source": "Instagram flyers (Kite & Key Philadelphia); OpenStreetMap",
+    "notes": "Tavern in Philadelphia that hosts Newcastle United match days (Tyne-Wear derby on 6 Dec and Newcastle vs Ipswich on 12 Dec 2026). MUFC Philly hold their Christmas watch party here: Arsenal vs Manchester United on Sun 20 Dec 2026, kick-off 11:30 AM (Eastern time).",
+    "notesEs": "Taberna de Filadelfia que acoge los partidos del Newcastle United (el derbi Tyne-Wear del 6 de diciembre y el Newcastle - Ipswich del 12 de diciembre de 2026). MUFC Philly celebra aquí su quedada de Navidad: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 11:30 (hora del este).",
+    "source": "Instagram flyers (Kite & Key Philadelphia, @mufcphilly); OpenStreetMap",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
   },
   {
     "id": "barca-jerez-gran-pena-jerezana",
@@ -35533,5 +35542,126 @@
     "notesEs": "Bar deportivo con más de 27 teles, terraza con chimenea y sala para eventos; brunch el fin de semana desde las 11:00 y todos los domingos de NFL en las pantallas.",
     "source": "Instagram @bostonalehouse_group; OpenTable; OpenStreetMap",
     "isPena": false
+  },
+  {
+    "id": "bangkok-the-sportsman",
+    "name": "The Sportsman Bar & Restaurant",
+    "venue": "bangkok-the-sportsman",
+    "venueName": "The Sportsman Bar & Restaurant",
+    "city": "Bangkok",
+    "zone": "Asok, Sukhumvit",
+    "address": "The Sportsman, 10/22 Sukhumvit Soi 13, Khlong Toei Nuea, Watthana, Bangkok 10110",
+    "sports": [
+      "football",
+      "nfl",
+      "rugby",
+      "cricket",
+      "nba"
+    ],
+    "lat": 13.74149,
+    "lng": 100.55767,
+    "maps": "https://maps.google.com/?q=The+Sportsman+Bar+Sukhumvit+Soi+13+Bangkok",
+    "web": "https://www.sportsbarbangkok.com/",
+    "instagram": "@thesportsmanbkk",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Live sport of every kind",
+    "notes": "Sports bar on Sukhumvit Soi 13, open from 7 AM till late with happy hour 7 AM-7 PM and live football, boxing, NFL, NBA, cricket, baseball, rugby and ice hockey. Borussia Dortmund fans gather here: RB Leipzig vs Borussia Dortmund on Sat 19 Dec 2026, 12:30 AM Sunday (Bangkok time).",
+    "notesEs": "Bar deportivo en Sukhumvit Soi 13, abierto de 7:00 hasta tarde, con happy hour de 7:00 a 19:00 y fútbol, boxeo, NFL, NBA, críquet, béisbol, rugby y hockey hielo en directo. Aquí se reúnen los aficionados del Borussia Dortmund: RB Leipzig - Borussia Dortmund el sábado 19 de diciembre de 2026, a las 0:30 de la madrugada del domingo (hora de Bangkok).",
+    "source": "Instagram @thesportsmanbkk; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-19|RB Leipzig|Borussia Dortmund"
+    ]
+  },
+  {
+    "id": "portland-away-days-brewing",
+    "name": "Away Days Brewing Co",
+    "venue": "portland-away-days-brewing",
+    "venueName": "Away Days Brewing Co",
+    "city": "Portland",
+    "zone": "Brooklyn",
+    "address": "Away Days Brewing Co, 1234 SE Cora St, Portland, OR 97202",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.49198,
+    "lng": -122.65239,
+    "maps": "https://maps.google.com/?q=Away+Days+Brewing+1234+SE+Cora+St+Portland",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "Football-themed brewery in Portland's Brooklyn neighbourhood. Home of Portland Fulham Faithful: Leeds vs Fulham on Sat 19 Dec 2026, 7:00 AM (Portland time).",
+    "notesEs": "Cervecería con temática futbolera en el barrio de Brooklyn (Portland). Sede de Portland Fulham Faithful: Leeds - Fulham el sábado 19 de diciembre de 2026 a las 7:00 (hora de Portland).",
+    "source": "Portland Fulham Faithful flyer; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-19|Leeds|Fulham"
+    ]
+  },
+  {
+    "id": "fulham-portland-fulham-faithful-away-days",
+    "name": "Portland Fulham Faithful (Away Days Brewing Co)",
+    "venue": "portland-away-days-brewing",
+    "venueName": "Away Days Brewing Co",
+    "city": "Portland",
+    "zone": "Brooklyn",
+    "address": "Away Days Brewing Co, 1234 SE Cora St, Portland, OR 97202",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.49198,
+    "lng": -122.65239,
+    "maps": "https://maps.google.com/?q=Away+Days+Brewing+1234+SE+Cora+St+Portland",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "Portland Fulham Faithful, Fulham supporters club in Portland, Oregon; all Fulham fans welcome. Watch party at Away Days Brewing Co: Leeds vs Fulham on Sat 19 Dec 2026, 7:00 AM (Portland time).",
+    "notesEs": "Portland Fulham Faithful, peña del Fulham en Portland (Oregón); cualquier aficionado del Fulham es bienvenido. Watch party en Away Days Brewing Co: Leeds - Fulham el sábado 19 de diciembre de 2026 a las 7:00 (hora de Portland).",
+    "source": "Portland Fulham Faithful flyer",
+    "isPena": true,
+    "team": "Fulham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|Leeds|Fulham"
+    ]
+  },
+  {
+    "id": "manutd-mufc-philly-kite-and-key",
+    "name": "MUFC Philly (Kite & Key)",
+    "venue": "philadelphia-kite-and-key",
+    "venueName": "Kite & Key",
+    "city": "Philadelphia",
+    "zone": "Fairmount",
+    "address": "1836 Callowhill St, Philadelphia, PA 19130",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.9604,
+    "lng": -75.16963,
+    "maps": "https://maps.google.com/?q=Kite+and+Key+1836+Callowhill+St+Philadelphia",
+    "instagram": "@mufcphilly",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "MUFC Philly, official Manchester United supporters club in Philadelphia. Christmas watch party at Kite & Key: Arsenal vs Manchester United on Sun 20 Dec 2026, kick-off 11:30 AM (Eastern time).",
+    "notesEs": "MUFC Philly, peña oficial del Manchester United en Filadelfia. Quedada de Navidad en Kite & Key: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 11:30 (hora del este).",
+    "source": "Instagram @mufcphilly",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
   }
 ]

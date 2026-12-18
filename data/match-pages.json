@@ -628,6 +628,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-19|Leeds|Fulham",
+    "home": "Leeds",
+    "away": "Fulham",
+    "teams": [
+      "Leeds United",
+      "Fulham"
+    ],
+    "date": "2026-12-19",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "Portland",
+    "page": "leeds-vs-fulham-in-portland.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
     "match": "2026-12-19|Manchester City|Hull",
     "home": "Manchester City",
     "away": "Hull",
@@ -1459,6 +1476,23 @@
     "competition": "Premier League",
     "city": "Pensacola",
     "page": "arsenal-vs-manchester-united-in-pensacola.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Philadelphia",
+    "page": "arsenal-vs-manchester-united-in-philadelphia.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
