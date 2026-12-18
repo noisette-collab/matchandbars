@@ -19944,15 +19944,15 @@
       "fan club"
     ],
     "bestFor": "Tottenham Hotspur matches",
-    "notes": "Hartford Spurs Supporters Club, Tottenham Hotspur supporters club (est. 2026).",
-    "notesEs": "Hartford Spurs Supporters Club, peña del Tottenham Hotspur (fundada en 2026).",
+    "notes": "Hartford Spurs Supporters Club, Tottenham Hotspur supporters club (est. 2026). Watch party at Upstate Lounge & Cafe: Liverpool vs Tottenham on Sat 19 Dec 2026, 12:30 PM (Eastern time).",
+    "notesEs": "Hartford Spurs Supporters Club, peña del Tottenham Hotspur (fundada en 2026). Watch party en Upstate Lounge & Cafe: Liverpool - Tottenham el sábado 19 de diciembre de 2026 a las 12:30 (hora del este).",
     "source": "Instagram @hartfordspurs",
     "instagram": "@hartfordspurs",
     "isPena": true,
     "team": "Tottenham",
     "community": false,
     "confirmedMatches": [
-      "2026-12-03|Tottenham|Fulham", "2026-12-14|Hull|Tottenham"]
+      "2026-12-03|Tottenham|Fulham", "2026-12-14|Hull|Tottenham", "2026-12-19|Liverpool|Tottenham"]
   },
   {
     "id": "bend-commonwealth-pub",
@@ -35252,5 +35252,66 @@
     "isPena": true,
     "team": "Liverpool",
     "community": false
+  },
+  {
+    "id": "moscow-suckin-diesel",
+    "name": "Suckin' Diesel",
+    "venue": "moscow-suckin-diesel",
+    "venueName": "Suckin' Diesel",
+    "city": "Moscow",
+    "zone": "Europe",
+    "barrio": "Tverskoy",
+    "address": "Suckin' Diesel, Lesnaya St 20 bldg 1, Moscow 125196",
+    "sports": [
+      "football"
+    ],
+    "lat": 55.78069,
+    "lng": 37.5923,
+    "maps": "https://maps.google.com/?q=Suckin%27+Diesel+Lesnaya+20+Moscow",
+    "instagram": "@suckindieselpub",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Irish pub near Belorusskaya, Novoslobodskaya and Mendeleyevskaya metro stations, open Mon-Tue 5 PM to midnight, Wed-Fri 5 PM to 1 AM and Sat from 1 PM. Home of LFC Moscow: Liverpool vs Tottenham on Sat 19 Dec 2026, kick-off 8:30 PM (Moscow time).",
+    "notesEs": "Pub irlandés junto a las estaciones de metro Belorusskaya, Novoslobodskaya y Mendeleyevskaya, abierto lunes y martes de 17:00 a 0:00, de miércoles a viernes de 17:00 a 1:00 y sábados desde las 13:00. Sede de LFC Moscow: Liverpool - Tottenham el sábado 19 de diciembre de 2026, inicio a las 20:30 (hora de Moscú).",
+    "source": "Instagram @suckindieselpub, @moskopites; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "liverpool-moscow-moskopites-suckin-diesel",
+    "name": "LFC Moscow (Suckin' Diesel)",
+    "venue": "moscow-suckin-diesel",
+    "venueName": "Suckin' Diesel",
+    "city": "Moscow",
+    "zone": "Europe",
+    "barrio": "Tverskoy",
+    "address": "Suckin' Diesel, Lesnaya St 20 bldg 1, Moscow 125196",
+    "sports": [
+      "football"
+    ],
+    "lat": 55.78069,
+    "lng": 37.5923,
+    "maps": "https://maps.google.com/?q=Suckin%27+Diesel+Lesnaya+20+Moscow",
+    "instagram": "@moskopites",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "LFC Moscow (Moskopites), Liverpool supporters club in Moscow, always watching together at Suckin' Diesel. Liverpool vs Tottenham on Sat 19 Dec 2026, kick-off 8:30 PM (Moscow time).",
+    "notesEs": "LFC Moscow (Moskopites), peña del Liverpool en Moscú, que siempre ve los partidos en Suckin' Diesel. Liverpool - Tottenham el sábado 19 de diciembre de 2026, inicio a las 20:30 (hora de Moscú).",
+    "source": "Instagram @moskopites",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
   }
 ]
