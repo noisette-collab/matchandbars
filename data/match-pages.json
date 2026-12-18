@@ -166,7 +166,8 @@
     "city": "Liverpool",
     "page": "liverpool-vs-bournemouth-in-liverpool.html",
     "venues": 6,
-    "confirmed": 2
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-16|Liverpool|Bournemouth",
@@ -182,7 +183,8 @@
     "city": "New York",
     "page": "liverpool-vs-bournemouth-in-new-york.html",
     "venues": 5,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-16|Liverpool|Bournemouth",
@@ -198,7 +200,8 @@
     "city": "Paris",
     "page": "liverpool-vs-bournemouth-in-paris.html",
     "venues": 4,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-16|Liverpool|Bournemouth",
@@ -214,7 +217,8 @@
     "city": "London",
     "page": "liverpool-vs-bournemouth-in-london.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-16|Liverpool|Bournemouth",
@@ -230,7 +234,8 @@
     "city": "Washington",
     "page": "liverpool-vs-bournemouth-in-washington.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-16|Liverpool|Bournemouth",
@@ -398,8 +403,9 @@
     "competition": "Copa del Rey",
     "city": "Madrid",
     "page": "real-avila-vs-real-madrid-in-madrid.html",
-    "venues": 18,
-    "confirmed": 0
+    "venues": 16,
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-17|Real Ávila|Real Madrid",
@@ -415,7 +421,8 @@
     "city": "Barcelona",
     "page": "real-avila-vs-real-madrid-in-barcelona.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-17|Real Ávila|Real Madrid",
@@ -431,7 +438,25 @@
     "city": "New York",
     "page": "real-avila-vs-real-madrid-in-new-york.html",
     "venues": 3,
-    "confirmed": 2
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-17|Real Ávila|Real Madrid",
+    "home": "Real Ávila",
+    "away": "Real Madrid",
+    "teams": [
+      "Real Ávila",
+      "Real Madrid"
+    ],
+    "date": "2026-12-17",
+    "time": "20:00",
+    "competition": "Copa del Rey",
+    "city": "Los Angeles",
+    "page": "real-avila-vs-real-madrid-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-17|Real Ávila|Real Madrid",
@@ -478,6 +503,23 @@
     "date": "2026-12-17",
     "time": "20:00",
     "competition": "Copa del Rey",
+    "city": "San Francisco",
+    "page": "real-avila-vs-real-madrid-in-san-francisco.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-17|Real Ávila|Real Madrid",
+    "home": "Real Ávila",
+    "away": "Real Madrid",
+    "teams": [
+      "Real Ávila",
+      "Real Madrid"
+    ],
+    "date": "2026-12-17",
+    "time": "20:00",
+    "competition": "Copa del Rey",
     "city": "Valencia",
     "page": "real-avila-vs-real-madrid-in-valencia.html",
     "venues": 2,
@@ -495,8 +537,59 @@
     "date": "2026-12-18",
     "time": "01:15",
     "competition": "NFL",
+    "city": "Greensboro",
+    "page": "los-angeles-chargers-vs-san-francisco-49ers-in-greensboro.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-18|Los Angeles Chargers|San Francisco 49ers",
+    "home": "Los Angeles Chargers",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Los Angeles Chargers",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-18",
+    "time": "01:15",
+    "competition": "NFL",
+    "city": "Highland",
+    "page": "los-angeles-chargers-vs-san-francisco-49ers-in-highland.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-18|Los Angeles Chargers|San Francisco 49ers",
+    "home": "Los Angeles Chargers",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Los Angeles Chargers",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-18",
+    "time": "01:15",
+    "competition": "NFL",
     "city": "Mexico City",
     "page": "los-angeles-chargers-vs-san-francisco-49ers-in-mexico-city.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-18|Frosinone|Lazio",
+    "home": "Frosinone",
+    "away": "Lazio",
+    "teams": [
+      "Frosinone",
+      "Lazio"
+    ],
+    "date": "2026-12-18",
+    "time": "17:30",
+    "competition": "Serie A",
+    "city": "Miami",
+    "page": "frosinone-vs-lazio-in-miami.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -613,6 +706,22 @@
     "page": "liverpool-vs-tottenham-in-london.html",
     "venues": 3,
     "confirmed": 0
+  },
+  {
+    "match": "2026-12-19|Liverpool|Tottenham",
+    "home": "Liverpool",
+    "away": "Tottenham",
+    "teams": [
+      "Liverpool",
+      "Tottenham"
+    ],
+    "date": "2026-12-19",
+    "time": "17:30",
+    "competition": "Premier League",
+    "city": "Portland",
+    "page": "liverpool-vs-tottenham-in-portland.html",
+    "venues": 3,
+    "confirmed": 2
   },
   {
     "match": "2026-12-19|Liverpool|Tottenham",
@@ -761,10 +870,44 @@
     "date": "2026-12-19",
     "time": "17:30",
     "competition": "Premier League",
+    "city": "Moscow",
+    "page": "liverpool-vs-tottenham-in-moscow.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-19|Liverpool|Tottenham",
+    "home": "Liverpool",
+    "away": "Tottenham",
+    "teams": [
+      "Liverpool",
+      "Tottenham"
+    ],
+    "date": "2026-12-19",
+    "time": "17:30",
+    "competition": "Premier League",
     "city": "Rome",
     "page": "liverpool-vs-tottenham-in-rome.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-19|Liverpool|Tottenham",
+    "home": "Liverpool",
+    "away": "Tottenham",
+    "teams": [
+      "Liverpool",
+      "Tottenham"
+    ],
+    "date": "2026-12-19",
+    "time": "17:30",
+    "competition": "Premier League",
+    "city": "Stamford",
+    "page": "liverpool-vs-tottenham-in-stamford.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -960,10 +1103,10 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "Bandung",
-    "page": "arsenal-vs-manchester-united-in-bandung.html",
-    "venues": 3,
-    "confirmed": 0
+    "city": "New York",
+    "page": "arsenal-vs-manchester-united-in-new-york.html",
+    "venues": 4,
+    "confirmed": 1
   },
   {
     "match": "2026-12-20|Arsenal|Manchester United",
@@ -976,8 +1119,8 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "Dublin",
-    "page": "arsenal-vs-manchester-united-in-dublin.html",
+    "city": "Bandung",
+    "page": "arsenal-vs-manchester-united-in-bandung.html",
     "venues": 3,
     "confirmed": 0
   },
@@ -996,22 +1139,6 @@
     "page": "arsenal-vs-manchester-united-in-fort-lauderdale.html",
     "venues": 3,
     "confirmed": 3
-  },
-  {
-    "match": "2026-12-20|Arsenal|Manchester United",
-    "home": "Arsenal",
-    "away": "Manchester United",
-    "teams": [
-      "Arsenal",
-      "Manchester United"
-    ],
-    "date": "2026-12-20",
-    "time": "16:30",
-    "competition": "Premier League",
-    "city": "New York",
-    "page": "arsenal-vs-manchester-united-in-new-york.html",
-    "venues": 3,
-    "confirmed": 0
   },
   {
     "match": "2026-12-20|Arsenal|Manchester United",
@@ -1160,10 +1287,27 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "Dubai",
-    "page": "arsenal-vs-manchester-united-in-dubai.html",
+    "city": "Dublin",
+    "page": "arsenal-vs-manchester-united-in-dublin.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Fort Collins",
+    "page": "arsenal-vs-manchester-united-in-fort-collins.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -1245,10 +1389,10 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "Madrid",
-    "page": "arsenal-vs-manchester-united-in-madrid.html",
+    "city": "Memphis",
+    "page": "arsenal-vs-manchester-united-in-memphis.html",
     "venues": 2,
-    "confirmed": 0,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -1262,10 +1406,10 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "Milwaukee",
-    "page": "arsenal-vs-manchester-united-in-milwaukee.html",
+    "city": "Mumbai",
+    "page": "arsenal-vs-manchester-united-in-mumbai.html",
     "venues": 2,
-    "confirmed": 0,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -1279,10 +1423,10 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "Paris",
-    "page": "arsenal-vs-manchester-united-in-paris.html",
+    "city": "Pensacola",
+    "page": "arsenal-vs-manchester-united-in-pensacola.html",
     "venues": 2,
-    "confirmed": 0,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -1317,6 +1461,23 @@
     "page": "arsenal-vs-manchester-united-in-seattle.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Simpsonville",
+    "page": "arsenal-vs-manchester-united-in-simpsonville.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -1369,5 +1530,270 @@
     "venues": 2,
     "confirmed": 0,
     "noindex": true
+  },
+  {
+    "match": "2026-12-20|Pittsburgh Steelers|Baltimore Ravens",
+    "home": "Pittsburgh Steelers",
+    "away": "Baltimore Ravens",
+    "teams": [
+      "Pittsburgh Steelers",
+      "Baltimore Ravens"
+    ],
+    "date": "2026-12-20",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "London",
+    "page": "pittsburgh-steelers-vs-baltimore-ravens-in-london.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Pittsburgh Steelers|Baltimore Ravens",
+    "home": "Pittsburgh Steelers",
+    "away": "Baltimore Ravens",
+    "teams": [
+      "Pittsburgh Steelers",
+      "Baltimore Ravens"
+    ],
+    "date": "2026-12-20",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "pittsburgh-steelers-vs-baltimore-ravens-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Madrid",
+    "page": "deportivo-vs-real-madrid-in-madrid.html",
+    "venues": 16,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Barcelona",
+    "page": "deportivo-vs-real-madrid-in-barcelona.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Los Angeles",
+    "page": "deportivo-vs-real-madrid-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 2
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "New York",
+    "page": "deportivo-vs-real-madrid-in-new-york.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "San Francisco",
+    "page": "deportivo-vs-real-madrid-in-san-francisco.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Providence",
+    "page": "deportivo-vs-real-madrid-in-providence.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "San Antonio",
+    "page": "deportivo-vs-real-madrid-in-san-antonio.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "San Diego",
+    "page": "deportivo-vs-real-madrid-in-san-diego.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Valencia",
+    "page": "deportivo-vs-real-madrid-in-valencia.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Deportivo|Real Madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "teams": [
+      "Deportivo",
+      "Real Madrid"
+    ],
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Vancouver",
+    "page": "deportivo-vs-real-madrid-in-vancouver.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Los Angeles Rams|Dallas Cowboys",
+    "home": "Los Angeles Rams",
+    "away": "Dallas Cowboys",
+    "teams": [
+      "Los Angeles Rams",
+      "Dallas Cowboys"
+    ],
+    "date": "2026-12-20",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "los-angeles-rams-vs-dallas-cowboys-in-mexico-city.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-21|Chelsea|Aston Villa",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "teams": [
+      "Chelsea",
+      "Aston Villa"
+    ],
+    "date": "2026-12-21",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Las Vegas",
+    "page": "chelsea-vs-aston-villa-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-21|Chelsea|Aston Villa",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "teams": [
+      "Chelsea",
+      "Aston Villa"
+    ],
+    "date": "2026-12-21",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Los Angeles",
+    "page": "chelsea-vs-aston-villa-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-22|Kansas City Chiefs|New England Patriots",
+    "home": "Kansas City Chiefs",
+    "away": "New England Patriots",
+    "teams": [
+      "Kansas City Chiefs",
+      "New England Patriots"
+    ],
+    "date": "2026-12-22",
+    "time": "01:15",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "kansas-city-chiefs-vs-new-england-patriots-in-mexico-city.html",
+    "venues": 3,
+    "confirmed": 2
   }
 ]

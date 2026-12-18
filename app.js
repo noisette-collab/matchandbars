@@ -91,6 +91,22 @@
   }
   window.normalizeTeamName = normalizeTeamName;
 
+  // ?team= from links (fixtures, team pages) may be a page slug ("barca", "liverpool") or a name in any case:
+  // turn it into the "team" of bars.json, or the filter finds nothing and the map opens empty and grey
+  const TEAM_SLUGS = {
+    barca: "Barcelona", madrid: "Real Madrid", realmadrid: "Real Madrid", atletico: "Atlético Madrid",
+    liverpool: "Liverpool", arsenal: "Arsenal", manutd: "Manchester United", "manchester-city": "Manchester City",
+    mancity: "Manchester City", everton: "Everton", bayern: "Bayern", boca: "Boca Juniors", river: "River Plate"
+  };
+  function resolveTeam(raw) {
+    if (!raw) return "";
+    const slug = TEAM_SLUGS[raw.toLowerCase()];
+    if (slug) return slug;
+    const name = normalizeTeamName(raw), low = M.norm(name);
+    const known = bars.find((b) => b.team && M.norm(b.team) === low);
+    return known ? known.team : name;
+  }
+
   function setStatus(msg) { const el = $("geo-status"); if (el) el.textContent = msg || ""; }
 
   // ---------- What the list and the map show ----------
@@ -170,6 +186,8 @@
       // Listen before the first move, so the cards follow the map from the start
       if (mapApi) mapApi.map.on("moveend", syncView);
       if (mapApi && scope.kind === "all") mapApi.map.setView([30, 0], 2);
+      // A filter with no venues on the map must still show the world map, never an empty grey box
+      else if (mapApi && scope.kind !== "near" && !pool().some((v) => v.lat != null)) mapApi.map.setView([30, 0], 2);
       // The location may have arrived before the map: open straight on it
       if (mapApi && scope.kind === "near") { fitNear(); if (!scope.approx) mapApi.you(scope.pos[0], scope.pos[1]); }
       syncView();
@@ -341,7 +359,7 @@
     fillCounts();
     const c = params.get("city");
     const cityOk = c && venues.some((v) => v.city === c);
-    const team = (params.get("team") || "").slice(0, 40), sport = (params.get("sport") || "").toLowerCase().slice(0, 20);
+    const team = resolveTeam((params.get("team") || "").slice(0, 40)), sport = (params.get("sport") || "").toLowerCase().slice(0, 20);
     if (team || sport) scope = { kind: "filter", city: cityOk ? c : "", team, sport };
     else if (cityOk) { scope = { kind: "city", city: c }; $("q").value = cityName(c); }
     if (scope.kind === "all") {
