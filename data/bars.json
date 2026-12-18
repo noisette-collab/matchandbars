@@ -3521,8 +3521,10 @@
   {
   "id": "fulham-boston-magouns",
   "name": "Fulham Boston (Olde Magoun's Saloon)",
-  "city": "Somerville",
-  "zone": "North America",
+  "venue": "somerville-olde-magouns-saloon",
+  "venueName": "Olde Magoun's Saloon",
+  "city": "Boston",
+  "zone": "Magoun Square, Somerville",
   "address": "518 Medford St, Somerville, MA 02145 (Olde Magoun's Saloon)",
   "sports": ["football"],
   "lat": 42.39671,
@@ -35403,5 +35405,133 @@
     "confirmedMatches": [
       "2026-12-19|Manchester City|Hull"
     ]
+  },
+  {
+    "id": "somerville-olde-magouns-saloon",
+    "name": "Olde Magoun's Saloon",
+    "venue": "somerville-olde-magouns-saloon",
+    "venueName": "Olde Magoun's Saloon",
+    "city": "Boston",
+    "zone": "Magoun Square, Somerville",
+    "address": "Olde Magoun's Saloon, 518 Medford St, Somerville, MA 02145",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.39671,
+    "lng": -71.10404,
+    "maps": "https://maps.google.com/?q=Olde+Magoun's+Saloon+518+Medford+St+Somerville",
+    "instagram": "@oldemagounssaloon",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "Neighbourhood bar in Magoun Square, Somerville, with craft spirits, hearty food, weekly trivia and a rotating tap list. Home of Fulham Boston.",
+    "notesEs": "Bar de barrio en Magoun Square (Somerville), con destilados artesanos, comida contundente, trivial semanal y grifos de cerveza que van rotando. Sede de Fulham Boston.",
+    "source": "Instagram @oldemagounssaloon; OpenStreetMap",
+    "isPena": false
+  },
+  {
+    "id": "somerville-parlor-sports",
+    "name": "ParlorSports",
+    "venue": "somerville-parlor-sports",
+    "venueName": "ParlorSports",
+    "city": "Boston",
+    "zone": "Inman Square, Somerville",
+    "address": "ParlorSports, 1 Beacon St, Somerville, MA 02143",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 42.37444,
+    "lng": -71.1015,
+    "maps": "https://maps.google.com/?q=Parlor+Sports+1+Beacon+St+Somerville+MA",
+    "instagram": "@parlorsports",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Live sport of every kind, including women's sports",
+    "notes": "Sports bar in Inman Square since 2011 with 9 TVs, cocktails and local beer, next door to Trina's Starlite Lounge. Everyone watches women's sports here; LGBTQ+ safe space.",
+    "notesEs": "Bar deportivo en Inman Square desde 2011, con 9 teles, cócteles y cerveza local, junto a Trina's Starlite Lounge. Aquí se ve también el deporte femenino; espacio seguro LGTBI+.",
+    "source": "Instagram @parlorsports; Time Out Boston; OpenStreetMap",
+    "isPena": false
+  },
+  {
+    "id": "cambridge-shebeen",
+    "name": "Shebeen",
+    "venue": "cambridge-shebeen",
+    "venueName": "Shebeen",
+    "city": "Boston",
+    "zone": "Inman Square, Cambridge",
+    "address": "Shebeen (An Síbín), 1193 Cambridge St, Cambridge, MA 02139",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.37338,
+    "lng": -71.09716,
+    "maps": "https://maps.google.com/?q=Shebeen+1193+Cambridge+St+Cambridge+MA",
+    "instagram": "@an_sibincambridge",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Sport at an Irish pub",
+    "notes": "Irish pub in Inman Square, open daily 11 AM-2 AM, with sport on TV plus trivia, karaoke and bingo nights.",
+    "notesEs": "Pub irlandés en Inman Square, abierto todos los días de 11:00 a 2:00, con deporte en la tele y noches de trivial, karaoke y bingo.",
+    "source": "Instagram @an_sibincambridge; OpenStreetMap",
+    "isPena": false
+  },
+  {
+    "id": "malden-hugh-oneills",
+    "name": "Hugh O'Neill's Pub",
+    "venue": "malden-hugh-oneills",
+    "venueName": "Hugh O'Neill's Pub",
+    "city": "Boston",
+    "zone": "Malden Centre, Malden",
+    "address": "Hugh O'Neill's Pub, 45 Pleasant St, Malden, MA 02148",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.42686,
+    "lng": -71.06834,
+    "maps": "https://maps.google.com/?q=Hugh+O'Neill's+45+Pleasant+St+Malden+MA",
+    "web": "https://www.hughoneills.com/",
+    "instagram": "@hughoneills",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Sport at an Irish pub",
+    "notes": "Irish pub and grill in Malden Centre with a function room for parties.",
+    "notesEs": "Pub y grill irlandés en el centro de Malden, con sala para fiestas.",
+    "source": "Instagram @hughoneills; OpenStreetMap",
+    "isPena": false
+  },
+  {
+    "id": "west-roxbury-boston-ale-house",
+    "name": "Boston Ale House",
+    "venue": "west-roxbury-boston-ale-house",
+    "venueName": "Boston Ale House",
+    "city": "Boston",
+    "zone": "West Roxbury",
+    "address": "Boston Ale House, 1885 Centre St, West Roxbury, MA 02132",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 42.28593,
+    "lng": -71.15585,
+    "maps": "https://maps.google.com/?q=Boston+Ale+House+1885+Centre+St+West+Roxbury+MA",
+    "instagram": "@bostonalehouse_group",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL Sundays",
+    "notes": "Sports bar with 27+ TVs, a fire-pit patio and a function room; weekend brunch from 11 AM and every NFL Sunday on the screens.",
+    "notesEs": "Bar deportivo con más de 27 teles, terraza con chimenea y sala para eventos; brunch el fin de semana desde las 11:00 y todos los domingos de NFL en las pantallas.",
+    "source": "Instagram @bostonalehouse_group; OpenTable; OpenStreetMap",
+    "isPena": false
   }
 ]
