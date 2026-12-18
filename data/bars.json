@@ -4677,13 +4677,13 @@
   "maps": "https://maps.google.com/?q=The+CanTiki+11100+Magnolia+Blvd+North+Hollywood",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Cincinnati Bengals matches",
-  "notes": "Official meeting point of BengalsWest. Watch parties at The CanTiki.",
-  "notesEs": "Punto de encuentro oficial de BengalsWest. Ven los partidos en The CanTiki.",
+  "notes": "Official meeting point of BengalsWest. Watch parties at The CanTiki: Bengals at Panthers on Sun 20 Dec 2026, kick-off 10:00 AM (Los Angeles time).",
+  "notesEs": "Punto de encuentro oficial de BengalsWest. Ven los partidos en The CanTiki: Panthers - Bengals el domingo 20 de diciembre de 2026, kickoff a las 10:00 (hora de Los Ángeles).",
   "source": "Match & Bars supporters clubs",
   "isPena": true,
   "team": "Cincinnati Bengals",
   "community": true,
-  "confirmedMatches": ["2026-12-13|Cincinnati Bengals|Kansas City Chiefs"]
+  "confirmedMatches": ["2026-12-13|Cincinnati Bengals|Kansas City Chiefs", "2026-12-20|Carolina Panthers|Cincinnati Bengals"]
 },
   {
   "id": "barca-amsterdam-parck",
@@ -4718,13 +4718,13 @@
   "maps": "https://maps.google.com/?q=Kimbara+3380+19th+St+San+Francisco",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Real Madrid matches",
-  "notes": "Official meeting point of Peña Madridista NorCal. Watch parties at Kimbara.",
-  "notesEs": "Punto de encuentro oficial de la Peña Madridista NorCal. Ven los partidos en Kimbara.",
+  "notes": "Official meeting point of Peña Madridista NorCal. Watch parties at Kimbara Bar & Restaurant: Deportivo vs Real Madrid on Sun 20 Dec 2026, 12:00 PM (Pacific time).",
+  "notesEs": "Punto de encuentro oficial de la Peña Madridista NorCal. Ven los partidos en Kimbara Bar & Restaurant: Deportivo - Real Madrid el domingo 20 de diciembre de 2026 a las 12:00 (hora del Pacífico).",
   "source": "Match & Bars peñas",
   "isPena": true,
   "team": "Real Madrid",
   "community": true,
-  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna", "2026-12-20|Deportivo|Real Madrid"]
 },
   {
   "id": "united-kc-streetcar",
@@ -14070,13 +14070,14 @@
       "arsenal"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Official Arsenal America branch (Portland Gooners). Meets at Beulahland. Confirm fixture with the venue.",
-    "notesEs": "Sección oficial de Arsenal America (Portland Gooners). Se reúnen en Beulahland. Confirma el partido con el local.",
-    "source": "Match & Bars supporters clubs",
+    "notes": "Official Arsenal America branch (Portland Gooners). Meets at Beulahland Coffee & Alehouse. Arsenal vs Manchester United on Sun 20 Dec 2026: doors 7:30 AM, kick-off 8:30 AM (Portland time), breakfast menu and full bar.",
+    "notesEs": "Sección oficial de Arsenal America (Portland Gooners). Se reúnen en Beulahland Coffee & Alehouse. Arsenal - Manchester United el domingo 20 de diciembre de 2026: puertas a las 7:30 e inicio a las 8:30 (hora de Portland), con desayunos y barra completa.",
+    "source": "Match & Bars supporters clubs; Instagram @pdxgooners",
+    "instagram": "@pdxgooners",
     "isPena": true,
     "team": "Arsenal",
     "community": true,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-20|Arsenal|Manchester United"]
   },
   {
     "id": "manutd-grand-rapids",
@@ -18719,6 +18720,8 @@
   {
     "id": "gvl-bullwinkles",
     "name": "Bullwinkle's Tavern",
+    "venue": "simpsonville-bullwinkles",
+    "venueName": "Bullwinkle's Tavern",
     "city": "Simpsonville",
     "zone": "South Carolina",
     "address": "2613 Woodruff Rd, Simpsonville, SC 29681",
@@ -18740,7 +18743,8 @@
       "2026-12-02|Newcastle|Manchester United",
       "2026-12-05|Manchester United|Coventry",
       "2026-12-08|Manchester United|RB Leipzig",
-      "2026-12-13|Crystal Palace|Manchester United"
+      "2026-12-13|Crystal Palace|Manchester United",
+      "2026-12-20|Arsenal|Manchester United"
     ]
   },
   {
@@ -18948,8 +18952,8 @@
       "football"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "Times Square bar, Manchester United watch parties with One United USA. Showing every Champions League match on Tue 8 Dec 2026 (12:45 PM and 3:00 PM Eastern time), per its Instagram fixtures board.",
-    "notesEs": "Bar de Times Square con quedadas del Manchester United junto a One United USA. Pone todos los partidos de Champions League del martes 8 de diciembre de 2026 (12:45 y 15:00, hora del este), según la programación de su Instagram.",
+    "notes": "Times Square bar, Manchester United watch parties with One United USA. Showing every Champions League match on Tue 8 Dec 2026 (12:45 PM and 3:00 PM Eastern time), per its Instagram fixtures board. Manchester United watch party for Arsenal vs Manchester United on Sun 20 Dec 2026, 11:30 AM (Eastern time), with a signed first-team jersey raffle.",
+    "notesEs": "Bar de Times Square con quedadas del Manchester United junto a One United USA. Pone todos los partidos de Champions League del martes 8 de diciembre de 2026 (12:45 y 15:00, hora del este), según la programación de su Instagram. Quedada del Manchester United para el Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 11:30 (hora del este), con sorteo de una camiseta firmada del primer equipo.",
     "source": "Instagram @longacrenyc",
     "instagram": "@longacrenyc",
     "confirmedMatches": [
@@ -18962,7 +18966,8 @@
       "2026-12-08|Bayern München|Slavia Praha",
       "2026-12-08|Manchester United|RB Leipzig",
       "2026-12-08|Napoli|Club Brugge",
-      "2026-12-08|Roma|Sporting CP"
+      "2026-12-08|Roma|Sporting CP",
+      "2026-12-20|Arsenal|Manchester United"
     ]
   },
   {
@@ -35013,5 +35018,239 @@
     "notesEs": "Gran bar deportivo junto a los estadios de Johanneshov; admite reservas. Teléfono: +46 20 10 40 00.",
     "source": "Google Maps",
     "isPena": false
+  },
+  {
+    "id": "sf-underdogs-cantina",
+    "name": "Underdogs Cantina",
+    "venue": "sf-underdogs-cantina",
+    "venueName": "Underdogs Cantina",
+    "city": "San Francisco",
+    "zone": "Mission Bay",
+    "address": "Underdogs Cantina, 128 King St, San Francisco, CA 94107",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.77945,
+    "lng": -122.39051,
+    "maps": "https://maps.google.com/?q=Underdogs+Cantina+128+King+St+San+Francisco",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Sports bar and cantina by Oracle Park. Home of Peña Madridista San Francisco: Real Madrid vs Deportivo on Sun 20 Dec 2026, 12:00 PM (Pacific time).",
+    "notesEs": "Bar deportivo y cantina junto al Oracle Park. Sede de la Peña Madridista San Francisco: Deportivo - Real Madrid el domingo 20 de diciembre de 2026 a las 12:00 (hora del Pacífico).",
+    "source": "Instagram @madridistassf; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-20|Deportivo|Real Madrid"
+    ]
+  },
+  {
+    "id": "realmadrid-sf-madridistassf-underdogs",
+    "name": "Peña Madridista San Francisco (Underdogs Cantina)",
+    "venue": "sf-underdogs-cantina",
+    "venueName": "Underdogs Cantina",
+    "city": "San Francisco",
+    "zone": "Mission Bay",
+    "address": "Underdogs Cantina, 128 King St, San Francisco, CA 94107",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.77945,
+    "lng": -122.39051,
+    "maps": "https://maps.google.com/?q=Underdogs+Cantina+128+King+St+San+Francisco",
+    "instagram": "@madridistassf",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista San Francisco, Real Madrid supporters club. LaLiga matchday 18 watch party at Underdogs Cantina: Real Madrid vs Deportivo on Sun 20 Dec 2026, 12:00 PM (Pacific time). Member sign-ups and renewals open.",
+    "notesEs": "Peña Madridista San Francisco, peña del Real Madrid. Quedada de la jornada 18 de LaLiga en Underdogs Cantina: Deportivo - Real Madrid el domingo 20 de diciembre de 2026 a las 12:00 (hora del Pacífico). Altas y renovaciones de socios abiertas.",
+    "source": "Instagram @madridistassf",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Deportivo|Real Madrid"
+    ]
+  },
+  {
+    "id": "manutd-sc-red-army-bullwinkles",
+    "name": "South Carolina Red Army (Bullwinkle's Tavern)",
+    "venue": "simpsonville-bullwinkles",
+    "venueName": "Bullwinkle's Tavern",
+    "city": "Simpsonville",
+    "zone": "South Carolina",
+    "address": "Bullwinkle's Tavern, 2613 Woodruff Rd Unit 102, Simpsonville, SC 29681",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.80662,
+    "lng": -82.22786,
+    "maps": "https://maps.google.com/?q=Bullwinkle%27s+Tavern+2613+Woodruff+Rd+Simpsonville+SC",
+    "instagram": "@scredarmy",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "South Carolina Red Army, official Manchester United supporters club. Matchday at Bullwinkle's Tavern: Arsenal vs Manchester United on Sun 20 Dec 2026, 11:30 AM (Eastern time).",
+    "notesEs": "South Carolina Red Army, peña oficial del Manchester United. Día de partido en Bullwinkle's Tavern: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 11:30 (hora del este).",
+    "source": "Instagram @scredarmy",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "cdmx-wingstop-alameda",
+    "name": "Wingstop Alameda",
+    "venue": "cdmx-wingstop-alameda",
+    "venueName": "Wingstop Alameda",
+    "city": "Mexico City",
+    "zone": "Centro",
+    "address": "Wingstop Alameda, Av. Juárez 76, Centro, Cuauhtémoc, 06010 Ciudad de México",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 19.43461,
+    "lng": -99.14682,
+    "maps": "https://maps.google.com/?q=Wingstop+Alameda+Av+Juarez+76+Ciudad+de+Mexico",
+    "tags": [
+      "nfl",
+      "wings"
+    ],
+    "bestFor": "New England Patriots games",
+    "notes": "Wings restaurant facing the Alameda Central, open Sun-Wed 12 PM to 10:30 PM and Thu-Sat 12 PM to midnight. Home of the FamPatriMex Patriots fans: Patriots vs Chiefs on Mon 21 Dec 2026, meet 6:30 PM, kick-off 7:15 PM (Mexico City time).",
+    "notesEs": "Restaurante de alitas frente a la Alameda Central, abierto de domingo a miércoles de 12:00 a 22:30 y de jueves a sábado de 12:00 a 0:00. Casa sede de los aficionados de los Patriots de FamPatriMex: Chiefs - Patriots el lunes 21 de diciembre de 2026, cita a las 18:30 y kickoff a las 19:15 (hora de Ciudad de México).",
+    "source": "Instagram @comunidadnflmxesto, @fampatrimex; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-22|Kansas City Chiefs|New England Patriots"
+    ]
+  },
+  {
+    "id": "patriots-cdmx-fampatrimex-wingstop",
+    "name": "FamPatriMex (Wingstop Alameda)",
+    "venue": "cdmx-wingstop-alameda",
+    "venueName": "Wingstop Alameda",
+    "city": "Mexico City",
+    "zone": "Centro",
+    "address": "Wingstop Alameda, Av. Juárez 76, Centro, Cuauhtémoc, 06010 Ciudad de México",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 19.43461,
+    "lng": -99.14682,
+    "maps": "https://maps.google.com/?q=Wingstop+Alameda+Av+Juarez+76+Ciudad+de+Mexico",
+    "instagram": "@fampatrimex",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "New England Patriots games",
+    "notes": "FamPatriMex, New England Patriots fans in Mexico City, with Wingstop Alameda as their home venue. Christmas posada for Patriots vs Chiefs on Mon 21 Dec 2026: meet 6:30 PM, kick-off 7:15 PM (Mexico City time), big screens, family-friendly with a kids' area, prizes and menu deals for Patriots fans.",
+    "notesEs": "FamPatriMex, aficionados de los New England Patriots en Ciudad de México, con Wingstop Alameda como casa sede. Posada navideña para el Chiefs - Patriots el lunes 21 de diciembre de 2026: cita a las 18:30 y kickoff a las 19:15 (hora de Ciudad de México), pantallas gigantes, ambiente familiar con área para niños, premios y beneficios en el menú para los aficionados de los Patriots.",
+    "source": "Instagram @comunidadnflmxesto, @fampatrimex",
+    "isPena": true,
+    "team": "New England Patriots",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-22|Kansas City Chiefs|New England Patriots"
+    ]
+  },
+  {
+    "id": "portland-dream-house",
+    "name": "Dream House",
+    "venue": "portland-dream-house",
+    "venueName": "Dream House",
+    "city": "Portland",
+    "zone": "King",
+    "address": "Dream House, 412 NE Beech St, Portland, OR 97212",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.54937,
+    "lng": -122.66115,
+    "maps": "https://maps.google.com/?q=Dream+House+412+NE+Beech+St+Portland",
+    "web": "https://dreamhousepdx.com/",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Bar in a two-story Victorian house in Northeast Portland, open Mon-Fri from 3 PM and Sat-Sun from 2 PM; under-21s welcome until 8 PM. Home of the Portland Spurs: Liverpool vs Tottenham on Sat 19 Dec 2026, doors 9:00 AM, kick-off 9:30 AM (Portland time).",
+    "notesEs": "Bar en una casa victoriana de dos plantas en el noreste de Portland, abierto de lunes a viernes desde las 15:00 y sábados y domingos desde las 14:00; menores de 21 bienvenidos hasta las 20:00. Sede de los Portland Spurs: Liverpool - Tottenham el sábado 19 de diciembre de 2026, puertas a las 9:00 e inicio a las 9:30 (hora de Portland).",
+    "source": "Instagram @portlandspurs; dreamhousepdx.com; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "tottenham-portland-spurs-dream-house",
+    "name": "Portland Spurs (Dream House)",
+    "venue": "portland-dream-house",
+    "venueName": "Dream House",
+    "city": "Portland",
+    "zone": "King",
+    "address": "Dream House, 412 NE Beech St, Portland, OR 97212",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.54937,
+    "lng": -122.66115,
+    "maps": "https://maps.google.com/?q=Dream+House+412+NE+Beech+St+Portland",
+    "instagram": "@portlandspurs",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Portland Spurs, Tottenham Hotspur supporters club in Portland, Oregon (est. 2012). Match day watch party at Dream House: Liverpool vs Tottenham on Sat 19 Dec 2026, doors 9:00 AM, kick-off 9:30 AM (Portland time).",
+    "notesEs": "Portland Spurs, peña del Tottenham Hotspur en Portland (Oregón), fundada en 2012. Watch party en Dream House: Liverpool - Tottenham el sábado 19 de diciembre de 2026, puertas a las 9:00 e inicio a las 9:30 (hora de Portland).",
+    "source": "Instagram @portlandspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "liverpool-pub-seoul",
+    "name": "Liverpool Pub Seoul",
+    "city": "Seoul",
+    "zone": "Asia",
+    "barrio": "Heukseok-dong",
+    "address": "Liverpool Pub, 101-10 Heukseok-ro, Dongjak-gu, Seoul",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.5078,
+    "lng": 126.96137,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Liverpool+Pub+101-10+Heukseok-ro+Dongjak-gu+Seoul",
+    "instagram": "@liverpoolpubseoul",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Liverpool FC pub in Heukseok, \"Home of Reds in Seoul\" and matchday community hub, with matches on a big projector screen and club memorabilia on the walls. Open daily 6 PM to 3 AM; reservations for match nights.",
+    "notesEs": "Pub del Liverpool FC en Heukseok, «la casa de los Reds en Seúl» y punto de encuentro los días de partido, con los partidos en un gran proyector y recuerdos del club en las paredes. Abierto todos los días de 18:00 a 3:00; se puede reservar para las noches de partido.",
+    "source": "Instagram @liverpoolpubseoul; liverpool-pub.porta.page",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false
   }
 ]
