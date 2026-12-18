@@ -628,6 +628,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-19|Manchester City|Hull",
+    "home": "Manchester City",
+    "away": "Hull",
+    "teams": [
+      "Manchester City",
+      "Hull"
+    ],
+    "date": "2026-12-19",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "Seattle",
+    "page": "manchester-city-vs-hull-in-seattle.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
     "match": "2026-12-19|Liverpool|Tottenham",
     "home": "Liverpool",
     "away": "Tottenham",
@@ -823,6 +840,23 @@
     "page": "liverpool-vs-tottenham-in-fort-lauderdale.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-19|Liverpool|Tottenham",
+    "home": "Liverpool",
+    "away": "Tottenham",
+    "teams": [
+      "Liverpool",
+      "Tottenham"
+    ],
+    "date": "2026-12-19",
+    "time": "17:30",
+    "competition": "Premier League",
+    "city": "Hartford",
+    "page": "liverpool-vs-tottenham-in-hartford.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
