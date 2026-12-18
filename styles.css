@@ -19,7 +19,7 @@ a { color: inherit; }
 .top { position: sticky; top: 0; z-index: 10; background: var(--header-bg); border-bottom: 1px solid #222; color: var(--header-text); }
 .nav { display: flex; justify-content: space-between; align-items: center; height: 80px; }
 .logo { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: -0.03em; font-size: 1.5rem; text-decoration: none; color: #fff; }
-.logo img { height: 44px; width: auto; display: block; background: transparent; }
+.logo img { height: 60px; width: auto; display: block; background: transparent; }
 .logo .amp { color: #c8f54a; }
 .nav nav { display: flex; gap: 18px; align-items: center; font-size: .95rem; color: #ddd; }
 .team-drop { position: relative; }
@@ -169,7 +169,7 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; color: var(--m
   header.top { height: auto; }
   .nav { height: auto; flex-wrap: wrap; padding: 8px 0 4px; row-gap: 4px; }
   .logo { font-size: 1.2rem; gap: 8px; }
-  .logo img { height: 34px; }
+  .logo img { height: 44px; }
   .nav nav { width: 100%; gap: 16px; overflow-x: auto; white-space: nowrap; padding: 4px 0 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .nav nav::-webkit-scrollbar { display: none; }
   .nav nav > * { flex-shrink: 0; }
