@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Writes the bar and supporters-club lists into the HTML of city, team and team-in-city pages,
 with links to the upcoming big-match pages (data/match-pages.json, from tools/generate_match_pages.py).
-Big-match pages ({home}-vs-{away}-in-{city}.html) are written whole by their own script and skipped here.
+Big-match pages ({home}-vs-{away}-in-{city}.html) are written whole by their own script; here they only get
+the short answer (#mab-answer) and the map FAQ. It also writes /llms.txt (summary of the site for AI assistants).
 
 Works on the English pages (*.html) and the Spanish ones (es/*.html, <html lang="es">), in each page's language.
 Records of data/bars.json that share a physical bar ("venue" key) become one card with all their badges,
@@ -532,6 +533,114 @@ def with_faq(text, qas, lang, table=""):
     return text[:end] + block + text[end:]
 
 
+ANSWER = re.compile(r'\n  <section class="wrap" id="mab-answer">.*?</section>', re.S)
+
+
+def faq_map(lang):
+    """How the map works, the same on every page with a list (mab.js › state(), card(); for-bars.html)."""
+    if lang == "es":
+        return [
+            ("¿Qué significan los colores verde, azul y gris del mapa?",
+             "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido"
+             " se ponen en verde: las peñas de los dos equipos y los bares que lo anuncian o lo han confirmado en Match & Bars."
+             " El resto sale en gris: aún no está confirmado, así que pregúntale al local antes de ir."),
+            ("¿De dónde salen las direcciones?",
+             "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros."
+             " El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."),
+            ("¿Cómo puede un bar aparecer o confirmar sus partidos?",
+             "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones."
+             " Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos."
+             " Para corregir o retirar un local, escribe a hello@matchandbars.com."),
+        ]
+    return [
+        ("What do the green, blue and grey pins on the map mean?",
+         "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters"
+         " clubs of both teams and the bars that have announced it or confirmed it on Match & Bars. Every other venue turns grey:"
+         " it is not confirmed yet, so check with the venue before you go."),
+        ("Where do the addresses come from?",
+         "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm"
+         " their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."),
+        ("How can a bar get listed or confirm its matches?",
+         "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows."
+         " Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches."
+         " To correct or remove a listing, write to hello@matchandbars.com."),
+    ]
+
+
+def answer_city(city, venues, lang):
+    cn = city_name(city, lang)
+    bars = sum(1 for v in venues if v["kind"] == "bar")
+    clubs = sum(1 for v in venues if v["kind"] == "pena")
+    if lang == "es":
+        return (f"Match & Bars recoge {len(venues)} locales para ver deporte en directo en {cn}: {bars} bares deportivos y {clubs} sedes de peñas,"
+                " con su dirección en el mapa. Elige un partido y los locales confirmados se ponen en verde; los demás salen en gris"
+                " hasta que lo confirman, así que pregunta al local antes de ir.")
+    return (f"Match & Bars lists {len(venues)} places to watch live sport in {cn}: {bars} sports bars and {clubs} supporters club venues,"
+            " with their addresses on the map. Pick a match and the venues confirmed for it turn green; the rest stay grey until"
+            " they confirm, so check with the venue before you go.")
+
+
+def article(word):
+    return "an" if word[:1].lower() in "aeiou" else "a"
+
+
+def answer_team(team, label, venues, lang):
+    word, cities = club_word(team, True, lang), len({v["city"] for v in venues if v["city"]})
+    if lang == "es":
+        return (f"Match & Bars recoge {len(venues)} {word} y bares de encuentro del {label} en {cities} ciudades, cada una con su dirección."
+                f" En el mapa, elige un partido del {label} y sus peñas salen en verde, junto con los bares que lo han confirmado.")
+    return (f"Match & Bars lists {len(venues)} {label} {word} and meeting bars in {cities} cities, each with its address."
+            f" On the map, pick {article(label)} {label} match and their clubs show in green, together with the bars that have confirmed it.")
+
+
+def answer_team_city(team, label, city, clubs, others, lang):
+    if not clubs:
+        return ""
+    cn, word = city_name(city, lang), club_word(team, True, lang)
+    names = join_names([v["name"] for v in clubs[:3]] + ([f"{len(clubs) - 3} " + ("más" if lang == "es" else "more")] if len(clubs) > 3 else []), lang)
+    if lang == "es":
+        first = (f"Los aficionados del {label} en {cn} se reúnen en {names}." if len(clubs) == 1 else
+                 f"Hay {len(clubs)} {word} del {label} en {cn}: {names}.")
+        return (first + (f" Match & Bars recoge además {len(others)} bares deportivos más en {cn}." if others else "")
+                + f" En el mapa, elige un partido del {label} y sus peñas y los bares que lo confirman salen en verde.")
+    first = (f"{label} fans in {cn} meet at {names}." if len(clubs) == 1 else
+             f"There are {len(clubs)} {label} {word} in {cn}: {names}.")
+    return (first + (f" Match & Bars also lists {len(others)} other sports bars in {cn}." if others else "")
+            + f" On the map, pick {article(label)} {label} match and these clubs and the bars that confirm it show in green.")
+
+
+def answer_match(entry, bars):
+    """Big-match pages (English only): the same venues generate_match_pages.py counts for the page."""
+    city, key, teams = entry["city"], entry["match"], entry["teams"]
+    recs = [b for b in bars if b.get("city") == city
+            and (key in (b.get("confirmedMatches") or []) or (b.get("isPena") and b.get("team") in teams))]
+    venues = group_venues(recs)
+    is_club = lambda v: any(c["team"] in teams for c in v["clubs"])
+    clubs = sum(1 for v in venues if is_club(v))
+    announced = sum(1 for v in venues if key in v["confirmedMatches"] and not is_club(v))
+    parts = []
+    if clubs:
+        parts.append(f"{clubs} supporters club venue{'s' if clubs != 1 else ''} of {entry['home']} or {entry['away']}")
+    if announced:
+        parts.append(f"{announced} bar{'s' if announced != 1 else ''} that announced the match")
+    if not parts:
+        return ""
+    return (f"For {entry['home']} vs {entry['away']} in {city}, Match & Bars marks {len(venues)} venues in green: {join_names(parts)}."
+            " Other sports bars in the city show in grey until they confirm, so check with the venue before you go.")
+
+
+def with_answer(text, sentence, lang):
+    """Short direct answer (2-3 factual sentences from bars.json) right before #mab-places, for search engines and AI assistants."""
+    text = ANSWER.sub("", text)
+    if not sentence:
+        return text
+    lead = "En resumen:" if lang == "es" else "In short:"
+    block = f'\n  <section class="wrap" id="mab-answer">\n    <p class="mab-answer"><strong>{lead}</strong> {esc(sentence)}</p>\n  </section>'
+    start = SECTION.search(text).start()
+    nl = text.rfind("\n", 0, start)
+    return text[:nl] + block + text[nl:]
+
+
 LINKS = re.compile(r'\n    <nav class="wrap foot-links" id="mab-links".*?</nav>', re.S)
 FOOTER = re.compile(r'<footer[^>]*>')
 
@@ -656,6 +765,12 @@ def main():
             continue
         attrs = dict(re.findall(r'data-([a-z]+)="([^"]*)"', m.group(2)))
         if "match" in attrs:
+            entry = next((x for x in match_pages if x["page"] == page.name), None)
+            if entry and lang == "en":
+                new = with_answer(with_faq(text, faq_map(lang), lang), answer_match(entry, bars), lang)
+                if new != text:
+                    page.write_text(new, encoding="utf-8")
+                    print(f"{page.relative_to(ROOT)}: answer + FAQ")
             continue
         if "city" in attrs and "team" in attrs:
             city, team = html.unescape(attrs["city"]), html.unescape(attrs["team"])
@@ -679,7 +794,8 @@ def main():
                         if others else "")
                      + other_fans(team_city, team, city, lang)
                      + json_ld(tx(lang, "clubsOfIn", label=label, word=word, city=cn), clubs + shown, lang) + "\n  ")
-            new = with_faq(text[:m.start(3)] + inner + text[m.end(3):], faq_team_city(team, label, city, clubs, shown, others, lang), lang)
+            new = with_faq(text[:m.start(3)] + inner + text[m.end(3):], faq_team_city(team, label, city, clubs, shown, others, lang) + faq_map(lang), lang)
+            new = with_answer(new, answer_team_city(team, label, city, clubs, others, lang), lang)
             if new != text:
                 page.write_text(new, encoding="utf-8")
                 print(f"{page.relative_to(ROOT)}: {len(clubs)} + {len(others)}")
@@ -720,13 +836,77 @@ def main():
         inner = cta + ((listing + top_html) if city_page else (top_html + listing)) + links_html + json_ld(ld_name, items, lang) + "\n  "
         new = text[:m.start(3)] + inner + text[m.end(3):]
         if city_page:
-            new = with_faq(new, faq_city(city, items, lang), lang, city_guide(city, items, lang))
+            new = with_faq(new, faq_city(city, items, lang) + faq_map(lang), lang, city_guide(city, items, lang))
+            new = with_answer(new, answer_city(city, items, lang), lang)
         else:
-            new = with_faq(new, faq_team(team, label, items, links, lang), lang)
+            new = with_faq(new, faq_team(team, label, items, links, lang) + faq_map(lang), lang)
+            new = with_answer(new, answer_team(team, label, items, lang), lang)
         if new != text:
             page.write_text(new, encoding="utf-8")
             print(f"{page.relative_to(ROOT)}: {len(items)}")
+    write_llms(bars, team_city)
     canonical_links()
+
+
+SITE = "https://www.matchandbars.com"
+
+
+def write_llms(bars, team_city):
+    """/llms.txt: plain summary of Match & Bars for AI assistants and crawlers, with counts from data/bars.json only."""
+    venues = group_venues(bars)
+    cities = Counter(v["city"] for v in venues if v["city"])
+    clubs = Counter(c["team"] for v in venues for c in v["clubs"] if c["team"])
+    n_clubs = sum(1 for b in bars if b.get("isPena"))
+    labels = {t: lab for t, (_, lab) in TEAMS.items()}
+    url = lambda page: SITE + "/" + page.replace(".html", "")
+    lines = [
+        "# Match & Bars",
+        "",
+        "> Free directory of sports bars and supporters clubs (peñas) where fans watch live football, NFL, rugby and other sports,"
+        " with an interactive map. Created in Barcelona in 2026. Not a TV schedule and not linked to any club, league or broadcaster:"
+        " rights change and not every bar shows every match, so always check with the venue before you go.",
+        "",
+        f"Coverage, from the site's data: {len(venues)} venues (one per physical bar) in {len(cities)} cities,"
+        f" including {n_clubs} supporters clubs. English at {SITE}/ and Spanish at {SITE}/es.",
+        "",
+        "## How the map works",
+        "",
+        "- With no match selected, every venue is blue.",
+        "- When a match is selected, confirmed venues turn green: the supporters clubs of both teams and the bars that announced"
+        " the match or confirmed it on Match & Bars. Every other venue turns grey (not confirmed yet: check with the venue).",
+        "- Pins are placed from the full street address; when only the street is known, the card says \"approximate location\".",
+        f"- Bars confirm their venue and the matches they show at {SITE}/for-bars, with no account.",
+        "",
+        "## City guides",
+        "",
+    ]
+    lines += [f"- [Sports bars in {city}]({url(page)}): {cities.get(city, 0)} venues" for city, page in CITY_PAGES.items()]
+    lines += ["", "## Supporters clubs by team", ""]
+    lines += [f"- [{label}]({url(team_page_file(page))}): {clubs.get(team, 0)} supporters clubs" for team, (page, label) in TEAMS.items()]
+    good = sorted([x for x in team_city if not x.get("noindex")], key=lambda x: (-x["clubs"], x["page"]))
+    if good:
+        lines += ["", "## Where to watch your team in a city", ""]
+        lines += [f"- [{labels.get(x['team'], x['team'])} in {x['city']}]({url(x['page'])}): {x['clubs']} supporters clubs" for x in good]
+    lines += ["", "## Other pages", "",
+              f"- [This week's fixtures]({SITE}/fixtures)",
+              f"- [This week's big matches]({SITE}/this-week)"]
+    lines += [f"- [{GUIDES[slug]['en']}]({SITE}/{slug})" for slug in GUIDES if slug not in ("fixtures", "this-week")]
+    lines += [f"- [For bars: confirm the matches you show]({SITE}/for-bars)",
+              f"- [Legal notice, data sources and privacy]({SITE}/legal)",
+              f"- [Sitemap]({SITE}/sitemap.xml)",
+              "",
+              "## Sources",
+              "",
+              "- Venues and supporters clubs: public guides, the clubs' own websites and social profiles, and the bars that confirm their details with us.",
+              "- Neighbourhoods: OpenStreetMap contributors (ODbL).",
+              "- Fixtures: public competition calendars and TheSportsDB, checked against the official websites.",
+              "- Corrections or removals: hello@matchandbars.com",
+              ""]
+    out = "\n".join(lines)
+    f = ROOT / "llms.txt"
+    if not f.exists() or f.read_text(encoding="utf-8") != out:
+        f.write_text(out, encoding="utf-8")
+        print("llms.txt")
 
 
 # ---------- Canonical internal links ----------

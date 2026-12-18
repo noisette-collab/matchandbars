@@ -65,6 +65,12 @@ CITY_TZ = {
     "Vienna": "Europe/Vienna", "New York": "America/New_York", "Chicago": "America/Chicago",
 }
 
+# Hand-written title and description for priority pages (the rest use the template below)
+META_OVERRIDES = {
+    "atletico-in-london": ("Watch Atlético de Madrid in London | Match & Bars",
+                           "Find pubs, sports bars, and fan spots in London for Atlético de Madrid matches. Check locations and filter the live map."),
+}
+
 # short names people search with, added to the page title
 CITY_ALIAS = {"New York": "NYC"}
 
@@ -208,6 +214,7 @@ def main():
         alias = f" ({CITY_ALIAS[city]})" if city in CITY_ALIAS else ""
         # One stable title template for every team-in-city page
         title = f"Where to Watch {label} in {city}{alias} | Match & Bars"
+        override = META_OVERRIDES.get(slug)
         clubs = sorted([b for b in bars if b.get("isPena") and b.get("team") == team and b.get("city") == city],
                        key=lambda b: not b.get("featured"))
         others = sorted([b for b in bars if b.get("city") == city and not (b.get("isPena") and b.get("team") == team)],
@@ -221,6 +228,8 @@ def main():
                 names = clubs[0]["name"]
             desc = f"{n} {label} {club_word(team)} in {city}, including {names}."
         desc += f" Map, next fixtures and {len(others)} more sports bars." if others else " Map, addresses and next fixtures."
+        if override:
+            title, desc = override
         out = TEMPLATE.format(
             title=html.escape(title), desc=html.escape(desc), slug=slug, header=header, hero_style=hero,
             og_image=og.group(1) if og else "https://www.matchandbars.com/logo.jpg",
