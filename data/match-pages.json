@@ -595,6 +595,22 @@
     "noindex": true
   },
   {
+    "match": "2026-12-19|Brentford|Newcastle",
+    "home": "Brentford",
+    "away": "Newcastle",
+    "teams": [
+      "Brentford",
+      "Newcastle"
+    ],
+    "date": "2026-12-19",
+    "time": "12:30",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "brentford-vs-newcastle-in-barcelona.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
     "match": "2026-12-19|Manchester City|Hull",
     "home": "Manchester City",
     "away": "Hull",
@@ -609,6 +625,23 @@
     "page": "manchester-city-vs-hull-in-manchester.html",
     "venues": 3,
     "confirmed": 0
+  },
+  {
+    "match": "2026-12-19|Leeds|Fulham",
+    "home": "Leeds",
+    "away": "Fulham",
+    "teams": [
+      "Leeds United",
+      "Fulham"
+    ],
+    "date": "2026-12-19",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "leeds-vs-fulham-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-19|Leeds|Fulham",
@@ -655,6 +688,23 @@
     "date": "2026-12-19",
     "time": "15:00",
     "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "manchester-city-vs-hull-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-19|Manchester City|Hull",
+    "home": "Manchester City",
+    "away": "Hull",
+    "teams": [
+      "Manchester City",
+      "Hull"
+    ],
+    "date": "2026-12-19",
+    "time": "15:00",
+    "competition": "Premier League",
     "city": "Seattle",
     "page": "manchester-city-vs-hull-in-seattle.html",
     "venues": 2,
@@ -676,6 +726,22 @@
     "page": "liverpool-vs-tottenham-in-new-york.html",
     "venues": 6,
     "confirmed": 0
+  },
+  {
+    "match": "2026-12-19|Liverpool|Tottenham",
+    "home": "Liverpool",
+    "away": "Tottenham",
+    "teams": [
+      "Liverpool",
+      "Tottenham"
+    ],
+    "date": "2026-12-19",
+    "time": "17:30",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "liverpool-vs-tottenham-in-barcelona.html",
+    "venues": 5,
+    "confirmed": 3
   },
   {
     "match": "2026-12-19|Liverpool|Tottenham",
@@ -756,23 +822,6 @@
     "page": "liverpool-vs-tottenham-in-portland.html",
     "venues": 3,
     "confirmed": 2
-  },
-  {
-    "match": "2026-12-19|Liverpool|Tottenham",
-    "home": "Liverpool",
-    "away": "Tottenham",
-    "teams": [
-      "Liverpool",
-      "Tottenham"
-    ],
-    "date": "2026-12-19",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Barcelona",
-    "page": "liverpool-vs-tottenham-in-barcelona.html",
-    "venues": 2,
-    "confirmed": 0,
-    "noindex": true
   },
   {
     "match": "2026-12-19|Liverpool|Tottenham",
@@ -991,8 +1040,8 @@
     "competition": "La Liga",
     "city": "Barcelona",
     "page": "barcelona-vs-real-sociedad-in-barcelona.html",
-    "venues": 10,
-    "confirmed": 0
+    "venues": 13,
+    "confirmed": 3
   },
   {
     "match": "2026-12-19|Barcelona|Real Sociedad",
@@ -1112,6 +1161,257 @@
     "noindex": true
   },
   {
+    "match": "2026-12-19|Philadelphia Eagles|Seattle Seahawks",
+    "home": "Philadelphia Eagles",
+    "away": "Seattle Seahawks",
+    "teams": [
+      "Philadelphia Eagles",
+      "Seattle Seahawks"
+    ],
+    "date": "2026-12-19",
+    "time": "22:00",
+    "competition": "NFL",
+    "city": "Barcelona",
+    "page": "philadelphia-eagles-vs-seattle-seahawks-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Liverpool",
+    "page": "nottingham-forest-vs-everton-in-liverpool.html",
+    "venues": 5,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "nottingham-forest-vs-everton-in-barcelona.html",
+    "venues": 4,
+    "confirmed": 2
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Paris",
+    "page": "nottingham-forest-vs-everton-in-paris.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Vienna",
+    "page": "nottingham-forest-vs-everton-in-vienna.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Bangkok",
+    "page": "nottingham-forest-vs-everton-in-bangkok.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Berlin",
+    "page": "nottingham-forest-vs-everton-in-berlin.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Bordeaux",
+    "page": "nottingham-forest-vs-everton-in-bordeaux.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Cape Town",
+    "page": "nottingham-forest-vs-everton-in-cape-town.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Fort Lauderdale",
+    "page": "nottingham-forest-vs-everton-in-fort-lauderdale.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Johannesburg",
+    "page": "nottingham-forest-vs-everton-in-johannesburg.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Rome",
+    "page": "nottingham-forest-vs-everton-in-rome.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Sydney",
+    "page": "nottingham-forest-vs-everton-in-sydney.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Nottingham Forest|Everton",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "teams": [
+      "Nottingham Forest",
+      "Everton"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Toronto",
+    "page": "nottingham-forest-vs-everton-in-toronto.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-20|Sunderland|Crystal Palace",
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "teams": [
+      "Sunderland",
+      "Crystal Palace"
+    ],
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "sunderland-vs-crystal-palace-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
     "match": "2026-12-20|Arsenal|Manchester United",
     "home": "Arsenal",
     "away": "Manchester United",
@@ -1126,6 +1426,22 @@
     "page": "arsenal-vs-manchester-united-in-london.html",
     "venues": 5,
     "confirmed": 0
+  },
+  {
+    "match": "2026-12-20|Arsenal|Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "teams": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "arsenal-vs-manchester-united-in-barcelona.html",
+    "venues": 4,
+    "confirmed": 3
   },
   {
     "match": "2026-12-20|Arsenal|Manchester United",
@@ -1223,23 +1539,6 @@
     "page": "arsenal-vs-manchester-united-in-baghdad.html",
     "venues": 2,
     "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-20|Arsenal|Manchester United",
-    "home": "Arsenal",
-    "away": "Manchester United",
-    "teams": [
-      "Arsenal",
-      "Manchester United"
-    ],
-    "date": "2026-12-20",
-    "time": "16:30",
-    "competition": "Premier League",
-    "city": "Barcelona",
-    "page": "arsenal-vs-manchester-united-in-barcelona.html",
-    "venues": 2,
-    "confirmed": 1,
     "noindex": true
   },
   {
@@ -1662,8 +1961,8 @@
     "competition": "La Liga",
     "city": "Barcelona",
     "page": "deportivo-vs-real-madrid-in-barcelona.html",
-    "venues": 3,
-    "confirmed": 0
+    "venues": 4,
+    "confirmed": 1
   },
   {
     "match": "2026-12-20|Deportivo|Real Madrid",
