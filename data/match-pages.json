@@ -51,23 +51,6 @@
     "noindex": true
   },
   {
-    "match": "2026-12-15|Real Zaragoza|Barcelona",
-    "home": "Real Zaragoza",
-    "away": "Barcelona",
-    "teams": [
-      "Real Zaragoza",
-      "Barcelona"
-    ],
-    "date": "2026-12-15",
-    "time": "20:00",
-    "competition": "Copa del Rey",
-    "city": "Madrid",
-    "page": "real-zaragoza-vs-barcelona-in-madrid.html",
-    "venues": 3,
-    "confirmed": 0,
-    "noindex": true
-  },
-  {
     "match": "2026-12-15|Manchester City|Bradford City",
     "home": "Manchester City",
     "away": "Bradford City",
@@ -99,6 +82,23 @@
     "page": "real-zaragoza-vs-barcelona-in-los-angeles.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-15|Real Zaragoza|Barcelona",
+    "home": "Real Zaragoza",
+    "away": "Barcelona",
+    "teams": [
+      "Real Zaragoza",
+      "Barcelona"
+    ],
+    "date": "2026-12-15",
+    "time": "20:00",
+    "competition": "Copa del Rey",
+    "city": "Madrid",
+    "page": "real-zaragoza-vs-barcelona-in-madrid.html",
+    "venues": 2,
+    "confirmed": 0,
     "noindex": true
   },
   {
@@ -182,7 +182,7 @@
     "competition": "Carabao Cup",
     "city": "New York",
     "page": "liverpool-vs-bournemouth-in-new-york.html",
-    "venues": 5,
+    "venues": 4,
     "confirmed": 0,
     "noindex": true
   },
@@ -403,7 +403,7 @@
     "competition": "Copa del Rey",
     "city": "Madrid",
     "page": "real-avila-vs-real-madrid-in-madrid.html",
-    "venues": 16,
+    "venues": 14,
     "confirmed": 0,
     "noindex": true
   },
@@ -505,23 +505,6 @@
     "competition": "Copa del Rey",
     "city": "San Francisco",
     "page": "real-avila-vs-real-madrid-in-san-francisco.html",
-    "venues": 2,
-    "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-17|Real Ávila|Real Madrid",
-    "home": "Real Ávila",
-    "away": "Real Madrid",
-    "teams": [
-      "Real Ávila",
-      "Real Madrid"
-    ],
-    "date": "2026-12-17",
-    "time": "20:00",
-    "competition": "Copa del Rey",
-    "city": "Valencia",
-    "page": "real-avila-vs-real-madrid-in-valencia.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true
@@ -672,9 +655,9 @@
     "date": "2026-12-19",
     "time": "17:30",
     "competition": "Premier League",
-    "city": "New York",
-    "page": "liverpool-vs-tottenham-in-new-york.html",
-    "venues": 6,
+    "city": "Liverpool",
+    "page": "liverpool-vs-tottenham-in-liverpool.html",
+    "venues": 5,
     "confirmed": 0
   },
   {
@@ -688,8 +671,8 @@
     "date": "2026-12-19",
     "time": "17:30",
     "competition": "Premier League",
-    "city": "Liverpool",
-    "page": "liverpool-vs-tottenham-in-liverpool.html",
+    "city": "New York",
+    "page": "liverpool-vs-tottenham-in-new-york.html",
     "venues": 5,
     "confirmed": 0
   },
@@ -1021,22 +1004,6 @@
     "date": "2026-12-19",
     "time": "20:00",
     "competition": "La Liga",
-    "city": "Madrid",
-    "page": "barcelona-vs-real-sociedad-in-madrid.html",
-    "venues": 3,
-    "confirmed": 0
-  },
-  {
-    "match": "2026-12-19|Barcelona|Real Sociedad",
-    "home": "Barcelona",
-    "away": "Real Sociedad",
-    "teams": [
-      "Barcelona",
-      "Real Sociedad"
-    ],
-    "date": "2026-12-19",
-    "time": "20:00",
-    "competition": "La Liga",
     "city": "Los Angeles",
     "page": "barcelona-vs-real-sociedad-in-los-angeles.html",
     "venues": 2,
@@ -1054,10 +1021,10 @@
     "date": "2026-12-19",
     "time": "20:00",
     "competition": "La Liga",
-    "city": "Mexico City",
-    "page": "barcelona-vs-real-sociedad-in-mexico-city.html",
+    "city": "Madrid",
+    "page": "barcelona-vs-real-sociedad-in-madrid.html",
     "venues": 2,
-    "confirmed": 1,
+    "confirmed": 0,
     "noindex": true
   },
   {
@@ -1154,22 +1121,6 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "New York",
-    "page": "arsenal-vs-manchester-united-in-new-york.html",
-    "venues": 4,
-    "confirmed": 1
-  },
-  {
-    "match": "2026-12-20|Arsenal|Manchester United",
-    "home": "Arsenal",
-    "away": "Manchester United",
-    "teams": [
-      "Arsenal",
-      "Manchester United"
-    ],
-    "date": "2026-12-20",
-    "time": "16:30",
-    "competition": "Premier League",
     "city": "Bandung",
     "page": "arsenal-vs-manchester-united-in-bandung.html",
     "venues": 3,
@@ -1202,11 +1153,10 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "Atlanta",
-    "page": "arsenal-vs-manchester-united-in-atlanta.html",
-    "venues": 2,
-    "confirmed": 0,
-    "noindex": true
+    "city": "New York",
+    "page": "arsenal-vs-manchester-united-in-new-york.html",
+    "venues": 3,
+    "confirmed": 1
   },
   {
     "match": "2026-12-20|Arsenal|Manchester United",
@@ -1219,8 +1169,8 @@
     "date": "2026-12-20",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "Baghdad",
-    "page": "arsenal-vs-manchester-united-in-baghdad.html",
+    "city": "Atlanta",
+    "page": "arsenal-vs-manchester-united-in-atlanta.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true
@@ -1646,7 +1596,7 @@
     "competition": "La Liga",
     "city": "Madrid",
     "page": "deportivo-vs-real-madrid-in-madrid.html",
-    "venues": 16,
+    "venues": 14,
     "confirmed": 0
   },
   {
@@ -1762,23 +1712,6 @@
     "page": "deportivo-vs-real-madrid-in-san-diego.html",
     "venues": 2,
     "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-20|Deportivo|Real Madrid",
-    "home": "Deportivo",
-    "away": "Real Madrid",
-    "teams": [
-      "Deportivo",
-      "Real Madrid"
-    ],
-    "date": "2026-12-20",
-    "time": "20:00",
-    "competition": "La Liga",
-    "city": "Valencia",
-    "page": "deportivo-vs-real-madrid-in-valencia.html",
-    "venues": 2,
-    "confirmed": 0,
     "noindex": true
   },
   {
