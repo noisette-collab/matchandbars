@@ -1,0 +1,301 @@
+#!/usr/bin/env python3
+"""Confirms matches for bars that publish their TV schedule on their own website.
+
+Reads data/bar-sources.json (bar id, parser, time zone and the schedule URLs), downloads each
+page, extracts the matches it lists (date, local kick-off time, home, away) and looks each one up
+in data/fixtures.json (times in UTC). A listing is confirmed only when both teams match a fixture
+and the kick-off is within MAX_DIFF_MIN minutes; then the fixture key "date|home|away" (the same
+key the match selector uses) is added to the bar's "confirmedMatches" in data/bars.json. Nothing is
+ever removed, and listings that do not match a fixture (other sports, matches missing from
+data/fixtures.json, "Red Zone"...) are only reported.
+
+Parsers:
+  text      Plain text schedules: a day heading ("Saturday 19th December", "Sunday, December 20th:")
+            followed by lines like "21h Barça v Real Sociedad" or "Barcelona vs Real Sociedad @ 21:00".
+  belushis  Belushi's fixture cards (date "19 Dec", time, two team names). The page only carries
+            the current day, so it is meant to run every day.
+
+Usage, from the repo root:
+    python3 tools/bar_schedules.py              # updates data/bars.json
+    python3 tools/bar_schedules.py --dry-run    # only prints what it would confirm
+    python3 tools/bar_schedules.py --report r.md
+Then run the usual pipeline: generate_team_city.py → generate_match_pages.py → build_es.py →
+prerender_places.py.
+"""
+import argparse
+import difflib
+import html
+import json
+import re
+import sys
+import unicodedata
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent.parent
+MAX_DIFF_MIN = 20
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 "
+      "(KHTML, like Gecko) Version/17.0 Safari/605.1.15")
+
+MONTHS = {m: i + 1 for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+WEEKDAYS = "monday|tuesday|wednesday|thursday|friday|saturday|sunday"
+MONTH_RE = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?"
+
+# Names bars use → name in data/fixtures.json (after norm()).
+ALIASES = {
+    "barca": "barcelona", "fc barcelona": "barcelona", "barcelona fc": "barcelona",
+    "man city": "manchester city", "man utd": "manchester united", "man united": "manchester united",
+    "man u": "manchester united", "spurs": "tottenham", "wolves": "wolverhampton",
+    "atleti": "atletico madrid", "atletico": "atletico madrid", "real betis": "betis",
+    "psg": "paris saint germain", "inter milan": "inter", "bayern munich": "bayern",
+    "rc deportivo": "deportivo", "deportivo la coruna": "deportivo", "sociedad": "real sociedad",
+    "forest": "nottingham forest", "notham forest": "nottingham forest",
+    "ath bilbao": "athletic club", "athletic bilbao": "athletic club", "bilbao": "athletic club",
+}
+# Words that never identify a team on their own.
+STOP = {"fc", "cf", "afc", "sc", "ac", "cd", "rc", "ud", "sd", "club", "de", "the", "real", "city",
+        "united", "athletic", "atletico", "sporting", "town", "rovers", "county"}
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"[^a-z0-9 ]+", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return ALIASES.get(s, s)
+
+
+def tokens(s):
+    return [t for t in norm(s).split() if t not in STOP and len(t) >= 3]
+
+
+def same_team(bar_name, fx_name):
+    a, b = norm(bar_name), norm(fx_name)
+    if a == b:
+        return 1.0
+    if re.search(r"\b%s\b" % re.escape(a), b) or re.search(r"\b%s\b" % re.escape(b), a):
+        return 0.9
+    best = 0.0
+    for x in tokens(bar_name):
+        for y in tokens(fx_name):
+            r = difflib.SequenceMatcher(None, x, y).ratio()
+            if r >= 0.85 and min(len(x), len(y)) >= 4:
+                best = max(best, 0.6 + 0.2 * r)
+    return best
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA, "Accept": "text/html,application/xhtml+xml",
+        "Accept-Language": "en-GB,en;q=0.9"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def page_lines(page):
+    page = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", page)
+    page = re.sub(r"(?i)<br\s*/?>|</(p|div|li|h[1-6]|tr|blockquote)>", "\n", page)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", page)).replace("\u200d", "")
+    out = []
+    for line in text.split("\n"):
+        line = re.sub(r"\s+", " ", line).strip()
+        if not line:
+            continue
+        # A line holding only emojis/symbols belongs to the next one ("⚽️" then "21h Home v Away").
+        if out and not re.search(r"[A-Za-z0-9]", out[-1]):
+            line = out.pop() + " " + line
+        out.append(line)
+    return out
+
+
+def guess_year(month, day, today):
+    for y in (today.year, today.year + 1, today.year - 1):
+        try:
+            d = date(y, month, day)
+        except ValueError:
+            continue
+        if abs((d - today).days) <= 180:
+            return d
+    return None
+
+
+def day_heading(line, today):
+    low = line.lower()
+    m = re.match(r"^(?:%s),?\s+(?:(\d{1,2})(?:st|nd|rd|th)?\s+%s|%s\s+(\d{1,2})(?:st|nd|rd|th)?)\s*:?$"
+                 % (WEEKDAYS, MONTH_RE, MONTH_RE), low)
+    if not m:
+        return None
+    if m.group(1):
+        day, mon = int(m.group(1)), m.group(2)
+    else:
+        mon, day = m.group(3), int(m.group(4))
+    return guess_year(MONTHS[mon[:3]], day, today)
+
+
+def clean_time(t):
+    t = t.lower().replace("h", ":").replace(".", ":")
+    hh, _, mm = t.partition(":")
+    return "%02d:%02d" % (int(hh), int(mm or 0))
+
+
+TIME = r"(\d{1,2}(?:[:.]\d{2}|h\d{0,2}))"
+LINE_A = re.compile(r"^\W*%s\s+(.+?)\s+(?:v|vs|-)\.?\s+(.+?)\s*$" % TIME, re.I)   # 21h Home v Away
+LINE_B = re.compile(r"^\W*(.+?)\s+(?:v|vs)\.?\s+(.+?)\s*(?:@|-|–)\s*%s\s*$" % TIME, re.I)  # Home vs Away @ 21:00
+
+
+def parse_text(page, today):
+    items, current = [], None
+    for line in page_lines(page):
+        d = day_heading(line, today)
+        if d:
+            current = d
+            continue
+        if not current:
+            continue
+        m = LINE_A.match(line)
+        if m:
+            items.append((current, clean_time(m.group(1)), m.group(2), m.group(3), line))
+            continue
+        m = LINE_B.match(line)
+        if m:
+            items.append((current, clean_time(m.group(3)), m.group(1), m.group(2), line))
+    return items
+
+
+def parse_belushis(page, today):
+    items = []
+    for card in re.split(r'class="fixtures__item"', page)[1:]:
+        dm = re.search(r'fixtures__item-date[^>]*>\s*<span>\s*(\d{1,2})\s+([A-Za-z]{3})[^<]*</span>\s*<span>\s*(\d{1,2}:\d{2})', card)
+        teams = [html.unescape(t).strip() for t in re.findall(r'fixtures__item-team-name[^>]*>\s*([^<]+?)\s*<', card)]
+        if not dm or len(teams) != 2:
+            continue
+        mon = MONTHS.get(dm.group(2).lower()[:3])
+        d = guess_year(mon, int(dm.group(1)), today) if mon else None
+        if d:
+            items.append((d, dm.group(3), teams[0], teams[1], "%s %s v %s" % (d, dm.group(3), " v ".join(teams))))
+    return items
+
+
+PARSERS = {"text": parse_text, "belushis": parse_belushis}
+
+
+def load_fixtures():
+    f = json.loads((ROOT / "data" / "fixtures.json").read_text(encoding="utf-8"))
+    seen, out = set(), []
+    for m in [m for c in f["competitions"] for m in c["matches"]] + f.get("highlights", []):
+        key = "%s|%s|%s" % (m["date"], m["home"], m["away"])
+        if key in seen or not m.get("time"):
+            continue
+        seen.add(key)
+        ko = datetime.strptime(m["date"] + " " + m["time"], "%Y-%m-%d %H:%M").replace(tzinfo=timezone.utc)
+        out.append({"key": key, "home": m["home"], "away": m["away"], "ko": ko})
+    return out
+
+
+def find_fixture(fixtures, d, t, home, away, tz):
+    local = datetime.strptime("%s %s" % (d.isoformat(), t), "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo(tz))
+    best = []
+    for fx in fixtures:
+        if abs((fx["ko"] - local).total_seconds()) > MAX_DIFF_MIN * 60:
+            continue
+        s = min(same_team(home, fx["home"]), same_team(away, fx["away"]))
+        s2 = min(same_team(home, fx["away"]), same_team(away, fx["home"]))
+        score = max(s, s2)
+        if score >= 0.6:
+            best.append((score, fx))
+    best.sort(key=lambda x: -x[0])
+    if not best or (len(best) > 1 and best[1][0] == best[0][0]):
+        return None
+    return best[0][1]
+
+
+def add_confirmed(txt, bar_id, keys):
+    """Adds keys to the bar's confirmedMatches editing only that record's text."""
+    k = txt.find('"id": %s,' % json.dumps(bar_id, ensure_ascii=False))
+    if k < 0:
+        raise SystemExit("bar id not found in data/bars.json: " + bar_id)
+    s, e = txt.rfind("\n  {", 0, k), txt.find("\n  }", k)
+    blk = txt[s:e]
+    m = re.search(r'\n(\s*)"confirmedMatches": (\[[^\]]*\])', blk)
+    if m:
+        old = json.loads(m.group(2))
+        new = old + [x for x in keys if x not in old]
+        blk = blk[:m.start(2)] + json.dumps(new, ensure_ascii=False) + blk[m.end(2):]
+    else:
+        blk = blk + ',\n    "confirmedMatches": ' + json.dumps(keys, ensure_ascii=False)
+    return txt[:s] + blk + txt[e:]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--report", help="write a Markdown summary to this file")
+    ap.add_argument("--today", help="YYYY-MM-DD (tests)")
+    args = ap.parse_args()
+    today = date.fromisoformat(args.today) if args.today else datetime.now(ZoneInfo("Europe/Madrid")).date()
+
+    sources = json.loads((ROOT / "data" / "bar-sources.json").read_text(encoding="utf-8"))
+    fixtures = load_fixtures()
+    bars_path = ROOT / "data" / "bars.json"
+    txt = bars_path.read_text(encoding="utf-8")
+    bars = {b["id"]: b for b in json.loads(txt)}
+    report, total_new, errors = ["# Bar schedules %s" % today.isoformat(), ""], 0, 0
+
+    for src in sources:
+        bid = src["id"]
+        bar = bars.get(bid)
+        if not bar:
+            print("!! unknown bar id", bid)
+            errors += 1
+            continue
+        have = set(bar.get("confirmedMatches") or [])
+        found, unmatched, warn = [], [], []
+        for url in src["urls"]:
+            try:
+                items = PARSERS[src["parser"]](fetch(url), today)
+            except Exception as exc:  # one broken site must not stop the others
+                print("!! %s: %s" % (url, exc))
+                warn.append("- ⚠️ could not read %s (%s)" % (url, exc))
+                errors += 1
+                continue
+            if not items:
+                warn.append("- ⚠️ no matches found in %s" % url)
+            for d, t, home, away, raw in items:
+                if d < today:
+                    continue
+                fx = find_fixture(fixtures, d, t, home, away, src.get("tz", "Europe/Madrid"))
+                if fx:
+                    if fx["key"] not in found:
+                        found.append(fx["key"])
+                else:
+                    miss = "%s %s %s v %s" % (d.isoformat(), t, home, away)
+                    if miss not in unmatched:
+                        unmatched.append(miss)
+        new = [k for k in found if k not in have]
+        total_new += len(new)
+        report.append("## %s (%s)" % (bar.get("name", bid), bid))
+        report.append("")
+        report.extend(warn)
+        for k in found:
+            report.append("- %s %s" % ("🆕" if k in new else "✓", k))
+        for u in unmatched:
+            report.append("- ✗ not in fixtures.json: %s" % u)
+        report.append("")
+        print("%s: %d listed, %d new, %d unmatched" % (bid, len(found), len(new), len(unmatched)))
+        if new and not args.dry_run:
+            txt = add_confirmed(txt, bid, new)
+
+    if total_new and not args.dry_run:
+        json.loads(txt)
+        bars_path.write_text(txt, encoding="utf-8")
+    report.insert(1, "%d new confirmations%s." % (total_new, " (dry run)" if args.dry_run else ""))
+    if args.report:
+        Path(args.report).write_text("\n".join(report) + "\n", encoding="utf-8")
+    print("new confirmations:", total_new)
+    return 1 if errors and not total_new and errors == len(sources) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
