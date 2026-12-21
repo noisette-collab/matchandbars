@@ -12,8 +12,40 @@
     "competition": "Premier League",
     "city": "Barcelona",
     "page": "chelsea-vs-aston-villa-in-barcelona.html",
+    "venues": 5,
+    "confirmed": 5
+  },
+  {
+    "match": "2026-12-21|Athletic Club|Real Betis",
+    "home": "Athletic Club",
+    "away": "Real Betis",
+    "teams": [
+      "Athletic Club",
+      "Real Betis"
+    ],
+    "date": "2026-12-21",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Barcelona",
+    "page": "athletic-club-vs-real-betis-in-barcelona.html",
+    "venues": 4,
+    "confirmed": 4
+  },
+  {
+    "match": "2026-12-21|Athletic Club|Real Betis",
+    "home": "Athletic Club",
+    "away": "Real Betis",
+    "teams": [
+      "Athletic Club",
+      "Real Betis"
+    ],
+    "date": "2026-12-21",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Madrid",
+    "page": "athletic-club-vs-real-betis-in-madrid.html",
     "venues": 2,
-    "confirmed": 2,
+    "confirmed": 0,
     "noindex": true
   },
   {
@@ -31,6 +63,23 @@
     "page": "chelsea-vs-aston-villa-in-las-vegas.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-21|Chelsea|Aston Villa",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "teams": [
+      "Chelsea",
+      "Aston Villa"
+    ],
+    "date": "2026-12-21",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "chelsea-vs-aston-villa-in-london.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -82,6 +131,23 @@
     "page": "kansas-city-chiefs-vs-new-england-patriots-in-mexico-city.html",
     "venues": 3,
     "confirmed": 2
+  },
+  {
+    "match": "2026-12-22|Inter|Lazio",
+    "home": "Inter",
+    "away": "Lazio",
+    "teams": [
+      "Inter",
+      "Lazio"
+    ],
+    "date": "2026-12-22",
+    "time": "20:00",
+    "competition": "Supercoppa Italiana",
+    "city": "Barcelona",
+    "page": "inter-vs-lazio-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-22|Inter|Lazio",
