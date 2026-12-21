@@ -178,6 +178,9 @@ def localize_links(text, es_set):
         name, rest = m.group(2), m.group(3) or ""
         return m.group(1) + (("/es" if name == "index" else f"/es/{name}") if name in es_set else ("/" if name == "index" else f"/{name}")) + rest + '"'
     text = re.sub(r'(href=")([a-z0-9-]+)\.html([?#][^"]*)?"', page_link, text)
+    # clean root links of the English source (/for-bars, /barca?x) → their Spanish page when there is one
+    text = re.sub(r'(href=")/([a-z0-9-]+)([?#][^"]*)?"',
+                  lambda m: m.group(1) + (f"/es/{m.group(2)}" if m.group(2) in es_set else f"/{m.group(2)}") + (m.group(3) or "") + '"', text)
     text = re.sub(r'href="/(\?[^"]*|#[^"]*)?"', lambda m: f'href="/es{m.group(1) or ""}"', text)
     text = re.sub(r'(fetch\(\s*["\'])(data/)', r"\1/data/", text)
     return text
