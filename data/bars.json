@@ -37554,5 +37554,26 @@
     "source": "Instagram @emerys_barbeque, @lyonel_music",
     "isPena": false,
     "community": false
+  },
+  {
+    "id": "san-diego-whistle-stop-bar",
+    "name": "Whistle Stop Bar",
+    "city": "San Diego",
+    "zone": "South Park / Golden Hill",
+    "barrio": "Golden Hill",
+    "address": "2236 Fern St, San Diego, CA 92104",
+    "sports": ["football"],
+    "lat": 32.7293368,
+    "lng": -117.1297802,
+    "maps": "https://maps.google.com/?q=Whistle+Stop+Bar+2236+Fern+St+San+Diego",
+    "web": "https://whistlestopbar.com",
+    "instagram": "@whistlestopbar",
+    "tags": ["football", "sports bar"],
+    "bestFor": "football",
+    "notes": "Neighbourhood bar in South Park, 'The Little Bar That Could'.",
+    "notesEs": "Bar de barrio en South Park, «The Little Bar That Could».",
+    "source": "Instagram @whistlestopbar; OpenStreetMap",
+    "isPena": false,
+    "community": false
   }
 ]
