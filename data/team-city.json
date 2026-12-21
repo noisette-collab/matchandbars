@@ -260,6 +260,13 @@
   },
   {
     "team": "Arsenal",
+    "city": "Hamburg",
+    "page": "arsenal-in-hamburg.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
     "city": "Madrid",
     "page": "arsenal-in-madrid.html",
     "clubs": 1,
@@ -311,6 +318,13 @@
     "team": "Atlético Madrid",
     "city": "Barcelona",
     "page": "atletico-in-barcelona.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Atlético Madrid",
+    "city": "Hamburg",
+    "page": "atletico-in-hamburg.html",
     "clubs": 1,
     "noindex": true
   },
@@ -505,6 +519,13 @@
   },
   {
     "team": "Everton",
+    "city": "Hamburg",
+    "page": "everton-in-hamburg.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Everton",
     "city": "London",
     "page": "everton-in-london.html",
     "clubs": 1,
@@ -577,6 +598,13 @@
     "team": "Liverpool",
     "city": "Frankfurt",
     "page": "liverpool-in-frankfurt.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Hamburg",
+    "page": "liverpool-in-hamburg.html",
     "clubs": 1,
     "noindex": true
   },

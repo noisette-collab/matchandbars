@@ -2902,26 +2902,37 @@
   "confirmedMatches": ["2026-12-06|Chicago Bears|Jacksonville Jaguars"]
 },
   {
-  "id": "spurs-la-greyhound",
-  "name": "LA Spurs (The Greyhound)",
-  "city": "Los Angeles",
-  "zone": "Highland Park",
-  "address": "5570 N Figueroa St, Los Angeles, CA 90042 (The Greyhound Bar & Grill)",
-  "sports": ["football"],
-  "lat": 34.10881,
-  "lng": -118.194,
-  "maps": "https://maps.google.com/?q=The+Greyhound+Bar+Grill+5570+N+Figueroa+St+Los+Angeles",
-  "tags": ["football", "peña", "fan club", "tottenham"],
-  "bestFor": "Tottenham Hotspur matches",
-  "notes": "LA Spurs, Tottenham Hotspur supporters club in Los Angeles. Watch parties at The Greyhound in Highland Park.",
-  "notesEs": "LA Spurs, peña del Tottenham Hotspur en Los Ángeles. Ven los partidos en The Greyhound, en Highland Park.",
-  "source": "Instagram @laspurs",
-  "instagram": "@laspurs",
-  "isPena": true,
-  "team": "Tottenham",
-  "community": true,
-  "confirmedMatches": ["2026-12-06|Tottenham|Arsenal", "2026-12-14|Hull|Tottenham"]
-},
+    "id": "spurs-la-greyhound",
+    "name": "LA Spurs (The Greyhound)",
+    "city": "Los Angeles",
+    "zone": "Highland Park",
+    "address": "5570 N Figueroa St, Los Angeles, CA 90042 (The Greyhound Bar & Grill)",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.10881,
+    "lng": -118.194,
+    "maps": "https://maps.google.com/?q=The+Greyhound+Bar+Grill+5570+N+Figueroa+St+Los+Angeles",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "tottenham"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "LA Spurs, Tottenham Hotspur supporters club in Los Angeles. Watch parties at The Greyhound in Highland Park. Boxing Day: Tottenham vs Bournemouth on Sat 26 Dec 2026, 7:00 AM (Los Angeles time).",
+    "notesEs": "LA Spurs, peña del Tottenham Hotspur en Los Ángeles. Ven los partidos en The Greyhound, en Highland Park. Boxing Day: Tottenham - Bournemouth el sábado 26 de diciembre de 2026 a las 7:00 (hora de Los Ángeles).",
+    "source": "Instagram @laspurs",
+    "instagram": "@laspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-06|Tottenham|Arsenal",
+      "2026-12-14|Hull|Tottenham",
+      "2026-12-26|Tottenham|Bournemouth"
+    ]
+  },
   {
   "id": "arsenal-baltimore-livs",
   "name": "Charm City Gooners (Liv's Tavern)",
@@ -3564,25 +3575,36 @@
   "confirmedMatches": ["2026-12-15|Jacksonville Jaguars|Pittsburgh Steelers", "2026-12-20|Pittsburgh Steelers|Baltimore Ravens"]
 },
   {
-  "id": "liverpool-bigreds-tangerang",
-  "name": "Bigreds Tangerang (Bagi Kopi Karawaci)",
-  "city": "Tangerang",
-  "zone": "Asia",
-  "address": "Jl. Teuku Umar, RT.001/RW.001, Karawaci, Kec. Karawaci, Kota Tangerang, Banten 15115 (Bagi Kopi Karawaci)",
-  "sports": ["football"],
-  "lat": -6.2220,
-  "lng": 106.6200,
-  "maps": "https://maps.google.com/?q=Bagi+Kopi+Karawaci+Jl+Teuku+Umar+Tangerang",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Liverpool matches",
-  "notes": "Official meeting point of Bigreds Tangerang. Watch parties at Bagi Kopi Karawaci.",
-  "notesEs": "Punto de encuentro oficial de Bigreds Tangerang. Ven los partidos en Bagi Kopi Karawaci.",
-  "source": "Match & Bars supporters clubs",
-  "isPena": true,
-  "team": "Liverpool",
-  "community": true,
-  "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
-},
+    "id": "liverpool-bigreds-tangerang",
+    "name": "Bigreds Tangerang (Bagi Kopi Karawaci)",
+    "city": "Tangerang",
+    "zone": "Asia",
+    "address": "Jl. Teuku Umar, RT.001/RW.001, Karawaci, Kec. Karawaci, Kota Tangerang, Banten 15115 (Bagi Kopi Karawaci)",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.222,
+    "lng": 106.62,
+    "maps": "https://maps.google.com/?q=Bagi+Kopi+Karawaci+Jl+Teuku+Umar+Tangerang",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Official meeting point of Bigreds Tangerang. Watch parties at Bagi Kopi Karawaci.",
+    "notesEs": "Punto de encuentro oficial de Bigreds Tangerang. Ven los partidos en Bagi Kopi Karawaci.",
+    "source": "Match & Bars supporters clubs",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-09|Liverpool|Porto",
+      "2026-12-12|Liverpool|Leeds"
+    ],
+    "venue": "tangerang-bagi-kopi-karawaci",
+    "venueName": "Bagi Kopi Karawaci"
+  },
   {
   "id": "barca-tangerang-indobarca-dom",
   "name": "Indobarca Tangerang (DOM Social Hub)",
@@ -3626,25 +3648,36 @@
     "2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
   {
-  "id": "avfc-raleigh-lions",
-  "name": "Raleigh Lions (Mitch's Tavern)",
-  "city": "Raleigh",
-  "zone": "North America",
-  "address": "2426 Hillsborough St, Raleigh, NC 27607 (Mitch's Tavern)",
-  "sports": ["football"],
-  "lat": 35.7879,
-  "lng": -78.6677,
-  "maps": "https://maps.google.com/?q=Mitch's+Tavern+2426+Hillsborough+St+Raleigh",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Aston Villa matches",
-  "notes": "Official meeting point of Raleigh Lions. Watch parties at Mitch's Tavern.",
-  "notesEs": "Punto de encuentro oficial de Raleigh Lions. Ven los partidos en Mitch's Tavern.",
-  "source": "Match & Bars supporters clubs",
-  "isPena": true,
-  "team": "Aston Villa",
-  "community": true,
-  "confirmedMatches": ["2026-12-08|Aston Villa|PSG", "2026-12-13|Coventry|Aston Villa"]
-},
+    "id": "avfc-raleigh-lions",
+    "name": "Raleigh Lions (Mitch's Tavern)",
+    "city": "Raleigh",
+    "zone": "North America",
+    "address": "2426 Hillsborough St, Raleigh, NC 27607 (Mitch's Tavern)",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.7879,
+    "lng": -78.6677,
+    "maps": "https://maps.google.com/?q=Mitch's+Tavern+2426+Hillsborough+St+Raleigh",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Aston Villa matches",
+    "notes": "Official meeting point of Raleigh Lions. Watch parties at Mitch's Tavern. Next: Chelsea vs Aston Villa on Mon 21 Dec 2026, 3:00 PM (Eastern time).",
+    "notesEs": "Punto de encuentro oficial de Raleigh Lions. Ven los partidos en Mitch's Tavern. Próximo: Chelsea - Aston Villa el lunes 21 de diciembre de 2026 a las 15:00 (hora del este).",
+    "source": "Match & Bars supporters clubs",
+    "isPena": true,
+    "team": "Aston Villa",
+    "community": true,
+    "confirmedMatches": [
+      "2026-12-08|Aston Villa|PSG",
+      "2026-12-13|Coventry|Aston Villa",
+      "2026-12-21|Chelsea|Aston Villa"
+    ],
+    "instagram": "@raleighlionsofficial"
+  },
   {
   "id": "psg-morocco-lajava",
   "name": "PSG Official Supporters Club Morocco (La Java)",
@@ -10640,9 +10673,13 @@
     ],
     "club": "manutd",
     "bestFor": "Manchester United",
-    "notes": "Manchester United supporters club Sydney.",
-    "notesEs": "Peña del Manchester United en Sídney.",
-    "source": "Man United"
+    "notes": "Official Manchester United Supporters Club of NSW, at Scruffy Murphy's. Arsenal vs Manchester United on Mon 21 Dec 2026, 3:30 AM kick-off (Sydney time).",
+    "notesEs": "Peña oficial del Manchester United en Nueva Gales del Sur, en Scruffy Murphy's. Arsenal - Manchester United el lunes 21 de diciembre de 2026 a las 3:30 (hora de Sídney).",
+    "source": "Man United",
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ],
+    "instagram": "@muscnsw"
   },
   {
     "id": "mu-toronto",
@@ -12193,11 +12230,17 @@
   "zone": "Finsbury Park",
   "barrio": "Stroud Green",
   "address": "263 Seven Sisters Rd, London N4 2DE",
-  "sports": ["football"],
+  "sports": [
+    "football"
+  ],
   "lat": 51.56489,
   "lng": -0.10481,
   "maps": "https://maps.google.com/?q=The+Twelve+Pins+263+Seven+Sisters+Rd+London",
-  "tags": ["football", "peña", "fan club"],
+  "tags": [
+    "football",
+    "peña",
+    "fan club"
+  ],
   "bestFor": "Arsenal matches",
   "notes": "Huge Irish pub next to Finsbury Park station. Fills with Arsenal fans on match days with big screens.",
   "notesEs": "Enorme pub irlandés junto a la estación de Finsbury Park. Se llena de aficionados del Arsenal los días de partido, con pantallas grandes.",
@@ -12205,7 +12248,11 @@
   "isPena": true,
   "team": "Arsenal",
   "community": true,
-  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+  "confirmedMatches": [
+    "2026-12-09|Arsenal|Real Madrid",
+    "2026-12-13|Arsenal|Bournemouth"
+  ],
+  "instagram": "@thepinsn4"
 },
 {
   "id": "lon-the-george-pub",
@@ -12214,11 +12261,17 @@
   "zone": "Holloway",
   "barrio": "Finsbury Park",
   "address": "9 Eden Grove, London N7 8EE",
-  "sports": ["football"],
+  "sports": [
+    "football"
+  ],
   "lat": 51.5565,
   "lng": -0.1075,
   "maps": "https://maps.google.com/?q=The+George+Pub+9+Eden+Grove+London",
-  "tags": ["football", "peña", "fan club"],
+  "tags": [
+    "football",
+    "peña",
+    "fan club"
+  ],
   "bestFor": "Arsenal matches",
   "notes": "One of the closest pubs to Emirates Stadium and Holloway Road station. Shows all Arsenal matches.",
   "notesEs": "Uno de los pubs más cercanos al Emirates Stadium y a la estación de Holloway Road. Pone todos los partidos del Arsenal.",
@@ -12227,7 +12280,11 @@
   "team": "Arsenal",
   "community": true,
   "web": "https://thegeorgelondon.co.uk",
-  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+  "confirmedMatches": [
+    "2026-12-09|Arsenal|Real Madrid",
+    "2026-12-13|Arsenal|Bournemouth"
+  ],
+  "instagram": "@thegeorgelondon"
 },
 {
   "id": "lon-the-woodbine",
@@ -18859,7 +18916,11 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-13|Lazio|Roma",
-      "2026-12-19|Roma|Juventus", "2026-12-08|Roma|Sporting CP"]
+      "2026-12-19|Roma|Juventus",
+      "2026-12-08|Roma|Sporting CP"
+    ],
+    "venue": "philadelphia-gran-caffe-laquila",
+    "venueName": "Gran Caffè L'Aquila"
   },
   {
     "id": "roma-miami-lostboy",
@@ -19254,7 +19315,12 @@
     "isPena": true,
     "team": "Liverpool",
     "community": false,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+    "confirmedMatches": [
+      "2026-12-09|Liverpool|Porto",
+      "2026-12-12|Liverpool|Leeds"
+    ],
+    "venue": "serang-coffee-rider",
+    "venueName": "Coffee Rider"
   },
   {
     "id": "lfc-ny-carraghers",
@@ -21190,11 +21256,18 @@
       "live music"
     ],
     "bestFor": "Live sports on holiday",
-    "notes": "Sports bar & restaurant in Puerto del Carmen showing all live sports, with live music and bingo days. Approximate pin (Calle Guanapay at Avenida de las Playas).",
-    "notesEs": "Bar deportivo y restaurante en Puerto del Carmen que pone todos los deportes en directo, con música en directo y días de bingo. Ubicación aproximada (Calle Guanapay con Avenida de las Playas).",
+    "notes": "Sports bar & restaurant in Puerto del Carmen showing all live sports, with live music and bingo days. Approximate pin (Calle Guanapay at Avenida de las Playas). Premier League on Sat 19 Dec 2026: Brentford vs Newcastle (12:30), Bournemouth vs Coventry, Leeds vs Fulham and Man City vs Hull (15:00), Liverpool vs Tottenham (17:30). At the bottom of Cardiac Hill.",
+    "notesEs": "Bar deportivo y restaurante en Puerto del Carmen que pone todos los deportes en directo, con música en directo y días de bingo. Ubicación aproximada (Calle Guanapay con Avenida de las Playas). Premier League el sábado 19 de diciembre de 2026: Brentford - Newcastle (12:30), Bournemouth - Coventry, Leeds - Fulham y Manchester City - Hull (15:00), Liverpool - Tottenham (17:30). Al pie de la cuesta de Cardiac Hill.",
     "source": "Instagram @charliies_bar",
     "instagram": "@charliies_bar",
-    "isPena": false
+    "isPena": false,
+    "confirmedMatches": [
+      "2026-12-19|Brentford|Newcastle",
+      "2026-12-19|Bournemouth|Coventry",
+      "2026-12-19|Leeds|Fulham",
+      "2026-12-19|Manchester City|Hull",
+      "2026-12-19|Liverpool|Tottenham"
+    ]
   },
   {
     "id": "rome-la-botticella",
@@ -21605,17 +21678,29 @@
     "city": "Nashville",
     "zone": "Printers Alley",
     "address": "207 Printers Alley, Nashville, TN 37201",
-    "sports": ["football"],
+    "sports": [
+      "football"
+    ],
     "lat": 36.16439,
     "lng": -86.77855,
     "maps": "https://maps.google.com/?q=Fleet+Street+Pub+207+Printers+Alley+Nashville+TN",
-    "tags": ["football", "premier league", "british pub"],
+    "tags": [
+      "football",
+      "premier league",
+      "british pub"
+    ],
     "bestFor": "Arsenal matches",
-    "notes": "British pub in Printers Alley, downtown Nashville, that shows Premier League matches (Arsenal vs Bournemouth on 13 Dec 2026). 21+.",
-    "notesEs": "Pub británico en Printers Alley, en el centro de Nashville, que pone partidos de la Premier League (el Arsenal - Bournemouth del 13 de diciembre de 2026). Solo mayores de 21 años.",
+    "notes": "British pub in Printers Alley, downtown Nashville, that shows Premier League matches (Arsenal vs Bournemouth on 13 Dec 2026, Arsenal vs Manchester United on 20 Dec 2026 with the Nashville Gooners). 21+.",
+    "notesEs": "Pub británico en Printers Alley, en el centro de Nashville, que pone partidos de la Premier League (el Arsenal - Bournemouth del 13 de diciembre y el Arsenal - Manchester United del 20 de diciembre de 2026 con los Nashville Gooners). Solo mayores de 21 años.",
     "source": "Instagram flyer (Fleet Street Pub); OpenStreetMap",
     "isPena": false,
-    "community": false
+    "community": false,
+    "venue": "nashville-fleet-street-pub",
+    "venueName": "Fleet Street Pub",
+    "instagram": "@fleetstreetpub",
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
   },
   {
     "id": "philadelphia-kite-and-key",
@@ -35665,5 +35750,1557 @@
     "confirmedMatches": [
       "2026-12-20|Arsenal|Manchester United"
     ]
+  },
+  {
+    "id": "hemet-shooters-sports-bar",
+    "name": "Shooters Sports Bar & Grill",
+    "venue": "hemet-shooters-sports-bar",
+    "venueName": "Shooters Sports Bar & Grill",
+    "city": "Hemet",
+    "zone": "Riverside County",
+    "address": "121 E Florida Ave, Hemet, CA 92543",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.74781,
+    "lng": -116.92408,
+    "maps": "https://maps.google.com/?q=Shooters+Sports+Bar+%26+Grill+121+E+Florida+Ave%2C+Hemet%2C+CA+92543",
+    "instagram": "@shootersbarhemet",
+    "tags": [
+      "nfl",
+      "sports bar",
+      "veteran owned"
+    ],
+    "bestFor": "49ers games",
+    "notes": "Veteran-owned sports bar and grill on East Florida Avenue, home of the 951 Faithfuls (49ers) watch parties. Approximate pin (East Florida Avenue).",
+    "notesEs": "Bar deportivo y grill en East Florida Avenue, propiedad de un veterano, donde hace sus quedadas la peña 951 Faithfuls (49ers). Ubicación aproximada (East Florida Avenue).",
+    "source": "Instagram @shootersbarhemet, @951.faithfuls",
+    "isPena": false,
+    "community": false,
+    "approx": true,
+    "confirmedMatches": [
+      "2026-12-27|Kansas City Chiefs|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "niners-951-faithfuls-shooters-hemet",
+    "name": "951 Faithfuls (Shooters Sports Bar & Grill)",
+    "venue": "hemet-shooters-sports-bar",
+    "venueName": "Shooters Sports Bar & Grill",
+    "city": "Hemet",
+    "zone": "Riverside County",
+    "address": "121 E Florida Ave, Hemet, CA 92543 (Shooters Sports Bar & Grill)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 33.74781,
+    "lng": -116.92408,
+    "maps": "https://maps.google.com/?q=Shooters+Sports+Bar+%26+Grill+121+E+Florida+Ave%2C+Hemet%2C+CA+92543",
+    "instagram": "@951.faithfuls",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "951 Faithfuls, San Francisco 49ers fan club in Hemet (Niner Empire). Next watch party at Shooters: 49ers at Chiefs on Sun 27 Dec 2026, hosted by DJ D Garcia.",
+    "notesEs": "951 Faithfuls, peña de los San Francisco 49ers en Hemet (Niner Empire). Próxima quedada en Shooters: Chiefs - 49ers el domingo 27 de diciembre de 2026, con DJ D Garcia.",
+    "source": "Instagram @951.faithfuls",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "approx": true,
+    "confirmedMatches": [
+      "2026-12-27|Kansas City Chiefs|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "horsham-iron-abbey",
+    "name": "Iron Abbey",
+    "city": "Horsham",
+    "zone": "Montgomery County, PA",
+    "address": "680 Easton Rd, Horsham, PA 19044",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.18821,
+    "lng": -75.13465,
+    "maps": "https://maps.google.com/?q=Iron+Abbey+680+Easton+Rd%2C+Horsham%2C+PA+19044",
+    "instagram": "@ironabbey",
+    "tags": [
+      "football",
+      "pub",
+      "craft beer"
+    ],
+    "bestFor": "Premier League",
+    "notes": "Gastropub with a big beer list on Easton Road. Boxing Day, Sat 26 Dec 2026: doors at 7 AM for a full day of Premier League football.",
+    "notesEs": "Gastropub con gran carta de cervezas en Easton Road. Boxing Day, sábado 26 de diciembre de 2026: abre a las 7:00 para una jornada entera de Premier League.",
+    "source": "Instagram @ironabbey; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "stlouis-amsterdam-tavern",
+    "name": "Amsterdam Tavern",
+    "city": "St. Louis",
+    "zone": "Tower Grove South",
+    "address": "3175 Morganford Rd, St. Louis, MO 63116",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.60193,
+    "lng": -90.2617,
+    "maps": "https://maps.google.com/?q=Amsterdam+Tavern+3175+Morganford+Rd%2C+St.+Louis%2C+MO+63116",
+    "instagram": "@amsterdamtavern",
+    "tags": [
+      "football",
+      "soccer bar",
+      "pub"
+    ],
+    "bestFor": "Football from every league",
+    "notes": "Self-styled \"World's Greatest Soccer Tavern\" on Morganford Road in Tower Grove South.",
+    "notesEs": "Se define como «la mejor taberna de fútbol del mundo»; en Morganford Road, en Tower Grove South.",
+    "source": "Instagram @amsterdamtavern; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "miami-fritz-franz-bierhaus",
+    "name": "Fritz & Franz Bierhaus",
+    "venue": "miami-fritz-franz-bierhaus",
+    "venueName": "Fritz & Franz Bierhaus",
+    "city": "Miami",
+    "zone": "Coral Gables",
+    "address": "60 Merrick Way, Coral Gables, FL 33134",
+    "sports": [
+      "football"
+    ],
+    "lat": 25.75085,
+    "lng": -80.2562,
+    "maps": "https://maps.google.com/?q=Fritz+%26+Franz+Bierhaus+60+Merrick+Way%2C+Coral+Gables%2C+FL+33134",
+    "instagram": "@fritzandfranzbierhaus",
+    "tags": [
+      "football",
+      "german",
+      "beer hall"
+    ],
+    "bestFor": "Bundesliga and big matches",
+    "notes": "German beer hall in Coral Gables with the largest indoor screen in Miami; home of BVB Miami's Borussia Dortmund watch parties.",
+    "notesEs": "Cervecería alemana en Coral Gables con la mayor pantalla interior de Miami; aquí ve los partidos del Borussia Dortmund la peña BVB Miami.",
+    "source": "Instagram @fritzandfranzbierhaus, @bvb_mia; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|RB Leipzig|Borussia Dortmund"
+    ]
+  },
+  {
+    "id": "bvb-miami-fritz-franz",
+    "name": "BVB Miami (Fritz & Franz Bierhaus)",
+    "venue": "miami-fritz-franz-bierhaus",
+    "venueName": "Fritz & Franz Bierhaus",
+    "city": "Miami",
+    "zone": "Coral Gables",
+    "address": "60 Merrick Way, Coral Gables, FL 33134 (Fritz & Franz Bierhaus)",
+    "sports": [
+      "football"
+    ],
+    "lat": 25.75085,
+    "lng": -80.2562,
+    "maps": "https://maps.google.com/?q=Fritz+%26+Franz+Bierhaus+60+Merrick+Way%2C+Coral+Gables%2C+FL+33134",
+    "instagram": "@bvb_mia",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "BVB Miami, Borussia Dortmund fan club. Watch parties at Fritz & Franz Bierhaus: RB Leipzig vs Borussia Dortmund on Sat 19 Dec 2026, 12:30 PM (Miami time).",
+    "notesEs": "BVB Miami, peña del Borussia Dortmund. Ven los partidos en Fritz & Franz Bierhaus: RB Leipzig - Borussia Dortmund el sábado 19 de diciembre de 2026 a las 12:30 (hora de Miami).",
+    "source": "Instagram @bvb_mia",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|RB Leipzig|Borussia Dortmund"
+    ]
+  },
+  {
+    "id": "raleigh-ole-sports-bar",
+    "name": "Olé Sports Bar & Lounge",
+    "city": "Raleigh",
+    "zone": "Warehouse District",
+    "address": "502 S West St, Raleigh, NC 27601",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 35.77434,
+    "lng": -78.64663,
+    "maps": "https://maps.google.com/?q=Ol%C3%A9+Sports+Bar+%26+Lounge+502+S+West+St%2C+Raleigh%2C+NC+27601",
+    "instagram": "@olesports_bar",
+    "tags": [
+      "football",
+      "nfl",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Sports bar and lounge in the Warehouse District: \"Home of Sports\".",
+    "notesEs": "Bar deportivo y lounge en el Warehouse District: «Home of Sports».",
+    "source": "Instagram @olesports_bar; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "westvalley-rabbits-foot-brewing",
+    "name": "Rabbit's Foot Brewing",
+    "city": "West Valley City",
+    "zone": "Salt Lake County",
+    "address": "3318 S Decker Lake Dr, West Valley City, UT 84119",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 40.69967,
+    "lng": -111.94814,
+    "maps": "https://maps.google.com/?q=Rabbit%27s+Foot+Brewing+3318+S+Decker+Lake+Dr%2C+West+Valley+City%2C+UT+84119",
+    "web": "https://rabbitsfootbrewing.com",
+    "instagram": "@rabbitsfootbrewing",
+    "tags": [
+      "nfl",
+      "brewery",
+      "watch party"
+    ],
+    "bestFor": "Game-day watch parties",
+    "notes": "Brewpub with TVs that hosts game-day watch parties, plus trivia on Thursdays and weekend brunch.",
+    "notesEs": "Cervecería con pantallas que organiza watch parties los días de partido, además de trivia los jueves y brunch el fin de semana.",
+    "source": "Instagram @rabbitsfootbrewing; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sandiego-whiskey-girl",
+    "name": "Whiskey Girl",
+    "city": "San Diego",
+    "zone": "Gaslamp Quarter",
+    "address": "702 5th Ave, San Diego, CA 92101",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 32.7127,
+    "lng": -117.16024,
+    "maps": "https://maps.google.com/?q=Whiskey+Girl+702+5th+Ave%2C+San+Diego%2C+CA+92101",
+    "web": "https://whiskeygirl.com",
+    "instagram": "@whiskeygirlsd",
+    "tags": [
+      "nfl",
+      "sports bar",
+      "live music"
+    ],
+    "bestFor": "Live sport in the Gaslamp",
+    "notes": "Bar on the corner of 5th & G in the Gaslamp: sports, live music and nightly DJs.",
+    "notesEs": "Bar en la esquina de 5th y G, en el Gaslamp: deportes, música en directo y DJ cada noche.",
+    "source": "Instagram @whiskeygirlsd; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "batonrouge-pelican-to-mars",
+    "name": "Pelican to Mars",
+    "venue": "batonrouge-pelican-to-mars",
+    "venueName": "Pelican to Mars",
+    "city": "Baton Rouge",
+    "zone": "Mid City",
+    "address": "2678 Government St, Baton Rouge, LA 70806",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.44366,
+    "lng": -91.16056,
+    "maps": "https://maps.google.com/?q=Pelican+to+Mars+2678+Government+St%2C+Baton+Rouge%2C+LA+70806",
+    "instagram": "@pelicantomars",
+    "tags": [
+      "football",
+      "cocktail bar"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Tiki-style cocktail bar on Government Street, home of the Baton Rouge Spurs watch parties.",
+    "notesEs": "Bar de cócteles de estilo tiki en Government Street, donde ve los partidos la peña Baton Rouge Spurs.",
+    "source": "Instagram @pelicantomars, @btrspurs; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "spurs-baton-rouge-pelican-to-mars",
+    "name": "Baton Rouge Spurs (Pelican to Mars)",
+    "venue": "batonrouge-pelican-to-mars",
+    "venueName": "Pelican to Mars",
+    "city": "Baton Rouge",
+    "zone": "Mid City",
+    "address": "2678 Government St, Baton Rouge, LA 70806 (Pelican to Mars)",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.44366,
+    "lng": -91.16056,
+    "maps": "https://maps.google.com/?q=Pelican+to+Mars+2678+Government+St%2C+Baton+Rouge%2C+LA+70806",
+    "instagram": "@btrspurs",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Baton Rouge Spurs, official Tottenham Hotspur supporters club. Watch parties at Pelican to Mars: Liverpool vs Tottenham on Sat 19 Dec 2026, 11:30 AM (Central time).",
+    "notesEs": "Baton Rouge Spurs, peña oficial del Tottenham Hotspur. Ven los partidos en Pelican to Mars: Liverpool - Tottenham el sábado 19 de diciembre de 2026 a las 11:30 (hora central).",
+    "source": "Instagram @btrspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "chicago-atlantic-bar-grill",
+    "name": "The Atlantic Bar & Grill",
+    "city": "Chicago",
+    "zone": "Lincoln Square",
+    "address": "5062 N Lincoln Ave, Chicago, IL 60625",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 41.97342,
+    "lng": -87.69188,
+    "maps": "https://maps.google.com/?q=The+Atlantic+Bar+%26+Grill+5062+N+Lincoln+Ave%2C+Chicago%2C+IL+60625",
+    "instagram": "@the_atlantic_bar_grill",
+    "tags": [
+      "football",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish bar and grill in Lincoln Square: food, drinks, sports and live music; open from 11 AM at weekends.",
+    "notesEs": "Bar y grill irlandés en Lincoln Square: comida, bebida, deportes y música en directo; abre a las 11:00 el fin de semana.",
+    "source": "Instagram @the_atlantic_bar_grill; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lancaster-schooners-patio-grille",
+    "name": "Schooners Patio Grille",
+    "venue": "lancaster-schooners-patio-grille",
+    "venueName": "Schooners Patio Grille",
+    "city": "Lancaster",
+    "zone": "Antelope Valley",
+    "address": "2797 W Avenue L, Lancaster, CA 93536",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 34.66031,
+    "lng": -118.17969,
+    "maps": "https://maps.google.com/?q=Schooners+Patio+Grille+2797+W+Avenue+L%2C+Lancaster%2C+CA+93536",
+    "instagram": "@schooners.lancaster",
+    "tags": [
+      "nfl",
+      "sports bar",
+      "patio"
+    ],
+    "bestFor": "49ers games",
+    "notes": "Patio grille open daily from 9 AM, home of the AV 49er Desert Empire watch parties.",
+    "notesEs": "Grill con terraza abierto cada día desde las 9:00, donde ve los partidos la peña AV 49er Desert Empire.",
+    "source": "Instagram @schooners.lancaster; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "niners-av-49er-desert-empire-schooners",
+    "name": "AV 49er Desert Empire (Schooners Patio Grille)",
+    "venue": "lancaster-schooners-patio-grille",
+    "venueName": "Schooners Patio Grille",
+    "city": "Lancaster",
+    "zone": "Antelope Valley",
+    "address": "2797 W Avenue L, Lancaster, CA 93536 (Schooners Patio Grille)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 34.66031,
+    "lng": -118.17969,
+    "maps": "https://maps.google.com/?q=Schooners+Patio+Grille+2797+W+Avenue+L%2C+Lancaster%2C+CA+93536",
+    "instagram": "@av.49erdesertempire",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "AV 49er Desert Empire (\"Home of the Faithful\"), San Francisco 49ers fan club in the Antelope Valley. Watch party at Schooners: 49ers vs Chargers on Thu 17 Dec 2026, 5:15 PM (local time).",
+    "notesEs": "AV 49er Desert Empire («Home of the Faithful»), peña de los San Francisco 49ers en el Antelope Valley. Quedada en Schooners: 49ers - Chargers el jueves 17 de diciembre de 2026 a las 17:15 (hora local).",
+    "source": "Instagram @schooners.lancaster, @av.49erdesertempire",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-18|Los Angeles Chargers|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "bloomfield-varitage-brew-works",
+    "name": "Varitage Brew Works",
+    "venue": "bloomfield-varitage-brew-works",
+    "venueName": "Varitage Brew Works",
+    "city": "Bloomfield",
+    "zone": "Essex County, NJ",
+    "address": "58 Washington St, Bloomfield, NJ 07003",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.79319,
+    "lng": -74.19823,
+    "maps": "https://maps.google.com/?q=Varitage+Brew+Works+58+Washington+St%2C+Bloomfield%2C+NJ+07003",
+    "instagram": "@varitagebeer",
+    "tags": [
+      "football",
+      "brewery",
+      "soccer bar"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "\"The soccer-centric brewery\": brewery and taproom in Bloomfield, home of the Varitage Gunners (Arsenal) watch parties.",
+    "notesEs": "«La cervecería futbolera»: cervecería y taproom en Bloomfield, donde ve los partidos la peña Varitage Gunners (Arsenal).",
+    "source": "Instagram @varitagebeer, @varitagegunners; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "arsenal-varitage-gunners",
+    "name": "Varitage Gunners (Varitage Brew Works)",
+    "venue": "bloomfield-varitage-brew-works",
+    "venueName": "Varitage Brew Works",
+    "city": "Bloomfield",
+    "zone": "Essex County, NJ",
+    "address": "58 Washington St, Bloomfield, NJ 07003 (Varitage Brew Works)",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.79319,
+    "lng": -74.19823,
+    "maps": "https://maps.google.com/?q=Varitage+Brew+Works+58+Washington+St%2C+Bloomfield%2C+NJ+07003",
+    "instagram": "@varitagegunners",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Varitage Gunners, Arsenal fans' group at Varitage Brew Works: Arsenal vs Manchester United on Sun 20 Dec 2026, 11:30 AM (New Jersey time).",
+    "notesEs": "Varitage Gunners, grupo de aficionados del Arsenal en Varitage Brew Works: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 11:30 (hora de Nueva Jersey).",
+    "source": "Instagram @varitagegunners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "sanantonio-perfect-tender",
+    "name": "Perfect Tender Hot Chicken",
+    "venue": "sanantonio-perfect-tender",
+    "venueName": "Perfect Tender Hot Chicken",
+    "city": "San Antonio",
+    "zone": "Northwest Side",
+    "address": "6565 Babcock Rd Ste 9, San Antonio, TX 78249",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 29.55577,
+    "lng": -98.61487,
+    "maps": "https://maps.google.com/?q=Perfect+Tender+Hot+Chicken+6565+Babcock+Rd+Ste+9%2C+San+Antonio%2C+TX+78249",
+    "instagram": "@perfecttender",
+    "tags": [
+      "nfl",
+      "restaurant"
+    ],
+    "bestFor": "Chicago Bears games",
+    "notes": "Nashville-style hot chicken restaurant on Babcock Road, home of the Monsters of the SA-Way (Chicago Bears) watch parties.",
+    "notesEs": "Restaurante de pollo picante estilo Nashville en Babcock Road, donde ve los partidos la peña Monsters of the SA-Way (Chicago Bears).",
+    "source": "Instagram @perfecttender, @monstersofthesaway; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bears-monsters-of-the-saway-perfect-tender",
+    "name": "Monsters of the SA-Way (Perfect Tender Hot Chicken)",
+    "venue": "sanantonio-perfect-tender",
+    "venueName": "Perfect Tender Hot Chicken",
+    "city": "San Antonio",
+    "zone": "Northwest Side",
+    "address": "6565 Babcock Rd Ste 9, San Antonio, TX 78249 (Perfect Tender Hot Chicken)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 29.55577,
+    "lng": -98.61487,
+    "maps": "https://maps.google.com/?q=Perfect+Tender+Hot+Chicken+6565+Babcock+Rd+Ste+9%2C+San+Antonio%2C+TX+78249",
+    "instagram": "@monstersofthesaway",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "bears"
+    ],
+    "bestFor": "Chicago Bears games",
+    "notes": "Monsters of the SA-Way, San Antonio Chicago Bears fan club. Watch parties at Perfect Tender (e.g. Bears vs Bills, 7:20 PM).",
+    "notesEs": "Monsters of the SA-Way, peña de los Chicago Bears en San Antonio. Ven los partidos en Perfect Tender (por ejemplo, Bears - Bills a las 19:20).",
+    "source": "Instagram @monstersofthesaway",
+    "isPena": true,
+    "team": "Chicago Bears",
+    "community": false
+  },
+  {
+    "id": "lon-the-blackstock",
+    "name": "The BlackStock",
+    "city": "London",
+    "zone": "Finsbury Park",
+    "barrio": "Finsbury Park",
+    "address": "284 Seven Sisters Rd, London N4 2HY",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.56451,
+    "lng": -0.10447,
+    "maps": "https://maps.google.com/?q=The+BlackStock+284+Seven+Sisters+Rd%2C+London+N4+2HY",
+    "instagram": "@blackstockpub",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Pub on Seven Sisters Road by Finsbury Park station, a short walk from the Emirates.",
+    "notesEs": "Pub en Seven Sisters Road, junto a la estación de Finsbury Park, a pocos minutos del Emirates.",
+    "source": "Instagram @blackstockpub; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-the-drayton-park",
+    "name": "The Drayton Park",
+    "city": "London",
+    "zone": "Highbury",
+    "barrio": "Highbury",
+    "address": "66 Drayton Park, London N5 1ND",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.55345,
+    "lng": -0.10466,
+    "maps": "https://maps.google.com/?q=The+Drayton+Park+66+Drayton+Park%2C+London+N5+1ND",
+    "instagram": "@thedraytonpubn5",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Highbury pub by Drayton Park station, a few minutes from the Emirates; popular with Arsenal fans.",
+    "notesEs": "Pub de Highbury junto a la estación de Drayton Park, a pocos minutos del Emirates; punto de encuentro de aficionados del Arsenal.",
+    "source": "Instagram @thedraytonpubn5; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-the-tollington",
+    "name": "The Tollington",
+    "city": "London",
+    "zone": "Holloway",
+    "barrio": "Holloway",
+    "address": "115 Hornsey Rd, London N7",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.5585,
+    "lng": -0.115,
+    "maps": "https://maps.google.com/?q=The+Tollington+115+Hornsey+Rd%2C+London+N7",
+    "instagram": "@thetollington",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Pub on Hornsey Road near the Emirates, popular with Arsenal fans. Approximate pin (Hornsey Road).",
+    "notesEs": "Pub en Hornsey Road cerca del Emirates, con ambiente del Arsenal. Ubicación aproximada (Hornsey Road).",
+    "source": "Instagram @thetollington",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "lon-jonos-ealing",
+    "name": "Jono's",
+    "city": "London",
+    "zone": "Ealing",
+    "barrio": "Ealing Common",
+    "address": "13 Station Parade, Uxbridge Rd, London W5 3NU",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.51015,
+    "lng": -0.28693,
+    "maps": "https://maps.google.com/?q=Jono%27s+13+Station+Parade%2C+Uxbridge+Rd%2C+London+W5+3NU",
+    "instagram": "@jonos.ealing",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "Football",
+    "notes": "Irish pub by Ealing Common that shows live football.",
+    "notesEs": "Pub irlandés junto a Ealing Common que pone fútbol en directo.",
+    "source": "Instagram @jonos.ealing; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-butchers-hook",
+    "name": "The Butcher's Hook",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "Fulham",
+    "address": "477 Fulham Rd, London SW6 1HL",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.48019,
+    "lng": -0.18906,
+    "maps": "https://maps.google.com/?q=The+Butcher%27s+Hook+477+Fulham+Rd%2C+London+SW6+1HL",
+    "instagram": "@butchers.hook",
+    "tags": [
+      "football",
+      "pub",
+      "chelsea"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Pub opposite Stamford Bridge where Chelsea FC was founded in 1905.",
+    "notesEs": "Pub frente a Stamford Bridge donde se fundó el Chelsea FC en 1905.",
+    "source": "Instagram @butchers.hook; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-mccaffertys-crouch-end",
+    "name": "McCafferty's",
+    "city": "London",
+    "zone": "Crouch End",
+    "barrio": "Crouch End",
+    "address": "128 Tottenham Ln, London N8 7EL",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.58385,
+    "lng": -0.11657,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+128+Tottenham+Ln%2C+London+N8+7EL",
+    "instagram": "@mccaffertyscrouchend",
+    "tags": [
+      "football",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "All live sport",
+    "notes": "Crouch End bar showing all live sport, with an outdoor screen.",
+    "notesEs": "Bar de Crouch End que pone todos los deportes en directo, con pantalla en la terraza.",
+    "source": "Instagram @mccaffertyscrouchend; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-the-peacock-stepney",
+    "name": "The Peacock",
+    "city": "London",
+    "zone": "Stepney",
+    "barrio": "Stepney",
+    "address": "145 Aylward St, London E1 0QW",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.51603,
+    "lng": -0.04674,
+    "maps": "https://maps.google.com/?q=The+Peacock+145+Aylward+St%2C+London+E1+0QW",
+    "instagram": "@thepeacocke1",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Live sport",
+    "notes": "East End local in Stepney with live sport.",
+    "notesEs": "Pub de barrio en Stepney, en el East End, con deporte en directo.",
+    "source": "Instagram @thepeacocke1; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-white-horse-wembley",
+    "name": "The White Horse",
+    "city": "London",
+    "zone": "Wembley",
+    "barrio": "Wembley Park",
+    "address": "4 Wembley Park Blvd, London HA9 0HP",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.55817,
+    "lng": -0.28077,
+    "maps": "https://maps.google.com/?q=The+White+Horse+4+Wembley+Park+Blvd%2C+London+HA9+0HP",
+    "instagram": "@whitehorsewembley",
+    "tags": [
+      "football",
+      "rugby",
+      "pub"
+    ],
+    "bestFor": "Premier League and Champions League",
+    "notes": "Pub next to Wembley Stadium showing TNT Sports: Premier League, Champions League, Europa League, FA Cup and Premiership Rugby.",
+    "notesEs": "Pub junto al estadio de Wembley con TNT Sports: Premier League, Champions, Europa League, FA Cup y Premiership Rugby.",
+    "source": "Instagram @whitehorsewembley; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-annies-finchley",
+    "name": "Annie's Freehouse",
+    "city": "London",
+    "zone": "Finchley",
+    "barrio": "Finchley Central",
+    "address": "168 Ballards Ln, London N3 2PA",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.6015,
+    "lng": -0.1925,
+    "maps": "https://maps.google.com/?q=Annie%27s+Freehouse+168+Ballards+Ln%2C+London+N3+2PA",
+    "instagram": "@anniesfinchley",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub in Finchley with live sport. Approximate pin (Ballards Lane).",
+    "notesEs": "Pub irlandés en Finchley con deporte en directo. Ubicación aproximada (Ballards Lane).",
+    "source": "Instagram @anniesfinchley",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "lon-annie-twomeys-wembley",
+    "name": "Annie Twomey's",
+    "city": "London",
+    "zone": "Wembley",
+    "barrio": "Preston",
+    "address": "278 Preston Rd, Harrow HA3 0QA",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.57288,
+    "lng": -0.29441,
+    "maps": "https://maps.google.com/?q=Annie+Twomey%27s+278+Preston+Rd%2C+Harrow+HA3+0QA",
+    "instagram": "@annietwomeyswembley",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub on Preston Road, near Wembley, with live sports.",
+    "notesEs": "Pub irlandés en Preston Road, cerca de Wembley, con deporte en directo.",
+    "source": "Instagram @annietwomeyswembley; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-hemingford-arms",
+    "name": "The Hemingford Arms",
+    "city": "London",
+    "zone": "Islington",
+    "barrio": "Barnsbury",
+    "address": "158 Hemingford Rd, London N1 1DF",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.54302,
+    "lng": -0.11309,
+    "maps": "https://maps.google.com/?q=The+Hemingford+Arms+158+Hemingford+Rd%2C+London+N1+1DF",
+    "instagram": "@hemingfordarms",
+    "tags": [
+      "football",
+      "nfl",
+      "pub"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Barnsbury pub with live sport (football and NFL) and live music.",
+    "notesEs": "Pub de Barnsbury con deporte en directo (fútbol y NFL) y música en directo.",
+    "source": "Instagram @hemingfordarms; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-college-arms-whelans",
+    "name": "The College Arms (Whelan's)",
+    "city": "London",
+    "zone": "Bloomsbury",
+    "barrio": "Bloomsbury",
+    "address": "18 Store St, London WC1E 7DH",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.51992,
+    "lng": -0.1319,
+    "maps": "https://maps.google.com/?q=The+College+Arms+%28Whelan%27s%29+18+Store+St%2C+London+WC1E+7DH",
+    "instagram": "@whelans__thecollegearms",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "All live sport",
+    "notes": "Irish pub in Bloomsbury showing all live sport, with burgers.",
+    "notesEs": "Pub irlandés en Bloomsbury que pone todos los deportes en directo; hamburguesas.",
+    "source": "Instagram @whelans__thecollegearms; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-the-dog-public-house",
+    "name": "The Dog Public House",
+    "city": "London",
+    "zone": "Whitechapel",
+    "barrio": "Whitechapel",
+    "address": "72 Back Church Ln, London E1 1LX",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.5127,
+    "lng": -0.0669,
+    "maps": "https://maps.google.com/?q=The+Dog+Public+House+72+Back+Church+Ln%2C+London+E1+1LX",
+    "instagram": "@thedogpublichouse",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "All live sport",
+    "notes": "Irish pub in Whitechapel showing all live sport.",
+    "notesEs": "Pub irlandés en Whitechapel que pone todos los deportes en directo.",
+    "source": "Instagram @thedogpublichouse; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-the-volley-bower",
+    "name": "The Volley",
+    "city": "London",
+    "zone": "Old Street",
+    "barrio": "Old Street",
+    "address": "The Bower, 211 Old St, London EC1V 9NR",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.52656,
+    "lng": -0.0891,
+    "maps": "https://maps.google.com/?q=The+Volley+The+Bower%2C+211+Old+St%2C+London+EC1V+9NR",
+    "instagram": "@thevolleylondon",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Football",
+    "notes": "Football bar at The Bower, Old Street, billed as the best place in London to watch football; open Tue-Sun 12-11 PM (Mondays for big games).",
+    "notesEs": "Bar de fútbol en The Bower, Old Street, que se anuncia como el mejor sitio de Londres para ver fútbol; abre de martes a domingo de 12:00 a 23:00 (los lunes si hay partido grande).",
+    "source": "Instagram @thevolleylondon; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-snooker-lovers-leyton",
+    "name": "Snooker Lovers Sports Bar",
+    "city": "London",
+    "zone": "Leyton",
+    "barrio": "Leyton",
+    "address": "788a High Rd Leyton, London E10 6AE",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.57433,
+    "lng": -0.01034,
+    "maps": "https://maps.google.com/?q=Snooker+Lovers+Sports+Bar+788a+High+Rd+Leyton%2C+London+E10+6AE",
+    "instagram": "@snookerlovers_sportsbar",
+    "tags": [
+      "football",
+      "sports bar",
+      "snooker"
+    ],
+    "bestFor": "Football and snooker",
+    "notes": "Sports bar and snooker/pool club in Leyton with football on the big screens.",
+    "notesEs": "Bar deportivo y club de snooker y billar en Leyton, con fútbol en pantalla grande.",
+    "source": "Instagram @snookerlovers_sportsbar; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hamburg-the-academy",
+    "name": "The Academy",
+    "city": "Hamburg",
+    "zone": "St. Pauli",
+    "address": "Hans-Albers-Platz 16, 20359 Hamburg",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.54888,
+    "lng": 9.96113,
+    "maps": "https://maps.google.com/?q=The+Academy+Hans-Albers-Platz+16%2C+20359+Hamburg",
+    "instagram": "@the_academy_hh",
+    "tags": [
+      "football",
+      "irish pub",
+      "live music"
+    ],
+    "bestFor": "All sport on Sky and DAZN",
+    "notes": "Irish pub on Hans-Albers-Platz (Reeperbahn) showing all sport on Sky and DAZN, with live music every night; opens 12:30 at weekends.",
+    "notesEs": "Pub irlandés en Hans-Albers-Platz (Reeperbahn) que pone todo el deporte de Sky y DAZN, con música en directo cada noche; abre a las 12:30 el fin de semana.",
+    "source": "Instagram @the_academy_hh; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hamburg-the-irishman",
+    "name": "The Irishman",
+    "city": "Hamburg",
+    "zone": "St. Pauli",
+    "address": "Neuer Pferdemarkt 1, 20359 Hamburg",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.55631,
+    "lng": 9.96376,
+    "maps": "https://maps.google.com/?q=The+Irishman+Neuer+Pferdemarkt+1%2C+20359+Hamburg",
+    "instagram": "@theirishmanhamburg",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "Live sport near the Millerntor",
+    "notes": "Hamburg's newest Irish pub, near the St. Pauli stadium: live sports, live music, karaoke and darts, with an outdoor terrace.",
+    "notesEs": "El pub irlandés más nuevo de Hamburgo, cerca del estadio del St. Pauli: deporte en directo, música, karaoke y dardos, con terraza.",
+    "source": "Instagram @theirishmanhamburg; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bremen-hegartys",
+    "name": "Hegarty's Irish Pub",
+    "city": "Bremen",
+    "zone": "Viertel",
+    "address": "Ostertorsteinweg 80, 28203 Bremen",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.07254,
+    "lng": 8.82001,
+    "maps": "https://maps.google.com/?q=Hegarty%27s+Irish+Pub+Ostertorsteinweg+80%2C+28203+Bremen",
+    "instagram": "@hegartysbremen",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Heritage Irish pub in Bremen's Viertel: beer, whiskey, food and sports, plus live music, chess and quiz nights.",
+    "notesEs": "Pub irlandés histórico en el Viertel de Bremen: cerveza, whiskey, comida y deporte, además de música en directo, ajedrez y quiz.",
+    "source": "Instagram @hegartysbremen; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cologne-the-corkonian",
+    "name": "The Corkonian",
+    "city": "Cologne",
+    "zone": "Altstadt-Nord",
+    "address": "Alter Markt 51, 50667 Köln",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.93893,
+    "lng": 6.95975,
+    "maps": "https://maps.google.com/?q=The+Corkonian+Alter+Markt+51%2C+50667+K%C3%B6ln",
+    "instagram": "@corkonianirishpub",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub on Alter Markt since 1990 with live sports and Guinness on tap.",
+    "notesEs": "Pub irlandés en el Alter Markt desde 1990, con deporte en directo y Guinness de barril.",
+    "source": "Instagram @corkonianirishpub; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mad-black-and-gold-irish-tavern",
+    "name": "Black and Gold Irish Tavern",
+    "city": "Madrid",
+    "zone": "San Blas-Canillejas",
+    "address": "Calle de Cronos 10, 28037 Madrid",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.44194,
+    "lng": -3.6194,
+    "maps": "https://maps.google.com/?q=Black+and+Gold+Irish+Tavern+Calle+de+Cronos+10%2C+28037+Madrid",
+    "instagram": "@blackandgoldirish",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "Football",
+    "notes": "Irish pub in San Blas-Canillejas: food, football and live music. Approximate pin (Calle de Cronos).",
+    "notesEs": "Pub irlandés en San Blas-Canillejas: comida, fútbol y música en directo. Ubicación aproximada (calle de Cronos).",
+    "source": "Instagram @blackandgoldirish",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "prague-golden-kettle",
+    "name": "Golden Kettle Irish Pub",
+    "city": "Prague",
+    "zone": "Old Town",
+    "address": "Melantrichova, 110 00 Praha 1",
+    "sports": [
+      "football",
+      "darts"
+    ],
+    "lat": 50.08644,
+    "lng": 14.42079,
+    "maps": "https://maps.google.com/?q=Golden+Kettle+Irish+Pub+Melantrichova%2C+110+00+Praha+1",
+    "instagram": "@golden_kettle_prague",
+    "tags": [
+      "football",
+      "irish pub",
+      "darts"
+    ],
+    "bestFor": "Football and darts",
+    "notes": "Irish pub in the Old Town showing live football and the World Darts Championship (Nova Sport/Oneplay); live sports weekend 18-20 Dec 2026.",
+    "notesEs": "Pub irlandés en la Ciudad Vieja con fútbol en directo y el Mundial de dardos (Nova Sport/Oneplay); fin de semana de deporte en directo del 18 al 20 de diciembre de 2026.",
+    "source": "Instagram @golden_kettle_prague; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "yogyakarta-bro-n-brew",
+    "name": "Bro' N Brew",
+    "venue": "yogyakarta-bro-n-brew",
+    "venueName": "Bro' N Brew",
+    "city": "Yogyakarta",
+    "zone": "Caturtunggal",
+    "address": "Jl. Perumnas No.9, Kledokan, Caturtunggal, Depok, Sleman, Yogyakarta",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.77746,
+    "lng": 110.40476,
+    "maps": "https://maps.google.com/?q=Bro%27+N+Brew+Jl.+Perumnas+No.9%2C+Kledokan%2C+Caturtunggal%2C+Depok%2C+Sleman%2C+Yogyakarta",
+    "instagram": "@bronbrew",
+    "tags": [
+      "football",
+      "cafe",
+      "nobar"
+    ],
+    "bestFor": "Premier League nobar",
+    "notes": "Social house and bar in Caturtunggal, home of the IndoManUtd Jogjakarta nobar (watch parties). Approximate pin (Jalan Perumnas).",
+    "notesEs": "Social house y bar en Caturtunggal, donde hace sus nobar (quedadas) la peña IndoManUtd Jogjakarta. Ubicación aproximada (Jalan Perumnas).",
+    "source": "Instagram @bronbrew",
+    "isPena": false,
+    "community": false,
+    "approx": true,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "manutd-indomanutd-jogja-bro-n-brew",
+    "name": "IndoManUtd Jogjakarta (Bro' N Brew)",
+    "venue": "yogyakarta-bro-n-brew",
+    "venueName": "Bro' N Brew",
+    "city": "Yogyakarta",
+    "zone": "Caturtunggal",
+    "address": "Jl. Perumnas No.9, Kledokan, Caturtunggal, Depok, Sleman, Yogyakarta (Bro' N Brew)",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.77746,
+    "lng": 110.40476,
+    "maps": "https://maps.google.com/?q=Bro%27+N+Brew+Jl.+Perumnas+No.9%2C+Kledokan%2C+Caturtunggal%2C+Depok%2C+Sleman%2C+Yogyakarta",
+    "instagram": "@indomanutd_jogja",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "IndoManUtd Jogjakarta, Manchester United fan club. Nobar at Bro' N Brew, free entry: Arsenal vs Manchester United on Sun 20 Dec 2026, 23:30 WIB.",
+    "notesEs": "IndoManUtd Jogjakarta, peña del Manchester United. Nobar en Bro' N Brew, entrada libre: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 23:30 (hora de Indonesia occidental).",
+    "source": "Instagram @indomanutd_jogja",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "approx": true,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "napoli-club-philadelphia-aquila",
+    "name": "Napoli Club Philadelphia (Gran Caffè L'Aquila)",
+    "venue": "philadelphia-gran-caffe-laquila",
+    "venueName": "Gran Caffè L'Aquila",
+    "city": "Philadelphia",
+    "zone": "Center City",
+    "address": "1716 Chestnut St, Philadelphia, PA 19103 (Gran Caffè L'Aquila)",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.95146,
+    "lng": -75.16947,
+    "maps": "https://maps.google.com/?q=Gran+Caffe+L%27Aquila+1716+Chestnut+St+Philadelphia",
+    "instagram": "@napoliclubphilly",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Napoli matches",
+    "notes": "Napoli Club Philadelphia, SSC Napoli supporters club. Match meets at Gran Caffè L'Aquila, 1716 Chestnut Street: Napoli vs Milan on Sun 13 Dec 2026, 2:45 PM (Eastern time).",
+    "notesEs": "Napoli Club Philadelphia, peña del SSC Napoli. Quedadas para los partidos en Gran Caffè L'Aquila, 1716 Chestnut Street: Napoli - Milan el domingo 13 de diciembre de 2026 a las 14:45 (hora del este).",
+    "source": "Instagram @napoliclubphilly",
+    "isPena": true,
+    "team": "Napoli",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-13|Napoli|AC Milan"
+    ]
+  },
+  {
+    "id": "manutd-united-indonesia-tangerang-bagi-kopi",
+    "name": "United Indonesia Tangerang (Bagi Kopi Karawaci)",
+    "venue": "tangerang-bagi-kopi-karawaci",
+    "venueName": "Bagi Kopi Karawaci",
+    "city": "Tangerang",
+    "zone": "Asia",
+    "address": "Jl. Teuku Umar, RT.001/RW.001, Karawaci, Kec. Karawaci, Kota Tangerang, Banten 15115 (Bagi Kopi Karawaci)",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.222,
+    "lng": 106.62,
+    "maps": "https://maps.google.com/?q=Bagi+Kopi+Karawaci+Jl+Teuku+Umar+Tangerang",
+    "instagram": "@utdindonesiatng",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "United Indonesia Chapter Tangerang, Manchester United fan club. Nobar at Bagi Kopi Karawaci: Arsenal vs Manchester United on Sun 20 Dec 2026, 23:30 WIB (doors 23:00; 5K ticket, used as a 15% discount voucher).",
+    "notesEs": "United Indonesia Chapter Tangerang, peña del Manchester United. Nobar en Bagi Kopi Karawaci: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 23:30 (hora de Indonesia occidental; abre a las 23:00; entrada de 5.000 rupias que sirve como vale de descuento del 15 %).",
+    "source": "Instagram @utdindonesiatng",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "manutd-united-indonesia-serang-coffee-rider",
+    "name": "United Indonesia Serang (Coffee Rider)",
+    "venue": "serang-coffee-rider",
+    "venueName": "Coffee Rider",
+    "city": "Serang",
+    "zone": "Banten",
+    "address": "Coffee Rider, Serang, Banten, Indonesia (Coffee Rider)",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.12,
+    "lng": 106.1503,
+    "maps": "https://maps.google.com/?q=Coffee+Rider+Serang",
+    "instagram": "@utdindonesiasrg",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "United Indonesia Chapter Serang, Manchester United fan club. Nobar at Coffee Rider Serang: Arsenal vs Manchester United on Sun 20 Dec 2026, 23:30 WIB.",
+    "notesEs": "United Indonesia Chapter Serang, peña del Manchester United. Nobar en Coffee Rider Serang: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 23:30 (hora de Indonesia occidental).",
+    "source": "Instagram @utdindonesiasrg",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "arsenal-nashville-gooners-fleet-street",
+    "name": "Nashville Gooners (Fleet Street Pub)",
+    "venue": "nashville-fleet-street-pub",
+    "venueName": "Fleet Street Pub",
+    "city": "Nashville",
+    "zone": "Printers Alley",
+    "address": "207 Printers Alley, Nashville, TN 37201 (Fleet Street Pub)",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.16439,
+    "lng": -86.77855,
+    "maps": "https://maps.google.com/?q=Fleet+Street+Pub+207+Printers+Alley+Nashville+TN",
+    "instagram": "@nashgooners",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Nashville Gooners, Arsenal supporters club. Watch party at Fleet Street Pub (21+): Arsenal vs Manchester United on Sun 20 Dec 2026, 10:30 AM (Nashville time).",
+    "notesEs": "Nashville Gooners, peña del Arsenal. Watch party en Fleet Street Pub (solo mayores de 21): Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 10:30 (hora de Nashville).",
+    "source": "Instagram @nashgooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-20|Arsenal|Manchester United"
+    ]
+  },
+  {
+    "id": "virginiabeach-froggies",
+    "name": "Froggie's Smoke & Taphouse",
+    "city": "Virginia Beach",
+    "zone": "Ocean Park",
+    "address": "3656 Shore Dr, Virginia Beach, VA 23455",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.90844,
+    "lng": -76.09916,
+    "maps": "https://maps.google.com/?q=Froggie%27s+Smoke+%26+Taphouse+3656+Shore+Dr%2C+Virginia+Beach%2C+VA+23455",
+    "instagram": "@froggiesvb",
+    "tags": [
+      "bar",
+      "bbq",
+      "craft beer"
+    ],
+    "bestFor": "Football",
+    "notes": "BBQ smokehouse and taphouse on Shore Drive with craft beer on tap and live music. Confirm the match with the venue.",
+    "notesEs": "Asador y taphouse en Shore Drive con cerveza artesana de barril y música en directo. Confirma el partido con el local.",
+    "source": "Instagram @froggiesvb; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "denpasar-kopi-satu",
+    "name": "Kopi Satu",
+    "city": "Denpasar",
+    "zone": "Denpasar Utara",
+    "address": "Jl. Durian No.25A, Denpasar, Bali",
+    "sports": [
+      "football"
+    ],
+    "lat": -8.65429,
+    "lng": 115.21838,
+    "maps": "https://maps.google.com/?q=Kopi+Satu+Jl.+Durian+No.25A%2C+Denpasar%2C+Bali",
+    "instagram": "@kopisatubali",
+    "tags": [
+      "cafe"
+    ],
+    "bestFor": "Football",
+    "notes": "Coffee shop on Jalan Durian in Denpasar. Approximate pin (Jalan Durian). Confirm the match with the venue.",
+    "notesEs": "Cafetería en Jalan Durian, en Denpasar. Ubicación aproximada (Jalan Durian). Confirma el partido con el local.",
+    "source": "Instagram @kopisatubali",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "lon-bricklayers-arms-putney",
+    "name": "Bricklayer's Arms",
+    "city": "London",
+    "zone": "Putney",
+    "barrio": "Putney",
+    "address": "32 Waterman St, London SW15 1DD",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.46608,
+    "lng": -0.21675,
+    "maps": "https://maps.google.com/?q=Bricklayer%27s+Arms+32+Waterman+St%2C+London+SW15+1DD",
+    "instagram": "@bricklayersarms_putney",
+    "tags": [
+      "pub"
+    ],
+    "bestFor": "Football",
+    "notes": "Traditional pub by the river in Putney. Confirm the match with the venue.",
+    "notesEs": "Pub tradicional junto al río en Putney. Confirma el partido con el local.",
+    "source": "Instagram @bricklayersarms_putney; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-swan-stockwell",
+    "name": "The Swan Stockwell",
+    "city": "London",
+    "zone": "Stockwell",
+    "barrio": "Stockwell",
+    "address": "Stockwell Rd, London SW9 (by Stockwell station)",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.47201,
+    "lng": -0.1223,
+    "maps": "https://maps.google.com/?q=The+Swan+Stockwell+Stockwell+Rd%2C+London+SW9+%28by+Stockwell+station%29",
+    "instagram": "@swanstockwell",
+    "tags": [
+      "irish pub",
+      "live music"
+    ],
+    "bestFor": "Football",
+    "notes": "Irish pub and music venue by Stockwell station. Confirm the match with the venue.",
+    "notesEs": "Pub irlandés y sala de música junto a la estación de Stockwell. Confirma el partido con el local.",
+    "source": "Instagram @swanstockwell; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hamburg-down-under",
+    "name": "Down Under",
+    "city": "Hamburg",
+    "zone": "Rotherbaum",
+    "address": "Grindelallee 1, 20146 Hamburg",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.56422,
+    "lng": 9.98404,
+    "maps": "https://maps.google.com/?q=Down+Under+Grindelallee+1%2C+20146+Hamburg",
+    "instagram": "@downunder_hamburg",
+    "tags": [
+      "australian bar"
+    ],
+    "bestFor": "Football",
+    "notes": "Australian pub on Grindelallee near the university. Confirm the match with the venue.",
+    "notesEs": "Pub australiano en Grindelallee, cerca de la universidad. Confirma el partido con el local.",
+    "source": "Instagram @downunder_hamburg; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hamburg-murphys-irish-pub",
+    "name": "Murphy's Irish Pub",
+    "city": "Hamburg",
+    "zone": "St. Pauli",
+    "address": "Friedrichstraße 24, 20359 Hamburg",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.54855,
+    "lng": 9.96128,
+    "maps": "https://maps.google.com/?q=Murphy%27s+Irish+Pub+Friedrichstra%C3%9Fe+24%2C+20359+Hamburg",
+    "instagram": "@murphys_irish_pub_hamburg",
+    "tags": [
+      "irish pub"
+    ],
+    "bestFor": "Football",
+    "notes": "Irish pub in St. Pauli, off the Reeperbahn. Confirm the match with the venue.",
+    "notesEs": "Pub irlandés en St. Pauli, junto a la Reeperbahn. Confirma el partido con el local.",
+    "source": "Instagram @murphys_irish_pub_hamburg; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hamburg-thomas-read",
+    "name": "Thomas Read Irish Pub & Club",
+    "city": "Hamburg",
+    "zone": "St. Pauli",
+    "address": "Nobistor 10, 22767 Hamburg",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.55019,
+    "lng": 9.95675,
+    "maps": "https://maps.google.com/?q=Thomas+Read+Irish+Pub+%26+Club+Nobistor+10%2C+22767+Hamburg",
+    "instagram": "@thomasreadpubandclub",
+    "tags": [
+      "irish pub",
+      "live music"
+    ],
+    "bestFor": "Football",
+    "notes": "Irish pub and club at the end of the Reeperbahn with live music. Confirm the match with the venue.",
+    "notesEs": "Pub irlandés y club al final de la Reeperbahn, con música en directo. Confirma el partido con el local.",
+    "source": "Instagram @thomasreadpubandclub; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hamburg-beerpongbar",
+    "name": "Beerpongbar",
+    "city": "Hamburg",
+    "zone": "St. Pauli",
+    "address": "Reeperbahn 102, 20359 Hamburg",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.54975,
+    "lng": 9.96089,
+    "maps": "https://maps.google.com/?q=Beerpongbar+Reeperbahn+102%2C+20359+Hamburg",
+    "instagram": "@beerpongbar",
+    "tags": [
+      "bar",
+      "darts",
+      "karaoke"
+    ],
+    "bestFor": "Football",
+    "notes": "Bar on the Reeperbahn with beer pong, darts and karaoke. Confirm the match with the venue.",
+    "notesEs": "Bar en la Reeperbahn con beer pong, dardos y karaoke. Confirma el partido con el local.",
+    "source": "Instagram @beerpongbar; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bcn-ok-sarria",
+    "name": "OK Sarrià",
+    "city": "Barcelona",
+    "zone": "Sarrià",
+    "barrio": "Sarrià",
+    "address": "Carrer de Jaume Piquet 18, 08017 Barcelona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.39778,
+    "lng": 2.12376,
+    "maps": "https://maps.google.com/?q=OK+Sarri%C3%A0+Carrer+de+Jaume+Piquet+18%2C+08017+Barcelona",
+    "instagram": "@oksarria",
+    "tags": [
+      "burger bar"
+    ],
+    "bestFor": "Football",
+    "notes": "Burger bar in Sarrià since 1987 (a Repsol Guide \"Solete\"). Confirm the match with the venue.",
+    "notesEs": "Hamburguesería en Sarrià desde 1987 (Solete de la Guía Repsol). Confirma el partido con el local.",
+    "source": "Instagram @oksarria; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "surabaya-warkop-pitulikur",
+    "name": "Warkop Pitu Likur",
+    "city": "Surabaya",
+    "zone": "Wonokromo",
+    "address": "Jl. Bagong Tambangan No.32, Surabaya",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.27765,
+    "lng": 112.74474,
+    "maps": "https://maps.google.com/?q=Warkop+Pitu+Likur+Jl.+Bagong+Tambangan+No.32%2C+Surabaya",
+    "instagram": "@warkoppitulikur",
+    "tags": [
+      "cafe",
+      "24h"
+    ],
+    "bestFor": "Football",
+    "notes": "24-hour coffee shop and hangout in Surabaya. Approximate pin (Jalan Bagong Tambangan). Confirm the match with the venue.",
+    "notesEs": "Cafetería abierta 24 horas en Surabaya. Ubicación aproximada (Jalan Bagong Tambangan). Confirma el partido con el local.",
+    "source": "Instagram @warkoppitulikur",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "chicago-mrs-murphys",
+    "name": "Mrs. Murphy & Sons Irish Bistro",
+    "city": "Chicago",
+    "zone": "North Center",
+    "address": "3905 N Lincoln Ave, Chicago, IL 60613",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.95269,
+    "lng": -87.67732,
+    "maps": "https://maps.google.com/?q=Mrs.+Murphy+%26+Sons+Irish+Bistro+3905+N+Lincoln+Ave%2C+Chicago%2C+IL+60613",
+    "instagram": "@irishbistro",
+    "tags": [
+      "irish pub",
+      "live music"
+    ],
+    "bestFor": "Football",
+    "notes": "Family-owned Irish pub with live music and Thursday pub trivia. Confirm the match with the venue.",
+    "notesEs": "Pub irlandés familiar con música en directo y trivia los jueves. Confirma el partido con el local.",
+    "source": "Instagram @irishbistro; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "thecolony-thirsty-growler",
+    "name": "The Thirsty Growler",
+    "city": "The Colony",
+    "zone": "Denton County",
+    "address": "5733 State Hwy 121 Ste 230, The Colony, TX 75056",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.07833,
+    "lng": -96.86366,
+    "maps": "https://maps.google.com/?q=The+Thirsty+Growler+5733+State+Hwy+121+Ste+230%2C+The+Colony%2C+TX+75056",
+    "instagram": "@thirstygrowler",
+    "tags": [
+      "taproom",
+      "craft beer"
+    ],
+    "bestFor": "Football",
+    "notes": "Taproom and growler station with 53 rotating taps. Confirm the match with the venue.",
+    "notesEs": "Taproom y estación de growlers con 53 grifos rotativos. Confirma el partido con el local.",
+    "source": "Instagram @thirstygrowler; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dar-sports-bar-grill-kigamboni",
+    "name": "Sports Bar & Grill",
+    "city": "Dar es Salaam",
+    "zone": "Kigamboni",
+    "address": "Kigamboni (Bigstone), Dar es Salaam, Tanzania",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.82549,
+    "lng": 39.30941,
+    "maps": "https://maps.google.com/?q=Sports+Bar+%26+Grill+Kigamboni+%28Bigstone%29%2C+Dar+es+Salaam%2C+Tanzania",
+    "instagram": "@sportsbar",
+    "tags": [
+      "sports bar"
+    ],
+    "bestFor": "Football",
+    "notes": "Sports bar and grill in Kigamboni with food, drinks and music. Approximate pin (Kigamboni). Confirm the match with the venue.",
+    "notesEs": "Bar deportivo y grill en Kigamboni con comida, bebida y música. Ubicación aproximada (Kigamboni). Confirma el partido con el local.",
+    "source": "Instagram @sportsbar",
+    "isPena": false,
+    "community": false,
+    "approx": true
   }
 ]
