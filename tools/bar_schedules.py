@@ -25,6 +25,9 @@ Parsers:
             (MM/DD/YYYY, today and today + 7 days).
   matchpint The Matchpint list that Mitchells & Butlers pubs embed (O'Neill's):
             fanzo.verseapps.co.uk/matchpint/?bun={unit}, JSON with UK local times ("tz": "Europe/London").
+  sportsyear  The Sportsyear calendar widget (Crown Perth): api.sportsyear.com.au/v1/fixtures/search
+            with inCalendars={hash} and {from_iso}/{to_iso} (YYYY-MM-DD, today and today + 7 days); UTC
+            times ("tz": "UTC").
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -270,7 +273,27 @@ def parse_matchpint(page, today):
     return items
 
 
-PARSERS = {"matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+def parse_sportsyear(page, today):
+    """Sportsyear widget feed: result ids, with fixtures and team names under "entities".
+    Times are UTC (startDateTimeUTC), so the source must use "tz": "UTC"."""
+    data = json.loads(page)
+    ents = data.get("entities") or {}
+    fixtures = (ents.get("fixtures") or {}).get("byId") or {}
+    teams = (ents.get("playersTeams") or {}).get("byId") or {}
+    items = []
+    for fid in data.get("results") or []:
+        f = fixtures.get(str(fid)) or {}
+        home = (teams.get(str(f.get("playerTeam1Id"))) or {}).get("name")
+        away = (teams.get(str(f.get("playerTeam2Id"))) or {}).get("name")
+        ko = f.get("startDateTimeUTC")
+        if not (home and away and ko) or f.get("startTimeTBC"):
+            continue
+        ko = datetime.fromisoformat(ko.replace("Z", "+00:00")).astimezone(timezone.utc)
+        items.append((ko.date(), ko.strftime("%H:%M"), home, away, "%s v %s" % (home, away)))
+    return items
+
+
+PARSERS = {"sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
@@ -348,7 +371,9 @@ def main():
         for url in src["urls"]:
             try:
                 url = url.format(start=today.strftime("%m/%d/%Y"),
-                                 end=(today + timedelta(days=7)).strftime("%m/%d/%Y"))
+                                 end=(today + timedelta(days=7)).strftime("%m/%d/%Y"),
+                                 from_iso=today.isoformat(),
+                                 to_iso=(today + timedelta(days=7)).isoformat())
                 items = PARSERS[src["parser"]](fetch(url), today)
             except Exception as exc:  # one broken site must not stop the others
                 print("!! %s: %s" % (url, exc))
