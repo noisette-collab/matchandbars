@@ -6,7 +6,7 @@ For every English page that has a Spanish version (hand-written pages, cities, t
   - translates the visible text and the text attributes (title, meta description, og/twitter, alt,
     placeholder, aria-label) with the translation memory i18n/es.json ({"English text": "Spanish text"};
     a value of null keeps the English text, e.g. proper names). The sections written by
-    tools/prerender_places.py (#mab-places, #mab-answer, #mab-faq, footer links) are skipped: run that script afterwards
+    tools/prerender_places.py (#mab-places, #mab-answer, #mab-stats, #mab-faq, footer links) are skipped: run that script afterwards
     and it writes them in Spanish;
   - rebuilds the hero and intro of the team-in-city pages in Spanish from data/bars.json;
   - makes assets absolute (/styles.css, /logo.jpg…), points internal links to /es/… (or to the English page
@@ -48,6 +48,7 @@ SKIP_BLOCKS = [
     re.compile(r'<section class="wrap" id="mab-places".*?</section>', re.S),
     re.compile(r'\n  <section class="wrap" id="mab-faq">.*?</section>', re.S),
     re.compile(r'\n  <section class="wrap" id="mab-answer">.*?</section>', re.S),
+    re.compile(r'\n  <section class="wrap" id="mab-stats">.*?</section>', re.S),
     re.compile(r'<nav class="wrap foot-links" id="mab-links".*?</nav>', re.S),
     re.compile(r'<div class="grid" id="home-featured">.*?</div><!-- /home-featured -->', re.S),
     re.compile(r'<script\b.*?</script>', re.S),
@@ -162,7 +163,7 @@ def with_switcher(text, slug, lang, has_es):
 
 def with_alternates(text, slug):
     text = ALT.sub("", text)
-    m = re.search(r'<link rel="canonical" href="[^"]*" />', text)
+    m = re.search(r'<link rel="canonical" href="[^"]*"\s*/?>', text)
     return text if not m else text[:m.end()] + alternates(slug) + text[m.end():]
 
 

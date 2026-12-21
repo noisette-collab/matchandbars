@@ -1,6 +1,6 @@
 # Every morning: reads the TV schedules that bars publish on their websites (data/bar-sources.json),
-# confirms in data/bars.json the matches that are in data/fixtures.json, runs the pipeline and
-# publishes (push to main → Vercel). It only adds confirmations; see tools/bar_schedules.py.
+# confirms in data/bars.json the matches that are in data/fixtures.json, runs the pipeline (every day, so the
+# dated coverage counter stays current) and publishes (push to main → Vercel). It only adds confirmations; see tools/bar_schedules.py.
 name: Bar schedules
 
 on:
@@ -38,10 +38,13 @@ jobs:
 
       - name: Pipeline and publish
         run: |
-          if git diff --quiet -- data/bars.json; then
-            echo "No new confirmations."
+          # Runs every day, also without new confirmations: the coverage counter (#mab-stats, llms.txt) carries
+          # the date and the current round, and the big-match pages of the next days are created and retired.
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            echo "Dry run: nothing published."
             exit 0
           fi
+          git diff --quiet -- data/bars.json && echo "No new confirmations: refreshing the counters and match pages."
           python3 -m json.tool data/bars.json > /dev/null
           python3 tools/generate_team_city.py
           python3 tools/generate_match_pages.py
@@ -50,5 +53,9 @@ jobs:
           git config user.name "matchandbars-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Confirmaciones automáticas desde las webs de los bares ($(date -u +%F))"
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Confirmaciones automáticas y cifras del día desde las webs de los bares ($(date -u +%F))"
           git push
