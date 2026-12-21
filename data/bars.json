@@ -20974,6 +20974,53 @@
     "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
   },
   {
+    "id": "pontianak-fg-coffee",
+    "name": "FG Coffee",
+    "venue": "pontianak-fg-coffee",
+    "venueName": "FG Coffee",
+    "city": "Pontianak",
+    "zone": "Sungai Raya (Kubu Raya)",
+    "address": "FG Coffee, Jl. Sungai Raya Dalam No. 30, Sungai Raya, Kubu Raya, West Kalimantan, Indonesia",
+    "sports": ["football"],
+    "lat": -0.07288,
+    "lng": 109.35954,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=FG+Coffee+Jl.+Sungai+Raya+Dalam+No.+30+Pontianak",
+    "tags": ["football", "sports bar"],
+    "bestFor": "Football watch parties",
+    "notes": "Coffee shop open 24/7 (coffee, football and gaming) on Jl. Sungai Raya Dalam, home of Inter Club Indonesia Pontianak. Supercoppa Italiana final: Inter vs Lazio on Wed 23 Dec 2026, 03:00 WIB.",
+    "notesEs": "Cafetería abierta 24 horas (café, fútbol y videojuegos) en Jl. Sungai Raya Dalam, sede del Inter Club Indonesia de Pontianak. Final de la Supercoppa Italiana: Inter - Lazio el miércoles 23 de diciembre de 2026 a las 3:00 WIB.",
+    "source": "Instagram @fgcoffee.id, @ici_pontianak",
+    "instagram": "@fgcoffee.id",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-22|Inter|Lazio"]
+  },
+  {
+    "id": "inter-pontianak-ici-fg-coffee",
+    "name": "Inter Club Indonesia Pontianak (FG Coffee)",
+    "venue": "pontianak-fg-coffee",
+    "venueName": "FG Coffee",
+    "city": "Pontianak",
+    "zone": "Sungai Raya (Kubu Raya)",
+    "address": "FG Coffee, Jl. Sungai Raya Dalam No. 30, Sungai Raya, Kubu Raya, West Kalimantan, Indonesia",
+    "sports": ["football"],
+    "lat": -0.07288,
+    "lng": 109.35954,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=FG+Coffee+Jl.+Sungai+Raya+Dalam+No.+30+Pontianak",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Inter matches",
+    "notes": "Inter Club Indonesia, Pontianak regional chapter. Nonton bareng (watch party) for the Supercoppa Italiana final Inter vs Lazio at FG Coffee, kick-off Wed 23 Dec 2026, 03:00 WIB, open to all Interisti.",
+    "notesEs": "Inter Club Indonesia, sección regional de Pontianak. Nonton bareng (quedada) para la final de la Supercoppa Italiana Inter - Lazio en FG Coffee, el miércoles 23 de diciembre de 2026 a las 3:00 WIB, abierta a todos los interistas.",
+    "source": "Instagram @ici_pontianak",
+    "instagram": "@ici_pontianak",
+    "isPena": true,
+    "team": "Inter",
+    "community": false,
+    "confirmedMatches": ["2026-12-22|Inter|Lazio"]
+  },
+  {
     "id": "leeds-denver-dnvr-bar",
     "name": "Leeds United Colorado (DNVR Bar)",
     "venue": "denver-dnvr-bar",
@@ -21141,15 +21188,16 @@
       "fan club"
     ],
     "bestFor": "Chelsea matches",
-    "notes": "Milwaukee Blues, Chelsea supporters group (Chelsea in America). Early-morning watch parties at the Highbury Pub in Bay View, a soccer pub listed on the Premier League USA bar finder.",
-    "notesEs": "Milwaukee Blues, peña del Chelsea (Chelsea in America). Quedadas a primera hora de la mañana en el Highbury Pub, en Bay View, un pub de fútbol que aparece en el buscador de bares de la Premier League en EE. UU.",
+    "notes": "Milwaukee Blues, Chelsea supporters group (Chelsea in America). Early-morning watch parties at the Highbury Pub in Bay View, a soccer pub listed on the Premier League USA bar finder. Premier League: Chelsea vs Aston Villa on Mon 21 Dec 2026, 2:00 PM Milwaukee time.",
+    "notesEs": "Milwaukee Blues, peña del Chelsea (Chelsea in America). Quedadas a primera hora de la mañana en el Highbury Pub, en Bay View, un pub de fútbol que aparece en el buscador de bares de la Premier League en EE. UU. Premier League: Chelsea - Aston Villa el lunes 21 de diciembre de 2026 a las 14:00 (hora de Milwaukee).",
     "source": "Instagram @mkeblues",
     "instagram": "@mkeblues",
     "isPena": true,
     "team": "Chelsea",
     "community": false,
     "confirmedMatches": [
-      "2026-12-12|Manchester City|Chelsea"
+      "2026-12-12|Manchester City|Chelsea",
+      "2026-12-21|Chelsea|Aston Villa"
     ]
   },
   {
@@ -22271,14 +22319,14 @@
     "maps": "https://maps.google.com/?q=Amity+Hall+Downtown+80+W+3rd+St+New+York",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Manchester City matches",
-    "notes": "New York Sky Blues, Manchester City supporters club. Manchester City vs Bradford City (Carabao Cup quarter-final) on Tue 15 Dec 2026 at 3 PM New York time at Amity Hall Downtown. Premier League: Manchester City vs Hull City on Sat 19 Dec 2026, 10:00 AM New York time, at Amity Hall Downtown.",
-    "notesEs": "New York Sky Blues, peña del Manchester City. Manchester City - Bradford City (cuartos de la Carabao Cup) el martes 15 de diciembre de 2026 a las 15:00 hora de Nueva York en Amity Hall Downtown. Premier League: Manchester City - Hull City el sábado 19 de diciembre de 2026 a las 10:00 hora de Nueva York, en Amity Hall Downtown.",
+    "notes": "New York Sky Blues, Manchester City supporters club. Manchester City vs Bradford City (Carabao Cup quarter-final) on Tue 15 Dec 2026 at 3 PM New York time at Amity Hall Downtown. Premier League: Manchester City vs Hull City on Sat 19 Dec 2026, 10:00 AM New York time, at Amity Hall Downtown. Boxing Day: Newcastle vs Manchester City on Sat 26 Dec 2026 at 3 PM New York time at Amity Hall Downtown.",
+    "notesEs": "New York Sky Blues, peña del Manchester City. Manchester City - Bradford City (cuartos de la Carabao Cup) el martes 15 de diciembre de 2026 a las 15:00 hora de Nueva York en Amity Hall Downtown. Premier League: Manchester City - Hull City el sábado 19 de diciembre de 2026 a las 10:00 hora de Nueva York, en Amity Hall Downtown. Boxing Day: Newcastle - Manchester City el sábado 26 de diciembre de 2026 a las 15:00 hora de Nueva York, en Amity Hall Downtown.",
     "source": "Instagram flyer (@newyorkskyblues)",
     "instagram": "@newyorkskyblues",
     "isPena": true,
     "team": "Manchester City",
     "community": false,
-    "confirmedMatches": ["2026-12-15|Manchester City|Bradford City", "2026-12-19|Manchester City|Hull"]
+    "confirmedMatches": ["2026-12-15|Manchester City|Bradford City", "2026-12-19|Manchester City|Hull", "2026-12-26|Newcastle|Manchester City"]
   },
   {
     "id": "barca-san-diego-penya-novo-brazil-otay",

@@ -65,5 +65,22 @@
     "page": "kansas-city-chiefs-vs-new-england-patriots-in-mexico-city.html",
     "venues": 3,
     "confirmed": 2
+  },
+  {
+    "match": "2026-12-22|Inter|Lazio",
+    "home": "Inter",
+    "away": "Lazio",
+    "teams": [
+      "Inter",
+      "Lazio"
+    ],
+    "date": "2026-12-22",
+    "time": "20:00",
+    "competition": "Supercoppa Italiana",
+    "city": "Pontianak",
+    "page": "inter-vs-lazio-in-pontianak.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
   }
 ]
