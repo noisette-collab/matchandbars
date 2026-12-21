@@ -70,6 +70,8 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 | `data/match-pages.json` | Páginas de partido grande vigentes (las genera `tools/generate_match_pages.py`) |
 | `data/fixtures.json` | Partidos destacados y competiciones del selector (`fixtures.json` en raíz es copia) |
 | `api/fixtures.js` | Función serverless Vercel (TheSportsDB) |
+| `data/bar-sources.json` + `tools/bar_schedules.py` | Bares que publican su programación en su web (id, parser `text`/`belushis`, URLs): el script lee cada web, busca cada partido en `data/fixtures.json` (mismos equipos y hora ±20 min) y añade la clave a `confirmedMatches`. Solo añade, nunca borra; lo que no está en `fixtures.json` solo se lista en el informe |
+| `.github/workflows/bar-schedules.yml` | Cada día a las 06:30 UTC (y a mano con «Run workflow»): ejecuta `bar_schedules.py`, y si hay confirmaciones nuevas, el pipeline completo y push a `main` |
 | `sitemap.xml`, `robots.txt` | SEO |
 | `llms.txt` | Resumen del sitio para asistentes de IA (qué es, cómo funciona el mapa, rutas y recuentos de `bars.json`); lo escribe `prerender_places.py`: no editar a mano |
 | `supabase/*.sql` | Esquemas: `bar-owners.sql` (fichas y confirmaciones por partido), `venue-confirmations.sql` (confirmaciones de jornada y solicitudes rápidas). Se ejecutan a mano en Supabase › SQL Editor |
