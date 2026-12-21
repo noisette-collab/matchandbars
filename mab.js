@@ -32,6 +32,7 @@
       legendGreen: "Confirmed for the match",
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
       web: "Website", screens: (n) => n === 1 ? "1 screen" : n + " screens", approx: "approximate location", notConfirmed: "Not confirmed yet: check with the venue",
+      directions: "🧭 Directions",
       ctaCity: (c) => `Pick a match and see who's showing it in ${c}`, ctaTeam: (t) => `See every ${t} club on the map`,
       ctaTeamCity: (t, c) => `${t} clubs and bars in ${c} on the map`, ctaSub: "Interactive map: choose a match and confirmed venues turn green"
     },
@@ -54,6 +55,7 @@
       legendGreen: "Confirmado para el partido",
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
       web: "Web", screens: (n) => n === 1 ? "1 pantalla" : n + " pantallas", approx: "ubicación aproximada", notConfirmed: "Sin confirmar: pregúntale al local",
+      directions: "🧭 Cómo llegar",
       ctaCity: (c) => `Elige un partido y mira quién lo pone en ${c}`, ctaTeam: (t) => `Ver todas las peñas del ${t} en el mapa`,
       ctaTeamCity: (t, c) => `Peñas y bares del ${t} en ${c}, en el mapa`, ctaSub: "Mapa interactivo: elige un partido y los locales confirmados se ponen en verde"
     }
@@ -472,8 +474,11 @@
       pts.forEach((v) => {
         const s = state(v, c);
         const m = L.marker([v.lat, v.lng], { icon: iconFor(s), zIndexOffset: s === "green" ? 1000 : s === "blue" ? 500 : 0 });
-        m.bindPopup(`<strong>${esc(v.name)}</strong><br>${v.barrio ? esc(v.barrio) + " · " : ""}${esc(v.address || v.city)}`
-          + (v.approx ? `<br><em>${t("approx")}</em>` : ""));
+        // Pin popup: name, address and a "Directions" link (Google Maps route to the pin; to the address when the pin is approximate)
+        const dest = v.approx ? [v.name, v.address, v.city].filter(Boolean).join(" ") : v.lat + "," + v.lng;
+        m.bindPopup(`<div class="mab-pop st-${s}" data-state="${s}"><strong>${esc(v.name)}</strong><br>${v.barrio ? esc(v.barrio) + " · " : ""}${esc(v.address || v.city)}`
+          + (v.approx ? `<br><em>${t("approx")}</em>` : "")
+          + `<p class="mab-pop-go"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent(dest)}" target="_blank" rel="noopener">${t("directions")}</a></p></div>`);
         m.on("popupopen", () => track("select_venue", { source: "map_pin", venue_name: String(v.name || "").slice(0, 100), venue_state: s, city: v.city, venue_kind: v.kind, match_selected: !!(c && c.match) }));
         layer.addLayer(m);
       });
