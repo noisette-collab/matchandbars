@@ -75,11 +75,17 @@
     .fb-steps strong { display: block; }
     .fb-gets ul { margin: 0; padding-left: 20px; line-height: 1.6; }
     .fb-opt { font-weight: 400; color: var(--muted); }
+    .fb-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 18px 0 0; max-width: 680px; }
+    .fb-side-t { margin: 0 0 6px; font-weight: 700; font-size: .9rem; }
+    .fb-compare .mab-card { margin: 0; padding: 12px 14px; }
+    .fb-compare .mab-head h3 { margin: 0; font-size: 1rem; }
+    .fb-compare .meta { margin: 6px 0 0; }
     .fb-account { margin: 0 0 20px; }
     .fb-account > summary { cursor: pointer; padding: 14px 16px; border: 1px dashed var(--line); border-radius: 14px; line-height: 1.5; }
     .fb-account[open] > summary { margin-bottom: 16px; }
     @media (max-width: 720px) {
       .fb-steps { grid-template-columns: 1fr; }
+      .fb-compare { grid-template-columns: 1fr; }
       .fb-cta .fb-btn, .fb-actions .fb-btn { width: 100%; }
     }
   </style>
@@ -113,8 +119,18 @@
   <section class="hero hero-compact fb-hero">
     <div class="wrap">
       <p class="kicker">Para bares y peñas</p>
-      <h1>Llena tu local los días de partido</h1>
-      <p class="lead">Los aficionados usan Match &amp; Bars para encontrar dónde ponen su partido. Confirma los partidos que emites y tu local aparece en verde, el primero de la lista, cuando buscan cerca de ti. Gratis.</p>
+      <h1>Sé el pin verde cuando la afición elige tu partido</h1>
+      <p class="lead">La afición elige un partido en Match &amp; Bars y el mapa muestra quién lo pone. Los locales que lo confirman salen <strong>en verde y los primeros</strong>; el resto sale en gris, como «sin confirmar». Confirmar es gratis y se hace en 30 segundos.</p>
+      <div class="fb-compare" aria-label="Lo que ve la afición al elegir un partido">
+        <div class="fb-side">
+          <p class="fb-side-t">Confirmas el partido</p>
+          <div class="card mab-card st-green"><div class="mab-head"><h3>Tu local</h3><span class="mab-badge st-green">🟢 Confirmado</span></div><p class="meta">Pin verde · primero de la lista</p></div>
+        </div>
+        <div class="fb-side">
+          <p class="fb-side-t">No lo confirmas</p>
+          <div class="card mab-card st-grey"><div class="mab-head"><h3>Tu local</h3><span class="mab-badge st-grey">⚪ Bar deportivo</span></div><p class="meta">Pin gris · detrás de los confirmados</p><p class="mab-pending">Sin confirmar: pregúntale al local</p></div>
+        </div>
+      </div>
       <div class="fb-cta">
         <a class="fb-btn fb-btn-big" href="#confirm">Confirma tus partidos →</a>
         <a class="fb-btn ghost fb-btn-big" href="/es">Ver el mapa</a>
@@ -123,41 +139,39 @@
   </section>
 
   <section class="wrap" id="for-bars">
+    <div class="fb-box fb-quick" id="confirm">
+      <h2>Confirma en 30 segundos</h2>
+      <p class="muted">Sin cuenta. Dinos tu local y los partidos que pones; lo comprobamos y marcamos tu local en verde para esos partidos.</p>
+      <form id="fb-quick-form">
+        <input type="hidden" name="venue" />
+        <label>Nombre del local y ciudad <input type="text" name="bar_name" required maxlength="120" autocomplete="organization" placeholder="Nombre, ciudad" /></label>
+        <label>WhatsApp o email <span class="fb-opt">(solo para confirmarlo contigo, nunca se publica)</span> <input type="text" name="contact" required maxlength="120" autocomplete="email" /></label>
+        <label>Partidos que emites <span class="fb-opt">(opcional)</span> <textarea name="matches" rows="2" maxlength="500" placeholder="LaLiga, Champions League, Premier League este fin de semana…"></textarea></label>
+        <div class="fb-actions"><button type="submit" class="fb-btn fb-btn-big">Confirmar mis partidos</button> <a class="fb-btn fb-wa fb-btn-big" id="fb-wa" href="/api/whatsapp" target="_blank" rel="noopener">💬 O envíalo por WhatsApp</a></div>
+        <p class="fb-status" id="fb-quick-status" aria-live="polite"></p>
+      </form>
+    </div>
+
     <div class="fb-how">
       <h2>Cómo funciona</h2>
       <ol class="fb-steps">
         <li><strong>Los aficionados eligen un partido y una zona</strong> en el mapa: su ciudad, su barrio o cerca de mí.</li>
-        <li><strong>Los locales confirmados se ponen en verde y salen primero</strong> cuando los aficionados eligen un partido; el resto sigue en gris hasta que confirma.</li>
-        <li><strong>Tú confirmas en 30 segundos</strong>, sin cuenta: tu local y los partidos que emites.</li>
+        <li><strong>Los locales confirmados se ponen en verde y salen primero</strong>; los demás salen en gris hasta que confirman.</li>
+        <li><strong>Confirmas una vez por semana</strong>, aquí o por WhatsApp: tu local y los partidos que pones.</li>
       </ol>
       <div class="mab-legend map-legend-top fb-legend">
-        <span><span class="mab-dot" style="background:#3388ff"></span> Todos los locales (elige partido)</span>
-        <span><span class="mab-dot" style="background:#9a9a9a"></span> Sin confirmar todavía</span>
         <span><span class="mab-dot" style="background:#2ecc40"></span> Confirmado para el partido</span>
+        <span><span class="mab-dot" style="background:#9a9a9a"></span> Sin confirmar todavía</span>
       </div>
     </div>
 
     <div class="fb-gets">
       <h2>Qué gana tu local</h2>
       <ul>
-        <li>Los aficionados que buscan un partido concreto ven tu local en verde cuando lo pones.</li>
-        <li>Tu local sale primero en la lista y en el mapa en las búsquedas cercanas.</li>
-        <li>Una ficha gratuita con dirección, enlace al mapa e Instagram, en español e inglés.</li>
-        <li>Peñas: los aficionados de tu equipo encuentran dónde os reunís para ver cada partido.</li>
+        <li>Quien busca un partido concreto ve tu local en verde, por delante de los que no lo han confirmado.</li>
+        <li>Una ficha gratuita con dirección, enlace al mapa, web e Instagram, en inglés y en español.</li>
+        <li>Las peñas oficiales ya salen en verde siempre que juega su equipo. Avísanos si cambias de local o si también pones otros partidos.</li>
       </ul>
-    </div>
-
-    <div class="fb-box fb-quick" id="confirm">
-      <h2>Confirma en 30 segundos</h2>
-      <p class="muted">Sin cuenta. Dinos tu local y los partidos que emites, y lo marcamos en verde.</p>
-      <form id="fb-quick-form">
-        <input type="hidden" name="venue" />
-        <label>Nombre del local <input type="text" name="bar_name" required maxlength="120" autocomplete="organization" /></label>
-        <label>WhatsApp o email <input type="text" name="contact" required maxlength="120" autocomplete="email" /></label>
-        <label>Partidos que emites <span class="fb-opt">(opcional)</span> <textarea name="matches" rows="2" maxlength="500" placeholder="LaLiga, Champions League, Premier League este fin de semana…"></textarea></label>
-        <div class="fb-actions"><button type="submit" class="fb-btn fb-btn-big">Enviar</button> <a class="fb-btn fb-wa fb-btn-big" id="fb-wa" href="/api/whatsapp" target="_blank" rel="noopener">💬 O envíalo por WhatsApp</a></div>
-        <p class="fb-status" id="fb-quick-status" aria-live="polite"></p>
-      </form>
     </div>
 
     <details class="fb-account" id="fb-account">

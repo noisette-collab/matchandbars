@@ -23,7 +23,7 @@
   function updateWa() { wa.href = "/api/whatsapp?text=" + encodeURIComponent(message()); }
   form.addEventListener("input", updateWa);
   // GA4: the venue name and the contact are never sent, only how the bar got in touch
-  wa.addEventListener("click", () => M.track("submit_bar_confirmation", { method: "whatsapp", from_venue_card: !!venue }));
+  wa.addEventListener("click", () => M.track("submit_bar_confirmation", { method: "whatsapp_click", from_venue_card: !!venue }));
   updateWa();
 
   // Pre-fill the venue name from data/bars.json

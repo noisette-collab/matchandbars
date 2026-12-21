@@ -474,7 +474,7 @@
         const m = L.marker([v.lat, v.lng], { icon: iconFor(s), zIndexOffset: s === "green" ? 1000 : s === "blue" ? 500 : 0 });
         m.bindPopup(`<strong>${esc(v.name)}</strong><br>${v.barrio ? esc(v.barrio) + " · " : ""}${esc(v.address || v.city)}`
           + (v.approx ? `<br><em>${t("approx")}</em>` : ""));
-        m.on("popupopen", () => track("open_venue", { venue_state: s, city: v.city, venue_kind: v.kind, match_selected: !!(c && c.match) }));
+        m.on("popupopen", () => track("select_venue", { source: "map_pin", venue_name: String(v.name || "").slice(0, 100), venue_state: s, city: v.city, venue_kind: v.kind, match_selected: !!(c && c.match) }));
         layer.addLayer(m);
       });
       if (!fitted && pts.length) {
