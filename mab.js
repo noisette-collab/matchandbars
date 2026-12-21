@@ -1,11 +1,14 @@
 // Match & Bars: shared venue component (home, city, team, team-in-city and big-match pages).
 // - Groups the records of data/bars.json that share a physical bar ("venue" key) into one venue with all its badges.
-// - Three states, same everywhere (cards, legend and map pins):
-//     green  = confirmed: supporters club of a team in the selected match, a bar that confirmed that match
-//              (Supabase match_confirmations or "confirmedMatches" in bars.json) or a bar with a valid round
-//              confirmation (Supabase venue_confirmations, set from /admin-confirm, expires on its own)
-//     blue   = official supporters club / peña venue (default Leaflet pin)
-//     grey   = sports bar
+// - One colour rule, same everywhere (cards, legend, map pins and pin popups):
+//     no match selected  -> blue for every venue (default Leaflet pin)
+//     a match selected   -> green = confirmed for that match: supporters club (peña, penya, OLSC, official bar) of
+//                                   either team, a bar that announced it ("confirmedMatches" in bars.json), confirmed
+//                                   it in for-bars (Supabase match_confirmations) or has a valid round confirmation
+//                                   (Supabase venue_confirmations, set from /admin-confirm, expires on its own)
+//                           grey  = active venue with no confirmation recorded for that match (not "closed")
+//   Team pages use the team's next match as the selected match. The card still says whether a venue is a
+//   supporters club or a sports bar (v.kind), but that never changes the colour.
 // - Filter bar (type, sport, neighbourhood, search) with live counts, ordering and "show the remaining N".
 // - Map with marker clusters (Leaflet.markercluster when loaded).
 // Language comes from <html lang> ("es" on /es/ pages).
@@ -27,11 +30,20 @@
       map: "📍 Map", claim: "Run this venue? Confirm your matches →",
       near: "Use my location", nearest: "Nearest first", inView: "in this map view",
       clubOf: (team) => team, you: "You",
-      legendBlue: "All venues (pick a match)",
-      legendGray: "Not confirmed yet",
-      legendGreen: "Confirmed for the match",
+      legendBlue: "All venues: pick a match to see who is showing it",
+      legendGray: "Not confirmed for this match yet: ask before you go",
+      legendGreen: "Confirmed: supporters clubs and venues that announced it",
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
-      web: "Website", screens: (n) => n === 1 ? "1 screen" : n + " screens", approx: "approximate location", notConfirmed: "Not confirmed yet: check with the venue",
+      web: "Website", screens: (n) => n === 1 ? "1 screen" : n + " screens", approx: "approximate location",
+      notConfirmed: "⚠️ This venue has not confirmed the match yet. That does not mean it won't show it: check with them before you go.",
+      why: { club: "✅ Supporters club of a team in this match: they meet here when their team plays.", round: "✅ Confirmed by Match & Bars for this round (from the venue's Instagram or a message).",
+        venue: "✅ Confirmed by the venue on Match & Bars.", announced: "✅ Announced by the venue or the club on its website or social media." },
+      directions: "🧭 Directions", call: "📞 Call",
+      noGreen: (m) => `No venue here has confirmed ${m} yet. The grey ones are possible: ask before you go. Run a bar that is showing it?`,
+      noGreenCta: "Confirm it in 1 minute →",
+      nextMatch: (m, d) => `Colours for the next match: <strong>${m}</strong> (${d}). Green = confirmed, grey = not confirmed yet.`,
+      noMatchSoon: "No match in the next few weeks: every venue in blue.",
+      ctaMatch: (m, c) => `See every venue for ${m} in ${c} on the map`,
       ctaCity: (c) => `Pick a match and see who's showing it in ${c}`, ctaTeam: (t) => `See every ${t} club on the map`,
       ctaTeamCity: (t, c) => `${t} clubs and bars in ${c} on the map`, ctaSub: "Interactive map: choose a match and confirmed venues turn green"
     },
@@ -49,11 +61,20 @@
       map: "📍 Mapa", claim: "¿Gestionas este local? Confirma tus partidos →",
       near: "Usar mi ubicación", nearest: "Más cercanos primero", inView: "en esta vista del mapa",
       clubOf: (team) => team, you: "Tú",
-      legendBlue: "Todos los locales (elige partido)",
-      legendGray: "Sin confirmar todavía",
-      legendGreen: "Confirmado para el partido",
+      legendBlue: "Todos los locales: elige un partido para ver quién lo pone",
+      legendGray: "Sin confirmar para este partido: pregunta antes de ir",
+      legendGreen: "Confirmado: peñas y locales que lo anuncian",
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
-      web: "Web", screens: (n) => n === 1 ? "1 pantalla" : n + " pantallas", approx: "ubicación aproximada", notConfirmed: "Sin confirmar: pregúntale al local",
+      web: "Web", screens: (n) => n === 1 ? "1 pantalla" : n + " pantallas", approx: "ubicación aproximada",
+      notConfirmed: "⚠️ Este local aún no ha confirmado el partido. No quiere decir que no lo ponga: pregúntale antes de ir.",
+      why: { club: "✅ Peña de uno de los equipos: se reúne aquí cuando juega su equipo.", round: "✅ Confirmado por Match & Bars para esta jornada (desde el Instagram del local o un mensaje).",
+        venue: "✅ Confirmado por el propio local en Match & Bars.", announced: "✅ Anunciado por el local o la peña en su web o redes." },
+      directions: "🧭 Cómo llegar", call: "📞 Llamar",
+      noGreen: (m) => `Aquí aún ningún local ha confirmado el ${m}. Los grises son posibles: pregunta antes de ir. ¿Tienes un bar que lo pone?`,
+      noGreenCta: "Confírmalo en 1 minuto →",
+      nextMatch: (m, d) => `Colores para el próximo partido: <strong>${m}</strong> (${d}). Verde = confirmado, gris = sin confirmar todavía.`,
+      noMatchSoon: "No hay partido en las próximas semanas: todos los locales en azul.",
+      ctaMatch: (m, c) => `Ver todos los locales del ${m} en ${c}, en el mapa`,
       ctaCity: (c) => `Elige un partido y mira quién lo pone en ${c}`, ctaTeam: (t) => `Ver todas las peñas del ${t} en el mapa`,
       ctaTeamCity: (t, c) => `Peñas y bares del ${t} en ${c}, en el mapa`, ctaSub: "Mapa interactivo: elige un partido y los locales confirmados se ponen en verde"
     }
@@ -214,41 +235,29 @@
     )));
   }
 
+  // Why a venue is green for the selected match (first reason wins), or "" when it is not confirmed.
+  //   club     = supporters club of either team: always green when its team plays, announced or not
+  //   round    = confirmed by Match & Bars for this round (venue_confirmations, from the venue's Instagram or a message)
+  //   venue    = the venue confirmed the match itself in for-bars (match_confirmations)
+  //   announced = the venue or the club announced it on its website or social media (confirmedMatches in bars.json)
   // ctx: { match: { key, teams: [...], date, competition } } or {}
-  function isConfirmed(v, ctx) {
+  function confirmedBy(v, ctx) {
     const m = ctx && ctx.match;
-    if (m && m.key) {
-      if (v.records.some((b) => b.isPena && b.team && (m.teams || []).includes(b.team))) return true;
-      if (v.confirmedMatches.has(m.key)) return true;
-      if (v.records.some((b) => matchConf.has(m.key) && matchConf.get(m.key).has(b.id))) return true;
-      if (window.mabBarConfirmed && v.records.some((b) => window.mabBarConfirmed(b.id, m.key))) return true;
-      return roundFor(v, m).length > 0;
-    }
-    // Team pages: bars that announced (bars.json) or confirmed (Supabase) one of the team's upcoming matches
-    if (ctx && ctx.keys) {
-      for (const k of v.confirmedMatches) if (ctx.keys.has(k)) return true;
-      for (const k of ctx.keys) if (matchConf.has(k) && v.records.some((b) => matchConf.get(k).has(b.id))) return true;
-    }
-    return confirmedToday(v);
+    if (!m || !m.key) return "";
+    if (v.records.some((b) => b.isPena && b.team && (m.teams || []).includes(b.team))) return "club";
+    if (roundFor(v, m).length) return "round";
+    if (v.records.some((b) => matchConf.has(m.key) && matchConf.get(m.key).has(b.id))) return "venue";
+    if (v.confirmedMatches.has(m.key)) return "announced";
+    if (window.mabBarConfirmed && v.records.some((b) => window.mabBarConfirmed(b.id, m.key))) return "venue";
+    return "";
   }
-
-  // No match selected: a valid round confirmation, or a match announced/confirmed for today
-  function confirmedToday(v) {
-    if (roundFor(v, null).length) return true;
-    const d = today();
-    for (const k of v.confirmedMatches) if (k.slice(0, 10) === d) return true;
-    for (const [k, ids] of matchConf) if (k.slice(0, 10) === d && v.records.some((b) => ids.has(b.id))) return true;
-    return false;
-  }
+  const isConfirmed = (v, ctx) => !!confirmedBy(v, ctx);
 
   function state(v, ctx) {
-    // Home and city pages with no match selected: every venue blue, no green
-    if (!ctx || (!(ctx.match && ctx.match.key) && !ctx.keys)) return "blue";
-    if (isConfirmed(v, ctx)) return "green";
-    // With a match selected only green (confirmed / club of either team) or grey: other teams' clubs are not blue
-    if (ctx && ctx.match && ctx.match.key) return "grey";
-    // No match selected: every venue blue (the card says whether it is a club or a sports bar)
-    return "blue";
+    // No match selected (home, city pages, team pages with no upcoming match): every venue blue, no green
+    if (!(ctx && ctx.match && ctx.match.key)) return "blue";
+    // A match selected: only green (confirmed, or supporters club of either team) or grey (no confirmation recorded)
+    return isConfirmed(v, ctx) ? "green" : "grey";
   }
 
   // Approximate distance: "~350 m" under 1 km, "~1.2 km" under 10 km, "~14 km" beyond
@@ -279,10 +288,7 @@
     const where = (v.barrio ? `<strong>${esc(v.barrio)}</strong> · ` : "") + esc(v.address || v.city)
       + (v.approx ? ` <span class="mab-approx">(${t("approx")})</span>` : "");
     const note = opts.notes !== false && (LANG === "es" ? (v.notesEs || "") : v.notes);
-    // Data the venue gave in for-bars (approved by the admin) fills what bars.json lacks
-    const prof = v.records.map((b) => profiles.get(b.id)).find(Boolean) || {};
-    const web = v.web || (/^https:\/\//i.test(prof.website || "") ? prof.website : "");
-    const ig = v.instagram || igHandle(prof.instagram);
+    const prof = profileOf(v);
     if (prof.screens > 0) tags.push(`<span class="tag">📺 ${t("screens", prof.screens)}</span>`);
     return `
     <article class="card mab-card st-${st}" data-venue="${esc(v.key)}">
@@ -291,10 +297,38 @@
       ${tags.length ? `<div class="tags">${tags.join("")}</div>` : ""}
       ${clubs.length ? `<p class="mab-clubs">🛡️ ${t("clubsMeet")} ${clubs.join(" · ")}</p>` : ""}
       ${note ? `<p class="mab-note">${esc(note)}</p>` : ""}
-      ${st === "grey" && ctx && ctx.match && ctx.match.key ? `<p class="mab-pending">${t("notConfirmed")}</p>` : ""}
-      ${web || ig ? `<p class="mab-ig">${[web ? `<a href="${esc(web)}" target="_blank" rel="noopener">🌐 ${t("web")}</a>` : "", ig ? `<a href="${igUrl(ig)}" target="_blank" rel="noopener">@${esc(ig)}</a>` : ""].filter(Boolean).join(" · ")}</p>` : ""}
+      ${trust(v, st, ctx)}
+      ${actions(v, prof)}
       <p class="mab-claim"><a href="${link("for-bars")}?venue=${encodeURIComponent(v.slug)}">${t("claim")}</a></p>
     </article>`;
+  }
+
+  // Data the venue gave in for-bars (approved by the admin) fills what bars.json lacks
+  function profileOf(v) {
+    return v.records.map((b) => profiles.get(b.id)).find(Boolean) || {};
+  }
+
+  // Green: where the confirmation comes from. Grey: the venue has not confirmed the match (which is not "closed")
+  function trust(v, st, ctx) {
+    if (st === "green") { const why = confirmedBy(v, ctx); return why ? `<p class="mab-why">${t("why")[why]}</p>` : ""; }
+    if (st === "grey") return `<p class="mab-pending">${t("notConfirmed")}</p>`;
+    return "";
+  }
+
+  // Shortcuts: call (only with a phone number in the data), Instagram, website and directions
+  function actions(v, prof) {
+    prof = prof || profileOf(v);
+    const web = v.web || (/^https:\/\//i.test(prof.website || "") ? prof.website : "");
+    const ig = v.instagram || igHandle(prof.instagram);
+    const tel = String(v.records.map((b) => b.phone).find(Boolean) || "").replace(/[^\d+]/g, "");
+    const dest = v.lat != null ? v.lat + "," + v.lng : [v.name, v.address, v.city].filter(Boolean).join(" ");
+    const items = [
+      tel.length >= 6 ? `<a href="tel:${esc(tel)}" data-act="call">${t("call")}</a>` : "",
+      ig ? `<a href="${igUrl(ig)}" target="_blank" rel="noopener" data-act="instagram">📷 @${esc(ig)}</a>` : "",
+      web ? `<a href="${esc(web)}" target="_blank" rel="noopener" data-act="web">🌐 ${t("web")}</a>` : "",
+      `<a href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent(dest)}" target="_blank" rel="noopener" data-act="directions">${t("directions")}</a>`
+    ].filter(Boolean);
+    return `<p class="mab-actions">${items.join("")}</p>`;
   }
 
   // ---------- Ordering ----------
@@ -347,6 +381,7 @@
         </div>
         <p class="mab-count" id="${uid}-count" aria-live="polite"></p>
       </div>
+      <div class="mab-nogreen" id="${uid}-nogreen" hidden></div>
       <div class="grid mab-grid" id="${uid}-grid"></div>
       <p class="mab-more-wrap"><button type="button" class="mab-more" id="${uid}-more" hidden></button></p>`;
 
@@ -384,6 +419,14 @@
 
     function draw() {
       if (!(ctx.match && ctx.match.key)) st.type = "all";
+      // A match with no green venue here: say so, keep the nearest grey options and invite the bars to confirm
+      const ng = $(`#${uid}-nogreen`), m = ctx.match;
+      ng.hidden = !(m && m.key) || venues.some((v) => matchesBase(v) && (!st.view || st.view.inside(v)) && state(v, ctx) === "green");
+      if (!ng.hidden) {
+        const label = m.label || (m.teams || []).join(" vs ");
+        ng.innerHTML = `<p>${esc(t("noGreen", label))} <a href="${link("for-bars")}" data-cta="confirm-match">${t("noGreenCta")}</a></p>`;
+        if (st.type === "confirmed") st.type = "all";
+      }
       const all = venues.filter((v) => matchesBase(v) && typeOk(v, st.type));
       const from = st.from || (st.view && st.view.centre);
       const list = order(st.view ? all.filter(st.view.inside) : all, ctx, from, opts.orderBy, opts.featured, !!from);
@@ -434,16 +477,28 @@
 
   // ---------- Map ----------
   let icons = null;
-  function pin(color) {
+  function pin(color, k) {
+    k = k || 1;
+    const r = (n) => Math.round(n * k);
     return L.icon({
       iconUrl: "https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-2x-" + color + ".png",
       shadowUrl: "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-shadow.png",
-      iconSize: [25, 41], iconAnchor: [12, 41], popupAnchor: [1, -34], shadowSize: [41, 41]
+      iconSize: [r(25), r(41)], iconAnchor: [r(12), r(41)], popupAnchor: [1, -r(34)], shadowSize: [r(41), r(41)]
     });
   }
   function iconFor(st) {
-    if (!icons) icons = { green: pin("green"), grey: pin("grey"), blue: new L.Icon.Default() };
+    if (!icons) icons = { green: pin("green", 1.2), grey: pin("grey", 0.85), blue: new L.Icon.Default() };
     return icons[st];
+  }
+
+  // Pin popup: a short venue card with its state, where the confirmation comes from (green) or the
+  // "not confirmed yet" notice (grey), and the shortcuts (call, Instagram, website, directions)
+  function popup(v, st, ctx) {
+    const pena = v.kind === "pena";
+    const badge = st === "green" ? t("badgeConfirmed") : st === "grey" ? t(pena ? "badgePenaGrey" : "badgeBar") : t(pena ? "badgePena" : "badgeBarBlue");
+    return `<div class="mab-pop st-${st}" data-state="${st}"><div><strong>${esc(v.name)}</strong> <span class="mab-badge st-${st}">${badge}</span></div>`
+      + `<div class="mab-pop-addr">${v.barrio ? esc(v.barrio) + " · " : ""}${esc(v.address || v.city)}${v.approx ? ` <em>(${t("approx")})</em>` : ""}</div>`
+      + trust(v, st, ctx) + actions(v) + `</div>`;
   }
 
   // Base map: OpenStreetMap. Stadia Maps was removed because, with the domain not
@@ -465,15 +520,20 @@
       ? L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 45, spiderfyOnMaxZoom: true })
       : L.layerGroup();
     layer.addTo(map);
-    let fitted = false;
+    let fitted = false, drawn = "";
     function update(list, c) {
-      layer.clearLayers();
       const pts = list.filter((v) => v.lat != null);
+      // The list redraws on every map move: keep the markers (and an open popup, whose auto-pan moves the map)
+      // when neither the venues nor their colours changed
+      const sig = ((c && c.match && c.match.key) || "") + "#" + pts.map((v) => v.key + ":" + state(v, c)).join("|");
+      if (sig === drawn) return;
+      drawn = sig;
+      layer.clearLayers();
       pts.forEach((v) => {
         const s = state(v, c);
-        const m = L.marker([v.lat, v.lng], { icon: iconFor(s), zIndexOffset: s === "green" ? 1000 : s === "blue" ? 500 : 0 });
-        m.bindPopup(`<strong>${esc(v.name)}</strong><br>${v.barrio ? esc(v.barrio) + " · " : ""}${esc(v.address || v.city)}`
-          + (v.approx ? `<br><em>${t("approx")}</em>` : ""));
+        // Green pins stand out (bigger, on top); grey ones step back (smaller, translucent)
+        const m = L.marker([v.lat, v.lng], { icon: iconFor(s), zIndexOffset: s === "green" ? 1000 : s === "blue" ? 500 : 0, opacity: s === "grey" ? 0.75 : 1 });
+        m.bindPopup(() => popup(v, s, c), { maxWidth: 280 });
         m.on("popupopen", () => track("open_venue", { venue_state: s, city: v.city, venue_kind: v.kind, match_selected: !!(c && c.match) }));
         layer.addLayer(m);
       });
@@ -525,10 +585,15 @@
     return `<a class="map-cta" href="${esc(mapHref(params))}" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>${esc(text)}</strong><small>${t("ctaSub")}</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>`;
   }
 
-  function legend() {
-    const dot = (c) => `<span class="mab-dot" style="background:${c}"></span>`;
-    return `<div class="mab-legend">${dot("#3388ff")} ${t("legendBlue")} ${dot("#9a9a9a")} ${t("legendGray")} ${dot("#2ecc40")} ${t("legendGreen")}</div>`;
+  // Legend for the current state: no match = blue only; a match = green and grey only (never a fourth colour).
+  // inner = true returns only the items (the home keeps its own #map-legend box)
+  function legend(ctx, inner) {
+    const item = (c, k) => `<span><span class="mab-dot" style="background:${c}"></span> ${esc(t(k))}</span>`;
+    const items = ctx && ctx.match && ctx.match.key
+      ? item("#2ecc40", "legendGreen") + item("#9a9a9a", "legendGray")
+      : item("#3388ff", "legendBlue");
+    return inner ? items : `<div class="mab-legend">${items}</div>`;
   }
 
-  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, track, link, esc, mapHref, mapCta, norm, km, groupVenues, loadConfirmations, isConfirmed, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
+  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, track, link, esc, mapHref, mapCta, norm, km, groupVenues, loadConfirmations, isConfirmed, confirmedBy, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
 })();

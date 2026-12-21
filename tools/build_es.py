@@ -217,7 +217,7 @@ def team_city_es(text, info, bars):
     body = (f'\n      <h2>Aficionados del {html.escape(label)} en {html.escape(cn)}</h2>'
             f'\n      <p>{intro}</p>'
             f'\n      <p>Debajo tienes sus locales en el mapa, los próximos partidos del {html.escape(label)} y otros bares deportivos de {html.escape(cn)}. '
-            f'Confirma siempre el partido con la peña o el local antes de ir. ¿Quieres que salga tu peña o tu bar? <a href="for-bars.html">Escríbenos aquí</a>.</p>\n    ')
+            f'En el mapa, las peñas del {html.escape(label)} salen siempre en verde cuando juega su equipo, igual que los bares que han confirmado el partido. Solo los locales en gris están sin confirmar: pregúntales antes de ir. ¿Quieres que salga tu peña o tu bar? <a href="for-bars.html">Escríbenos aquí</a>.</p>\n    ')
     text = text[:m.start()] + "<!--es-->" + text[m.start():m.end(1)] + hero + m.group(2) + body + m.group(3) + "<!--/es-->" + text[m.end():]
     return text, title, desc
 

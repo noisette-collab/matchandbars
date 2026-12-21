@@ -1,6 +1,6 @@
 // Match & Bars: city and team pages fed from data/bars.json and data/fixtures.json, drawn with the shared
-// venue component in mab.js (one card per physical bar, 3 states: blue = official club, grey = sports bar,
-// green = confirmed). Load mab.js before this file.
+// venue component in mab.js (one card per physical bar; colours: blue with no match, green / grey for a match;
+// team pages use the team's next match). Load mab.js before this file.
 // City page: <section id="mab-places" data-city="Madrid"></section>
 // Team page: <section id="mab-places" data-team="Everton" data-label="Everton"></section>
 // Team in a city: <section id="mab-places" data-team="Arsenal" data-label="Arsenal" data-city="London"></section> (pages listed in data/team-city.json)
@@ -31,7 +31,6 @@
     en: {
       bigMatches: "Big matches: where to watch",
       allIn: (c) => `All sports bars and supporters clubs in ${c}`,
-      openMap: (c) => `Open ${c} on the full map`,
       matchesWeek: (c) => `Matches this week in ${c}`,
       clubsIn: (c) => `Supporters clubs in ${c}`,
       nextMatches: (l) => `Next ${l} matches`,
@@ -53,7 +52,6 @@
     es: {
       bigMatches: "Grandes partidos: dónde verlos",
       allIn: (c) => `Todos los bares deportivos y peñas de ${c}`,
-      openMap: (c) => `Abrir ${c} en el mapa completo`,
       matchesWeek: (c) => `Partidos de esta semana en ${c}`,
       clubsIn: (c) => `Peñas y supporters clubs en ${c}`,
       nextMatches: (l) => `Próximos partidos del ${l}`,
@@ -189,9 +187,21 @@
     document.head.appendChild(s);
   }
 
-  // Context for "bars that announced one of these matches" (team pages): green for those bars only
-  function keysCtx(matches) {
-    return { keys: new Set(matches.map(m => m.date + "|" + m.home + "|" + m.away)) };
+  // Team pages: the colours follow the team's next match (same rule as a match picked on the map): green for the
+  // team's supporters clubs (always, announced or not) and the venues confirmed for it, grey for the rest.
+  // With no upcoming match, every venue stays blue.
+  function nextMatchCtx(matches, team) {
+    const m = matches[0];
+    if (!m) return {};
+    const names = FIXTURE_NAMES[team] || [team];
+    const teams = [m.home, m.away].map(x => names.includes(x) ? team : x);
+    return { match: { key: m.date + "|" + m.home + "|" + m.away, teams, date: m.date, competition: m.competition || "", label: m.home + " vs " + m.away }, fixture: m };
+  }
+
+  // Line above the map of team pages: which match the colours refer to, with the legend for it
+  function nextMatchNote(ctx) {
+    const m = ctx.fixture;
+    return `<p class="mab-next">${m ? M.t("nextMatch", esc(ctx.match.label), esc(niceDate(m.date))) : esc(M.t("noMatchSoon"))}</p>`;
   }
 
   function mapAndList(box, venues, ctx, listOpts) {
@@ -216,14 +226,13 @@
       const venues = M.groupVenues(records);
       const teams = [...new Set(records.filter(b => b.isPena && b.team).map(b => b.team))];
       const matches = upcoming(fixtures, m => m.highlight || teams.includes(m.home) || teams.includes(m.away), 7).slice(0, 8);
-      const cityLink = (LANG === "es" ? "/es?city=" : "/?city=") + encodeURIComponent(city);
       box.innerHTML = `
         ${M.mapCta({ city }, M.t("ctaCity", cityName(city)))}
         <div class="section-head"><h2>${tx("allIn", esc(cityName(city)))}</h2><p>${venues.length}</p></div>
         <div id="mab-map" class="map"></div>
         ${M.legend()}
         <div id="mab-list"></div>
-        <p><a href="${cityLink}">${tx("openMap", esc(cityName(city)))}</a></p>
+        ${M.mapCta({ city }, M.t("ctaCity", cityName(city)))}
         ${matchPageChips(matchPages, x => x.city === city, false)}
         ${matches.length ? `<h2>${tx("matchesWeek", esc(cityName(city)))}</h2>${matchList(matches, city)}` : ""}
         ${teams.length ? `<h2>${tx("clubsIn", esc(cityName(city)))}</h2>
@@ -245,18 +254,21 @@
       const names = FIXTURE_NAMES[team] || [team];
       const teamMatches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21);
       const matches = teamMatches.slice(0, 5);
+      const ctx = nextMatchCtx(teamMatches, team);
       const cities = [...new Set(records.map(b => b.city))].filter(c => CITY_PAGES[c]);
       box.innerHTML = `
-        ${M.mapCta({ team }, M.t("ctaTeam", label))}
+        ${M.mapCta({ team, match: ctx.match && ctx.match.key }, M.t("ctaTeam", label))}
         ${teamCityChips(teamCity, team, label)}
         ${matchPageChips(matchPages, x => (x.teams || []).includes(team), true)}
         ${matches.length ? `<h2>${tx("nextMatches", esc(label))}</h2>${matchList(matches, "")}` : ""}
         <div class="section-head"><h2>${tx("clubsOf", esc(label), clubWord(team))}</h2><p>${venues.length}</p></div>
+        ${nextMatchNote(ctx)}
         <div id="mab-map" class="map"></div>
-        ${M.legend()}
+        ${M.legend(ctx)}
         <div id="mab-list"></div>
+        ${M.mapCta({ team, match: ctx.match && ctx.match.key }, M.t("ctaTeam", label))}
         ${cities.length ? `<p>${tx("cityGuides")}${cities.map(c => `<a href="${M.link(CITY_PAGES[c])}">${esc(cityName(c))}</a>`).join(" · ")}</p>` : ""}`;
-      mapAndList(box, venues, keysCtx(teamMatches), { pageSize: 24, types: false });
+      mapAndList(box, venues, ctx, { pageSize: 24, types: false });
       addJsonLd(label + " " + clubWord(team), venues);
     }).catch(() => {});
   }
@@ -287,7 +299,7 @@
       const names = FIXTURE_NAMES[team] || [team];
       const teamMatches = upcoming(fixtures, m => names.includes(m.home) || names.includes(m.away), 21);
       const matches = teamMatches.slice(0, 5);
-      const ctx = keysCtx(teamMatches);
+      const ctx = nextMatchCtx(teamMatches, team);
       const all = M.groupVenues(bars.filter(b => b.city === city));
       const clubKeys = new Set(clubRecs.map(b => b.venue || b.id));
       const clubs = all.filter(v => clubKeys.has(v.key));
@@ -298,17 +310,19 @@
       const teamPage = M.TEAM_PAGES[team], cityPage = CITY_PAGES[city];
       const allLink = cityPage ? M.link(cityPage) : (LANG === "es" ? "/es?city=" : "/?city=") + encodeURIComponent(city);
       box.innerHTML = `
-        ${M.mapCta({ city, team }, M.t("ctaTeamCity", label, cityName(city)))}
+        ${M.mapCta({ city, team, match: ctx.match && ctx.match.key }, M.t("ctaTeamCity", label, cityName(city)))}
         ${matchPageChips(matchPages, x => x.city === city && (x.teams || []).includes(team), false)}
         ${matches.length ? `<h2>${tx("nextMatches", esc(label))}</h2>${matchList(matches, city)}` : ""}
         <div class="section-head"><h2>${tx("clubsOfIn", esc(label), clubWord(team), esc(cityName(city)))}</h2><p>${clubs.length}</p></div>
+        ${nextMatchNote(ctx)}
         <div id="mab-map" class="map"></div>
-        ${M.legend()}
+        ${M.legend(ctx)}
         <div class="grid">${clubs.map(v => M.card(v, ctx)).join("")}</div>
         ${others.length ? `<div class="section-head"><h2>${tx("barsNear", esc(label), esc(cityName(city)))}</h2><p>${tx("xOfY", shown.length, others.length)}</p></div>
         <div class="grid">${shown.map(v => M.card(v, ctx)).join("")}</div>
         ${others.length > shown.length ? `<p><a href="${allLink}">${tx("seeAll", others.length, esc(cityName(city)))}</a></p>` : ""}` : ""}
         <p>${teamPage ? `<a href="${M.link(teamPage)}">${tx("allClubs", esc(label), clubWord(team))}</a>` : ""}${teamPage && cityPage ? " · " : ""}${cityPage ? `<a href="${M.link(cityPage)}">${tx("barsIn", esc(cityName(city)))}</a>` : ""}</p>
+        ${M.mapCta({ city, team, match: ctx.match && ctx.match.key }, M.t("ctaTeamCity", label, cityName(city)))}
         ${teamCityLinks(teamCity.filter(x => x.city !== city), team, label)}
         ${otherFans(teamCity, team, city)}`;
       M.loadCluster().then(() => M.drawMap(box.querySelector("#mab-map"), clubs.concat(others), ctx));
@@ -327,6 +341,8 @@
       const rest = M.order(venues.filter(v => M.state(v, ctx) !== "green"), ctx).slice(0, 12);
       const mapEl = document.getElementById("mab-map");
       if (mapEl && !mapEl.nextElementSibling?.classList?.contains("mab-legend")) mapEl.insertAdjacentHTML("afterend", M.legend(ctx));
+      // Straight to the home map with this match and city already selected (every venue in the city, green and grey)
+      if (mapEl && !box.querySelector(".map-cta")) mapEl.insertAdjacentHTML("beforebegin", M.mapCta({ city, match: key }, M.t("ctaMatch", key.split("|").slice(1).join(" vs "), city)));
       M.loadCluster().then(() => M.drawMap(mapEl, greens.concat(rest), ctx));
     }).catch(() => {});
   }

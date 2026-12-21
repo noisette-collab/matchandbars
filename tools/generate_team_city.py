@@ -118,7 +118,7 @@ TEMPLATE = """<!DOCTYPE html>
     <div class="intro">
       <h2>{label} fans in {city}</h2>
       <p>{intro}</p>
-      <p>Below you will find their meeting venues on the map, the next {label} matches and other sports bars in {city}. Always confirm the match with the club or the venue before you go. Want your club listed? <a href="for-bars.html">Add it here</a>.</p>
+      <p>Below you will find their meeting venues on the map, the next {label} matches and other sports bars in {city}. On the map, {label} supporters clubs are always green when {label} play, and so are the bars that have confirmed the match. Only the venues in grey are not confirmed yet: ask them before you go. Want your club listed? <a href="for-bars.html">Add it here</a>.</p>
     </div>
   </section>
   <section class="wrap" id="mab-places" data-team="{team}" data-label="{label}" data-city="{city}"></section>

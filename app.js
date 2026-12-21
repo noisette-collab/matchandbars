@@ -3,9 +3,9 @@
 // 3-colour legend on top) → one list of cards synced with the map (12-18 cards + "see more") → explorer, bars banner.
 // Start: the map opens around the visitor (GPS if already allowed, else the approximate city from /api/geo, no prompt)
 // and the list goes nearest first with the distance on each card; with a match selected, 🟢 confirmed first, then ⚪.
-// Without any location: 🟢 confirmed, featured, 🔵 official clubs, ⚪ sports bars.
-// Colours (mab.js): blue = official supporters club, grey = sports bar, green = confirmed for the selected match
-// or with a valid round confirmation. Picking a match turns green the clubs of both teams and the bars that confirmed it.
+// Without any location: featured first, then the rest (all 🔵 until a match is picked).
+// Colours (mab.js › state()): no match selected = every venue blue; a match selected = green (supporters clubs of
+// both teams and the venues confirmed for it) or grey (no confirmation recorded yet). The legend follows (#map-legend).
 (function () {
   const M = window.MAB;
   const LANG = M.LANG;
@@ -137,6 +137,8 @@
   function render(refit) {
     const items = pool();
     $("list-title").textContent = title();
+    const lg = $("map-legend");
+    if (lg) lg.innerHTML = M.legend(ctx, true);
     // The featured cards written in the HTML (for search engines and visitors without JavaScript) leave the page
     // as soon as the real list is drawn, so only one list is ever shown under the map
     const fixed = $("home-featured");
