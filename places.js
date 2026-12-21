@@ -209,7 +209,12 @@
     const listEl = box.querySelector("#mab-list");
     let mapApi = null;
     const list = M.mountList(listEl, venues, Object.assign({ ctx }, listOpts || {}, {
-      onChange: (shown, c) => { if (mapApi) mapApi.update(shown, c); },
+      onChange: (shown, c) => {
+        if (mapApi) mapApi.update(shown, c);
+        // City pages: the legend follows the "Confirmed this round" filter
+        const lg = box.querySelector(".mab-legend");
+        if (lg && !(c.match && c.match.key)) lg.outerHTML = M.legend(c);
+      },
       onLocate: (p) => { if (mapApi) { mapApi.you(p[0], p[1]); mapApi.map.setView(p, 13); } }
     }));
     M.loadCluster().then(() => {
@@ -241,7 +246,7 @@
             const href = tc ? M.link(tc.page) : (M.TEAM_PAGES[t] ? M.link(M.TEAM_PAGES[t]) : "");
             return href ? `<a href="${href}">${esc(t)}</a>` : esc(t);
           }).join(" · ")}</p>` : ""}`;
-      mapAndList(box, venues, {}, { pageSize: 18 });
+      mapAndList(box, venues, { round: M.roundOf(fixtures) }, { pageSize: 18 });
       addJsonLd(tx("ldCity", city), venues);
     }).catch(() => {});
   }

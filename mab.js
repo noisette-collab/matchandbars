@@ -7,6 +7,9 @@
 //                                   it in for-bars (Supabase match_confirmations) or has a valid round confirmation
 //                                   (Supabase venue_confirmations, set from /admin-confirm, expires on its own)
 //                           grey  = active venue with no confirmation recorded for that match (not "closed")
+//     no match selected + filter "Confirmed this round" (ctx.round from roundOf(), ctx.roundOn while the filter is on)
+//                        -> green = confirmed for at least one match of the current round (same rule, match by match);
+//                           the rest are hidden by the filter. The card and the pin popup list those matches.
 //   Team pages use the team's next match as the selected match. The card still says whether a venue is a
 //   supporters club or a sports bar (v.kind), but that never changes the colour.
 // - Filter bar (type, sport, neighbourhood, search) with live counts, ordering and "show the remaining N".
@@ -20,7 +23,7 @@
       confirmed: "Confirmed", pena: "Official club", bar: "Sports bar",
       badgeConfirmed: "🟢 Confirmed", badgePena: "🔵 Official club", badgeBar: "⚪ Sports bar", badgeBarBlue: "🔵 Sports bar", badgePenaGrey: "⚪ Official club",
       tagBar: "🍺 Sports bar", clubsMeet: "Supporters clubs that meet here:",
-      all: "All", onlyGreen: "🟢 Only green",
+      all: "All", onlyGreen: "🟢 Only green", roundGreen: "🟢 Confirmed this round",
       sports: { football: "⚽ Football", nfl: "🏈 NFL", rugby: "🏉 Rugby", nba: "🏀 NBA" },
       sportName: { football: "Football", nfl: "NFL", rugby: "Rugby", nba: "NBA", cricket: "Cricket", tennis: "Tennis", f1: "F1", boxing: "Boxing", golf: "Golf", darts: "Darts", "ice hockey": "Ice hockey" },
       anyArea: "All neighbourhoods", searchPh: "Search by name or street…",
@@ -33,6 +36,8 @@
       legendBlue: "All venues: pick a match to see who is showing it",
       legendGray: "Not confirmed for this match yet: ask before you go",
       legendGreen: "Confirmed: supporters clubs and venues that announced it",
+      legendRound: "Confirmed for at least one match this round: zoom out to see nearby areas",
+      roundWhy: "✅ Confirmed this round:", roundAny: "✅ Confirmed by Match & Bars for this round.", roundMore: (n) => `and ${n} more`,
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
       web: "Website", screens: (n) => n === 1 ? "1 screen" : n + " screens", approx: "approximate location",
       notConfirmed: "⚠️ This venue has not confirmed the match yet. That does not mean it won't show it: check with them before you go.",
@@ -51,7 +56,7 @@
       confirmed: "Confirmado", pena: "Peña oficial", bar: "Bar deportivo",
       badgeConfirmed: "🟢 Confirmado", badgePena: "🔵 Peña oficial", badgeBar: "⚪ Bar deportivo", badgeBarBlue: "🔵 Bar deportivo", badgePenaGrey: "⚪ Peña oficial",
       tagBar: "🍺 Bar deportivo", clubsMeet: "Peñas que se reúnen aquí:",
-      all: "Todos", onlyGreen: "🟢 Solo verdes",
+      all: "Todos", onlyGreen: "🟢 Solo verdes", roundGreen: "🟢 Confirmados esta jornada",
       sports: { football: "⚽ Fútbol", nfl: "🏈 NFL", rugby: "🏉 Rugby", nba: "🏀 NBA" },
       sportName: { football: "Fútbol", nfl: "NFL", rugby: "Rugby", nba: "NBA", cricket: "Críquet", tennis: "Tenis", f1: "F1", boxing: "Boxeo", golf: "Golf", darts: "Dardos", "ice hockey": "Hockey sobre hielo" },
       anyArea: "Todos los barrios", searchPh: "Busca por nombre o calle…",
@@ -64,6 +69,8 @@
       legendBlue: "Todos los locales: elige un partido para ver quién lo pone",
       legendGray: "Sin confirmar para este partido: pregunta antes de ir",
       legendGreen: "Confirmado: peñas y locales que lo anuncian",
+      legendRound: "Confirmado para al menos un partido de esta jornada: aleja el mapa para ver zonas cercanas",
+      roundWhy: "✅ Confirmado esta jornada:", roundAny: "✅ Confirmado por Match & Bars para esta jornada.", roundMore: (n) => `y ${n} más`,
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
       web: "Web", screens: (n) => n === 1 ? "1 pantalla" : n + " pantallas", approx: "ubicación aproximada",
       notConfirmed: "⚠️ Este local aún no ha confirmado el partido. No quiere decir que no lo ponga: pregúntale antes de ir.",
@@ -253,7 +260,64 @@
   }
   const isConfirmed = (v, ctx) => !!confirmedBy(v, ctx);
 
+  // ---------- Current round (no match selected) ----------
+  // Same round as the coverage counter and the round confirmations: weekend Fri–Sun or midweek Mon–Thu, Madrid time.
+  // Team names of data/fixtures.json -> "team" of bars.json (same table as tools/generate_match_pages.py › ALIASES)
+  const TEAM_ALIASES = {
+    "FC Barcelona": "Barcelona", "Barça": "Barcelona", "Real Madrid CF": "Real Madrid",
+    "Atletico Madrid": "Atlético Madrid", "Atlético de Madrid": "Atlético Madrid", "Atletico de Madrid": "Atlético Madrid",
+    "Man United": "Manchester United", "Man Utd": "Manchester United", "Man City": "Manchester City",
+    "Bayern München": "Bayern", "Bayern Munich": "Bayern", "Dortmund": "Borussia Dortmund",
+    "PSG": "Paris Saint-Germain", "Roma": "AS Roma", "Leeds": "Leeds United", "Athletic": "Athletic Club",
+    "Betis": "Real Betis", "Boca": "Boca Juniors", "River": "River Plate", "Spurs": "Tottenham",
+    "Inter Milan": "Inter", "Internazionale": "Inter", "Milan": "AC Milan"
+  };
+  function madridToday() {
+    try { return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid" }).format(new Date()); } catch (e) { return today(); }
+  }
+  // { from, to, matches: [{ key, teams, date, time, competition, label }] }: the round's matches from today on
+  function roundOf(fixtures) {
+    const d = madridToday(), day = new Date(d + "T12:00:00Z");
+    const wd = (day.getUTCDay() + 6) % 7; // Monday 0 … Sunday 6
+    const start = new Date(day.getTime() - (wd >= 4 ? wd - 4 : wd) * 864e5);
+    const to = new Date(start.getTime() + (wd >= 4 ? 2 : 3) * 864e5).toISOString().slice(0, 10);
+    const seen = new Set(), matches = [];
+    const all = [...((fixtures && fixtures.highlights) || [])];
+    ((fixtures && fixtures.competitions) || []).forEach((c) => (c.matches || []).forEach((m) => all.push(Object.assign({ competition: c.name }, m))));
+    all.forEach((m) => {
+      const key = m.date + "|" + m.home + "|" + m.away;
+      if (!m.date || m.date < d || m.date > to || seen.has(key)) return;
+      seen.add(key);
+      matches.push({ key, teams: [m.home, m.away].map((x) => TEAM_ALIASES[x] || x), date: m.date, time: m.time || "", competition: m.competition || "", label: m.home + " vs " + m.away });
+    });
+    matches.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+    return { from: d, to, matches, cache: new Map() };
+  }
+  // Matches of the round a venue is confirmed for (same rule as a picked match); [] when none
+  function roundMatches(v, round) {
+    if (!round) return [];
+    if (!round.cache.has(v.key)) round.cache.set(v.key, round.matches.filter((m) => confirmedBy(v, { match: m })));
+    return round.cache.get(v.key);
+  }
+  // A round confirmation from /admin-confirm with no match of data/fixtures.json in it still counts as green
+  const roundGreen = (v, round) => !!round && (roundMatches(v, round).length > 0 || roundFor(v, null).length > 0);
+  function matchWhen(m) {
+    const d = new Date(m.date + "T" + (m.time || "12:00") + ":00Z");
+    if (isNaN(d)) return m.date;
+    const o = m.time ? { weekday: "short", hour: "2-digit", minute: "2-digit" } : { weekday: "short", day: "numeric" };
+    return d.toLocaleString(LANG === "es" ? "es-ES" : "en-GB", o);
+  }
+  function roundWhy(v, round) {
+    const ms = roundMatches(v, round);
+    if (!ms.length) return `<p class="mab-why">${t("roundAny")}</p>`;
+    const shown = ms.slice(0, 4).map((m) => `${esc(m.label)} <span class="mab-when">(${esc(matchWhen(m))})</span>`);
+    if (ms.length > 4) shown.push(esc(t("roundMore", ms.length - 4)));
+    return `<p class="mab-why">${t("roundWhy")} ${shown.join(" · ")}</p>`;
+  }
+
   function state(v, ctx) {
+    // No match selected, filter "Confirmed this round" on: green for the venues confirmed for one of its matches
+    if (!(ctx && ctx.match && ctx.match.key) && ctx && ctx.roundOn) return roundGreen(v, ctx.round) ? "green" : "blue";
     // No match selected (home, city pages, team pages with no upcoming match): every venue blue, no green
     if (!(ctx && ctx.match && ctx.match.key)) return "blue";
     // A match selected: only green (confirmed, or supporters club of either team) or grey (no confirmation recorded)
@@ -310,6 +374,7 @@
 
   // Green: where the confirmation comes from. Grey: the venue has not confirmed the match (which is not "closed")
   function trust(v, st, ctx) {
+    if (st === "green" && !(ctx && ctx.match && ctx.match.key)) return ctx && ctx.roundOn ? roundWhy(v, ctx.round) : "";
     if (st === "green") { const why = confirmedBy(v, ctx); return why ? `<p class="mab-why">${t("why")[why]}</p>` : ""; }
     if (st === "grey") return `<p class="mab-pending">${t("notConfirmed")}</p>`;
     return "";
@@ -365,7 +430,8 @@
     opts = opts || {};
     const pageSize = opts.pageSize || 18;
     // view: { inside(v), centre } when the list follows the map (home): only the venues in view, nearest to the centre first
-    const st = { type: "all", sport: "", area: "", q: "", limit: pageSize, from: null, view: null };
+    // opts.type: the type filter to start with (the home keeps it when the list is mounted again); opts.onType(type) on a change
+    const st = { type: opts.type || "all", sport: "", area: "", q: "", limit: pageSize, from: null, view: null };
     let ctx = opts.ctx || {};
     const sportsPresent = ["football", "nfl", "rugby", "nba"].filter((s) => venues.some((v) => v.sports.has(s)));
     const areas = [...new Set(venues.map((v) => v.barrio).filter(Boolean))].sort((a, b) => a.localeCompare(b));
@@ -396,12 +462,14 @@
       }
       return true;
     };
-    const typeOk = (v, type) => type === "all" || (type === "confirmed" ? state(v, ctx) === "green" : type === "bar" ? v.hasBar : v.kind === "pena");
+    const typeOk = (v, type) => type === "all" || (type === "round" ? roundGreen(v, ctx.round) : type === "confirmed" ? state(v, ctx) === "green" : type === "bar" ? v.hasBar : v.kind === "pena");
 
     function chips() {
       const base = venues.filter((v) => matchesBase(v));
-      // Colours already say club / bar / confirmed: the only type filter is "Only green", once a match is selected
-      const types = ctx.match && ctx.match.key ? [["all", t("all")], ["confirmed", t("onlyGreen")]] : [];
+      // Colours already say club / bar / confirmed: the only type filter is "Only green" once a match is selected,
+      // and "Confirmed this round" with no match selected (when the page gives the round and it has matches)
+      const types = ctx.match && ctx.match.key ? [["all", t("all")], ["confirmed", t("onlyGreen")]]
+        : ctx.round && ctx.round.matches.length ? [["all", t("all")], ["round", t("roundGreen")]] : [];
       const tbox = $('[data-f="type"]');
       if (tbox) tbox.hidden = !types.length;
       if (tbox) tbox.innerHTML = types.map(([k, label]) => {
@@ -419,7 +487,10 @@
     }
 
     function draw() {
-      if (!(ctx.match && ctx.match.key)) st.type = "all";
+      const hasMatch = !!(ctx.match && ctx.match.key);
+      if (hasMatch ? st.type === "round" : st.type !== "round" || !ctx.round) st.type = "all";
+      // With "Confirmed this round" on, the cards, the pins and the legend use the round's green
+      const c = st.type === "round" ? Object.assign({}, ctx, { roundOn: true }) : ctx;
       // A match with no green venue here: say so, keep the nearest grey options and invite the bars to confirm
       const ng = $(`#${uid}-nogreen`), m = ctx.match;
       ng.hidden = !(m && m.key) || venues.some((v) => matchesBase(v) && (!st.view || st.view.inside(v)) && state(v, ctx) === "green");
@@ -430,16 +501,16 @@
       }
       const all = venues.filter((v) => matchesBase(v) && typeOk(v, st.type));
       const from = st.from || (st.view && st.view.centre);
-      const list = order(st.view ? all.filter(st.view.inside) : all, ctx, from, opts.orderBy, opts.featured, !!from);
+      const list = order(st.view ? all.filter(st.view.inside) : all, c, from, opts.orderBy, opts.featured, !!from);
       if (!st.from) list.forEach((v) => { v.near = null; }); // distances on the cards only from the visitor's own location
       chips();
       $(`#${uid}-count`).textContent = t("count", list.length) + (st.view ? " " + t("inView") : "") + (from ? " · " + t("nearest") : "");
-      $(`#${uid}-grid`).innerHTML = list.length ? list.slice(0, st.limit).map((v) => card(v, ctx, opts)).join("") : `<p class="mab-none">${t("none")}</p>`;
+      $(`#${uid}-grid`).innerHTML = list.length ? list.slice(0, st.limit).map((v) => card(v, c, opts)).join("") : `<p class="mab-none">${t("none")}</p>`;
       const more = $(`#${uid}-more`);
       more.hidden = list.length <= st.limit;
       more.textContent = t("more", list.length - st.limit);
       // The map keeps every venue that passes the filters; only the cards follow the map view
-      if (opts.onChange) opts.onChange(all, ctx);
+      if (opts.onChange) opts.onChange(all, c);
     }
 
     // A list mounted again in the same element (home re-renders) drops the previous list's click handler
@@ -448,7 +519,7 @@
       const b = e.target.closest("button");
       if (!b || !el.contains(b)) return;
       const grp = b.parentElement && b.parentElement.dataset.f;
-      if (grp) { st[grp] = b.dataset.v; st.limit = pageSize; draw(); track("filter_venues", { filter_type: grp, filter_value: b.dataset.v || "all" }); }
+      if (grp) { st[grp] = b.dataset.v; st.limit = pageSize; if (grp === "type" && opts.onType) opts.onType(st.type); draw(); track("filter_venues", { filter_type: grp, filter_value: b.dataset.v || "all" }); }
       else if (b.id === uid + "-more") { st.limit += pageSize * 2; draw(); track("show_more_venues", {}); }
       else if (b.id === uid + "-near") {
         navigator.geolocation.getCurrentPosition((p) => {
@@ -526,7 +597,7 @@
       const pts = list.filter((v) => v.lat != null);
       // The list redraws on every map move: keep the markers (and an open popup, whose auto-pan moves the map)
       // when neither the venues nor their colours changed
-      const sig = ((c && c.match && c.match.key) || "") + "#" + pts.map((v) => v.key + ":" + state(v, c)).join("|");
+      const sig = ((c && c.match && c.match.key) || (c && c.roundOn ? "round" : "")) + "#" + pts.map((v) => v.key + ":" + state(v, c)).join("|");
       if (sig === drawn) return;
       drawn = sig;
       layer.clearLayers();
@@ -592,9 +663,9 @@
     const item = (c, k) => `<span><span class="mab-dot" style="background:${c}"></span> ${esc(t(k))}</span>`;
     const items = ctx && ctx.match && ctx.match.key
       ? item("#2ecc40", "legendGreen") + item("#9a9a9a", "legendGray")
-      : item("#3388ff", "legendBlue");
+      : ctx && ctx.roundOn ? item("#2ecc40", "legendRound") : item("#3388ff", "legendBlue");
     return inner ? items : `<div class="mab-legend">${items}</div>`;
   }
 
-  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, track, link, esc, mapHref, mapCta, norm, km, groupVenues, loadConfirmations, isConfirmed, confirmedBy, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
+  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, track, link, esc, mapHref, mapCta, norm, km, groupVenues, loadConfirmations, isConfirmed, confirmedBy, roundOf, roundMatches, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
 })();

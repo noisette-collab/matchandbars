@@ -229,6 +229,7 @@ a.mab-tag.club:hover { text-decoration: underline; }
 .mab-card.st-grey { background: #fafafa; }
 .mab-pending { color: #6b4e00; background: #fff8e1; border-radius: 8px; padding: 6px 9px; font-size: .85rem; line-height: 1.4; margin: 0; }
 .mab-why { color: #17702a; background: #e6f7e3; border-radius: 8px; padding: 6px 9px; font-size: .85rem; font-weight: 600; line-height: 1.4; margin: 0; }
+.mab-why .mab-when { font-weight: 400; white-space: nowrap; }
 .mab-actions { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; font-size: .85rem; }
 .mab-actions a { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; color: #111; background: #fff; font-weight: 600; text-decoration: none; white-space: nowrap; }
 .mab-actions a:hover, .mab-actions a:focus-visible { border-color: #111; }
