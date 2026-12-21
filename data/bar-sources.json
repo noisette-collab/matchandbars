@@ -43,5 +43,29 @@
     "urls": [
       "https://templebarbcn.com/en/live-sports"
     ]
+  },
+  {
+    "id": "mad-dubliners",
+    "parser": "cards",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://dublinersmadrid.es/whats-on/"
+    ]
+  },
+  {
+    "id": "mad-nexo27",
+    "parser": "events_array",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://nexo27.com/programacion-futbol-en-nexo-27-2/"
+    ]
+  },
+  {
+    "id": "lon-nordic-bar",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/2660/fixture/widget-json"
+    ]
   }
 ]
