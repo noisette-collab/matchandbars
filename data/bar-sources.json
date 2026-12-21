@@ -25,5 +25,23 @@
       "https://belushis.com/barcelona/live-sport/nfl/",
       "https://belushis.com/barcelona/live-sport/rugby/"
     ]
+  },
+  {
+    "id": "bcn-temple-ferran",
+    "parser": "cards",
+    "venue": "Temple Bar Ferran",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://templebarbcn.com/en/live-sports"
+    ]
+  },
+  {
+    "id": "bcn-temple-avinyo",
+    "parser": "cards",
+    "venue": "Temple Bar Avinyó",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://templebarbcn.com/en/live-sports"
+    ]
   }
 ]

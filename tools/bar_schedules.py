@@ -14,6 +14,9 @@ Parsers:
             followed by lines like "21h Barça v Real Sociedad" or "Barcelona vs Real Sociedad @ 21:00".
   belushis  Belushi's fixture cards (date "19 Dec", time, two team names). The page only carries
             the current day, so it is meant to run every day.
+  cards     Match cards as consecutive lines: "Home VS Away", "21 DEC", "21:00" and, optionally, the
+            venues that show it (Temple Bar). With "venue" in the source, only cards whose venue line
+            names it are kept (one website, several bars).
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -87,11 +90,14 @@ def same_team(bar_name, fx_name):
 
 
 def fetch(url):
+    if url in _PAGES:
+        return _PAGES[url]
     req = urllib.request.Request(url, headers={
         "User-Agent": UA, "Accept": "text/html,application/xhtml+xml",
         "Accept-Language": "en-GB,en;q=0.9"})
     with urllib.request.urlopen(req, timeout=40) as r:
-        return r.read().decode("utf-8", "replace")
+        _PAGES[url] = r.read().decode("utf-8", "replace")
+    return _PAGES[url]
 
 
 def page_lines(page):
@@ -178,7 +184,23 @@ def parse_belushis(page, today):
     return items
 
 
-PARSERS = {"text": parse_text, "belushis": parse_belushis}
+def parse_cards(page, today):
+    lines, items = page_lines(page), []
+    for i, line in enumerate(lines[:-2]):
+        m = re.match(r"^(.+?)\s+vs\.?\s+(.+)$", line, re.I)
+        dm = re.match(r"^(\d{1,2})\s+%s$" % MONTH_RE, lines[i + 1].lower())
+        tm = re.match(r"^(\d{1,2}:\d{2})$", lines[i + 2])
+        if not (m and dm and tm):
+            continue
+        d = guess_year(MONTHS[dm.group(2)[:3]], int(dm.group(1)), today)
+        venue = lines[i + 3] if i + 3 < len(lines) else ""
+        if d:
+            items.append((d, tm.group(1), m.group(1), m.group(2), venue))
+    return items
+
+
+PARSERS = {"text": parse_text, "belushis": parse_belushis, "cards": parse_cards}
+_PAGES = {}
 
 
 def load_fixtures():
@@ -264,6 +286,8 @@ def main():
                 warn.append("- ⚠️ no matches found in %s" % url)
             for d, t, home, away, raw in items:
                 if d < today:
+                    continue
+                if src.get("venue") and norm(src["venue"]) not in norm(raw):
                     continue
                 fx = find_fixture(fixtures, d, t, home, away, src.get("tz", "Europe/Madrid"))
                 if fx:
