@@ -1,0 +1,56 @@
+# Every morning: reads the TV schedules that bars publish on their websites (data/bar-sources.json),
+# confirms in data/bars.json the matches that are in data/fixtures.json, runs the pipeline and
+# publishes (push to main → Vercel). It only adds confirmations; see tools/bar_schedules.py.
+name: Bar schedules
+
+on:
+  schedule:
+    - cron: "30 6 * * *"   # 07:30 in Madrid in winter, 08:30 in summer
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show what would be confirmed"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bar-schedules
+  cancel-in-progress: false
+
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Read bar websites
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then DRY=--dry-run; else DRY=; fi
+          python3 tools/bar_schedules.py $DRY --report "$RUNNER_TEMP/report.md"
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Pipeline and publish
+        run: |
+          if git diff --quiet -- data/bars.json; then
+            echo "No new confirmations."
+            exit 0
+          fi
+          python3 -m json.tool data/bars.json > /dev/null
+          python3 tools/generate_team_city.py
+          python3 tools/generate_match_pages.py
+          python3 tools/build_es.py
+          python3 tools/prerender_places.py
+          git config user.name "matchandbars-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Confirmaciones automáticas desde las webs de los bares ($(date -u +%F))"
+          git push

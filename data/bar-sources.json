@@ -1,0 +1,29 @@
+[
+  {
+    "id": "bcn-george",
+    "parser": "text",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://thegeorgepayne.com/sports-bar-barcelona/"
+    ]
+  },
+  {
+    "id": "bcn-coco",
+    "parser": "text",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://cocovailbeerhall.com/en/watch-sports-in-barcelona/",
+      "https://cocovailbeerhall.com/en/nfl-in-barcelona/"
+    ]
+  },
+  {
+    "id": "bcn-belushi",
+    "parser": "belushis",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://belushis.com/barcelona/live-sport/football/",
+      "https://belushis.com/barcelona/live-sport/nfl/",
+      "https://belushis.com/barcelona/live-sport/rugby/"
+    ]
+  }
+]
