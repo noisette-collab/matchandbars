@@ -67,5 +67,1181 @@
     "urls": [
       "https://external-service.fanzo.com/venues/2660/fixture/widget-json"
     ]
+  },
+  {
+    "id": "dnb-new-york-2655-richmond-avenue",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=130&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-new-york-234-west-42nd-street",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=50&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-new-york-395-gateway-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=163&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-los-angeles-tampa-avenue",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=112&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-los-angeles-6801-hollywood-boulevard",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=78&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-los-angeles-center-drive",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=75&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-rosemont-9870-berwyn-street",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=126&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-philadelphia-325-christopher-columbus-boulevard",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=5&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-philadelphia-1995-franklin-mills-circle",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=38&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-houston-7620-katy-freeway",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=39&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-san-diego-2931-camino-del-rio-north",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=27&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-dallas-9450-north-central-expressway",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=62&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-austin-9333-research-boulevard",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=21&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-nashville-opry-mills-drive",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=42&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-salt-lake-city-140-rio-grande-street",
+    "parser": "dnb",
+    "tz": "America/Denver",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=124&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-phoenix-21001-north-tatum-boulevard",
+    "parser": "dnb",
+    "tz": "America/Phoenix",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=43&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-oakland-55-harrison-street",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=198&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-oklahoma-city-5501-north-may-avenue",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=66&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-hilliard-park-mill-run-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=17&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-columbus-fashion-place-loop",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=58&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-san-antonio-440-crossroads-boulevard",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=18&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-east-honolulu-1450-ala-moana-boulevard",
+    "parser": "dnb",
+    "tz": "Pacific/Honolulu",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=189&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-st-matthews-5000-shelbyville-road",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=131&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-tucson-1390-east-tucson-marketplace-boulevard",
+    "parser": "dnb",
+    "tz": "America/Phoenix",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=105&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-new-orleans-poydras-street",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=106&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-omaha-south-133rd-plaza",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=47&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-milford-east-town-road",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=125&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-rio-piedras-avenida-plaza-las-americas",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=167&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-madison-66-west-towne-mall",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=121&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-manchester-100-buckland-hills-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=80&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-mobile-commerce-drive-east",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=188&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-huntsville-950-makers-way-northwest",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=144&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-birmingham-3000-galleria-circle",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=128&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-glendale-9460-west-hanna-lane",
+    "parser": "dnb",
+    "tz": "America/Phoenix",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=90&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-tempe-2000-east-rio-salado-parkway",
+    "parser": "dnb",
+    "tz": "America/Phoenix",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=52&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-little-rock-10900-bass-pro-parkway",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=97&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-rogers-west-summit-lane",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=117&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-fresno-212-e-river-park-circle",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=88&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-irvine-661-spectrum-center-drive",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=14&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-modesto-3401-dale-road",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=148&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-ontario-1-mills-circle",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=10&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-torrance-plaza-del-amo",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=122&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-orange-20-city-boulevard-west",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=16&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-arcadia-400-south-baldwin-avenue",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=34&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-fairfield-solano-mall",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=152&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-roseville-1174-roseville-parkway",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=60&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-daly-city-130",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=102&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-milpitas-great-mall-drive",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=24&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-concord-galaxy-way",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=157&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-thousand-oaks-145-west-hillcrest-drive",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=127&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-denver-2000-south-colorado-boulevard",
+    "parser": "dnb",
+    "tz": "America/Denver",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=12&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-colorado-springs-9279-highland-ridge-heights",
+    "parser": "dnb",
+    "tz": "America/Denver",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=173&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-westminster-10677-north-westminster-boulevard",
+    "parser": "dnb",
+    "tz": "America/Denver",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=25&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-gainesville-3023-southwest-45th-street",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=165&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-hollywood-i-95",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=8&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-daytona-beach-1507-cornerstone-boulevard",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=135&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-panama-city-beach-15701-l-c-hilton-jr-drive",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=77&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-orlando-8986-international-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=64&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-tampa-10209-estuary-lakes-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=120&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-miami-11401-northwest-12th-street",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=28&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-augusta-cabela-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=168&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-marietta-2215-d-b-drive-southeast",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=4&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-alpharetta-north-point-parkway",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=108&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-mcdonough-mcdonugh-lovejoy-road",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=140&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-gwinnett-county-sugarloaf-mills-circle",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=45&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-boise-546-north-milwaukee-street",
+    "parser": "dnb",
+    "tz": "America/Denver",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=68&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-schaumburg-east-higgins-road",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=174&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-orland-park-49-orland-square-drive",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=67&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-vernon-hills-424-hawthorn-center",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=76&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-bloomington-731-south-college-mall-road",
+    "parser": "dnb",
+    "tz": "America/Indiana/Indianapolis",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=194&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-greenwood-greenwood-park-drive-north",
+    "parser": "dnb",
+    "tz": "America/Indiana/Indianapolis",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=156&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-davenport-fairhaven-road",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=203&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-west-des-moines-190-south-jordan-creek-parkway",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=177&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-wichita-2644-north-greenwich-court",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=145&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-kansas-city-parallel-parkway",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=49&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-overland-park-6811-west-135th-street",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=101&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-florence-781-heights-boulevard",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=96&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-silver-spring-8661-colesville-road",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=99&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-hanover-7000-arundel-mills-circle",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=35&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-white-marsh-8200-perry-hall-boulevard",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=116&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-gaithersburg-9811-washingtonian-boulevard",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=141&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-capitol-heights-1851-ritchie-station-court",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=95&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-woburn-271-mishawum-road",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=84&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-braintree-250-granite-street",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=61&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-natick-1235-worcester-street",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=143&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-kentwood-29th-street-southeast",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=85&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-livonia-19375-victor-parkway",
+    "parser": "dnb",
+    "tz": "America/Detroit",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=74&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-utica-park-avenue",
+    "parser": "dnb",
+    "tz": "America/Detroit",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=13&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-lansing-3200-preyde-boulevard",
+    "parser": "dnb",
+    "tz": "America/Detroit",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=182&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-edina-500-france-avenue-south",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=87&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-maple-grove-11780-fountains-way",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=51&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-maryland-heights-13857-riverport-drive",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=20&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-henderson-821-david-baker-way",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=178&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-las-vegas-2130-park-centre-drive",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=94&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-manchester-1500-south-willow-street",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=147&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-woodbridge-township-274-woodbridge-center-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=118&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-freehold-township-winners-circle",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=200&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-wayne-310-willowbrook-mall",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=114&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-gloucester-township-robert-e-kelly-boulevard",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=151&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-albuquerque-2100-louisiana-boulevard-northeast",
+    "parser": "dnb",
+    "tz": "America/Denver",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=79&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-city-of-syracuse-9090-destiny-usa-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=71&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-town-of-guilderland-1-crossgates-mall-road",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=70&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-village-of-islandia-veterans-memorial-highway",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=32&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-village-of-pelham-manor-881-pelham-parkway",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=82&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-city-of-rochester-15-miracle-mile-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=93&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-buffalo-1-walden-galleria-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=86&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-cary-1111-walnut-street",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=169&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-concord-8111-concord-mills-boulevard",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=36&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-pineville-11049-carolina-place-parkway",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=111&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-toledo-royer-road",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=100&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-westlake-25735-1st-street",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=31&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-springdale-commons-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=11&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-niles-great-east-plaza-southeast",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=192&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-stark-county-belden-village-street-northwest",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=146&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-tulsa-south-105th-avenue-east",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=56&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-southgate-11860-southeast-82nd-avenue",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=63&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-pittsburgh-6260-northway-mall-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=134&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-homestead-east-bridge-street",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=26&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-whitehall-1491-macarthur-road",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=160&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-plymouth-township-500-west-germantown-pike",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=53&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-camp-hill-3503-capital-city-mall-drive",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=132&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-providence-1-providence-place",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=23&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-columbia-100-columbiana-circle",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=104&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-greenville-1025-woodruff-road",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=72&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-myrtle-beach-1322-celebrity-circle",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=107&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-sioux-falls-south-lorraine-place",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=162&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-chattanooga-2100-hamilton-place-boulevard",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=159&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-clarksville-mister-c-drive",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=191&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-memphis-wolfcreek-lane",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=119&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-sevierville-new-era-road",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=137&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-arlington-curtis-mathes-way",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=54&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-corpus-christi-5488-south-padre-island-drive-frontage-road",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=133&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-mcallen-2700-expressway-83",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=109&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-mckinney-chastetree-lane",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=195&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-euless-2525-rio-grande-boulevard",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=81&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-shenandoah-8915-metropark-drive",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=142&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-friendswood-baybrook-mall",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=89&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-virginia-beach-lynnhaven-mall-loop",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=69&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-springfield-springfield",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=91&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-fair-oaks-12000-fair-oaks-mall",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=129&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-glen-allen-4001-brownstone-boulevard",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=55&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-bellevue-11639-northeast-4th-street",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=150&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-auburn-outlet-collection-way",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=115&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-lynnwood-18606-alderwood-mall-parkway",
+    "parser": "dnb",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=158&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-wauwatosa-2201-north-mayfair-road",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=59&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-ashwaubenon-202-bay-park-square",
+    "parser": "dnb",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=161&startDate={start}&endDate={end}"
+    ]
+  },
+  {
+    "id": "dnb-bayamon-av-ramon-luis-rivera-av-comerio",
+    "parser": "dnb",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=113&startDate={start}&endDate={end}"
+    ]
   }
 ]
