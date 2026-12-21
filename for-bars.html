@@ -74,11 +74,17 @@
     .fb-steps strong { display: block; }
     .fb-gets ul { margin: 0; padding-left: 20px; line-height: 1.6; }
     .fb-opt { font-weight: 400; color: var(--muted); }
+    .fb-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 18px 0 0; max-width: 680px; }
+    .fb-side-t { margin: 0 0 6px; font-weight: 700; font-size: .9rem; }
+    .fb-compare .mab-card { margin: 0; padding: 12px 14px; }
+    .fb-compare .mab-head h3 { margin: 0; font-size: 1rem; }
+    .fb-compare .meta { margin: 6px 0 0; }
     .fb-account { margin: 0 0 20px; }
     .fb-account > summary { cursor: pointer; padding: 14px 16px; border: 1px dashed var(--line); border-radius: 14px; line-height: 1.5; }
     .fb-account[open] > summary { margin-bottom: 16px; }
     @media (max-width: 720px) {
       .fb-steps { grid-template-columns: 1fr; }
+      .fb-compare { grid-template-columns: 1fr; }
       .fb-cta .fb-btn, .fb-actions .fb-btn { width: 100%; }
     }
   </style>
@@ -112,8 +118,18 @@
   <section class="hero hero-compact fb-hero">
     <div class="wrap">
       <p class="kicker">For bars and supporters clubs</p>
-      <h1>Bring fans in on match day</h1>
-      <p class="lead">Fans use Match &amp; Bars to find where their match is on. Confirm the matches you show and your venue appears in green, first in the list, when they search near you. Free.</p>
+      <h1>Be the green pin when fans pick your match</h1>
+      <p class="lead">Fans choose a match on Match &amp; Bars and the map shows who is showing it. Venues that confirm it turn <strong>green and come first</strong>; the rest stay grey, marked “not confirmed”. Confirming is free and takes 30 seconds.</p>
+      <div class="fb-compare" aria-label="What fans see after picking a match">
+        <div class="fb-side">
+          <p class="fb-side-t">You confirm the match</p>
+          <div class="card mab-card st-green"><div class="mab-head"><h3>Your venue</h3><span class="mab-badge st-green">🟢 Confirmed</span></div><p class="meta">Green pin · top of the list</p></div>
+        </div>
+        <div class="fb-side">
+          <p class="fb-side-t">You don't</p>
+          <div class="card mab-card st-grey"><div class="mab-head"><h3>Your venue</h3><span class="mab-badge st-grey">⚪ Sports bar</span></div><p class="meta">Grey pin · after the confirmed venues</p><p class="mab-pending">Not confirmed yet: check with the venue</p></div>
+        </div>
+      </div>
       <div class="fb-cta">
         <a class="fb-btn fb-btn-big" href="#confirm">Confirm your matches →</a>
         <a class="fb-btn ghost fb-btn-big" href="/">See the map</a>
@@ -122,44 +138,42 @@
   </section>
 
   <section class="wrap" id="mab-stats">
-    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in figures</strong> (data of <time datetime="2026-12-21">21 Dec 2026</time>): 1,503 venues · 452 cities · 702 supporters clubs. This round (<time datetime="2026-12-21">Mon 21</time> – <time datetime="2026-12-24">Thu 24 Dec</time>): 33 venues confirmed in green for at least one of its 3 matches.</p>
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in figures</strong> (data of <time datetime="2026-12-21">21 Dec 2026</time>): 1,503 venues · 452 cities · 58 countries · 702 supporters clubs. This round (<time datetime="2026-12-21">Mon 21</time> – <time datetime="2026-12-24">Thu 24 Dec</time>): 33 venues confirmed in green for at least one of its 3 matches.</p>
   </section>
   <section class="wrap" id="for-bars">
+    <div class="fb-box fb-quick" id="confirm">
+      <h2>Confirm in 30 seconds</h2>
+      <p class="muted">No account needed. Tell us your venue and the matches you show; we check it and mark your venue in green for those matches.</p>
+      <form id="fb-quick-form">
+        <input type="hidden" name="venue" />
+        <label>Venue name and city <input type="text" name="bar_name" required maxlength="120" autocomplete="organization" placeholder="Name, city" /></label>
+        <label>WhatsApp or email <span class="fb-opt">(only to confirm with you, never shown)</span> <input type="text" name="contact" required maxlength="120" autocomplete="email" /></label>
+        <label>Matches you show <span class="fb-opt">(optional)</span> <textarea name="matches" rows="2" maxlength="500" placeholder="LaLiga, Champions League, Premier League this weekend…"></textarea></label>
+        <div class="fb-actions"><button type="submit" class="fb-btn fb-btn-big">Confirm my matches</button> <a class="fb-btn fb-wa fb-btn-big" id="fb-wa" href="/api/whatsapp" target="_blank" rel="noopener">💬 Or send it on WhatsApp</a></div>
+        <p class="fb-status" id="fb-quick-status" aria-live="polite"></p>
+      </form>
+    </div>
+
     <div class="fb-how">
       <h2>How it works</h2>
       <ol class="fb-steps">
         <li><strong>Fans pick a match and an area</strong> on the map: their city, their neighbourhood or near me.</li>
-        <li><strong>Confirmed venues turn green and come first</strong> when fans select a match; the rest stay grey until they confirm.</li>
-        <li><strong>You confirm in 30 seconds</strong>, with no account: your venue and the matches you show.</li>
+        <li><strong>Confirmed venues turn green and come first</strong>; the others turn grey until they confirm.</li>
+        <li><strong>You confirm once a week</strong>, here or on WhatsApp: your venue and the matches you show.</li>
       </ol>
       <div class="mab-legend map-legend-top fb-legend">
-        <span><span class="mab-dot" style="background:#3388ff"></span> All venues (pick a match)</span>
-        <span><span class="mab-dot" style="background:#9a9a9a"></span> Not confirmed yet</span>
         <span><span class="mab-dot" style="background:#2ecc40"></span> Confirmed for the match</span>
+        <span><span class="mab-dot" style="background:#9a9a9a"></span> Not confirmed yet</span>
       </div>
     </div>
 
     <div class="fb-gets">
       <h2>What your venue gets</h2>
       <ul>
-        <li>Fans looking for a specific match see your venue in green when you show it.</li>
-        <li>Your venue goes first in the list and on the map for nearby searches.</li>
-        <li>A free listing with address, map link and Instagram, in English and Spanish.</li>
-        <li>Supporters clubs: fans of your team find where you meet to watch every match.</li>
+        <li>Fans searching for a specific match see your venue in green, ahead of the venues that have not confirmed.</li>
+        <li>A free listing with address, map link, website and Instagram, in English and Spanish.</li>
+        <li>Official supporters clubs are already green whenever their team plays. Tell us if you move venue or also show other matches.</li>
       </ul>
-    </div>
-
-    <div class="fb-box fb-quick" id="confirm">
-      <h2>Confirm in 30 seconds</h2>
-      <p class="muted">No account needed. Tell us your venue and the matches you show, and we mark it in green.</p>
-      <form id="fb-quick-form">
-        <input type="hidden" name="venue" />
-        <label>Venue name <input type="text" name="bar_name" required maxlength="120" autocomplete="organization" /></label>
-        <label>WhatsApp or email <input type="text" name="contact" required maxlength="120" autocomplete="email" /></label>
-        <label>Matches you show <span class="fb-opt">(optional)</span> <textarea name="matches" rows="2" maxlength="500" placeholder="LaLiga, Champions League, Premier League this weekend…"></textarea></label>
-        <div class="fb-actions"><button type="submit" class="fb-btn fb-btn-big">Send</button> <a class="fb-btn fb-wa fb-btn-big" id="fb-wa" href="/api/whatsapp" target="_blank" rel="noopener">💬 Or send it on WhatsApp</a></div>
-        <p class="fb-status" id="fb-quick-status" aria-live="polite"></p>
-      </form>
     </div>
 
     <details class="fb-account" id="fb-account">
