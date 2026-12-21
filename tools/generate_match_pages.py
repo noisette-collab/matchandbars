@@ -136,7 +136,7 @@ TEMPLATE = """<!DOCTYPE html>
     <div class="intro">
       <h2>{home} vs {away}: bars and supporters clubs in {city}</h2>
       <p>{intro}</p>{played}
-      <p>Always confirm with the venue before you go. Showing the match? <a href="for-bars.html">Tell us here</a>.</p>
+      <p>Venues in green are confirmed: supporters clubs of both teams and bars that announced the match. Grey ones have not confirmed it yet, so ask before you go. Showing the match? <a href="for-bars.html">Tell us here</a>.</p>
     </div>
   </section>
   <section class="wrap" id="mab-places" data-match="{key}" data-city="{city}">{body}
