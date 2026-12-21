@@ -267,6 +267,13 @@
   },
   {
     "team": "Arsenal",
+    "city": "Las Vegas",
+    "page": "arsenal-in-las-vegas.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
     "city": "Madrid",
     "page": "arsenal-in-madrid.html",
     "clubs": 1,
@@ -360,6 +367,13 @@
     "team": "Barcelona",
     "city": "Dublin",
     "page": "barca-in-dublin.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Barcelona",
+    "city": "Las Vegas",
+    "page": "barca-in-las-vegas.html",
     "clubs": 1,
     "noindex": true
   },
@@ -659,6 +673,13 @@
   },
   {
     "team": "Manchester City",
+    "city": "Las Vegas",
+    "page": "manchester-city-in-las-vegas.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester City",
     "city": "London",
     "page": "manchester-city-in-london.html",
     "clubs": 1,
@@ -708,6 +729,13 @@
   },
   {
     "team": "Manchester United",
+    "city": "Las Vegas",
+    "page": "manutd-in-las-vegas.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
     "city": "Toronto",
     "page": "manutd-in-toronto.html",
     "clubs": 1,
@@ -717,6 +745,13 @@
     "team": "Real Madrid",
     "city": "Bilbao",
     "page": "realmadrid-in-bilbao.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
+    "city": "Las Vegas",
+    "page": "realmadrid-in-las-vegas.html",
     "clubs": 1,
     "noindex": true
   },
