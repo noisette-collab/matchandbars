@@ -36988,5 +36988,319 @@
     "confirmedMatches": [
       "2026-12-20|Arsenal|Manchester United"
     ]
+  },
+  {
+    "id": "virginiabeach-froggies",
+    "name": "Froggie's Smoke & Taphouse",
+    "city": "Virginia Beach",
+    "zone": "Ocean Park",
+    "address": "3656 Shore Dr, Virginia Beach, VA 23455",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.90844,
+    "lng": -76.09916,
+    "maps": "https://maps.google.com/?q=Froggie%27s+Smoke+%26+Taphouse+3656+Shore+Dr%2C+Virginia+Beach%2C+VA+23455",
+    "instagram": "@froggiesvb",
+    "tags": [
+      "bar",
+      "bbq",
+      "craft beer"
+    ],
+    "bestFor": "Football",
+    "notes": "BBQ smokehouse and taphouse on Shore Drive with craft beer on tap and live music. Confirm the match with the venue.",
+    "notesEs": "Asador y taphouse en Shore Drive con cerveza artesana de barril y música en directo. Confirma el partido con el local.",
+    "source": "Instagram @froggiesvb; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "denpasar-kopi-satu",
+    "name": "Kopi Satu",
+    "city": "Denpasar",
+    "zone": "Denpasar Utara",
+    "address": "Jl. Durian No.25A, Denpasar, Bali",
+    "sports": [
+      "football"
+    ],
+    "lat": -8.65429,
+    "lng": 115.21838,
+    "maps": "https://maps.google.com/?q=Kopi+Satu+Jl.+Durian+No.25A%2C+Denpasar%2C+Bali",
+    "instagram": "@kopisatubali",
+    "tags": [
+      "cafe"
+    ],
+    "bestFor": "Football",
+    "notes": "Coffee shop on Jalan Durian in Denpasar. Approximate pin (Jalan Durian). Confirm the match with the venue.",
+    "notesEs": "Cafetería en Jalan Durian, en Denpasar. Ubicación aproximada (Jalan Durian). Confirma el partido con el local.",
+    "source": "Instagram @kopisatubali",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "lon-bricklayers-arms-putney",
+    "name": "Bricklayer's Arms",
+    "city": "London",
+    "zone": "Putney",
+    "barrio": "Putney",
+    "address": "32 Waterman St, London SW15 1DD",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.46608,
+    "lng": -0.21675,
+    "maps": "https://maps.google.com/?q=Bricklayer%27s+Arms+32+Waterman+St%2C+London+SW15+1DD",
+    "instagram": "@bricklayersarms_putney",
+    "tags": [
+      "pub"
+    ],
+    "bestFor": "Football",
+    "notes": "Traditional pub by the river in Putney. Confirm the match with the venue.",
+    "notesEs": "Pub tradicional junto al río en Putney. Confirma el partido con el local.",
+    "source": "Instagram @bricklayersarms_putney; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-swan-stockwell",
+    "name": "The Swan Stockwell",
+    "city": "London",
+    "zone": "Stockwell",
+    "barrio": "Stockwell",
+    "address": "Stockwell Rd, London SW9 (by Stockwell station)",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.47201,
+    "lng": -0.1223,
+    "maps": "https://maps.google.com/?q=The+Swan+Stockwell+Stockwell+Rd%2C+London+SW9+%28by+Stockwell+station%29",
+    "instagram": "@swanstockwell",
+    "tags": [
+      "irish pub",
+      "live music"
+    ],
+    "bestFor": "Football",
+    "notes": "Irish pub and music venue by Stockwell station. Confirm the match with the venue.",
+    "notesEs": "Pub irlandés y sala de música junto a la estación de Stockwell. Confirma el partido con el local.",
+    "source": "Instagram @swanstockwell; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hamburg-down-under",
+    "name": "Down Under",
+    "city": "Hamburg",
+    "zone": "Rotherbaum",
+    "address": "Grindelallee 1, 20146 Hamburg",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.56422,
+    "lng": 9.98404,
+    "maps": "https://maps.google.com/?q=Down+Under+Grindelallee+1%2C+20146+Hamburg",
+    "instagram": "@downunder_hamburg",
+    "tags": [
+      "australian bar"
+    ],
+    "bestFor": "Football",
+    "notes": "Australian pub on Grindelallee near the university. Confirm the match with the venue.",
+    "notesEs": "Pub australiano en Grindelallee, cerca de la universidad. Confirma el partido con el local.",
+    "source": "Instagram @downunder_hamburg; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hamburg-murphys-irish-pub",
+    "name": "Murphy's Irish Pub",
+    "city": "Hamburg",
+    "zone": "St. Pauli",
+    "address": "Friedrichstraße 24, 20359 Hamburg",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.54855,
+    "lng": 9.96128,
+    "maps": "https://maps.google.com/?q=Murphy%27s+Irish+Pub+Friedrichstra%C3%9Fe+24%2C+20359+Hamburg",
+    "instagram": "@murphys_irish_pub_hamburg",
+    "tags": [
+      "irish pub"
+    ],
+    "bestFor": "Football",
+    "notes": "Irish pub in St. Pauli, off the Reeperbahn. Confirm the match with the venue.",
+    "notesEs": "Pub irlandés en St. Pauli, junto a la Reeperbahn. Confirma el partido con el local.",
+    "source": "Instagram @murphys_irish_pub_hamburg; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hamburg-thomas-read",
+    "name": "Thomas Read Irish Pub & Club",
+    "city": "Hamburg",
+    "zone": "St. Pauli",
+    "address": "Nobistor 10, 22767 Hamburg",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.55019,
+    "lng": 9.95675,
+    "maps": "https://maps.google.com/?q=Thomas+Read+Irish+Pub+%26+Club+Nobistor+10%2C+22767+Hamburg",
+    "instagram": "@thomasreadpubandclub",
+    "tags": [
+      "irish pub",
+      "live music"
+    ],
+    "bestFor": "Football",
+    "notes": "Irish pub and club at the end of the Reeperbahn with live music. Confirm the match with the venue.",
+    "notesEs": "Pub irlandés y club al final de la Reeperbahn, con música en directo. Confirma el partido con el local.",
+    "source": "Instagram @thomasreadpubandclub; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hamburg-beerpongbar",
+    "name": "Beerpongbar",
+    "city": "Hamburg",
+    "zone": "St. Pauli",
+    "address": "Reeperbahn 102, 20359 Hamburg",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.54975,
+    "lng": 9.96089,
+    "maps": "https://maps.google.com/?q=Beerpongbar+Reeperbahn+102%2C+20359+Hamburg",
+    "instagram": "@beerpongbar",
+    "tags": [
+      "bar",
+      "darts",
+      "karaoke"
+    ],
+    "bestFor": "Football",
+    "notes": "Bar on the Reeperbahn with beer pong, darts and karaoke. Confirm the match with the venue.",
+    "notesEs": "Bar en la Reeperbahn con beer pong, dardos y karaoke. Confirma el partido con el local.",
+    "source": "Instagram @beerpongbar; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bcn-ok-sarria",
+    "name": "OK Sarrià",
+    "city": "Barcelona",
+    "zone": "Sarrià",
+    "barrio": "Sarrià",
+    "address": "Carrer de Jaume Piquet 18, 08017 Barcelona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.39778,
+    "lng": 2.12376,
+    "maps": "https://maps.google.com/?q=OK+Sarri%C3%A0+Carrer+de+Jaume+Piquet+18%2C+08017+Barcelona",
+    "instagram": "@oksarria",
+    "tags": [
+      "burger bar"
+    ],
+    "bestFor": "Football",
+    "notes": "Burger bar in Sarrià since 1987 (a Repsol Guide \"Solete\"). Confirm the match with the venue.",
+    "notesEs": "Hamburguesería en Sarrià desde 1987 (Solete de la Guía Repsol). Confirma el partido con el local.",
+    "source": "Instagram @oksarria; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "surabaya-warkop-pitulikur",
+    "name": "Warkop Pitu Likur",
+    "city": "Surabaya",
+    "zone": "Wonokromo",
+    "address": "Jl. Bagong Tambangan No.32, Surabaya",
+    "sports": [
+      "football"
+    ],
+    "lat": -7.27765,
+    "lng": 112.74474,
+    "maps": "https://maps.google.com/?q=Warkop+Pitu+Likur+Jl.+Bagong+Tambangan+No.32%2C+Surabaya",
+    "instagram": "@warkoppitulikur",
+    "tags": [
+      "cafe",
+      "24h"
+    ],
+    "bestFor": "Football",
+    "notes": "24-hour coffee shop and hangout in Surabaya. Approximate pin (Jalan Bagong Tambangan). Confirm the match with the venue.",
+    "notesEs": "Cafetería abierta 24 horas en Surabaya. Ubicación aproximada (Jalan Bagong Tambangan). Confirma el partido con el local.",
+    "source": "Instagram @warkoppitulikur",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "chicago-mrs-murphys",
+    "name": "Mrs. Murphy & Sons Irish Bistro",
+    "city": "Chicago",
+    "zone": "North Center",
+    "address": "3905 N Lincoln Ave, Chicago, IL 60613",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.95269,
+    "lng": -87.67732,
+    "maps": "https://maps.google.com/?q=Mrs.+Murphy+%26+Sons+Irish+Bistro+3905+N+Lincoln+Ave%2C+Chicago%2C+IL+60613",
+    "instagram": "@irishbistro",
+    "tags": [
+      "irish pub",
+      "live music"
+    ],
+    "bestFor": "Football",
+    "notes": "Family-owned Irish pub with live music and Thursday pub trivia. Confirm the match with the venue.",
+    "notesEs": "Pub irlandés familiar con música en directo y trivia los jueves. Confirma el partido con el local.",
+    "source": "Instagram @irishbistro; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "thecolony-thirsty-growler",
+    "name": "The Thirsty Growler",
+    "city": "The Colony",
+    "zone": "Denton County",
+    "address": "5733 State Hwy 121 Ste 230, The Colony, TX 75056",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.07833,
+    "lng": -96.86366,
+    "maps": "https://maps.google.com/?q=The+Thirsty+Growler+5733+State+Hwy+121+Ste+230%2C+The+Colony%2C+TX+75056",
+    "instagram": "@thirstygrowler",
+    "tags": [
+      "taproom",
+      "craft beer"
+    ],
+    "bestFor": "Football",
+    "notes": "Taproom and growler station with 53 rotating taps. Confirm the match with the venue.",
+    "notesEs": "Taproom y estación de growlers con 53 grifos rotativos. Confirma el partido con el local.",
+    "source": "Instagram @thirstygrowler; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dar-sports-bar-grill-kigamboni",
+    "name": "Sports Bar & Grill",
+    "city": "Dar es Salaam",
+    "zone": "Kigamboni",
+    "address": "Kigamboni (Bigstone), Dar es Salaam, Tanzania",
+    "sports": [
+      "football"
+    ],
+    "lat": -6.82549,
+    "lng": 39.30941,
+    "maps": "https://maps.google.com/?q=Sports+Bar+%26+Grill+Kigamboni+%28Bigstone%29%2C+Dar+es+Salaam%2C+Tanzania",
+    "instagram": "@sportsbar",
+    "tags": [
+      "sports bar"
+    ],
+    "bestFor": "Football",
+    "notes": "Sports bar and grill in Kigamboni with food, drinks and music. Approximate pin (Kigamboni). Confirm the match with the venue.",
+    "notesEs": "Bar deportivo y grill en Kigamboni con comida, bebida y música. Ubicación aproximada (Kigamboni). Confirma el partido con el local.",
+    "source": "Instagram @sportsbar",
+    "isPena": false,
+    "community": false,
+    "approx": true
   }
 ]

@@ -21,9 +21,10 @@ import math
 import re
 import unicodedata
 from collections import Counter
-from datetime import date
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote
+from zoneinfo import ZoneInfo
 
 from club_terms import club_word
 from generate_team_city import CITY_TZ, HOME, TEAMS, VAGUE_ZONES, team_page_file, time_sentence
@@ -310,12 +311,13 @@ def exact_geo(v):
     return bool(v["lat"] is not None and not v.get("approx") and street and street.lower() != str(v.get("city", "")).lower())
 
 
-def json_ld(name, venues, lang="en"):
+def json_ld(name, venues, lang="en", description=""):
     """ItemList with one BarOrPub per physical bar (no duplicates for bars that host several clubs). Only what the card
     shows or our data holds: name, address, exact coordinates, map, website, Instagram, upcoming announced matches."""
     today = date.today().isoformat()
     data = {
-        "@context": "https://schema.org", "@type": "ItemList", "name": name, "numberOfItems": len(venues),
+        "@context": "https://schema.org", "@type": "ItemList", "name": name, **({"description": description} if description else {}),
+        "numberOfItems": len(venues),
         "inLanguage": lang,
         "itemListElement": [{
             "@type": "ListItem", "position": i + 1,
@@ -641,6 +643,114 @@ def with_answer(text, sentence, lang):
     return text[:nl] + block + text[nl:]
 
 
+# ---------- Coverage counter (#mab-stats) ----------
+# Visible, crawlable figures computed from data/bars.json and data/fixtures.json on every run (nothing hardcoded):
+# venues, cities, countries (when tools/countries.py and data/countries.json exist), supporters clubs, and the venues
+# that are green for at least one match of the current round, with the date the figures refer to.
+try:
+    from countries import count_countries  # noqa: E402
+except ImportError:
+    count_countries = None
+
+STATS = re.compile(r'\n  <section class="wrap" id="mab-stats">.*?</section>', re.S)
+MONTHS = {"en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+          "es": ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]}
+DAYS = {"en": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "es": ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]}
+STATS_TX = {
+    "en": {"all": "Match &amp; Bars in figures", "city": "Match &amp; Bars in {city}", "team": "{label} on Match &amp; Bars",
+           "data": "data of {date}", "venues": "venues", "cities": "cities", "countries": "countries", "clubs": "supporters clubs",
+           "round": "This round ({range})", "nomatch": "no matches in our calendar yet",
+           "green": "{n} venues confirmed in green for at least one of its {m} matches",
+           "teamOff": "{label} has no match in our calendar"},
+    "es": {"all": "Match &amp; Bars en cifras", "city": "Match &amp; Bars en {city}", "team": "El {label} en Match &amp; Bars",
+           "data": "datos del {date}", "venues": "locales", "cities": "ciudades", "countries": "países", "clubs": "peñas",
+           "round": "Esta jornada ({range})", "nomatch": "aún no hay partidos en nuestro calendario",
+           "green": "{n} locales confirmados en verde para al menos uno de sus {m} partidos",
+           "teamOff": "el {label} no juega ningún partido de nuestro calendario"},
+}
+
+
+def madrid_today():
+    return datetime.now(ZoneInfo("Europe/Madrid")).date()
+
+
+def current_round(today):
+    """The round in play, as the round confirmations expire (mab.js, admin-confirm.js): weekend Fri–Sun, midweek Mon–Thu."""
+    wd = today.weekday()
+    start = today - timedelta(days=wd - 4 if wd >= 4 else wd)
+    return start, start + timedelta(days=2 if wd >= 4 else 3)
+
+
+def fmt_n(n, lang):
+    if lang == "es":
+        return f"{n:,}".replace(",", ".") if n >= 10000 else str(n)
+    return f"{n:,}"
+
+
+def fmt_day(d, lang, month=True, weekday=False):
+    s = f"{d.day} {MONTHS[lang][d.month - 1]}" if month else str(d.day)
+    return (DAYS[lang][d.weekday()] + " " + s) if weekday else s
+
+
+def round_range(start, end, lang):
+    same = start.month == end.month
+    return (f'<time datetime="{start.isoformat()}">{fmt_day(start, lang, not same, True)}</time> – '
+            f'<time datetime="{end.isoformat()}">{fmt_day(end, lang, True, True)}</time>')
+
+
+def coverage(records, fixtures, lang, kind="all", city="", label="", team=""):
+    """(html block, plain sentence for JSON-LD) for the records in scope: all of bars.json, one city or one team's clubs."""
+    from generate_match_pages import ALIASES, all_matches  # lazy: generate_match_pages imports this module
+    t = STATS_TX[lang]
+    today = madrid_today()
+    start, end = current_round(today)
+    lo, hi = start.isoformat(), end.isoformat()
+    matches = [m for m in all_matches(fixtures) if lo <= m["date"] <= hi]
+    playing = {ALIASES.get(m[s], m[s]) for m in matches for s in ("home", "away")}
+    venues = group_venues(records)
+    green = sum(1 for v in venues if any(c["team"] in playing for c in v["clubs"])
+                or any(lo <= k[:10] <= hi for k in v["confirmedMatches"]))
+    n_cities = len({v["city"] for v in venues if v["city"]})
+    n_countries = count_countries(records)[0] if count_countries and (ROOT / "data" / "countries.json").exists() else None
+    n_clubs = sum(1 for b in records if b.get("isPena"))
+    items = []
+    if kind == "team":
+        items.append(f"{fmt_n(n_clubs, lang)} {club_word(team, True, lang)}")
+    else:
+        items.append(f"{fmt_n(len(venues), lang)} {t['venues']}")
+    if kind != "city":
+        items.append(f"{fmt_n(n_cities, lang)} {t['cities']}")
+    if n_countries and kind != "city":
+        items.append(f"{fmt_n(n_countries, lang)} {t['countries']}")
+    if kind != "team":
+        items.append(f"{fmt_n(n_clubs, lang)} {t['clubs']}")
+    if not matches:
+        round_text = t["nomatch"]
+    elif kind == "team" and team not in playing and not green:
+        round_text = t["teamOff"].format(label=esc(label))
+    else:
+        round_text = t["green"].format(n=fmt_n(green, lang), m=len(matches))
+    head = t[kind].format(city=esc(city), label=esc(label))
+    date_html = f'<time datetime="{today.isoformat()}">{fmt_day(today, lang)} {today.year}</time>'
+    block = (f'\n  <section class="wrap" id="mab-stats">'
+             f'\n    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5">'
+             f'<strong>{head}</strong> ({t["data"].format(date=date_html)}): {" · ".join(items)}.'
+             f' {t["round"].format(range=round_range(start, end, lang))}: {round_text}.</p>'
+             f'\n  </section>')
+    plain = html.unescape(re.sub(r"<[^>]+>", "", block)).strip()
+    return block, plain
+
+
+def with_stats(text, block, before):
+    """Writes the coverage counter right before the first match of the regex `before` (or the footer if it is missing)."""
+    text = STATS.sub("", text)
+    m = before.search(text) or FOOTER.search(text)
+    if not m:
+        return text
+    nl = text.rfind("\n", 0, m.start())
+    return text[:nl] + block + text[nl:]
+
+
 LINKS = re.compile(r'\n    <nav class="wrap foot-links" id="mab-links".*?</nav>', re.S)
 FOOTER = re.compile(r'<footer[^>]*>')
 
@@ -685,6 +795,8 @@ HOME_COUNTS = re.compile(r'(<span class="xc-n" data-count="(city|team)" data-key
 # Featured venues on the home page (what Google sees without JavaScript): the best venue of each city page
 # plus the next biggest cities, HOME_FEATURED in all. The browser replaces them with the confirmed/nearest venues.
 HOME_FEATURED = 12
+HOME_EXPLORE = re.compile(r'<section class="wrap" id="explore">')
+FB_MAIN = re.compile(r'<section class="wrap" id="for-bars">')
 
 
 def home_featured(venues):
@@ -704,13 +816,15 @@ def home_featured(venues):
     return picked
 
 
-def render_home(text, bars, lang):
+def render_home(text, bars, lang, stats):
     venues = group_venues(bars)
+    text = with_stats(text, stats[0], HOME_EXPLORE)
     m = HOME_GRID.search(text)
     if m:
         items = home_featured(venues)
         text = text[:m.start(2)] + "".join(venue_card(v, lang) for v in items) + "\n    " + text[m.end(2):]
-        ld = json_ld("Featured sports bars and supporters clubs" if lang == "en" else "Bares deportivos y peñas destacados", items, lang).replace(
+        ld = json_ld("Featured sports bars and supporters clubs" if lang == "en" else "Bares deportivos y peñas destacados", items, lang,
+                     stats[1]).replace(
             '<script type="application/ld+json">', '<script type="application/ld+json" id="mab-home-ld">', 1)
         text = HOME_LD.sub("", text)
         m = HOME_GRID.search(text)
@@ -742,7 +856,9 @@ def main():
     team_city = json.loads(tc_file.read_text(encoding="utf-8")) if tc_file.exists() else []
     mp_file = ROOT / "data" / "match-pages.json"
     match_pages = json.loads(mp_file.read_text(encoding="utf-8")) if mp_file.exists() else []
+    fixtures = json.loads((ROOT / "data" / "fixtures.json").read_text(encoding="utf-8"))
     foot = {lang: footer_links(team_city, lang) for lang in ("en", "es")}
+    totals = {lang: coverage(bars, fixtures, lang) for lang in ("en", "es")}
     pages = sorted(ROOT.glob("*.html")) + sorted((ROOT / "es").glob("*.html"))
     for page in pages:
         if "base" in page.name or "patron" in page.name or page.name in ("admin-confirm.html", "legal.html"):
@@ -755,10 +871,16 @@ def main():
             page.write_text(linked, encoding="utf-8")
             text = linked
         if page.name == "index.html":
-            home = render_home(text, bars, lang)
+            home = render_home(text, bars, lang, totals[lang])
             if home != text:
                 page.write_text(home, encoding="utf-8")
                 print(f"{page.relative_to(ROOT)}: featured venues and counts")
+            continue
+        if page.name == "for-bars.html":
+            new = with_stats(text, totals[lang][0], FB_MAIN)
+            if new != text:
+                page.write_text(new, encoding="utf-8")
+                print(f"{page.relative_to(ROOT)}: coverage counter")
             continue
         m = SECTION.search(text)
         if not m:
@@ -804,6 +926,7 @@ def main():
             city = html.unescape(attrs["city"])
             cn = city_name(city, lang)
             items = order_venues(group_venues([b for b in bars if b.get("city") == city]))
+            stats = coverage([b for b in bars if b.get("city") == city], fixtures, lang, "city", city=cn)
             title = esc(tx(lang, "allIn", city=cn))
             ld_name, city_page = tx(lang, "ldCity", city=cn), True
             links = [x for x in team_city if x["city"] == city]
@@ -817,6 +940,7 @@ def main():
             # One card per club on team pages (a shared bar can host clubs of other teams; those are not listed here)
             recs = [dict(b, venue=None, venueName=None) for b in bars if b.get("isPena") and b.get("team") == team]
             items = sorted(group_venues(recs), key=lambda v: (not v["featured"], str(v["city"])))
+            stats = coverage(recs, fixtures, lang, "team", label=label, team=team)
             title = esc(tx(lang, "clubsOf", label=label, word=word))
             ld_name, city_page = tx(lang, "clubsOf", label=label, word=word), False
             links = [x for x in team_city if x["team"] == team]
@@ -833,7 +957,7 @@ def main():
                    f'\n    <div class="grid">' + "".join(venue_card(v, lang) for v in items) + "\n    </div>")
         # City pages: the list goes first (right under the map), then the match pages and team links
         cta = map_cta(lang, "city", {"city": city}, city=cn) if city_page else map_cta(lang, "team", {"team": team}, label=label)
-        inner = cta + ((listing + top_html) if city_page else (top_html + listing)) + links_html + json_ld(ld_name, items, lang) + "\n  "
+        inner = cta + ((listing + top_html) if city_page else (top_html + listing)) + links_html + json_ld(ld_name, items, lang, stats[1]) + "\n  "
         new = text[:m.start(3)] + inner + text[m.end(3):]
         if city_page:
             new = with_faq(new, faq_city(city, items, lang) + faq_map(lang), lang, city_guide(city, items, lang))
@@ -841,22 +965,22 @@ def main():
         else:
             new = with_faq(new, faq_team(team, label, items, links, lang) + faq_map(lang), lang)
             new = with_answer(new, answer_team(team, label, items, lang), lang)
+        new = with_stats(new, stats[0], SECTION)
         if new != text:
             page.write_text(new, encoding="utf-8")
             print(f"{page.relative_to(ROOT)}: {len(items)}")
-    write_llms(bars, team_city)
+    write_llms(bars, team_city, totals["en"][1])
     canonical_links()
 
 
 SITE = "https://www.matchandbars.com"
 
 
-def write_llms(bars, team_city):
+def write_llms(bars, team_city, figures):
     """/llms.txt: plain summary of Match & Bars for AI assistants and crawlers, with counts from data/bars.json only."""
     venues = group_venues(bars)
     cities = Counter(v["city"] for v in venues if v["city"])
     clubs = Counter(c["team"] for v in venues for c in v["clubs"] if c["team"])
-    n_clubs = sum(1 for b in bars if b.get("isPena"))
     labels = {t: lab for t, (_, lab) in TEAMS.items()}
     url = lambda page: SITE + "/" + page.replace(".html", "")
     lines = [
@@ -866,8 +990,8 @@ def write_llms(bars, team_city):
         " with an interactive map. Created in Barcelona in 2026. Not a TV schedule and not linked to any club, league or broadcaster:"
         " rights change and not every bar shows every match, so always check with the venue before you go.",
         "",
-        f"Coverage, from the site's data: {len(venues)} venues (one per physical bar) in {len(cities)} cities,"
-        f" including {n_clubs} supporters clubs. English at {SITE}/ and Spanish at {SITE}/es.",
+        f"{figures} Venues are counted once per physical bar; the figures come from the site's own data."
+        f" English at {SITE}/ and Spanish at {SITE}/es.",
         "",
         "## How the map works",
         "",

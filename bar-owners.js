@@ -22,7 +22,13 @@ const PROFILE_TEXT = ["contact", "opening_hours", "booking_url", "instagram", "w
 const DETAIL_DEFAULT = { sound: true, booking_url: "", min_spend: "", offer: "", crowd: "" };
 
 const $ = (id) => document.getElementById(id);
-const track = (name, params) => { if (typeof window.gtag === "function") window.gtag("event", name, params || {}); };
+// GA4 without personal data: the bar_id of a venue that is not in the directory yet ("owner-…") carries part of the
+// account id, so it is sent as "new"
+const track = (name, params) => {
+  const p = Object.assign({ page_lang: document.documentElement.lang === "es" ? "es" : "en" }, params || {});
+  if (/^owner-/.test(p.bar_id || "")) p.bar_id = "new";
+  if (typeof window.gtag === "function") window.gtag("event", name, p);
+};
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const matchKey = (m) => `${m.date}|${m.home}|${m.away}`;
 
@@ -310,6 +316,8 @@ async function save(e) {
   // Key events for GA4: a new bar listing sent for approval, and each match a bar confirms
   if (firstSave) track("bar_listing_submitted", { bar_id: barId });
   toAdd.forEach((k) => track("match_confirmed", { bar_id: barId, match_key: k }));
+  // Same event as the quick form (fb-quick.js), so one GA4 key event counts every confirmation channel
+  if (toAdd.length) track("submit_bar_confirmation", { method: "account", from_venue_card: false, with_matches: true, matches_added: toAdd.length });
   renderApproval();
   status.textContent = `Saved ✓ ${confirmed.size} match(es) confirmed. / Guardado ✓ ${confirmed.size} partido(s) confirmado(s).`;
   if (isAdmin()) loadAdmin();
