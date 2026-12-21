@@ -14,6 +14,12 @@ Parsers:
             followed by lines like "21h Barça v Real Sociedad" or "Barcelona vs Real Sociedad @ 21:00".
   belushis  Belushi's fixture cards (date "19 Dec", time, two team names). The page only carries
             the current day, so it is meant to run every day.
+  cards     Match cards: a date line ("21 DEC", "Fri 25 Dec") and a time line ("21:00") with the
+            "Home vs Away" line just before (Temple Bar, followed by the venues that show it) or just
+            after (Dubliners). With "venue" in the source, only cards whose surrounding lines name it
+            are kept (one website, several bars).
+  fanzo     The Fanzo widget feed that many UK pubs embed (JSON, UTC times; use "tz": "UTC").
+  events_array  A JavaScript list ['2026-12-21', '21:00', 'LaLiga — Home vs Away', 'football'] (NEXO 27).
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -87,11 +93,14 @@ def same_team(bar_name, fx_name):
 
 
 def fetch(url):
+    if url in _PAGES:
+        return _PAGES[url]
     req = urllib.request.Request(url, headers={
-        "User-Agent": UA, "Accept": "text/html,application/xhtml+xml",
+        "User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/json",
         "Accept-Language": "en-GB,en;q=0.9"})
     with urllib.request.urlopen(req, timeout=40) as r:
-        return r.read().decode("utf-8", "replace")
+        _PAGES[url] = r.read().decode("utf-8", "replace")
+    return _PAGES[url]
 
 
 def page_lines(page):
@@ -178,7 +187,51 @@ def parse_belushis(page, today):
     return items
 
 
-PARSERS = {"text": parse_text, "belushis": parse_belushis}
+def parse_cards(page, today):
+    lines, items = page_lines(page), []
+    vs = re.compile(r"^(.+?)\s+vs\.?\s+(.+)$", re.I)
+    for i in range(len(lines) - 1):
+        dm = re.match(r"^(?:(?:%s)[a-z]*\.?,?\s+)?(\d{1,2})\s+%s$" % ("mon|tue|wed|thu|fri|sat|sun", MONTH_RE), lines[i].lower())
+        tm = re.match(r"^(\d{1,2}:\d{2})$", lines[i + 1])
+        if not (dm and tm):
+            continue
+        m = vs.match(lines[i - 1]) if i > 0 else None          # Temple Bar: title, date, time, venues
+        if not m and i + 2 < len(lines):
+            m = vs.match(lines[i + 2])                          # Dubliners: date, time, title
+        d = guess_year(MONTHS[dm.group(2)[:3]], int(dm.group(1)), today)
+        if m and d:
+            around = " ".join(lines[max(0, i - 1):i + 4])
+            items.append((d, tm.group(1), m.group(1), m.group(2), around))
+    return items
+
+
+def parse_events_array(page, today):
+    """NEXO 27: a JavaScript list of ['YYYY-MM-DD', 'HH:MM', 'Competition — Home vs Away', 'sport']."""
+    items = []
+    for d, t, title, sport in re.findall(r"\[\s*'(\d{4}-\d\d-\d\d)'\s*,\s*'(\d{1,2}:\d\d)'\s*,\s*'([^']*)'\s*,\s*'(\w+)'\s*\]", page):
+        m = re.match(r"^(?:.*?\s[—–-]\s)?(.+?)\s+vs\.?\s+(.+)$", html.unescape(title), re.I)
+        if m:
+            items.append((date.fromisoformat(d), clean_time(t), m.group(1), m.group(2), title))
+    return items
+
+
+def parse_fanzo(page, today):
+    """Fanzo/Matchpint widget feed (external-service.fanzo.com/venues/{id}/fixture/widget-json).
+    Times are UTC, so the source must use "tz": "UTC"."""
+    items = []
+    for e in json.loads(page).get("result", []):
+        if not (e.get("venueEvent") or {}).get("active", True):
+            continue
+        m = re.match(r"^(.+?)\s+vs\.?\s+(.+)$", e.get("name") or "", re.I)
+        ko = datetime.fromisoformat(e.get("startTimeUtc", "").replace("Z", "+00:00")) if e.get("startTimeUtc") else None
+        if m and ko:
+            ko = ko.astimezone(timezone.utc)
+            items.append((ko.date(), ko.strftime("%H:%M"), m.group(1), m.group(2), e["name"]))
+    return items
+
+
+PARSERS = {"fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+_PAGES = {}
 
 
 def load_fixtures():
@@ -264,6 +317,8 @@ def main():
                 warn.append("- ⚠️ no matches found in %s" % url)
             for d, t, home, away, raw in items:
                 if d < today:
+                    continue
+                if src.get("venue") and norm(src["venue"]) not in norm(raw):
                     continue
                 fx = find_fixture(fixtures, d, t, home, away, src.get("tz", "Europe/Madrid"))
                 if fx:
