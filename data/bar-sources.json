@@ -1243,5 +1243,277 @@
     "urls": [
       "https://www.daveandbusters.com/content/dnb-request/datadetails.json?mode=sports&entityId=113&startDate={start}&endDate={end}"
     ]
+  },
+  {
+    "id": "oneills-london-gants-hill",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=20524"
+    ]
+  },
+  {
+    "id": "oneills-london-blackheath",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=84573"
+    ]
+  },
+  {
+    "id": "oneills-london-clapham",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=38342"
+    ]
+  },
+  {
+    "id": "oneills-london-king-s-cross",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=47988"
+    ]
+  },
+  {
+    "id": "oneills-glasgow-city-centre",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=171220"
+    ]
+  },
+  {
+    "id": "oneills-city-of-edinburgh-abbeyhill",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=160903"
+    ]
+  },
+  {
+    "id": "oneills-birmingham-harborne",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=46450"
+    ]
+  },
+  {
+    "id": "oneills-birmingham-digbeth",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=76260"
+    ]
+  },
+  {
+    "id": "oneills-liverpool-vauxhall",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=148091"
+    ]
+  },
+  {
+    "id": "oneills-oxford-city-centre",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=165174"
+    ]
+  },
+  {
+    "id": "oneills-city-of-nottingham-the-meadows",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=183288"
+    ]
+  },
+  {
+    "id": "oneills-southampton-the-polygon",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=191345"
+    ]
+  },
+  {
+    "id": "oneills-portsmouth-southsea",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=179299"
+    ]
+  },
+  {
+    "id": "oneills-aberdeen-city-city-centre",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=72583"
+    ]
+  },
+  {
+    "id": "oneills-reading-coley",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=175544"
+    ]
+  },
+  {
+    "id": "oneills-bournemouth-west-cliff",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=164038"
+    ]
+  },
+  {
+    "id": "oneills-winchester-the-close",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=179221"
+    ]
+  },
+  {
+    "id": "oneills-woking-horsell",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=177873"
+    ]
+  },
+  {
+    "id": "oneills-solihull-poplar-road",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=176850"
+    ]
+  },
+  {
+    "id": "oneills-watford-north-watford",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=178446"
+    ]
+  },
+  {
+    "id": "oneills-city-of-westminster-chinatown",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=147010"
+    ]
+  },
+  {
+    "id": "oneills-city-of-westminster-soho",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=177938"
+    ]
+  },
+  {
+    "id": "oneills-london-benhilton",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=53040"
+    ]
+  },
+  {
+    "id": "oneills-london-plaistow",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=180530"
+    ]
+  },
+  {
+    "id": "oneills-london-surbiton",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=65935"
+    ]
+  },
+  {
+    "id": "oneills-glasgow-city-centre-2",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=179191"
+    ]
+  },
+  {
+    "id": "oneills-birmingham-232-broad-street",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=32492"
+    ]
+  },
+  {
+    "id": "oneills-cardiff-castle",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=175200"
+    ]
+  },
+  {
+    "id": "oneills-leicester-black-friars",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=160458"
+    ]
+  },
+  {
+    "id": "oneills-northampton-semilong",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=186899"
+    ]
+  },
+  {
+    "id": "oneills-peterborough-eastgate",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=185710"
+    ]
+  },
+  {
+    "id": "oneills-worcester-6-8-st-nicholas-street",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=166219"
+    ]
+  },
+  {
+    "id": "oneills-high-wycombe-daws-hill",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=178330"
+    ]
+  },
+  {
+    "id": "oneills-maidenhead-fishery",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=212016"
+    ]
   }
 ]
