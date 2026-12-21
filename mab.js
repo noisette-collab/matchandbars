@@ -321,7 +321,8 @@
     const web = v.web || (/^https:\/\//i.test(prof.website || "") ? prof.website : "");
     const ig = v.instagram || igHandle(prof.instagram);
     const tel = String(v.records.map((b) => b.phone).find(Boolean) || "").replace(/[^\d+]/g, "");
-    const dest = v.lat != null ? v.lat + "," + v.lng : [v.name, v.address, v.city].filter(Boolean).join(" ");
+    // Route to the pin; to the address when the pin is approximate
+    const dest = v.lat != null && !v.approx ? v.lat + "," + v.lng : [v.name, v.address, v.city].filter(Boolean).join(" ");
     const items = [
       tel.length >= 6 ? `<a href="tel:${esc(tel)}" data-act="call">${t("call")}</a>` : "",
       ig ? `<a href="${igUrl(ig)}" target="_blank" rel="noopener" data-act="instagram">📷 @${esc(ig)}</a>` : "",
@@ -534,7 +535,7 @@
         // Green pins stand out (bigger, on top); grey ones step back (smaller, translucent)
         const m = L.marker([v.lat, v.lng], { icon: iconFor(s), zIndexOffset: s === "green" ? 1000 : s === "blue" ? 500 : 0, opacity: s === "grey" ? 0.75 : 1 });
         m.bindPopup(() => popup(v, s, c), { maxWidth: 280 });
-        m.on("popupopen", () => track("open_venue", { venue_state: s, city: v.city, venue_kind: v.kind, match_selected: !!(c && c.match) }));
+        m.on("popupopen", () => track("select_venue", { source: "map_pin", venue_name: String(v.name || "").slice(0, 100), venue_state: s, city: v.city, venue_kind: v.kind, match_selected: !!(c && c.match) }));
         layer.addLayer(m);
       });
       if (!fitted && pts.length) {

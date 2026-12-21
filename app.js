@@ -290,6 +290,7 @@
       });
       select.appendChild(group);
     });
+    let matchSource = "selector";
     select.addEventListener("change", () => {
       ctx = {};
       if (select.value) {
@@ -302,7 +303,7 @@
       window.currentMatchTeams = ctx.match ? ctx.match.teams : [];
       window.currentMatchKey = ctx.match ? ctx.match.key : "";
       render(false);
-      if (ctx.match) M.track("select_match", { match_key: ctx.match.key, competition: ctx.match.competition || "", confirmed_venues: pool().filter((v) => M.state(v, ctx) === "green").length });
+      if (ctx.match) M.track("select_match", { source: matchSource, match_key: ctx.match.key, competition: ctx.match.competition || "", confirmed_venues: pool().filter((v) => M.state(v, ctx) === "green").length });
     });
     // Preselect a match from the URL (?match=fecha|local|visitante), used by the "Where to watch" links on city and team pages
     const wanted = params.get("match");
@@ -317,7 +318,9 @@
           select.appendChild(found);
         }
         select.value = found.value;
+        matchSource = "url";
         select.dispatchEvent(new Event("change"));
+        matchSource = "selector";
       }
     }
   }

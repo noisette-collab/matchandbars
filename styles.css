@@ -252,6 +252,9 @@ a.mab-tag.club:hover { text-decoration: underline; }
 .mab-more { background: #111; color: #fff; border: 0; border-radius: 999px; padding: 12px 20px; font: inherit; font-weight: 700; cursor: pointer; }
 .mab-none { color: var(--muted); }
 .mab-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: .86rem; color: #333; margin: -8px 0 16px; }
+.leaflet-popup-content .mab-pop-go { margin: 8px 0 0; }
+.leaflet-popup-content .mab-pop-go a { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 12px; border: 1px solid #111; border-radius: 999px; color: #111; background: #fff; font-weight: 600; text-decoration: none; }
+.leaflet-popup-content .mab-pop-go a:hover, .leaflet-popup-content .mab-pop-go a:focus-visible { background: #111; color: #fff; }
 .mab-dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; vertical-align: middle; }
 .glance.guide td:first-child { font-weight: 600; }
 @media (max-width: 720px) {

@@ -713,7 +713,7 @@ def coverage(records, fixtures, lang, kind="all", city="", label="", team=""):
     green = sum(1 for v in venues if any(c["team"] in playing for c in v["clubs"])
                 or any(lo <= k[:10] <= hi for k in v["confirmedMatches"]))
     n_cities = len({v["city"] for v in venues if v["city"]})
-    n_countries = count_countries(records) if count_countries and (ROOT / "data" / "countries.json").exists() else None
+    n_countries = count_countries(records)[0] if count_countries and (ROOT / "data" / "countries.json").exists() else None
     n_clubs = sum(1 for b in records if b.get("isPena"))
     items = []
     if kind == "team":
