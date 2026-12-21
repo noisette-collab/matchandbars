@@ -370,12 +370,12 @@ def faq_team_city(team, label, city, clubs, shown, others, lang):
             qas.append((f"¿Dónde ven los partidos los aficionados del {label} en {cn}?",
                         (f"Los aficionados del {label} en {cn} se reúnen en {names[0]}." if len(clubs) == 1 else
                          f"Hay {len(clubs)} {word} del {label} en {cn}: {join_names(names, lang)}.")
-                        + " Confirma el partido con la peña antes de ir."))
+                        + f" Sus locales salen en verde en el mapa siempre que juega el {label}."))
         else:
             qas.append((f"Where do {label} fans watch matches in {cn}?",
                         (f"{label} fans in {cn} meet at {names[0]}." if len(clubs) == 1 else
                          f"There are {len(clubs)} {label} {word} in {cn}: {join_names(names)}.")
-                        + " Confirm the match with the club before you go."))
+                        + f" Their venues show in green on the map whenever {label} play."))
     if team in HOME and city in CITY_TZ:
         sentence = time_sentence(team, city, lang, cn).strip().replace("{label}", label)
         qas.append(((f"¿A qué hora son los partidos del {label} en {cn}?", sentence + " Confirma siempre la hora con la peña o el bar.")
@@ -544,8 +544,9 @@ def faq_map(lang):
         return [
             ("¿Qué significan los colores verde, azul y gris del mapa?",
              "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido"
-             " se ponen en verde: las peñas de los dos equipos y los bares que lo anuncian o lo han confirmado en Match & Bars."
-             " El resto sale en gris: aún no está confirmado, así que pregúntale al local antes de ir."),
+             " se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web"
+             " o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars."
+             " El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."),
             ("¿De dónde salen las direcciones?",
              "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros."
              " El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."),
@@ -557,8 +558,9 @@ def faq_map(lang):
     return [
         ("What do the green, blue and grey pins on the map mean?",
          "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters"
-         " clubs of both teams and the bars that have announced it or confirmed it on Match & Bars. Every other venue turns grey:"
-         " it is not confirmed yet, so check with the venue before you go."),
+         " clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones"
+         " that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey:"
+         " it may show the match but has not confirmed it yet, so ask before you go."),
         ("Where do the addresses come from?",
          "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm"
          " their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."),
@@ -575,11 +577,11 @@ def answer_city(city, venues, lang):
     clubs = sum(1 for v in venues if v["kind"] == "pena")
     if lang == "es":
         return (f"Match & Bars recoge {len(venues)} locales para ver deporte en directo en {cn}: {bars} bares deportivos y {clubs} sedes de peñas,"
-                " con su dirección en el mapa. Elige un partido y los locales confirmados se ponen en verde; los demás salen en gris"
-                " hasta que lo confirman, así que pregunta al local antes de ir.")
+                " con su dirección en el mapa. Elige un partido y los locales confirmados se ponen en verde: las peñas de los dos equipos"
+                " y los bares que lo anuncian. Los que salen en gris aún no lo han confirmado: pregúntales antes de ir.")
     return (f"Match & Bars lists {len(venues)} places to watch live sport in {cn}: {bars} sports bars and {clubs} supporters club venues,"
-            " with their addresses on the map. Pick a match and the venues confirmed for it turn green; the rest stay grey until"
-            " they confirm, so check with the venue before you go.")
+            " with their addresses on the map. Pick a match and the venues confirmed for it turn green: the supporters clubs of both"
+            " teams and the bars that announced it. The ones in grey have not confirmed it yet: ask them before you go.")
 
 
 def article(word):
@@ -628,7 +630,7 @@ def answer_match(entry, bars):
     if not parts:
         return ""
     return (f"For {entry['home']} vs {entry['away']} in {city}, Match & Bars marks {len(venues)} venues in green: {join_names(parts)}."
-            " Other sports bars in the city show in grey until they confirm, so check with the venue before you go.")
+            " Other sports bars in the city show in grey: they have not confirmed it yet, so ask them before you go.")
 
 
 def with_answer(text, sentence, lang):
@@ -987,8 +989,10 @@ def write_llms(bars, team_city, figures):
         "# Match & Bars",
         "",
         "> Free directory of sports bars and supporters clubs (peñas) where fans watch live football, NFL, rugby and other sports,"
-        " with an interactive map. Created in Barcelona in 2026. Not a TV schedule and not linked to any club, league or broadcaster:"
-        " rights change and not every bar shows every match, so always check with the venue before you go.",
+        " with an interactive map. Created in Barcelona in 2026. Not a TV schedule and not linked to any club, league or broadcaster."
+        " It does have confirmed matches: supporters clubs of both teams, bars that announce the match on their website or"
+        " social media, and weekly confirmations checked by Match & Bars show in green. Only the venues in grey (possible but"
+        " not confirmed yet) need a check before you go.",
         "",
         f"{figures} Venues are counted once per physical bar; the figures come from the site's own data."
         f" English at {SITE}/ and Spanish at {SITE}/es.",
@@ -996,8 +1000,9 @@ def write_llms(bars, team_city, figures):
         "## How the map works",
         "",
         "- With no match selected, every venue is blue.",
-        "- When a match is selected, confirmed venues turn green: the supporters clubs of both teams and the bars that announced"
-        " the match or confirmed it on Match & Bars. Every other venue turns grey (not confirmed yet: check with the venue).",
+        "- When a match is selected, confirmed venues turn green: the supporters clubs of both teams (always, announced or not),"
+        " the bars that announced the match or confirmed it on Match & Bars, and the weekly confirmations checked by Match & Bars."
+        " Every other venue turns grey: possible but not confirmed yet, so ask before you go.",
         "- Pins are placed from the full street address; when only the street is known, the card says \"approximate location\".",
         f"- Bars confirm their venue and the matches they show at {SITE}/for-bars, with no account.",
         "",
