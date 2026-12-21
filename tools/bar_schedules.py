@@ -20,6 +20,9 @@ Parsers:
             are kept (one website, several bars).
   fanzo     The Fanzo widget feed that many UK pubs embed (JSON, UTC times; use "tz": "UTC").
   events_array  A JavaScript list ['2026-12-21', '21:00', 'LaLiga — Home vs Away', 'football'] (NEXO 27).
+  dnb       Dave & Buster's sports schedule (JSON per location, local times; "tz" = the location's
+            time zone). Only soccer, NFL and rugby are kept. URLs may use {start} and {end}
+            (MM/DD/YYYY, today and today + 7 days).
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -99,7 +102,11 @@ def fetch(url):
         "User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/json",
         "Accept-Language": "en-GB,en;q=0.9"})
     with urllib.request.urlopen(req, timeout=40) as r:
-        _PAGES[url] = r.read().decode("utf-8", "replace")
+        raw = r.read()
+    try:
+        _PAGES[url] = raw.decode("utf-8")
+    except UnicodeDecodeError:  # Dave & Buster's serves ISO-8859-1
+        _PAGES[url] = raw.decode("iso-8859-1")
     return _PAGES[url]
 
 
@@ -230,7 +237,26 @@ def parse_fanzo(page, today):
     return items
 
 
-PARSERS = {"fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+def parse_dnb(page, today):
+    """Dave & Buster's: datadetails.json?mode=sports&entityId=…&startDate=MM/DD/YYYY&endDate=…
+    Times are the location's local time ("7:15 pm"). Keeps soccer, NFL and rugby only."""
+    items = []
+    for e in json.loads(page).get("sportsList") or []:
+        sport, cat = (e.get("sport") or "").lower(), (e.get("category") or "").lower()
+        if not (sport == "soccer" or "rugby" in sport or cat == "nfl"):
+            continue
+        m = re.match(r"^(\d{1,2})/(\d{1,2})/(\d{4})$", e.get("date") or "")
+        tm = re.match(r"^(\d{1,2}):(\d\d)\s*([ap])m$", (e.get("time") or "").strip(), re.I)
+        if not (m and tm and e.get("homeTeam") and e.get("visitingTeam")):
+            continue
+        hh = int(tm.group(1)) % 12 + (12 if tm.group(3).lower() == "p" else 0)
+        d = date(int(m.group(3)), int(m.group(1)), int(m.group(2)))
+        items.append((d, "%02d:%s" % (hh, tm.group(2)), e["homeTeam"], e["visitingTeam"],
+                      "%s v %s" % (e["homeTeam"], e["visitingTeam"])))
+    return items
+
+
+PARSERS = {"dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
@@ -307,6 +333,8 @@ def main():
         found, unmatched, warn = [], [], []
         for url in src["urls"]:
             try:
+                url = url.format(start=today.strftime("%m/%d/%Y"),
+                                 end=(today + timedelta(days=7)).strftime("%m/%d/%Y"))
                 items = PARSERS[src["parser"]](fetch(url), today)
             except Exception as exc:  # one broken site must not stop the others
                 print("!! %s: %s" % (url, exc))
