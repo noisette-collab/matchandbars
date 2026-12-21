@@ -23,6 +23,8 @@ Parsers:
   dnb       Dave & Buster's sports schedule (JSON per location, local times; "tz" = the location's
             time zone). Only soccer, NFL and rugby are kept. URLs may use {start} and {end}
             (MM/DD/YYYY, today and today + 7 days).
+  matchpint The Matchpint list that Mitchells & Butlers pubs embed (O'Neill's):
+            fanzo.verseapps.co.uk/matchpint/?bun={unit}, JSON with UK local times ("tz": "Europe/London").
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -256,7 +258,19 @@ def parse_dnb(page, today):
     return items
 
 
-PARSERS = {"dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+def parse_matchpint(page, today):
+    """Mitchells & Butlers pubs (O'Neill's): fanzo.verseapps.co.uk/matchpint/?bun={unit}.
+    A JSON list of {"title": "Home vs Away", "date": "YYYY-MM-DD HH:MM:SS", ...} in UK local time."""
+    items = []
+    for e in json.loads(page) or []:
+        m = re.match(r"^(.+?)\s+vs\.?\s+(.+)$", e.get("title") or "", re.I)
+        dt = re.match(r"^(\d{4}-\d\d-\d\d) (\d\d:\d\d)", e.get("date") or "")
+        if m and dt:
+            items.append((date.fromisoformat(dt.group(1)), dt.group(2), m.group(1), m.group(2), e["title"]))
+    return items
+
+
+PARSERS = {"matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
