@@ -40,7 +40,7 @@
   };
   const CITY_ES = {
     Amsterdam: "Ámsterdam", Antwerp: "Amberes", Athens: "Atenas", Basel: "Basilea", Berlin: "Berlín", Bern: "Berna", Bordeaux: "Burdeos", Bruges: "Brujas", Brussels: "Bruselas", "Cape Town": "Ciudad del Cabo",
-    Copenhagen: "Copenhague", Dublin: "Dublín", Edinburgh: "Edimburgo", Florence: "Florencia", Frankfurt: "Fráncfort", Fribourg: "Friburgo", Geneva: "Ginebra", Ghent: "Gante",
+    Copenhagen: "Copenhague", Dublin: "Dublín", Edinburgh: "Edimburgo", Florence: "Florencia", Frankfurt: "Fráncfort", Geneva: "Ginebra", Ghent: "Gante",
     Hamburg: "Hamburgo", Lausanne: "Lausana", Leuven: "Lovaina", "Liège": "Lieja", Lisbon: "Lisboa", Luxembourg: "Luxemburgo", London: "Londres", Lucerne: "Lucerna", Marseille: "Marsella", "Mexico City": "Ciudad de México",
     Milan: "Milán", Munich: "Múnich", Naples: "Nápoles", "New York": "Nueva York", Nice: "Niza", Nuremberg: "Núremberg",
     Paris: "París", Philadelphia: "Filadelfia", Rome: "Roma", Seoul: "Seúl", Singapore: "Singapur", "St. Gallen": "San Galo", Stockholm: "Estocolmo", "The Hague": "La Haya",
