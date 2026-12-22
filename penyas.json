@@ -25,17 +25,6 @@
       "community": true
     },
     {
-      "id": "barca-talavera",
-      "name": "Penya Blaugrana de Talavera",
-      "team": "Barcelona",
-      "city": "Talavera",
-      "country": "Spain",
-      "lat": 39.9630,
-      "lng": -4.8306,
-      "instagram": "@pbt.1982",
-      "community": true
-    },
-    {
       "id": "barca-guadalajara",
       "name": "Penya Blaugrana de Guadalajara",
       "team": "Barcelona",
@@ -138,16 +127,6 @@
       "community": false
     },
     {
-      "id": "barca-madrid",
-      "name": "Penya Blaugrana de Madrid",
-      "team": "Barcelona",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.4168,
-      "lng": -3.7038,
-      "community": false
-    },
-    {
       "id": "barca-london",
       "name": "Penya Blaugrana London",
       "team": "Barcelona",
@@ -178,16 +157,6 @@
       "community": false
     },
     {
-      "id": "barca-shanghai",
-      "name": "Penya Blaugrana Shanghai",
-      "team": "Barcelona",
-      "city": "Shanghai",
-      "country": "China",
-      "lat": 31.2304,
-      "lng": 121.4737,
-      "community": false
-    },
-    {
       "id": "barca-japan",
       "name": "Penya FC Barcelona Japan",
       "team": "Barcelona",
@@ -215,36 +184,6 @@
       "country": "UAE",
       "lat": 25.2048,
       "lng": 55.2708,
-      "community": false
-    },
-    {
-      "id": "barca-mexicocity",
-      "name": "Penya Barcelonista Mexico City",
-      "team": "Barcelona",
-      "city": "Mexico City",
-      "country": "Mexico",
-      "lat": 19.4326,
-      "lng": -99.1332,
-      "community": false
-    },
-    {
-      "id": "barca-buenosaires",
-      "name": "Penya Barcelonista Buenos Aires",
-      "team": "Barcelona",
-      "city": "Buenos Aires",
-      "country": "Argentina",
-      "lat": -34.6037,
-      "lng": -58.3816,
-      "community": false
-    },
-    {
-      "id": "barca-saopaulo",
-      "name": "Penya Barcelonista São Paulo",
-      "team": "Barcelona",
-      "city": "São Paulo",
-      "country": "Brazil",
-      "lat": -23.5505,
-      "lng": -46.6333,
       "community": false
     },
     {
@@ -349,28 +288,6 @@
       "community": true
     },
     {
-      "id": "madrid-piornalega",
-      "name": "Peña Madridista Piornalega",
-      "team": "Real Madrid",
-      "city": "Piornal",
-      "country": "Spain",
-      "lat": 40.1167,
-      "lng": -5.8500,
-      "instagram": "@p.madridista_piornalega",
-      "community": true
-    },
-    {
-      "id": "madrid-salta",
-      "name": "Peña Madridista Salta",
-      "team": "Real Madrid",
-      "city": "Salta",
-      "country": "Argentina",
-      "lat": -24.7859,
-      "lng": -65.4117,
-      "instagram": "@pena.madridista.salta.org",
-      "community": true
-    },
-    {
       "id": "madrid-filipinas",
       "name": "Peña Madridista Filipinas",
       "team": "Real Madrid",
@@ -424,46 +341,6 @@
       "community": false
     },
     {
-      "id": "bayern-munich",
-      "name": "Bayern Fan Club München",
-      "team": "Bayern",
-      "city": "Munich",
-      "country": "Germany",
-      "lat": 48.2188,
-      "lng": 11.6247,
-      "community": false
-    },
-    {
-      "id": "boca-nyc",
-      "name": "Peña Boca Juniors New York",
-      "team": "Boca Juniors",
-      "city": "New York",
-      "country": "USA",
-      "lat": 40.7484,
-      "lng": -73.9857,
-      "community": false
-    },
-    {
-      "id": "boca-madrid",
-      "name": "Peña Boca Juniors Madrid",
-      "team": "Boca Juniors",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.4168,
-      "lng": -3.7038,
-      "community": false
-    },
-    {
-      "id": "liverpool-nyc",
-      "name": "Liverpool FC NYC",
-      "team": "Liverpool",
-      "city": "New York",
-      "country": "USA",
-      "lat": 40.7282,
-      "lng": -73.9942,
-      "community": false
-    },
-    {
       "id": "liverpool-london",
       "name": "Liverpool Supporters Club London",
       "team": "Liverpool",
@@ -474,16 +351,6 @@
       "community": false
     },
     {
-      "id": "manutd-nyc",
-      "name": "Manchester United NYC",
-      "team": "Manchester United",
-      "city": "New York",
-      "country": "USA",
-      "lat": 40.7580,
-      "lng": -73.9855,
-      "community": false
-    },
-    {
       "id": "manutd-london",
       "name": "Manchester United Supporters Club London",
       "team": "Manchester United",
@@ -491,26 +358,6 @@
       "country": "UK",
       "lat": 51.5145,
       "lng": -0.1440,
-      "community": false
-    },
-    {
-      "id": "river-nyc",
-      "name": "Peña River Plate New York",
-      "team": "River Plate",
-      "city": "New York",
-      "country": "USA",
-      "lat": 40.7282,
-      "lng": -73.9942,
-      "community": false
-    },
-    {
-      "id": "river-barcelona",
-      "name": "Peña River Plate Barcelona",
-      "team": "River Plate",
-      "city": "Barcelona",
-      "country": "Spain",
-      "lat": 41.3851,
-      "lng": 2.1734,
       "community": false
     }
   ]
