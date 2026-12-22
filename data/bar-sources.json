@@ -1515,5 +1515,13 @@
     "urls": [
       "https://fanzo.verseapps.co.uk/matchpint/?bun=212016"
     ]
+  },
+  {
+    "id": "per-crown-sports-bar",
+    "parser": "sportsyear",
+    "tz": "UTC",
+    "urls": [
+      "https://api.sportsyear.com.au/v1/fixtures/search?inCalendars=2a0e02ca5983f9bd12e074d2c122a61ea4c368bbbc9b81574e2e86dd0fc94123&startingAndEnding=0&offset=0&fromDateTZ={from_iso}&toDateTZ={to_iso}"
+    ]
   }
 ]
