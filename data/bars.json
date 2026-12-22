@@ -5937,6 +5937,8 @@
   {
   "id": "dus-oreillys-irish-pub",
   "name": "O'Reilly's Irish Pub",
+  "venue": "dusseldorf-o-reilly-s-irish-pub",
+  "venueName": "O'Reilly's Irish Pub",
   "city": "Düsseldorf",
   "zone": "Altstadt",
   "address": "Mutter-Ey-Straße 1, 40213 Düsseldorf",
@@ -11165,11 +11167,14 @@
     "notes": "Irish pub with multiple screens.",
     "notesEs": "Pub irlandés con muchas pantallas.",
     "source": "Public guides",
-    "web": ""
+    "web": "",
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City"]
   },
   {
     "id": "dus-3",
     "name": "O'Reilly's Düsseldorf",
+    "venue": "dusseldorf-o-reilly-s-irish-pub",
+    "venueName": "O'Reilly's Irish Pub",
     "city": "Düsseldorf",
     "zone": "City Centre",
     "address": "Mutter-Ey-Straße 1, 40213 Düsseldorf-Stadtbezirk 1, Germany",
@@ -11186,7 +11191,8 @@
     "notes": "Irish pub with big screens.",
     "notesEs": "Pub irlandés con pantallas grandes.",
     "source": "Public guides",
-    "web": ""
+    "web": "",
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal"]
   },
   {
     "id": "barca-marrakech",
@@ -20633,7 +20639,8 @@
     "notes": "Classic Irish pub right by the U-Bahn. Large screens and beer garden; football, rugby and NFL. Very popular on match days.",
     "notesEs": "Pub irlandés clásico junto al metro. Pantallas grandes y terraza; fútbol, rugby y NFL. Muy popular los días de partido.",
     "source": "Public guides",
-    "isPena": false
+    "isPena": false,
+    "confirmedMatches": ["2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City"]
   },
   {
     "id": "muc-stadion-schleissheimer",
@@ -46432,7 +46439,8 @@
     "bestFor": "football matches",
     "source": "Google Maps; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal"]
   },
   {
     "id": "hamburg-montgomery-champs",
