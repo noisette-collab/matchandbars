@@ -41336,5 +41336,34 @@
     "isPena": true,
     "team": "Green Bay Packers",
     "community": false
+  },
+  {
+    "id": "cpt-mojo-market",
+    "name": "Mojo Market",
+    "city": "Cape Town",
+    "zone": "Sea Point",
+    "address": "30 Regent Road, Sea Point, Cape Town 8060",
+    "sports": [
+      "rugby",
+      "football",
+      "cricket",
+      "f1",
+      "ufc"
+    ],
+    "lat": -33.91939,
+    "lng": 18.38551,
+    "maps": "https://maps.google.com/?q=Mojo+Market+30+Regent+Road+Sea+Point+Cape+Town",
+    "web": "https://mojomarket.co.za/sports",
+    "tags": [
+      "rugby",
+      "football",
+      "cricket",
+      "food market",
+      "big screens"
+    ],
+    "bestFor": "rugby, football, cricket",
+    "notes": "Food and drinks market in Sea Point with 35+ food stalls, 6 bars and live sport on giant screens (rugby, football, cricket, F1 and UFC). Free entrance, open 365 days.",
+    "notesEs": "Mercado gastronómico de Sea Point con más de 35 puestos de comida, 6 bares y deporte en directo en pantallas gigantes (rugby, fútbol, críquet, F1 y UFC). Entrada gratuita, abierto los 365 días.",
+    "source": "mojomarket.co.za; OpenStreetMap"
   }
 ]
