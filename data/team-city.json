@@ -208,6 +208,12 @@
   },
   {
     "team": "Liverpool",
+    "city": "Philadelphia",
+    "page": "liverpool-in-philadelphia.html",
+    "clubs": 2
+  },
+  {
+    "team": "Liverpool",
     "city": "Rome",
     "page": "liverpool-in-rome.html",
     "clubs": 2
@@ -360,6 +366,13 @@
     "team": "Barcelona",
     "city": "Bilbao",
     "page": "barca-in-bilbao.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Barcelona",
+    "city": "Boston",
+    "page": "barca-in-boston.html",
     "clubs": 1,
     "noindex": true
   },
@@ -575,6 +588,13 @@
   },
   {
     "team": "Everton",
+    "city": "Philadelphia",
+    "page": "everton-in-philadelphia.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Everton",
     "city": "San Francisco",
     "page": "everton-in-san-francisco.html",
     "clubs": 1,
@@ -707,6 +727,13 @@
     "noindex": true
   },
   {
+    "team": "Manchester City",
+    "city": "Philadelphia",
+    "page": "manchester-city-in-philadelphia.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
     "team": "Manchester United",
     "city": "Barcelona",
     "page": "manutd-in-barcelona.html",
@@ -731,6 +758,13 @@
     "team": "Manchester United",
     "city": "Las Vegas",
     "page": "manutd-in-las-vegas.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
+    "city": "Philadelphia",
+    "page": "manutd-in-philadelphia.html",
     "clubs": 1,
     "noindex": true
   },
