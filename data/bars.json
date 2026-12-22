@@ -40171,6 +40171,27 @@
     "community": false
   },
   {
+    "id": "barcelona-chill-bar",
+    "name": "Chill Bar",
+    "city": "Barcelona",
+    "zone": "Eixample",
+    "barrio": "la Sagrada Família",
+    "address": "Carrer de Provença 424, 08025 Barcelona",
+    "sports": ["football", "rugby", "nfl", "nba"],
+    "lat": 41.4023234,
+    "lng": 2.1717548,
+    "maps": "https://maps.google.com/?q=Chill+Bar+Carrer+de+Proven%C3%A7a+424+Barcelona",
+    "instagram": "@chillbarbcn",
+    "web": "https://www.chillbarcelona.com/",
+    "tags": ["football", "sports bar"],
+    "bestFor": "La Liga and FC Barcelona matches",
+    "notes": "Tapas and cocktail bar in Eixample that shows every FC Barcelona game and La Liga all week, plus the Premier League, Champions League, rugby and US sports.",
+    "notesEs": "Bar de tapas y cócteles en el Eixample que pone todos los partidos del Barça y LaLiga toda la semana, además de la Premier, la Champions, rugby y deportes estadounidenses.",
+    "source": "chillbarcelona.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
     "id": "cdmx-san-petter-mixcoac",
     "name": "San Petter Mixcoac",
     "venue": "cdmx-san-petter-mixcoac",

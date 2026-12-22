@@ -1579,5 +1579,13 @@
     "urls": [
       "https://www.highlanderome.com/58-weekly-sports-schedule"
     ]
+  },
+  {
+    "id": "barcelona-chill-bar",
+    "parser": "ics",
+    "tz": "UTC",
+    "urls": [
+      "https://calendar.google.com/calendar/ical/608a4ff6ee005df2e58ce61d1225be620e481303ce2eca28d8b5280276551470%40group.calendar.google.com/public/basic.ics"
+    ]
   }
 ]
