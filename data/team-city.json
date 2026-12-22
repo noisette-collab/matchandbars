@@ -184,6 +184,12 @@
   },
   {
     "team": "Everton",
+    "city": "Bordeaux",
+    "page": "everton-in-bordeaux.html",
+    "clubs": 2
+  },
+  {
+    "team": "Everton",
     "city": "Rome",
     "page": "everton-in-rome.html",
     "clubs": 2
@@ -338,6 +344,13 @@
   },
   {
     "team": "Atlético Madrid",
+    "city": "Bordeaux",
+    "page": "atletico-in-bordeaux.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Atlético Madrid",
     "city": "Florence",
     "page": "atletico-in-florence.html",
     "clubs": 1,
@@ -347,6 +360,13 @@
     "team": "Atlético Madrid",
     "city": "Hamburg",
     "page": "atletico-in-hamburg.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Atlético Madrid",
+    "city": "Lyon",
+    "page": "atletico-in-lyon.html",
     "clubs": 1,
     "noindex": true
   },
@@ -555,6 +575,13 @@
   },
   {
     "team": "Everton",
+    "city": "Lyon",
+    "page": "everton-in-lyon.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Everton",
     "city": "Marbella",
     "page": "everton-in-marbella.html",
     "clubs": 1,
@@ -618,6 +645,13 @@
   },
   {
     "team": "Liverpool",
+    "city": "Bordeaux",
+    "page": "liverpool-in-bordeaux.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
     "city": "Boston",
     "page": "liverpool-in-boston.html",
     "clubs": 1,
@@ -662,6 +696,13 @@
     "team": "Liverpool",
     "city": "Los Angeles",
     "page": "liverpool-in-los-angeles.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Lyon",
+    "page": "liverpool-in-lyon.html",
     "clubs": 1,
     "noindex": true
   },

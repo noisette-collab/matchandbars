@@ -1587,5 +1587,159 @@
     "urls": [
       "https://calendar.google.com/calendar/ical/608a4ff6ee005df2e58ce61d1225be620e481303ce2eca28d8b5280276551470%40group.calendar.google.com/public/basic.ics"
     ]
+  },
+  {
+    "id": "paris-belushis-canal",
+    "parser": "belushis",
+    "tz": "Europe/Paris",
+    "urls": [
+      "https://belushis.com/paris-canal/live-sport/football/",
+      "https://belushis.com/paris-canal/live-sport/nfl/",
+      "https://belushis.com/paris-canal/live-sport/rugby/"
+    ]
+  },
+  {
+    "id": "par-bombardier",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/75968/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "paris-the-harp-bar",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/76014/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "paris-the-lions",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/76390/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "paris-halls-beer-tavern",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/76512/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "marseille-obradys-irish-pub",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/76035/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "lyon-the-elephant-castle",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/108402/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "bordeaux-sweeney-todds",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/82094/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "bordeaux-the-houses-of-parliament",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/76180/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "bordeaux-the-red-lion",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/111562/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "toulouse-the-george-and-dragon",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/76694/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "toulouse-the-danu",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/110301/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "toulouse-the-melting-pot-pub",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/107765/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "toulouse-london-town-pub",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/76692/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "montpellier-the-shakespeare",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/76578/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "perpignan-arena-bar",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/110075/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "reims-the-market-brew-house",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/111669/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "nice-ma-nolans-nice-port",
+    "parser": "datetable",
+    "tz": "Europe/Paris",
+    "urls": [
+      "https://ma-nolans.com/live-events/live-sport/"
+    ]
+  },
+  {
+    "id": "toulouse-the-four-monkeys",
+    "parser": "fanzofeed",
+    "tz": "UTC",
+    "urls": [
+      "https://thefourmonkeys.fr/sport/"
+    ]
   }
 ]

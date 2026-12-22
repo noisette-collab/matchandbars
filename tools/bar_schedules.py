@@ -36,6 +36,9 @@ Parsers:
   sportsyear  The Sportsyear calendar widget (Crown Perth): api.sportsyear.com.au/v1/fixtures/search
             with inCalendars={hash} and {from_iso}/{to_iso} (YYYY-MM-DD, today and today + 7 days); UTC
             times ("tz": "UTC").
+  datetable  Rows of five cells: "26.12.2026", "13:30", "Football", "Home v Away", competition (Ma Nolan's).
+  fanzofeed  The Fanzo cards that The Four Monkeys prints on its own page: "26 décembre 2026", "17h30",
+            "Home vs Away". Its times are UTC, not local ("tz": "UTC").
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -68,7 +71,7 @@ MONTH_RE = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?"
 
 # Names bars use → name in data/fixtures.json (after norm()).
 ALIASES = {
-    "barca": "barcelona", "fc barcelona": "barcelona", "barcelona fc": "barcelona",
+    "barca": "barcelona", "barcelone": "barcelona", "lou rugby": "lyon ou", "toulouse": "stade toulousain", "fc barcelona": "barcelona", "barcelona fc": "barcelona",
     "man city": "manchester city", "man utd": "manchester united", "man united": "manchester united",
     "man u": "manchester united", "spurs": "tottenham", "wolves": "wolverhampton",
     "atleti": "atletico madrid", "atletico": "atletico madrid", "real betis": "betis",
@@ -452,7 +455,39 @@ def parse_ics(page, today):
     return items
 
 
-PARSERS = {"ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+def parse_datetable(page, today):
+    """Ma Nolan's: "26.12.2026", "13:30", "Football", "Aston Villa v Leeds", "Premier League"."""
+    lines, items = page_lines(page), []
+    for i in range(len(lines) - 3):
+        d = re.match(r"^(\d{1,2})\.(\d{1,2})\.(\d{4})$", lines[i])
+        t = re.match(r"^\d{1,2}:\d\d$", lines[i + 1])
+        m = re.match(r"^(.+?)\s+vs?\.?\s+(.+)$", lines[i + 3], re.I)
+        if d and t and m:
+            day = date(int(d.group(3)), int(d.group(2)), int(d.group(1)))
+            items.append((day, clean_time(lines[i + 1]), m.group(1), m.group(2), lines[i + 3]))
+    return items
+
+
+FRENCH_MONTHS = {m: i + 1 for i, m in enumerate(
+    ["janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet", "aout", "septembre", "octobre",
+     "novembre", "decembre"])}
+
+
+def parse_fanzofeed(page, today):
+    """The Four Monkeys: "26 décembre 2026", "17h30", "Hull City vs Liverpool". The site prints the
+    Fanzo times as they come (UTC), so the source must use "tz": "UTC"."""
+    lines, items = page_lines(page), []
+    for i in range(len(lines) - 2):
+        d = re.match(r"^(\d{1,2}) ([a-z]+) (\d{4})$", norm(lines[i]))
+        t = re.match(r"^\d{1,2}h\d\d$", lines[i + 1])
+        m = re.match(r"^(.+?)\s+vs\.?\s+(.+)$", lines[i + 2], re.I)
+        if d and t and m and d.group(2) in FRENCH_MONTHS:
+            day = date(int(d.group(3)), FRENCH_MONTHS[d.group(2)], int(d.group(1)))
+            items.append((day, clean_time(lines[i + 1]), m.group(1), m.group(2), lines[i + 2]))
+    return items
+
+
+PARSERS = {"datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
