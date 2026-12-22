@@ -4494,14 +4494,14 @@
   "maps": "https://maps.google.com/?q=DNVR+Bar+2239+E+Colfax+Ave+Denver",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Manchester City matches",
-  "notes": "Official Manchester City supporters club in Denver. Watch parties at The DNVR Sports Bar (corner of York St).",
-  "notesEs": "Peña oficial del Manchester City en Denver. Ven los partidos en The DNVR Sports Bar (esquina con York St).",
+  "notes": "Official Manchester City supporters club in Denver. Watch parties at The DNVR Sports Bar (corner of York St). Next: Newcastle vs Manchester City on Sat 26 Dec 2026, 1:00 PM, and Everton vs Manchester City on Tue 29 Dec 2026, 1:15 PM (Denver time).",
+  "notesEs": "Peña oficial del Manchester City en Denver. Ven los partidos en The DNVR Sports Bar (esquina con York St). Próximos: Newcastle - Manchester City el sábado 26 de diciembre de 2026 a las 13:00 y Everton - Manchester City el martes 29 de diciembre de 2026 a las 13:15 (hora de Denver).",
   "source": "Instagram @milehighcityzens",
   "instagram": "@milehighcityzens",
   "isPena": true,
   "team": "Manchester City",
   "community": true,
-  "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea", "2026-12-19|Manchester City|Hull"]
+  "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea", "2026-12-19|Manchester City|Hull", "2026-12-26|Newcastle|Manchester City", "2026-12-29|Everton|Manchester City"]
 },
   {
   "id": "mancity-philadelphia-mcfcphilly",
@@ -12384,14 +12384,16 @@
   {
     "id": "arsenal-buenos-aires-sullivans",
     "name": "Arsenal Argentina (Irish Sullivan's, Palermo)",
+    "venue": "buenos-aires-sullivans",
+    "venueName": "Irish Pub Sullivan's",
     "city": "Buenos Aires",
     "zone": "Palermo Soho",
     "address": "Sullivan's Irish Pub, Jorge Luis Borges 1702 (esq. El Salvador), Palermo, C1414 CABA, Argentina",
     "sports": [
       "football"
     ],
-    "lat": -34.5878,
-    "lng": -58.4297,
+    "lat": -34.5878889,
+    "lng": -58.4291719,
     "maps": "https://maps.google.com/?q=Sullivan's+Irish+Pub+Jorge+Luis+Borges+1702+Buenos+Aires",
     "tags": [
       "football",
@@ -12400,14 +12402,41 @@
       "irish pub"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Arsenal Argentina, the Buenos Aires Gooners. Premier League screenings at Sullivan's Irish Pub (Borges 1702, Palermo Soho), open to everyone. Arsenal vs Manchester United on Sun 20 Dec 2026, meeting from 13:00 (Buenos Aires time). Check @arsenalargentina for the next screening. Approximate pin.",
-    "notesEs": "Arsenal Argentina, los Gooners de Buenos Aires. Ven la Premier en Sullivan's Irish Pub (Borges 1702, Palermo Soho), abierto a todo el público. Arsenal - Manchester United el domingo 20 de diciembre de 2026, quedada desde las 13:00 (hora de Buenos Aires). Consulta @arsenalargentina para la próxima proyección. Ubicación aproximada.",
+    "notes": "Arsenal Argentina, the Buenos Aires Gooners. Premier League screenings at Sullivan's Irish Pub (Borges 1702, Palermo Soho), open to everyone. Arsenal vs Manchester United on Sun 20 Dec 2026, meeting from 13:00 (Buenos Aires time). Check @arsenalargentina for the next screening.",
+    "notesEs": "Arsenal Argentina, los Gooners de Buenos Aires. Ven la Premier en Sullivan's Irish Pub (Borges 1702, Palermo Soho), abierto a todo el público. Arsenal - Manchester United el domingo 20 de diciembre de 2026, quedada desde las 13:00 (hora de Buenos Aires). Consulta @arsenalargentina para la próxima proyección.",
     "source": "Instagram @arsenalargentina",
     "instagram": "@arsenalargentina",
     "isPena": true,
     "team": "Arsenal",
     "community": false,
     "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-20|Arsenal|Manchester United"]
+  },
+  {
+    "id": "buenos-aires-sullivans",
+    "name": "Irish Pub Sullivan's",
+    "venue": "buenos-aires-sullivans",
+    "venueName": "Irish Pub Sullivan's",
+    "city": "Buenos Aires",
+    "zone": "Palermo Soho",
+    "address": "Jorge Luis Borges 1702 (esq. El Salvador), Palermo, C1414 CABA, Argentina",
+    "sports": [
+      "football"
+    ],
+    "lat": -34.5878889,
+    "lng": -58.4291719,
+    "maps": "https://maps.google.com/?q=Sullivan's+Irish+Pub+Jorge+Luis+Borges+1702+Buenos+Aires",
+    "instagram": "@irishpub_sullivans",
+    "tags": [
+      "football",
+      "sports bar",
+      "irish pub"
+    ],
+    "bestFor": "football matches",
+    "notes": "Irish pub and sports bar in Palermo Soho with screens on two floors, food, cocktails and live music. Home of Arsenal Argentina screenings.",
+    "notesEs": "Pub irlandés y sport bar en Palermo Soho, con pantallas en dos plantas, comida, tragos y música en vivo. Acoge las proyecciones de Arsenal Argentina.",
+    "source": "Instagram @irishpub_sullivans; Buenos Aires Herald; OpenStreetMap",
+    "isPena": false,
+    "community": false
   },
   {
     "id": "lloret-queen-vic",
@@ -18936,15 +18965,15 @@
       "fan club"
     ],
     "bestFor": "Leeds United matches",
-    "notes": "Leeds United Virginia supporters club. Man City vs Leeds on Wed 2 Dec 2026, 2:30 PM (Eastern time), and Liverpool vs Leeds on Sat 12 Dec 2026, 10 AM (Eastern time), at SuperFly Brewing Co.",
-    "notesEs": "Peña del Leeds United en Virginia. Man City - Leeds el miércoles 2 de diciembre de 2026 a las 14:30 (hora del este) y Liverpool - Leeds el sábado 12 de diciembre de 2026 a las 10:00 (hora del este), en SuperFly Brewing Co.",
+    "notes": "Leeds United Virginia supporters club. Watch parties at SuperFly Brewing Co. Boxing Day: Aston Villa vs Leeds on Sat 26 Dec 2026, 7:30 AM (Eastern time).",
+    "notesEs": "Peña del Leeds United en Virginia. Ven los partidos en SuperFly Brewing Co. Boxing Day: Aston Villa - Leeds el sábado 26 de diciembre de 2026 a las 7:30 (hora del este).",
     "source": "Instagram @leeds_united_virginia",
     "instagram": "@leeds_united_virginia",
     "isPena": true,
     "team": "Leeds United",
     "community": false,
     "confirmedMatches": [
-      "2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham"]
+      "2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham", "2026-12-26|Aston Villa|Leeds"]
   },
   {
     "id": "rm-banjarmasin-urbanjarmarket",
@@ -45992,6 +46021,55 @@
     "tags": ["football", "sports bar"],
     "bestFor": "football matches",
     "source": "Google Maps; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "rouen-okallaghans",
+    "name": "O'Kallaghan's",
+    "city": "Rouen",
+    "zone": "Rouen",
+    "address": "13 Place du Général de Gaulle, 76000 Rouen",
+    "sports": ["football"],
+    "lat": 49.44261,
+    "lng": 1.09793,
+    "maps": "https://maps.google.com/?q=O%27Kallaghan%27s+13+Place+du+G%C3%A9n%C3%A9ral+de+Gaulle%2C+76000+Rouen",
+    "tags": ["football", "sports bar"],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Google Maps; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "le-mans-the-elephant-pub",
+    "name": "The Elephant Pub",
+    "city": "Le Mans",
+    "zone": "Le Mans",
+    "address": "25 Rue d'Alger, 72000 Le Mans",
+    "sports": ["football"],
+    "lat": 48.001966,
+    "lng": 0.194566,
+    "maps": "https://maps.google.com/?q=The+Elephant+Pub+25+Rue+d%27Alger%2C+72000+Le+Mans",
+    "tags": ["football", "sports bar"],
+    "bestFor": "football matches",
+    "source": "Google Maps; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "la-rochelle-the-famous-pub",
+    "name": "The Famous Pub",
+    "city": "La Rochelle",
+    "zone": "La Rochelle",
+    "address": "14 Quai Duperré, 17000 La Rochelle",
+    "sports": ["football"],
+    "lat": 46.158278,
+    "lng": -1.152011,
+    "maps": "https://maps.google.com/?q=The+Famous+Pub+14+Quai+Duperr%C3%A9%2C+17000+La+Rochelle",
+    "web": "https://the-famous-pub.fr/",
+    "tags": ["football", "sports bar"],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Google Maps; Match & Bars",
     "isPena": false,
     "community": false
   },
