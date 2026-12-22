@@ -1571,5 +1571,13 @@
     "urls": [
       "https://the-great.ch/"
     ]
+  },
+  {
+    "id": "liverpool-highlander-rome",
+    "parser": "startingat",
+    "tz": "Europe/Rome",
+    "urls": [
+      "https://www.highlanderome.com/58-weekly-sports-schedule"
+    ]
   }
 ]

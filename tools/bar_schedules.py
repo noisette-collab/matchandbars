@@ -77,7 +77,7 @@ ALIASES = {
     "forest": "nottingham forest", "notham forest": "nottingham forest",
     "a club": "athletic club", "r betis": "betis", "a villa": "aston villa", "c palace": "crystal palace",
     "n forest": "nottingham forest", "notts forest": "nottingham forest",
-    "inter mailand": "inter", "lazio rom": "lazio",
+    "inter mailand": "inter", "lazio rom": "lazio", "internazionale": "inter",
     "ath bilbao": "athletic club", "athletic bilbao": "athletic club", "bilbao": "athletic club",
 }
 # Words that never identify a team on their own.
@@ -408,7 +408,30 @@ def parse_germanlist(page, today):
     return items
 
 
-PARSERS = {"goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+def parse_startingat(page, today):
+    """The Highlander (Rome): "Monday 21st December 2026", "Starting at 21:00", "Home v Away".
+    Matches followed by "(Upon Request)" are only shown if someone asks, so they are skipped."""
+    lines, items, current, t = page_lines(page), [], None, None
+    for i, line in enumerate(lines):
+        d = day_heading(re.sub(r"\s+\d{4}$", "", line), today)
+        if d:
+            current, t = d, None
+            continue
+        m = re.match(r"^starting at (\d{1,2}[:.]\d{2})$", line, re.I)
+        if m:
+            t = clean_time(m.group(1))
+            continue
+        m = re.match(r"^(.+?)\s+(?:v|vs|@)\.?\s+(.+)$", line, re.I)
+        if not (current and t and m):
+            continue
+        if i + 1 < len(lines) and "upon request" in lines[i + 1].lower():
+            continue
+        home, away = (m.group(2), m.group(1)) if " @ " in line else (m.group(1), m.group(2))
+        items.append((current, t, home, away, line))
+    return items
+
+
+PARSERS = {"startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
