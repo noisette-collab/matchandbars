@@ -11,7 +11,8 @@ data/fixtures.json, "Red Zone"...) are only reported.
 
 Parsers:
   text      Plain text schedules: a day heading ("Saturday 19th December", "Sunday, December 20th:")
-            followed by lines like "21h Barça v Real Sociedad" or "Barcelona vs Real Sociedad @ 21:00".
+            followed by lines like "21h Barça v Real Sociedad", "Barcelona vs Real Sociedad @ 21:00",
+            "Hull vs. Liverpool / 18:30" (Kennedy's) or "Leeds v Fulham 16:00" (O'Reilly's).
   belushis  Belushi's fixture cards (date "19 Dec", time, two team names). The page only carries
             the current day, so it is meant to run every day.
   cards     Match cards: a date line ("21 DEC", "Fri 25 Dec") and a time line ("21:00") with the
@@ -39,9 +40,11 @@ Parsers:
   datetable  Rows of five cells: "26.12.2026", "13:30", "Football", "Home v Away", competition (Ma Nolan's).
   fanzofeed  The Fanzo cards that The Four Monkeys prints on its own page: "26 décembre 2026", "17h30",
             "Home vs Away". Its times are UTC, not local ("tz": "UTC").
-  jsonld    schema.org Event objects in the page (Kilian's and Ned Kelly's, Munich): "Home v Away" or
-            "Away @ Home". Their start is the booking time, hours before the kick-off, so these
-            sources set "max_diff_min" (minutes allowed instead of MAX_DIFF_MIN).
+  jsonld    schema.org Event objects in the page (O'Kellys, Freiburg; Kilian's and Ned Kelly's,
+            Munich): "Home v Away" or "Away @ Home". In the two Munich bars the start is the booking
+            time, hours before the kick-off, so they set "max_diff_min" (instead of MAX_DIFF_MIN).
+  spielplan  Stadion an der Schleißheimer Straße: "Samstag 09.01.", then "15.30 Uhr, Bundesliga:
+            Frankfurt-Schalke und Köln-Freiburg".
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -84,6 +87,8 @@ ALIASES = {
     "a club": "athletic club", "r betis": "betis", "a villa": "aston villa", "c palace": "crystal palace",
     "n forest": "nottingham forest", "notts forest": "nottingham forest",
     "inter mailand": "inter", "lazio rom": "lazio", "internazionale": "inter",
+    "hsv": "hamburger sv", "gladbach": "borussia monchengladbach", "b monchengladbach": "borussia monchengladbach",
+    "b mgladbach": "borussia monchengladbach", "b munchen": "bayern", "bayern munchen": "bayern", "manchester utd": "manchester united",
     "ath bilbao": "athletic club", "athletic bilbao": "athletic club", "bilbao": "athletic club",
 }
 # Words that never identify a team on their own.
@@ -161,7 +166,7 @@ def guess_year(month, day, today):
 
 def day_heading(line, today):
     low = line.lower()
-    m = re.match(r"^(?:%s),?\s+(?:(\d{1,2})(?:st|nd|rd|th)?\s+%s|%s\s+(\d{1,2})(?:st|nd|rd|th)?)\s*:?$"
+    m = re.match(r"^(?:%s),?\s+(?:(\d{1,2})(?:st|nd|rd|th|\.)?\s+%s|%s\s+(\d{1,2})(?:st|nd|rd|th)?)\s*:?$"
                  % (WEEKDAYS, MONTH_RE, MONTH_RE), low)
     if not m:
         return None
@@ -180,7 +185,7 @@ def clean_time(t):
 
 TIME = r"(\d{1,2}(?:[:.]\d{2}|h\d{0,2}))"
 LINE_A = re.compile(r"^\W*%s\s+(.+?)\s+(?:v|vs|-)\.?\s+(.+?)\s*$" % TIME, re.I)   # 21h Home v Away
-LINE_B = re.compile(r"^\W*(.+?)\s+(?:v|vs)\.?\s+(.+?)\s*(?:@|-|–)\s*%s\s*$" % TIME, re.I)  # Home vs Away @ 21:00
+LINE_B = re.compile(r"^\W*(.+?)\s+(?:v|vs)\.?\s+(.+?)(?:\s*(?:@|-|–|/)\s*|\s+)%s\s*$" % TIME, re.I)  # Home vs Away @ 21:00, / 21:00 or 21:00
 
 
 def parse_text(page, today):
@@ -335,7 +340,7 @@ WEEKDAY_NAMES = WEEKDAYS.split("|")
 def weekday_day(line, today):
     """'Saturday 26' -> the date with that day number nearest to today; when the weekday does not
     match, the day before or after that does (sites often get one of the two wrong)."""
-    m = re.match(r"^(%s)\s+(\d{1,2})$" % WEEKDAYS, line.strip().lower())
+    m = re.match(r"^(%s)\s+(\d{1,2})(?:st|nd|rd|th)?$" % WEEKDAYS, line.strip().lower())
     if not m:
         return None
     wd, day = WEEKDAY_NAMES.index(m.group(1)), int(m.group(2))
@@ -504,7 +509,8 @@ def parse_jsonld(page, today):
         for e in nodes:
             if e.get("@type") not in ("Event", "SportsEvent") or "Cancelled" in e.get("eventStatus", ""):
                 continue
-            name = html.unescape(e.get("name", ""))
+            # O'Kellys: "Hull v Liverpool (Premier League) live at O'Kellys"
+            name = re.sub(r"\s*\([^)]*\)\s*live at .*$", "", html.unescape(e.get("name", "")))
             m = re.match(r"^(.+?)\s+(vs?\.?|@)\s+(.+)$", name, re.I)
             d = re.match(r"^(\d{4}-\d\d-\d\d)T(\d\d:\d\d)", e.get("startDate", ""))
             if m and d:
@@ -513,7 +519,26 @@ def parse_jsonld(page, today):
     return items
 
 
-PARSERS = {"jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+def parse_spielplan(page, today):
+    """Stadion an der Schleißheimer Straße: "Samstag 09.01." then "15.30 Uhr, Bundesliga: Konferenz,
+    Frankfurt-Schalke und Köln-Freiburg". Matches shown only on request ("bei Interesse") are skipped."""
+    items, current = [], None
+    for line in page_lines(page):
+        d = re.match(r"^(?:Mo|Di|Mi|Do|Fr|Sa|So)[a-z]*,? (\d{1,2})\.(\d{1,2})\.(?:\d{4})?$", line)
+        if d:
+            current = guess_year(int(d.group(2)), int(d.group(1)), today)
+            continue
+        m = re.match(r"^(\d{1,2}[.:]\d\d) Uhr, [^:]+: (.+)$", line)
+        if not m or not current or "bei Interesse" in line:
+            continue
+        for match in re.split(r", | und ", m.group(2)):
+            teams = re.match(r"^([^-–]+?)\s*[-–]\s*([^-–]+)$", match)
+            if teams:
+                items.append((current, clean_time(m.group(1)), teams.group(1), teams.group(2), line))
+    return items
+
+
+PARSERS = {"spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
