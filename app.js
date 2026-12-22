@@ -39,12 +39,12 @@
     Liverpool: [53.4084, -2.9916], Manchester: [53.4808, -2.2426]
   };
   const CITY_ES = {
-    Amsterdam: "Ámsterdam", Antwerp: "Amberes", Athens: "Atenas", Basel: "Basilea", Berlin: "Berlín", Bern: "Berna", Bordeaux: "Burdeos", Bruges: "Brujas", Brussels: "Bruselas", "Cape Town": "Ciudad del Cabo",
-    Copenhagen: "Copenhague", Dublin: "Dublín", Edinburgh: "Edimburgo", Florence: "Florencia", Frankfurt: "Fráncfort", Fribourg: "Friburgo", Geneva: "Ginebra", Ghent: "Gante",
+    Amsterdam: "Ámsterdam", Antwerp: "Amberes", Athens: "Atenas", Basel: "Basilea", Bergamo: "Bérgamo", Berlin: "Berlín", Bern: "Berna", Bologna: "Bolonia", Bordeaux: "Burdeos", Bruges: "Brujas", Brussels: "Bruselas", "Cape Town": "Ciudad del Cabo",
+    Copenhagen: "Copenhague", Dublin: "Dublín", Edinburgh: "Edimburgo", Florence: "Florencia", Frankfurt: "Fráncfort", Fribourg: "Friburgo", Geneva: "Ginebra", Genoa: "Génova", Ghent: "Gante",
     Hamburg: "Hamburgo", Lausanne: "Lausana", Leuven: "Lovaina", "Liège": "Lieja", Lisbon: "Lisboa", Luxembourg: "Luxemburgo", London: "Londres", Lucerne: "Lucerna", Marseille: "Marsella", "Mexico City": "Ciudad de México",
-    Milan: "Milán", Munich: "Múnich", Naples: "Nápoles", "New York": "Nueva York", Nice: "Niza", Nuremberg: "Núremberg",
+    Milan: "Milán", Modena: "Módena", Munich: "Múnich", Naples: "Nápoles", "New York": "Nueva York", Nice: "Niza", Nuremberg: "Núremberg",
     Paris: "París", Philadelphia: "Filadelfia", Rome: "Roma", Seoul: "Seúl", Singapore: "Singapur", "St. Gallen": "San Galo", Stockholm: "Estocolmo", "The Hague": "La Haya",
-    Sydney: "Sídney", Tokyo: "Tokio", Turin: "Turín", Vienna: "Viena", Warsaw: "Varsovia", Zurich: "Zúrich"
+    Sydney: "Sídney", Tokyo: "Tokio", Turin: "Turín", Venice: "Venecia", Vienna: "Viena", Warsaw: "Varsovia", Zurich: "Zúrich"
   };
   const cityName = (c) => LANG === "es" ? (CITY_ES[c] || c) : c;
 
