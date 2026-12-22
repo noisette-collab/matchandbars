@@ -25,6 +25,8 @@ Parsers:
             (MM/DD/YYYY, today and today + 7 days).
   matchpint The Matchpint list that Mitchells & Butlers pubs embed (O'Neill's):
             fanzo.verseapps.co.uk/matchpint/?bun={unit}, JSON with UK local times ("tz": "Europe/London").
+  mycalendar  WordPress "My Calendar" event lists (Michael Collins): an event title ("ASTON VILLA V
+            LEEDS UTD") followed by its date ("December 26, 2026") and time ("4:00 pm").
   sportsyear  The Sportsyear calendar widget (Crown Perth): api.sportsyear.com.au/v1/fixtures/search
             with inCalendars={hash} and {from_iso}/{to_iso} (YYYY-MM-DD, today and today + 7 days); UTC
             times ("tz": "UTC").
@@ -293,7 +295,26 @@ def parse_sportsyear(page, today):
     return items
 
 
-PARSERS = {"sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+def parse_mycalendar(page, today):
+    """WordPress My Calendar list view: a title line, then "Month D, YYYY" and "h:mm am/pm"."""
+    lines = page_lines(page)
+    items = []
+    for i in range(1, len(lines) - 1):
+        d = re.match(r"^(%s)\s+(\d{1,2}),\s+(\d{4})$" % MONTH_RE, lines[i], re.I)
+        t = re.match(r"^(\d{1,2}):(\d\d)\s*([ap])m$", lines[i + 1], re.I)
+        title = re.sub(r"^.*\(\d+ events?\)\s*", "", lines[i - 1])
+        half = title[:len(title) // 2].strip()
+        if half and title == "%s %s" % (half, half):  # the plugin prints each title twice
+            title = half
+        m = re.match(r"^(.+?)\s+(?:v|vs)\.?\s+(.+)$", title, re.I)
+        if d and t and m:
+            hh = int(t.group(1)) % 12 + (12 if t.group(3).lower() == "p" else 0)
+            day = date(int(d.group(4)), MONTHS[d.group(2).lower()], int(d.group(3)))
+            items.append((day, "%02d:%s" % (hh, t.group(2)), m.group(1), m.group(2), title))
+    return items
+
+
+PARSERS = {"mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
