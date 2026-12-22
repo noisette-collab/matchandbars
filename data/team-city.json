@@ -81,8 +81,7 @@
     "team": "Atlético Madrid",
     "city": "Milan",
     "page": "atletico-in-milan.html",
-    "clubs": 3,
-    "noindex": true
+    "clubs": 3
   },
   {
     "team": "Atlético Madrid",
@@ -339,6 +338,13 @@
   },
   {
     "team": "Atlético Madrid",
+    "city": "Florence",
+    "page": "atletico-in-florence.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Atlético Madrid",
     "city": "Hamburg",
     "page": "atletico-in-hamburg.html",
     "clubs": 1,
@@ -355,6 +361,13 @@
     "team": "Atlético Madrid",
     "city": "Málaga",
     "page": "atletico-in-malaga.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Atlético Madrid",
+    "city": "Turin",
+    "page": "atletico-in-turin.html",
     "clubs": 1,
     "noindex": true
   },
@@ -514,6 +527,13 @@
   },
   {
     "team": "Everton",
+    "city": "Florence",
+    "page": "everton-in-florence.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Everton",
     "city": "Frankfurt",
     "page": "everton-in-frankfurt.html",
     "clubs": 1,
@@ -549,8 +569,22 @@
   },
   {
     "team": "Everton",
+    "city": "Milan",
+    "page": "everton-in-milan.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Everton",
     "city": "Munich",
     "page": "everton-in-munich.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Everton",
+    "city": "Naples",
+    "page": "everton-in-naples.html",
     "clubs": 1,
     "noindex": true
   },
@@ -605,6 +639,13 @@
   },
   {
     "team": "Liverpool",
+    "city": "Florence",
+    "page": "liverpool-in-florence.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
     "city": "Frankfurt",
     "page": "liverpool-in-frankfurt.html",
     "clubs": 1,
@@ -635,6 +676,13 @@
     "team": "Liverpool",
     "city": "Miami",
     "page": "liverpool-in-miami.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Milan",
+    "page": "liverpool-in-milan.html",
     "clubs": 1,
     "noindex": true
   },
