@@ -311,6 +311,23 @@
     "date": "2026-12-25",
     "time": "18:00",
     "competition": "NFL",
+    "city": "Munich",
+    "page": "chicago-bears-vs-green-bay-packers-in-munich.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-25|Chicago Bears|Green Bay Packers",
+    "home": "Chicago Bears",
+    "away": "Green Bay Packers",
+    "teams": [
+      "Chicago Bears",
+      "Green Bay Packers"
+    ],
+    "date": "2026-12-25",
+    "time": "18:00",
+    "competition": "NFL",
     "city": "Philadelphia",
     "page": "chicago-bears-vs-green-bay-packers-in-philadelphia.html",
     "venues": 2,
@@ -529,6 +546,23 @@
     "page": "aston-villa-vs-leeds-in-toulouse.html",
     "venues": 3,
     "confirmed": 3
+  },
+  {
+    "match": "2026-12-26|Aston Villa|Leeds",
+    "home": "Aston Villa",
+    "away": "Leeds",
+    "teams": [
+      "Aston Villa",
+      "Leeds United"
+    ],
+    "date": "2026-12-26",
+    "time": "12:30",
+    "competition": "Premier League",
+    "city": "Munich",
+    "page": "aston-villa-vs-leeds-in-munich.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Aston Villa|Leeds",
@@ -974,6 +1008,23 @@
     "date": "2026-12-26",
     "time": "15:00",
     "competition": "Premier League",
+    "city": "Munich",
+    "page": "tottenham-vs-bournemouth-in-munich.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-26|Tottenham|Bournemouth",
+    "home": "Tottenham",
+    "away": "Bournemouth",
+    "teams": [
+      "Tottenham",
+      "Bournemouth"
+    ],
+    "date": "2026-12-26",
+    "time": "15:00",
+    "competition": "Premier League",
     "city": "Toulouse",
     "page": "tottenham-vs-bournemouth-in-toulouse.html",
     "venues": 2,
@@ -1075,6 +1126,22 @@
     "page": "hull-vs-liverpool-in-philadelphia.html",
     "venues": 4,
     "confirmed": 4
+  },
+  {
+    "match": "2026-12-26|Hull|Liverpool",
+    "home": "Hull",
+    "away": "Liverpool",
+    "teams": [
+      "Hull",
+      "Liverpool"
+    ],
+    "date": "2026-12-26",
+    "time": "17:30",
+    "competition": "Premier League",
+    "city": "Munich",
+    "page": "hull-vs-liverpool-in-munich.html",
+    "venues": 3,
+    "confirmed": 2
   },
   {
     "match": "2026-12-26|Hull|Liverpool",
@@ -1608,6 +1675,23 @@
     "page": "newcastle-vs-manchester-city-in-las-vegas.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-26|Newcastle|Manchester City",
+    "home": "Newcastle",
+    "away": "Manchester City",
+    "teams": [
+      "Newcastle",
+      "Manchester City"
+    ],
+    "date": "2026-12-26",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Munich",
+    "page": "newcastle-vs-manchester-city-in-munich.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
