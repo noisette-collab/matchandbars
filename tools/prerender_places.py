@@ -293,16 +293,16 @@ def venue_card(v, lang):
 
 
 def match_event(key, v):
-    """A match the venue has announced ("date|home|away"): an Event held at the venue (the screening), about the
-    SportsEvent. The location is the bar itself, the only place we know; the stadium is not in our data."""
+    """A match the venue has announced ("date|home|away"): one SportsEvent held at the venue (the screening). The
+    location is the bar itself, the only place we know; the stadium is not in our data. No nested event without a
+    location: Search Console marks those as invalid ("Missing field location")."""
     day, home, away = key.split("|")
-    return {"@type": "Event", "name": f"{home} vs {away}", "startDate": day,
+    return {"@type": "SportsEvent", "name": f"{home} vs {away}", "startDate": day,
             "eventStatus": "https://schema.org/EventScheduled",
             "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
             "location": {"@type": "BarOrPub", "name": v["name"],
                          "address": {"@type": "PostalAddress", "streetAddress": v["address"], "addressLocality": v["city"]}},
-            "about": {"@type": "SportsEvent", "name": f"{home} vs {away}",
-                      "homeTeam": {"@type": "SportsTeam", "name": home}, "awayTeam": {"@type": "SportsTeam", "name": away}}}
+            "homeTeam": {"@type": "SportsTeam", "name": home}, "awayTeam": {"@type": "SportsTeam", "name": away}}
 
 
 def exact_geo(v):
