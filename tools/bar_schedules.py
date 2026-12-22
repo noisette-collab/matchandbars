@@ -25,6 +25,12 @@ Parsers:
             (MM/DD/YYYY, today and today + 7 days).
   matchpint The Matchpint list that Mitchells & Butlers pubs embed (O'Neill's):
             fanzo.verseapps.co.uk/matchpint/?bun={unit}, JSON with UK local times ("tz": "Europe/London").
+  triples   Weekday headings with only the day number ("Saturday 26") followed by one line per
+            match: home, time ("16 00" or "16:00"), away (Paddy Reilly's). If the weekday and the day
+            number disagree (a typo like "Sunday 28"), the date next to it with that weekday wins.
+  goal      GOAL Bern: "Dienstag 22.12.2026", then "21:00 Bar" (time and screen) and the teams on
+            two lines: "Inter Mailand", ": Lazio Rom".
+  germanlist  The Lion: "Dienstag, 8. Dezember", "Um 21:00 Uhr", then "Home x Away" lines.
   mycalendar  WordPress "My Calendar" event lists (Michael Collins): an event title ("ASTON VILLA V
             LEEDS UTD") followed by its date ("December 26, 2026") and time ("4:00 pm").
   sportsyear  The Sportsyear calendar widget (Crown Perth): api.sportsyear.com.au/v1/fixtures/search
@@ -69,6 +75,9 @@ ALIASES = {
     "psg": "paris saint germain", "inter milan": "inter", "bayern munich": "bayern",
     "rc deportivo": "deportivo", "deportivo la coruna": "deportivo", "sociedad": "real sociedad",
     "forest": "nottingham forest", "notham forest": "nottingham forest",
+    "a club": "athletic club", "r betis": "betis", "a villa": "aston villa", "c palace": "crystal palace",
+    "n forest": "nottingham forest", "notts forest": "nottingham forest",
+    "inter mailand": "inter", "lazio rom": "lazio", "internazionale": "inter",
     "ath bilbao": "athletic club", "athletic bilbao": "athletic club", "bilbao": "athletic club",
 }
 # Words that never identify a team on their own.
@@ -171,7 +180,7 @@ LINE_B = re.compile(r"^\W*(.+?)\s+(?:v|vs)\.?\s+(.+?)\s*(?:@|-|–)\s*%s\s*$" % 
 def parse_text(page, today):
     items, current = [], None
     for line in page_lines(page):
-        d = day_heading(line, today)
+        d = day_heading(line, today) or weekday_day(line, today)
         if d:
             current = d
             continue
@@ -314,7 +323,115 @@ def parse_mycalendar(page, today):
     return items
 
 
-PARSERS = {"mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+WEEKDAY_NAMES = WEEKDAYS.split("|")
+
+
+def weekday_day(line, today):
+    """'Saturday 26' -> the date with that day number nearest to today; when the weekday does not
+    match, the day before or after that does (sites often get one of the two wrong)."""
+    m = re.match(r"^(%s)\s+(\d{1,2})$" % WEEKDAYS, line.strip().lower())
+    if not m:
+        return None
+    wd, day = WEEKDAY_NAMES.index(m.group(1)), int(m.group(2))
+    base = None
+    for months in (0, 1, -1):
+        y, mo = today.year, today.month + months
+        y, mo = y + (mo - 1) // 12, (mo - 1) % 12 + 1
+        try:
+            d = date(y, mo, day)
+        except ValueError:
+            continue
+        if base is None or abs((d - today).days) < abs((base - today).days):
+            base = d
+    if base is None:
+        return None
+    for shift in (0, -1, 1):
+        d = base + timedelta(days=shift)
+        if d.weekday() == wd:
+            return d
+    return None
+
+
+def parse_triples(page, today):
+    """Paddy Reilly's: "Saturday 26", then one line per match: "Home 16 00 Away"."""
+    items, current = [], None
+    for line in page_lines(page):
+        d = weekday_day(line, today)
+        if d:
+            current = d
+            continue
+        m = re.match(r"^([^\d:]+?)\s+(\d{1,2})[ :.h]([0-5]\d)\s+([^\d:]+)$", line)
+        if current and m and int(m.group(2)) < 24:
+            items.append((current, "%02d:%s" % (int(m.group(2)), m.group(3)), m.group(1), m.group(4),
+                          "%s v %s" % (m.group(1), m.group(4))))
+    return items
+
+
+GERMAN_MONTHS = {m: i + 1 for i, m in enumerate(
+    ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september", "oktober",
+     "november", "dezember"])}
+
+
+def parse_goal(page, today):
+    """GOAL Bern: "Dienstag 22.12.2026", "21:00 Bar", "Inter Mailand", ": Lazio Rom"."""
+    lines = page_lines(page)
+    items, current = [], None
+    for i, line in enumerate(lines):
+        d = re.match(r"^[A-Za-zäöü]+,?\s+(\d{1,2})\.(\d{1,2})\.(\d{4})$", line)
+        if d:
+            current = date(int(d.group(3)), int(d.group(2)), int(d.group(1)))
+            continue
+        t = re.match(r"^(\d{1,2}):(\d\d)\s+\S+$", line)
+        away = re.match(r"^:\s*(.+)$", lines[i + 2]) if i + 2 < len(lines) else None
+        if current and t and away and not lines[i + 1].startswith(":"):
+            home, away = lines[i + 1], away.group(1)
+            items.append((current, "%02d:%s" % (int(t.group(1)), t.group(2)), home, away,
+                          "%s v %s" % (home, away)))
+    return items
+
+
+def parse_germanlist(page, today):
+    """The Lion: "Dienstag, 8. Dezember", "Um 21:00 Uhr", "Arsenal FC x Real Madrid"."""
+    items, current, ko = [], None, None
+    for line in page_lines(page):
+        d = re.match(r"^[A-Za-zäöü]+,\s+(\d{1,2})\.\s+([A-Za-zäöü]+)$", line)
+        if d and d.group(2).lower() in GERMAN_MONTHS:
+            current, ko = guess_year(GERMAN_MONTHS[d.group(2).lower()], int(d.group(1)), today), None
+            continue
+        t = re.match(r"^Um\s+(\d{1,2})[:.](\d\d)\s+Uhr$", line, re.I)
+        if t:
+            ko = "%02d:%s" % (int(t.group(1)), t.group(2))
+            continue
+        m = re.match(r"^(.+?)\s+x\s+(.+)$", line)
+        if current and ko and m:
+            items.append((current, ko, m.group(1), m.group(2), line))
+    return items
+
+
+def parse_startingat(page, today):
+    """The Highlander (Rome): "Monday 21st December 2026", "Starting at 21:00", "Home v Away".
+    Matches followed by "(Upon Request)" are only shown if someone asks, so they are skipped."""
+    lines, items, current, t = page_lines(page), [], None, None
+    for i, line in enumerate(lines):
+        d = day_heading(re.sub(r"\s+\d{4}$", "", line), today)
+        if d:
+            current, t = d, None
+            continue
+        m = re.match(r"^starting at (\d{1,2}[:.]\d{2})$", line, re.I)
+        if m:
+            t = clean_time(m.group(1))
+            continue
+        m = re.match(r"^(.+?)\s+(?:v|vs|@)\.?\s+(.+)$", line, re.I)
+        if not (current and t and m):
+            continue
+        if i + 1 < len(lines) and "upon request" in lines[i + 1].lower():
+            continue
+        home, away = (m.group(2), m.group(1)) if " @ " in line else (m.group(1), m.group(2))
+        items.append((current, t, home, away, line))
+    return items
+
+
+PARSERS = {"startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 

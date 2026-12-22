@@ -1531,5 +1531,53 @@
     "urls": [
       "https://michaelcollinspubs.com/live-sports/"
     ]
+  },
+  {
+    "id": "zrh-paddy-reillys",
+    "parser": "triples",
+    "tz": "Europe/Zurich",
+    "urls": [
+      "https://paddys.ch/zurich/sports/"
+    ]
+  },
+  {
+    "id": "bsl-paddy-reillys",
+    "parser": "triples",
+    "tz": "Europe/Zurich",
+    "urls": [
+      "https://paddys.ch/basel/sports/"
+    ]
+  },
+  {
+    "id": "zrh-lion-pub",
+    "parser": "germanlist",
+    "tz": "Europe/Zurich",
+    "urls": [
+      "https://thelion.ch/events/"
+    ]
+  },
+  {
+    "id": "brn-goal-fussballbar",
+    "parser": "goal",
+    "tz": "Europe/Zurich",
+    "urls": [
+      "https://goalfussballbar.ch/"
+    ]
+  },
+  {
+    "id": "lsn-great-escape",
+    "parser": "text",
+    "tz": "Europe/Zurich",
+    "urls": [
+      "https://the-great.ch/"
+    ]
+  },
+  {
+    "id": "liverpool-highlander-rome",
+    "parser": "startingat",
+    "tz": "Europe/Rome",
+    "urls": [
+      "https://www.highlanderome.com/58-weekly-sports-schedule"
+    ]
   }
 ]
