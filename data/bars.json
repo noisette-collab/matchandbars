@@ -2080,7 +2080,7 @@
     "isPena": true,
     "team": "Liverpool",
     "community": true,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-22|Inter|Lazio", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal"]
   },
   {
     "id": "liverpool-scholars-lounge-rome",
@@ -36985,7 +36985,8 @@
     "bestFor": "football, rugby",
     "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
     "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
-    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk"
+    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk",
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal"]
   },
   {
     "id": "oneills-london-surbiton",
@@ -40479,7 +40480,8 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; paddys.ch",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-22|Inter|Lazio", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland", "2026-12-26|Fulham|Brighton", "2026-12-26|Ipswich|Brentford", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Ulster|Connacht", "2026-12-27|Crystal Palace|Arsenal", "2026-12-27|Munster|Leinster"]
   },
   {
     "id": "zrh-piccolo-giardino",
@@ -40843,7 +40845,8 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; the-great.ch",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-22|Inter|Lazio"]
   },
   {
     "id": "lsn-king-size-pub",
@@ -40978,7 +40981,8 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; paddys.ch",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-22|Inter|Lazio", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland", "2026-12-26|Fulham|Brighton", "2026-12-26|Ipswich|Brentford", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Ulster|Connacht", "2026-12-27|Crystal Palace|Arsenal", "2026-12-27|Munster|Leinster"]
   },
   {
     "id": "bsl-zic-zac",
@@ -41029,7 +41033,8 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; goalfussballbar.ch",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-22|Inter|Lazio", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Everton|Sunderland", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal"]
   },
   {
     "id": "brn-mccarthys",

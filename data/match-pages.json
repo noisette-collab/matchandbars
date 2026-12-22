@@ -478,8 +478,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "aston-villa-vs-leeds-in-london.html",
-    "venues": 3,
-    "confirmed": 3
+    "venues": 4,
+    "confirmed": 4
   },
   {
     "match": "2026-12-26|Aston Villa|Leeds",
@@ -891,6 +891,22 @@
     "date": "2026-12-26",
     "time": "17:30",
     "competition": "Premier League",
+    "city": "London",
+    "page": "hull-vs-liverpool-in-london.html",
+    "venues": 6,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-26|Hull|Liverpool",
+    "home": "Hull",
+    "away": "Liverpool",
+    "teams": [
+      "Hull",
+      "Liverpool"
+    ],
+    "date": "2026-12-26",
+    "time": "17:30",
+    "competition": "Premier League",
     "city": "Barcelona",
     "page": "hull-vs-liverpool-in-barcelona.html",
     "venues": 5,
@@ -911,22 +927,6 @@
     "page": "hull-vs-liverpool-in-liverpool.html",
     "venues": 5,
     "confirmed": 0
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "London",
-    "page": "hull-vs-liverpool-in-london.html",
-    "venues": 5,
-    "confirmed": 2
   },
   {
     "match": "2026-12-26|Hull|Liverpool",
@@ -1193,7 +1193,7 @@
     "city": "Rome",
     "page": "hull-vs-liverpool-in-rome.html",
     "venues": 2,
-    "confirmed": 0,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -1212,6 +1212,22 @@
     "venues": 2,
     "confirmed": 2,
     "noindex": true
+  },
+  {
+    "match": "2026-12-26|Newcastle|Manchester City",
+    "home": "Newcastle",
+    "away": "Manchester City",
+    "teams": [
+      "Newcastle",
+      "Manchester City"
+    ],
+    "date": "2026-12-26",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "newcastle-vs-manchester-city-in-london.html",
+    "venues": 4,
+    "confirmed": 3
   },
   {
     "match": "2026-12-26|Newcastle|Manchester City",
@@ -1244,22 +1260,6 @@
     "page": "newcastle-vs-manchester-city-in-barcelona.html",
     "venues": 3,
     "confirmed": 3
-  },
-  {
-    "match": "2026-12-26|Newcastle|Manchester City",
-    "home": "Newcastle",
-    "away": "Manchester City",
-    "teams": [
-      "Newcastle",
-      "Manchester City"
-    ],
-    "date": "2026-12-26",
-    "time": "20:00",
-    "competition": "Premier League",
-    "city": "London",
-    "page": "newcastle-vs-manchester-city-in-london.html",
-    "venues": 3,
-    "confirmed": 2
   },
   {
     "match": "2026-12-26|Newcastle|Manchester City",
