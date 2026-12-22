@@ -1541,26 +1541,6 @@
     "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
   },
   {
-    "id": "liverpool-kop-kenya-nairobi",
-    "name": "Kop Kenya (OLSC Kenya Nairobi)",
-    "city": "Nairobi",
-    "zone": "Africa",
-    "address": "Westlands area, Nairobi 00100",
-    "sports": ["football"],
-    "lat": -1.2655,
-    "lng": 36.8055,
-    "maps": "https://maps.google.com/?q=Westlands+Nairobi+Kop+Kenya",
-    "tags": ["football", "peña", "fan club"],
-    "bestFor": "Liverpool matches",
-    "notes": "Base of the official Kop Kenya supporters club. Coordinates watch parties in Westlands venues.",
-    "notesEs": "Sede de la peña oficial Kop Kenya. Organiza quedadas para ver los partidos en locales de Westlands.",
-    "source": "Match & Bars supporters clubs",
-    "isPena": true,
-    "team": "Liverpool",
-    "community": true,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
-  },
-  {
     "id": "liverpool-red-lion-vienna",
     "name": "The Red Lion Vienna (OLSC Austria)",
     "city": "Vienna",
@@ -2692,7 +2672,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
 },
-{
+  {
   "id": "barca-polska-zory",
   "name": "Fan Club Barça Polska (Żory)",
   "city": "Żory",
@@ -2712,7 +2692,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
 },
-{
+  {
   "id": "barca-polska-polanica",
   "name": "Fan Club Barça Polska (Hotel Polanica Resort & SPA)",
   "city": "Polanica-Zdrój",
@@ -2774,7 +2754,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-chicago-tencat",
   "name": "Chicago Gooners (Ten Cat Tavern)",
   "city": "Chicago",
@@ -2794,7 +2774,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-chicago-embassy",
   "name": "Chicago Gooners (The Embassy Public House)",
   "venue": "chicago-the-embassy-public-house",
@@ -3654,27 +3634,6 @@
     "venueName": "Bagi Kopi Karawaci"
   },
   {
-  "id": "barca-tangerang-indobarca-dom",
-  "name": "Indobarca Tangerang (DOM Social Hub)",
-  "city": "Tangerang",
-  "zone": "Asia",
-  "address": "DOM Social Hub, near Alun-Alun Ahmad Yani, Kota Tangerang, Banten, Indonesia",
-  "sports": ["football"],
-  "lat": -6.1725,
-  "lng": 106.6395,
-  "maps": "https://maps.google.com/?q=DOM+Social+Hub+Tangerang",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Barcelona matches",
-  "notes": "Indobarca Chapter Tangerang (IBCT), Barça supporters club. Screenings (nobar) at DOM Social Hub near Alun-Alun Tangerang; wear the Barça home shirt if you have one. Approximate pin.",
-  "notesEs": "Indobarca Chapter Tangerang (IBCT), peña del Barça. Retransmisiones (nobar) en DOM Social Hub, cerca del Alun-Alun de Tangerang; se pide llevar la primera equipación del Barça si la tienes. Ubicación aproximada.",
-  "source": "Instagram @indobarca_tng",
-  "instagram": "@indobarca_tng",
-  "isPena": true,
-  "team": "Barcelona",
-  "community": true,
-  "confirmedMatches": ["2026-12-08|Barcelona|Manchester City"]
-},
-  {
   "id": "mancity-capcityblues-dc",
   "name": "Capital City Blues (Whitlow's on U Street)",
   "city": "Washington",
@@ -3767,7 +3726,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
-{
+  {
   "id": "lfc-sandon-anfield",
   "name": "The Sandon Complex",
   "venue": "liverpool-the-sandon",
@@ -3790,7 +3749,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
-{
+  {
   "id": "liverpool-hotel-anfield",
   "name": "Hotel Anfield",
   "city": "Liverpool",
@@ -3811,7 +3770,7 @@
   "community": false,
   "confirmedMatches": ["2026-12-12|Liverpool|Leeds"]
 },
-{
+  {
   "id": "lfc-hotel-tia",
   "name": "Taggy's Bar & Beer Garden (Hotel Tia)",
   "venue": "liverpool-taggys",
@@ -3835,7 +3794,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-16|Liverpool|Bournemouth"]
 },
-{
+  {
   "id": "lfc-slaughter-house",
   "name": "The Slaughter House",
   "city": "Liverpool",
@@ -3856,7 +3815,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
-{
+  {
   "id": "reds-liverpool-exchange-street",
   "name": "Reds Liverpool",
   "city": "Liverpool",
@@ -3876,7 +3835,7 @@
   "source": "Instagram @redslpl",
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-16|Liverpool|Bournemouth"]
 },
-{
+  {
   "id": "lfc-bierkeller",
   "name": "Bierkeller Liverpool",
   "city": "Liverpool",
@@ -3897,7 +3856,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
-{
+  {
   "id": "olsc-london-kings-arms",
   "name": "OLSC London (The Kings Arms Fulham)",
   "city": "London",
@@ -3918,7 +3877,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
-{
+  {
   "id": "lfc-spread-eagle",
   "name": "The Spread Eagle",
   "city": "London",
@@ -3939,7 +3898,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
-{
+  {
   "id": "lfc-famous-three-kings",
   "name": "Famous Three Kings",
   "venue": "london-famous-three-kings",
@@ -3962,7 +3921,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
-{
+  {
   "id": "olsc-edinburgh",
   "name": "OLSC Edinburgh (Malones)",
   "venue": "edinburgh-malones",
@@ -3984,7 +3943,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
-{
+  {
   "id": "edi-malones",
   "name": "Malones",
   "venue": "edinburgh-malones",
@@ -4003,7 +3962,7 @@
   "notesEs": "Bar irlandés en Haymarket que publica en su web la programación de deportes en directo.",
   "source": "malonesedinburgh.com; OpenStreetMap"
 },
-{
+  {
   "id": "olsc-madrid-triskel",
   "name": "OLSC Madrid (Triskel Tavern)",
   "venue": "madrid-triskel-tavern",
@@ -4026,7 +3985,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
-{
+  {
   "id": "olsc-barcelona-michael-collins",
   "name": "OLSC Catalunya (The Michael Collins)",
   "venue": "barcelona-michael-collins",
@@ -4049,7 +4008,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
 },
-{
+  {
   "id": "benidorm-reds-wooky",
   "name": "Benidorm Reds (Wooky Hollow 2)",
   "city": "Benidorm",
@@ -4089,7 +4048,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-lanzarote",
   "name": "Manchester City OSC Lanzarote (Centro Marítimo)",
   "city": "Puerto del Carmen",
@@ -4109,7 +4068,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-tenerife",
   "name": "Manchester City OSC Tenerife (Blue Terrace Bar)",
   "city": "Los Cristianos",
@@ -4129,7 +4088,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "tenerife-murphys-fanabe",
   "name": "Murphy's Irish Pub (Fañabé)",
   "city": "Costa Adeje",
@@ -4147,7 +4106,7 @@
   "instagram": "@murphys_tenerife",
   "confirmedMatches": ["2026-12-08|Aston Villa|PSG", "2026-12-08|Barcelona|Manchester City", "2026-12-08|Manchester United|RB Leipzig"]
 },
-{
+  {
   "id": "city-mallorca",
   "name": "Manchester City OSC Mallorca (The Manchester Pub)",
   "city": "Palma de Mallorca",
@@ -4167,7 +4126,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-dublin",
   "name": "Manchester City OSC Dublin (Chaplin's Bar)",
   "city": "Dublin",
@@ -4188,7 +4147,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-galway",
   "name": "Manchester City OSC Galway (The Western Bar)",
   "city": "Galway",
@@ -4208,7 +4167,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-malta-hamrun",
   "name": "Manchester City OSC Malta (Ħamrun Spartans Bar)",
   "city": "Ħamrun",
@@ -4228,7 +4187,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-malta-cactus",
   "name": "Manchester City OSC Malta (Cactus Bar)",
   "city": "St. Paul's Bay",
@@ -4248,7 +4207,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-paris",
   "name": "Manchester City OSC Paris (The Bootleg Bar)",
   "city": "Paris",
@@ -4269,7 +4228,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-scsb-oslo",
   "name": "Manchester City SCSB (Oslo)",
   "city": "Oslo",
@@ -4310,7 +4269,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-hazelgrove",
   "name": "Manchester City OSC Hazel Grove (Hazel Grove Social Club)",
   "city": "Stockport",
@@ -4330,7 +4289,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-dukinfield",
   "name": "Manchester City OSC Dukinfield (The Angel Inn)",
   "city": "Dukinfield",
@@ -4350,7 +4309,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-churchinn",
   "name": "Manchester City OSC Town Centre (The Church Inn)",
   "city": "Manchester",
@@ -4371,7 +4330,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-osc-office",
   "name": "Manchester City OSC Office",
   "city": "Manchester",
@@ -4392,7 +4351,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-chester",
   "name": "Manchester City OSC Chester & District (The Ship Inn)",
   "city": "Chester",
@@ -4412,7 +4371,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-warrington",
   "name": "Manchester City OSC Warrington (The King's Head)",
   "city": "Warrington",
@@ -4432,7 +4391,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-macclesfield",
   "name": "Manchester City OSC Macclesfield (The Packhorse)",
   "city": "Macclesfield",
@@ -4452,7 +4411,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-wilmslow",
   "name": "Manchester City OSC Wilmslow (The King's Arms)",
   "city": "Wilmslow",
@@ -4472,7 +4431,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Manchester City|Chelsea"]
 },
-{
+  {
   "id": "city-london-sekforde",
   "name": "Manchester City OSC London (The Sekforde)",
   "city": "London",
@@ -4727,7 +4686,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Real Betis|Como", "2026-12-12|Real Betis|Racing Santander"]
 },
-{
+  {
   "id": "betis-tenerife-tuencuentro",
   "name": "Peña Bética Tenerife (Bar Cafetería Tu Encuentro)",
   "city": "Candelaria",
@@ -4974,7 +4933,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-barcelona-flahertys",
   "name": "Barcelona Toffees (Flaherty's Irish Pub)",
   "venue": "barcelona-flaherty-s-irish-pub",
@@ -5033,7 +4992,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-bangkok-sportsman",
   "name": "Bangkok Toffees (The Sportsman Bar & Restaurant)",
   "venue": "bangkok-the-sportsman",
@@ -5055,7 +5014,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-bangkok-shakespeare",
   "name": "Bangkok Toffees (The Shakespeare Pub)",
   "city": "Bangkok",
@@ -5075,7 +5034,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-singapore",
   "name": "Official Singapore Everton Supporters Club (Shamus O'Donnell's)",
   "city": "Singapore",
@@ -5095,7 +5054,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-seoul",
   "name": "Everton Korea (Opus Pub)",
   "city": "Seoul",
@@ -5115,7 +5074,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-sydney-cheers",
   "name": "Everton Supporters Club Australia (Cheers Bar & Grill)",
   "venue": "sydney-cheers-bar-grill",
@@ -5137,7 +5096,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-sydney-scruffy",
   "name": "Everton Supporters Club Australia (Scruffy Murphy's Irish Bar)",
   "venue": "sydney-scruffy-murphy-s",
@@ -5159,7 +5118,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-brisbane",
   "name": "Everton Park Hotel",
   "city": "Brisbane",
@@ -5175,7 +5134,7 @@
   "notesEs": "Pub deportivo en el barrio de Everton Park (que lleva el nombre del club).",
   "source": "Public guides"
 },
-{
+  {
   "id": "everton-victoria",
   "name": "The Everton Hotel",
   "city": "Everton",
@@ -5191,7 +5150,7 @@
   "notesEs": "Pub histórico en el pueblo de Everton, Victoria (que lleva el nombre del club).",
   "source": "Public guides"
 },
-{
+  {
   "id": "everton-vina-del-mar",
   "name": "Everton de Viña del Mar (Estadio Sausalito)",
   "city": "Viña del Mar",
@@ -5207,7 +5166,7 @@
   "notesEs": "Estadio del club chileno Everton de Viña del Mar (fundado en 1909 tras la gira del Everton inglés).",
   "source": "Public guides"
 },
-{
+  {
   "id": "everton-la-plata-sede",
   "name": "Club Everton de La Plata – Sede Social",
   "city": "La Plata",
@@ -5223,7 +5182,7 @@
   "notesEs": "Sede social del Club Everton de La Plata (fundado en 1905 en honor al Everton FC).",
   "source": "Public guides"
 },
-{
+  {
   "id": "everton-la-plata-predio",
   "name": "Club Everton de La Plata – Predio Oscar Funes",
   "city": "La Plata",
@@ -5239,7 +5198,7 @@
   "notesEs": "Complejo deportivo del Club Everton de La Plata.",
   "source": "Public guides"
 },
-{
+  {
   "id": "everton-rosario-uruguay",
   "name": "Club Atlético Everton (Rosario)",
   "city": "Rosario",
@@ -5255,7 +5214,7 @@
   "notesEs": "Sede social del Club Atlético Everton (fundado en 1920), cerca de Colonia del Sacramento.",
   "source": "Public guides"
 },
-{
+  {
   "id": "everton-toronto-queen",
   "name": "Toronto Toffees (The Queen & Beaver Public House)",
   "city": "Toronto",
@@ -5275,7 +5234,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-toronto-dizzy",
   "name": "Toronto Toffees (The Dizzy)",
   "city": "Toronto",
@@ -5316,7 +5275,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-denbigh",
   "name": "Hans Tours (The Denbigh Castle)",
   "city": "Liverpool",
@@ -5337,7 +5296,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-ship-mitre",
   "name": "The Ruleteros Society (Ship and Mitre)",
   "city": "Liverpool",
@@ -5358,7 +5317,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-blue-base",
   "name": "The County Road Bobblers (Blue Base / Bernie Mays)",
   "city": "Liverpool",
@@ -5379,7 +5338,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-the-clock",
   "name": "Blue Barbecue Supporters Group (The Clock)",
   "city": "Liverpool",
@@ -5400,7 +5359,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-london-fitzrovia",
   "name": "Toffees In London (Fitzrovia Belle)",
   "city": "London",
@@ -5421,7 +5380,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-bristol",
   "name": "Bristol Toffees (The Sportsmans Bar)",
   "city": "Bristol",
@@ -5441,7 +5400,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-reading",
   "name": "Berkshire Blues (The Moderation)",
   "city": "Reading",
@@ -5461,7 +5420,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-newcastle",
   "name": "North East Branch Of Everton Supporters (The Crows Nest)",
   "city": "Newcastle",
@@ -5481,7 +5440,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-southport",
   "name": "Everton Supporters Southport Area (Mount Hotel)",
   "city": "Southport",
@@ -5501,7 +5460,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-chester",
   "name": "Corner Pin Blues",
   "city": "Chester",
@@ -5521,7 +5480,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-nantwich",
   "name": "Everton Supporters' Club Crewe and Nantwich Area (The Bowling Green)",
   "city": "Nantwich",
@@ -5541,7 +5500,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-wakefield",
   "name": "Wakefield Blues (Waterloo Inn)",
   "city": "Wakefield",
@@ -5561,7 +5520,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-bognor",
   "name": "West Sussex Everton Supporters Club (Southdowns Pub)",
   "city": "Bognor Regis",
@@ -5581,7 +5540,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-wrexham",
   "name": "Wrexham Branch Everton Supporters' Club (Gresford Colliery Club)",
   "city": "Wrexham",
@@ -5601,7 +5560,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-conwy",
   "name": "Conwy County Everton Supporters Club (The Ye Olde Mail Coach)",
   "city": "Conwy",
@@ -5621,7 +5580,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-glasgow",
   "name": "Glasgow Toffees (Sportsterz Sports Bar)",
   "city": "Glasgow",
@@ -5641,7 +5600,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-dublin",
   "name": "Dublin Evertonians / Irish Toffees (Meagher's Bar)",
   "city": "Dublin",
@@ -5662,7 +5621,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-benidorm",
   "name": "Benidorm Toffees (Vincent's Old Town)",
   "city": "Benidorm",
@@ -5682,7 +5641,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-oslo",
   "name": "Everton Supporters Club Norwegian Branch (The Toucan Public House)",
   "city": "Oslo",
@@ -5702,7 +5661,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-nyc",
   "name": "NYC Evertonians (Turnmill Bar)",
   "city": "New York",
@@ -5723,7 +5682,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-chicago",
   "name": "Chicago Evertonians (A.J. Hudson's Public House)",
   "venue": "chicago-a-j-hudson-s-public-house",
@@ -5745,7 +5704,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-boston",
   "name": "Boston Evertonians (The Banshee)",
   "city": "Boston",
@@ -5765,7 +5724,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-philadelphia",
   "name": "Philadelphia Evertonians (O'Neal's Pub)",
   "city": "Philadelphia",
@@ -5785,7 +5744,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-dc",
   "name": "DC Toffees (Across The Pond)",
   "city": "Washington",
@@ -5805,7 +5764,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-dallas",
   "name": "North Texas Toffees (The Londoner Pub)",
   "city": "Dallas",
@@ -5825,7 +5784,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-seattle",
   "name": "Seattle Evertonians (Rough & Tumble Pub)",
   "city": "Seattle",
@@ -5845,7 +5804,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-sf",
   "name": "SF Evertonians (McTeague's Saloon)",
   "city": "San Francisco",
@@ -5865,7 +5824,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-atlanta",
   "name": "Atlanta Evertonians (Limerick Junction Pub)",
   "city": "Atlanta",
@@ -5885,7 +5844,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
-{
+  {
   "id": "everton-miami",
   "name": "Vice City Evertonians (The Auld Dubliner)",
   "city": "Miami",
@@ -5945,7 +5904,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-10|Omonia|Celtic"]
 },
-{
+  {
   "id": "liverpool-dusseldorf-suttons",
   "name": "Liverpool FC (Düsseldorf / NRW)",
   "city": "Düsseldorf",
@@ -5981,7 +5940,7 @@
   "notesEs": "Pub popular del Altstadt para la Premier League y las celebraciones del Arsenal.",
   "source": "Public guides"
 },
-{
+  {
   "id": "dus-irish-pub-bei-fatty",
   "name": "Fatty's Irish Pub",
   "venue": "dusseldorf-fatty-s-irish-pub",
@@ -6016,7 +5975,7 @@
   "source": "Public guides",
   "web": "https://www.waxys.de"
 },
-{
+  {
   "id": "fra-anglo-irish",
   "name": "Anglo Irish",
   "city": "Frankfurt",
@@ -6033,7 +5992,7 @@
   "source": "Public guides",
   "web": "https://angloirish.de"
 },
-{
+  {
   "id": "fra-francis-sportsbar",
   "name": "Francis Sportsbar and Restaurant",
   "city": "Frankfurt",
@@ -6086,7 +6045,7 @@
   "notesEs": "Bar deportivo popular y barato en el centro de Sidari. El preferido de los turistas británicos.",
   "source": "Public guides"
 },
-{
+  {
   "id": "zante-players-sports-bar",
   "name": "Players Sports Bar & Grill",
   "city": "Zakynthos",
@@ -6102,7 +6061,7 @@
   "notesEs": "Bar deportivo animado en Laganas con pantallas grandes. Popular entre los turistas británicos.",
   "source": "Public guides"
 },
-{
+  {
   "id": "kos-tauraki-sports-pub",
   "name": "Tauraki Sports Pub",
   "city": "Kos",
@@ -6118,7 +6077,7 @@
   "notesEs": "Pub deportivo en la ciudad de Kos, abierto desde 1990. Pone la mayoría de partidos de las ligas británicas.",
   "source": "Public guides"
 },
-{
+  {
   "id": "crete-ka-mon-irish-pub",
   "name": "Ka Mon Irish Pub & Bar",
   "city": "Chania",
@@ -6134,7 +6093,7 @@
   "notesEs": "Junto al puerto veneciano de Chania. Los dueños ponen cualquier partido de fútbol inglés si se lo pides.",
   "source": "Public guides"
 },
-{
+  {
   "id": "crete-the-red-lion",
   "name": "The Red Lion",
   "city": "Stalida",
@@ -6150,7 +6109,7 @@
   "notesEs": "Pub británico clásico entre Hersonissos y Malia. Varias teles para la liga inglesa.",
   "source": "Public guides"
 },
-{
+  {
   "id": "rhodes-campeones-sports-bar",
   "name": "Campeones Sports Bar",
   "city": "Rhodes",
@@ -6166,7 +6125,7 @@
   "notesEs": "En la Bar Street de la ciudad de Rodas. Pantallas grandes y punto principal de los aficionados británicos.",
   "source": "Public guides"
 },
-{
+  {
   "id": "rhodes-alabama-sports-bar",
   "name": "Alabama Sports Bar and Grill",
   "city": "Rhodes",
@@ -6182,7 +6141,7 @@
   "notesEs": "Gran bar deportivo en Faliraki con muchas pantallas. Pone el fútbol inglés con la narración original.",
   "source": "Public guides"
 },
-{
+  {
   "id": "rhodes-thomas-pub",
   "name": "Thomas Pub",
   "city": "Rhodes",
@@ -9891,30 +9850,6 @@
     "source": "Real Madrid"
   },
   {
-    "id": "mad-7julio",
-    "name": "Peña 7 de Julio",
-    "city": "Madrid",
-    "isPena": true,
-    "team": "Real Madrid",
-    "zone": "Madrid",
-    "address": "Madrid",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.413587,
-    "lng": -3.705462,
-    "maps": "https://maps.google.com/?q=Madrid",
-    "tags": [
-      "football",
-      "madrid"
-    ],
-    "club": "madrid",
-    "bestFor": "Real Madrid",
-    "notes": "Official Real Madrid supporters club (peña) in Madrid (city).",
-    "notesEs": "Peña oficial del Real Madrid en Madrid (ciudad).",
-    "source": "Real Madrid"
-  },
-  {
     "id": "mad-elchopo",
     "name": "Peña EL Chopo",
     "city": "Madrid",
@@ -11175,132 +11110,6 @@
     "web": "https://www.instagram.com/nap_official/"
   },
   {
-    "id": "stuttgart-sports",
-    "name": "Sportsbar Stuttgart",
-    "city": "Stuttgart",
-    "zone": "City Centre",
-    "address": "Königstraße area",
-    "sports": [
-      "football"
-    ],
-    "lat": 48.7758,
-    "lng": 9.1829,
-    "maps": "https://maps.google.com/?q=sports+bar+Stuttgart",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Central sports bar for Bundesliga matches.",
-    "notesEs": "Bar deportivo céntrico para la Bundesliga.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
-    "id": "leipzig-sports",
-    "name": "Leipzig Sports Pub",
-    "city": "Leipzig",
-    "zone": "Centre",
-    "address": "Near Augustusplatz",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.3397,
-    "lng": 12.3731,
-    "maps": "https://maps.google.com/?q=sports+bar+Leipzig",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Popular for RB Leipzig and national team matches.",
-    "notesEs": "Popular para los partidos del RB Leipzig y de la selección.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
-    "id": "dortmund-sports",
-    "name": "Dortmund Sports Bar",
-    "city": "Dortmund",
-    "zone": "City Centre",
-    "address": "Near Signal Iduna Park",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.5136,
-    "lng": 7.4653,
-    "maps": "https://maps.google.com/?q=sports+bar+Dortmund",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Great atmosphere for Borussia Dortmund matches.",
-    "notesEs": "Muy buen ambiente para los partidos del Borussia Dortmund.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
-    "id": "nuremberg-sports",
-    "name": "Nürnberg Sports Pub",
-    "city": "Nuremberg",
-    "zone": "Altstadt",
-    "address": "Near Hauptmarkt",
-    "sports": [
-      "football"
-    ],
-    "lat": 49.4521,
-    "lng": 11.0767,
-    "maps": "https://maps.google.com/?q=sports+bar+Nuremberg",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Central location for watching football.",
-    "notesEs": "Sitio céntrico para ver fútbol.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
-    "id": "hannover-sports",
-    "name": "Hannover Sports Bar",
-    "city": "Hannover",
-    "zone": "Centre",
-    "address": "Near Hauptbahnhof",
-    "sports": [
-      "football"
-    ],
-    "lat": 52.3759,
-    "lng": 9.732,
-    "maps": "https://maps.google.com/?q=sports+bar+Hannover",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Good screens for Bundesliga.",
-    "notesEs": "Buenas pantallas para la Bundesliga.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
-    "id": "fra-1",
-    "name": "The Keg Sports Bar",
-    "city": "Frankfurt",
-    "zone": "Innenstadt",
-    "address": "Kaiserstraße area",
-    "sports": [
-      "football"
-    ],
-    "lat": 50.1109,
-    "lng": 8.6821,
-    "maps": "https://maps.google.com/?q=sports+bar+Frankfurt",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Popular sports bar in central Frankfurt.",
-    "notesEs": "Bar deportivo popular en el centro de Fráncfort.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
     "id": "fra-2",
     "name": "Champions Sportsbar",
     "city": "Frankfurt",
@@ -11345,90 +11154,6 @@
     "web": ""
   },
   {
-    "id": "fra-4",
-    "name": "Sportbar Hauptwache",
-    "city": "Frankfurt",
-    "zone": "Hauptwache",
-    "address": "Hauptwache",
-    "sports": [
-      "football"
-    ],
-    "lat": 50.1136,
-    "lng": 8.6792,
-    "maps": "https://maps.google.com/?q=sports+bar+Hauptwache+Frankfurt",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Central location for watching matches.",
-    "notesEs": "Sitio céntrico para ver partidos.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
-    "id": "fra-5",
-    "name": "The Irish Pub Frankfurt",
-    "city": "Frankfurt",
-    "zone": "Bahnhofsviertel",
-    "address": "Near Hauptbahnhof",
-    "sports": [
-      "football"
-    ],
-    "lat": 50.107,
-    "lng": 8.6638,
-    "maps": "https://maps.google.com/?q=Irish+Pub+Frankfurt+sports",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Lively atmosphere for football nights.",
-    "notesEs": "Ambiente animado en las noches de fútbol.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
-    "id": "dus-1",
-    "name": "The Keg Düsseldorf",
-    "city": "Düsseldorf",
-    "zone": "Altstadt",
-    "address": "Altstadt",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.2254,
-    "lng": 6.7763,
-    "maps": "https://maps.google.com/?q=sports+bar+Düsseldorf+Altstadt",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Popular sports bar in the old town.",
-    "notesEs": "Bar deportivo popular en el casco antiguo.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
-    "id": "dus-2",
-    "name": "Sportsbar Königsallee",
-    "city": "Düsseldorf",
-    "zone": "Königsallee",
-    "address": "Near Kö",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.223,
-    "lng": 6.7825,
-    "maps": "https://maps.google.com/?q=sports+bar+Königsallee+Düsseldorf",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Central sports bar for matches.",
-    "notesEs": "Bar deportivo céntrico para ver partidos.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
     "id": "dus-3",
     "name": "O'Reilly's Düsseldorf",
     "city": "Düsseldorf",
@@ -11446,48 +11171,6 @@
     "bestFor": "football",
     "notes": "Irish pub with big screens.",
     "notesEs": "Pub irlandés con pantallas grandes.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
-    "id": "dus-4",
-    "name": "The Irish Pub Düsseldorf",
-    "city": "Düsseldorf",
-    "zone": "Altstadt",
-    "address": "Bolkerstraße",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.2268,
-    "lng": 6.7735,
-    "maps": "https://maps.google.com/?q=Irish+Pub+Düsseldorf+Altstadt",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Great atmosphere in the old town.",
-    "notesEs": "Muy buen ambiente en el casco antiguo.",
-    "source": "Public guides",
-    "web": ""
-  },
-  {
-    "id": "dus-5",
-    "name": "Sportbar Bilk",
-    "city": "Düsseldorf",
-    "zone": "Bilk",
-    "address": "Bilk",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.2085,
-    "lng": 6.772,
-    "maps": "https://maps.google.com/?q=sports+bar+Bilk+Düsseldorf",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Local sports bar for Bundesliga.",
-    "notesEs": "Bar deportivo de barrio para la Bundesliga.",
     "source": "Public guides",
     "web": ""
   },
@@ -11548,32 +11231,6 @@
     "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
   },
   {
-    "id": "barca-talavera",
-    "name": "Penya Blaugrana de Talavera",
-    "city": "Talavera",
-    "zone": "Spain",
-    "address": "Talavera, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 39.963,
-    "lng": -4.8306,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+de+Talavera+Talavera",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": true,
-    "instagram": "@pbt.1982",
-    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
-  },
-  {
     "id": "barca-guadalajara",
     "name": "Penya Blaugrana de Guadalajara",
     "city": "Guadalajara",
@@ -11623,131 +11280,6 @@
     "team": "Barcelona",
     "community": true,
     "instagram": "@penabarcelonistadecartagena",
-    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
-  },
-  {
-    "id": "barca-madrid",
-    "name": "Penya Blaugrana de Madrid",
-    "city": "Madrid",
-    "zone": "Spain",
-    "address": "Madrid, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.415699,
-    "lng": -3.704682,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+de+Madrid+Madrid",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false,
-    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
-  },
-  {
-    "id": "barca-shanghai",
-    "name": "Penya Blaugrana Shanghai",
-    "city": "Shanghai",
-    "zone": "China",
-    "address": "Shanghai, China",
-    "sports": [
-      "football"
-    ],
-    "lat": 31.2304,
-    "lng": 121.4737,
-    "maps": "https://maps.google.com/?q=Penya+Blaugrana+Shanghai+Shanghai",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false,
-    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
-  },
-  {
-    "id": "barca-mexicocity",
-    "name": "Penya Barcelonista Mexico City",
-    "city": "Mexico City",
-    "zone": "Mexico",
-    "address": "Mexico City, Mexico",
-    "sports": [
-      "football"
-    ],
-    "lat": 19.4326,
-    "lng": -99.1332,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+Mexico+City+Mexico City",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false,
-    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
-  },
-  {
-    "id": "barca-buenosaires",
-    "name": "Penya Barcelonista Buenos Aires",
-    "city": "Buenos Aires",
-    "zone": "Argentina",
-    "address": "Buenos Aires, Argentina",
-    "sports": [
-      "football"
-    ],
-    "lat": -34.6037,
-    "lng": -58.3816,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+Buenos+Aires+Buenos Aires",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false,
-    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
-  },
-  {
-    "id": "barca-saopaulo",
-    "name": "Penya Barcelonista São Paulo",
-    "city": "São Paulo",
-    "zone": "Brazil",
-    "address": "São Paulo, Brazil",
-    "sports": [
-      "football"
-    ],
-    "lat": -23.5505,
-    "lng": -46.6333,
-    "maps": "https://maps.google.com/?q=Penya+Barcelonista+São+Paulo+São Paulo",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false,
     "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
   },
   {
@@ -11802,58 +11334,6 @@
     "team": "Real Madrid",
     "community": true,
     "instagram": "@madridistasnyc",
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-piornalega",
-    "name": "Peña Madridista Piornalega",
-    "city": "Piornal",
-    "zone": "Spain",
-    "address": "Piornal, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.1167,
-    "lng": -5.85,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+Piornalega+Piornal",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": true,
-    "instagram": "@p.madridista_piornalega",
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-salta",
-    "name": "Peña Madridista Salta",
-    "city": "Salta",
-    "zone": "Argentina",
-    "address": "Salta, Argentina",
-    "sports": [
-      "football"
-    ],
-    "lat": -24.7859,
-    "lng": -65.4117,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+Salta+Salta",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": true,
-    "instagram": "@pena.madridista.salta.org",
     "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
   },
   {
@@ -11951,7 +11431,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-denver",
   "name": "Denver Gooners",
   "city": "Denver",
@@ -11966,7 +11446,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-austin",
   "name": "Austin Gooners",
   "city": "Austin",
@@ -11981,7 +11461,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-miami",
   "name": "Miami Gooners",
   "city": "Miami",
@@ -11996,7 +11476,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-atlanta",
   "name": "Atlanta Gooners",
   "city": "Atlanta",
@@ -12017,7 +11497,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-north-atlanta-westfield",
   "name": "North Atlanta Arsenal (Westfield Tavern)",
   "city": "Atlanta",
@@ -12038,7 +11518,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-sf",
   "name": "Bay Area Gooners",
   "city": "San Francisco",
@@ -12053,7 +11533,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-dc",
   "name": "DC Armoury",
   "city": "Washington",
@@ -12068,7 +11548,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-rome",
   "name": "Italian Gooners (Arsenal South Italy)",
   "venue": "rome-the-highlander-pub",
@@ -12086,7 +11566,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-berlin",
   "name": "Arsenal Germany (Berlin)",
   "venue": "berlin-blarney-pub",
@@ -12104,7 +11584,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-utrecht",
   "name": "Arsenal Netherlands Supporters Club",
   "city": "Utrecht",
@@ -12119,7 +11599,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-athens",
   "name": "Arsenal Hellas",
   "city": "Athens",
@@ -12134,7 +11614,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-cyprus-cozo-nicosia",
   "name": "Cyprus Gooners (COZO Comfort Zone)",
   "city": "Nicosia",
@@ -12155,28 +11635,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
-  "id": "arsenal-cyprus-barleys-limassol",
-  "name": "Cyprus Gooners (Barleys)",
-  "city": "Limassol",
-  "zone": "Cyprus",
-  "address": "Vasileos Georgiou, Belmar Complex, Potamos Germasogeias, Limassol (Barleys Bar & Lounge)",
-  "sports": ["football"],
-  "lat": 34.69979,
-  "lng": 33.10032,
-  "maps": "https://maps.google.com/?q=Barleys+Bar+Lounge+Potamos+Germasogeias+Limassol",
-  "tags": ["football", "peña", "fan club", "arsenal"],
-  "bestFor": "Arsenal matches with Cyprus Gooners",
-  "notes": "Cyprus Gooners, the official Arsenal Supporters Club Cyprus, watch Arsenal matches at Barleys in Limassol (tourist area, Potamos Germasogeias).",
-  "notesEs": "Cyprus Gooners, la peña oficial del Arsenal en Chipre, ve los partidos del Arsenal en Barleys, en Limasol (zona turística, Potamos Germasogeias).",
-  "source": "Instagram @cyprusgooners (matchday flyer)",
-  "instagram": "@cyprusgooners",
-  "isPena": true,
-  "team": "Arsenal",
-  "community": true,
-  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
-},
-{
+  {
   "id": "arsenal-cyprus-rimini-paphos",
   "name": "Cyprus Gooners (Rimini Pub)",
   "city": "Paphos",
@@ -12197,7 +11656,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-oslo-bohemen",
   "name": "Arsenal Norway (Bohemen)",
   "city": "Oslo",
@@ -12212,7 +11671,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-copenhagen",
   "name": "Arsenal Denmark",
   "city": "Copenhagen",
@@ -12227,7 +11686,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-zurich",
   "name": "Arsenal Switzerland",
   "venue": "zrh-kennedys",
@@ -12244,7 +11703,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-paris",
   "name": "Arsenal Supporters Club France",
   "city": "Paris",
@@ -12260,7 +11719,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-dublin",
   "name": "Dublin Arsenal Supporters Club",
   "city": "Dublin",
@@ -12276,7 +11735,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-vienna",
   "name": "Vienna Gooners",
   "venue": "vienna-the-long-hall",
@@ -12293,7 +11752,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "lon-the-gunners-pub",
   "name": "The Gunners Pub",
   "city": "London",
@@ -12316,7 +11775,7 @@
   "instagram": "@thegunnerspubofficial",
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "lon-the-twelve-pins",
   "name": "The Twelve Pins",
   "city": "London",
@@ -12347,7 +11806,7 @@
   ],
   "instagram": "@thepinsn4"
 },
-{
+  {
   "id": "lon-the-george-pub",
   "name": "The George Pub",
   "city": "London",
@@ -12379,7 +11838,7 @@
   ],
   "instagram": "@thegeorgelondon"
 },
-{
+  {
   "id": "lon-the-woodbine",
   "name": "The Woodbine",
   "city": "London",
@@ -12486,7 +11945,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-singapore",
   "name": "Arsenal Singapore",
   "city": "Singapore",
@@ -12506,7 +11965,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-barcelona",
   "name": "Arsenal Barcelona",
   "venue": "barcelona-michael-collins-born",
@@ -12529,7 +11988,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-20|Arsenal|Manchester United"]
 },
-{
+  {
   "id": "arsenal-madrid",
   "name": "Arsenal Madrid",
   "venue": "madrid-the-irish-rover",
@@ -12552,7 +12011,7 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-{
+  {
   "id": "arsenal-dubai",
   "name": "Arsenal Dubai",
   "city": "Dubai",
@@ -12572,177 +12031,6 @@
   "community": true,
   "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
 },
-  {
-    "id": "bayern-munich",
-    "name": "Bayern Fan Club München",
-    "city": "Munich",
-    "zone": "Germany",
-    "address": "Munich, Germany",
-    "sports": [
-      "football"
-    ],
-    "lat": 48.2188,
-    "lng": 11.6247,
-    "maps": "https://maps.google.com/?q=Bayern+Fan+Club+München+Munich",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Bayern matches",
-    "notes": "Official supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars supporters clubs",
-    "isPena": true,
-    "team": "Bayern",
-    "community": false,
-    "confirmedMatches": ["2026-12-08|Bayern München|Slavia Praha", "2026-12-13|Hoffenheim|Bayern München"]
-  },
-  {
-    "id": "boca-nyc",
-    "name": "Peña Boca Juniors New York",
-    "city": "New York",
-    "zone": "USA",
-    "address": "New York, USA",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.7484,
-    "lng": -73.9857,
-    "maps": "https://maps.google.com/?q=Peña+Boca+Juniors+New+York+New York",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Boca Juniors matches",
-    "notes": "Official consulado. Confirm fixture with the venue.",
-    "source": "Match & Bars consulados",
-    "isPena": true,
-    "team": "Boca Juniors",
-    "community": false
-  },
-  {
-    "id": "boca-madrid",
-    "name": "Peña Boca Juniors Madrid",
-    "city": "Madrid",
-    "zone": "Spain",
-    "address": "Madrid, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.421186,
-    "lng": -3.707495,
-    "maps": "https://maps.google.com/?q=Peña+Boca+Juniors+Madrid+Madrid",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Boca Juniors matches",
-    "notes": "Official consulado. Confirm fixture with the venue.",
-    "source": "Match & Bars consulados",
-    "isPena": true,
-    "team": "Boca Juniors",
-    "community": false
-  },
-  {
-    "id": "liverpool-nyc",
-    "name": "Liverpool FC NYC",
-    "city": "New York",
-    "zone": "USA",
-    "address": "New York, USA",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.7282,
-    "lng": -73.9942,
-    "maps": "https://maps.google.com/?q=Liverpool+FC+NYC+New York",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Liverpool matches",
-    "notes": "Official supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars supporters clubs",
-    "isPena": true,
-    "team": "Liverpool",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
-  },
-  {
-    "id": "manutd-nyc",
-    "name": "Manchester United NYC",
-    "city": "New York",
-    "zone": "USA",
-    "address": "New York, USA",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.758,
-    "lng": -73.9855,
-    "maps": "https://maps.google.com/?q=Manchester+United+NYC+New York",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Manchester United matches",
-    "notes": "Official supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars supporters clubs",
-    "isPena": true,
-    "team": "Manchester United",
-    "community": false,
-    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
-  },
-  {
-    "id": "river-nyc",
-    "name": "Peña River Plate New York",
-    "city": "New York",
-    "zone": "USA",
-    "address": "New York, USA",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.7282,
-    "lng": -73.9942,
-    "maps": "https://maps.google.com/?q=Peña+River+Plate+New+York+New York",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "River Plate matches",
-    "notes": "Official consulado. Confirm fixture with the venue.",
-    "source": "Match & Bars consulados",
-    "isPena": true,
-    "team": "River Plate",
-    "community": false
-  },
-  {
-    "id": "river-barcelona",
-    "name": "Peña River Plate Barcelona",
-    "city": "Barcelona",
-    "zone": "Spain",
-    "address": "Barcelona, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.3851,
-    "lng": 2.1734,
-    "maps": "https://maps.google.com/?q=Peña+River+Plate+Barcelona+Barcelona",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "River Plate matches",
-    "notes": "Official consulado. Confirm fixture with the venue.",
-    "source": "Match & Bars consulados",
-    "isPena": true,
-    "team": "River Plate",
-    "community": false
-  },
   {
     "id": "barca-6",
     "name": "Penya Barcelonista Sants",
@@ -13005,57 +12293,6 @@
     "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
   },
   {
-    "id": "madrid-5",
-    "name": "Peña Madridista Chamartín",
-    "city": "Madrid",
-    "zone": "Chamartín, Madrid",
-    "barrio": "Tetuán",
-    "address": "Chamartín, Madrid",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.48561,
-    "lng": -3.6897,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+Chamartín+Madrid",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-10",
-    "name": "Peña Madridista Valencia",
-    "city": "Valencia",
-    "zone": "Valencia",
-    "address": "Valencia",
-    "sports": [
-      "football"
-    ],
-    "lat": 39.47288,
-    "lng": -0.35196,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+Valencia+Valencia",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
     "id": "madrid-11",
     "name": "Peña Madridista Miami",
     "city": "Miami",
@@ -13125,107 +12362,6 @@
     "bestFor": "Real Madrid matches",
     "notes": "Peña Madridista La Primera de Sevilla. Its headquarters open for Real Madrid matches.",
     "notesEs": "Peña Madridista La Primera de Sevilla. Su sede abre en los partidos del Real Madrid.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-14",
-    "name": "Peña Madridista de Bilbao",
-    "city": "Bilbao",
-    "zone": "Bilbao, Spain",
-    "address": "Bilbao, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 43.2601,
-    "lng": -2.89741,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+de+Bilbao+Bilbao",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-15",
-    "name": "Peña Madridista de Málaga",
-    "city": "Málaga",
-    "zone": "Málaga, Spain",
-    "address": "Málaga, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 36.71908,
-    "lng": -4.35692,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+de+Málaga+Málaga",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-16",
-    "name": "Peña Madridista de Zaragoza",
-    "city": "Zaragoza",
-    "zone": "Zaragoza, Spain",
-    "address": "Zaragoza, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.63415,
-    "lng": -0.87581,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+de+Zaragoza+Zaragoza",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-19",
-    "name": "Peña Madridista de Roma",
-    "city": "Rome",
-    "zone": "Roma, Italy",
-    "barrio": "Castro Pretorio",
-    "address": "Roma, Italy",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.90089,
-    "lng": 12.48394,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+de+Roma+Rome",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
     "source": "Match & Bars peñas",
     "isPena": true,
     "team": "Real Madrid",
@@ -14701,30 +13837,6 @@
     "team": "Aston Villa",
     "community": false,
     "confirmedMatches": ["2026-12-26|Aston Villa|Leeds"]
-  },
-  {
-    "id": "mu-melbourne",
-    "name": "Australia – Melbourne MUSC",
-    "city": "Melbourne",
-    "zone": "Central",
-    "address": "Melbourne",
-    "sports": [
-      "football"
-    ],
-    "lat": -37.82427,
-    "lng": 144.96996,
-    "maps": "https://maps.google.com/?q=MUSC+Melbourne",
-    "isPena": true,
-    "team": "Manchester United",
-    "notes": "Official MUSC Melbourne.",
-    "notesEs": "MUSC Melbourne oficial.",
-    "source": "Official MUSC",
-    "tags": [
-      "football",
-      "manutd",
-      "peña"
-    ],
-  "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
   },
   {
     "id": "boxpark-liverpool",
@@ -18623,33 +17735,6 @@
     ]
   },
   {
-    "id": "chelsea-solo-kopinan-24",
-    "name": "CISC Solo (Kopinan 24 Solo)",
-    "city": "Solo",
-    "zone": "Surakarta, Central Java",
-    "address": "Kopinan 24 Solo (Kopi Klotok 24 Jam), Surakarta, Central Java, Indonesia",
-    "sports": [
-      "football"
-    ],
-    "lat": -7.5695,
-    "lng": 110.8254,
-    "maps": "https://maps.google.com/?q=Kopinan+24+Solo+Surakarta",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Chelsea matches",
-    "notes": "Chelsea Indonesia Supporters Club Solo (@ciscsolo). Nonton bareng (watch parties) at Kopinan 24 Solo (@kopinan24.solo), a 24-hour coffee shop; entry: just order. E.g. Approximate pin (Solo city centre).",
-    "notesEs": "Chelsea Indonesia Supporters Club Solo (@ciscsolo). Nonton bareng (quedadas) en Kopinan 24 Solo (@kopinan24.solo), una cafetería abierta 24 horas; para entrar basta con pedir algo. Ubicación aproximada (centro de Solo).",
-    "source": "Instagram @ciscsolo / @kopinan24.solo",
-    "instagram": "@ciscsolo",
-    "isPena": true,
-    "team": "Chelsea",
-    "community": false,
-    "confirmedMatches": ["2026-12-12|Manchester City|Chelsea"]
-  },
-  {
     "id": "arsenal-amherst-harp",
     "name": "Pioneer Valley Armoury (The Harp)",
     "city": "Amherst",
@@ -19454,38 +18539,6 @@
     "team": "Arsenal",
     "community": false,
     "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
-  },
-  {
-    "id": "liverpool-bigreds-serang-coffee-rider",
-    "name": "Bigreds Serang (Coffee Rider)",
-    "city": "Serang",
-    "zone": "Banten",
-    "address": "Coffee Rider, Serang, Banten, Indonesia",
-    "sports": [
-      "football"
-    ],
-    "lat": -6.12,
-    "lng": 106.1503,
-    "maps": "https://maps.google.com/?q=Coffee+Rider+Serang",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Liverpool matches",
-    "notes": "Bigreds Serang, Liverpool fan club. Nobar (watch parties) at Coffee Rider, e.g. Approximate pin (Serang city centre).",
-    "notesEs": "Bigreds Serang, peña del Liverpool. Ubicación aproximada (centro de Serang).",
-    "source": "Instagram @bigredsserang",
-    "instagram": "@bigredsserang",
-    "isPena": true,
-    "team": "Liverpool",
-    "community": false,
-    "confirmedMatches": [
-      "2026-12-09|Liverpool|Porto",
-      "2026-12-12|Liverpool|Leeds"
-    ],
-    "venue": "serang-coffee-rider",
-    "venueName": "Coffee Rider"
   },
   {
     "id": "lfc-ny-carraghers",
@@ -21242,39 +20295,6 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-09|Borussia Dortmund|Inter", "2026-12-12|Borussia Dortmund|Augsburg"]
-  },
-  {
-    "id": "kochi-matchdays",
-    "name": "Matchdays Kochi",
-    "city": "Kochi",
-    "zone": "Kerala, India",
-    "address": "Kochi, Kerala, India",
-    "sports": [
-      "football"
-    ],
-    "lat": 9.9816,
-    "lng": 76.2999,
-    "maps": "https://maps.app.goo.gl/LY8qFrKBGh37fxec7",
-    "tags": [
-      "football",
-      "live screening",
-      "premier league",
-      "champions league"
-    ],
-    "bestFor": "European football screenings",
-    "notes": "Sports fan community hosting live screenings in Kochi since 2023. Week of 9-14 Dec 2026 (India time): Barcelona vs Man City, Arsenal vs Real Madrid, Liverpool vs Leeds, Man City vs Chelsea, Arsenal vs Bournemouth and Crystal Palace vs Man United. Approximate pin (Kochi centre); check the venue on their Instagram.",
-    "notesEs": "Comunidad de aficionados al deporte que organiza proyecciones en directo en Kochi desde 2023. Semana del 9 al 14 de diciembre de 2026 (hora de la India): Barcelona - Man City, Arsenal - Real Madrid, Liverpool - Leeds, Man City - Chelsea, Arsenal - Bournemouth y Crystal Palace - Man United. Ubicación aproximada (centro de Kochi); consulta el local en su Instagram.",
-    "source": "Instagram @matchdays.cochin",
-    "instagram": "@matchdays.cochin",
-    "isPena": false,
-    "confirmedMatches": [
-      "2026-12-08|Barcelona|Manchester City",
-      "2026-12-09|Arsenal|Real Madrid",
-      "2026-12-12|Liverpool|Leeds",
-      "2026-12-12|Manchester City|Chelsea",
-      "2026-12-13|Arsenal|Bournemouth",
-      "2026-12-13|Crystal Palace|Manchester United"
-    ]
   },
   {
     "id": "arsenal-deerfield-soflo-gunners",
@@ -29857,28 +28877,6 @@
     "isPena": false
   },
   {
-    "id": "los-cristianos-yolo-sports-bar-los-cristianos",
-    "name": "Yolo Sports Bar Los Cristianos",
-    "city": "Los Cristianos",
-    "zone": "Canary Islands",
-    "address": "Los Cristianos, Arona. Dirección exacta pendiente de confirmar",
-    "sports": [
-      "football"
-    ],
-    "lat": 28.05302,
-    "lng": -16.70965,
-    "maps": "https://maps.google.com/?q=Yolo+Sports+Bar+Los+Cristianos+Los+Cristianos,+Arona.+Direcci%C3%B3n+exacta+pendiente+de+confirmar",
-    "tags": [
-      "football",
-      "sports bar"
-    ],
-    "bestFor": "football",
-    "notes": "Sports bar in Los Cristianos. Confirm fixture with the venue.",
-    "notesEs": "Bar deportivo en Los Cristianos. Confirma el partido con el local.",
-    "source": "Public guides",
-    "isPena": false
-  },
-  {
     "id": "playa-de-las-a-yolo-sports-bar-playa-de-las-a",
     "name": "Yolo Sports Bar Playa de las Américas",
     "city": "Playa de las Américas",
@@ -31375,28 +30373,6 @@
     "isPena": false
   },
   {
-    "id": "cala-d-or-bogart-music-bar",
-    "name": "Bogart Music Bar",
-    "city": "Cala d'Or",
-    "zone": "Balearic Islands",
-    "address": "Cala d'Or, código postal 07660. Dirección exacta pendiente",
-    "sports": [
-      "football"
-    ],
-    "lat": 39.36419,
-    "lng": 3.22487,
-    "maps": "https://maps.google.com/?q=Bogart+Music+Bar+Cala+d'Or,+c%C3%B3digo+postal+07660.+Direcci%C3%B3n+exacta+pendiente",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football",
-    "notes": "Bar in Cala d'Or. Confirm fixture with the venue.",
-    "notesEs": "Bar en Cala d'Or. Confirma el partido con el local.",
-    "source": "Public guides",
-    "isPena": false
-  },
-  {
     "id": "cala-ferrera-walshies-sports-bar",
     "name": "Walshies Sports Bar",
     "city": "Cala Ferrera",
@@ -31635,28 +30611,6 @@
     "bestFor": "football",
     "notes": "Sports bar in Playa d'en Bossa. Confirm fixture with the venue.",
     "notesEs": "Bar deportivo en Playa d'en Bossa. Confirma el partido con el local.",
-    "source": "Public guides",
-    "isPena": false
-  },
-  {
-    "id": "ibiza-factory-bar-and-smokehouse",
-    "name": "Factory Bar and Smokehouse",
-    "city": "Ibiza",
-    "zone": "Balearic Islands",
-    "address": "Carretera Ibiza-Sant Rafel, Ibiza. Dirección exacta pendiente",
-    "sports": [
-      "football"
-    ],
-    "lat": 38.94584,
-    "lng": 1.41094,
-    "maps": "https://maps.google.com/?q=Factory+Bar+and+Smokehouse+Carretera+Ibiza-Sant+Rafel,+Ibiza.+Direcci%C3%B3n+exacta+pendiente",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football",
-    "notes": "Bar in Ibiza. Confirm fixture with the venue.",
-    "notesEs": "Bar en Ibiza. Confirma el partido con el local.",
     "source": "Public guides",
     "isPena": false
   },
@@ -36547,13 +35501,13 @@
     "city": "London",
     "zone": "Holloway",
     "barrio": "Holloway",
-    "address": "115 Hornsey Rd, London N7",
+    "address": "115 Hornsey Rd, London N7 6DN",
     "sports": [
       "football"
     ],
     "lat": 51.5585,
     "lng": -0.115,
-    "maps": "https://maps.google.com/?q=The+Tollington+115+Hornsey+Rd%2C+London+N7",
+    "maps": "https://maps.google.com/?q=The+Tollington+115+Hornsey+Rd%2C+London+N7+6DN",
     "instagram": "@thetollington",
     "tags": [
       "football",
@@ -37148,37 +36102,6 @@
     ]
   },
   {
-    "id": "manutd-united-indonesia-serang-coffee-rider",
-    "name": "United Indonesia Serang (Coffee Rider)",
-    "venue": "serang-coffee-rider",
-    "venueName": "Coffee Rider",
-    "city": "Serang",
-    "zone": "Banten",
-    "address": "Coffee Rider, Serang, Banten, Indonesia (Coffee Rider)",
-    "sports": [
-      "football"
-    ],
-    "lat": -6.12,
-    "lng": 106.1503,
-    "maps": "https://maps.google.com/?q=Coffee+Rider+Serang",
-    "instagram": "@utdindonesiasrg",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Manchester United matches",
-    "notes": "United Indonesia Chapter Serang, Manchester United fan club. Nobar at Coffee Rider Serang: Arsenal vs Manchester United on Sun 20 Dec 2026, 23:30 WIB.",
-    "notesEs": "United Indonesia Chapter Serang, peña del Manchester United. Nobar en Coffee Rider Serang: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 23:30 (hora de Indonesia occidental).",
-    "source": "Instagram @utdindonesiasrg",
-    "isPena": true,
-    "team": "Manchester United",
-    "community": false,
-    "confirmedMatches": [
-      "2026-12-20|Arsenal|Manchester United"
-    ]
-  },
-  {
     "id": "arsenal-nashville-gooners-fleet-street",
     "name": "Nashville Gooners (Fleet Street Pub)",
     "venue": "nashville-fleet-street-pub",
@@ -37498,30 +36421,6 @@
     "source": "Instagram @thirstygrowler; OpenStreetMap",
     "isPena": false,
     "community": false
-  },
-  {
-    "id": "dar-sports-bar-grill-kigamboni",
-    "name": "Sports Bar & Grill",
-    "city": "Dar es Salaam",
-    "zone": "Kigamboni",
-    "address": "Kigamboni (Bigstone), Dar es Salaam, Tanzania",
-    "sports": [
-      "football"
-    ],
-    "lat": -6.82549,
-    "lng": 39.30941,
-    "maps": "https://maps.google.com/?q=Sports+Bar+%26+Grill+Kigamboni+%28Bigstone%29%2C+Dar+es+Salaam%2C+Tanzania",
-    "instagram": "@sportsbar",
-    "tags": [
-      "sports bar"
-    ],
-    "bestFor": "Football",
-    "notes": "Sports bar and grill in Kigamboni with food, drinks and music. Approximate pin (Kigamboni). Confirm the match with the venue.",
-    "notesEs": "Bar deportivo y grill en Kigamboni con comida, bebida y música. Ubicación aproximada (Kigamboni). Confirma el partido con el local.",
-    "source": "Instagram @sportsbar",
-    "isPena": false,
-    "community": false,
-    "approx": true
   },
   {
     "id": "bloomfield-hills-sidecar-slider-bar",
@@ -38323,11 +37222,11 @@
     "id": "dnb-los-angeles-tampa-avenue",
     "name": "Dave & Buster's Los Angeles",
     "city": "Los Angeles",
-    "address": "Tampa Avenue, Los Angeles, CA",
+    "address": "9301 Tampa Avenue, Northridge, CA 91324",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 34.24064,
     "lng": -118.5556,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Tampa+Avenue,+Los+Angeles,+CA",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+9301+Tampa+Avenue,+Northridge,+CA+91324",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -38359,11 +37258,11 @@
     "name": "Dave & Buster's Los Angeles",
     "city": "Los Angeles",
     "zone": "Westchester",
-    "address": "Center Drive, Los Angeles, CA 90045",
+    "address": "6081 Center Drive, Los Angeles, CA 90045",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 33.97755,
     "lng": -118.39143,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Center+Drive,+Los+Angeles,+CA+90045",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+6081+Center+Drive,+Los+Angeles,+CA+90045",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -38503,11 +37402,11 @@
     "name": "Dave & Buster's Nashville",
     "city": "Nashville",
     "zone": "Dalewood",
-    "address": "Opry Mills Drive, Nashville, TN 37216",
+    "address": "540 Opry Mills Drive, Nashville, TN 37214",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 36.20602,
     "lng": -86.69424,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Opry+Mills+Drive,+Nashville,+TN+37216",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+540+Opry+Mills+Drive,+Nashville,+TN+37214",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -38593,11 +37492,11 @@
     "name": "Dave & Buster's Hilliard",
     "city": "Hilliard",
     "zone": "OH",
-    "address": "Park Mill Run Drive, Hilliard, OH 43026",
+    "address": "3665 Park Mill Run Drive, Hilliard, OH 43026",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 40.02803,
     "lng": -83.1213,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Park+Mill+Run+Drive,+Hilliard,+OH+43026",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+3665+Park+Mill+Run+Drive,+Hilliard,+OH+43026",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -38611,11 +37510,11 @@
     "name": "Dave & Buster's Columbus",
     "city": "Columbus",
     "zone": "OH",
-    "address": "Fashion Place Loop, Columbus, OH 43240",
+    "address": "1554 Polaris Parkway, Columbus, OH 43240",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 40.14587,
     "lng": -82.97864,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Fashion+Place+Loop,+Columbus,+OH+43240",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1554+Polaris+Parkway,+Columbus,+OH+43240",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -38700,11 +37599,11 @@
     "name": "Dave & Buster's New Orleans",
     "city": "New Orleans",
     "zone": "Central Business District",
-    "address": "Poydras Street, New Orleans, LA 70113",
+    "address": "1200 Poydras St, New Orleans, LA 70113",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 29.95059,
     "lng": -90.0762,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Poydras+Street,+New+Orleans,+LA+70113",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1200+Poydras+St,+New+Orleans,+LA+70113",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -38736,11 +37635,11 @@
     "name": "Dave & Buster's Milford",
     "city": "Milford",
     "zone": "CT",
-    "address": "East Town Road, Milford, CT 06460",
+    "address": "1201 Boston Post Road, Milford, CT 06460",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 41.23635,
     "lng": -73.03394,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+East+Town+Road,+Milford,+CT+06460",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1201+Boston+Post+Road,+Milford,+CT+06460",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -38754,11 +37653,11 @@
     "name": "Dave & Buster's Río Piedras",
     "city": "Río Piedras",
     "zone": "Hato Rey Norte",
-    "address": "Avenida Plaza Las Américas, Río Piedras, PR",
+    "address": "525 Ave Franklin Delano Roosevelt (Plaza Las Américas), San Juan, PR",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 18.42233,
     "lng": -66.07473,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Avenida+Plaza+Las+Américas,+Río+Piedras,+PR",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+525+Ave+Franklin+Delano+Roosevelt+%28Plaza+Las+Am%C3%A9ricas%29,+San+Juan,+PR",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -38808,11 +37707,11 @@
     "name": "Dave & Buster's Mobile",
     "city": "Mobile",
     "zone": "AL",
-    "address": "Commerce Drive East, Mobile, AL 36606",
+    "address": "1757 E Interstate 65 Service Road, Mobile, AL 36606",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 30.65463,
     "lng": -88.12096,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Commerce+Drive+East,+Mobile,+AL+36606",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1757+E+Interstate+65+Service+Road,+Mobile,+AL+36606",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -38915,11 +37814,11 @@
     "name": "Dave & Buster's Rogers",
     "city": "Rogers",
     "zone": "AR",
-    "address": "West Summit Lane, Rogers, AR 72758",
+    "address": "2203 Promenade Blvd., Rogers, AR 72758",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 36.30537,
     "lng": -94.17372,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+West+Summit+Lane,+Rogers,+AR+72758",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+2203+Promenade+Blvd.,+Rogers,+AR+72758",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39005,11 +37904,11 @@
     "name": "Dave & Buster's Torrance",
     "city": "Torrance",
     "zone": "Southwood",
-    "address": "Plaza del Amo, Torrance, CA 90503",
+    "address": "21880 Hawthorne Blvd Ste 360, Torrance, CA 90503",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 33.82808,
     "lng": -118.34922,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Plaza+del+Amo,+Torrance,+CA+90503",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+21880+Hawthorne+Blvd+Ste+360,+Torrance,+CA+90503",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39058,11 +37957,11 @@
     "name": "Dave & Buster's Fairfield",
     "city": "Fairfield",
     "zone": "CA",
-    "address": "Solano Mall, Fairfield, CA 94533",
+    "address": "1420 Travis Blvd, Fairfield, CA 94533",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 38.25965,
     "lng": -122.05286,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Solano+Mall,+Fairfield,+CA+94533",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1420+Travis+Blvd,+Fairfield,+CA+94533",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39112,11 +38011,11 @@
     "name": "Dave & Buster's Milpitas",
     "city": "Milpitas",
     "zone": "CA",
-    "address": "Great Mall Drive, Milpitas, CA 95035",
+    "address": "940 Great Mall Dr., Milpitas, CA 95035",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 37.41767,
     "lng": -121.89782,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Great+Mall+Drive,+Milpitas,+CA+95035",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+940+Great+Mall+Dr.,+Milpitas,+CA+95035",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39130,11 +38029,11 @@
     "name": "Dave & Buster's Concord",
     "city": "Concord",
     "zone": "CA",
-    "address": "Galaxy Way, Concord, CA 94523",
+    "address": "2075 Diamond Blvd., Concord, CA 94520",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 37.97309,
     "lng": -122.06064,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Galaxy+Way,+Concord,+CA+94523",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+2075+Diamond+Blvd.,+Concord,+CA+94520",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39345,11 +38244,11 @@
     "name": "Dave & Buster's Augusta",
     "city": "Augusta",
     "zone": "GA",
-    "address": "Cabela Drive, Augusta, GA 30909",
+    "address": "807 Cabela Drive, Augusta, GA 30909",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 33.52401,
     "lng": -82.02295,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Cabela+Drive,+Augusta,+GA+30909",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+807+Cabela+Drive,+Augusta,+GA+30909",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39381,11 +38280,11 @@
     "name": "Dave & Buster's Alpharetta",
     "city": "Alpharetta",
     "zone": "GA",
-    "address": "North Point Parkway, Alpharetta, GA 30009",
+    "address": "6500 North Point Pkwy, Alpharetta, GA 30022",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 34.04387,
     "lng": -84.29338,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+North+Point+Parkway,+Alpharetta,+GA+30009",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+6500+North+Point+Pkwy,+Alpharetta,+GA+30022",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39395,32 +38294,15 @@
     "confirmedMatches": ["2026-12-25|Philadelphia Eagles|Houston Texans", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-26|Seattle Seahawks|Los Angeles Rams", "2026-12-26|Indianapolis Colts|Cincinnati Bengals", "2026-12-27|Minnesota Vikings|Washington Commanders", "2026-12-27|New Orleans Saints|Arizona Cardinals", "2026-12-27|Miami Dolphins|Los Angeles Chargers", "2026-12-27|Baltimore Ravens|Cleveland Browns", "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers", "2026-12-27|Pittsburgh Steelers|Carolina Panthers", "2026-12-27|New York Jets|New England Patriots", "2026-12-27|Las Vegas Raiders|Tennessee Titans", "2026-12-27|Kansas City Chiefs|San Francisco 49ers", "2026-12-28|Dallas Cowboys|Jacksonville Jaguars", "2026-12-29|Detroit Lions|New York Giants", "2026-12-26|Everton|Sunderland", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal"]
   },
   {
-    "id": "dnb-douglasville-douglas-boulevard",
-    "name": "Dave & Buster's Douglasville",
-    "city": "Douglasville",
-    "zone": "GA",
-    "address": "Douglas Boulevard, Douglasville, GA 30135",
-    "sports": ["nfl", "nba", "ufc"],
-    "lat": 33.72575,
-    "lng": -84.75677,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Douglas+Boulevard,+Douglasville,+GA+30135",
-    "web": "https://www.daveandbusters.com/us/en/watch",
-    "tags": ["nfl", "nba", "ufc", "sports bar"],
-    "bestFor": "NFL, college football, NBA and UFC",
-    "notes": "Dave & Buster's: restaurant, sports bar and arcade showing NFL, college football, NBA and UFC on big screens.",
-    "notesEs": "Dave & Buster's: restaurante, bar deportivo y salón recreativo con NFL, fútbol americano universitario, NBA y UFC en pantallas gigantes.",
-    "source": "OpenStreetMap (Dave & Buster's, Q5228205); daveandbusters.com"
-  },
-  {
     "id": "dnb-mcdonough-mcdonugh-lovejoy-road",
     "name": "Dave & Buster's McDonough",
     "city": "McDonough",
     "zone": "GA",
-    "address": "McDonugh-Lovejoy Road, McDonough, GA 30253",
+    "address": "1985 Highway 20 W, McDonough, GA 30253",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 33.42698,
     "lng": -84.18935,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+McDonugh-Lovejoy+Road,+McDonough,+GA+30253",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1985+Highway+20+W,+McDonough,+GA+30253",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39434,11 +38316,11 @@
     "name": "Dave & Buster's Gwinnett County",
     "city": "Gwinnett County",
     "zone": "Friendly Village of Crooked Creek",
-    "address": "Sugarloaf Mills Circle, Gwinnett County, GA 30243",
+    "address": "5900 Sugarloaf Parkway, Lawrenceville, GA 30043",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 33.98041,
     "lng": -84.07876,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Sugarloaf+Mills+Circle,+Gwinnett+County,+GA+30243",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+5900+Sugarloaf+Parkway,+Lawrenceville,+GA+30043",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39470,11 +38352,11 @@
     "name": "Dave & Buster's Schaumburg",
     "city": "Schaumburg",
     "zone": "IL",
-    "address": "East Higgins Road, Schaumburg, IL 60173",
+    "address": "601 North Martingale Road, Schaumburg, IL 60173",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 42.03916,
     "lng": -88.03385,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+East+Higgins+Road,+Schaumburg,+IL+60173",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+601+North+Martingale+Road,+Schaumburg,+IL+60173",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39542,11 +38424,11 @@
     "name": "Dave & Buster's Greenwood",
     "city": "Greenwood",
     "zone": "IN",
-    "address": "Greenwood Park Drive North, Greenwood, IN 42667",
+    "address": "1251 US Hwy 31 North, Greenwood, IN 46142",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 39.63376,
     "lng": -86.12074,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Greenwood+Park+Drive+North,+Greenwood,+IN+42667",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1251+US+Hwy+31+North,+Greenwood,+IN+46142",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39560,11 +38442,11 @@
     "name": "Dave & Buster's Davenport",
     "city": "Davenport",
     "zone": "IA",
-    "address": "Fairhaven Road, Davenport, IA 52807",
+    "address": "5248 Elmore Avenue, Davenport, IA 52807",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 41.5722,
     "lng": -90.53104,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Fairhaven+Road,+Davenport,+IA+52807",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+5248+Elmore+Avenue,+Davenport,+IA+52807",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39614,11 +38496,11 @@
     "name": "Dave & Buster's Kansas City",
     "city": "Kansas City",
     "zone": "Village West",
-    "address": "Parallel Parkway, Kansas City, KS 66109",
+    "address": "1843 Village West Parkway, Kansas City, KS 66111",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 39.12676,
     "lng": -94.82686,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Parallel+Parkway,+Kansas+City,+KS+66109",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1843+Village+West+Parkway,+Kansas+City,+KS+66111",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -39847,11 +38729,11 @@
     "name": "Dave & Buster's Utica",
     "city": "Utica",
     "zone": "MI",
-    "address": "Park Avenue, Utica, MI 48313",
+    "address": "45511 Park Ave., Utica, MI 48317",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 42.63089,
     "lng": -83.01153,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Park+Avenue,+Utica,+MI+48313",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+45511+Park+Ave.,+Utica,+MI+48317",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40009,11 +38891,11 @@
     "name": "Dave & Buster's Freehold Township",
     "city": "Freehold Township",
     "zone": "NJ",
-    "address": "Winners Circle, Freehold Township, NJ 07728",
+    "address": "3710 U.S. 9, Freehold, NJ 07728",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 40.25144,
     "lng": -74.29989,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Winners+Circle,+Freehold+Township,+NJ+07728",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+3710+U.S.+9,+Freehold,+NJ+07728",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40045,11 +38927,11 @@
     "name": "Dave & Buster's Gloucester Township",
     "city": "Gloucester Township",
     "zone": "NJ",
-    "address": "Robert E. Kelly Boulevard, Gloucester Township, NJ 08032",
+    "address": "200 Premium Outlet Mall, Blackwood, NJ 08012",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 39.78518,
     "lng": -75.04996,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Robert+E.+Kelly+Boulevard,+Gloucester+Township,+NJ+08032",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+200+Premium+Outlet+Mall,+Blackwood,+NJ+08012",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40117,11 +38999,11 @@
     "name": "Dave & Buster's Islandia",
     "city": "Islandia",
     "zone": "NY",
-    "address": "Veterans Memorial Highway, Islandia, NY 11749",
+    "address": "1856 Veterans Memorial Highway, Islandia, NY 11749",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 40.80324,
     "lng": -73.1786,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Veterans+Memorial+Highway,+Village+of+Islandia,+NY+11749",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1856+Veterans+Memorial+Highway,+Islandia,+NY+11749",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40243,11 +39125,11 @@
     "name": "Dave & Buster's Toledo",
     "city": "Toledo",
     "zone": "Franklin Park",
-    "address": "Royer Road, Toledo, OH 43623",
+    "address": "5001 Monroe Street, Toledo, OH 43623",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 41.6929,
     "lng": -83.63769,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Royer+Road,+Toledo,+OH+43623",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+5001+Monroe+Street,+Toledo,+OH+43623",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40279,11 +39161,11 @@
     "name": "Dave & Buster's Springdale",
     "city": "Springdale",
     "zone": "OH",
-    "address": "Commons Drive, Springdale, OH 45246",
+    "address": "11775 Commons Dr., Springdale, OH 45246",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 39.2918,
     "lng": -84.45693,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Commons+Drive,+Springdale,+OH+45246",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+11775+Commons+Dr.,+Springdale,+OH+45246",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40297,11 +39179,11 @@
     "name": "Dave & Buster's Niles",
     "city": "Niles",
     "zone": "OH",
-    "address": "Great East Plaza Southeast, Niles, OH 44446",
+    "address": "5414 Youngstown Warren Road, Niles, OH 44446",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 41.21357,
     "lng": -80.74981,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Great+East+Plaza+Southeast,+Niles,+OH+44446",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+5414+Youngstown+Warren+Road,+Niles,+OH+44446",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40315,11 +39197,11 @@
     "name": "Dave & Buster's Stark County",
     "city": "Stark County",
     "zone": "OH",
-    "address": "Belden Village Street Northwest, Stark County, OH 44718",
+    "address": "4110 Belden Village Mall Circle NW, Canton, OH 44718",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 40.85683,
     "lng": -81.42564,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Belden+Village+Street+Northwest,+Stark+County,+OH+44718",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+4110+Belden+Village+Mall+Circle+NW,+Canton,+OH+44718",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40387,11 +39269,11 @@
     "name": "Dave & Buster's Homestead",
     "city": "Homestead",
     "zone": "PA",
-    "address": "East Bridge Street, Homestead, PA 15120",
+    "address": "180 East Waterfront Dr., Homestead, PA 15120",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 40.40929,
     "lng": -79.91424,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+East+Bridge+Street,+Homestead,+PA+15120",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+180+East+Waterfront+Dr.,+Homestead,+PA+15120",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40531,11 +39413,11 @@
     "name": "Dave & Buster's Sioux Falls",
     "city": "Sioux Falls",
     "zone": "SD",
-    "address": "South Lorraine Place, Sioux Falls, SD 57106",
+    "address": "2690 S Lorraine Pl, Sioux Falls, SD 57106",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 43.52039,
     "lng": -96.78276,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+South+Lorraine+Place,+Sioux+Falls,+SD+57106",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+2690+S+Lorraine+Pl,+Sioux+Falls,+SD+57106",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40566,11 +39448,11 @@
     "name": "Dave & Buster's Clarksville",
     "city": "Clarksville",
     "zone": "TN",
-    "address": "Mister C Drive, Clarksville, TN 37040",
+    "address": "2801 Wilma Rudolph Boulevard Unit 100-10, Clarksville, TN 37040",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 36.58998,
     "lng": -87.28586,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Mister+C+Drive,+Clarksville,+TN+37040",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+2801+Wilma+Rudolph+Boulevard+Unit+100-10,+Clarksville,+TN+37040",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40584,11 +39466,11 @@
     "name": "Dave & Buster's Memphis",
     "city": "Memphis",
     "zone": "TN",
-    "address": "Wolfcreek Lane, Memphis, TN 38133",
+    "address": "2751 Wolfcreek Parkway, Memphis, TN 38133",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 35.20082,
     "lng": -89.79425,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Wolfcreek+Lane,+Memphis,+TN+38133",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+2751+Wolfcreek+Parkway,+Memphis,+TN+38133",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40602,11 +39484,11 @@
     "name": "Dave & Buster's Sevierville",
     "city": "Sevierville",
     "zone": "TN",
-    "address": "New Era Road, Sevierville, TN 37862",
+    "address": "1554 Parkway, Sevierville, TN 37862",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 35.83568,
     "lng": -83.57474,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+New+Era+Road,+Sevierville,+TN+37862",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1554+Parkway,+Sevierville,+TN+37862",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40621,11 +39503,11 @@
     "venueName": "Dave & Buster's",
     "city": "Arlington",
     "zone": "TX",
-    "address": "Curtis Mathes Way, Arlington, TX 76015",
+    "address": "425 Curtis Mathes Way, Arlington, TX 76018",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 32.68085,
     "lng": -97.10444,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Curtis+Mathes+Way,+Arlington,+TX+76015",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+425+Curtis+Mathes+Way,+Arlington,+TX+76018",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40675,11 +39557,11 @@
     "name": "Dave & Buster's McKinney",
     "city": "McKinney",
     "zone": "TX",
-    "address": "Chastetree Lane, McKinney, TX 75071",
+    "address": "4064 West University Dr, McKinney, TX 75071",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 33.21966,
     "lng": -96.66706,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Chastetree+Lane,+McKinney,+TX+75071",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+4064+West+University+Dr,+McKinney,+TX+75071",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40729,11 +39611,11 @@
     "name": "Dave & Buster's Friendswood",
     "city": "Friendswood",
     "zone": "TX",
-    "address": "Baybrook Mall, Friendswood, TX 77598",
+    "address": "704 Baybrook Mall Dr., Friendswood, TX 77546",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 29.54547,
     "lng": -95.15001,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Baybrook+Mall,+Friendswood,+TX+77598",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+704+Baybrook+Mall+Dr.,+Friendswood,+TX+77546",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40747,11 +39629,11 @@
     "name": "Dave & Buster's Virginia Beach",
     "city": "Virginia Beach",
     "zone": "Lamplight Manor",
-    "address": "Lynnhaven Mall Loop, Virginia Beach, VA 23452",
+    "address": "701 Lynnhaven Parkway, Virginia Beach, VA 23452",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 36.81831,
     "lng": -76.07089,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Lynnhaven+Mall+Loop,+Virginia+Beach,+VA+23452",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+701+Lynnhaven+Parkway,+Virginia+Beach,+VA+23452",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40765,11 +39647,11 @@
     "name": "Dave & Buster's Springfield",
     "city": "Springfield",
     "zone": "VA",
-    "address": "Springfield, VA 22150",
+    "address": "6655 Springfield Mall Road, Springfield, VA 22150",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 38.77417,
     "lng": -77.17546,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Springfield,+VA+22150",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+6655+Springfield+Mall+Road,+Springfield,+VA+22150",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40837,11 +39719,11 @@
     "name": "Dave & Buster's Auburn",
     "city": "Auburn",
     "zone": "Downtown",
-    "address": "Outlet Collection Way, Auburn, WA 98071",
+    "address": "1101 Outlet Collection Drive SW, Auburn, WA 98001",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 47.29969,
     "lng": -122.24351,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Outlet+Collection+Way,+Auburn,+WA+98071",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1101+Outlet+Collection+Drive+SW,+Auburn,+WA+98001",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -40926,11 +39808,11 @@
     "name": "Dave & Buster's Bayamón",
     "city": "Bayamón",
     "zone": "Hato Tejas",
-    "address": "Av. Ramón Luis Rivera (Av. Comerío), Bayamón, PR",
+    "address": "Plaza del Sol Mall, 725 Main St, Ste 300, Bayamón, PR 00961",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 18.4069,
     "lng": -66.16161,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Av.+Ramón+Luis+Rivera+(Av.+Comerío),+Bayamón,+PR",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+Plaza+del+Sol+Mall,+725+Main+St,+Ste+300,+Bayam%C3%B3n,+PR+00961",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
