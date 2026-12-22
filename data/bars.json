@@ -8175,7 +8175,8 @@
     ],
     "bestFor": "football, rugby, nfl",
     "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
+    "source": "Public guides",
+    "confirmedMatches": ["2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-27|Coventry|Chelsea", "2026-12-27|Crystal Palace|Arsenal"]
   },
   {
     "id": "muc-andechser",
@@ -46333,7 +46334,8 @@
     "bestFor": "football matches",
     "source": "Google Maps; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-27|Coventry|Chelsea", "2026-12-27|Crystal Palace|Arsenal"]
   },
   {
     "id": "muc-dubliner",

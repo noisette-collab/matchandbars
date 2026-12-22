@@ -1741,5 +1741,23 @@
     "urls": [
       "https://thefourmonkeys.fr/sport/"
     ]
+  },
+  {
+    "id": "muc-kilian",
+    "parser": "jsonld",
+    "tz": "Europe/Berlin",
+    "max_diff_min": 300,
+    "urls": [
+      "https://kiliansirishpub.de/en/kilians/sport"
+    ]
+  },
+  {
+    "id": "muc-ned-kellys",
+    "parser": "jsonld",
+    "tz": "Europe/Berlin",
+    "max_diff_min": 300,
+    "urls": [
+      "https://nedkellysbar.de/en/ned-kellys/sport"
+    ]
   }
 ]

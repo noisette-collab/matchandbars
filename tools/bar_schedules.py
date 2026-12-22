@@ -39,6 +39,9 @@ Parsers:
   datetable  Rows of five cells: "26.12.2026", "13:30", "Football", "Home v Away", competition (Ma Nolan's).
   fanzofeed  The Fanzo cards that The Four Monkeys prints on its own page: "26 décembre 2026", "17h30",
             "Home vs Away". Its times are UTC, not local ("tz": "UTC").
+  jsonld    schema.org Event objects in the page (Kilian's and Ned Kelly's, Munich): "Home v Away" or
+            "Away @ Home". Their start is the booking time, hours before the kick-off, so these
+            sources set "max_diff_min" (minutes allowed instead of MAX_DIFF_MIN).
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -487,7 +490,30 @@ def parse_fanzofeed(page, today):
     return items
 
 
-PARSERS = {"datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+def parse_jsonld(page, today):
+    """Kilian's / Ned Kelly's (Munich): schema.org Event objects, "Hull City v Liverpool" or
+    "Packers @ Bears" (away @ home). startDate is when the booking starts, up to 4 h before the
+    kick-off, so the source needs a wider "max_diff_min"."""
+    items = []
+    for block in re.findall(r'(?is)<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', page):
+        try:
+            data = json.loads(block)
+        except ValueError:
+            continue
+        nodes = data if isinstance(data, list) else data.get("@graph", [data])
+        for e in nodes:
+            if e.get("@type") not in ("Event", "SportsEvent") or "Cancelled" in e.get("eventStatus", ""):
+                continue
+            name = html.unescape(e.get("name", ""))
+            m = re.match(r"^(.+?)\s+(vs?\.?|@)\s+(.+)$", name, re.I)
+            d = re.match(r"^(\d{4}-\d\d-\d\d)T(\d\d:\d\d)", e.get("startDate", ""))
+            if m and d:
+                home, away = (m.group(3), m.group(1)) if m.group(2) == "@" else (m.group(1), m.group(3))
+                items.append((date.fromisoformat(d.group(1)), d.group(2), home, away, name))
+    return items
+
+
+PARSERS = {"jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
@@ -504,11 +530,11 @@ def load_fixtures():
     return out
 
 
-def find_fixture(fixtures, d, t, home, away, tz):
+def find_fixture(fixtures, d, t, home, away, tz, max_diff=MAX_DIFF_MIN):
     local = datetime.strptime("%s %s" % (d.isoformat(), t), "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo(tz))
     best = []
     for fx in fixtures:
-        if abs((fx["ko"] - local).total_seconds()) > MAX_DIFF_MIN * 60:
+        if abs((fx["ko"] - local).total_seconds()) > max_diff * 60:
             continue
         s = min(same_team(home, fx["home"]), same_team(away, fx["away"]))
         s2 = min(same_team(home, fx["away"]), same_team(away, fx["home"]))
@@ -581,7 +607,8 @@ def main():
                     continue
                 if src.get("venue") and norm(src["venue"]) not in norm(raw):
                     continue
-                fx = find_fixture(fixtures, d, t, home, away, src.get("tz", "Europe/Madrid"))
+                fx = find_fixture(fixtures, d, t, home, away, src.get("tz", "Europe/Madrid"),
+                                  src.get("max_diff_min", MAX_DIFF_MIN))
                 if fx:
                     if fx["key"] not in found:
                         found.append(fx["key"])
