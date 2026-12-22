@@ -249,6 +249,11 @@ def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played,
         "url": f"https://www.matchandbars.com/{slug}",
         "homeTeam": {"@type": "SportsTeam", "name": home}, "awayTeam": {"@type": "SportsTeam", "name": away},
         "competitor": [{"@type": "SportsTeam", "name": home}, {"@type": "SportsTeam", "name": away}],
+        # Required by Google for events: the bars and clubs in this city showing the match (the stadium is not in our data).
+        "location": [{"@type": "BarOrPub", "name": v["name"],
+                      "address": {"@type": "PostalAddress", "streetAddress": v["address"] or v["city"], "addressLocality": v["city"]}}
+                     for v in group_venues(confirmed + home_clubs + away_clubs)[:10]]
+                    or {"@type": "Place", "name": city, "address": {"@type": "PostalAddress", "addressLocality": city}},
     }
     title = f"Where to Watch {home} vs {away} in {city}"
     desc = (f"{home} vs {away} ({comp}, {local_when(m, city)}): {venues} bars and supporters clubs in {city} "
