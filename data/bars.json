@@ -12369,82 +12369,6 @@
     "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
   },
   {
-    "id": "madrid-15",
-    "name": "Peña Madridista de Málaga",
-    "city": "Málaga",
-    "zone": "Málaga, Spain",
-    "address": "Málaga, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 36.71908,
-    "lng": -4.35692,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+de+Málaga+Málaga",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-16",
-    "name": "Peña Madridista de Zaragoza",
-    "city": "Zaragoza",
-    "zone": "Zaragoza, Spain",
-    "address": "Zaragoza, Spain",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.63415,
-    "lng": -0.87581,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+de+Zaragoza+Zaragoza",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
-    "id": "madrid-19",
-    "name": "Peña Madridista de Roma",
-    "city": "Rome",
-    "zone": "Roma, Italy",
-    "barrio": "Castro Pretorio",
-    "address": "Roma, Italy",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.90089,
-    "lng": 12.48394,
-    "maps": "https://maps.google.com/?q=Peña+Madridista+de+Roma+Rome",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Official peña madridista. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Real Madrid",
-    "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna"]
-  },
-  {
     "id": "arsenal-buenos-aires-sullivans",
     "name": "Arsenal Argentina (Irish Sullivan's, Palermo)",
     "city": "Buenos Aires",
@@ -13913,30 +13837,6 @@
     "team": "Aston Villa",
     "community": false,
     "confirmedMatches": ["2026-12-26|Aston Villa|Leeds"]
-  },
-  {
-    "id": "mu-melbourne",
-    "name": "Australia – Melbourne MUSC",
-    "city": "Melbourne",
-    "zone": "Central",
-    "address": "Melbourne",
-    "sports": [
-      "football"
-    ],
-    "lat": -37.82427,
-    "lng": 144.96996,
-    "maps": "https://maps.google.com/?q=MUSC+Melbourne",
-    "isPena": true,
-    "team": "Manchester United",
-    "notes": "Official MUSC Melbourne.",
-    "notesEs": "MUSC Melbourne oficial.",
-    "source": "Official MUSC",
-    "tags": [
-      "football",
-      "manutd",
-      "peña"
-    ],
-  "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
   },
   {
     "id": "boxpark-liverpool",
