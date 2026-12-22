@@ -128,6 +128,12 @@
   },
   {
     "team": "Arsenal",
+    "city": "Charlotte",
+    "page": "arsenal-in-charlotte.html",
+    "clubs": 2
+  },
+  {
+    "team": "Arsenal",
     "city": "Los Angeles",
     "page": "arsenal-in-los-angeles.html",
     "clubs": 2
@@ -658,6 +664,13 @@
   },
   {
     "team": "Liverpool",
+    "city": "Charlotte",
+    "page": "liverpool-in-charlotte.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
     "city": "Chicago",
     "page": "liverpool-in-chicago.html",
     "clubs": 1,
@@ -805,6 +818,13 @@
   },
   {
     "team": "Manchester United",
+    "city": "Charlotte",
+    "page": "manutd-in-charlotte.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
     "city": "Chicago",
     "page": "manutd-in-chicago.html",
     "clubs": 1,
@@ -842,6 +862,13 @@
     "team": "Manchester United",
     "city": "Toronto",
     "page": "manutd-in-toronto.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
+    "city": "Charlotte",
+    "page": "realmadrid-in-charlotte.html",
     "clubs": 1,
     "noindex": true
   },
