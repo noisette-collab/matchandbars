@@ -431,7 +431,28 @@ def parse_startingat(page, today):
     return items
 
 
-PARSERS = {"startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+def parse_ics(page, today):
+    """Public calendars in iCal format (Google Calendar ".../public/basic.ics", Chill Bar Barcelona).
+    One event per match: "Home v Away" in SUMMARY, possibly after "Competition: "; times in UTC
+    (use "tz": "UTC" in the source). All-day events are skipped."""
+    page = re.sub(r"\r?\n[ \t]", "", page)
+    items = []
+    for ev in page.split("BEGIN:VEVENT")[1:]:
+        dm = re.search(r"^DTSTART:(\d{8})T(\d{2})(\d{2})\d{2}Z\s*$", ev, re.M)
+        sm = re.search(r"^SUMMARY[^:\n]*:(.*)$", ev, re.M)
+        if not (dm and sm):
+            continue
+        title = re.sub(r"[^\w\s&'.:,-]", " ", sm.group(1).replace("\\,", ",")).split(":")[-1]
+        m = re.match(r"^\s*(.+?)\s+(?:v|vs)\.?\s+(.+?)\s*$", title, re.I)
+        if not m:
+            continue
+        d = date(int(dm.group(1)[:4]), int(dm.group(1)[4:6]), int(dm.group(1)[6:]))
+        if abs((d - today).days) <= 30:
+            items.append((d, "%s:%s" % (dm.group(2), dm.group(3)), m.group(1), m.group(2), sm.group(1)))
+    return items
+
+
+PARSERS = {"ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
