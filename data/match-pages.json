@@ -149,7 +149,8 @@
     "city": "Barcelona",
     "page": "inter-vs-lazio-in-barcelona.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-22|Inter|Lazio",
@@ -261,6 +262,22 @@
     "date": "2026-12-25",
     "time": "18:00",
     "competition": "NFL",
+    "city": "Mexico City",
+    "page": "chicago-bears-vs-green-bay-packers-in-mexico-city.html",
+    "venues": 3,
+    "confirmed": 2
+  },
+  {
+    "match": "2026-12-25|Chicago Bears|Green Bay Packers",
+    "home": "Chicago Bears",
+    "away": "Green Bay Packers",
+    "teams": [
+      "Chicago Bears",
+      "Green Bay Packers"
+    ],
+    "date": "2026-12-25",
+    "time": "18:00",
+    "competition": "NFL",
     "city": "New York",
     "page": "chicago-bears-vs-green-bay-packers-in-new-york.html",
     "venues": 3,
@@ -281,23 +298,6 @@
     "page": "chicago-bears-vs-green-bay-packers-in-concord.html",
     "venues": 2,
     "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-25|Chicago Bears|Green Bay Packers",
-    "home": "Chicago Bears",
-    "away": "Green Bay Packers",
-    "teams": [
-      "Chicago Bears",
-      "Green Bay Packers"
-    ],
-    "date": "2026-12-25",
-    "time": "18:00",
-    "competition": "NFL",
-    "city": "Mexico City",
-    "page": "chicago-bears-vs-green-bay-packers-in-mexico-city.html",
-    "venues": 2,
-    "confirmed": 1,
     "noindex": true
   },
   {
@@ -1856,6 +1856,1894 @@
     "competition": "NFL",
     "city": "Philadelphia",
     "page": "indianapolis-colts-vs-cincinnati-bengals-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Minnesota Vikings|Washington Commanders",
+    "home": "Minnesota Vikings",
+    "away": "Washington Commanders",
+    "teams": [
+      "Minnesota Vikings",
+      "Washington Commanders"
+    ],
+    "date": "2026-12-27",
+    "time": "01:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "minnesota-vikings-vs-washington-commanders-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Minnesota Vikings|Washington Commanders",
+    "home": "Minnesota Vikings",
+    "away": "Washington Commanders",
+    "teams": [
+      "Minnesota Vikings",
+      "Washington Commanders"
+    ],
+    "date": "2026-12-27",
+    "time": "01:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "minnesota-vikings-vs-washington-commanders-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Minnesota Vikings|Washington Commanders",
+    "home": "Minnesota Vikings",
+    "away": "Washington Commanders",
+    "teams": [
+      "Minnesota Vikings",
+      "Washington Commanders"
+    ],
+    "date": "2026-12-27",
+    "time": "01:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "minnesota-vikings-vs-washington-commanders-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Minnesota Vikings|Washington Commanders",
+    "home": "Minnesota Vikings",
+    "away": "Washington Commanders",
+    "teams": [
+      "Minnesota Vikings",
+      "Washington Commanders"
+    ],
+    "date": "2026-12-27",
+    "time": "01:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "minnesota-vikings-vs-washington-commanders-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Pau|Clermont",
+    "home": "Pau",
+    "away": "Clermont",
+    "teams": [
+      "Pau",
+      "Clermont"
+    ],
+    "date": "2026-12-27",
+    "time": "13:00",
+    "competition": "Top 14",
+    "city": "Toulouse",
+    "page": "pau-vs-clermont-in-toulouse.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Coventry|Chelsea",
+    "home": "Coventry",
+    "away": "Chelsea",
+    "teams": [
+      "Coventry",
+      "Chelsea"
+    ],
+    "date": "2026-12-27",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "coventry-vs-chelsea-in-london.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Coventry|Chelsea",
+    "home": "Coventry",
+    "away": "Chelsea",
+    "teams": [
+      "Coventry",
+      "Chelsea"
+    ],
+    "date": "2026-12-27",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Munich",
+    "page": "coventry-vs-chelsea-in-munich.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Coventry|Chelsea",
+    "home": "Coventry",
+    "away": "Chelsea",
+    "teams": [
+      "Coventry",
+      "Chelsea"
+    ],
+    "date": "2026-12-27",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "coventry-vs-chelsea-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Coventry|Chelsea",
+    "home": "Coventry",
+    "away": "Chelsea",
+    "teams": [
+      "Coventry",
+      "Chelsea"
+    ],
+    "date": "2026-12-27",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Las Vegas",
+    "page": "coventry-vs-chelsea-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Castres|Bordeaux-Bègles",
+    "home": "Castres",
+    "away": "Bordeaux-Bègles",
+    "teams": [
+      "Castres",
+      "Bordeaux-Bègles"
+    ],
+    "date": "2026-12-27",
+    "time": "15:00",
+    "competition": "Top 14",
+    "city": "Bordeaux",
+    "page": "castres-vs-bordeaux-begles-in-bordeaux.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "manchester-united-vs-nottingham-forest-in-barcelona.html",
+    "venues": 4,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "manchester-united-vs-nottingham-forest-in-new-york.html",
+    "venues": 4,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "manchester-united-vs-nottingham-forest-in-birmingham.html",
+    "venues": 3,
+    "confirmed": 2
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "manchester-united-vs-nottingham-forest-in-london.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Los Angeles",
+    "page": "manchester-united-vs-nottingham-forest-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Philadelphia",
+    "page": "manchester-united-vs-nottingham-forest-in-philadelphia.html",
+    "venues": 3,
+    "confirmed": 2
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Bandung",
+    "page": "manchester-united-vs-nottingham-forest-in-bandung.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Bordeaux",
+    "page": "manchester-united-vs-nottingham-forest-in-bordeaux.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Colorado Springs",
+    "page": "manchester-united-vs-nottingham-forest-in-colorado-springs.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Columbus",
+    "page": "manchester-united-vs-nottingham-forest-in-columbus.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Concord",
+    "page": "manchester-united-vs-nottingham-forest-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Denver",
+    "page": "manchester-united-vs-nottingham-forest-in-denver.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Fort Lauderdale",
+    "page": "manchester-united-vs-nottingham-forest-in-fort-lauderdale.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Fresno",
+    "page": "manchester-united-vs-nottingham-forest-in-fresno.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Gurugram",
+    "page": "manchester-united-vs-nottingham-forest-in-gurugram.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Kansas City",
+    "page": "manchester-united-vs-nottingham-forest-in-kansas-city.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Las Vegas",
+    "page": "manchester-united-vs-nottingham-forest-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "New Delhi",
+    "page": "manchester-united-vs-nottingham-forest-in-new-delhi.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Tampa",
+    "page": "manchester-united-vs-nottingham-forest-in-tampa.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Racing 92|Stade Français",
+    "home": "Racing 92",
+    "away": "Stade Français",
+    "teams": [
+      "Racing 92",
+      "Stade Français"
+    ],
+    "date": "2026-12-27",
+    "time": "17:05",
+    "competition": "Top 14",
+    "city": "Paris",
+    "page": "racing-92-vs-stade-francais-in-paris.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Pittsburgh Steelers|Carolina Panthers",
+    "home": "Pittsburgh Steelers",
+    "away": "Carolina Panthers",
+    "teams": [
+      "Pittsburgh Steelers",
+      "Carolina Panthers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "pittsburgh-steelers-vs-carolina-panthers-in-los-angeles.html",
+    "venues": 4,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers",
+    "home": "Atlanta Falcons",
+    "away": "Tampa Bay Buccaneers",
+    "teams": [
+      "Atlanta Falcons",
+      "Tampa Bay Buccaneers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "atlanta-falcons-vs-tampa-bay-buccaneers-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers",
+    "home": "Atlanta Falcons",
+    "away": "Tampa Bay Buccaneers",
+    "teams": [
+      "Atlanta Falcons",
+      "Tampa Bay Buccaneers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "atlanta-falcons-vs-tampa-bay-buccaneers-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Baltimore Ravens|Cleveland Browns",
+    "home": "Baltimore Ravens",
+    "away": "Cleveland Browns",
+    "teams": [
+      "Baltimore Ravens",
+      "Cleveland Browns"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "baltimore-ravens-vs-cleveland-browns-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Baltimore Ravens|Cleveland Browns",
+    "home": "Baltimore Ravens",
+    "away": "Cleveland Browns",
+    "teams": [
+      "Baltimore Ravens",
+      "Cleveland Browns"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "baltimore-ravens-vs-cleveland-browns-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Miami Dolphins|Los Angeles Chargers",
+    "home": "Miami Dolphins",
+    "away": "Los Angeles Chargers",
+    "teams": [
+      "Miami Dolphins",
+      "Los Angeles Chargers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "miami-dolphins-vs-los-angeles-chargers-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Miami Dolphins|Los Angeles Chargers",
+    "home": "Miami Dolphins",
+    "away": "Los Angeles Chargers",
+    "teams": [
+      "Miami Dolphins",
+      "Los Angeles Chargers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "miami-dolphins-vs-los-angeles-chargers-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|New Orleans Saints|Arizona Cardinals",
+    "home": "New Orleans Saints",
+    "away": "Arizona Cardinals",
+    "teams": [
+      "New Orleans Saints",
+      "Arizona Cardinals"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "new-orleans-saints-vs-arizona-cardinals-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|New Orleans Saints|Arizona Cardinals",
+    "home": "New Orleans Saints",
+    "away": "Arizona Cardinals",
+    "teams": [
+      "New Orleans Saints",
+      "Arizona Cardinals"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "new-orleans-saints-vs-arizona-cardinals-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|New York Jets|New England Patriots",
+    "home": "New York Jets",
+    "away": "New England Patriots",
+    "teams": [
+      "New York Jets",
+      "New England Patriots"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "new-york-jets-vs-new-england-patriots-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|New York Jets|New England Patriots",
+    "home": "New York Jets",
+    "away": "New England Patriots",
+    "teams": [
+      "New York Jets",
+      "New England Patriots"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "new-york-jets-vs-new-england-patriots-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Pittsburgh Steelers|Carolina Panthers",
+    "home": "Pittsburgh Steelers",
+    "away": "Carolina Panthers",
+    "teams": [
+      "Pittsburgh Steelers",
+      "Carolina Panthers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "pittsburgh-steelers-vs-carolina-panthers-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers",
+    "home": "Atlanta Falcons",
+    "away": "Tampa Bay Buccaneers",
+    "teams": [
+      "Atlanta Falcons",
+      "Tampa Bay Buccaneers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "atlanta-falcons-vs-tampa-bay-buccaneers-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers",
+    "home": "Atlanta Falcons",
+    "away": "Tampa Bay Buccaneers",
+    "teams": [
+      "Atlanta Falcons",
+      "Tampa Bay Buccaneers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "atlanta-falcons-vs-tampa-bay-buccaneers-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Baltimore Ravens|Cleveland Browns",
+    "home": "Baltimore Ravens",
+    "away": "Cleveland Browns",
+    "teams": [
+      "Baltimore Ravens",
+      "Cleveland Browns"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "baltimore-ravens-vs-cleveland-browns-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Baltimore Ravens|Cleveland Browns",
+    "home": "Baltimore Ravens",
+    "away": "Cleveland Browns",
+    "teams": [
+      "Baltimore Ravens",
+      "Cleveland Browns"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "baltimore-ravens-vs-cleveland-browns-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Miami Dolphins|Los Angeles Chargers",
+    "home": "Miami Dolphins",
+    "away": "Los Angeles Chargers",
+    "teams": [
+      "Miami Dolphins",
+      "Los Angeles Chargers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "miami-dolphins-vs-los-angeles-chargers-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Miami Dolphins|Los Angeles Chargers",
+    "home": "Miami Dolphins",
+    "away": "Los Angeles Chargers",
+    "teams": [
+      "Miami Dolphins",
+      "Los Angeles Chargers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "miami-dolphins-vs-los-angeles-chargers-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Miami Dolphins|Los Angeles Chargers",
+    "home": "Miami Dolphins",
+    "away": "Los Angeles Chargers",
+    "teams": [
+      "Miami Dolphins",
+      "Los Angeles Chargers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Phoenix",
+    "page": "miami-dolphins-vs-los-angeles-chargers-in-phoenix.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|New Orleans Saints|Arizona Cardinals",
+    "home": "New Orleans Saints",
+    "away": "Arizona Cardinals",
+    "teams": [
+      "New Orleans Saints",
+      "Arizona Cardinals"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "new-orleans-saints-vs-arizona-cardinals-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|New Orleans Saints|Arizona Cardinals",
+    "home": "New Orleans Saints",
+    "away": "Arizona Cardinals",
+    "teams": [
+      "New Orleans Saints",
+      "Arizona Cardinals"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "new-orleans-saints-vs-arizona-cardinals-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|New York Jets|New England Patriots",
+    "home": "New York Jets",
+    "away": "New England Patriots",
+    "teams": [
+      "New York Jets",
+      "New England Patriots"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "new-york-jets-vs-new-england-patriots-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|New York Jets|New England Patriots",
+    "home": "New York Jets",
+    "away": "New England Patriots",
+    "teams": [
+      "New York Jets",
+      "New England Patriots"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "new-york-jets-vs-new-england-patriots-in-mexico-city.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|New York Jets|New England Patriots",
+    "home": "New York Jets",
+    "away": "New England Patriots",
+    "teams": [
+      "New York Jets",
+      "New England Patriots"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "new-york-jets-vs-new-england-patriots-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|New York Jets|New England Patriots",
+    "home": "New York Jets",
+    "away": "New England Patriots",
+    "teams": [
+      "New York Jets",
+      "New England Patriots"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Tampa",
+    "page": "new-york-jets-vs-new-england-patriots-in-tampa.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Pittsburgh Steelers|Carolina Panthers",
+    "home": "Pittsburgh Steelers",
+    "away": "Carolina Panthers",
+    "teams": [
+      "Pittsburgh Steelers",
+      "Carolina Panthers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "pittsburgh-steelers-vs-carolina-panthers-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Pittsburgh Steelers|Carolina Panthers",
+    "home": "Pittsburgh Steelers",
+    "away": "Carolina Panthers",
+    "teams": [
+      "Pittsburgh Steelers",
+      "Carolina Panthers"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "pittsburgh-steelers-vs-carolina-panthers-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "crystal-palace-vs-arsenal-in-london.html",
+    "venues": 8,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Los Angeles",
+    "page": "crystal-palace-vs-arsenal-in-los-angeles.html",
+    "venues": 5,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "crystal-palace-vs-arsenal-in-new-york.html",
+    "venues": 4,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Chicago",
+    "page": "crystal-palace-vs-arsenal-in-chicago.html",
+    "venues": 3,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Houston",
+    "page": "crystal-palace-vs-arsenal-in-houston.html",
+    "venues": 3,
+    "confirmed": 1
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Munich",
+    "page": "crystal-palace-vs-arsenal-in-munich.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Atlanta",
+    "page": "crystal-palace-vs-arsenal-in-atlanta.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Austin",
+    "page": "crystal-palace-vs-arsenal-in-austin.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Baghdad",
+    "page": "crystal-palace-vs-arsenal-in-baghdad.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "crystal-palace-vs-arsenal-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Belgrade",
+    "page": "crystal-palace-vs-arsenal-in-belgrade.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "crystal-palace-vs-arsenal-in-birmingham.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Bordeaux",
+    "page": "crystal-palace-vs-arsenal-in-bordeaux.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Charlotte",
+    "page": "crystal-palace-vs-arsenal-in-charlotte.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Colorado Springs",
+    "page": "crystal-palace-vs-arsenal-in-colorado-springs.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Concord",
+    "page": "crystal-palace-vs-arsenal-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Denver",
+    "page": "crystal-palace-vs-arsenal-in-denver.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Fresno",
+    "page": "crystal-palace-vs-arsenal-in-fresno.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Las Vegas",
+    "page": "crystal-palace-vs-arsenal-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Madrid",
+    "page": "crystal-palace-vs-arsenal-in-madrid.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Memphis",
+    "page": "crystal-palace-vs-arsenal-in-memphis.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Miami",
+    "page": "crystal-palace-vs-arsenal-in-miami.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Nashville",
+    "page": "crystal-palace-vs-arsenal-in-nashville.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "New Orleans",
+    "page": "crystal-palace-vs-arsenal-in-new-orleans.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Oakland",
+    "page": "crystal-palace-vs-arsenal-in-oakland.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Paris",
+    "page": "crystal-palace-vs-arsenal-in-paris.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Philadelphia",
+    "page": "crystal-palace-vs-arsenal-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Phoenix",
+    "page": "crystal-palace-vs-arsenal-in-phoenix.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Pittsburgh",
+    "page": "crystal-palace-vs-arsenal-in-pittsburgh.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Rochester",
+    "page": "crystal-palace-vs-arsenal-in-rochester.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Rome",
+    "page": "crystal-palace-vs-arsenal-in-rome.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Salt Lake City",
+    "page": "crystal-palace-vs-arsenal-in-salt-lake-city.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "San Antonio",
+    "page": "crystal-palace-vs-arsenal-in-san-antonio.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "San Diego",
+    "page": "crystal-palace-vs-arsenal-in-san-diego.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Seattle",
+    "page": "crystal-palace-vs-arsenal-in-seattle.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Tampa",
+    "page": "crystal-palace-vs-arsenal-in-tampa.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Zurich",
+    "page": "crystal-palace-vs-arsenal-in-zurich.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Stade Toulousain|RC Toulon",
+    "home": "Stade Toulousain",
+    "away": "RC Toulon",
+    "teams": [
+      "Stade Toulousain",
+      "RC Toulon"
+    ],
+    "date": "2026-12-27",
+    "time": "20:05",
+    "competition": "Top 14",
+    "city": "Bordeaux",
+    "page": "stade-toulousain-vs-rc-toulon-in-bordeaux.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Stade Toulousain|RC Toulon",
+    "home": "Stade Toulousain",
+    "away": "RC Toulon",
+    "teams": [
+      "Stade Toulousain",
+      "RC Toulon"
+    ],
+    "date": "2026-12-27",
+    "time": "20:05",
+    "competition": "Top 14",
+    "city": "Paris",
+    "page": "stade-toulousain-vs-rc-toulon-in-paris.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Las Vegas Raiders|Tennessee Titans",
+    "home": "Las Vegas Raiders",
+    "away": "Tennessee Titans",
+    "teams": [
+      "Las Vegas Raiders",
+      "Tennessee Titans"
+    ],
+    "date": "2026-12-27",
+    "time": "21:05",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "las-vegas-raiders-vs-tennessee-titans-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Las Vegas Raiders|Tennessee Titans",
+    "home": "Las Vegas Raiders",
+    "away": "Tennessee Titans",
+    "teams": [
+      "Las Vegas Raiders",
+      "Tennessee Titans"
+    ],
+    "date": "2026-12-27",
+    "time": "21:05",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "las-vegas-raiders-vs-tennessee-titans-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Las Vegas Raiders|Tennessee Titans",
+    "home": "Las Vegas Raiders",
+    "away": "Tennessee Titans",
+    "teams": [
+      "Las Vegas Raiders",
+      "Tennessee Titans"
+    ],
+    "date": "2026-12-27",
+    "time": "21:05",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "las-vegas-raiders-vs-tennessee-titans-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Las Vegas Raiders|Tennessee Titans",
+    "home": "Las Vegas Raiders",
+    "away": "Tennessee Titans",
+    "teams": [
+      "Las Vegas Raiders",
+      "Tennessee Titans"
+    ],
+    "date": "2026-12-27",
+    "time": "21:05",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "las-vegas-raiders-vs-tennessee-titans-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-philadelphia.html",
+    "venues": 3,
+    "confirmed": 2
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Arlington",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-arlington.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Guadalajara (Mexico)",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-guadalajara-mexico.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Hemet",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-hemet.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Las Vegas",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Memphis",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-memphis.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-mexico-city.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "San Antonio",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-san-antonio.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "San Jose",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-san-jose.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Tampa",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-tampa.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
