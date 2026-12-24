@@ -1,0 +1,28 @@
+# Files of the repository that the website does not use: Vercel neither publishes nor stores them.
+# Anything a page loads (data/bars.json, data/fixtures.json, data/match-pages.json, data/team-city.json…) must stay out of this list.
+
+# Tools, translations, database schemas and docs
+/.github
+/tools
+/i18n
+/supabase
+/CLAUDE.md
+/README.md
+
+# Old copies and templates (their URLs redirect from vercel.json)
+/api 2
+/data/barsbase.json
+/*base.html
+/*patron.html
+
+# Data only read by the tools
+/data/bar-sources.json
+/data/countries.json
+
+# Images that no page shows (new ones in images/social are published: Metricool reads them by URL)
+/images/social/barca-city
+/images/bar-cheering.jpg
+/images/bar-irish-classic.jpg
+/images/bar-malaga-terrace.jpg
+/images/bar-modern-screens.jpg
+/images/hero-kicker.jpg
