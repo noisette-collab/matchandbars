@@ -3913,5 +3913,88 @@
     "venues": 2,
     "confirmed": 2,
     "noindex": true
+  },
+  {
+    "match": "2026-12-28|Dallas Cowboys|Jacksonville Jaguars",
+    "home": "Dallas Cowboys",
+    "away": "Jacksonville Jaguars",
+    "teams": [
+      "Dallas Cowboys",
+      "Jacksonville Jaguars"
+    ],
+    "date": "2026-12-28",
+    "time": "01:20",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "dallas-cowboys-vs-jacksonville-jaguars-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-28|Dallas Cowboys|Jacksonville Jaguars",
+    "home": "Dallas Cowboys",
+    "away": "Jacksonville Jaguars",
+    "teams": [
+      "Dallas Cowboys",
+      "Jacksonville Jaguars"
+    ],
+    "date": "2026-12-28",
+    "time": "01:20",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "dallas-cowboys-vs-jacksonville-jaguars-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-28|Dallas Cowboys|Jacksonville Jaguars",
+    "home": "Dallas Cowboys",
+    "away": "Jacksonville Jaguars",
+    "teams": [
+      "Dallas Cowboys",
+      "Jacksonville Jaguars"
+    ],
+    "date": "2026-12-28",
+    "time": "01:20",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "dallas-cowboys-vs-jacksonville-jaguars-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-28|Dallas Cowboys|Jacksonville Jaguars",
+    "home": "Dallas Cowboys",
+    "away": "Jacksonville Jaguars",
+    "teams": [
+      "Dallas Cowboys",
+      "Jacksonville Jaguars"
+    ],
+    "date": "2026-12-28",
+    "time": "01:20",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "dallas-cowboys-vs-jacksonville-jaguars-in-mexico-city.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-28|Dallas Cowboys|Jacksonville Jaguars",
+    "home": "Dallas Cowboys",
+    "away": "Jacksonville Jaguars",
+    "teams": [
+      "Dallas Cowboys",
+      "Jacksonville Jaguars"
+    ],
+    "date": "2026-12-28",
+    "time": "01:20",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "dallas-cowboys-vs-jacksonville-jaguars-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
   }
 ]
