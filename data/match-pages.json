@@ -1720,6 +1720,22 @@
     "date": "2026-12-26",
     "time": "20:00",
     "competition": "Premier League",
+    "city": "San Antonio",
+    "page": "newcastle-vs-manchester-city-in-san-antonio.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-26|Newcastle|Manchester City",
+    "home": "Newcastle",
+    "away": "Manchester City",
+    "teams": [
+      "Newcastle",
+      "Manchester City"
+    ],
+    "date": "2026-12-26",
+    "time": "20:00",
+    "competition": "Premier League",
     "city": "Toulouse",
     "page": "newcastle-vs-manchester-city-in-toulouse.html",
     "venues": 3,
@@ -3064,6 +3080,22 @@
     "date": "2026-12-27",
     "time": "19:00",
     "competition": "Premier League",
+    "city": "Kansas City",
+    "page": "crystal-palace-vs-arsenal-in-kansas-city.html",
+    "venues": 3,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
     "city": "Munich",
     "page": "crystal-palace-vs-arsenal-in-munich.html",
     "venues": 3,
@@ -3254,6 +3286,23 @@
     "page": "crystal-palace-vs-arsenal-in-denver.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Fontana",
+    "page": "crystal-palace-vs-arsenal-in-fontana.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
