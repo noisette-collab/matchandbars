@@ -2082,7 +2082,7 @@
     "isPena": true,
     "team": "Liverpool",
     "community": true,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-22|Inter|Lazio", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal"]
+    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-22|Inter|Lazio", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City"]
   },
   {
     "id": "liverpool-scholars-lounge-rome",
@@ -6794,7 +6794,7 @@
     "bestFor": "football, rugby",
     "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
     "source": "Public guides",
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland", "2026-12-26|Bristol Bears|Newcastle Red Bulls", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City"]
   },
   {
     "id": "par-osull",
@@ -11171,7 +11171,7 @@
     "notesEs": "Pub irlandés con muchas pantallas.",
     "source": "Public guides",
     "web": "",
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City", "2027-01-03|Chelsea|Newcastle"]
   },
   {
     "id": "dus-3",
@@ -15700,7 +15700,7 @@
     "bestFor": "football",
     "notes": "Reliable sports bar. Confirm the fixture with the venue.",
     "source": "Public guides",
-    "confirmedMatches": ["2026-12-21|Athletic Club|Real Betis", "2026-12-21|Chelsea|Aston Villa", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Sale Sharks|Gloucester", "2026-12-26|Hull|Liverpool"]
+    "confirmedMatches": ["2026-12-21|Athletic Club|Real Betis", "2026-12-21|Chelsea|Aston Villa", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Sale Sharks|Gloucester", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City"]
   },
   {
     "id": "lon-slug-&-lettuce-canar",
@@ -36747,7 +36747,8 @@
     "bestFor": "football, rugby",
     "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
     "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
-    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk"
+    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk",
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City"]
   },
   {
     "id": "oneills-oxford-city-centre",
@@ -37102,7 +37103,8 @@
     "bestFor": "football, rugby",
     "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
     "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
-    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk"
+    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk",
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City"]
   },
   {
     "id": "oneills-cardiff-castle",
@@ -44301,7 +44303,7 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-22|Inter|Lazio", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-26|Everton|Sunderland"]
+    "confirmedMatches": ["2026-12-22|Inter|Lazio", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-26|Everton|Sunderland", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City"]
   },
   {
     "id": "paris-pub-st-germain",
@@ -44357,7 +44359,8 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Stade Toulousain|RC Toulon"]
   },
   {
     "id": "paris-le-comptoir-sport-bar",
@@ -44744,7 +44747,7 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Pau|Clermont", "2026-12-27|Coventry|Chelsea"]
   },
   {
     "id": "lyon-johnny-walshs-irish-pub",
@@ -44917,7 +44920,7 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Pau|Clermont", "2026-12-27|Coventry|Chelsea", "2026-12-27|Castres|Bordeaux-Bègles"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Pau|Clermont", "2026-12-27|Coventry|Chelsea", "2026-12-27|Castres|Bordeaux-Bègles", "2026-12-27|Manchester United|Nottingham Forest"]
   },
   {
     "id": "lille-au-gandbrinus",
@@ -45367,7 +45370,7 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Ipswich|Brentford", "2026-12-26|Fulham|Brighton", "2026-12-26|Everton|Sunderland"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Ipswich|Brentford", "2026-12-26|Fulham|Brighton", "2026-12-26|Everton|Sunderland", "2026-12-26|Hull|Liverpool"]
   },
   {
     "id": "toulouse-the-four-monkeys",
@@ -45403,7 +45406,7 @@
     "source": "Google Maps; Match & Bars",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Pau|Clermont", "2026-12-27|Coventry|Chelsea", "2026-12-27|Castres|Bordeaux-Bègles"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Pau|Clermont", "2026-12-27|Coventry|Chelsea", "2026-12-27|Castres|Bordeaux-Bègles", "2026-12-27|Manchester United|Nottingham Forest"]
   },
   {
     "id": "toulouse-the-melting-pot-pub",
@@ -45959,7 +45962,8 @@
     "bestFor": "football matches",
     "source": "Google Maps; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Stade Toulousain|RC Toulon"]
   },
   {
     "id": "avignon-ocollins-irish-pub",
