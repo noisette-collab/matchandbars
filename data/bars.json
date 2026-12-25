@@ -2082,7 +2082,7 @@
     "isPena": true,
     "team": "Liverpool",
     "community": true,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-22|Inter|Lazio", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal"]
+    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-22|Inter|Lazio", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City"]
   },
   {
     "id": "liverpool-scholars-lounge-rome",
@@ -6794,7 +6794,7 @@
     "bestFor": "football, rugby",
     "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
     "source": "Public guides",
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland", "2026-12-26|Bristol Bears|Newcastle Red Bulls", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City"]
   },
   {
     "id": "par-osull",
@@ -8822,21 +8822,24 @@
     "city": "New York",
     "zone": "Midtown",
     "barrio": "Herald Square",
-    "address": "35 W 33rd Street",
+    "address": "36 W 33rd St, New York, NY 10001",
     "sports": [
       "football",
       "nfl"
     ],
-    "lat": 40.74874,
-    "lng": -73.98685,
-    "maps": "https://maps.google.com/?q=Jack+Demsey's+35+W+33rd+Street+New+York",
+    "lat": 40.748428,
+    "lng": -73.986883,
+    "maps": "https://maps.google.com/?q=Jack+Demsey's+36+W+33rd+St+New+York",
+    "instagram": "@jackdemseysnyc",
+    "web": "https://www.jackdemseys.com",
     "tags": [
       "football",
       "nfl"
     ],
     "bestFor": "football, nfl",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
+    "notes": "Irish pub and sports bar steps from Madison Square Garden. Shows the Premier League, Champions League, LaLiga and NFL. Open daily 11 AM-4 AM.",
+    "notesEs": "Pub irlandés y bar deportivo a un paso del Madison Square Garden. Pone Premier League, Champions League, LaLiga y NFL. Abre todos los días de 11:00 a 4:00.",
+    "source": "Instagram @jackdemseysnyc; jackdemseys.com; OpenStreetMap"
   },
   {
     "id": "ny-peculier",
@@ -11168,7 +11171,7 @@
     "notesEs": "Pub irlandés con muchas pantallas.",
     "source": "Public guides",
     "web": "",
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Everton|Sunderland", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City", "2027-01-03|Chelsea|Newcastle"]
   },
   {
     "id": "dus-3",
@@ -15697,7 +15700,7 @@
     "bestFor": "football",
     "notes": "Reliable sports bar. Confirm the fixture with the venue.",
     "source": "Public guides",
-    "confirmedMatches": ["2026-12-21|Athletic Club|Real Betis", "2026-12-21|Chelsea|Aston Villa", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Sale Sharks|Gloucester", "2026-12-26|Hull|Liverpool"]
+    "confirmedMatches": ["2026-12-21|Athletic Club|Real Betis", "2026-12-21|Chelsea|Aston Villa", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Sale Sharks|Gloucester", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City"]
   },
   {
     "id": "lon-slug-&-lettuce-canar",
@@ -36744,7 +36747,8 @@
     "bestFor": "football, rugby",
     "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
     "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
-    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk"
+    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk",
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City"]
   },
   {
     "id": "oneills-oxford-city-centre",
@@ -37099,7 +37103,8 @@
     "bestFor": "football, rugby",
     "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
     "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
-    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk"
+    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk",
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City"]
   },
   {
     "id": "oneills-cardiff-castle",
@@ -44298,7 +44303,7 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-22|Inter|Lazio", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-26|Everton|Sunderland"]
+    "confirmedMatches": ["2026-12-22|Inter|Lazio", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-26|Everton|Sunderland", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City"]
   },
   {
     "id": "paris-pub-st-germain",
@@ -44354,7 +44359,8 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Stade Toulousain|RC Toulon"]
   },
   {
     "id": "paris-le-comptoir-sport-bar",
@@ -44741,7 +44747,7 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Pau|Clermont", "2026-12-27|Coventry|Chelsea"]
   },
   {
     "id": "lyon-johnny-walshs-irish-pub",
@@ -44914,7 +44920,7 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Pau|Clermont", "2026-12-27|Coventry|Chelsea", "2026-12-27|Castres|Bordeaux-Bègles"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Pau|Clermont", "2026-12-27|Coventry|Chelsea", "2026-12-27|Castres|Bordeaux-Bègles", "2026-12-27|Manchester United|Nottingham Forest"]
   },
   {
     "id": "lille-au-gandbrinus",
@@ -45364,7 +45370,7 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Ipswich|Brentford", "2026-12-26|Fulham|Brighton", "2026-12-26|Everton|Sunderland"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Ipswich|Brentford", "2026-12-26|Fulham|Brighton", "2026-12-26|Everton|Sunderland", "2026-12-26|Hull|Liverpool"]
   },
   {
     "id": "toulouse-the-four-monkeys",
@@ -45400,7 +45406,7 @@
     "source": "Google Maps; Match & Bars",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Pau|Clermont", "2026-12-27|Coventry|Chelsea", "2026-12-27|Castres|Bordeaux-Bègles"]
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Pau|Clermont", "2026-12-27|Coventry|Chelsea", "2026-12-27|Castres|Bordeaux-Bègles", "2026-12-27|Manchester United|Nottingham Forest"]
   },
   {
     "id": "toulouse-the-melting-pot-pub",
@@ -45956,7 +45962,8 @@
     "bestFor": "football matches",
     "source": "Google Maps; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Stade Toulousain|RC Toulon"]
   },
   {
     "id": "avignon-ocollins-irish-pub",
@@ -47448,5 +47455,273 @@
     "team": "Tottenham",
     "community": false,
     "confirmedMatches": ["2026-12-14|Hull|Tottenham"]
+  },
+  {
+    "id": "fontana-oggis",
+    "name": "Oggi's Fontana",
+    "venue": "fontana-oggis",
+    "venueName": "Oggi's Fontana",
+    "city": "Fontana",
+    "zone": "California",
+    "address": "Oggi's Sports Brewhouse Pizza, 16918 S Highland Ave, Fontana, CA 92336",
+    "sports": ["football"],
+    "lat": 34.133987,
+    "lng": -117.435605,
+    "maps": "https://maps.google.com/?q=Oggi%27s+16918+S+Highland+Ave+Fontana+CA",
+    "instagram": "@oggisfontana",
+    "tags": ["football", "sports bar", "brewhouse", "pizza"],
+    "bestFor": "Arsenal matches",
+    "notes": "Sports bar, brewhouse and pizzeria in Fontana. Arsenal watch party with Empire Gooners: Crystal Palace vs Arsenal on Sun 27 Dec 2026, 11:00 AM (Fontana time).",
+    "notesEs": "Bar deportivo, cervecería y pizzería en Fontana. Quedada del Arsenal con Empire Gooners: Crystal Palace - Arsenal el domingo 27 de diciembre de 2026 a las 11:00 (hora de Fontana).",
+    "source": "Instagram @empiregoonersclub, @oggisfontana; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Crystal Palace|Arsenal"]
+  },
+  {
+    "id": "arsenal-fontana-empire-gooners-oggis",
+    "name": "Empire Gooners (Oggi's Fontana)",
+    "venue": "fontana-oggis",
+    "venueName": "Oggi's Fontana",
+    "city": "Fontana",
+    "zone": "California",
+    "address": "Oggi's Sports Brewhouse Pizza, 16918 S Highland Ave, Fontana, CA 92336",
+    "sports": ["football"],
+    "lat": 34.133987,
+    "lng": -117.435605,
+    "maps": "https://maps.google.com/?q=Oggi%27s+16918+S+Highland+Ave+Fontana+CA",
+    "instagram": "@empiregoonersclub",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Arsenal matches",
+    "notes": "Empire Gooners (est. 2023), Arsenal supporters club in the Inland Empire. Watch party at Oggi's Fontana: Crystal Palace vs Arsenal on Sun 27 Dec 2026, 11:00 AM (Fontana time); doors open before kick-off.",
+    "notesEs": "Empire Gooners (fundada en 2023), peña del Arsenal en el Inland Empire. Quedada en Oggi's Fontana: Crystal Palace - Arsenal el domingo 27 de diciembre de 2026 a las 11:00 (hora de Fontana); abren antes del saque.",
+    "source": "Instagram @empiregoonersclub; OpenStreetMap",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Crystal Palace|Arsenal"]
+  },
+  {
+    "id": "kansas-city-johnnys-tavern-power-light",
+    "name": "Johnny's Tavern Power & Light",
+    "venue": "kansas-city-johnnys-tavern-power-light",
+    "venueName": "Johnny's Tavern Power & Light",
+    "city": "Kansas City",
+    "zone": "Power & Light District",
+    "address": "1310 Grand Blvd, Kansas City, MO 64106",
+    "sports": ["football"],
+    "lat": 39.098259,
+    "lng": -94.581347,
+    "maps": "https://maps.google.com/?q=Johnny%27s+Tavern+1310+Grand+Blvd+Kansas+City+MO",
+    "instagram": "@johnnystavernpnl",
+    "tags": ["football", "sports bar"],
+    "bestFor": "Arsenal matches",
+    "notes": "Sports bar in the Power & Light District, home bar of KC Gooners. Crystal Palace vs Arsenal on Sun 27 Dec 2026, 1:00 PM (Kansas City time), open seating.",
+    "notesEs": "Bar deportivo en el Power & Light District, sede de KC Gooners. Crystal Palace - Arsenal el domingo 27 de diciembre de 2026 a las 13:00 (hora de Kansas City), sin reserva de mesa.",
+    "source": "Instagram @kcgooners; Premier League USA Bar Finder; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Crystal Palace|Arsenal"]
+  },
+  {
+    "id": "arsenal-kansas-city-kc-gooners-johnnys",
+    "name": "KC Gooners (Johnny's Tavern Power & Light)",
+    "venue": "kansas-city-johnnys-tavern-power-light",
+    "venueName": "Johnny's Tavern Power & Light",
+    "city": "Kansas City",
+    "zone": "Power & Light District",
+    "address": "1310 Grand Blvd, Kansas City, MO 64106",
+    "sports": ["football"],
+    "lat": 39.098259,
+    "lng": -94.581347,
+    "maps": "https://maps.google.com/?q=Johnny%27s+Tavern+1310+Grand+Blvd+Kansas+City+MO",
+    "instagram": "@kcgooners",
+    "web": "https://www.kcgooners.com",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Arsenal matches",
+    "notes": "KC Gooners, Arsenal America branch in Kansas City. They watch every available Arsenal match at Johnny's Tavern in the Power & Light District: Crystal Palace vs Arsenal on Sun 27 Dec 2026, 1:00 PM (Kansas City time), open seating.",
+    "notesEs": "KC Gooners, peña de Arsenal America en Kansas City. Ven todos los partidos del Arsenal que se emiten en Johnny's Tavern, en el Power & Light District: Crystal Palace - Arsenal el domingo 27 de diciembre de 2026 a las 13:00 (hora de Kansas City), sin reserva de mesa.",
+    "source": "Instagram @kcgooners; kcgooners.com; OpenStreetMap",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Crystal Palace|Arsenal"]
+  },
+  {
+    "id": "san-antonio-roadmap-brewing",
+    "name": "Roadmap Brewing Co.",
+    "venue": "san-antonio-roadmap-brewing",
+    "venueName": "Roadmap Brewing Co.",
+    "city": "San Antonio",
+    "zone": "Downtown",
+    "address": "723 N Alamo St, San Antonio, TX 78215",
+    "sports": ["football"],
+    "lat": 29.431873,
+    "lng": -98.482214,
+    "maps": "https://maps.google.com/?q=Roadmap+Brewing+723+N+Alamo+St+San+Antonio+TX",
+    "instagram": "@roadmapbrewing",
+    "tags": ["football", "brewery"],
+    "bestFor": "Newcastle United matches",
+    "notes": "Craft brewery in downtown San Antonio, home of the Alamo Mags (Newcastle United). Open Mon-Fri 7 AM-10 PM, Sat-Sun 8 AM-10 PM. Newcastle vs Manchester City on Boxing Day, Sat 26 Dec 2026, 2:00 PM (San Antonio time).",
+    "notesEs": "Cervecería artesanal en el centro de San Antonio, sede de los Alamo Mags (Newcastle United). Abre de lunes a viernes de 7:00 a 22:00 y sábados y domingos de 8:00 a 22:00. Newcastle - Manchester City en el Boxing Day, sábado 26 de diciembre de 2026 a las 14:00 (hora de San Antonio).",
+    "source": "Instagram @toonarmysatx, @roadmapbrewing; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-26|Newcastle|Manchester City"]
+  },
+  {
+    "id": "newcastle-san-antonio-alamo-mags-roadmap",
+    "name": "Alamo Mags (Roadmap Brewing Co.)",
+    "venue": "san-antonio-roadmap-brewing",
+    "venueName": "Roadmap Brewing Co.",
+    "city": "San Antonio",
+    "zone": "Downtown",
+    "address": "723 N Alamo St, San Antonio, TX 78215",
+    "sports": ["football"],
+    "lat": 29.431873,
+    "lng": -98.482214,
+    "maps": "https://maps.google.com/?q=Roadmap+Brewing+723+N+Alamo+St+San+Antonio+TX",
+    "instagram": "@toonarmysatx",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Newcastle matches",
+    "notes": "Alamo Mags, official Newcastle United supporters club in San Antonio. Boxing Day watch party at Roadmap Brewing Co.: Newcastle vs Manchester City on Sat 26 Dec 2026, 2:00 PM (San Antonio time).",
+    "notesEs": "Alamo Mags, peña oficial del Newcastle United en San Antonio. Quedada de Boxing Day en Roadmap Brewing Co.: Newcastle - Manchester City el sábado 26 de diciembre de 2026 a las 14:00 (hora de San Antonio).",
+    "source": "Instagram @toonarmysatx; newcastleunited.com (official supporters clubs); OpenStreetMap",
+    "isPena": true,
+    "team": "Newcastle",
+    "community": false,
+    "confirmedMatches": ["2026-12-26|Newcastle|Manchester City"]
+  },
+  {
+    "id": "ewing-firkin-tavern",
+    "name": "Firkin Tavern",
+    "venue": "ewing-firkin-tavern",
+    "venueName": "Firkin Tavern",
+    "city": "Ewing",
+    "zone": "New Jersey",
+    "address": "1400 Parkway Ave, Ewing, NJ 08628",
+    "sports": ["football"],
+    "lat": 40.267158,
+    "lng": -74.806158,
+    "maps": "https://maps.google.com/?q=Firkin+Tavern+1400+Parkway+Ave+Ewing+NJ",
+    "instagram": "@firkintavern",
+    "tags": ["football", "sports bar", "beer"],
+    "bestFor": "football matches",
+    "notes": "Local tavern with 37 draft beers and plenty of TVs. New York Red Bulls pub partner that shows televised European and American soccer.",
+    "notesEs": "Taberna de barrio con 37 cervezas de grifo y muchas pantallas. Es pub colaborador de los New York Red Bulls y pone el fútbol europeo y americano televisado.",
+    "source": "Instagram @firkintavern; newyorkredbulls.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "orlando-elixir",
+    "name": "Elixir Orlando",
+    "venue": "orlando-elixir",
+    "venueName": "Elixir Orlando",
+    "city": "Orlando",
+    "zone": "Downtown",
+    "address": "9 W Washington St, Orlando, FL 32801",
+    "sports": ["football"],
+    "lat": 28.543621,
+    "lng": -81.379278,
+    "maps": "https://maps.google.com/?q=Elixir+9+W+Washington+St+Orlando+FL",
+    "instagram": "@elixirorlando",
+    "tags": ["football", "bar", "kitchen"],
+    "bestFor": "Manchester United matches",
+    "notes": "Kitchen, bar and entertainment venue downtown with an outdoor patio, home of the Orlando Red Army (Manchester United). Manchester United vs Nottingham Forest on Sun 27 Dec 2026, 11:30 AM (Orlando time); doors open 10:30 AM, all ages welcome.",
+    "notesEs": "Restaurante, bar y sala de eventos del centro con patio exterior, sede de Orlando Red Army (Manchester United). Manchester United - Nottingham Forest el domingo 27 de diciembre de 2026 a las 11:30 (hora de Orlando); abren a las 10:30 y se admiten todas las edades.",
+    "source": "Instagram @orlandoredarmy, @elixirorlando; manutd.com (official supporters clubs); OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Manchester United|Nottingham Forest"]
+  },
+  {
+    "id": "manutd-orlando-red-army-elixir",
+    "name": "Orlando Red Army (Elixir Orlando)",
+    "venue": "orlando-elixir",
+    "venueName": "Elixir Orlando",
+    "city": "Orlando",
+    "zone": "Downtown",
+    "address": "9 W Washington St, Orlando, FL 32801",
+    "sports": ["football"],
+    "lat": 28.543621,
+    "lng": -81.379278,
+    "maps": "https://maps.google.com/?q=Elixir+9+W+Washington+St+Orlando+FL",
+    "instagram": "@orlandoredarmy",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Manchester United matches",
+    "notes": "Orlando Red Army, official Manchester United supporters club, watches matches at Elixir Orlando. Manchester United vs Nottingham Forest on Sun 27 Dec 2026, 11:30 AM (Orlando time); doors open 10:30 AM.",
+    "notesEs": "Orlando Red Army, peña oficial del Manchester United, ve los partidos en Elixir Orlando. Manchester United - Nottingham Forest el domingo 27 de diciembre de 2026 a las 11:30 (hora de Orlando); abren a las 10:30.",
+    "source": "Instagram @orlandoredarmy; manutd.com (official supporters clubs); OpenStreetMap",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Manchester United|Nottingham Forest"]
+  },
+  {
+    "id": "indianapolis-chatham-tap",
+    "name": "Chatham Tap",
+    "venue": "indianapolis-chatham-tap",
+    "venueName": "Chatham Tap",
+    "city": "Indianapolis",
+    "zone": "Mass Ave",
+    "address": "719 Massachusetts Ave, Indianapolis, IN 46204",
+    "sports": ["football"],
+    "lat": 39.776662,
+    "lng": -86.146446,
+    "maps": "https://maps.google.com/?q=Chatham+Tap+719+Massachusetts+Ave+Indianapolis+IN",
+    "instagram": "@chathamtap",
+    "tags": ["football", "sports bar", "pub"],
+    "bestFor": "Premier League matches",
+    "notes": "Soccer pub on Mass Ave with plenty of HD TVs, imported and local craft beers and weekend soccer breakfasts. Listed in the Premier League's USA bar finder.",
+    "notesEs": "Pub futbolero en Mass Ave con muchas pantallas HD, cervezas de importación y artesanas locales y desayunos con fútbol los fines de semana. Está en el buscador de bares de la Premier League en EE. UU.",
+    "source": "Instagram @chathamtap; premierleague.com USA bar finder; indianapolismonthly.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "carmel-buffalouies",
+    "name": "BuffaLouie's Carmel",
+    "venue": "carmel-buffalouies",
+    "venueName": "BuffaLouie's Carmel",
+    "city": "Carmel",
+    "zone": "Indiana",
+    "address": "43 W Main St, Carmel, IN 46032",
+    "sports": ["nfl"],
+    "lat": 39.978284,
+    "lng": -86.128243,
+    "maps": "https://maps.google.com/?q=BuffaLouie%27s+43+W+Main+St+Carmel+IN",
+    "instagram": "@buffalouiescarmel",
+    "web": "https://www.buffalouies.com",
+    "tags": ["american football", "wings", "restaurant"],
+    "bestFor": "Indiana Hoosiers football",
+    "notes": "Wings restaurant and official partner of IU Athletics that hosts watch parties for Indiana Hoosiers college football. Second location of the Bloomington original, open since 1987.",
+    "notesEs": "Restaurante de alitas, colaborador oficial de IU Athletics, que organiza quedadas para ver el fútbol americano universitario de los Indiana Hoosiers. Es el segundo local del original de Bloomington, abierto desde 1987.",
+    "source": "Instagram @buffalouiescarmel; readthereporter.com; axios.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "brentford-seattle-bees-george-dragon",
+    "name": "Seattle Bees (George & Dragon Pub)",
+    "venue": "seattle-george-dragon-pub",
+    "venueName": "The George & Dragon Pub",
+    "city": "Seattle",
+    "zone": "Fremont",
+    "address": "The George & Dragon Pub, 206 N 36th St, Seattle, WA 98103 (Fremont)",
+    "sports": ["football"],
+    "lat": 47.65303,
+    "lng": -122.356147,
+    "maps": "https://maps.google.com/?q=George+and+Dragon+Pub+206+N+36th+St+Seattle",
+    "instagram": "@seattle_bees",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Brentford FC matches",
+    "notes": "Seattle Bees, the Brentford FC supporters club in Seattle (est. 2020). Boxing Day watch party at The George & Dragon Pub in Fremont: Ipswich vs Brentford on Sat 26 Dec 2026, 7:00 AM (Seattle time).",
+    "notesEs": "Seattle Bees, la peña del Brentford FC en Seattle (fundada en 2020). Quedada de Boxing Day en The George & Dragon Pub, en Fremont: Ipswich - Brentford el sábado 26 de diciembre de 2026 a las 7:00 (hora de Seattle).",
+    "source": "Instagram @seattle_bees",
+    "isPena": true,
+    "team": "Brentford",
+    "community": false,
+    "confirmedMatches": ["2026-12-26|Ipswich|Brentford"]
   }
 ]
