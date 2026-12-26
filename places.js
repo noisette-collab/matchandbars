@@ -97,8 +97,17 @@
     return fetch("/data/fixtures.json").then(r => r.json()).catch(() => ({}));
   }
 
-  // Big-match pages only exist in English for now
-  const matchPageHref = (page) => "/" + String(page).replace(/\.html$/, "");
+  // Big-match pages only exist in English: Spanish pages go to the Spanish map with the city and the match already chosen
+  const matchPageHref = (x) => LANG === "es" ? M.mapHref({ city: x.city, match: x.match }) : "/" + String(x.page).replace(/\.html$/, "");
+
+  // Button to the filtered map: the page has it under the hero (#mab-answer, tools/prerender_places.py); it is updated there
+  // with the team's next match. Pages without that block get the button at the top of #mab-places
+  function topCta(params, text) {
+    const old = document.querySelector("#mab-answer .map-cta");
+    if (!old) return M.mapCta(params, text);
+    old.outerHTML = M.mapCta(params, text);
+    return "";
+  }
 
   // Links to the upcoming big-match pages that pass the filter
   function matchPageChips(pages, filter, withCity) {
@@ -106,7 +115,7 @@
     const list = pages.filter(x => !x.noindex && x.date >= today && filter(x));
     if (!list.length) return "";
     return `<h2>${tx("bigMatches")}</h2>
-        <div class="filters">${list.map(x => `<a class="chip" href="${matchPageHref(x.page)}">${esc(x.home)} vs ${esc(x.away)}${withCity ? " · " + esc(cityName(x.city)) : ""}</a>`).join("")}</div>`;
+        <div class="filters">${list.map(x => `<a class="chip" href="${M.esc(matchPageHref(x))}">${esc(x.home)} vs ${esc(x.away)}${withCity ? " · " + esc(cityName(x.city)) : ""}</a>`).join("")}</div>`;
   }
 
   // Word for a team's fan clubs; keep in sync with tools/club_terms.py
@@ -232,7 +241,7 @@
       const teams = [...new Set(records.filter(b => b.isPena && b.team).map(b => b.team))];
       const matches = upcoming(fixtures, m => m.highlight || teams.includes(m.home) || teams.includes(m.away), 7).slice(0, 8);
       box.innerHTML = `
-        ${M.mapCta({ city }, M.t("ctaCity", cityName(city)))}
+        ${topCta({ city }, M.t("ctaCity", cityName(city)))}
         <div class="section-head"><h2>${tx("allIn", esc(cityName(city)))}</h2><p>${venues.length}</p></div>
         <div id="mab-map" class="map"></div>
         ${M.legend()}
@@ -262,7 +271,7 @@
       const ctx = nextMatchCtx(teamMatches, team);
       const cities = [...new Set(records.map(b => b.city))].filter(c => CITY_PAGES[c]);
       box.innerHTML = `
-        ${M.mapCta({ team, match: ctx.match && ctx.match.key }, M.t("ctaTeam", label))}
+        ${topCta({ team, match: ctx.match && ctx.match.key }, M.t("ctaTeam", label))}
         ${teamCityChips(teamCity, team, label)}
         ${matchPageChips(matchPages, x => (x.teams || []).includes(team), true)}
         ${matches.length ? `<h2>${tx("nextMatches", esc(label))}</h2>${matchList(matches, "")}` : ""}
@@ -315,7 +324,7 @@
       const teamPage = M.TEAM_PAGES[team], cityPage = CITY_PAGES[city];
       const allLink = cityPage ? M.link(cityPage) : (LANG === "es" ? "/es?city=" : "/?city=") + encodeURIComponent(city);
       box.innerHTML = `
-        ${M.mapCta({ city, team, match: ctx.match && ctx.match.key }, M.t("ctaTeamCity", label, cityName(city)))}
+        ${topCta({ city, team, match: ctx.match && ctx.match.key }, M.t("ctaTeamCity", label, cityName(city)))}
         ${matchPageChips(matchPages, x => x.city === city && (x.teams || []).includes(team), false)}
         ${matches.length ? `<h2>${tx("nextMatches", esc(label))}</h2>${matchList(matches, city)}` : ""}
         <div class="section-head"><h2>${tx("clubsOfIn", esc(label), clubWord(team), esc(cityName(city)))}</h2><p>${clubs.length}</p></div>

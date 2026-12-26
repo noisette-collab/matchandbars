@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DAYS_AHEAD = 4
 KEEP_DAYS = 7
 MIN_VENUES = 2
-MIN_INDEX_VENUES = 3
+MIN_INDEX_VENUES = 5  # with 3, 85 match pages filled the sitemap and Google had not crawled or shown any (Search Console, Dec 2026)
 MIN_CONFIRMED_BIG = 2
 MAX_OTHERS = 12
 
@@ -76,6 +76,7 @@ CITY_PAGES = {
 
 def redirect_gone(slug, city):
     """A deleted match page may still be linked from Instagram or Facebook: 301 it to its city.
+    Cities without a page go to the home, the canonical URL, with the city in the fragment (app.js reads it; Google ignores it).
     With city=None (the page is being written again) the redirect is removed."""
     vf = ROOT / "vercel.json"
     conf = json.loads(vf.read_text(encoding="utf-8"))
@@ -90,7 +91,7 @@ def redirect_gone(slug, city):
     if any(r["source"] == f"/{slug}" for r in redirects):
         return
     page = CITY_PAGES.get(city)
-    redirects.append({"source": f"/{slug}", "destination": f"/{page[:-5]}" if page else "/?city=" + quote(city), "permanent": True})
+    redirects.append({"source": f"/{slug}", "destination": f"/{page[:-5]}" if page else "/#city=" + quote(city), "permanent": True})
     vf.write_text(json.dumps(conf, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 

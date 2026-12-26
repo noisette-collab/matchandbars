@@ -336,14 +336,15 @@ def json_ld(name, venues, lang="en", description=""):
 
 
 def match_links(pages, keep, with_city, lang):
-    """Chips to the upcoming, indexable big-match pages that pass keep() (big-match pages are English only)."""
+    """Chips to the upcoming, indexable big-match pages that pass keep(). Those pages are English only, so the Spanish
+    pages link to the Spanish map with the city and the match already chosen instead (same rule in places.js)."""
     today = date.today().isoformat()
     items = [x for x in pages if not x.get("noindex") and x["date"] >= today and keep(x)]
     if not items:
         return ""
-    href = (lambda p: "/" + p.replace(".html", "")) if lang == "es" else (lambda p: p)
+    href = lambda x: esc(f'/es?city={quote(x["city"])}&match={quote(x["match"])}') if lang == "es" else x["page"]
     return (f'\n    <h2>{tx(lang, "bigMatches")}</h2>\n    <div class="filters">'
-            + "".join(f'<a class="chip" href="{href(x["page"])}">{esc(x["home"])} vs {esc(x["away"])}'
+            + "".join(f'<a class="chip" href="{href(x)}">{esc(x["home"])} vs {esc(x["away"])}'
                       + (f" · {esc(city_name(x['city'], lang))}" if with_city else "") + "</a>" for x in items) + "</div>")
 
 
@@ -351,6 +352,8 @@ FAQ = re.compile(r'\n  <section class="wrap" id="mab-faq">.*?</section>', re.S)
 
 
 def join_names(names, lang="en"):
+    if not names:
+        return ""
     if len(names) == 1:
         return names[0]
     return ", ".join(names[:-1]) + (" y " if lang == "es" else " and ") + names[-1]
@@ -571,17 +574,33 @@ def faq_map(lang):
     ]
 
 
+def top_places(names, lang, shown=3):
+    """"Centro (16), Chamberí (6) and Tetuán (3)": where most venues are. Only names with two venues or more; "" if none."""
+    top = [(n, c) for n, c in sorted(Counter(n for n in names if n).items(), key=lambda x: (-x[1], x[0])) if c > 1][:shown]
+    return join_names([f"{n} ({c})" for n, c in top], lang)
+
+
+def colours(lang, match, clubs):
+    """The three states of the map in one sentence, for the direct answers."""
+    if lang == "es":
+        return (f" En el mapa, todos salen en azul hasta que eliges {match}: entonces {clubs} y los bares que lo han confirmado se ponen en"
+                " verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).")
+    return (f" On the map every venue is blue until you pick {match}: then {clubs} and the bars that have confirmed it turn green,"
+            " and the rest turn grey because they have not confirmed it yet (ask before you go).")
+
+
 def answer_city(city, venues, lang):
     cn = city_name(city, lang)
     bars = sum(1 for v in venues if v["kind"] == "bar")
     clubs = sum(1 for v in venues if v["kind"] == "pena")
+    top = top_places([v["barrio"] for v in venues if v["barrio"] not in (city, cn)], lang)
     if lang == "es":
-        return (f"Match & Bars recoge {len(venues)} locales para ver deporte en directo en {cn}: {bars} bares deportivos y {clubs} sedes de peñas,"
-                " con su dirección en el mapa. Elige un partido y los locales confirmados se ponen en verde: las peñas de los dos equipos"
-                " y los bares que lo anuncian. Los que salen en gris aún no lo han confirmado: pregúntales antes de ir.")
-    return (f"Match & Bars lists {len(venues)} places to watch live sport in {cn}: {bars} sports bars and {clubs} supporters club venues,"
-            " with their addresses on the map. Pick a match and the venues confirmed for it turn green: the supporters clubs of both"
-            " teams and the bars that announced it. The ones in grey have not confirmed it yet: ask them before you go.")
+        return (f"Match & Bars recoge {len(venues)} locales para ver deporte en directo en {cn}: {bars} bares deportivos y"
+                f" {clubs} {'sedes' if clubs != 1 else 'sede'} de peñas." + (f" Las zonas con más locales son {top}." if top else "")
+                + colours(lang, "un partido", "las peñas de los dos equipos"))
+    return (f"Match & Bars lists {len(venues)} places to watch live sport in {cn}: {bars} sports bars and"
+            f" {clubs} supporters club venue{'s' if clubs != 1 else ''}." + (f" The areas with most venues are {top}." if top else "")
+            + colours(lang, "a match", "the supporters clubs of both teams"))
 
 
 def article(word):
@@ -590,11 +609,12 @@ def article(word):
 
 def answer_team(team, label, venues, lang):
     word, cities = club_word(team, True, lang), len({v["city"] for v in venues if v["city"]})
+    top = top_places([city_name(v["city"], lang) for v in venues if v["city"]], lang)
     if lang == "es":
         return (f"Match & Bars recoge {len(venues)} {word} y bares de encuentro del {label} en {cities} ciudades, cada una con su dirección."
-                f" En el mapa, elige un partido del {label} y sus peñas salen en verde, junto con los bares que lo han confirmado.")
+                + (f" Donde más hay es en {top}." if top else "") + colours(lang, f"un partido del {label}", "sus peñas"))
     return (f"Match & Bars lists {len(venues)} {label} {word} and meeting bars in {cities} cities, each with its address."
-            f" On the map, pick {article(label)} {label} match and their clubs show in green, together with the bars that have confirmed it.")
+            + (f" The biggest groups are in {top}." if top else "") + colours(lang, f"{article(label)} {label} match", f"the {label} {word}"))
 
 
 def answer_team_city(team, label, city, clubs, others, lang):
@@ -602,15 +622,17 @@ def answer_team_city(team, label, city, clubs, others, lang):
         return ""
     cn, word = city_name(city, lang), club_word(team, True, lang)
     names = join_names([v["name"] for v in clubs[:3]] + ([f"{len(clubs) - 3} " + ("más" if lang == "es" else "more")] if len(clubs) > 3 else []), lang)
+    # Neighbourhoods of the clubs, only when we know them (OpenStreetMap); never guessed
+    areas = join_names(list(dict.fromkeys(v["barrio"] for v in clubs if v["barrio"] and v["barrio"] not in (city, cn)))[:8], lang)
     if lang == "es":
-        first = (f"Los aficionados del {label} en {cn} se reúnen en {names}." if len(clubs) == 1 else
-                 f"Hay {len(clubs)} {word} del {label} en {cn}: {names}.")
-        return (first + (f" Match & Bars recoge además {len(others)} bares deportivos más en {cn}." if others else "")
-                + f" En el mapa, elige un partido del {label} y sus peñas y los bares que lo confirman salen en verde.")
-    first = (f"{label} fans in {cn} meet at {names}." if len(clubs) == 1 else
-             f"There are {len(clubs)} {label} {word} in {cn}: {names}.")
-    return (first + (f" Match & Bars also lists {len(others)} other sports bars in {cn}." if others else "")
-            + f" On the map, pick {article(label)} {label} match and these clubs and the bars that confirm it show in green.")
+        first = (f"Los aficionados del {label} en {cn} se reúnen en {names}" if len(clubs) == 1 else
+                 f"Hay {len(clubs)} {word} del {label} en {cn}: {names}") + (f" ({areas})." if areas else ".")
+        return (first + (f" Match & Bars recoge además {len(others)} locales más en {cn}." if others else "")
+                + colours(lang, f"un partido del {label}", "sus peñas"))
+    first = (f"{label} fans in {cn} meet at {names}" if len(clubs) == 1 else
+             f"There are {len(clubs)} {label} {word} in {cn}: {names}") + (f" ({areas})." if areas else ".")
+    return (first + (f" Match & Bars also lists {len(others)} other venues in {cn}." if others else "")
+            + colours(lang, f"{article(label)} {label} match", "these clubs"))
 
 
 def answer_match(entry, bars):
@@ -633,13 +655,21 @@ def answer_match(entry, bars):
             " Other sports bars in the city show in grey: they have not confirmed it yet, so ask them before you go.")
 
 
-def with_answer(text, sentence, lang):
-    """Short direct answer (2-3 factual sentences from bars.json) right before #mab-places, for search engines and AI assistants."""
+INTRO = re.compile(r'\n  <section class="wrap">\s*<div class="intro">')
+
+
+def with_answer(text, sentence, lang, cta=""):
+    """Short direct answer (2-3 factual sentences from bars.json) for search engines and AI assistants. With cta (city, team
+    and team-in-city pages) it goes first, right under the hero, followed by the button to the filtered map, so both are on
+    the first screens of a phone; places.js updates that button with the team's next match. Else, right before #mab-places."""
     text = ANSWER.sub("", text)
     if not sentence:
         return text
     lead = "En resumen:" if lang == "es" else "In short:"
-    block = f'\n  <section class="wrap" id="mab-answer">\n    <p class="mab-answer"><strong>{lead}</strong> {esc(sentence)}</p>\n  </section>'
+    block = f'\n  <section class="wrap" id="mab-answer">\n    <p class="mab-answer"><strong>{lead}</strong> {esc(sentence)}</p>{cta}\n  </section>'
+    intro = INTRO.search(text) if cta else None
+    if intro:
+        return text[:intro.start()] + block + text[intro.start():]
     start = SECTION.search(text).start()
     nl = text.rfind("\n", 0, start)
     return text[:nl] + block + text[nl:]
@@ -908,8 +938,8 @@ def main():
             others = order_venues(others, (ref["lat"], ref["lng"]) if ref else None)
             shown = sorted(others, key=lambda v: (not announced_team(v, match_pages, team), v["distance"]))[:OTHERS_SHOWN]
             all_link = CITY_PAGES.get(city) or ("/es?city=" if lang == "es" else "/?city=") + quote(city)
-            inner = (map_cta(lang, "teamCity", {"city": city, "team": team}, label=label, city=cn)
-                     + match_links(match_pages, lambda x: x["city"] == city and team in x["teams"], False, lang)
+            cta = map_cta(lang, "teamCity", {"city": city, "team": team}, label=label, city=cn)
+            inner = (match_links(match_pages, lambda x: x["city"] == city and team in x["teams"], False, lang)
                      + f'\n    <div class="section-head"><h2>{esc(tx(lang, "clubsOfIn", label=label, word=word, city=cn))}</h2><p>{len(clubs)}</p></div>'
                      f'\n    <div class="grid">' + "".join(venue_card(v, lang) for v in clubs) + "\n    </div>"
                      + (f'\n    <div class="section-head"><h2>{esc(tx(lang, "barsNear", label=label, city=cn))}</h2><p>{tx(lang, "xOfY", x=len(shown), y=len(others))}</p></div>'
@@ -919,7 +949,7 @@ def main():
                      + other_fans(team_city, team, city, lang)
                      + json_ld(tx(lang, "clubsOfIn", label=label, word=word, city=cn), clubs + shown, lang) + "\n  ")
             new = with_faq(text[:m.start(3)] + inner + text[m.end(3):], faq_team_city(team, label, city, clubs, shown, others, lang) + faq_map(lang), lang)
-            new = with_answer(new, answer_team_city(team, label, city, clubs, others, lang), lang)
+            new = with_answer(new, answer_team_city(team, label, city, clubs, others, lang), lang, cta)
             if new != text:
                 page.write_text(new, encoding="utf-8")
                 print(f"{page.relative_to(ROOT)}: {len(clubs)} + {len(others)}")
@@ -959,14 +989,14 @@ def main():
                    f'\n    <div class="grid">' + "".join(venue_card(v, lang) for v in items) + "\n    </div>")
         # City pages: the list goes first (right under the map), then the match pages and team links
         cta = map_cta(lang, "city", {"city": city}, city=cn) if city_page else map_cta(lang, "team", {"team": team}, label=label)
-        inner = cta + ((listing + top_html) if city_page else (top_html + listing)) + links_html + json_ld(ld_name, items, lang, stats[1]) + "\n  "
+        inner = ((listing + top_html) if city_page else (top_html + listing)) + links_html + json_ld(ld_name, items, lang, stats[1]) + "\n  "
         new = text[:m.start(3)] + inner + text[m.end(3):]
         if city_page:
             new = with_faq(new, faq_city(city, items, lang) + faq_map(lang), lang, city_guide(city, items, lang))
-            new = with_answer(new, answer_city(city, items, lang), lang)
+            new = with_answer(new, answer_city(city, items, lang), lang, cta)
         else:
             new = with_faq(new, faq_team(team, label, items, links, lang) + faq_map(lang), lang)
-            new = with_answer(new, answer_team(team, label, items, lang), lang)
+            new = with_answer(new, answer_team(team, label, items, lang), lang, cta)
         new = with_stats(new, stats[0], SECTION)
         if new != text:
             page.write_text(new, encoding="utf-8")
@@ -976,6 +1006,8 @@ def main():
 
 
 SITE = "https://www.matchandbars.com"
+LLMS_MIN_CLUBS = 3
+NOINDEX = re.compile(r'<meta name="robots" content="[^"]*noindex')
 
 
 def write_llms(bars, team_city, figures):
@@ -1012,14 +1044,16 @@ def write_llms(bars, team_city, figures):
     lines += [f"- [Sports bars in {city}]({url(page)}): {cities.get(city, 0)} venues" for city, page in CITY_PAGES.items()]
     lines += ["", "## Supporters clubs by team", ""]
     lines += [f"- [{label}]({url(team_page_file(page))}): {clubs.get(team, 0)} supporters clubs" for team, (page, label) in TEAMS.items()]
-    good = sorted([x for x in team_city if not x.get("noindex")], key=lambda x: (-x["clubs"], x["page"]))
+    # Short on purpose: only the team-in-city pages with most clubs (the sitemap has the rest), and never a noindex page
+    good = sorted([x for x in team_city if not x.get("noindex") and x["clubs"] >= LLMS_MIN_CLUBS], key=lambda x: (-x["clubs"], x["page"]))
     if good:
         lines += ["", "## Where to watch your team in a city", ""]
         lines += [f"- [{labels.get(x['team'], x['team'])} in {x['city']}]({url(x['page'])}): {x['clubs']} supporters clubs" for x in good]
     lines += ["", "## Other pages", "",
               f"- [This week's fixtures]({SITE}/fixtures)",
               f"- [This week's big matches]({SITE}/this-week)"]
-    lines += [f"- [{GUIDES[slug]['en']}]({SITE}/{slug})" for slug in GUIDES if slug not in ("fixtures", "this-week")]
+    lines += [f"- [{GUIDES[slug]['en']}]({SITE}/{slug})" for slug in GUIDES if slug not in ("fixtures", "this-week")
+              and not NOINDEX.search((ROOT / f"{slug}.html").read_text(encoding="utf-8"))]
     lines += [f"- [For bars: confirm the matches you show]({SITE}/for-bars)",
               f"- [Legal notice, data sources and privacy]({SITE}/legal)",
               f"- [Sitemap]({SITE}/sitemap.xml)",
