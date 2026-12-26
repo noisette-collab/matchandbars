@@ -251,7 +251,8 @@
     "city": "Los Angeles",
     "page": "chicago-bears-vs-green-bay-packers-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-25|Chicago Bears|Green Bay Packers",
@@ -267,7 +268,8 @@
     "city": "Mexico City",
     "page": "chicago-bears-vs-green-bay-packers-in-mexico-city.html",
     "venues": 3,
-    "confirmed": 2
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-25|Chicago Bears|Green Bay Packers",
@@ -283,7 +285,8 @@
     "city": "New York",
     "page": "chicago-bears-vs-green-bay-packers-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-25|Chicago Bears|Green Bay Packers",
@@ -367,7 +370,8 @@
     "city": "Mexico City",
     "page": "denver-broncos-vs-buffalo-bills-in-mexico-city.html",
     "venues": 5,
-    "confirmed": 4
+    "confirmed": 4,
+    "noindex": true
   },
   {
     "match": "2026-12-25|Denver Broncos|Buffalo Bills",
@@ -383,7 +387,8 @@
     "city": "Los Angeles",
     "page": "denver-broncos-vs-buffalo-bills-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-25|Denver Broncos|Buffalo Bills",
@@ -399,7 +404,8 @@
     "city": "New York",
     "page": "denver-broncos-vs-buffalo-bills-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-25|Denver Broncos|Buffalo Bills",
@@ -449,7 +455,8 @@
     "city": "Los Angeles",
     "page": "seattle-seahawks-vs-los-angeles-rams-in-los-angeles.html",
     "venues": 4,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Seattle Seahawks|Los Angeles Rams",
@@ -465,7 +472,8 @@
     "city": "New York",
     "page": "seattle-seahawks-vs-los-angeles-rams-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Seattle Seahawks|Los Angeles Rams",
@@ -2217,6 +2225,23 @@
     "date": "2026-12-27",
     "time": "14:00",
     "competition": "Premier League",
+    "city": "Guwahati",
+    "page": "coventry-vs-chelsea-in-guwahati.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Coventry|Chelsea",
+    "home": "Coventry",
+    "away": "Chelsea",
+    "teams": [
+      "Coventry",
+      "Chelsea"
+    ],
+    "date": "2026-12-27",
+    "time": "14:00",
+    "competition": "Premier League",
     "city": "Las Vegas",
     "page": "coventry-vs-chelsea-in-las-vegas.html",
     "venues": 2,
@@ -2483,7 +2508,7 @@
     "city": "Fort Lauderdale",
     "page": "manchester-united-vs-nottingham-forest-in-fort-lauderdale.html",
     "venues": 2,
-    "confirmed": 0,
+    "confirmed": 1,
     "noindex": true
   },
   {
