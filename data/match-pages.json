@@ -1750,6 +1750,23 @@
     "date": "2026-12-26",
     "time": "20:00",
     "competition": "Premier League",
+    "city": "Toulouse",
+    "page": "newcastle-vs-manchester-city-in-toulouse.html",
+    "venues": 4,
+    "confirmed": 4,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-26|Newcastle|Manchester City",
+    "home": "Newcastle",
+    "away": "Manchester City",
+    "teams": [
+      "Newcastle",
+      "Manchester City"
+    ],
+    "date": "2026-12-26",
+    "time": "20:00",
+    "competition": "Premier League",
     "city": "Birmingham",
     "page": "newcastle-vs-manchester-city-in-birmingham.html",
     "venues": 3,
@@ -1871,23 +1888,6 @@
     "competition": "Premier League",
     "city": "San Antonio",
     "page": "newcastle-vs-manchester-city-in-san-antonio.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Newcastle|Manchester City",
-    "home": "Newcastle",
-    "away": "Manchester City",
-    "teams": [
-      "Newcastle",
-      "Manchester City"
-    ],
-    "date": "2026-12-26",
-    "time": "20:00",
-    "competition": "Premier League",
-    "city": "Toulouse",
-    "page": "newcastle-vs-manchester-city-in-toulouse.html",
     "venues": 3,
     "confirmed": 3,
     "noindex": true
@@ -2194,8 +2194,8 @@
     "competition": "Top 14",
     "city": "Toulouse",
     "page": "pau-vs-clermont-in-toulouse.html",
-    "venues": 3,
-    "confirmed": 3,
+    "venues": 4,
+    "confirmed": 4,
     "noindex": true
   },
   {
@@ -2211,6 +2211,23 @@
     "competition": "Top 14",
     "city": "Bordeaux",
     "page": "pau-vs-clermont-in-bordeaux.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Pau|Clermont",
+    "home": "Pau",
+    "away": "Clermont",
+    "teams": [
+      "Pau",
+      "Clermont"
+    ],
+    "date": "2026-12-27",
+    "time": "13:00",
+    "competition": "Top 14",
+    "city": "Paris",
+    "page": "pau-vs-clermont-in-paris.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -2463,6 +2480,23 @@
     "competition": "Premier League",
     "city": "Los Angeles",
     "page": "manchester-united-vs-nottingham-forest-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Munich",
+    "page": "manchester-united-vs-nottingham-forest-in-munich.html",
     "venues": 3,
     "confirmed": 3,
     "noindex": true
@@ -3989,6 +4023,23 @@
     "date": "2026-12-27",
     "time": "21:05",
     "competition": "NFL",
+    "city": "Barcelona",
+    "page": "las-vegas-raiders-vs-tennessee-titans-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Las Vegas Raiders|Tennessee Titans",
+    "home": "Las Vegas Raiders",
+    "away": "Tennessee Titans",
+    "teams": [
+      "Las Vegas Raiders",
+      "Tennessee Titans"
+    ],
+    "date": "2026-12-27",
+    "time": "21:05",
+    "competition": "NFL",
     "city": "Concord",
     "page": "las-vegas-raiders-vs-tennessee-titans-in-concord.html",
     "venues": 2,
@@ -4078,6 +4129,23 @@
     "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-arlington.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Barcelona",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -4479,6 +4547,23 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
+    "city": "Philadelphia",
+    "page": "everton-vs-manchester-city-in-philadelphia.html",
+    "venues": 4,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
     "city": "Bangkok",
     "page": "everton-vs-manchester-city-in-bangkok.html",
     "venues": 3,
@@ -4500,6 +4585,23 @@
     "page": "everton-vs-manchester-city-in-barcelona.html",
     "venues": 3,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "everton-vs-manchester-city-in-birmingham.html",
+    "venues": 3,
+    "confirmed": 3,
     "noindex": true
   },
   {
@@ -4564,23 +4666,6 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
-    "city": "Philadelphia",
-    "page": "everton-vs-manchester-city-in-philadelphia.html",
-    "venues": 3,
-    "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Everton|Manchester City",
-    "home": "Everton",
-    "away": "Manchester City",
-    "teams": [
-      "Everton",
-      "Manchester City"
-    ],
-    "date": "2026-12-29",
-    "time": "20:15",
-    "competition": "Premier League",
     "city": "Rome",
     "page": "everton-vs-manchester-city-in-rome.html",
     "venues": 3,
@@ -4619,23 +4704,6 @@
     "page": "everton-vs-manchester-city-in-berlin.html",
     "venues": 2,
     "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Everton|Manchester City",
-    "home": "Everton",
-    "away": "Manchester City",
-    "teams": [
-      "Everton",
-      "Manchester City"
-    ],
-    "date": "2026-12-29",
-    "time": "20:15",
-    "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "everton-vs-manchester-city-in-birmingham.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
@@ -4700,10 +4768,44 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
+    "city": "Concord",
+    "page": "everton-vs-manchester-city-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
     "city": "Dallas",
     "page": "everton-vs-manchester-city-in-dallas.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Denver",
+    "page": "everton-vs-manchester-city-in-denver.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -4751,10 +4853,44 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
+    "city": "Huntsville",
+    "page": "everton-vs-manchester-city-in-huntsville.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
     "city": "Johannesburg",
     "page": "everton-vs-manchester-city-in-johannesburg.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Las Vegas",
+    "page": "everton-vs-manchester-city-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
