@@ -48116,5 +48116,24 @@
     "isPena": false,
     "community": false,
     "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City"]
+  },
+  {
+    "id": "selma-rileys-taproom",
+    "name": "Riley's Taproom",
+    "city": "Selma",
+    "zone": "Fresno County",
+    "address": "2940 McCall Ave, Ste 112, Selma, CA 93662",
+    "sports": ["nfl"],
+    "lat": 36.5773,
+    "lng": -119.61019,
+    "maps": "https://maps.google.com/?q=Riley%27s+Taproom+2940+McCall+Ave+Selma+CA",
+    "instagram": "@rileystaproomselma",
+    "tags": ["nfl", "sports bar", "brewery"],
+    "bestFor": "NFL games",
+    "notes": "Riley's Brewing Co. taproom in Selma, with NFL game day specials (pizza and beer) and a golf simulator.",
+    "notesEs": "Taproom de Riley's Brewing Co. en Selma, con ofertas de pizza y cerveza los días de NFL y simulador de golf.",
+    "source": "Instagram @rileystaproomselma; OpenStreetMap",
+    "isPena": false,
+    "community": false
   }
 ]
