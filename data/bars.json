@@ -3752,6 +3752,7 @@
   "lat": 53.428664,
   "lng": -2.958793,
   "maps": "https://maps.google.com/?q=The+Sandon+Oakfield+Road+Anfield+Liverpool",
+  "instagram": "@thesandoncomplex",
   "tags": ["football", "peña", "fan club"],
   "bestFor": "Liverpool matches",
   "notes": "Historic pub where Liverpool FC was founded in 1892. Major matchday meeting point.",
@@ -14164,6 +14165,7 @@
     "lng": -2.958793,
     "maps": "https://maps.google.com/?q=The+Sandon,+166-182+Oakfield+Road,+Liverpool+L4+0UH",
     "web": "https://www.thesandon.com/",
+    "instagram": "@thesandoncomplex",
     "notes": "Historic pub where Liverpool FC was founded. Strong LFC atmosphere.",
     "notesEs": "Pub histórico donde se fundó el Liverpool FC. Mucho ambiente red.",
     "source": "Public guides",
@@ -21339,9 +21341,11 @@
     "notes": "Cincinnati Red Devils, Manchester United supporters club. Match-day watch parties at Higher Gravity in Summit Park, Blue Ash.",
     "notesEs": "Cincinnati Red Devils, peña del Manchester United. Ven los partidos en Higher Gravity, en Summit Park (Blue Ash).",
     "source": "Instagram flyers (Cincinnati Red Devils)",
+    "instagram": "@cinreddevils",
     "isPena": true,
     "team": "Manchester United",
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Manchester United|Nottingham Forest"]
   },
   {
     "id": "arsenal-rochester-roc-gooners",
