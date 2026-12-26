@@ -10214,6 +10214,8 @@
   {
     "id": "lfc-brooklyn",
     "name": "OLSC Brooklyn (The Monro Pub)",
+    "venue": "brooklyn-the-monro-pub",
+    "venueName": "The Monro Pub",
     "city": "New York",
     "isPena": true,
     "team": "Liverpool",
@@ -48069,5 +48071,29 @@
     "team": "San Francisco 49ers",
     "community": false,
     "confirmedMatches": ["2026-12-27|Kansas City Chiefs|San Francisco 49ers"]
+  },
+  {
+    "id": "brooklyn-the-monro-pub",
+    "name": "The Monro Pub",
+    "venue": "brooklyn-the-monro-pub",
+    "venueName": "The Monro Pub",
+    "city": "New York",
+    "zone": "Brooklyn",
+    "address": "481 5th Ave, Brooklyn, NY 11215",
+    "sports": ["football"],
+    "lat": 40.667675,
+    "lng": -73.987248,
+    "maps": "https://maps.google.com/?q=The+Monro+Pub+481+5th+Ave+Brooklyn+NY+11215",
+    "web": "https://www.monropub.com",
+    "phone": "+1 718-499-2005",
+    "instagram": "@themonropub",
+    "tags": ["football", "british pub"],
+    "bestFor": "Liverpool matches",
+    "notes": "British football pub and Liverpool bar in Brooklyn, home of the official Liverpool supporters club, OLSC Brooklyn.",
+    "notesEs": "Pub británico futbolero y bar del Liverpool en Brooklyn, sede de la peña oficial del Liverpool, OLSC Brooklyn.",
+    "source": "Instagram @themonropub; monropub.com",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-26|Hull|Liverpool"]
   }
 ]
