@@ -523,7 +523,8 @@
     "city": "London",
     "page": "aston-villa-vs-leeds-in-london.html",
     "venues": 9,
-    "confirmed": 9
+    "confirmed": 9,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Aston Villa|Leeds",
@@ -1670,6 +1671,23 @@
     "competition": "Premier League",
     "city": "West Chester",
     "page": "hull-vs-liverpool-in-west-chester.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-26|Hull|Liverpool",
+    "home": "Hull",
+    "away": "Liverpool",
+    "teams": [
+      "Hull",
+      "Liverpool"
+    ],
+    "date": "2026-12-26",
+    "time": "17:30",
+    "competition": "Premier League",
+    "city": "Wilmington",
+    "page": "hull-vs-liverpool-in-wilmington.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -3547,6 +3565,23 @@
     "date": "2026-12-27",
     "time": "19:00",
     "competition": "Premier League",
+    "city": "Bradley Beach",
+    "page": "crystal-palace-vs-arsenal-in-bradley-beach.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
     "city": "Charlotte",
     "page": "crystal-palace-vs-arsenal-in-charlotte.html",
     "venues": 2,
@@ -3822,7 +3857,7 @@
     "city": "Phoenix",
     "page": "crystal-palace-vs-arsenal-in-phoenix.html",
     "venues": 2,
-    "confirmed": 1,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -3925,6 +3960,23 @@
     "page": "crystal-palace-vs-arsenal-in-san-diego.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Savannah",
+    "page": "crystal-palace-vs-arsenal-in-savannah.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
