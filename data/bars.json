@@ -3467,6 +3467,8 @@
   {
   "id": "arsenal-savannah-mcdonoughs",
   "name": "Savannah Gooners (McDonough's Restaurant & Lounge)",
+  "venue": "savannah-mcdonoughs",
+  "venueName": "McDonough's Restaurant & Lounge",
   "city": "Savannah",
   "zone": "North America",
   "address": "21 E McDonough St, Savannah, GA 31401 (McDonough's Restaurant & Lounge)",
@@ -49340,5 +49342,29 @@
     "team": "Liverpool",
     "community": false,
     "confirmedMatches": ["2026-12-26|Hull|Liverpool"]
+  },
+  {
+    "id": "savannah-mcdonoughs",
+    "name": "McDonough's Restaurant & Lounge",
+    "venue": "savannah-mcdonoughs",
+    "venueName": "McDonough's Restaurant & Lounge",
+    "city": "Savannah",
+    "zone": "Historic District",
+    "address": "21 E McDonough St, Savannah, GA 31401",
+    "sports": ["football"],
+    "lat": 32.07535,
+    "lng": -81.09215,
+    "maps": "https://maps.google.com/?q=McDonough's+Restaurant+Lounge+21+E+McDonough+St+Savannah",
+    "phone": "+1 912-233-6136",
+    "instagram": "@mcdonoughslounge",
+    "web": "https://mcdonoughslounge.com/",
+    "tags": ["football", "pub"],
+    "bestFor": "Arsenal matches with the Savannah Gooners",
+    "notes": "Pub in Savannah's historic district, open every day from 10 AM, with a late kitchen and karaoke at 9 PM. The Savannah Gooners watch Arsenal matches here.",
+    "notesEs": "Pub en el barrio histórico de Savannah, abierto todos los días desde las 10:00, con cocina hasta tarde y karaoke a las 21:00. Los Savannah Gooners ven aquí los partidos del Arsenal.",
+    "source": "Instagram @mcdonoughslounge; visitsavannah.com",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Crystal Palace|Arsenal"]
   }
 ]
