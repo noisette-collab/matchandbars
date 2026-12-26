@@ -19346,7 +19346,8 @@
     "notesEs": "Pub de fútbol en Bend que pone todos los partidos de la Premier League en 14 teles grandes, con su propio club de fútbol. Consulta @thecommonwealthpub para la programación del día.",
     "source": "Instagram @thecommonwealthpub",
     "instagram": "@thecommonwealthpub",
-    "isPena": false
+    "isPena": false,
+    "confirmedMatches": ["2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal"]
   },
   {
     "id": "liverpool-bend-commonwealth-pub",
@@ -19375,7 +19376,7 @@
     "isPena": true,
     "team": "Liverpool",
     "community": false,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-26|Hull|Liverpool"]
   },
   {
     "id": "grand-rapids-logans-alley",
