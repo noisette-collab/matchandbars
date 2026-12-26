@@ -48095,5 +48095,26 @@
     "isPena": false,
     "community": false,
     "confirmedMatches": ["2026-12-26|Hull|Liverpool"]
+  },
+  {
+    "id": "ongata-rongai-quiver-lounge",
+    "name": "Quiver Lounge Rongai",
+    "city": "Ongata Rongai",
+    "zone": "Kajiado County",
+    "address": "Along Magadi Road, Ongata Rongai, Kenya",
+    "sports": ["football"],
+    "lat": -1.39582,
+    "lng": 36.73728,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Quiver+Lounge+Rongai+Magadi+Road",
+    "instagram": "@quiverlounge_rongai",
+    "tags": ["football", "lounge", "watch party"],
+    "bestFor": "Premier League matches",
+    "notes": "Lounge on Magadi Road, a new branch of the Quiver Lounge group opened in late 2026. Premier League watch party on Sat 26 Dec 2026 (Nairobi time): Aston Villa vs Leeds 3:30 PM, Tottenham vs Bournemouth 6:00 PM, Hull vs Liverpool 8:30 PM and Newcastle vs Manchester City 11:00 PM. Approximate pin.",
+    "notesEs": "Lounge en Magadi Road, nuevo local del grupo Quiver Lounge abierto a finales de 2026. Quedada de Premier League el sábado 26 de diciembre de 2026 (hora de Nairobi): Aston Villa - Leeds a las 15:30, Tottenham - Bournemouth a las 18:00, Hull - Liverpool a las 20:30 y Newcastle - Manchester City a las 23:00. Ubicación aproximada.",
+    "source": "Instagram @quiverlounge_rongai; tnx.africa",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City"]
   }
 ]
