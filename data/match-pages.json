@@ -659,7 +659,8 @@
     "city": "Paris",
     "page": "everton-vs-sunderland-in-paris.html",
     "venues": 6,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Everton|Sunderland",
@@ -675,7 +676,8 @@
     "city": "Liverpool",
     "page": "everton-vs-sunderland-in-liverpool.html",
     "venues": 5,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Everton|Sunderland",
@@ -994,6 +996,23 @@
     "date": "2026-12-26",
     "time": "15:00",
     "competition": "Premier League",
+    "city": "Greenville",
+    "page": "everton-vs-sunderland-in-greenville.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-26|Everton|Sunderland",
+    "home": "Everton",
+    "away": "Sunderland",
+    "teams": [
+      "Everton",
+      "Sunderland"
+    ],
+    "date": "2026-12-26",
+    "time": "15:00",
+    "competition": "Premier League",
     "city": "Johannesburg",
     "page": "everton-vs-sunderland-in-johannesburg.html",
     "venues": 2,
@@ -1079,6 +1098,23 @@
     "date": "2026-12-26",
     "time": "15:00",
     "competition": "Premier League",
+    "city": "Greenville",
+    "page": "fulham-vs-brighton-in-greenville.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-26|Fulham|Brighton",
+    "home": "Fulham",
+    "away": "Brighton",
+    "teams": [
+      "Fulham",
+      "Brighton"
+    ],
+    "date": "2026-12-26",
+    "time": "15:00",
+    "competition": "Premier League",
     "city": "New York",
     "page": "fulham-vs-brighton-in-new-york.html",
     "venues": 2,
@@ -1132,6 +1168,23 @@
     "competition": "Premier League",
     "city": "Chicago",
     "page": "tottenham-vs-bournemouth-in-chicago.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-26|Tottenham|Bournemouth",
+    "home": "Tottenham",
+    "away": "Bournemouth",
+    "teams": [
+      "Tottenham",
+      "Bournemouth"
+    ],
+    "date": "2026-12-26",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "Mauldin",
+    "page": "tottenham-vs-bournemouth-in-mauldin.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -1484,6 +1537,23 @@
     "competition": "Premier League",
     "city": "Glenside",
     "page": "hull-vs-liverpool-in-glenside.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-26|Hull|Liverpool",
+    "home": "Hull",
+    "away": "Liverpool",
+    "teams": [
+      "Hull",
+      "Liverpool"
+    ],
+    "date": "2026-12-26",
+    "time": "17:30",
+    "competition": "Premier League",
+    "city": "Greenville",
+    "page": "hull-vs-liverpool-in-greenville.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -2770,6 +2840,23 @@
     "competition": "Premier League",
     "city": "New Delhi",
     "page": "manchester-united-vs-nottingham-forest-in-new-delhi.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Manchester United|Nottingham Forest",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-27",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Simpsonville",
+    "page": "manchester-united-vs-nottingham-forest-in-simpsonville.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true

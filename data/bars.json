@@ -18074,6 +18074,8 @@
   {
     "id": "gvl-new-realm",
     "name": "New Realm Brewing Co. (Greenville)",
+    "venue": "greenville-new-realm-brewing",
+    "venueName": "New Realm Brewing Co.",
     "city": "Greenville",
     "zone": "South Carolina",
     "address": "912 S Main St, Greenville, SC 29601",
@@ -18095,7 +18097,8 @@
       "2026-12-02|Liverpool|Sunderland",
       "2026-12-05|Chelsea|Liverpool",
       "2026-12-09|Liverpool|Porto",
-      "2026-12-12|Liverpool|Leeds"
+      "2026-12-12|Liverpool|Leeds",
+      "2026-12-26|Hull|Liverpool"
     ]
   },
   {
@@ -18125,7 +18128,8 @@
       "2026-12-05|Manchester United|Coventry",
       "2026-12-08|Manchester United|RB Leipzig",
       "2026-12-13|Crystal Palace|Manchester United",
-      "2026-12-20|Arsenal|Manchester United"
+      "2026-12-20|Arsenal|Manchester United",
+      "2026-12-27|Manchester United|Nottingham Forest"
     ]
   },
   {
@@ -18153,7 +18157,8 @@
     "confirmedMatches": [
       "2026-12-03|Tottenham|Fulham",
       "2026-12-06|Tottenham|Arsenal",
-      "2026-12-14|Hull|Tottenham"
+      "2026-12-14|Hull|Tottenham",
+      "2026-12-26|Tottenham|Bournemouth"
     ]
   },
   {
@@ -20759,7 +20764,7 @@
     "isPena": true,
     "team": "Tottenham",
     "community": false,
-    "confirmedMatches": ["2026-12-14|Hull|Tottenham"]
+    "confirmedMatches": ["2026-12-14|Hull|Tottenham", "2026-12-26|Tottenham|Bournemouth"]
   },
   {
     "id": "barca-cdmx-central-43-atlantida",
@@ -34447,7 +34452,8 @@
     "team": "Manchester United",
     "community": false,
     "confirmedMatches": [
-      "2026-12-20|Arsenal|Manchester United"
+      "2026-12-20|Arsenal|Manchester United",
+      "2026-12-27|Manchester United|Nottingham Forest"
     ]
   },
   {
@@ -49412,5 +49418,49 @@
     "team": "Arsenal",
     "community": false,
     "confirmedMatches": ["2026-12-27|Crystal Palace|Arsenal"]
+  },
+  {
+    "id": "gvl-leftys-west-end-tavern",
+    "name": "Lefty's West End Tavern",
+    "city": "Greenville",
+    "zone": "South Carolina",
+    "address": "941 S Main St, Greenville, SC 29601",
+    "sports": ["football"],
+    "lat": 34.843076,
+    "lng": -82.40878,
+    "maps": "https://maps.google.com/?q=Lefty%27s+West+End+Tavern+941+S+Main+St+Greenville+SC+29601",
+    "instagram": "@leftysgvl",
+    "web": "https://www.leftysgvl.com/",
+    "tags": ["football", "sports bar", "big screens"],
+    "bestFor": "Premier League",
+    "notes": "Tavern next to Fluor Field with around 20 screens and a patio with a big one. Part of the GVL Football Fanatix pub network (Greenville, SC).",
+    "notesEs": "Taberna junto al estadio Fluor Field, con unas 20 pantallas y una grande en el patio. Parte de la red de pubs GVL Football Fanatix (Greenville, Carolina del Sur).",
+    "source": "Instagram @gvlfanatix; opentable.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-26|Everton|Sunderland", "2026-12-26|Fulham|Brighton"]
+  },
+  {
+    "id": "liverpool-olsc-south-carolina-greenville-new-realm",
+    "name": "The Greenville Reds – OLSC South Carolina (New Realm Brewing)",
+    "venue": "greenville-new-realm-brewing",
+    "venueName": "New Realm Brewing Co.",
+    "city": "Greenville",
+    "zone": "South Carolina",
+    "address": "912 S Main St, Greenville, SC 29601",
+    "sports": ["football"],
+    "lat": 34.84387,
+    "lng": -82.40764,
+    "maps": "https://maps.google.com/?q=New+Realm+Brewing+912+S+Main+St+Greenville+SC",
+    "instagram": "@greenville_reds",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Liverpool matches",
+    "notes": "The Greenville Reds, Greenville chapter of OLSC South Carolina, official Liverpool supporters club. They watch the matches at New Realm Brewing.",
+    "notesEs": "The Greenville Reds, sección de Greenville de OLSC South Carolina, peña oficial del Liverpool. Ven los partidos en New Realm Brewing.",
+    "source": "liverpoolfc.com (official supporters clubs); gvlfanatix.com",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": ["2026-12-26|Hull|Liverpool"]
   }
 ]
