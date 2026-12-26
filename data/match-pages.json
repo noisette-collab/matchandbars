@@ -1129,6 +1129,23 @@
     "date": "2026-12-26",
     "time": "15:00",
     "competition": "Premier League",
+    "city": "Chicago",
+    "page": "tottenham-vs-bournemouth-in-chicago.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-26|Tottenham|Bournemouth",
+    "home": "Tottenham",
+    "away": "Bournemouth",
+    "teams": [
+      "Tottenham",
+      "Bournemouth"
+    ],
+    "date": "2026-12-26",
+    "time": "15:00",
+    "competition": "Premier League",
     "city": "Toulouse",
     "page": "tottenham-vs-bournemouth-in-toulouse.html",
     "venues": 2,
@@ -1210,11 +1227,10 @@
     "date": "2026-12-26",
     "time": "17:30",
     "competition": "Premier League",
-    "city": "Munich",
-    "page": "hull-vs-liverpool-in-munich.html",
-    "venues": 4,
-    "confirmed": 3,
-    "noindex": true
+    "city": "New York",
+    "page": "hull-vs-liverpool-in-new-york.html",
+    "venues": 5,
+    "confirmed": 2
   },
   {
     "match": "2026-12-26|Hull|Liverpool",
@@ -1227,10 +1243,10 @@
     "date": "2026-12-26",
     "time": "17:30",
     "competition": "Premier League",
-    "city": "New York",
-    "page": "hull-vs-liverpool-in-new-york.html",
+    "city": "Munich",
+    "page": "hull-vs-liverpool-in-munich.html",
     "venues": 4,
-    "confirmed": 0,
+    "confirmed": 3,
     "noindex": true
   },
   {
@@ -3429,6 +3445,23 @@
     "date": "2026-12-27",
     "time": "19:00",
     "competition": "Premier League",
+    "city": "Bloomfield",
+    "page": "crystal-palace-vs-arsenal-in-bloomfield.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
     "city": "Bordeaux",
     "page": "crystal-palace-vs-arsenal-in-bordeaux.html",
     "venues": 2,
@@ -4147,6 +4180,23 @@
     "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-mexico-city.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "teams": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "date": "2026-12-27",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Redondo Beach",
+    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-redondo-beach.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
