@@ -299,6 +299,7 @@ async function save(e) {
   profile = up.data;
   const now = snapshot();
   const toAdd = [...now.keys()].filter((k) => savedConfirmed.get(k) !== now.get(k));
+  const newMatches = toAdd.filter((k) => !savedConfirmed.has(k)); // the rest of toAdd only changes details (sound, offer…)
   const toRemove = [...savedConfirmed.keys()].filter((k) => !confirmed.has(k));
   if (toAdd.length) {
     const ins = await sb.from("match_confirmations").upsert(toAdd.map((k) => {
@@ -315,9 +316,9 @@ async function save(e) {
   track("bar_profile_saved", { bar_id: barId, matches_confirmed: confirmed.size, first_save: firstSave });
   // Key events for GA4: a new bar listing sent for approval, and each match a bar confirms
   if (firstSave) track("bar_listing_submitted", { bar_id: barId });
-  toAdd.forEach((k) => track("match_confirmed", { bar_id: barId, match_key: k }));
+  newMatches.forEach((k) => track("match_confirmed", { bar_id: barId, match_key: k }));
   // Same event as the quick form (fb-quick.js), so one GA4 key event counts every confirmation channel
-  if (toAdd.length) track("submit_bar_confirmation", { method: "account", from_venue_card: false, with_matches: true, matches_added: toAdd.length });
+  if (newMatches.length) track("submit_bar_confirmation", { method: "account", from_venue_card: false, with_matches: true, matches_added: newMatches.length });
   renderApproval();
   status.textContent = `Saved ✓ ${confirmed.size} match(es) confirmed. / Guardado ✓ ${confirmed.size} partido(s) confirmado(s).`;
   if (isAdmin()) loadAdmin();

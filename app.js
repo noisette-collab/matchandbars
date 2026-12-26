@@ -50,6 +50,9 @@
 
   const $ = (id) => document.getElementById(id);
   const params = new URLSearchParams(location.search);
+  // "/#city=Denver": redirects of past match pages (vercel.json) point to the canonical home and keep the city here
+  const hashCity = new URLSearchParams(location.hash.slice(1)).get("city");
+  if (hashCity && !params.get("city")) params.set("city", hashCity);
 
   let bars = [];
   let venues = [];
@@ -293,7 +296,10 @@
       });
       select.appendChild(group);
     });
-    let matchSource = "selector";
+    // GA4: select_match (key event) only for a match the visitor picks here, once per match and visit to the page. A match that
+    // comes in the URL (?match=, ads, stories and links from other pages) is match_preselected, which is not a key event
+    let fromUrl = false;
+    const picked = new Set();
     select.addEventListener("change", () => {
       ctx = { round };
       if (select.value) {
@@ -306,7 +312,9 @@
       window.currentMatchTeams = ctx.match ? ctx.match.teams : [];
       window.currentMatchKey = ctx.match ? ctx.match.key : "";
       render(false);
-      if (ctx.match) M.track("select_match", { source: matchSource, match_key: ctx.match.key, competition: ctx.match.competition || "", confirmed_venues: pool().filter((v) => M.state(v, ctx) === "green").length });
+      if (!ctx.match || (!fromUrl && picked.has(ctx.match.key))) return;
+      if (!fromUrl) picked.add(ctx.match.key);
+      M.track(fromUrl ? "match_preselected" : "select_match", { source: fromUrl ? "url" : "selector", match_key: ctx.match.key, competition: ctx.match.competition || "", confirmed_venues: pool().filter((v) => M.state(v, ctx) === "green").length });
     });
     // Preselect a match from the URL (?match=fecha|local|visitante), used by the "Where to watch" links on city and team pages
     const wanted = params.get("match");
@@ -321,9 +329,9 @@
           select.appendChild(found);
         }
         select.value = found.value;
-        matchSource = "url";
+        fromUrl = true;
         select.dispatchEvent(new Event("change"));
-        matchSource = "selector";
+        fromUrl = false;
       }
     }
   }

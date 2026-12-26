@@ -124,7 +124,8 @@
     "team": "Real Madrid",
     "city": "New York",
     "page": "realmadrid-in-new-york.html",
-    "clubs": 3
+    "clubs": 3,
+    "noindex": true
   },
   {
     "team": "Arsenal",
@@ -246,8 +247,7 @@
     "team": "Arsenal",
     "city": "Barcelona",
     "page": "arsenal-in-barcelona.html",
-    "clubs": 1,
-    "noindex": true
+    "clubs": 1
   },
   {
     "team": "Arsenal",
