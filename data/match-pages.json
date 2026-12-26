@@ -539,7 +539,8 @@
     "city": "Barcelona",
     "page": "aston-villa-vs-leeds-in-barcelona.html",
     "venues": 4,
-    "confirmed": 4
+    "confirmed": 4,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Aston Villa|Leeds",
@@ -555,7 +556,8 @@
     "city": "Denver",
     "page": "aston-villa-vs-leeds-in-denver.html",
     "venues": 4,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Aston Villa|Leeds",
@@ -571,7 +573,8 @@
     "city": "Toulouse",
     "page": "aston-villa-vs-leeds-in-toulouse.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Aston Villa|Leeds",
@@ -687,7 +690,8 @@
     "city": "New York",
     "page": "everton-vs-sunderland-in-new-york.html",
     "venues": 4,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Tottenham|Bournemouth",
@@ -703,7 +707,8 @@
     "city": "Barcelona",
     "page": "tottenham-vs-bournemouth-in-barcelona.html",
     "venues": 4,
-    "confirmed": 4
+    "confirmed": 4,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Everton|Sunderland",
@@ -719,7 +724,8 @@
     "city": "Barcelona",
     "page": "everton-vs-sunderland-in-barcelona.html",
     "venues": 3,
-    "confirmed": 1
+    "confirmed": 1,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Everton|Sunderland",
@@ -735,7 +741,8 @@
     "city": "Los Angeles",
     "page": "everton-vs-sunderland-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Everton|Sunderland",
@@ -751,7 +758,8 @@
     "city": "Philadelphia",
     "page": "everton-vs-sunderland-in-philadelphia.html",
     "venues": 3,
-    "confirmed": 2
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Everton|Sunderland",
@@ -767,7 +775,8 @@
     "city": "Toulouse",
     "page": "everton-vs-sunderland-in-toulouse.html",
     "venues": 3,
-    "confirmed": 2
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Everton|Sunderland",
@@ -783,7 +792,8 @@
     "city": "Vienna",
     "page": "everton-vs-sunderland-in-vienna.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Fulham|Brighton",
@@ -799,7 +809,8 @@
     "city": "Barcelona",
     "page": "fulham-vs-brighton-in-barcelona.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Ipswich|Brentford",
@@ -815,7 +826,8 @@
     "city": "New York",
     "page": "ipswich-vs-brentford-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Tottenham|Bournemouth",
@@ -831,7 +843,8 @@
     "city": "Munich",
     "page": "tottenham-vs-bournemouth-in-munich.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Tottenham|Bournemouth",
@@ -847,7 +860,8 @@
     "city": "New York",
     "page": "tottenham-vs-bournemouth-in-new-york.html",
     "venues": 3,
-    "confirmed": 2
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Everton|Sunderland",
@@ -1199,7 +1213,8 @@
     "city": "Munich",
     "page": "hull-vs-liverpool-in-munich.html",
     "venues": 4,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Hull|Liverpool",
@@ -1215,7 +1230,8 @@
     "city": "New York",
     "page": "hull-vs-liverpool-in-new-york.html",
     "venues": 4,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Hull|Liverpool",
@@ -1231,7 +1247,8 @@
     "city": "Philadelphia",
     "page": "hull-vs-liverpool-in-philadelphia.html",
     "venues": 4,
-    "confirmed": 4
+    "confirmed": 4,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Hull|Liverpool",
@@ -1247,7 +1264,8 @@
     "city": "Toulouse",
     "page": "hull-vs-liverpool-in-toulouse.html",
     "venues": 4,
-    "confirmed": 4
+    "confirmed": 4,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Hull|Liverpool",
@@ -1263,7 +1281,8 @@
     "city": "Washington",
     "page": "hull-vs-liverpool-in-washington.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Hull|Liverpool",
@@ -1701,7 +1720,8 @@
     "city": "New York",
     "page": "newcastle-vs-manchester-city-in-new-york.html",
     "venues": 4,
-    "confirmed": 4
+    "confirmed": 4,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Newcastle|Manchester City",
@@ -1717,7 +1737,8 @@
     "city": "Birmingham",
     "page": "newcastle-vs-manchester-city-in-birmingham.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Newcastle|Manchester City",
@@ -1733,7 +1754,8 @@
     "city": "Kansas City",
     "page": "newcastle-vs-manchester-city-in-kansas-city.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Newcastle|Manchester City",
@@ -1749,7 +1771,8 @@
     "city": "Los Angeles",
     "page": "newcastle-vs-manchester-city-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Newcastle|Manchester City",
@@ -1765,7 +1788,8 @@
     "city": "Manchester",
     "page": "newcastle-vs-manchester-city-in-manchester.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Newcastle|Manchester City",
@@ -1781,7 +1805,8 @@
     "city": "Munich",
     "page": "newcastle-vs-manchester-city-in-munich.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Newcastle|Manchester City",
@@ -1797,7 +1822,8 @@
     "city": "Philadelphia",
     "page": "newcastle-vs-manchester-city-in-philadelphia.html",
     "venues": 3,
-    "confirmed": 2
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Newcastle|Manchester City",
@@ -1813,7 +1839,8 @@
     "city": "San Antonio",
     "page": "newcastle-vs-manchester-city-in-san-antonio.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Newcastle|Manchester City",
@@ -1829,7 +1856,8 @@
     "city": "Toulouse",
     "page": "newcastle-vs-manchester-city-in-toulouse.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Newcastle|Manchester City",
@@ -1981,7 +2009,8 @@
     "city": "Los Angeles",
     "page": "indianapolis-colts-vs-cincinnati-bengals-in-los-angeles.html",
     "venues": 4,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Indianapolis Colts|Cincinnati Bengals",
@@ -1997,7 +2026,8 @@
     "city": "New York",
     "page": "indianapolis-colts-vs-cincinnati-bengals-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-26|Indianapolis Colts|Cincinnati Bengals",
@@ -2064,7 +2094,8 @@
     "city": "Los Angeles",
     "page": "minnesota-vikings-vs-washington-commanders-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Minnesota Vikings|Washington Commanders",
@@ -2080,7 +2111,8 @@
     "city": "New York",
     "page": "minnesota-vikings-vs-washington-commanders-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Minnesota Vikings|Washington Commanders",
@@ -2130,7 +2162,8 @@
     "city": "Toulouse",
     "page": "pau-vs-clermont-in-toulouse.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Pau|Clermont",
@@ -2179,7 +2212,8 @@
     "city": "Barcelona",
     "page": "coventry-vs-chelsea-in-barcelona.html",
     "venues": 4,
-    "confirmed": 4
+    "confirmed": 4,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Coventry|Chelsea",
@@ -2195,7 +2229,8 @@
     "city": "Munich",
     "page": "coventry-vs-chelsea-in-munich.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Coventry|Chelsea",
@@ -2211,7 +2246,8 @@
     "city": "Toulouse",
     "page": "coventry-vs-chelsea-in-toulouse.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Coventry|Chelsea",
@@ -2278,7 +2314,8 @@
     "city": "Bordeaux",
     "page": "castres-vs-bordeaux-begles-in-bordeaux.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Castres|Bordeaux-Bègles",
@@ -2343,7 +2380,8 @@
     "city": "Birmingham",
     "page": "manchester-united-vs-nottingham-forest-in-birmingham.html",
     "venues": 4,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Manchester United|Nottingham Forest",
@@ -2359,7 +2397,8 @@
     "city": "New York",
     "page": "manchester-united-vs-nottingham-forest-in-new-york.html",
     "venues": 4,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Manchester United|Nottingham Forest",
@@ -2375,7 +2414,8 @@
     "city": "Bordeaux",
     "page": "manchester-united-vs-nottingham-forest-in-bordeaux.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Manchester United|Nottingham Forest",
@@ -2391,7 +2431,8 @@
     "city": "Los Angeles",
     "page": "manchester-united-vs-nottingham-forest-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Manchester United|Nottingham Forest",
@@ -2407,7 +2448,8 @@
     "city": "Orlando",
     "page": "manchester-united-vs-nottingham-forest-in-orlando.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Manchester United|Nottingham Forest",
@@ -2423,7 +2465,8 @@
     "city": "Philadelphia",
     "page": "manchester-united-vs-nottingham-forest-in-philadelphia.html",
     "venues": 3,
-    "confirmed": 2
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Manchester United|Nottingham Forest",
@@ -2694,7 +2737,8 @@
     "city": "Los Angeles",
     "page": "pittsburgh-steelers-vs-carolina-panthers-in-los-angeles.html",
     "venues": 4,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers",
@@ -2710,7 +2754,8 @@
     "city": "Los Angeles",
     "page": "atlanta-falcons-vs-tampa-bay-buccaneers-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers",
@@ -2726,7 +2771,8 @@
     "city": "New York",
     "page": "atlanta-falcons-vs-tampa-bay-buccaneers-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Baltimore Ravens|Cleveland Browns",
@@ -2742,7 +2788,8 @@
     "city": "Los Angeles",
     "page": "baltimore-ravens-vs-cleveland-browns-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Baltimore Ravens|Cleveland Browns",
@@ -2758,7 +2805,8 @@
     "city": "New York",
     "page": "baltimore-ravens-vs-cleveland-browns-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Miami Dolphins|Los Angeles Chargers",
@@ -2774,7 +2822,8 @@
     "city": "Los Angeles",
     "page": "miami-dolphins-vs-los-angeles-chargers-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Miami Dolphins|Los Angeles Chargers",
@@ -2790,7 +2839,8 @@
     "city": "New York",
     "page": "miami-dolphins-vs-los-angeles-chargers-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|New Orleans Saints|Arizona Cardinals",
@@ -2806,7 +2856,8 @@
     "city": "Los Angeles",
     "page": "new-orleans-saints-vs-arizona-cardinals-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|New Orleans Saints|Arizona Cardinals",
@@ -2822,7 +2873,8 @@
     "city": "New York",
     "page": "new-orleans-saints-vs-arizona-cardinals-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|New York Jets|New England Patriots",
@@ -2838,7 +2890,8 @@
     "city": "Los Angeles",
     "page": "new-york-jets-vs-new-england-patriots-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|New York Jets|New England Patriots",
@@ -2854,7 +2907,8 @@
     "city": "Mexico City",
     "page": "new-york-jets-vs-new-england-patriots-in-mexico-city.html",
     "venues": 3,
-    "confirmed": 2
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-27|New York Jets|New England Patriots",
@@ -2870,7 +2924,8 @@
     "city": "New York",
     "page": "new-york-jets-vs-new-england-patriots-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Pittsburgh Steelers|Carolina Panthers",
@@ -2886,7 +2941,8 @@
     "city": "New York",
     "page": "pittsburgh-steelers-vs-carolina-panthers-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers",
@@ -3172,7 +3228,8 @@
     "city": "Barcelona",
     "page": "crystal-palace-vs-arsenal-in-barcelona.html",
     "venues": 4,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Crystal Palace|Arsenal",
@@ -3188,7 +3245,8 @@
     "city": "New York",
     "page": "crystal-palace-vs-arsenal-in-new-york.html",
     "venues": 4,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Crystal Palace|Arsenal",
@@ -3204,7 +3262,8 @@
     "city": "Birmingham",
     "page": "crystal-palace-vs-arsenal-in-birmingham.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Crystal Palace|Arsenal",
@@ -3220,7 +3279,8 @@
     "city": "Chicago",
     "page": "crystal-palace-vs-arsenal-in-chicago.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Crystal Palace|Arsenal",
@@ -3236,7 +3296,8 @@
     "city": "Houston",
     "page": "crystal-palace-vs-arsenal-in-houston.html",
     "venues": 3,
-    "confirmed": 1
+    "confirmed": 1,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Crystal Palace|Arsenal",
@@ -3252,7 +3313,8 @@
     "city": "Kansas City",
     "page": "crystal-palace-vs-arsenal-in-kansas-city.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Crystal Palace|Arsenal",
@@ -3268,7 +3330,8 @@
     "city": "Munich",
     "page": "crystal-palace-vs-arsenal-in-munich.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Crystal Palace|Arsenal",
@@ -3811,7 +3874,8 @@
     "city": "Paris",
     "page": "stade-toulousain-vs-rc-toulon-in-paris.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Stade Toulousain|RC Toulon",
@@ -3844,7 +3908,8 @@
     "city": "Los Angeles",
     "page": "las-vegas-raiders-vs-tennessee-titans-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Las Vegas Raiders|Tennessee Titans",
@@ -3860,7 +3925,8 @@
     "city": "New York",
     "page": "las-vegas-raiders-vs-tennessee-titans-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Las Vegas Raiders|Tennessee Titans",
@@ -3910,7 +3976,8 @@
     "city": "Los Angeles",
     "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
@@ -3926,7 +3993,8 @@
     "city": "New York",
     "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
@@ -3942,7 +4010,8 @@
     "city": "Philadelphia",
     "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-philadelphia.html",
     "venues": 3,
-    "confirmed": 2
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
@@ -4128,7 +4197,8 @@
     "city": "Los Angeles",
     "page": "dallas-cowboys-vs-jacksonville-jaguars-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-28|Dallas Cowboys|Jacksonville Jaguars",
@@ -4144,7 +4214,8 @@
     "city": "New York",
     "page": "dallas-cowboys-vs-jacksonville-jaguars-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-28|Dallas Cowboys|Jacksonville Jaguars",
@@ -4211,7 +4282,8 @@
     "city": "Los Angeles",
     "page": "detroit-lions-vs-new-york-giants-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Detroit Lions|New York Giants",
@@ -4227,7 +4299,8 @@
     "city": "New York",
     "page": "detroit-lions-vs-new-york-giants-in-new-york.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Detroit Lions|New York Giants",
@@ -4325,7 +4398,8 @@
     "city": "Paris",
     "page": "everton-vs-manchester-city-in-paris.html",
     "venues": 4,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -4341,7 +4415,8 @@
     "city": "Bangkok",
     "page": "everton-vs-manchester-city-in-bangkok.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -4357,7 +4432,8 @@
     "city": "Barcelona",
     "page": "everton-vs-manchester-city-in-barcelona.html",
     "venues": 3,
-    "confirmed": 1
+    "confirmed": 1,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -4373,7 +4449,8 @@
     "city": "Glasgow",
     "page": "everton-vs-manchester-city-in-glasgow.html",
     "venues": 3,
-    "confirmed": 2
+    "confirmed": 2,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -4389,7 +4466,8 @@
     "city": "Los Angeles",
     "page": "everton-vs-manchester-city-in-los-angeles.html",
     "venues": 3,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -4405,7 +4483,8 @@
     "city": "Manchester",
     "page": "everton-vs-manchester-city-in-manchester.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -4421,7 +4500,8 @@
     "city": "Philadelphia",
     "page": "everton-vs-manchester-city-in-philadelphia.html",
     "venues": 3,
-    "confirmed": 1
+    "confirmed": 1,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -4437,7 +4517,8 @@
     "city": "Rome",
     "page": "everton-vs-manchester-city-in-rome.html",
     "venues": 3,
-    "confirmed": 1
+    "confirmed": 1,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -4453,7 +4534,8 @@
     "city": "Vienna",
     "page": "everton-vs-manchester-city-in-vienna.html",
     "venues": 3,
-    "confirmed": 0
+    "confirmed": 0,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
