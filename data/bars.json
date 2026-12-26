@@ -21165,14 +21165,15 @@
     "lng": -115.24972,
     "maps": "https://maps.google.com/?q=Joey's+Tavern+7081+W+Craig+Rd+Las+Vegas",
     "tags": ["nfl", "peña", "fan club"],
+    "instagram": "@northvegasfaithfuls",
     "bestFor": "San Francisco 49ers games",
-    "notes": "North Vegas Faithfuls, San Francisco 49ers fan club (est. 2010), watch party at Joey's Tavern for 49ers at Chargers on Thu 17 Dec 2026, 5:15 PM Las Vegas time.",
-    "notesEs": "North Vegas Faithfuls, peña de los San Francisco 49ers (fundada en 2010), organiza quedada en Joey's Tavern para el Chargers - 49ers del jueves 17 de diciembre de 2026, a las 17:15 hora de Las Vegas.",
+    "notes": "North Vegas Faithfuls, San Francisco 49ers fan club (est. 2010), watch party at Joey's Tavern for 49ers at Chiefs on Sun 27 Dec 2026, 1:25 PM Las Vegas time.",
+    "notesEs": "North Vegas Faithfuls, peña de los San Francisco 49ers (fundada en 2010), organiza quedada en Joey's Tavern para el Chiefs - 49ers del domingo 27 de diciembre de 2026, a las 13:25 hora de Las Vegas.",
     "source": "Instagram flyer (North Vegas Faithfuls); Las Vegas Sun places; OpenStreetMap",
     "isPena": true,
     "team": "San Francisco 49ers",
     "community": false,
-    "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers"]
+    "confirmedMatches": ["2026-12-18|Los Angeles Chargers|San Francisco 49ers", "2026-12-27|Kansas City Chiefs|San Francisco 49ers"]
   },
   {
     "id": "barca-houston-cules-velvet-oak",
@@ -34450,12 +34451,13 @@
       "wings"
     ],
     "bestFor": "New England Patriots games",
-    "notes": "Wings restaurant facing the Alameda Central, open Sun-Wed 12 PM to 10:30 PM and Thu-Sat 12 PM to midnight. Home of the FamPatriMex Patriots fans: Patriots vs Chiefs on Mon 21 Dec 2026, meet 6:30 PM, kick-off 7:15 PM (Mexico City time).",
-    "notesEs": "Restaurante de alitas frente a la Alameda Central, abierto de domingo a miércoles de 12:00 a 22:30 y de jueves a sábado de 12:00 a 0:00. Casa sede de los aficionados de los Patriots de FamPatriMex: Chiefs - Patriots el lunes 21 de diciembre de 2026, cita a las 18:30 y kickoff a las 19:15 (hora de Ciudad de México).",
+    "notes": "Wings restaurant facing the Alameda Central, open Sun-Wed 12 PM to 10:30 PM and Thu-Sat 12 PM to midnight. Home of the FamPatriMex Patriots fans: Jets vs Patriots on Sun 27 Dec 2026, 12:00 PM (Mexico City time).",
+    "notesEs": "Restaurante de alitas frente a la Alameda Central, abierto de domingo a miércoles de 12:00 a 22:30 y de jueves a sábado de 12:00 a 0:00. Casa sede de los aficionados de los Patriots de FamPatriMex: Jets - Patriots el domingo 27 de diciembre de 2026 a las 12:00 (hora de Ciudad de México).",
     "source": "Instagram @comunidadnflmxesto, @fampatrimex; OpenStreetMap",
     "isPena": false,
     "confirmedMatches": [
-      "2026-12-22|Kansas City Chiefs|New England Patriots"
+      "2026-12-22|Kansas City Chiefs|New England Patriots",
+      "2026-12-27|New York Jets|New England Patriots"
     ]
   },
   {
@@ -34479,14 +34481,15 @@
       "fan club"
     ],
     "bestFor": "New England Patriots games",
-    "notes": "FamPatriMex, New England Patriots fans in Mexico City, with Wingstop Alameda as their home venue. Christmas posada for Patriots vs Chiefs on Mon 21 Dec 2026: meet 6:30 PM, kick-off 7:15 PM (Mexico City time), big screens, family-friendly with a kids' area, prizes and menu deals for Patriots fans.",
-    "notesEs": "FamPatriMex, aficionados de los New England Patriots en Ciudad de México, con Wingstop Alameda como casa sede. Posada navideña para el Chiefs - Patriots el lunes 21 de diciembre de 2026: cita a las 18:30 y kickoff a las 19:15 (hora de Ciudad de México), pantallas gigantes, ambiente familiar con área para niños, premios y beneficios en el menú para los aficionados de los Patriots.",
+    "notes": "FamPatriMex, New England Patriots fans in Mexico City, with Wingstop Alameda as their home venue. Watch party: Jets vs Patriots on Sun 27 Dec 2026, 12:00 PM (Mexico City time), giant screen, family-friendly with a kids' area.",
+    "notesEs": "FamPatriMex, aficionados de los New England Patriots en Ciudad de México, con Wingstop Alameda como casa sede. Quedada: Jets - Patriots el domingo 27 de diciembre de 2026 a las 12:00 (hora de Ciudad de México), con pantalla gigante, ambiente familiar y espacio para niños.",
     "source": "Instagram @comunidadnflmxesto, @fampatrimex",
     "isPena": true,
     "team": "New England Patriots",
     "community": false,
     "confirmedMatches": [
-      "2026-12-22|Kansas City Chiefs|New England Patriots"
+      "2026-12-22|Kansas City Chiefs|New England Patriots",
+      "2026-12-27|New York Jets|New England Patriots"
     ]
   },
   {

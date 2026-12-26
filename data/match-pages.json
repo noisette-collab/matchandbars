@@ -2835,6 +2835,22 @@
     "date": "2026-12-27",
     "time": "18:00",
     "competition": "NFL",
+    "city": "Mexico City",
+    "page": "new-york-jets-vs-new-england-patriots-in-mexico-city.html",
+    "venues": 3,
+    "confirmed": 2
+  },
+  {
+    "match": "2026-12-27|New York Jets|New England Patriots",
+    "home": "New York Jets",
+    "away": "New England Patriots",
+    "teams": [
+      "New York Jets",
+      "New England Patriots"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
     "city": "New York",
     "page": "new-york-jets-vs-new-england-patriots-in-new-york.html",
     "venues": 3,
@@ -3024,23 +3040,6 @@
     "page": "new-york-jets-vs-new-england-patriots-in-concord.html",
     "venues": 2,
     "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|New York Jets|New England Patriots",
-    "home": "New York Jets",
-    "away": "New England Patriots",
-    "teams": [
-      "New York Jets",
-      "New England Patriots"
-    ],
-    "date": "2026-12-27",
-    "time": "18:00",
-    "competition": "NFL",
-    "city": "Mexico City",
-    "page": "new-york-jets-vs-new-england-patriots-in-mexico-city.html",
-    "venues": 2,
-    "confirmed": 0,
     "noindex": true
   },
   {
@@ -4011,7 +4010,7 @@
     "city": "Las Vegas",
     "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-las-vegas.html",
     "venues": 2,
-    "confirmed": 1,
+    "confirmed": 2,
     "noindex": true
   },
   {
