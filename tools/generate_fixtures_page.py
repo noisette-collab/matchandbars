@@ -28,17 +28,27 @@ FALLBACK_TZ = ZoneInfo("Europe/Madrid")
 SECTIONS = [
     ("Champions League", "Champions League", "ucl-header"),
     ("Europa League", "Europa League", "uel-header"),
+    ("Conference League", "Conference League", "uel-header"),
     ("Premier League", "Premier League", "pl-header"),
     ("Carabao Cup", "Carabao Cup", "pl-header"),
+    ("FA Cup", "FA Cup", "pl-header"),
     ("La Liga", "La Liga", "laliga-header"),
     ("Copa del Rey", "Copa del Rey", "laliga-header"),
+    ("Supercopa de España", "Supercopa de España", "laliga-header"),
     ("Serie A", "Serie A", "seriea-header"),
+    ("Coppa Italia", "Coppa Italia", "seriea-header"),
+    ("Supercoppa Italiana", "Supercoppa Italiana", "seriea-header"),
     ("Ligue 1", "Ligue 1", "ligue1-header"),
+    ("Coupe de France", "Coupe de France", "ligue1-header"),
     ("Bundesliga", "Bundesliga", "bundes-header"),
+    ("DFB-Pokal", "DFB-Pokal", "bundes-header"),
     ("NFL", "NFL", "nfl-header"),
     ("Gallagher Premiership", "Gallagher Premiership", "rugby-header"),
     ("United Rugby Championship", "United Rugby Championship", "rugby-header"),
     ("Top 14", "Top 14", "rugby-header"),
+    ("Rugby Champions Cup", "Rugby Champions Cup", "rugby-header"),
+    ("Rugby Challenge Cup", "Rugby Challenge Cup", "rugby-header"),
+    ("Six Nations", "Six Nations", "rugby-header"),
 ]
 MORE = ("More football", "more-header")
 
