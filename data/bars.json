@@ -49945,5 +49945,40 @@
     "confirmedMatches": [
       "2026-12-27|Baltimore Ravens|Cleveland Browns"
     ]
+  },
+  {
+    "id": "dc-nanny-obriens",
+    "name": "Nanny O'Briens",
+    "venue": "dc-nanny-obriens",
+    "venueName": "Nanny O'Briens",
+    "city": "Washington",
+    "zone": "Cleveland Park",
+    "address": "3319 Connecticut Ave NW, Washington, DC 20008",
+    "sports": [
+      "nfl",
+      "football",
+      "rugby",
+      "ice hockey"
+    ],
+    "lat": 38.934114,
+    "lng": -77.0572132,
+    "maps": "https://maps.google.com/?q=Nanny+O'Briens+3319+Connecticut+Ave+NW+Washington+DC",
+    "phone": "+1 202-686-9189",
+    "instagram": "@nannyobriensdc",
+    "web": "https://www.nannyobriens.com",
+    "tags": [
+      "nfl",
+      "football",
+      "rugby",
+      "ice hockey",
+      "baseball",
+      "irish pub"
+    ],
+    "bestFor": "New York Giants games",
+    "notes": "Irish pub in Cleveland Park, a meeting place for New York Giants fans on NFL Sundays. Also shows Premier League, rugby, Capitals and Nationals games. Trivia on Tuesdays.",
+    "notesEs": "Pub irlandés de Cleveland Park, punto de encuentro de aficionados de los New York Giants los domingos de NFL. También ponen Premier League, rugby y partidos de los Capitals y los Nationals. Trivial los martes.",
+    "source": "Instagram @nannyobriensdc; washington.org; bardc.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
   }
 ]
