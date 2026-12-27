@@ -49814,5 +49814,41 @@
     "confirmedMatches": [
       "2026-12-27|Crystal Palace|Arsenal"
     ]
+  },
+  {
+    "id": "dc-public-bar-live",
+    "name": "Public Bar Live",
+    "venue": "dc-public-bar-live",
+    "venueName": "Public Bar Live",
+    "city": "Washington",
+    "zone": "Dupont Circle",
+    "address": "1214 18th St NW, Washington, DC 20036",
+    "sports": [
+      "nfl",
+      "nba",
+      "ice hockey"
+    ],
+    "lat": 38.90631,
+    "lng": -77.0419,
+    "maps": "https://maps.google.com/?q=Public+Bar+Live+1214+18th+St+NW+Washington+DC",
+    "phone": "+1 202-223-2200",
+    "instagram": "@publicbarlivedc",
+    "web": "https://www.publicbarlive.com",
+    "tags": [
+      "nfl",
+      "nba",
+      "ice hockey",
+      "sports bar",
+      "rooftop"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Three-floor sports bar in Dupont Circle with more than 40 screens and a rooftop that turns into a nightclub after dark. Shows Browns at Ravens on Sun 27 Dec 2026, 1 PM ET kick-off.",
+    "notesEs": "Bar deportivo de tres plantas en Dupont Circle, con más de 40 pantallas y una azotea que de noche es discoteca. Ponen el Ravens - Browns el domingo 27 de diciembre de 2026, a las 13:00 (hora del este).",
+    "source": "Instagram @publicbarlivedc; washington.org; bardc.com",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-27|Baltimore Ravens|Cleveland Browns"
+    ]
   }
 ]
