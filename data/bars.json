@@ -49981,5 +49981,34 @@
       "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers",
       "2026-12-27|Kansas City Chiefs|San Francisco 49ers"
     ]
+  },
+  {
+    "id": "barca-south-downtown-cules-brewhouse",
+    "name": "South Downtown Culés (Brewhouse Cafe SoDo)",
+    "venue": "atlanta-brewhouse-cafe-sodo",
+    "venueName": "Brewhouse Cafe SoDo",
+    "city": "Atlanta",
+    "zone": "South Downtown",
+    "address": "Brewhouse Cafe SoDo, 91 Broad St SW, Atlanta, GA 30303",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.7521217,
+    "lng": -84.3932146,
+    "maps": "https://maps.google.com/?q=Brewhouse+Cafe+91+Broad+St+SW+Atlanta+GA+30303",
+    "instagram": "@southdowntowncules",
+    "web": "https://southdowntowncules.com",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "South Downtown Culés, independent FC Barcelona supporters group in Atlanta. They meet at Brewhouse Cafe SoDo, with doors opening 30 minutes before kick-off.",
+    "notesEs": "South Downtown Culés, peña independiente del FC Barcelona en Atlanta. Se reúnen en Brewhouse Cafe SoDo, que abre puertas 30 minutos antes del partido.",
+    "source": "southdowntowncules.com",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
   }
 ]
