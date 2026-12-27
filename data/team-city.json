@@ -109,6 +109,12 @@
     "clubs": 3
   },
   {
+    "team": "Liverpool",
+    "city": "Washington",
+    "page": "liverpool-in-washington.html",
+    "clubs": 3
+  },
+  {
     "team": "Manchester City",
     "city": "Manchester",
     "page": "manchester-city-in-manchester.html",
@@ -336,6 +342,13 @@
     "team": "Arsenal",
     "city": "San Francisco",
     "page": "arsenal-in-san-francisco.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "Washington",
+    "page": "arsenal-in-washington.html",
     "clubs": 1,
     "noindex": true
   },
@@ -655,6 +668,13 @@
     "noindex": true
   },
   {
+    "team": "Everton",
+    "city": "Washington",
+    "page": "everton-in-washington.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
     "team": "Liverpool",
     "city": "Benidorm",
     "page": "liverpool-in-benidorm.html",
@@ -837,6 +857,13 @@
     "noindex": true
   },
   {
+    "team": "Manchester City",
+    "city": "Washington",
+    "page": "manchester-city-in-washington.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
     "team": "Manchester United",
     "city": "Barcelona",
     "page": "manutd-in-barcelona.html",
@@ -889,6 +916,13 @@
     "team": "Manchester United",
     "city": "Toronto",
     "page": "manutd-in-toronto.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
+    "city": "Washington",
+    "page": "manutd-in-washington.html",
     "clubs": 1,
     "noindex": true
   },
