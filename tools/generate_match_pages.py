@@ -7,7 +7,8 @@ in data/bars.json). Fixtures come from data/fixtures.json (dates and times in UT
 from today to DAYS_AHEAD days ahead get a page.
 
 For every big match there is one page per city with at least MIN_VENUES relevant venues:
-bars that announced the match plus supporters clubs (peñas) of either team. A page is indexable
+bars that announced the match plus supporters clubs (peñas) of either team. All limits count physical bars
+(venue_key), not records: a bar and the clubs that meet there are one. A page is indexable
 (and listed in sitemap.xml) with at least MIN_INDEX_VENUES relevant venues and while the match has
 not been played; otherwise it gets <meta name="robots" content="noindex, follow">. Pages are
 deleted KEEP_DAYS days after the match.
@@ -27,7 +28,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from generate_team_city import CITY_TZ, TEAMS, slugify, team_page_file  # noqa: E402
+from generate_team_city import CITY_TZ, TEAMS, slugify, team_page_file, venue_key  # noqa: E402
 from prerender_places import esc, group_venues, json_ld, venue_card  # noqa: E402
 from club_terms import club_word  # noqa: E402
 
@@ -206,7 +207,7 @@ def team_link(team, city, team_city):
 def section(title, items, city_page):
     if not items:
         return ""
-    return (f'\n    <div class="section-head"><h2>{title}</h2><p>{len(items)}</p></div>'
+    return (f'\n    <div class="section-head"><h2>{title}</h2><p>{len(group_venues(items))}</p></div>'
             f'\n    <div class="grid">' + "".join(venue_card(v, "en") for v in group_venues(items)) + "\n    </div>")
 
 
@@ -214,19 +215,21 @@ def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played,
     home, away, comp = m["home"], m["away"], m.get("competition", "")
     h, a = norm(home), norm(away)
     slug = f"{slugify(home)}-vs-{slugify(away)}-in-{slugify(city)}"
-    n_conf = len(confirmed)
+    announced = group_venues(confirmed)
+    n_conf = len(announced)
     parts = []
     if n_conf:
-        names = [esc(b["name"]) for b in confirmed[:3]]
+        names = [esc(v["name"]) for v in announced[:3]]
         parts.append(f"{n_conf} bar{'s' if n_conf != 1 else ''} in {esc(city)} {'have' if n_conf != 1 else 'has'} announced "
                      f"{esc(home)} vs {esc(away)}: " + ", ".join(names) + (f" and {n_conf - 3} more" if n_conf > 3 else "") + ".")
     for team, t, clubs in ((home, h, home_clubs), (away, a, away_clubs)):
         if clubs:
             names = [esc(b["name"]) for b in clubs[:2]]
-            parts.append(f"{esc(team)} fans meet at {len(clubs)} {club_word(t, False)} venue{'s' if len(clubs) != 1 else ''}"
+            n_venues = len({venue_key(b) for b in clubs})
+            parts.append(f"{esc(team)} fans meet at {n_venues} {club_word(t, False)} venue{'s' if n_venues != 1 else ''}"
                          f" ({' and '.join(names)}{' and more' if len(clubs) > 2 else ''}).")
     parts.append(f"Kick-off is {esc(local_when(m, city))}" + (f" ({esc(comp)})." if comp else "."))
-    venues = n_conf + len(home_clubs) + len(away_clubs)
+    venues = len({venue_key(b) for b in confirmed + home_clubs + away_clubs})
     lead = f"{venues} bars and supporters clubs showing the match{', ' + str(n_conf) + ' announced by the bar itself' if n_conf else ''}."
     links = [l for l in (team_link(h, city, team_city), team_link(a, city, team_city)) if l]
     if city in CITY_PAGES:
@@ -289,7 +292,7 @@ def main():
         if d < today - timedelta(days=KEEP_DAYS) or d > today + timedelta(days=DAYS_AHEAD):
             continue
         confirmed_all = [b for b in bars if m["key"] in (b.get("confirmedMatches") or [])]
-        if not is_big(m, len(confirmed_all)):
+        if not is_big(m, len({venue_key(b) for b in confirmed_all})):
             continue
         h, a = norm(m["home"]), norm(m["away"])
         played = kickoff(m) + timedelta(hours=3) < datetime.now(timezone.utc)
@@ -300,7 +303,7 @@ def main():
             ids = {b["id"] for b in confirmed}
             home_clubs = [b for b in bars if b["city"] == city and b.get("isPena") and b.get("team") == h and b["id"] not in ids]
             away_clubs = [b for b in bars if b["city"] == city and b.get("isPena") and b.get("team") == a and b["id"] not in ids]
-            venues = len(confirmed) + len(home_clubs) + len(away_clubs)
+            venues = len({venue_key(b) for b in confirmed + home_clubs + away_clubs})
             if venues < MIN_VENUES:
                 continue
             used = ids | {b["id"] for b in home_clubs + away_clubs}
@@ -316,11 +319,11 @@ def main():
             redirect_gone(slug, None)
             entry = {"match": m["key"], "home": m["home"], "away": m["away"], "teams": [h, a], "date": m["date"],
                      "time": m.get("time", ""), "competition": m.get("competition", ""), "city": city,
-                     "page": f"{slug}.html", "venues": venues, "confirmed": len(confirmed)}
+                     "page": f"{slug}.html", "venues": venues, "confirmed": len({venue_key(b) for b in confirmed})}
             if not indexable:
                 entry["noindex"] = True
             pages[slug] = entry
-            print(f"{slug}.html ({venues} venues, {len(confirmed)} announced){'' if indexable else ' noindex'}")
+            print(f"{slug}.html ({venues} venues, {entry['confirmed']} announced){'' if indexable else ' noindex'}")
 
     for p in previous:
         slug = p["page"][:-5]

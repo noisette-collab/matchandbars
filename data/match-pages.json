@@ -85,40 +85,6 @@
     "noindex": true
   },
   {
-    "match": "2026-12-21|Chelsea|Aston Villa",
-    "home": "Chelsea",
-    "away": "Aston Villa",
-    "teams": [
-      "Chelsea",
-      "Aston Villa"
-    ],
-    "date": "2026-12-21",
-    "time": "20:00",
-    "competition": "Premier League",
-    "city": "Los Angeles",
-    "page": "chelsea-vs-aston-villa-in-los-angeles.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-21|Chelsea|Aston Villa",
-    "home": "Chelsea",
-    "away": "Aston Villa",
-    "teams": [
-      "Chelsea",
-      "Aston Villa"
-    ],
-    "date": "2026-12-21",
-    "time": "20:00",
-    "competition": "Premier League",
-    "city": "Pittsburgh",
-    "page": "chelsea-vs-aston-villa-in-pittsburgh.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
     "match": "2026-12-22|Kansas City Chiefs|New England Patriots",
     "home": "Kansas City Chiefs",
     "away": "New England Patriots",
@@ -131,8 +97,8 @@
     "competition": "NFL",
     "city": "Mexico City",
     "page": "kansas-city-chiefs-vs-new-england-patriots-in-mexico-city.html",
-    "venues": 3,
-    "confirmed": 2,
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -150,23 +116,6 @@
     "page": "inter-vs-lazio-in-barcelona.html",
     "venues": 3,
     "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-22|Inter|Lazio",
-    "home": "Inter",
-    "away": "Lazio",
-    "teams": [
-      "Inter",
-      "Lazio"
-    ],
-    "date": "2026-12-22",
-    "time": "20:00",
-    "competition": "Supercoppa Italiana",
-    "city": "Pontianak",
-    "page": "inter-vs-lazio-in-pontianak.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
@@ -265,23 +214,6 @@
     "date": "2026-12-25",
     "time": "18:00",
     "competition": "NFL",
-    "city": "Mexico City",
-    "page": "chicago-bears-vs-green-bay-packers-in-mexico-city.html",
-    "venues": 3,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-25|Chicago Bears|Green Bay Packers",
-    "home": "Chicago Bears",
-    "away": "Green Bay Packers",
-    "teams": [
-      "Chicago Bears",
-      "Green Bay Packers"
-    ],
-    "date": "2026-12-25",
-    "time": "18:00",
-    "competition": "NFL",
     "city": "New York",
     "page": "chicago-bears-vs-green-bay-packers-in-new-york.html",
     "venues": 3,
@@ -303,6 +235,23 @@
     "page": "chicago-bears-vs-green-bay-packers-in-concord.html",
     "venues": 2,
     "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-25|Chicago Bears|Green Bay Packers",
+    "home": "Chicago Bears",
+    "away": "Green Bay Packers",
+    "teams": [
+      "Chicago Bears",
+      "Green Bay Packers"
+    ],
+    "date": "2026-12-25",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "chicago-bears-vs-green-bay-packers-in-mexico-city.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -367,10 +316,10 @@
     "date": "2026-12-25",
     "time": "21:30",
     "competition": "NFL",
-    "city": "Mexico City",
-    "page": "denver-broncos-vs-buffalo-bills-in-mexico-city.html",
-    "venues": 5,
-    "confirmed": 4,
+    "city": "Los Angeles",
+    "page": "denver-broncos-vs-buffalo-bills-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
     "noindex": true
   },
   {
@@ -384,10 +333,10 @@
     "date": "2026-12-25",
     "time": "21:30",
     "competition": "NFL",
-    "city": "Los Angeles",
-    "page": "denver-broncos-vs-buffalo-bills-in-los-angeles.html",
+    "city": "Mexico City",
+    "page": "denver-broncos-vs-buffalo-bills-in-mexico-city.html",
     "venues": 3,
-    "confirmed": 3,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -554,23 +503,6 @@
     "date": "2026-12-26",
     "time": "12:30",
     "competition": "Premier League",
-    "city": "Denver",
-    "page": "aston-villa-vs-leeds-in-denver.html",
-    "venues": 4,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Aston Villa|Leeds",
-    "home": "Aston Villa",
-    "away": "Leeds",
-    "teams": [
-      "Aston Villa",
-      "Leeds United"
-    ],
-    "date": "2026-12-26",
-    "time": "12:30",
-    "competition": "Premier League",
     "city": "Toulouse",
     "page": "aston-villa-vs-leeds-in-toulouse.html",
     "venues": 3,
@@ -592,6 +524,23 @@
     "page": "aston-villa-vs-leeds-in-birmingham.html",
     "venues": 2,
     "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-26|Aston Villa|Leeds",
+    "home": "Aston Villa",
+    "away": "Leeds",
+    "teams": [
+      "Aston Villa",
+      "Leeds United"
+    ],
+    "date": "2026-12-26",
+    "time": "12:30",
+    "competition": "Premier League",
+    "city": "Denver",
+    "page": "aston-villa-vs-leeds-in-denver.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -1098,23 +1047,6 @@
     "date": "2026-12-26",
     "time": "15:00",
     "competition": "Premier League",
-    "city": "Atlanta",
-    "page": "fulham-vs-brighton-in-atlanta.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Fulham|Brighton",
-    "home": "Fulham",
-    "away": "Brighton",
-    "teams": [
-      "Fulham",
-      "Brighton"
-    ],
-    "date": "2026-12-26",
-    "time": "15:00",
-    "competition": "Premier League",
     "city": "Greenville",
     "page": "fulham-vs-brighton-in-greenville.html",
     "venues": 2,
@@ -1183,40 +1115,6 @@
     "date": "2026-12-26",
     "time": "15:00",
     "competition": "Premier League",
-    "city": "Chicago",
-    "page": "tottenham-vs-bournemouth-in-chicago.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Tottenham|Bournemouth",
-    "home": "Tottenham",
-    "away": "Bournemouth",
-    "teams": [
-      "Tottenham",
-      "Bournemouth"
-    ],
-    "date": "2026-12-26",
-    "time": "15:00",
-    "competition": "Premier League",
-    "city": "Mauldin",
-    "page": "tottenham-vs-bournemouth-in-mauldin.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Tottenham|Bournemouth",
-    "home": "Tottenham",
-    "away": "Bournemouth",
-    "teams": [
-      "Tottenham",
-      "Bournemouth"
-    ],
-    "date": "2026-12-26",
-    "time": "15:00",
-    "competition": "Premier League",
     "city": "Toulouse",
     "page": "tottenham-vs-bournemouth-in-toulouse.html",
     "venues": 2,
@@ -1253,7 +1151,7 @@
     "competition": "Premier League",
     "city": "Barcelona",
     "page": "hull-vs-liverpool-in-barcelona.html",
-    "venues": 8,
+    "venues": 7,
     "confirmed": 6,
     "noindex": true
   },
@@ -1270,7 +1168,7 @@
     "competition": "Premier League",
     "city": "Paris",
     "page": "hull-vs-liverpool-in-paris.html",
-    "venues": 8,
+    "venues": 7,
     "confirmed": 4,
     "noindex": true
   },
@@ -1302,23 +1200,6 @@
     "date": "2026-12-26",
     "time": "17:30",
     "competition": "Premier League",
-    "city": "New York",
-    "page": "hull-vs-liverpool-in-new-york.html",
-    "venues": 5,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
     "city": "Munich",
     "page": "hull-vs-liverpool-in-munich.html",
     "venues": 4,
@@ -1336,10 +1217,10 @@
     "date": "2026-12-26",
     "time": "17:30",
     "competition": "Premier League",
-    "city": "Philadelphia",
-    "page": "hull-vs-liverpool-in-philadelphia.html",
+    "city": "New York",
+    "page": "hull-vs-liverpool-in-new-york.html",
     "venues": 4,
-    "confirmed": 4,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -1374,23 +1255,6 @@
     "page": "hull-vs-liverpool-in-washington.html",
     "venues": 3,
     "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Bend",
-    "page": "hull-vs-liverpool-in-bend.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
@@ -1442,23 +1306,6 @@
     "page": "hull-vs-liverpool-in-bordeaux.html",
     "venues": 2,
     "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Boyertown",
-    "page": "hull-vs-liverpool-in-boyertown.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
@@ -1540,93 +1387,8 @@
     "date": "2026-12-26",
     "time": "17:30",
     "competition": "Premier League",
-    "city": "Frankfurt",
-    "page": "hull-vs-liverpool-in-frankfurt.html",
-    "venues": 2,
-    "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
     "city": "Glasgow",
     "page": "hull-vs-liverpool-in-glasgow.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Glenside",
-    "page": "hull-vs-liverpool-in-glenside.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Greenville",
-    "page": "hull-vs-liverpool-in-greenville.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Horsham",
-    "page": "hull-vs-liverpool-in-horsham.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Jacksonville",
-    "page": "hull-vs-liverpool-in-jacksonville.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -1727,25 +1489,8 @@
     "date": "2026-12-26",
     "time": "17:30",
     "competition": "Premier League",
-    "city": "Point Pleasant Beach",
-    "page": "hull-vs-liverpool-in-point-pleasant-beach.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Providence",
-    "page": "hull-vs-liverpool-in-providence.html",
+    "city": "Philadelphia",
+    "page": "hull-vs-liverpool-in-philadelphia.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -1765,40 +1510,6 @@
     "page": "hull-vs-liverpool-in-rome.html",
     "venues": 2,
     "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "West Chester",
-    "page": "hull-vs-liverpool-in-west-chester.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Hull|Liverpool",
-    "home": "Hull",
-    "away": "Liverpool",
-    "teams": [
-      "Hull",
-      "Liverpool"
-    ],
-    "date": "2026-12-26",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Wilmington",
-    "page": "hull-vs-liverpool-in-wilmington.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
@@ -1931,40 +1642,6 @@
     "date": "2026-12-26",
     "time": "20:00",
     "competition": "Premier League",
-    "city": "Buffalo",
-    "page": "newcastle-vs-manchester-city-in-buffalo.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Newcastle|Manchester City",
-    "home": "Newcastle",
-    "away": "Manchester City",
-    "teams": [
-      "Newcastle",
-      "Manchester City"
-    ],
-    "date": "2026-12-26",
-    "time": "20:00",
-    "competition": "Premier League",
-    "city": "Kansas City",
-    "page": "newcastle-vs-manchester-city-in-kansas-city.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-26|Newcastle|Manchester City",
-    "home": "Newcastle",
-    "away": "Manchester City",
-    "teams": [
-      "Newcastle",
-      "Manchester City"
-    ],
-    "date": "2026-12-26",
-    "time": "20:00",
-    "competition": "Premier League",
     "city": "Los Angeles",
     "page": "newcastle-vs-manchester-city-in-los-angeles.html",
     "venues": 3,
@@ -2033,10 +1710,10 @@
     "date": "2026-12-26",
     "time": "20:00",
     "competition": "Premier League",
-    "city": "San Antonio",
-    "page": "newcastle-vs-manchester-city-in-san-antonio.html",
-    "venues": 3,
-    "confirmed": 3,
+    "city": "Bordeaux",
+    "page": "newcastle-vs-manchester-city-in-bordeaux.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -2050,8 +1727,8 @@
     "date": "2026-12-26",
     "time": "20:00",
     "competition": "Premier League",
-    "city": "Bordeaux",
-    "page": "newcastle-vs-manchester-city-in-bordeaux.html",
+    "city": "Buffalo",
+    "page": "newcastle-vs-manchester-city-in-buffalo.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -2135,6 +1812,23 @@
     "date": "2026-12-26",
     "time": "20:00",
     "competition": "Premier League",
+    "city": "Kansas City",
+    "page": "newcastle-vs-manchester-city-in-kansas-city.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-26|Newcastle|Manchester City",
+    "home": "Newcastle",
+    "away": "Manchester City",
+    "teams": [
+      "Newcastle",
+      "Manchester City"
+    ],
+    "date": "2026-12-26",
+    "time": "20:00",
+    "competition": "Premier League",
     "city": "Las Vegas",
     "page": "newcastle-vs-manchester-city-in-las-vegas.html",
     "venues": 2,
@@ -2169,8 +1863,8 @@
     "date": "2026-12-26",
     "time": "20:00",
     "competition": "Premier League",
-    "city": "Seattle",
-    "page": "newcastle-vs-manchester-city-in-seattle.html",
+    "city": "San Antonio",
+    "page": "newcastle-vs-manchester-city-in-san-antonio.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -2491,23 +2185,6 @@
     "date": "2026-12-27",
     "time": "14:00",
     "competition": "Premier League",
-    "city": "Guwahati",
-    "page": "coventry-vs-chelsea-in-guwahati.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Coventry|Chelsea",
-    "home": "Coventry",
-    "away": "Chelsea",
-    "teams": [
-      "Coventry",
-      "Chelsea"
-    ],
-    "date": "2026-12-27",
-    "time": "14:00",
-    "competition": "Premier League",
     "city": "Las Vegas",
     "page": "coventry-vs-chelsea-in-las-vegas.html",
     "venues": 2,
@@ -2778,44 +2455,10 @@
     "date": "2026-12-27",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "Orlando",
-    "page": "manchester-united-vs-nottingham-forest-in-orlando.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Manchester United|Nottingham Forest",
-    "home": "Manchester United",
-    "away": "Nottingham Forest",
-    "teams": [
-      "Manchester United",
-      "Nottingham Forest"
-    ],
-    "date": "2026-12-27",
-    "time": "16:30",
-    "competition": "Premier League",
     "city": "Philadelphia",
     "page": "manchester-united-vs-nottingham-forest-in-philadelphia.html",
     "venues": 3,
     "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Manchester United|Nottingham Forest",
-    "home": "Manchester United",
-    "away": "Nottingham Forest",
-    "teams": [
-      "Manchester United",
-      "Nottingham Forest"
-    ],
-    "date": "2026-12-27",
-    "time": "16:30",
-    "competition": "Premier League",
-    "city": "Bandung",
-    "page": "manchester-united-vs-nottingham-forest-in-bandung.html",
-    "venues": 2,
-    "confirmed": 0,
     "noindex": true
   },
   {
@@ -2897,23 +2540,6 @@
     "date": "2026-12-27",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "Fort Lauderdale",
-    "page": "manchester-united-vs-nottingham-forest-in-fort-lauderdale.html",
-    "venues": 2,
-    "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Manchester United|Nottingham Forest",
-    "home": "Manchester United",
-    "away": "Nottingham Forest",
-    "teams": [
-      "Manchester United",
-      "Nottingham Forest"
-    ],
-    "date": "2026-12-27",
-    "time": "16:30",
-    "competition": "Premier League",
     "city": "Fresno",
     "page": "manchester-united-vs-nottingham-forest-in-fresno.html",
     "venues": 2,
@@ -2933,23 +2559,6 @@
     "competition": "Premier League",
     "city": "Glasgow",
     "page": "manchester-united-vs-nottingham-forest-in-glasgow.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Manchester United|Nottingham Forest",
-    "home": "Manchester United",
-    "away": "Nottingham Forest",
-    "teams": [
-      "Manchester United",
-      "Nottingham Forest"
-    ],
-    "date": "2026-12-27",
-    "time": "16:30",
-    "competition": "Premier League",
-    "city": "Gurugram",
-    "page": "manchester-united-vs-nottingham-forest-in-gurugram.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -2999,25 +2608,8 @@
     "date": "2026-12-27",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "New Delhi",
-    "page": "manchester-united-vs-nottingham-forest-in-new-delhi.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Manchester United|Nottingham Forest",
-    "home": "Manchester United",
-    "away": "Nottingham Forest",
-    "teams": [
-      "Manchester United",
-      "Nottingham Forest"
-    ],
-    "date": "2026-12-27",
-    "time": "16:30",
-    "competition": "Premier League",
-    "city": "Simpsonville",
-    "page": "manchester-united-vs-nottingham-forest-in-simpsonville.html",
+    "city": "Orlando",
+    "page": "manchester-united-vs-nottingham-forest-in-orlando.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -3271,23 +2863,6 @@
     "date": "2026-12-27",
     "time": "18:00",
     "competition": "NFL",
-    "city": "Mexico City",
-    "page": "new-york-jets-vs-new-england-patriots-in-mexico-city.html",
-    "venues": 3,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|New York Jets|New England Patriots",
-    "home": "New York Jets",
-    "away": "New England Patriots",
-    "teams": [
-      "New York Jets",
-      "New England Patriots"
-    ],
-    "date": "2026-12-27",
-    "time": "18:00",
-    "competition": "NFL",
     "city": "New York",
     "page": "new-york-jets-vs-new-england-patriots-in-new-york.html",
     "venues": 3,
@@ -3358,23 +2933,6 @@
     "competition": "NFL",
     "city": "Concord",
     "page": "baltimore-ravens-vs-cleveland-browns-in-concord.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Baltimore Ravens|Cleveland Browns",
-    "home": "Baltimore Ravens",
-    "away": "Cleveland Browns",
-    "teams": [
-      "Baltimore Ravens",
-      "Cleveland Browns"
-    ],
-    "date": "2026-12-27",
-    "time": "18:00",
-    "competition": "NFL",
-    "city": "Mexico City",
-    "page": "baltimore-ravens-vs-cleveland-browns-in-mexico-city.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -3496,6 +3054,23 @@
     "page": "new-york-jets-vs-new-england-patriots-in-concord.html",
     "venues": 2,
     "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|New York Jets|New England Patriots",
+    "home": "New York Jets",
+    "away": "New England Patriots",
+    "teams": [
+      "New York Jets",
+      "New England Patriots"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "new-york-jets-vs-new-england-patriots-in-mexico-city.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -3641,23 +3216,6 @@
     "date": "2026-12-27",
     "time": "19:00",
     "competition": "Premier League",
-    "city": "Charlotte",
-    "page": "crystal-palace-vs-arsenal-in-charlotte.html",
-    "venues": 4,
-    "confirmed": 4,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Crystal Palace|Arsenal",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "teams": [
-      "Crystal Palace",
-      "Arsenal"
-    ],
-    "date": "2026-12-27",
-    "time": "19:00",
-    "competition": "Premier League",
     "city": "New York",
     "page": "crystal-palace-vs-arsenal-in-new-york.html",
     "venues": 4,
@@ -3743,42 +3301,8 @@
     "date": "2026-12-27",
     "time": "19:00",
     "competition": "Premier League",
-    "city": "Kansas City",
-    "page": "crystal-palace-vs-arsenal-in-kansas-city.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Crystal Palace|Arsenal",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "teams": [
-      "Crystal Palace",
-      "Arsenal"
-    ],
-    "date": "2026-12-27",
-    "time": "19:00",
-    "competition": "Premier League",
     "city": "Munich",
     "page": "crystal-palace-vs-arsenal-in-munich.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Crystal Palace|Arsenal",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "teams": [
-      "Crystal Palace",
-      "Arsenal"
-    ],
-    "date": "2026-12-27",
-    "time": "19:00",
-    "competition": "Premier League",
-    "city": "Seattle",
-    "page": "crystal-palace-vs-arsenal-in-seattle.html",
     "venues": 3,
     "confirmed": 3,
     "noindex": true
@@ -3862,25 +3386,8 @@
     "date": "2026-12-27",
     "time": "19:00",
     "competition": "Premier League",
-    "city": "Bloomfield",
-    "page": "crystal-palace-vs-arsenal-in-bloomfield.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Crystal Palace|Arsenal",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "teams": [
-      "Crystal Palace",
-      "Arsenal"
-    ],
-    "date": "2026-12-27",
-    "time": "19:00",
-    "competition": "Premier League",
-    "city": "Bradley Beach",
-    "page": "crystal-palace-vs-arsenal-in-bradley-beach.html",
+    "city": "Charlotte",
+    "page": "crystal-palace-vs-arsenal-in-charlotte.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -3930,61 +3437,10 @@
     "date": "2026-12-27",
     "time": "19:00",
     "competition": "Premier League",
-    "city": "Costa Mesa",
-    "page": "crystal-palace-vs-arsenal-in-costa-mesa.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Crystal Palace|Arsenal",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "teams": [
-      "Crystal Palace",
-      "Arsenal"
-    ],
-    "date": "2026-12-27",
-    "time": "19:00",
-    "competition": "Premier League",
     "city": "Denver",
     "page": "crystal-palace-vs-arsenal-in-denver.html",
     "venues": 2,
     "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Crystal Palace|Arsenal",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "teams": [
-      "Crystal Palace",
-      "Arsenal"
-    ],
-    "date": "2026-12-27",
-    "time": "19:00",
-    "competition": "Premier League",
-    "city": "Durham",
-    "page": "crystal-palace-vs-arsenal-in-durham.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Crystal Palace|Arsenal",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "teams": [
-      "Crystal Palace",
-      "Arsenal"
-    ],
-    "date": "2026-12-27",
-    "time": "19:00",
-    "competition": "Premier League",
-    "city": "Fontana",
-    "page": "crystal-palace-vs-arsenal-in-fontana.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
@@ -4015,8 +3471,8 @@
     "date": "2026-12-27",
     "time": "19:00",
     "competition": "Premier League",
-    "city": "Frisco",
-    "page": "crystal-palace-vs-arsenal-in-frisco.html",
+    "city": "Kansas City",
+    "page": "crystal-palace-vs-arsenal-in-kansas-city.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -4219,23 +3675,6 @@
     "date": "2026-12-27",
     "time": "19:00",
     "competition": "Premier League",
-    "city": "Rome",
-    "page": "crystal-palace-vs-arsenal-in-rome.html",
-    "venues": 2,
-    "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Crystal Palace|Arsenal",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "teams": [
-      "Crystal Palace",
-      "Arsenal"
-    ],
-    "date": "2026-12-27",
-    "time": "19:00",
-    "competition": "Premier League",
     "city": "Salt Lake City",
     "page": "crystal-palace-vs-arsenal-in-salt-lake-city.html",
     "venues": 2,
@@ -4287,8 +3726,8 @@
     "date": "2026-12-27",
     "time": "19:00",
     "competition": "Premier League",
-    "city": "Savannah",
-    "page": "crystal-palace-vs-arsenal-in-savannah.html",
+    "city": "Seattle",
+    "page": "crystal-palace-vs-arsenal-in-seattle.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -4542,23 +3981,6 @@
     "date": "2026-12-27",
     "time": "21:25",
     "competition": "NFL",
-    "city": "Arlington",
-    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-arlington.html",
-    "venues": 2,
-    "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
-    "home": "Kansas City Chiefs",
-    "away": "San Francisco 49ers",
-    "teams": [
-      "Kansas City Chiefs",
-      "San Francisco 49ers"
-    ],
-    "date": "2026-12-27",
-    "time": "21:25",
-    "competition": "NFL",
     "city": "Barcelona",
     "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-barcelona.html",
     "venues": 2,
@@ -4578,40 +4000,6 @@
     "competition": "NFL",
     "city": "Concord",
     "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-concord.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
-    "home": "Kansas City Chiefs",
-    "away": "San Francisco 49ers",
-    "teams": [
-      "Kansas City Chiefs",
-      "San Francisco 49ers"
-    ],
-    "date": "2026-12-27",
-    "time": "21:25",
-    "competition": "NFL",
-    "city": "Guadalajara (Mexico)",
-    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-guadalajara-mexico.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
-    "home": "Kansas City Chiefs",
-    "away": "San Francisco 49ers",
-    "teams": [
-      "Kansas City Chiefs",
-      "San Francisco 49ers"
-    ],
-    "date": "2026-12-27",
-    "time": "21:25",
-    "competition": "NFL",
-    "city": "Hemet",
-    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-hemet.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -4665,23 +4053,6 @@
     "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-mexico-city.html",
     "venues": 2,
     "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
-    "home": "Kansas City Chiefs",
-    "away": "San Francisco 49ers",
-    "teams": [
-      "Kansas City Chiefs",
-      "San Francisco 49ers"
-    ],
-    "date": "2026-12-27",
-    "time": "21:25",
-    "competition": "NFL",
-    "city": "Redondo Beach",
-    "page": "kansas-city-chiefs-vs-san-francisco-49ers-in-redondo-beach.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
@@ -4784,23 +4155,6 @@
     "page": "dallas-cowboys-vs-jacksonville-jaguars-in-concord.html",
     "venues": 2,
     "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-28|Dallas Cowboys|Jacksonville Jaguars",
-    "home": "Dallas Cowboys",
-    "away": "Jacksonville Jaguars",
-    "teams": [
-      "Dallas Cowboys",
-      "Jacksonville Jaguars"
-    ],
-    "date": "2026-12-28",
-    "time": "01:20",
-    "competition": "NFL",
-    "city": "Mexico City",
-    "page": "dallas-cowboys-vs-jacksonville-jaguars-in-mexico-city.html",
-    "venues": 2,
-    "confirmed": 0,
     "noindex": true
   },
   {
@@ -4980,23 +4334,6 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
-    "city": "Munich",
-    "page": "everton-vs-manchester-city-in-munich.html",
-    "venues": 4,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Everton|Manchester City",
-    "home": "Everton",
-    "away": "Manchester City",
-    "teams": [
-      "Everton",
-      "Manchester City"
-    ],
-    "date": "2026-12-29",
-    "time": "20:15",
-    "competition": "Premier League",
     "city": "Philadelphia",
     "page": "everton-vs-manchester-city-in-philadelphia.html",
     "venues": 4,
@@ -5103,6 +4440,23 @@
     "page": "everton-vs-manchester-city-in-manchester.html",
     "venues": 3,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Munich",
+    "page": "everton-vs-manchester-city-in-munich.html",
+    "venues": 3,
+    "confirmed": 3,
     "noindex": true
   },
   {

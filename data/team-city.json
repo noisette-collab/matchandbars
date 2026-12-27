@@ -146,12 +146,6 @@
     "clubs": 2
   },
   {
-    "team": "Arsenal",
-    "city": "Seattle",
-    "page": "arsenal-in-seattle.html",
-    "clubs": 2
-  },
-  {
     "team": "Atlético Madrid",
     "city": "Düsseldorf",
     "page": "atletico-in-dusseldorf.html",
@@ -162,7 +156,8 @@
     "team": "Atlético Madrid",
     "city": "Frankfurt",
     "page": "atletico-in-frankfurt.html",
-    "clubs": 2
+    "clubs": 2,
+    "noindex": true
   },
   {
     "team": "Atlético Madrid",
@@ -186,7 +181,8 @@
     "team": "Barcelona",
     "city": "San Francisco",
     "page": "barca-in-san-francisco.html",
-    "clubs": 2
+    "clubs": 2,
+    "noindex": true
   },
   {
     "team": "Everton",
@@ -235,7 +231,8 @@
     "team": "Liverpool",
     "city": "Philadelphia",
     "page": "liverpool-in-philadelphia.html",
-    "clubs": 2
+    "clubs": 2,
+    "noindex": true
   },
   {
     "team": "Liverpool",
@@ -253,7 +250,8 @@
     "team": "Real Madrid",
     "city": "San Francisco",
     "page": "realmadrid-in-san-francisco.html",
-    "clubs": 2
+    "clubs": 2,
+    "noindex": true
   },
   {
     "team": "Arsenal",
@@ -662,13 +660,6 @@
   },
   {
     "team": "Everton",
-    "city": "Seattle",
-    "page": "everton-in-seattle.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Everton",
     "city": "Washington",
     "page": "everton-in-washington.html",
     "clubs": 1,
@@ -781,13 +772,6 @@
   },
   {
     "team": "Liverpool",
-    "city": "Seattle",
-    "page": "liverpool-in-seattle.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Liverpool",
     "city": "Tokyo",
     "page": "liverpool-in-tokyo.html",
     "clubs": 1,
@@ -846,13 +830,6 @@
     "team": "Manchester City",
     "city": "Philadelphia",
     "page": "manchester-city-in-philadelphia.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Manchester City",
-    "city": "Seattle",
-    "page": "manchester-city-in-seattle.html",
     "clubs": 1,
     "noindex": true
   },
@@ -958,13 +935,6 @@
     "team": "Real Madrid",
     "city": "Paris",
     "page": "realmadrid-in-paris.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Real Madrid",
-    "city": "Seattle",
-    "page": "realmadrid-in-seattle.html",
     "clubs": 1,
     "noindex": true
   },

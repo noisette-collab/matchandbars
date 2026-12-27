@@ -2,8 +2,9 @@
 """Creates the "Where to watch {team} in {city}" pages for every team with a team page
 and at least MIN_CLUBS supporters clubs (peñas or meeting-point bars) in the same city in data/bars.json.
 
-A page is indexable when its city has at least MIN_CITY_BARS bars on the site and the team has at
-least MIN_INDEX_CLUBS clubs there (pages with a single club are near-duplicates of each other).
+A page is indexable when its city has at least MIN_CITY_BARS bars on the site and the team has clubs in at
+least MIN_INDEX_CLUBS of them (pages with a single club are near-duplicates of each other). Both limits count
+physical bars (venue_key), not records: a bar and the clubs that meet there are one.
 Pages with too few clubs are still created; pages in small cities are only kept if they already
 exist (or CREATE_NOINDEX is True). Non-indexable pages get
 <meta name="robots" content="noindex, follow"> and stay out of the sitemap.
@@ -32,6 +33,12 @@ CREATE_NOINDEX = False
 # Exceptions to the rule above, decided with Search Console data (28 days to 22 Dec 2026). Review them with new data.
 FORCE_NOINDEX = {"realmadrid-in-new-york"}   # 1 impression at position 50, no clicks (asked by Alvar)
 FORCE_INDEX = {"arsenal-in-barcelona"}       # one club only, but already shown by Google at position 14.5
+
+
+def venue_key(b):
+    """Records with the same "venue" are one physical bar (same key as prerender_places.py › group_venues())."""
+    return b.get("venue") or b["id"]
+
 
 # team in bars.json -> (team page, label used on the pages)
 TEAMS = {
@@ -198,7 +205,11 @@ def intro_text(team, city, label, clubs, others):
 def main():
     bars = json.loads((ROOT / "data" / "bars.json").read_text(encoding="utf-8"))
     pairs = Counter((b["team"], b["city"]) for b in bars if b.get("isPena") and b.get("team") in TEAMS)
-    city_count = Counter(b["city"] for b in bars)
+    city_venues, club_venues = {}, {}  # physical bars per city, and per team and city
+    for b in bars:
+        city_venues.setdefault(b["city"], set()).add(venue_key(b))
+        if b.get("isPena") and b.get("team") in TEAMS:
+            club_venues.setdefault((b["team"], b["city"]), set()).add(venue_key(b))
     header_src = (ROOT / "everton.html").read_text(encoding="utf-8")
     header = header_src[header_src.index('  <header class="top">'):header_src.index("  </header>") + len("  </header>")]
     pages = []
@@ -207,8 +218,8 @@ def main():
             continue
         team_page, label = TEAMS[team]
         slug = f"{team_page}-in-{slugify(city)}"
-        big_city = city_count[city] >= MIN_CITY_BARS
-        indexable = slug not in FORCE_NOINDEX and (slug in FORCE_INDEX or (big_city and n >= MIN_INDEX_CLUBS))
+        big_city = len(city_venues[city]) >= MIN_CITY_BARS
+        indexable = slug not in FORCE_NOINDEX and (slug in FORCE_INDEX or (big_city and len(club_venues[(team, city)]) >= MIN_INDEX_CLUBS))
         if not big_city and not CREATE_NOINDEX and not (ROOT / f"{slug}.html").exists():
             continue
         src = (ROOT / team_page_file(team_page)).read_text(encoding="utf-8")
@@ -245,6 +256,14 @@ def main():
             entry["noindex"] = True
         pages.append(entry)
         print(f"{slug}.html ({n}){'' if indexable else ' noindex'}")
+    # A page that exists again must lose its redirect in vercel.json, which would otherwise hide it
+    vf = ROOT / "vercel.json"
+    conf = json.loads(vf.read_text(encoding="utf-8"))
+    live = {f"{prefix}/{p['page'][:-5]}" for p in pages for prefix in ("", "/es")}
+    kept = [r for r in conf.get("redirects", []) if r["source"] not in live]
+    if len(kept) != len(conf.get("redirects", [])):
+        conf["redirects"] = kept
+        vf.write_text(json.dumps(conf, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (ROOT / "data" / "team-city.json").write_text(json.dumps(pages, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
