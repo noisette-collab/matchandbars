@@ -49945,5 +49945,97 @@
     "confirmedMatches": [
       "2026-12-27|Baltimore Ravens|Cleveland Browns"
     ]
+  },
+  {
+    "id": "dc-mission-navy-yard",
+    "name": "Mission Navy Yard",
+    "venue": "dc-mission-navy-yard",
+    "venueName": "Mission Navy Yard",
+    "city": "Washington",
+    "zone": "Navy Yard",
+    "address": "1221 Van St SE, Washington, DC 20003",
+    "sports": [
+      "nfl",
+      "nba",
+      "ice hockey"
+    ],
+    "lat": 38.87487,
+    "lng": -77.00835,
+    "maps": "https://maps.google.com/?q=Mission+Navy+Yard+1221+Van+St+SE+Washington+DC",
+    "phone": "+1 202-810-7010",
+    "instagram": "@missionnavyyard",
+    "web": "https://www.missionnavyyard.com/",
+    "tags": [
+      "nfl",
+      "nba",
+      "ice hockey",
+      "sports bar"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Two-story Tex-Mex bar across from Nationals Park and three blocks from Audi Field, with 21 TVs for NFL, NBA, hockey and baseball, four bars and outdoor balconies. Official watch bar for the Atlanta Falcons, the Carolina Panthers, Iowa and Texas A&M.",
+    "notesEs": "Bar tex-mex de dos plantas frente al Nationals Park y a tres manzanas del Audi Field, con 21 pantallas para NFL, NBA, hockey y béisbol, cuatro barras y balcones al aire libre. Bar oficial para ver a los Atlanta Falcons, los Carolina Panthers, Iowa y Texas A&M.",
+    "source": "missionnavyyard.com (Sports); washington.org (NFL bars guide); Instagram @missionnavyyard; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "falcons-dc-mission-navy-yard",
+    "name": "Atlanta Falcons watch bar (Mission Navy Yard)",
+    "venue": "dc-mission-navy-yard",
+    "venueName": "Mission Navy Yard",
+    "city": "Washington",
+    "zone": "Navy Yard",
+    "address": "1221 Van St SE, Washington, DC 20003",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 38.87487,
+    "lng": -77.00835,
+    "maps": "https://maps.google.com/?q=Mission+Navy+Yard+1221+Van+St+SE+Washington+DC",
+    "phone": "+1 202-810-7010",
+    "instagram": "@missionnavyyard",
+    "web": "https://www.missionnavyyard.com/",
+    "tags": [
+      "nfl",
+      "peña",
+      "official bar"
+    ],
+    "bestFor": "Atlanta Falcons games",
+    "notes": "Mission Navy Yard is an official Atlanta Falcons watch bar in Washington, DC.",
+    "notesEs": "Mission Navy Yard es bar oficial de los Atlanta Falcons en Washington.",
+    "source": "missionnavyyard.com (Sports); washington.org (NFL bars guide); Instagram @missionnavyyard; OpenStreetMap",
+    "isPena": true,
+    "team": "Atlanta Falcons",
+    "community": false
+  },
+  {
+    "id": "panthers-dc-mission-navy-yard",
+    "name": "Carolina Panthers watch bar (Mission Navy Yard)",
+    "venue": "dc-mission-navy-yard",
+    "venueName": "Mission Navy Yard",
+    "city": "Washington",
+    "zone": "Navy Yard",
+    "address": "1221 Van St SE, Washington, DC 20003",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 38.87487,
+    "lng": -77.00835,
+    "maps": "https://maps.google.com/?q=Mission+Navy+Yard+1221+Van+St+SE+Washington+DC",
+    "phone": "+1 202-810-7010",
+    "instagram": "@missionnavyyard",
+    "web": "https://www.missionnavyyard.com/",
+    "tags": [
+      "nfl",
+      "peña",
+      "official bar"
+    ],
+    "bestFor": "Carolina Panthers games",
+    "notes": "Mission Navy Yard is an official Carolina Panthers watch bar in Washington, DC.",
+    "notesEs": "Mission Navy Yard es bar oficial de los Carolina Panthers en Washington.",
+    "source": "missionnavyyard.com (Sports); washington.org (NFL bars guide); Instagram @missionnavyyard; OpenStreetMap",
+    "isPena": true,
+    "team": "Carolina Panthers",
+    "community": false
   }
 ]
