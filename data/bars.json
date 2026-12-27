@@ -18099,16 +18099,19 @@
       "football"
     ],
     "bestFor": "Premier League",
-    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 7 Dec 2026: Liverpool vs Porto (Champions League) Wed 9 Dec 3:00 PM and Liverpool vs Leeds Sat 12 Dec 10:00 AM (Eastern time).",
-    "notesEs": "Parte de la red de pubs GVL Football Fanatix (Greenville, Carolina del Sur).",
-    "source": "Instagram @gvlfanatix",
-    "instagram": "@gvlfanatix",
+    "notes": "Craft brewery, restaurant and beer garden in the old Cigar Warehouse, across from Fluor Field, with a giant screen for sports. Shows Liverpool matches. Part of the GVL Football Fanatix pub network (Greenville, SC).",
+    "notesEs": "Cervecería artesana con restaurante y terraza en el antiguo Cigar Warehouse, frente al estadio Fluor Field, con una pantalla gigante para ver deporte. Ponen los partidos del Liverpool. Parte de la red de pubs GVL Football Fanatix (Greenville, Carolina del Sur).",
+    "source": "Instagram @gvlfanatix; Instagram @newrealm_gvl; newrealmbrewing.com; visitgreenvillesc.com",
+    "instagram": "@newrealm_gvl",
+    "web": "https://newrealmbrewing.com/greenville/",
     "confirmedMatches": [
       "2026-12-02|Liverpool|Sunderland",
       "2026-12-05|Chelsea|Liverpool",
       "2026-12-09|Liverpool|Porto",
       "2026-12-12|Liverpool|Leeds",
-      "2026-12-26|Hull|Liverpool"
+      "2026-12-26|Hull|Liverpool",
+      "2026-12-30|Aston Villa|Liverpool",
+      "2027-01-02|Liverpool|Coventry"
     ]
   },
   {
@@ -18129,7 +18132,7 @@
       "football"
     ],
     "bestFor": "Premier League",
-    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC). Week of 7 Dec 2026: Man Utd vs RB Leipzig (Champions League) Tue 8 Dec 3:00 PM and Crystal Palace vs Man Utd Sun 13 Dec 2:00 PM (Eastern time).",
+    "notes": "Part of the GVL Football Fanatix pub network (Greenville, SC).",
     "notesEs": "Parte de la red de pubs GVL Football Fanatix (Greenville, Carolina del Sur).",
     "source": "Instagram @gvlfanatix",
     "instagram": "@gvlfanatix",
@@ -18139,7 +18142,8 @@
       "2026-12-08|Manchester United|RB Leipzig",
       "2026-12-13|Crystal Palace|Manchester United",
       "2026-12-20|Arsenal|Manchester United",
-      "2026-12-27|Manchester United|Nottingham Forest"
+      "2026-12-27|Manchester United|Nottingham Forest",
+      "2026-12-30|Manchester United|Sunderland"
     ]
   },
   {
@@ -18168,7 +18172,9 @@
       "2026-12-03|Tottenham|Fulham",
       "2026-12-06|Tottenham|Arsenal",
       "2026-12-14|Hull|Tottenham",
-      "2026-12-26|Tottenham|Bournemouth"
+      "2026-12-26|Tottenham|Bournemouth",
+      "2026-12-29|Tottenham|Brighton",
+      "2027-01-03|Manchester City|Tottenham"
     ]
   },
   {
@@ -20775,7 +20781,7 @@
     "isPena": true,
     "team": "Tottenham",
     "community": false,
-    "confirmedMatches": ["2026-12-14|Hull|Tottenham", "2026-12-26|Tottenham|Bournemouth"]
+    "confirmedMatches": ["2026-12-14|Hull|Tottenham", "2026-12-26|Tottenham|Bournemouth", "2026-12-29|Tottenham|Brighton", "2027-01-03|Manchester City|Tottenham"]
   },
   {
     "id": "barca-cdmx-central-43-atlantida",
@@ -34464,7 +34470,8 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-20|Arsenal|Manchester United",
-      "2026-12-27|Manchester United|Nottingham Forest"
+      "2026-12-27|Manchester United|Nottingham Forest",
+      "2026-12-30|Manchester United|Sunderland"
     ]
   },
   {
@@ -49472,7 +49479,7 @@
     "isPena": true,
     "team": "Liverpool",
     "community": false,
-    "confirmedMatches": ["2026-12-26|Hull|Liverpool"]
+    "confirmedMatches": ["2026-12-26|Hull|Liverpool", "2026-12-30|Aston Villa|Liverpool", "2027-01-02|Liverpool|Coventry"]
   },
   {
     "id": "atlanta-the-stratford",
