@@ -29,6 +29,9 @@ MIN_CLUBS = 1
 MIN_INDEX_CLUBS = 2
 MIN_CITY_BARS = 10
 CREATE_NOINDEX = False
+# Exceptions to the rule above, decided with Search Console data (28 days to 22 Dec 2026). Review them with new data.
+FORCE_NOINDEX = {"realmadrid-in-new-york"}   # 1 impression at position 50, no clicks (asked by Alvar)
+FORCE_INDEX = {"arsenal-in-barcelona"}       # one club only, but already shown by Google at position 14.5
 
 # team in bars.json -> (team page, label used on the pages)
 TEAMS = {
@@ -205,7 +208,7 @@ def main():
         team_page, label = TEAMS[team]
         slug = f"{team_page}-in-{slugify(city)}"
         big_city = city_count[city] >= MIN_CITY_BARS
-        indexable = big_city and n >= MIN_INDEX_CLUBS
+        indexable = slug not in FORCE_NOINDEX and (slug in FORCE_INDEX or (big_city and n >= MIN_INDEX_CLUBS))
         if not big_city and not CREATE_NOINDEX and not (ROOT / f"{slug}.html").exists():
             continue
         src = (ROOT / team_page_file(team_page)).read_text(encoding="utf-8")

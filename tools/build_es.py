@@ -23,6 +23,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from club_terms import club_word  # noqa: E402
@@ -55,6 +56,7 @@ SKIP_BLOCKS = [
     re.compile(r'<style\b.*?</style>', re.S),
     re.compile(r'<div class="fixtures">.*?\n    </div>', re.S),
 ]
+ANSWER = re.compile(r'\n  <section class="wrap" id="mab-answer">.*?</section>', re.S)
 TEXT_ATTRS = re.compile(r'(\s(?:alt|placeholder|aria-label|title)=")([^"]*)(")')
 META = re.compile(r'(<meta (?:name="(?:description|twitter:title|twitter:description)"|property="og:(?:title|description)") content=")([^"]*)(")')
 LETTERS = re.compile(r"[A-Za-zÀ-ÿ]")
@@ -141,9 +143,16 @@ ALT = re.compile(r'\n  <link rel="alternate" hreflang="[^"]+" href="[^"]*" />')
 SWITCH = re.compile(r'\s*<div class="langs"[^>]*>.*?</div>', re.S)
 
 
-def switcher(slug, lang, has_es):
+def map_query(text):
+    """"?city=…&team=…&match=…" of a page's #mab-places: where the language link goes when the page has no Spanish version."""
+    m = re.search(r'<section[^>]*id="mab-places"[^>]*>', text)
+    attrs = {k: html.unescape(v) for k, v in re.findall(r'data-(city|team|match)="([^"]*)"', m.group(0))} if m else {}
+    return html.escape("?" + "&".join(f"{k}={quote(attrs[k])}" for k in ("city", "team", "match") if attrs.get(k))) if attrs else ""
+
+
+def switcher(slug, lang, has_es, query=""):
     en = "/" + ("" if slug == "index" else slug)
-    es = "/es" + ("" if slug == "index" or not has_es else "/" + slug)
+    es = "/es" + ("" if slug == "index" else "/" + slug if has_es else query)
     on = ' class="active" aria-current="true"'
     label = "Idioma" if lang == "es" else "Language"
     return (f'\n        <div class="langs" aria-label="{label}">'
@@ -156,8 +165,9 @@ def with_switcher(text, slug, lang, has_es):
     if not head:
         return text
     h = SWITCH.sub("", head.group(0))
-    h = h.replace("\n      </nav>", switcher(slug, lang, has_es) + "\n      </nav>", 1) if "\n      </nav>" in h else \
-        re.sub(r"</nav>", switcher(slug, lang, has_es) + "</nav>", h, count=1)
+    query = "" if has_es else map_query(text)
+    h = h.replace("\n      </nav>", switcher(slug, lang, has_es, query) + "\n      </nav>", 1) if "\n      </nav>" in h else \
+        re.sub(r"</nav>", switcher(slug, lang, has_es, query) + "</nav>", h, count=1)
     return text[:head.start()] + h + text[head.end():]
 
 
@@ -244,7 +254,8 @@ def build(dump=False):
     missing, out = {}, {}
     for slug in pages:
         src = (ROOT / f"{slug}.html").read_text(encoding="utf-8")
-        text = src
+        # The direct answer sits between the hero and the intro: prerender_places.py writes it again in Spanish
+        text = ANSWER.sub("", src)
         tc_info = tc.get(slug)
         if tc_info:
             text, title, desc = team_city_es(text, tc_info, bars)

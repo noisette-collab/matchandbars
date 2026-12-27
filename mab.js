@@ -593,6 +593,7 @@
       : L.layerGroup();
     layer.addTo(map);
     let fitted = false, drawn = "";
+    const opened = new Set(); // select_venue is a key event: once per venue and page view, however many times its pin is opened
     function update(list, c) {
       const pts = list.filter((v) => v.lat != null);
       // The list redraws on every map move: keep the markers (and an open popup, whose auto-pan moves the map)
@@ -606,7 +607,7 @@
         // Green pins stand out (bigger, on top); grey ones step back (smaller, translucent)
         const m = L.marker([v.lat, v.lng], { icon: iconFor(s), zIndexOffset: s === "green" ? 1000 : s === "blue" ? 500 : 0, opacity: s === "grey" ? 0.75 : 1 });
         m.bindPopup(() => popup(v, s, c), { maxWidth: 280 });
-        m.on("popupopen", () => track("select_venue", { source: "map_pin", venue_name: String(v.name || "").slice(0, 100), venue_state: s, city: v.city, venue_kind: v.kind, match_selected: !!(c && c.match) }));
+        m.on("popupopen", () => opened.has(v.key) || opened.add(v.key) && track("select_venue", { source: "map_pin", venue_name: String(v.name || "").slice(0, 100), venue_state: s, city: v.city, venue_kind: v.kind, match_selected: !!(c && c.match) }));
         layer.addLayer(m);
       });
       if (!fitted && pts.length) {
