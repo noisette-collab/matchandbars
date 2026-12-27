@@ -140,6 +140,12 @@
     "clubs": 2
   },
   {
+    "team": "Arsenal",
+    "city": "Seattle",
+    "page": "arsenal-in-seattle.html",
+    "clubs": 2
+  },
+  {
     "team": "Atlético Madrid",
     "city": "Düsseldorf",
     "page": "atletico-in-dusseldorf.html",
@@ -642,6 +648,13 @@
     "noindex": true
   },
   {
+    "team": "Everton",
+    "city": "Seattle",
+    "page": "everton-in-seattle.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
     "team": "Liverpool",
     "city": "Benidorm",
     "page": "liverpool-in-benidorm.html",
@@ -748,6 +761,13 @@
   },
   {
     "team": "Liverpool",
+    "city": "Seattle",
+    "page": "liverpool-in-seattle.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
     "city": "Tokyo",
     "page": "liverpool-in-tokyo.html",
     "clubs": 1,
@@ -806,6 +826,13 @@
     "team": "Manchester City",
     "city": "Philadelphia",
     "page": "manchester-city-in-philadelphia.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester City",
+    "city": "Seattle",
+    "page": "manchester-city-in-seattle.html",
     "clubs": 1,
     "noindex": true
   },
@@ -897,6 +924,13 @@
     "team": "Real Madrid",
     "city": "Paris",
     "page": "realmadrid-in-paris.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
+    "city": "Seattle",
+    "page": "realmadrid-in-seattle.html",
     "clubs": 1,
     "noindex": true
   },
