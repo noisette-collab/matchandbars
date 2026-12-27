@@ -2958,6 +2958,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-27|Baltimore Ravens|Cleveland Browns",
+    "home": "Baltimore Ravens",
+    "away": "Cleveland Browns",
+    "teams": [
+      "Baltimore Ravens",
+      "Cleveland Browns"
+    ],
+    "date": "2026-12-27",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Washington",
+    "page": "baltimore-ravens-vs-cleveland-browns-in-washington.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
     "match": "2026-12-27|Miami Dolphins|Los Angeles Chargers",
     "home": "Miami Dolphins",
     "away": "Los Angeles Chargers",
@@ -3769,6 +3786,23 @@
     "competition": "Premier League",
     "city": "Toulouse",
     "page": "crystal-palace-vs-arsenal-in-toulouse.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
+    "city": "Washington",
+    "page": "crystal-palace-vs-arsenal-in-washington.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
