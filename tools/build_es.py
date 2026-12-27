@@ -35,12 +35,12 @@ SITE = "https://www.matchandbars.com"
 MEMORY = ROOT / "i18n" / "es.json"
 
 HAND = ["index", "barcelona", "london", "new-york", "paris", "madrid", "dublin", "berlin", "rome", "amsterdam",
-        "munich", "lisbon", "liverpool-city", "manchester", "barca", "realmadrid", "atletico", "boca", "river",
+        "munich", "lisbon", "liverpool-city", "manchester", "milan", "zurich", "bilbao", "brussels", "barca", "realmadrid", "atletico", "boca", "river",
         "liverpool", "manutd", "manchester-city", "bayern", "arsenal", "everton", "nfl-spain", "nfl-france",
         "nfl-germany", "nfl-italy", "laliga-china", "india", "this-week", "fixtures", "for-bars", "legal"]
 CITY_ES = {"London": "Londres", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
            "Munich": "Múnich", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Frankfurt": "Fráncfort", "Milan": "Milán",
-           "Vienna": "Viena", "Florence": "Florencia", "Dublin": "Dublín"}
+           "Vienna": "Viena", "Florence": "Florencia", "Dublin": "Dublín", "Zurich": "Zúrich", "Brussels": "Bruselas"}
 
 # Generated blocks: prerender_places.py rewrites them in the page language
 SKIP_BLOCKS = [

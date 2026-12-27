@@ -45,10 +45,11 @@ CITY_PAGES = {
     "Madrid": "madrid.html", "Dublin": "dublin.html", "Berlin": "berlin.html", "Rome": "rome.html",
     "Amsterdam": "amsterdam.html", "Munich": "munich.html", "Lisbon": "lisbon.html",
     "Liverpool": "liverpool-city.html", "Manchester": "manchester.html",
+    "Milan": "milan.html", "Zurich": "zurich.html", "Bilbao": "bilbao.html", "Brussels": "brussels.html",
 }
 CITY_ES = {"London": "Londres", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
            "Munich": "Múnich", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Düsseldorf": "Düsseldorf",
-           "Frankfurt": "Fráncfort", "Milan": "Milán", "Vienna": "Viena", "Florence": "Florencia"}
+           "Frankfurt": "Fráncfort", "Milan": "Milán", "Vienna": "Viena", "Florence": "Florencia", "Zurich": "Zúrich", "Brussels": "Bruselas"}
 SECTION = re.compile(r'(<section class="wrap" id="mab-places" (data-[^>]*)>)(.*?)(</section>)', re.S)
 SPORT_NAMES = {
     "en": {"football": "Football", "nfl": "NFL", "rugby": "Rugby", "nba": "NBA", "cricket": "Cricket", "tennis": "Tennis",
