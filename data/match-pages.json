@@ -3626,6 +3626,23 @@
     "date": "2026-12-27",
     "time": "19:00",
     "competition": "Premier League",
+    "city": "Seattle",
+    "page": "crystal-palace-vs-arsenal-in-seattle.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-27|Crystal Palace|Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "teams": [
+      "Crystal Palace",
+      "Arsenal"
+    ],
+    "date": "2026-12-27",
+    "time": "19:00",
+    "competition": "Premier League",
     "city": "Atlanta",
     "page": "crystal-palace-vs-arsenal-in-atlanta.html",
     "venues": 2,
@@ -4157,23 +4174,6 @@
     "page": "crystal-palace-vs-arsenal-in-savannah.html",
     "venues": 2,
     "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-27|Crystal Palace|Arsenal",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "teams": [
-      "Crystal Palace",
-      "Arsenal"
-    ],
-    "date": "2026-12-27",
-    "time": "19:00",
-    "competition": "Premier League",
-    "city": "Seattle",
-    "page": "crystal-palace-vs-arsenal-in-seattle.html",
-    "venues": 2,
-    "confirmed": 0,
     "noindex": true
   },
   {

@@ -11924,6 +11924,8 @@
   {
   "id": "arsenal-seattle",
   "name": "Cascadia Gooners",
+  "venue": "seattle-atlantic-crossing",
+  "venueName": "The Atlantic Crossing",
   "city": "Seattle",
   "zone": "USA",
   "address": "7200 Woodlawn Ave NE, Seattle, WA 98115",
@@ -11935,16 +11937,18 @@
   "bestFor": "Arsenal matches",
   "notes": "Official Cascadia Gooners (Seattle). Home pub is The Atlantic Crossing.",
   "notesEs": "Cascadia Gooners oficial (Seattle). Su pub es The Atlantic Crossing.",
-  "source": "Match & Bars supporters clubs",
+  "source": "Match & Bars supporters clubs; Instagram @cascadiagooners",
   "isPena": true,
   "team": "Arsenal",
   "community": true,
   "instagram": "@cascadiagooners",
-  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-27|Crystal Palace|Arsenal"]
 },
   {
   "id": "arsenal-seattle-machine-house",
   "name": "Cascadia Gooners (Machine House Brewery)",
+  "venue": "seattle-machine-house-brewery",
+  "venueName": "Machine House Brewery",
   "city": "Seattle",
   "zone": "Hillman City",
   "address": "Machine House Brewery, 5718 Rainier Ave S, Seattle, WA 98118 (Hillman City)",
@@ -11956,12 +11960,12 @@
   "bestFor": "Arsenal matches",
   "notes": "Cascadia Gooners (@cascadiagooners) south Seattle watch parties at Machine House Brewery in Hillman City, alongside their home pub The Atlantic Crossing in Green Lake.",
   "notesEs": "Cascadia Gooners (@cascadiagooners) ven partidos en el sur de Seattle en Machine House Brewery, en Hillman City, además de en su pub habitual, The Atlantic Crossing (Green Lake).",
-  "source": "Instagram @cascadiagooners; OpenStreetMap",
+  "source": "Instagram @cascadiagooners; machinehousebrewery.com; OpenStreetMap",
   "instagram": "@cascadiagooners",
   "isPena": true,
   "team": "Arsenal",
   "community": true,
-  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid"]
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-27|Crystal Palace|Arsenal"]
 },
   {
   "id": "arsenal-la",
@@ -49627,6 +49631,30 @@
     "source": "exploreparkcounty.com; coloradobrewerylist.com; OpenStreetMap",
     "isPena": false,
     "community": false
+  },
+  {
+    "id": "seattle-machine-house-brewery",
+    "name": "Machine House Brewery",
+    "venue": "seattle-machine-house-brewery",
+    "venueName": "Machine House Brewery",
+    "city": "Seattle",
+    "zone": "Hillman City",
+    "address": "5718 Rainier Ave S, Seattle, WA 98118",
+    "sports": ["football"],
+    "lat": 47.5507481,
+    "lng": -122.2771911,
+    "maps": "https://maps.google.com/?q=Machine+House+Brewery+5718+Rainier+Ave+S+Seattle",
+    "phone": "+1 206-402-6025",
+    "instagram": "@machinehouse",
+    "web": "https://www.machinehousebrewery.com/",
+    "tags": ["football", "brewery", "dog friendly", "family friendly"],
+    "bestFor": "Arsenal matches with the Cascadia Gooners",
+    "notes": "Cask beer brewery in Hillman City, dog and family friendly. Official gathering place of the Cascadia Gooners: it opens for Arsenal matches kicking off at 7:00 AM or later (Seattle time), with match audio.",
+    "notesEs": "Cervecería de cerveza cask en Hillman City, admite perros y familias. Punto de encuentro oficial de los Cascadia Gooners: abre para los partidos del Arsenal que empiezan a las 7:00 o más tarde (hora de Seattle), con el sonido del partido.",
+    "source": "Instagram @machinehouse; machinehousebrewery.com; theinfatuation.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Crystal Palace|Arsenal"]
   },
   {
     "id": "munster-nordschaenke",
