@@ -50010,5 +50010,39 @@
     "isPena": true,
     "team": "Barcelona",
     "community": false
+  },
+  {
+    "id": "baltimore-maxs-taphouse",
+    "name": "Max's Taphouse",
+    "venue": "baltimore-maxs-taphouse",
+    "venueName": "Max's Taphouse",
+    "city": "Baltimore",
+    "zone": "Fells Point",
+    "address": "737 S Broadway, Baltimore, MD 21231",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 39.282645,
+    "lng": -76.593015,
+    "maps": "https://maps.google.com/?q=Max%27s+Taphouse+737+S+Broadway+Baltimore",
+    "phone": "+1 410-675-6297",
+    "instagram": "@maxstaphouse",
+    "web": "https://maxs.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar",
+      "beer bar"
+    ],
+    "bestFor": "Baltimore Ravens games",
+    "notes": "Beer bar in Fells Point with 115 rotating taps and more than 1,000 bottles. Shows Ravens at Bengals with sound downstairs on Thu 31 Dec 2026, 8:15 PM ET kick-off.",
+    "notesEs": "Bar cervecero en Fells Point, con 115 grifos rotativos y más de 1.000 botellas. Ponen el Bengals - Ravens con sonido en la planta baja el jueves 31 de diciembre de 2026, a las 20:15 (hora del este).",
+    "source": "Instagram @maxstaphouse; maxs.com; baltimorechronicle.com",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-01|Cincinnati Bengals|Baltimore Ravens"
+    ]
   }
 ]
