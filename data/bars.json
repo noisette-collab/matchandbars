@@ -50012,6 +50012,265 @@
     "community": false
   },
   {
+    "id": "baltimore-maxs-taphouse",
+    "name": "Max's Taphouse",
+    "venue": "baltimore-maxs-taphouse",
+    "venueName": "Max's Taphouse",
+    "city": "Baltimore",
+    "zone": "Fells Point",
+    "address": "737 S Broadway, Baltimore, MD 21231",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 39.282645,
+    "lng": -76.593015,
+    "maps": "https://maps.google.com/?q=Max%27s+Taphouse+737+S+Broadway+Baltimore",
+    "phone": "+1 410-675-6297",
+    "instagram": "@maxstaphouse",
+    "web": "https://maxs.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar",
+      "beer bar"
+    ],
+    "bestFor": "Baltimore Ravens games",
+    "notes": "Beer bar in Fells Point with 115 rotating taps and more than 1,000 bottles. Shows Ravens at Bengals with sound downstairs on Thu 31 Dec 2026, 8:15 PM ET kick-off.",
+    "notesEs": "Bar cervecero en Fells Point, con 115 grifos rotativos y más de 1.000 botellas. Ponen el Bengals - Ravens con sonido en la planta baja el jueves 31 de diciembre de 2026, a las 20:15 (hora del este).",
+    "source": "Instagram @maxstaphouse; maxs.com; baltimorechronicle.com",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-01|Cincinnati Bengals|Baltimore Ravens"
+    ]
+  },
+  {
+    "id": "dc-easy-tiger-tavern",
+    "name": "Easy Tiger Tavern",
+    "venue": "dc-easy-tiger-tavern",
+    "venueName": "Easy Tiger Tavern",
+    "city": "Washington",
+    "zone": "Adams Morgan",
+    "address": "1817 Columbia Rd NW, Washington, DC 20009",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 38.921944,
+    "lng": -77.043616,
+    "maps": "https://maps.google.com/?q=Easy+Tiger+Tavern+1817+Columbia+Rd+NW+Washington+DC",
+    "instagram": "@easytigerdc",
+    "web": "https://www.easytigerdc.com",
+    "tags": [
+      "football",
+      "nfl",
+      "sports bar",
+      "tavern"
+    ],
+    "bestFor": "Arsenal matches and Baltimore Ravens games",
+    "notes": "Two-floor tavern in Adams Morgan. Shows every Arsenal match with sound on all its TVs, upstairs and downstairs, and is the meeting place of Ravens Fans of DC. No reservations: all tables are first come, first served.",
+    "notesEs": "Taberna de dos plantas en Adams Morgan. Ponen todos los partidos del Arsenal con sonido en todas sus pantallas, arriba y abajo, y es el punto de encuentro de Ravens Fans of DC. No admiten reservas: las mesas se ocupan por orden de llegada.",
+    "source": "Instagram @easytigerdc; easytigerdc.com; washington.org; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-27|Crystal Palace|Arsenal"
+    ]
+  },
+  {
+    "id": "ravens-dc-ravens-fans-of-dc",
+    "name": "Ravens Fans of DC (Easy Tiger Tavern)",
+    "venue": "dc-easy-tiger-tavern",
+    "venueName": "Easy Tiger Tavern",
+    "city": "Washington",
+    "zone": "Adams Morgan",
+    "address": "1817 Columbia Rd NW, Washington, DC 20009",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 38.921944,
+    "lng": -77.043616,
+    "maps": "https://maps.google.com/?q=Easy+Tiger+Tavern+1817+Columbia+Rd+NW+Washington+DC",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Baltimore Ravens games",
+    "notes": "Ravens Fans of DC, Baltimore Ravens flock group in Washington, listed on the team's website. They meet at Easy Tiger Tavern in Adams Morgan.",
+    "notesEs": "Ravens Fans of DC, peña de los Baltimore Ravens en Washington que figura en la web del equipo. Se reúnen en Easy Tiger Tavern, en Adams Morgan.",
+    "source": "baltimoreravens.com (Find a Flock)",
+    "isPena": true,
+    "team": "Baltimore Ravens",
+    "community": false
+  },
+  {
+    "id": "potomac-quincys",
+    "name": "Quincy's Potomac Bar & Grille",
+    "venue": "potomac-quincys",
+    "venueName": "Quincy's Potomac Bar & Grille",
+    "city": "Potomac",
+    "zone": "Potomac Woods Plaza, MD",
+    "address": "1093 Seven Locks Road, Potomac, MD 20854",
+    "sports": [
+      "football",
+      "nfl",
+      "nba",
+      "ice hockey",
+      "ufc",
+      "boxing"
+    ],
+    "lat": 39.061638,
+    "lng": -77.159091,
+    "maps": "https://maps.google.com/?q=Quincy%27s+Potomac+Bar+%26+Grille+1093+Seven+Locks+Road+Potomac+MD",
+    "phone": "+1 240-500-3010",
+    "instagram": "@quincyspotomac",
+    "web": "https://www.quincyspotomac.com",
+    "tags": [
+      "football",
+      "nfl",
+      "nba",
+      "ice hockey",
+      "ufc",
+      "boxing",
+      "sports bar"
+    ],
+    "bestFor": "NFL games and European football",
+    "notes": "Locally owned sports bar in Potomac, Maryland, with about 40 TVs and a front patio. Shows NFL, NBA, MLB, NHL, college sports, European football, UFC and boxing.",
+    "notesEs": "Bar deportivo de dueños locales en Potomac (Maryland), con unas 40 pantallas y terraza. Ponen NFL, NBA, MLB, NHL, deporte universitario, fútbol europeo, UFC y boxeo.",
+    "source": "quincyspotomac.com; Instagram @quincyspotomac; citylifestyle.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dc-nanny-obriens",
+    "name": "Nanny O'Briens",
+    "venue": "dc-nanny-obriens",
+    "venueName": "Nanny O'Briens",
+    "city": "Washington",
+    "zone": "Cleveland Park",
+    "address": "3319 Connecticut Ave NW, Washington, DC 20008",
+    "sports": [
+      "nfl",
+      "football",
+      "rugby",
+      "ice hockey"
+    ],
+    "lat": 38.934114,
+    "lng": -77.0572132,
+    "maps": "https://maps.google.com/?q=Nanny+O'Briens+3319+Connecticut+Ave+NW+Washington+DC",
+    "phone": "+1 202-686-9189",
+    "instagram": "@nannyobriensdc",
+    "web": "https://www.nannyobriens.com",
+    "tags": [
+      "nfl",
+      "football",
+      "rugby",
+      "ice hockey",
+      "baseball",
+      "irish pub"
+    ],
+    "bestFor": "New York Giants games",
+    "notes": "Irish pub in Cleveland Park, a meeting place for New York Giants fans on NFL Sundays. Also shows Premier League, rugby, Capitals and Nationals games. Trivia on Tuesdays.",
+    "notesEs": "Pub irlandés de Cleveland Park, punto de encuentro de aficionados de los New York Giants los domingos de NFL. También ponen Premier League, rugby y partidos de los Capitals y los Nationals. Trivial los martes.",
+    "source": "Instagram @nannyobriensdc; washington.org; bardc.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dc-mission-navy-yard",
+    "name": "Mission Navy Yard",
+    "venue": "dc-mission-navy-yard",
+    "venueName": "Mission Navy Yard",
+    "city": "Washington",
+    "zone": "Navy Yard",
+    "address": "1221 Van St SE, Washington, DC 20003",
+    "sports": [
+      "nfl",
+      "nba",
+      "ice hockey"
+    ],
+    "lat": 38.87487,
+    "lng": -77.00835,
+    "maps": "https://maps.google.com/?q=Mission+Navy+Yard+1221+Van+St+SE+Washington+DC",
+    "phone": "+1 202-810-7010",
+    "instagram": "@missionnavyyard",
+    "web": "https://www.missionnavyyard.com/",
+    "tags": [
+      "nfl",
+      "nba",
+      "ice hockey",
+      "sports bar"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Two-story Tex-Mex bar across from Nationals Park and three blocks from Audi Field, with 21 TVs for NFL, NBA, hockey and baseball, four bars and outdoor balconies. Official watch bar for the Atlanta Falcons, the Carolina Panthers, Iowa and Texas A&M.",
+    "notesEs": "Bar tex-mex de dos plantas frente al Nationals Park y a tres manzanas del Audi Field, con 21 pantallas para NFL, NBA, hockey y béisbol, cuatro barras y balcones al aire libre. Bar oficial para ver a los Atlanta Falcons, los Carolina Panthers, Iowa y Texas A&M.",
+    "source": "missionnavyyard.com (Sports); washington.org (NFL bars guide); Instagram @missionnavyyard; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "falcons-dc-mission-navy-yard",
+    "name": "Atlanta Falcons watch bar (Mission Navy Yard)",
+    "venue": "dc-mission-navy-yard",
+    "venueName": "Mission Navy Yard",
+    "city": "Washington",
+    "zone": "Navy Yard",
+    "address": "1221 Van St SE, Washington, DC 20003",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 38.87487,
+    "lng": -77.00835,
+    "maps": "https://maps.google.com/?q=Mission+Navy+Yard+1221+Van+St+SE+Washington+DC",
+    "phone": "+1 202-810-7010",
+    "instagram": "@missionnavyyard",
+    "web": "https://www.missionnavyyard.com/",
+    "tags": [
+      "nfl",
+      "peña",
+      "official bar"
+    ],
+    "bestFor": "Atlanta Falcons games",
+    "notes": "Mission Navy Yard is an official Atlanta Falcons watch bar in Washington, DC.",
+    "notesEs": "Mission Navy Yard es bar oficial de los Atlanta Falcons en Washington.",
+    "source": "missionnavyyard.com (Sports); washington.org (NFL bars guide); Instagram @missionnavyyard; OpenStreetMap",
+    "isPena": true,
+    "team": "Atlanta Falcons",
+    "community": false
+  },
+  {
+    "id": "panthers-dc-mission-navy-yard",
+    "name": "Carolina Panthers watch bar (Mission Navy Yard)",
+    "venue": "dc-mission-navy-yard",
+    "venueName": "Mission Navy Yard",
+    "city": "Washington",
+    "zone": "Navy Yard",
+    "address": "1221 Van St SE, Washington, DC 20003",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 38.87487,
+    "lng": -77.00835,
+    "maps": "https://maps.google.com/?q=Mission+Navy+Yard+1221+Van+St+SE+Washington+DC",
+    "phone": "+1 202-810-7010",
+    "instagram": "@missionnavyyard",
+    "web": "https://www.missionnavyyard.com/",
+    "tags": [
+      "nfl",
+      "peña",
+      "official bar"
+    ],
+    "bestFor": "Carolina Panthers games",
+    "notes": "Mission Navy Yard is an official Carolina Panthers watch bar in Washington, DC.",
+    "notesEs": "Mission Navy Yard es bar oficial de los Carolina Panthers en Washington.",
+    "source": "missionnavyyard.com (Sports); washington.org (NFL bars guide); Instagram @missionnavyyard; OpenStreetMap",
+    "isPena": true,
+    "team": "Carolina Panthers",
+    "community": false
+  },
+  {
     "id": "leeds-dc-tallboy",
     "name": "Leeds United DMV (TallBoy)",
     "venue": "dc-tallboy-shaw",
