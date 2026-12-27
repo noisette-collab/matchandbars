@@ -11924,6 +11924,8 @@
   {
   "id": "arsenal-seattle",
   "name": "Cascadia Gooners",
+  "venue": "seattle-atlantic-crossing",
+  "venueName": "The Atlantic Crossing",
   "city": "Seattle",
   "zone": "USA",
   "address": "7200 Woodlawn Ave NE, Seattle, WA 98115",
@@ -11935,12 +11937,12 @@
   "bestFor": "Arsenal matches",
   "notes": "Official Cascadia Gooners (Seattle). Home pub is The Atlantic Crossing.",
   "notesEs": "Cascadia Gooners oficial (Seattle). Su pub es The Atlantic Crossing.",
-  "source": "Match & Bars supporters clubs",
+  "source": "Match & Bars supporters clubs; Instagram @cascadiagooners",
   "isPena": true,
   "team": "Arsenal",
   "community": true,
   "instagram": "@cascadiagooners",
-  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-27|Crystal Palace|Arsenal"]
 },
   {
   "id": "arsenal-seattle-machine-house",
