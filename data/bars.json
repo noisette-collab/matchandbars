@@ -50044,5 +50044,65 @@
     "confirmedMatches": [
       "2027-01-01|Cincinnati Bengals|Baltimore Ravens"
     ]
+  },
+  {
+    "id": "dc-easy-tiger-tavern",
+    "name": "Easy Tiger Tavern",
+    "venue": "dc-easy-tiger-tavern",
+    "venueName": "Easy Tiger Tavern",
+    "city": "Washington",
+    "zone": "Adams Morgan",
+    "address": "1817 Columbia Rd NW, Washington, DC 20009",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 38.921944,
+    "lng": -77.043616,
+    "maps": "https://maps.google.com/?q=Easy+Tiger+Tavern+1817+Columbia+Rd+NW+Washington+DC",
+    "instagram": "@easytigerdc",
+    "web": "https://www.easytigerdc.com",
+    "tags": [
+      "football",
+      "nfl",
+      "sports bar",
+      "tavern"
+    ],
+    "bestFor": "Arsenal matches and Baltimore Ravens games",
+    "notes": "Two-floor tavern in Adams Morgan. Shows every Arsenal match with sound on all its TVs, upstairs and downstairs, and is the meeting place of Ravens Fans of DC. No reservations: all tables are first come, first served.",
+    "notesEs": "Taberna de dos plantas en Adams Morgan. Ponen todos los partidos del Arsenal con sonido en todas sus pantallas, arriba y abajo, y es el punto de encuentro de Ravens Fans of DC. No admiten reservas: las mesas se ocupan por orden de llegada.",
+    "source": "Instagram @easytigerdc; easytigerdc.com; washington.org; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-27|Crystal Palace|Arsenal"
+    ]
+  },
+  {
+    "id": "ravens-dc-ravens-fans-of-dc",
+    "name": "Ravens Fans of DC (Easy Tiger Tavern)",
+    "venue": "dc-easy-tiger-tavern",
+    "venueName": "Easy Tiger Tavern",
+    "city": "Washington",
+    "zone": "Adams Morgan",
+    "address": "1817 Columbia Rd NW, Washington, DC 20009",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 38.921944,
+    "lng": -77.043616,
+    "maps": "https://maps.google.com/?q=Easy+Tiger+Tavern+1817+Columbia+Rd+NW+Washington+DC",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Baltimore Ravens games",
+    "notes": "Ravens Fans of DC, Baltimore Ravens flock group in Washington, listed on the team's website. They meet at Easy Tiger Tavern in Adams Morgan.",
+    "notesEs": "Ravens Fans of DC, peña de los Baltimore Ravens en Washington que figura en la web del equipo. Se reúnen en Easy Tiger Tavern, en Adams Morgan.",
+    "source": "baltimoreravens.com (Find a Flock)",
+    "isPena": true,
+    "team": "Baltimore Ravens",
+    "community": false
   }
 ]
