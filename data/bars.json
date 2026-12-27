@@ -49945,5 +49945,36 @@
     "confirmedMatches": [
       "2026-12-27|Baltimore Ravens|Cleveland Browns"
     ]
+  },
+  {
+    "id": "leeds-dc-tallboy",
+    "name": "Leeds United DMV (TallBoy)",
+    "venue": "dc-tallboy-shaw",
+    "venueName": "TallBoy",
+    "city": "Washington",
+    "zone": "Shaw",
+    "address": "TallBoy, 1239 9th St NW, Washington, DC 20001",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.906577,
+    "lng": -77.023705,
+    "maps": "https://maps.google.com/?q=TallBoy+1239+9th+St+NW+Washington+DC",
+    "phone": "+1 202-465-4822",
+    "instagram": "@tallboybar",
+    "web": "https://www.tallboybar.com",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "leeds united"
+    ],
+    "bestFor": "Leeds United matches",
+    "notes": "TallBoy is the Leeds United bar for the DMV area (DC, Maryland and Virginia). Neighborhood bar in Shaw with food and indoor and outdoor seating.",
+    "notesEs": "TallBoy es el bar del Leeds United en la zona DMV (Washington, Maryland y Virginia). Bar de barrio en Shaw, con cocina, interior y terraza.",
+    "source": "Instagram @tallboybar; tallboybar.com; OpenStreetMap",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false
   }
 ]
