@@ -49947,6 +49947,71 @@
     ]
   },
   {
+    "id": "atlanta-brewhouse-cafe-sodo",
+    "name": "Brewhouse Cafe SoDo",
+    "venue": "atlanta-brewhouse-cafe-sodo",
+    "venueName": "Brewhouse Cafe SoDo",
+    "city": "Atlanta",
+    "zone": "South Downtown",
+    "address": "91 Broad St SW, Atlanta, GA 30303",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 33.7521217,
+    "lng": -84.3932146,
+    "maps": "https://maps.google.com/?q=Brewhouse+Cafe+91+Broad+St+SW+Atlanta+GA+30303",
+    "phone": "+1 470-777-8121",
+    "instagram": "@thebrewhousecafesodo",
+    "web": "https://www.brewhousecafe.com",
+    "tags": [
+      "football",
+      "nfl",
+      "soccer bar",
+      "sports bar",
+      "outdoor seating"
+    ],
+    "bestFor": "Premier League, NFL and college football",
+    "notes": "Second Brewhouse Cafe, open since June 2026 in South Downtown, near Mercedes-Benz Stadium. The original in Little Five Points (1997) was voted America's best soccer bar by Men in Blazers. Shows soccer, NFL and college football, and opens early on weekends for the Premier League.",
+    "notesEs": "Segundo Brewhouse Cafe, abierto desde junio de 2026 en South Downtown, cerca del Mercedes-Benz Stadium. El original, en Little Five Points (1997), fue elegido mejor bar de fútbol de Estados Unidos por Men in Blazers. Ponen fútbol, NFL y fútbol americano universitario, y los fines de semana abren temprano para la Premier League.",
+    "source": "Instagram @thebrewhousecafesodo; brewhousecafe.com; downtownatl.com; discoveratlanta.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers",
+      "2026-12-27|Kansas City Chiefs|San Francisco 49ers"
+    ]
+  },
+  {
+    "id": "barca-south-downtown-cules-brewhouse",
+    "name": "South Downtown Culés (Brewhouse Cafe SoDo)",
+    "venue": "atlanta-brewhouse-cafe-sodo",
+    "venueName": "Brewhouse Cafe SoDo",
+    "city": "Atlanta",
+    "zone": "South Downtown",
+    "address": "Brewhouse Cafe SoDo, 91 Broad St SW, Atlanta, GA 30303",
+    "sports": [
+      "football"
+    ],
+    "lat": 33.7521217,
+    "lng": -84.3932146,
+    "maps": "https://maps.google.com/?q=Brewhouse+Cafe+91+Broad+St+SW+Atlanta+GA+30303",
+    "instagram": "@southdowntowncules",
+    "web": "https://southdowntowncules.com",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Barcelona matches",
+    "notes": "South Downtown Culés, independent FC Barcelona supporters group in Atlanta. They meet at Brewhouse Cafe SoDo, with doors opening 30 minutes before kick-off.",
+    "notesEs": "South Downtown Culés, peña independiente del FC Barcelona en Atlanta. Se reúnen en Brewhouse Cafe SoDo, que abre puertas 30 minutos antes del partido.",
+    "source": "southdowntowncules.com",
+    "isPena": true,
+    "team": "Barcelona",
+    "community": false
+  },
+  {
     "id": "dc-easy-tiger-tavern",
     "name": "Easy Tiger Tavern",
     "venue": "dc-easy-tiger-tavern",
