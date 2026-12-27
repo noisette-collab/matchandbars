@@ -49627,5 +49627,74 @@
     "source": "exploreparkcounty.com; coloradobrewerylist.com; OpenStreetMap",
     "isPena": false,
     "community": false
+  },
+  {
+    "id": "durham-bull-mccabes",
+    "name": "Bull McCabe's Irish Pub",
+    "venue": "durham-bull-mccabes",
+    "venueName": "Bull McCabe's Irish Pub",
+    "city": "Durham",
+    "zone": "North Carolina",
+    "address": "427 W Main St, Durham, NC 27701",
+    "sports": [
+      "football",
+      "nfl",
+      "rugby",
+      "ice hockey"
+    ],
+    "lat": 35.997259,
+    "lng": -78.905035,
+    "maps": "https://maps.google.com/?q=Bull+McCabe%27s+Irish+Pub+427+W+Main+St+Durham+NC",
+    "phone": "+1 919-682-3061",
+    "instagram": "@bullmccabesdnc",
+    "web": "https://www.bullmccabesirishpub.com",
+    "tags": [
+      "football",
+      "nfl",
+      "ice hockey",
+      "rugby",
+      "irish pub",
+      "sports bar",
+      "outdoor seating"
+    ],
+    "bestFor": "Arsenal matches, NFL and Carolina Hurricanes",
+    "notes": "Irish pub and sports bar with a big patio and the TanDurm Kitchen. Shows every Arsenal match with sound, plus NFL Sunday Ticket, Six Nations rugby and the Carolina Hurricanes. Opens early on request for other Premier League clubs. Home of the Bull City Gooners.",
+    "notesEs": "Pub irlandés y bar deportivo con una gran terraza y la cocina de TanDurm Kitchen. Ponen todos los partidos del Arsenal con sonido, además de la NFL (Sunday Ticket), el Seis Naciones de rugby y los Carolina Hurricanes. Abren antes a petición para otros equipos de la Premier. Sede de los Bull City Gooners.",
+    "source": "Instagram @bullmccabesdnc; bullmccabesirishpub.com; premierleague.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-27|Crystal Palace|Arsenal"
+    ]
+  },
+  {
+    "id": "arsenal-durham-bull-city-gooners",
+    "name": "Bull City Gooners (Bull McCabe's)",
+    "venue": "durham-bull-mccabes",
+    "venueName": "Bull McCabe's Irish Pub",
+    "city": "Durham",
+    "zone": "North Carolina",
+    "address": "427 W Main St, Durham, NC 27701",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.997259,
+    "lng": -78.905035,
+    "maps": "https://maps.google.com/?q=Bull+McCabe%27s+Irish+Pub+427+W+Main+St+Durham+NC",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Bull City Gooners, Arsenal America branch in Durham (North Carolina). They watch the matches at Bull McCabe's, which shows every Arsenal match with sound.",
+    "notesEs": "Bull City Gooners, peña del Arsenal en Durham (Carolina del Norte), sección de Arsenal America. Ven los partidos en Bull McCabe's, que pone todos los del Arsenal con sonido.",
+    "source": "arsenalamerica.com; bullmccabesirishpub.com",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-27|Crystal Palace|Arsenal"
+    ]
   }
 ]
