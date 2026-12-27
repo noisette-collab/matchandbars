@@ -2087,7 +2087,8 @@
     "city": "London",
     "page": "coventry-vs-chelsea-in-london.html",
     "venues": 9,
-    "confirmed": 9
+    "confirmed": 9,
+    "noindex": true
   },
   {
     "match": "2026-12-27|Coventry|Chelsea",
@@ -2306,8 +2307,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "manchester-united-vs-nottingham-forest-in-london.html",
-    "venues": 9,
-    "confirmed": 9
+    "venues": 10,
+    "confirmed": 10
   },
   {
     "match": "2026-12-27|Manchester United|Nottingham Forest",
@@ -3154,8 +3155,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "crystal-palace-vs-arsenal-in-london.html",
-    "venues": 14,
-    "confirmed": 9
+    "venues": 15,
+    "confirmed": 10
   },
   {
     "match": "2026-12-27|Crystal Palace|Arsenal",
