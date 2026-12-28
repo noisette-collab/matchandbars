@@ -169,7 +169,7 @@ def guess_year(month, day, today):
 
 def day_heading(line, today):
     low = line.lower()
-    m = re.match(r"^(?:%s),?\s+(?:(\d{1,2})(?:st|nd|rd|th|\.)?\s+%s|%s\s+(\d{1,2})(?:st|nd|rd|th)?)\s*:?$"
+    m = re.match(r"^(?:%s),?\s+(?:(\d{1,2})(?:st|nd|rd|th|\.)?\s+%s|%s\s+(\d{1,2})(?:\s?(?:st|nd|rd|th))?)\s*:?$"
                  % (WEEKDAYS, MONTH_RE, MONTH_RE), low)
     if not m:
         return None
