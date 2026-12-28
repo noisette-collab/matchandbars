@@ -525,6 +525,35 @@
       ]
     },
     {
+      "name": "College Football Playoff",
+      "matches": [
+        {
+          "home": "Utah Utes",
+          "away": "Miami Hurricanes",
+          "date": "2026-12-31",
+          "time": "00:30"
+        },
+        {
+          "home": "Notre Dame Fighting Irish",
+          "away": "Iowa Hawkeyes",
+          "date": "2027-01-01",
+          "time": "17:00"
+        },
+        {
+          "home": "Georgia Bulldogs",
+          "away": "BYU Cougars",
+          "date": "2027-01-01",
+          "time": "21:00"
+        },
+        {
+          "home": "Wake Forest Demon Deacons",
+          "away": "Texas Longhorns",
+          "date": "2027-01-02",
+          "time": "01:00"
+        }
+      ]
+    },
+    {
       "name": "Champions League",
       "matches": []
     },

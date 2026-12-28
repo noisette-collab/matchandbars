@@ -39,6 +39,8 @@ MIN_VENUES = 2
 MIN_INDEX_VENUES = 5  # with 3, 85 match pages filled the sitemap and Google had not crawled or shown any (Search Console, Dec 2026)
 MIN_CONFIRMED_BIG = 2
 MAX_OTHERS = 12
+# Shown in the fixtures and on the map only: about 150 Dave & Buster's list these games, which would create a page per city
+NO_MATCH_PAGES = {"College Football Playoff"}
 
 # Names in data/fixtures.json -> names used in data/bars.json (same as normalizeTeamName() in index.html)
 ALIASES = {
@@ -182,6 +184,8 @@ def all_matches(fixtures):
 
 def is_big(m, confirmed_count):
     h, a = norm(m["home"]), norm(m["away"])
+    if m.get("competition") in NO_MATCH_PAGES:
+        return False
     if m.get("competition") == "NFL":
         return confirmed_count >= MIN_CONFIRMED_BIG
     return ((h in TOP and a in TOP) or frozenset((h, a)) in DERBIES
