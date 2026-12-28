@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bares deportivos en Galway: dónde ver el partido | Match &amp; Bars</title>
+  <meta name="description" content="Dónde ver fútbol, rugby y deportes gaélicos en Galway: pubs en Eyre Square, Prospect Hill, Shop Street, Eglinton Street, Woodquay y el West End." />
+  <link rel="canonical" href="https://www.matchandbars.com/es/galway" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/galway" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/galway" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/galway" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bares deportivos en Galway: dónde ver el partido | Match &amp; Bars" />
+  <meta property="og:description" content="Dónde ver fútbol, rugby y deportes gaélicos en Galway: pubs en Eyre Square, Prospect Hill, Shop Street, Eglinton Street, Woodquay y el West End." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/galway" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <script src="/consent.js" defer></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/es"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continente">
+              <label><input type="radio" name="menu-continent" value="all" checked />Todas (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europa (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />América (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europa</p>
+              <div class="cont-list">
+                <a href="/es/amsterdam">Ámsterdam</a>
+                <a href="/es/athens">Atenas</a>
+                <a href="/es/barcelona">Barcelona</a>
+                <a href="/es/benidorm">Benidorm</a>
+                <a href="/es/berlin">Berlín</a>
+                <a href="/es/bilbao">Bilbao</a>
+                <a href="/es/brussels">Bruselas</a>
+                <a href="/es/budapest">Budapest</a>
+                <a href="/es/cardiff">Cardiff</a>
+                <a href="/es/cluj-napoca">Cluj-Napoca</a>
+                <a href="/es/copenhagen">Copenhague</a>
+                <a href="/es/cork">Cork</a>
+                <a href="/es/krakow">Cracovia</a>
+                <a href="/es/dublin">Dublín</a>
+                <a href="/es/istanbul">Estambul</a>
+                <a href="/es/stockholm">Estocolmo</a>
+                <a href="/es/galway">Galway</a>
+                <a href="/es/lisbon">Lisboa</a>
+                <a href="/es/ljubljana">Liubliana</a>
+                <a href="/es/liverpool-city">Liverpool</a>
+                <a href="/es/london">Londres</a>
+                <a href="/es/luxembourg">Luxemburgo</a>
+                <a href="/es/madrid">Madrid</a>
+                <a href="/es/manchester">Manchester</a>
+                <a href="/es/milan">Milán</a>
+                <a href="/es/munich">Múnich</a>
+                <a href="/es/oslo">Oslo</a>
+                <a href="/es/paris">París</a>
+                <a href="/es/prague">Praga</a>
+                <a href="/es/rome">Roma</a>
+                <a href="/es/tampere">Tampere</a>
+                <a href="/es/tilburg">Tilburg</a>
+                <a href="/es/zurich">Zúrich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">América</p>
+              <div class="cont-list">
+                <a href="/es/boston">Boston</a>
+                <a href="/es/charlotte">Charlotte</a>
+                <a href="/es/mexico-city">Ciudad de México</a>
+                <a href="/es/philadelphia">Filadelfia</a>
+                <a href="/es/los-angeles">Los Ángeles</a>
+                <a href="/es/new-york">Nueva York</a>
+                <a href="/es/pittsburgh">Pittsburgh</a>
+                <a href="/es/providence">Providence</a>
+                <a href="/es/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/es/tokyo">Tokio</a>
+              </div>
+            </div>
+            <p class="city-note">Estas son las ciudades con guía propia: cada una tiene en nuestro mapa al menos 15 locales para ver el fútbol y otros deportes. <a href="/es">Ver todas las ciudades en el mapa</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competición">
+              <label><input type="radio" name="menu-league" value="all" checked />Todos (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Liga argentina (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/es/atletico">Atlético Madrid</a>
+                <a href="/es/barca">Barça</a>
+                <a href="/es/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/es/arsenal">Arsenal</a>
+                <a href="/es/chelsea">Chelsea</a>
+                <a href="/es/everton">Everton</a>
+                <a href="/es/leeds">Leeds United</a>
+                <a href="/es/liverpool">Liverpool</a>
+                <a href="/es/manchester-city">Manchester City</a>
+                <a href="/es/manutd">Manchester United</a>
+                <a href="/es/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/es/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Liga argentina</p>
+              <div class="cont-list">
+                <a href="/es/boca">Boca Juniors</a>
+                <a href="/es/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/es/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/galway" hreflang="en" lang="en">EN</a><a href="/es/galway" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Bares deportivos en Galway</h1><p class="lead">Dónde ver la Premier League, a Connacht Rugby y los deportes gaélicos</p><p><a class="maps" href="/es?city=Galway" style="color:white;border-color:white;">Abrir Galway en el mapa</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>En resumen:</strong> Match &amp; Bars recoge 15 locales para ver deporte en directo en Galway: 14 bares deportivos y 1 sede de peñas. En el mapa, todos salen en azul hasta que eliges un partido: entonces las peñas de los dos equipos y los bares que lo han confirmado se ponen en verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).</p>
+    <a class="map-cta" href="/es?city=Galway" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Elige un partido y mira quién lo pone en Galway</strong><small>Mapa interactivo: elige un partido y los locales confirmados se ponen en verde</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Dónde ver el partido en Galway, zona por zona</h2>
+      <p>Galway es una ciudad de pubs, y casi todos los de esta página caben en un paseo de quince minutos desde Eyre Square hasta el otro lado del río Corrib. En los días grandes de deportes gaélicos y rugby se llenan pronto.</p>
+      <ul>
+        <li><strong>Eyre Square y Prospect Hill:</strong> The Skeff, O'Connell's y An Púcán alrededor de la plaza, y Screene's y The Western Bar, el pub de los aficionados del Manchester City, en Prospect Hill.</li>
+        <li><strong>Shop Street y High Street:</strong> Taaffes y The Kings Head en el eje peatonal principal, con The Dáil Bar justo detrás, en Middle Street.</li>
+        <li><strong>Eglinton Street y Woodquay:</strong> The Cellar y Blake's Corner Bar, McGinn's Hop House y, en Upper Abbeygate Street, Sally Longs.</li>
+        <li><strong>West End:</strong> Massimo en William Street West y Taylor's Bar en Upper Dominick Street, al otro lado del río.</li>
+        <li><strong>Knocknacarra:</strong> Tom Sheridan's en Clybaun Road, hacia Salthill y el oeste.</li>
+      </ul>
+      <p>El mapa y la lista muestran todos los bares deportivos y peñas que tenemos en la ciudad, los más cercanos primero si compartes tu ubicación. Elige un partido y los locales confirmados se ponen en verde: las peñas de los dos equipos y los bares que lo anuncian. Los que salen en gris aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars en Galway</strong> (datos del <time datetime="2026-12-28">28 dic 2026</time>): 15 locales · 1 peñas. Esta jornada (<time datetime="2026-12-28">lun 28</time> – <time datetime="2026-12-31">jue 31 dic</time>): 1 locales confirmados en verde para al menos uno de sus 12 partidos.</p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Galway">
+    <div class="section-head"><h2>Todos los bares deportivos y peñas de Galway</h2><p>15</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="galway-sally-longs">
+      <div class="mab-head"><h3>Sally Longs</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">33 Abbeygate Street Upper, Galway, H91 F2RV · <a class="mab-maplink" href="https://maps.google.com/?q=Sally+Longs+33+Abbeygate+Street+Upper%2C+Galway%2C+H91+F2RV" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-sally-longs">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-blakes-corner-bar">
+      <div class="mab-head"><h3>Blake&#x27;s Corner Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">25 Eglinton Street, Galway, H91 VY1F <span class="mab-approx">(ubicación aproximada)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Blake%27s+Corner+Bar+25+Eglinton+Street%2C+Galway%2C+H91+VY1F" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-blakes-corner-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-the-cellar">
+      <div class="mab-head"><h3>The Cellar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Eglinton Street, Galway, H91 D278 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Cellar+Eglinton+Street%2C+Galway%2C+H91+D278" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-the-cellar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-taaffes-bar">
+      <div class="mab-head"><h3>Taaffes Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Shop Street, Galway, H91 WF20 <span class="mab-approx">(ubicación aproximada)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Taaffes+Bar+Shop+Street%2C+Galway%2C+H91+WF20" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-taaffes-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-the-skeff">
+      <div class="mab-head"><h3>The Skeff</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Eyre Square, Galway, H91 CFX5 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Skeff+Eyre+Square%2C+Galway%2C+H91+CFX5" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-the-skeff">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-mcginns-hop-house">
+      <div class="mab-head"><h3>McGinn&#x27;s Hop House</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">19 Woodquay, Galway, H91 AW2P · <a class="mab-maplink" href="https://maps.google.com/?q=McGinn%27s+Hop+House+19+Woodquay%2C+Galway%2C+H91+AW2P" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-mcginns-hop-house">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-the-kings-head">
+      <div class="mab-head"><h3>The Kings Head</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">15 High Street, Galway, H91 AY6P · <a class="mab-maplink" href="https://maps.google.com/?q=The+Kings+Head+15+High+Street%2C+Galway%2C+H91+AY6P" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-the-kings-head">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-the-dail-bar">
+      <div class="mab-head"><h3>The Dáil Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">42-44 Middle Street, Galway, H91 R8W3 · <a class="mab-maplink" href="https://maps.google.com/?q=The+D%C3%A1il+Bar+42-44+Middle+Street%2C+Galway%2C+H91+R8W3" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-the-dail-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-screenes-on-the-square">
+      <div class="mab-head"><h3>Screene&#x27;s on the Square</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">9-11 Prospect Hill, Galway, H91 VK27 · <a class="mab-maplink" href="https://maps.google.com/?q=Screene%27s+on+the+Square+9-11+Prospect+Hill%2C+Galway%2C+H91+VK27" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-screenes-on-the-square">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-oconnells-bar">
+      <div class="mab-head"><h3>O&#x27;Connell&#x27;s Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">8 Eyre Square, Galway, H91 FT22 · <a class="mab-maplink" href="https://maps.google.com/?q=O%27Connell%27s+Bar+8+Eyre+Square%2C+Galway%2C+H91+FT22" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-oconnells-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-an-pucan">
+      <div class="mab-head"><h3>An Púcán</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">11 Forster Street, Galway, H91 P65D · <a class="mab-maplink" href="https://maps.google.com/?q=An+P%C3%BAc%C3%A1n+11+Forster+Street%2C+Galway%2C+H91+P65D" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-an-pucan">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-taylors-bar">
+      <div class="mab-head"><h3>Taylor&#x27;s Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">7 Dominick Street Upper, Galway, H91 RP48 · <a class="mab-maplink" href="https://maps.google.com/?q=Taylor%27s+Bar+7+Dominick+Street+Upper%2C+Galway%2C+H91+RP48" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-taylors-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-massimo-bar">
+      <div class="mab-head"><h3>Massimo Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">10 William Street West, Galway, H91 C2X3 · <a class="mab-maplink" href="https://maps.google.com/?q=Massimo+Bar+10+William+Street+West%2C+Galway%2C+H91+C2X3" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-massimo-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="galway-tom-sheridans">
+      <div class="mab-head"><h3>Tom Sheridan&#x27;s</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Clybaun Road Lower, Galway, H91 H027 · <a class="mab-maplink" href="https://maps.google.com/?q=Tom+Sheridan%27s+Clybaun+Road+Lower%2C+Galway%2C+H91+H027" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=galway-tom-sheridans">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="city-galway">
+      <div class="mab-head"><h3>Manchester City OSC Galway (The Western Bar)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">33 Prospect Hill, Eyre Square, Galway, H91 Y3FA, Ireland · <a class="mab-maplink" href="https://maps.google.com/?q=The+Western+Bar+33+Prospect+Hill+Galway" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/manchester-city">Manchester City</a></p>
+      <p class="mab-note">Punto de encuentro de la sección oficial OSC Galway junto a Eyre Square.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=city-galway">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <p>Dónde ver a tu equipo en Galway: <a href="/es/manchester-city-in-galway">Manchester City</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bares deportivos en Galway", "description": "Match & Bars en Galway (datos del 28 dic 2026): 15 locales · 1 peñas. Esta jornada (lun 28 – jue 31 dic): 1 locales confirmados en verde para al menos uno de sus 12 partidos.", "numberOfItems": 15, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Sally Longs", "address": {"@type": "PostalAddress", "streetAddress": "33 Abbeygate Street Upper, Galway, H91 F2RV", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.274037, "longitude": -9.053626}, "hasMap": "https://maps.google.com/?q=Sally+Longs+33+Abbeygate+Street+Upper%2C+Galway%2C+H91+F2RV"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Blake's Corner Bar", "address": {"@type": "PostalAddress", "streetAddress": "25 Eglinton Street, Galway, H91 VY1F", "addressLocality": "Galway"}, "hasMap": "https://maps.google.com/?q=Blake%27s+Corner+Bar+25+Eglinton+Street%2C+Galway%2C+H91+VY1F"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "The Cellar", "address": {"@type": "PostalAddress", "streetAddress": "Eglinton Street, Galway, H91 D278", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.27418, "longitude": -9.051481}, "hasMap": "https://maps.google.com/?q=The+Cellar+Eglinton+Street%2C+Galway%2C+H91+D278"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Taaffes Bar", "address": {"@type": "PostalAddress", "streetAddress": "Shop Street, Galway, H91 WF20", "addressLocality": "Galway"}, "hasMap": "https://maps.google.com/?q=Taaffes+Bar+Shop+Street%2C+Galway%2C+H91+WF20"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "The Skeff", "address": {"@type": "PostalAddress", "streetAddress": "Eyre Square, Galway, H91 CFX5", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.274128, "longitude": -9.050001}, "hasMap": "https://maps.google.com/?q=The+Skeff+Eyre+Square%2C+Galway%2C+H91+CFX5"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "McGinn's Hop House", "address": {"@type": "PostalAddress", "streetAddress": "19 Woodquay, Galway, H91 AW2P", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.275915, "longitude": -9.052919}, "hasMap": "https://maps.google.com/?q=McGinn%27s+Hop+House+19+Woodquay%2C+Galway%2C+H91+AW2P"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "The Kings Head", "address": {"@type": "PostalAddress", "streetAddress": "15 High Street, Galway, H91 AY6P", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.272134, "longitude": -9.053302}, "hasMap": "https://maps.google.com/?q=The+Kings+Head+15+High+Street%2C+Galway%2C+H91+AY6P"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "The Dáil Bar", "address": {"@type": "PostalAddress", "streetAddress": "42-44 Middle Street, Galway, H91 R8W3", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.271425, "longitude": -9.053432}, "hasMap": "https://maps.google.com/?q=The+D%C3%A1il+Bar+42-44+Middle+Street%2C+Galway%2C+H91+R8W3"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Screene's on the Square", "address": {"@type": "PostalAddress", "streetAddress": "9-11 Prospect Hill, Galway, H91 VK27", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.275554, "longitude": -9.048952}, "hasMap": "https://maps.google.com/?q=Screene%27s+on+the+Square+9-11+Prospect+Hill%2C+Galway%2C+H91+VK27"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "O'Connell's Bar", "address": {"@type": "PostalAddress", "streetAddress": "8 Eyre Square, Galway, H91 FT22", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.274593, "longitude": -9.048322}, "hasMap": "https://maps.google.com/?q=O%27Connell%27s+Bar+8+Eyre+Square%2C+Galway%2C+H91+FT22"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "An Púcán", "address": {"@type": "PostalAddress", "streetAddress": "11 Forster Street, Galway, H91 P65D", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.274508, "longitude": -9.047454}, "hasMap": "https://maps.google.com/?q=An+P%C3%BAc%C3%A1n+11+Forster+Street%2C+Galway%2C+H91+P65D"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Taylor's Bar", "address": {"@type": "PostalAddress", "streetAddress": "7 Dominick Street Upper, Galway, H91 RP48", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.270161, "longitude": -9.05834}, "hasMap": "https://maps.google.com/?q=Taylor%27s+Bar+7+Dominick+Street+Upper%2C+Galway%2C+H91+RP48"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Massimo Bar", "address": {"@type": "PostalAddress", "streetAddress": "10 William Street West, Galway, H91 C2X3", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.269988, "longitude": -9.059917}, "hasMap": "https://maps.google.com/?q=Massimo+Bar+10+William+Street+West%2C+Galway%2C+H91+C2X3"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "Tom Sheridan's", "address": {"@type": "PostalAddress", "streetAddress": "Clybaun Road Lower, Galway, H91 H027", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.267728, "longitude": -9.105624}, "hasMap": "https://maps.google.com/?q=Tom+Sheridan%27s+Clybaun+Road+Lower%2C+Galway%2C+H91+H027"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Manchester City OSC Galway (The Western Bar)", "address": {"@type": "PostalAddress", "streetAddress": "33 Prospect Hill, Eyre Square, Galway, H91 Y3FA, Ireland", "addressLocality": "Galway"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.2764, "longitude": -9.0479}, "hasMap": "https://maps.google.com/?q=The+Western+Bar+33+Prospect+Hill+Galway"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Bares deportivos de Galway: guía rápida</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Barrio</th><th>Deportes / ambiente</th><th>Ideal para</th></tr></thead><tbody><tr><td>Manchester City OSC Galway (The Western Bar)</td><td>33 Prospect Hill</td><td>Fútbol · aficionados del Manchester City</td><td>Partidos del Manchester City</td></tr><tr><td>Sally Longs</td><td>33 Abbeygate Street Upper</td><td>Fútbol</td><td>Partidos del football</td></tr><tr><td>Blake&#x27;s Corner Bar</td><td>25 Eglinton Street</td><td>Fútbol</td><td>Partidos del football</td></tr><tr><td>The Cellar</td><td>Eglinton Street</td><td>Fútbol</td><td>Partidos del football</td></tr><tr><td>Taaffes Bar</td><td>Shop Street</td><td>Fútbol</td><td>Partidos del football</td></tr><tr><td>The Skeff</td><td>Eyre Square</td><td>Fútbol</td><td>Partidos del football</td></tr><tr><td>McGinn&#x27;s Hop House</td><td>19 Woodquay</td><td>Fútbol</td><td>Partidos del football</td></tr><tr><td>The Kings Head</td><td>15 High Street</td><td>Fútbol</td><td>Partidos del football</td></tr><tr><td>The Dáil Bar</td><td>42-44 Middle Street</td><td>Fútbol</td><td>Partidos del football</td></tr><tr><td>Screene&#x27;s on the Square</td><td>9-11 Prospect Hill</td><td>Fútbol</td><td>Partidos del football</td></tr></tbody></table></div>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántos bares deportivos de Galway hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 15 locales en Galway: 14 bares deportivos y 1 sede de peñas (1 peña o supporters club en total).</p>
+    <h3>¿Qué equipos tienen peña en Galway?</h3>
+    <p>En Galway hay peñas y supporters clubs de Manchester City (1). Cada una se reúne en un bar para ver los partidos.</p>
+    <h3>¿Qué significan los colores verde, azul y gris del mapa?</h3>
+    <p>Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match &amp; Bars y las confirmaciones semanales que revisa Match &amp; Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    <h3>¿De dónde salen las direcciones?</h3>
+    <p>De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada».</p>
+    <h3>¿Cómo puede un bar aparecer o confirmar sus partidos?</h3>
+    <p>Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos bares deportivos de Galway hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 15 locales en Galway: 14 bares deportivos y 1 sede de peñas (1 peña o supporters club en total)."}}, {"@type": "Question", "name": "¿Qué equipos tienen peña en Galway?", "acceptedAnswer": {"@type": "Answer", "text": "En Galway hay peñas y supporters clubs de Manchester City (1). Cada una se reúne en un bar para ver los partidos."}}, {"@type": "Question", "name": "¿Qué significan los colores verde, azul y gris del mapa?", "acceptedAnswer": {"@type": "Answer", "text": "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."}}, {"@type": "Question", "name": "¿De dónde salen las direcciones?", "acceptedAnswer": {"@type": "Answer", "text": "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."}}, {"@type": "Question", "name": "¿Cómo puede un bar aparecer o confirmar sus partidos?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="/es/amsterdam">Ámsterdam</a> · <a href="/es/athens">Atenas</a> · <a href="/es/barcelona">Barcelona</a> · <a href="/es/benidorm">Benidorm</a> · <a href="/es/berlin">Berlín</a> · <a href="/es/bilbao">Bilbao</a> · <a href="/es/boston">Boston</a> · <a href="/es/brussels">Bruselas</a> · <a href="/es/budapest">Budapest</a> · <a href="/es/cardiff">Cardiff</a> · <a href="/es/charlotte">Charlotte</a> · <a href="/es/mexico-city">Ciudad de México</a> · <a href="/es/cluj-napoca">Cluj-Napoca</a> · <a href="/es/copenhagen">Copenhague</a> · <a href="/es/cork">Cork</a> · <a href="/es/krakow">Cracovia</a> · <a href="/es/dublin">Dublín</a> · <a href="/es/istanbul">Estambul</a> · <a href="/es/stockholm">Estocolmo</a> · <a href="/es/philadelphia">Filadelfia</a> · <a href="/es/galway">Galway</a> · <a href="/es/lisbon">Lisboa</a> · <a href="/es/ljubljana">Liubliana</a> · <a href="/es/liverpool-city">Liverpool</a> · <a href="/es/london">Londres</a> · <a href="/es/los-angeles">Los Ángeles</a> · <a href="/es/luxembourg">Luxemburgo</a> · <a href="/es/madrid">Madrid</a> · <a href="/es/manchester">Manchester</a> · <a href="/es/milan">Milán</a> · <a href="/es/munich">Múnich</a> · <a href="/es/new-york">Nueva York</a> · <a href="/es/oslo">Oslo</a> · <a href="/es/paris">París</a> · <a href="/es/pittsburgh">Pittsburgh</a> · <a href="/es/prague">Praga</a> · <a href="/es/providence">Providence</a> · <a href="/es/rome">Roma</a> · <a href="/es/tampere">Tampere</a> · <a href="/es/tilburg">Tilburg</a> · <a href="/es/tokyo">Tokio</a> · <a href="/es/washington">Washington</a> · <a href="/es/zurich">Zúrich</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="/es/barca">FC Barcelona</a> · <a href="/es/atletico">Atlético de Madrid</a> · <a href="/es/realmadrid">Real Madrid</a> · <a href="/es/boca">Boca Juniors</a> · <a href="/es/river">River Plate</a> · <a href="/es/liverpool">Liverpool FC</a> · <a href="/es/manutd">Manchester United</a> · <a href="/es/bayern">Bayern Munich</a> · <a href="/es/arsenal">Arsenal</a> · <a href="/es/everton">Everton</a> · <a href="/es/manchester-city">Manchester City</a> · <a href="/es/chelsea">Chelsea</a> · <a href="/es/tottenham">Tottenham</a> · <a href="/es/leeds">Leeds United</a> · <a href="/es/49ers">San Francisco 49ers</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="/es/realmadrid-in-madrid">Real Madrid en Madrid</a> · <a href="/es/barca-in-barcelona">FC Barcelona en Barcelona</a> · <a href="/es/atletico-in-london">Atlético de Madrid en Londres</a> · <a href="/es/atletico-in-madrid">Atlético de Madrid en Madrid</a> · <a href="/es/atletico-in-paris">Atlético de Madrid en París</a> · <a href="/es/arsenal-in-london">Arsenal en Londres</a> · <a href="/es/everton-in-liverpool">Everton en Liverpool</a> · <a href="/es/liverpool-in-liverpool">Liverpool FC en Liverpool</a> · <a href="/es/barca-in-london">FC Barcelona en Londres</a> · <a href="/es/liverpool-in-new-york">Liverpool FC en Nueva York</a> · <a href="/es/liverpool-in-paris">Liverpool FC en París</a> · <a href="/es/arsenal-in-chicago">Arsenal en Chicago</a></p>
+      <p><strong>Guías:</strong> <a href="/es/fixtures">Partidos de esta semana</a> · <a href="/es/this-week">Los grandes partidos de la semana</a> · <a href="/es/nfl-spain">NFL en España</a> · <a href="/es/nfl-france">NFL en Francia</a> · <a href="/es/nfl-germany">NFL en Alemania</a> · <a href="/es/nfl-italy">NFL en Italia</a> · <a href="/es/laliga-china">LaLiga en China</a> · <a href="/es/india">Fútbol en la India</a></p>
+      <p><a href="/es/legal">Aviso legal, privacidad y cookies</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

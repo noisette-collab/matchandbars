@@ -33,7 +33,7 @@ a { color: inherit; }
 .team-menu a:hover { background: #222; }
 /* City and team menus and home explorer: filter by continent or league (radio buttons, no JavaScript) + alphabetical lists.
    Written by tools/prerender_places.py */
-.team-menu.city-menu { left: auto; right: -70px; width: 440px; padding: 14px; white-space: normal; }
+.team-menu.city-menu { left: auto; right: -70px; width: 440px; padding: 14px; white-space: normal; max-height: calc(100vh - 66px); overflow-y: auto; overscroll-behavior: contain; }
 .cont-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; padding: 0; border: 0; }
 .cont-tabs label { position: relative; display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; font-size: .9rem; font-weight: 600; cursor: pointer; }
 .cont-tabs input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }

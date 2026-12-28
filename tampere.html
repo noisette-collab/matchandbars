@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports Bars in Tampere: Where to Watch the Match | Match & Bars</title>
+  <meta name="description" content="Where to watch ice hockey and football in Tampere: sports bars and pubs by the Nokia Arena, around the station, in Ratina and on Hämeenkatu." />
+  <link rel="canonical" href="https://www.matchandbars.com/tampere" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/tampere" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/tampere" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/tampere" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sports Bars in Tampere: Where to Watch the Match | Match &amp; Bars" />
+  <meta property="og:description" content="Where to watch ice hockey and football in Tampere: sports bars and pubs by the Nokia Arena, around the station, in Ratina and on Hämeenkatu." />
+  <meta property="og:url" content="https://www.matchandbars.com/tampere" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <script src="/consent.js" defer></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/for-bars">Got a bar?</a>
+        <a href="/">Directory</a>
+        <a href="/fixtures">Fixtures</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Cities ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/athens">Athens</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/benidorm">Benidorm</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/budapest">Budapest</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cluj-napoca">Cluj-Napoca</a>
+                <a href="/copenhagen">Copenhagen</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/galway">Galway</a>
+                <a href="/istanbul">Istanbul</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/ljubljana">Ljubljana</a>
+                <a href="/london">London</a>
+                <a href="/luxembourg">Luxembourg</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/oslo">Oslo</a>
+                <a href="/paris">Paris</a>
+                <a href="/prague">Prague</a>
+                <a href="/rome">Rome</a>
+                <a href="/stockholm">Stockholm</a>
+                <a href="/tampere">Tampere</a>
+                <a href="/tilburg">Tilburg</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/boston">Boston</a>
+                <a href="/charlotte">Charlotte</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/new-york">New York</a>
+                <a href="/philadelphia">Philadelphia</a>
+                <a href="/pittsburgh">Pittsburgh</a>
+                <a href="/providence">Providence</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Your team ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Language"><a href="/tampere" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/tampere" hreflang="es" lang="es">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Sports Bars in Tampere</h1><p class="lead">Where to watch Ilves, Tappara, the Premier League and the Champions League</p><p><a class="maps" href="/?city=Tampere" style="color:white;border-color:white;">Open Tampere on the map</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>In short:</strong> Match &amp; Bars lists 15 places to watch live sport in Tampere: 15 sports bars and 0 supporters club venues. On the map every venue is blue until you pick a match: then the supporters clubs of both teams and the bars that have confirmed it turn green, and the rest turn grey because they have not confirmed it yet (ask before you go).</p>
+    <a class="map-cta" href="/?city=Tampere" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Pick a match and see who&#x27;s showing it in Tampere</strong><small>Interactive map: choose a match and confirmed venues turn green</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Where to watch the match in Tampere, area by area</h2>
+      <p>Tampere is Finland's ice hockey city, and on nights when Ilves or Tappara play that is what most screens show. For football, ask which matches they will put on, above all if they clash with the local league.</p>
+      <ul>
+        <li><strong>By the arena and the station:</strong> Beerhouse Opaali is on the arena deck, and Players House and Gastropub Soho face each other on Otavalankatu. O'Connell's is on Rautatienkatu.</li>
+        <li><strong>Ratina and Hatanpää:</strong> Broor Sports Bar shows the city's hockey teams, the Premier League and the Champions League. John Scott's and Sports Bar 329 are on Vuolteenkatu.</li>
+        <li><strong>Centre:</strong> Henkka Yläkerta on Hämeenkatu, Sticky Wingers on Tuomiokirkonkatu, Hook in Kehräsaari and by Tullikamari, and Old Mates, a British-style pub.</li>
+        <li><strong>East of the city:</strong> Bar Aikalisä in Kissanmaa, for hockey, Formula 1, tennis and basketball.</li>
+      </ul>
+      <p>The map and the list below show every sports bar and supporters club we have in the city, nearest first when you share your location. Pick a match and the venues confirmed for it turn green: the supporters clubs of both teams and the bars that announced it. The ones in grey have not confirmed it yet, so ask before you go.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in Tampere</strong> (data of <time datetime="2026-12-28">28 Dec 2026</time>): 15 venues · 0 supporters clubs. This round (<time datetime="2026-12-28">Mon 28</time> – <time datetime="2026-12-31">Thu 31 Dec</time>): 0 venues confirmed in green for at least one of its 12 matches.</p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Tampere">
+    <div class="section-head"><h2>All sports bars and supporters clubs in Tampere</h2><p>15</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="tampere-gastropub-soho">
+      <div class="mab-head"><h3>Gastropub Soho</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Otavalankatu 10, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Gastropub+Soho+Otavalankatu+10%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-ig"><a href="https://www.gastropubsoho.fi/contact/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-gastropub-soho">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tampere-oconnells-irish-bar">
+      <div class="mab-head"><h3>O&#x27;Connell&#x27;s Irish Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Rautatienkatu 24, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=O%27Connell%27s+Irish+Bar+Rautatienkatu+24%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-ig"><a href="https://www.oconnells.fi/contact/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-oconnells-irish-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tampere-players-house">
+      <div class="mab-head"><h3>Players House</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Otavalankatu 11, 33100 Tampere, Finland <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Players+House+Otavalankatu+11%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Ice hockey</span></div>
+      <p class="mab-note">Sports bar that shows Finnish league ice hockey and the national team.</p>
+      <p class="mab-ig"><a href="https://www.playershouse.fi/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-players-house">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tampere-olutravintola-konttori">
+      <div class="mab-head"><h3>Olutravintola Konttori</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Verkatehtaankatu 5, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Olutravintola+Konttori+Verkatehtaankatu+5%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-ig"><a href="https://konttori.fi/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-olutravintola-konttori">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="sticky-wingers-tampere">
+      <div class="mab-head"><h3>Sticky Wingers Tampere</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Tuomiokirkonkatu 17, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Sticky+Wingers+Tampere+Tuomiokirkonkatu+17%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-ig"><a href="https://www.stickywingers.fi/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=sticky-wingers-tampere">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tampere-pub-ukko-nooa">
+      <div class="mab-head"><h3>Pub Ukko Nooa</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Hatanpään valtatie 1, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Pub+Ukko+Nooa+Hatanp%C3%A4%C3%A4n+valtatie+1%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-ig"><a href="https://www.raflaamo.fi/en/restaurant/tampere/pub-ukko-nooa" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-pub-ukko-nooa">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tampere-sports-bar-329">
+      <div class="mab-head"><h3>Sports Bar 329</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Vuolteenkatu 20, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Sports+Bar+329+Vuolteenkatu+20%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-ig"><a href="https://sportsbar329.fi/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-sports-bar-329">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tampere-broor-sports-bar">
+      <div class="mab-head"><h3>Broor Sports Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Hatanpään valtatie 12, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Broor+Sports+Bar+Hatanp%C3%A4%C3%A4n+valtatie+12%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Ice hockey</span></div>
+      <p class="mab-note">Sports bar that shows Tampere&#x27;s ice hockey teams, the Premier League and the Champions League.</p>
+      <p class="mab-ig"><a href="https://www.broor.fi/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-broor-sports-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tampere-henkka-ylakerta">
+      <div class="mab-head"><h3>Henkka Yläkerta</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Hämeenkatu 13, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Henkka+Yl%C3%A4kerta+H%C3%A4meenkatu+13%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-ig"><a href="https://henkkatampere.fi/ylakerta/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-henkka-ylakerta">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tampere-beerhouse-opaali">
+      <div class="mab-head"><h3>Beerhouse Opaali</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Kansikatu 1, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Beerhouse+Opaali+Kansikatu+1%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-beerhouse-opaali">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="old-mates-tampere">
+      <div class="mab-head"><h3>Old Mates Tampere</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Sumeliuksenkatu 18, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Old+Mates+Tampere+Sumeliuksenkatu+18%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Ice hockey</span><span class="tag">F1</span></div>
+      <p class="mab-note">British-style pub that shows Finnish league ice hockey and Formula 1.</p>
+      <p class="mab-ig"><a href="https://oldmates.fi/tampere" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=old-mates-tampere">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tampere-john-scotts-ratina">
+      <div class="mab-head"><h3>John Scott&#x27;s Ratina</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Vuolteenkatu 1, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=John+Scott%27s+Ratina+Vuolteenkatu+1%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Ice hockey</span><span class="tag">NBA</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Pub that shows Finnish ice hockey, basketball, football and the Super Bowl.</p>
+      <p class="mab-ig"><a href="https://johnscotts.se/ratina/live-sport/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-john-scotts-ratina">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="hook-tampere">
+      <div class="mab-head"><h3>Hook Tampere</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Kehräsaari 101, 33200 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Hook+Tampere+Kehr%C3%A4saari+101%2C+33200+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-ig"><a href="https://www.ravintolahook.fi/en/restaurants/tampere/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=hook-tampere">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tampere-hook-tullinaukio">
+      <div class="mab-head"><h3>Hook Tullinaukio</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Tullikamarin aukio 1, 33100 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Hook+Tullinaukio+Tullikamarin+aukio+1%2C+33100+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-ig"><a href="https://www.ravintolahook.fi/en/restaurants/hook-tullinaukio-en/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-hook-tullinaukio">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tampere-bar-aikalisa">
+      <div class="mab-head"><h3>Bar Aikalisä</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Ankkarinraitti 2, 33560 Tampere, Finland · <a class="mab-maplink" href="https://maps.google.com/?q=Bar+Aikalis%C3%A4+Ankkarinraitti+2%2C+33560+Tampere" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Ice hockey</span><span class="tag">F1</span><span class="tag">Tennis</span><span class="tag">NBA</span></div>
+      <p class="mab-note">Bar that shows the Ilves and Tappara ice hockey matches, plus Formula 1, tennis and basketball.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=tampere-bar-aikalisa">Run this venue? Confirm your matches →</a></p>
+    </article>
+    </div>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Sports bars in Tampere", "description": "Match & Bars in Tampere (data of 28 Dec 2026): 15 venues · 0 supporters clubs. This round (Mon 28 – Thu 31 Dec): 0 venues confirmed in green for at least one of its 12 matches.", "numberOfItems": 15, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Gastropub Soho", "address": {"@type": "PostalAddress", "streetAddress": "Otavalankatu 10, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.4965, "longitude": 23.77152}, "url": "https://www.gastropubsoho.fi/contact/", "hasMap": "https://maps.google.com/?q=Gastropub+Soho+Otavalankatu+10%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "O'Connell's Irish Bar", "address": {"@type": "PostalAddress", "streetAddress": "Rautatienkatu 24, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.49632, "longitude": 23.77215}, "url": "https://www.oconnells.fi/contact/", "hasMap": "https://maps.google.com/?q=O%27Connell%27s+Irish+Bar+Rautatienkatu+24%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Players House", "address": {"@type": "PostalAddress", "streetAddress": "Otavalankatu 11, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "url": "https://www.playershouse.fi/", "hasMap": "https://maps.google.com/?q=Players+House+Otavalankatu+11%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Olutravintola Konttori", "address": {"@type": "PostalAddress", "streetAddress": "Verkatehtaankatu 5, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.49727, "longitude": 23.76816}, "url": "https://konttori.fi/", "hasMap": "https://maps.google.com/?q=Olutravintola+Konttori+Verkatehtaankatu+5%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Sticky Wingers Tampere", "address": {"@type": "PostalAddress", "streetAddress": "Tuomiokirkonkatu 17, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.49798, "longitude": 23.77046}, "url": "https://www.stickywingers.fi/", "hasMap": "https://maps.google.com/?q=Sticky+Wingers+Tampere+Tuomiokirkonkatu+17%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Pub Ukko Nooa", "address": {"@type": "PostalAddress", "streetAddress": "Hatanpään valtatie 1, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.49664, "longitude": 23.76687}, "url": "https://www.raflaamo.fi/en/restaurant/tampere/pub-ukko-nooa", "hasMap": "https://maps.google.com/?q=Pub+Ukko+Nooa+Hatanp%C3%A4%C3%A4n+valtatie+1%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Sports Bar 329", "address": {"@type": "PostalAddress", "streetAddress": "Vuolteenkatu 20, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.49463, "longitude": 23.7717}, "url": "https://sportsbar329.fi/", "hasMap": "https://maps.google.com/?q=Sports+Bar+329+Vuolteenkatu+20%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Broor Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "Hatanpään valtatie 12, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.4943, "longitude": 23.77039}, "url": "https://www.broor.fi/", "hasMap": "https://maps.google.com/?q=Broor+Sports+Bar+Hatanp%C3%A4%C3%A4n+valtatie+12%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Henkka Yläkerta", "address": {"@type": "PostalAddress", "streetAddress": "Hämeenkatu 13, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.49781, "longitude": 23.76687}, "url": "https://henkkatampere.fi/ylakerta/", "hasMap": "https://maps.google.com/?q=Henkka+Yl%C3%A4kerta+H%C3%A4meenkatu+13%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Beerhouse Opaali", "address": {"@type": "PostalAddress", "streetAddress": "Kansikatu 1, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.49456, "longitude": 23.77348}, "hasMap": "https://maps.google.com/?q=Beerhouse+Opaali+Kansikatu+1%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Old Mates Tampere", "address": {"@type": "PostalAddress", "streetAddress": "Sumeliuksenkatu 18, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.49501, "longitude": 23.77687}, "url": "https://oldmates.fi/tampere", "hasMap": "https://maps.google.com/?q=Old+Mates+Tampere+Sumeliuksenkatu+18%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "John Scott's Ratina", "address": {"@type": "PostalAddress", "streetAddress": "Vuolteenkatu 1, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.49327, "longitude": 23.76734}, "url": "https://johnscotts.se/ratina/live-sport/", "hasMap": "https://maps.google.com/?q=John+Scott%27s+Ratina+Vuolteenkatu+1%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Hook Tampere", "address": {"@type": "PostalAddress", "streetAddress": "Kehräsaari 101, 33200 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.49558, "longitude": 23.76339}, "url": "https://www.ravintolahook.fi/en/restaurants/tampere/", "hasMap": "https://maps.google.com/?q=Hook+Tampere+Kehr%C3%A4saari+101%2C+33200+Tampere"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "Hook Tullinaukio", "address": {"@type": "PostalAddress", "streetAddress": "Tullikamarin aukio 1, 33100 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.49835, "longitude": 23.77795}, "url": "https://www.ravintolahook.fi/en/restaurants/hook-tullinaukio-en/", "hasMap": "https://maps.google.com/?q=Hook+Tullinaukio+Tullikamarin+aukio+1%2C+33100+Tampere"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Bar Aikalisä", "address": {"@type": "PostalAddress", "streetAddress": "Ankkarinraitti 2, 33560 Tampere, Finland", "addressLocality": "Tampere"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.48909, "longitude": 23.85401}, "hasMap": "https://maps.google.com/?q=Bar+Aikalis%C3%A4+Ankkarinraitti+2%2C+33560+Tampere"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Tampere sports bars: quick guide</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Neighbourhood</th><th>Sports / atmosphere</th><th>Ideal for</th></tr></thead><tbody><tr><td>Bar Aikalisä</td><td>Ankkarinraitti 2</td><td>Football, Ice hockey, F1</td><td>Football in a bar atmosphere</td></tr><tr><td>John Scott&#x27;s Ratina</td><td>Vuolteenkatu 1</td><td>Football, Ice hockey, NBA</td><td>NFL and international football</td></tr><tr><td>Old Mates Tampere</td><td>Sumeliuksenkatu 18</td><td>Football, Ice hockey, F1</td><td>Football in a bar atmosphere</td></tr><tr><td>Players House</td><td>Otavalankatu 11</td><td>Football, Ice hockey</td><td>Football in a bar atmosphere</td></tr><tr><td>Broor Sports Bar</td><td>Hatanpään valtatie 12</td><td>Football, Ice hockey</td><td>Football in a bar atmosphere</td></tr><tr><td>Gastropub Soho</td><td>Otavalankatu 10</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>O&#x27;Connell&#x27;s Irish Bar</td><td>Rautatienkatu 24</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Olutravintola Konttori</td><td>Verkatehtaankatu 5</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Sticky Wingers Tampere</td><td>Tuomiokirkonkatu 17</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Pub Ukko Nooa</td><td>Hatanpään valtatie 1</td><td>Football</td><td>Football in a bar atmosphere</td></tr></tbody></table></div>
+    <h2>Frequently asked questions</h2>
+    <h3>How many sports bars in Tampere are on Match &amp; Bars?</h3>
+    <p>Match &amp; Bars lists 15 venues in Tampere: 15 sports bars and 0 supporters club venues (0 supporters clubs in all).</p>
+    <h3>What do the green, blue and grey pins on the map mean?</h3>
+    <p>With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match &amp; Bars and the weekly confirmations checked by Match &amp; Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go.</p>
+    <h3>Where do the addresses come from?</h3>
+    <p>From public sources: the supporters clubs&#x27; own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says &quot;approximate location&quot;.</p>
+    <h3>How can a bar get listed or confirm its matches?</h3>
+    <p>On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to &quot;Run this venue? Confirm your matches&quot;. Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How many sports bars in Tampere are on Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars lists 15 venues in Tampere: 15 sports bars and 0 supporters club venues (0 supporters clubs in all)."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/athens">Athens</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/istanbul">Istanbul</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/new-york">New York</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/rome">Rome</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
+      <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
+      <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

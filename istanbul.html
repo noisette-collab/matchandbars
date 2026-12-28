@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports Bars in Istanbul: Where to Watch the Match | Match & Bars</title>
+  <meta name="description" content="Where to watch football in Istanbul: pubs and sports bars in Beyoğlu, Beşiktaş, Kadıköy, Ataşehir, Sultanahmet, Bakırköy and along the Bosphorus." />
+  <link rel="canonical" href="https://www.matchandbars.com/istanbul" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/istanbul" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/istanbul" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/istanbul" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sports Bars in Istanbul: Where to Watch the Match | Match &amp; Bars" />
+  <meta property="og:description" content="Where to watch football in Istanbul: pubs and sports bars in Beyoğlu, Beşiktaş, Kadıköy, Ataşehir, Sultanahmet, Bakırköy and along the Bosphorus." />
+  <meta property="og:url" content="https://www.matchandbars.com/istanbul" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <script src="/consent.js" defer></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/for-bars">Got a bar?</a>
+        <a href="/">Directory</a>
+        <a href="/fixtures">Fixtures</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Cities ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/athens">Athens</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/benidorm">Benidorm</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/budapest">Budapest</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cluj-napoca">Cluj-Napoca</a>
+                <a href="/copenhagen">Copenhagen</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/galway">Galway</a>
+                <a href="/istanbul">Istanbul</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/ljubljana">Ljubljana</a>
+                <a href="/london">London</a>
+                <a href="/luxembourg">Luxembourg</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/oslo">Oslo</a>
+                <a href="/paris">Paris</a>
+                <a href="/prague">Prague</a>
+                <a href="/rome">Rome</a>
+                <a href="/stockholm">Stockholm</a>
+                <a href="/tampere">Tampere</a>
+                <a href="/tilburg">Tilburg</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/boston">Boston</a>
+                <a href="/charlotte">Charlotte</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/new-york">New York</a>
+                <a href="/philadelphia">Philadelphia</a>
+                <a href="/pittsburgh">Pittsburgh</a>
+                <a href="/providence">Providence</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Your team ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Language"><a href="/istanbul" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/istanbul" hreflang="es" lang="es">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Sports Bars in Istanbul</h1><p class="lead">Where to watch the Süper Lig, the Champions League and the Premier League</p><p><a class="maps" href="/?city=Istanbul" style="color:white;border-color:white;">Open Istanbul on the map</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>In short:</strong> Match &amp; Bars lists 60 places to watch live sport in Istanbul: 60 sports bars and 0 supporters club venues. On the map every venue is blue until you pick a match: then the supporters clubs of both teams and the bars that have confirmed it turn green, and the rest turn grey because they have not confirmed it yet (ask before you go).</p>
+    <a class="map-cta" href="/?city=Istanbul" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Pick a match and see who&#x27;s showing it in Istanbul</strong><small>Interactive map: choose a match and confirmed venues turn green</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Where to watch the match in Istanbul, area by area</h2>
+      <p>Start by choosing a side of the Bosphorus, because crossing it on a match night takes time. The European side has the pubs around İstiklal Avenue and the old city; on the Asian side, Kadıköy packs a dozen bars into a few streets.</p>
+      <ul>
+        <li><strong>Beyoğlu and Karaköy:</strong> The James Joyce, Celtic Irish Pub, Corner Irish Pub and U2, a small bar near Taksim run by Celtic fans. Down the hill, Karaköy Irish Pub and Dublin Corner.</li>
+        <li><strong>Beşiktaş, Bebek and Bomonti:</strong> Maltica Gastro Pub in the centre of Beşiktaş, Taps by the water in Bebek and The Populist in the old Bomonti brewery.</li>
+        <li><strong>Sirkeci and Sultanahmet:</strong> Red River Pub shows the Champions League, the Premier League and rugby on big screens, and The Irish Corner Pub and The London Bar are on Akbıyık Street, near the main sights.</li>
+        <li><strong>Kadıköy and Fenerbahçe:</strong> Kuzen Pub, Gaff Pub and Dorock XL share Dumlupınar Street, and Draft Pub, İlk Vapur and İzlek Bar are on Güneşlibahçe. Maçkolik, with four floors, is next to Fenerbahçe's stadium.</li>
+        <li><strong>Further out:</strong> The Irish Pub Kozzy in Kozyatağı, Winner Sports Pub in Ataköy, several cafés in Ataşehir and The North Shield pubs, from Bahçeşehir to Tuzla Marina.</li>
+      </ul>
+      <p>The map and the list below show every sports bar and supporters club we have in the city, nearest first when you share your location. Pick a match and the venues confirmed for it turn green: the supporters clubs of both teams and the bars that announced it. The ones in grey have not confirmed it yet, so ask before you go.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in Istanbul</strong> (data of <time datetime="2026-12-28">28 Dec 2026</time>): 60 venues · 0 supporters clubs. This round (<time datetime="2026-12-28">Mon 28</time> – <time datetime="2026-12-31">Thu 31 Dec</time>): 0 venues confirmed in green for at least one of its 12 matches.</p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Istanbul">
+    <div class="section-head"><h2>All sports bars and supporters clubs in Istanbul</h2><p>60</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="istanbul-irish-corner-pub">
+      <div class="mab-head"><h3>The Irish Corner Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Akbıyık Caddesi 14, 34122 Sultanahmet, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=The+Irish+Corner+Pub+Akb%C4%B1y%C4%B1k+Caddesi+14%2C+34122+Sultanahmet%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Bar on Akbıyık Street in Sultanahmet, listed by S Sport Plus as a viewing spot.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-irish-corner-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-rounders-irish-bar">
+      <div class="mab-head"><h3>Rounders Irish Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Akbıyık Caddesi, 34122 Sultanahmet, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Rounders+Irish+Bar+Akb%C4%B1y%C4%B1k+Caddesi%2C+34122+Sultanahmet%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-rounders-irish-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-london-bar">
+      <div class="mab-head"><h3>The London Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Akbıyık Caddesi 34, 34093 Sultanahmet, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=The+London+Bar+Akb%C4%B1y%C4%B1k+Caddesi+34%2C+34093+Sultanahmet%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-london-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-red-river-pub">
+      <div class="mab-head"><h3>Red River Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Hüdavendigar Caddesi 44, 34110 Sirkeci, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Red+River+Pub+H%C3%BCdavendigar+Caddesi+44%2C+34110+Sirkeci%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Rugby</span></div>
+      <p class="mab-note">Pub in Sirkeci with big screens for the Champions League, the Premier League and rugby. Booking is recommended on match days. Phone: +90 212 513 73 10.</p>
+      <p class="mab-ig"><a href="https://redriverpub.com/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-red-river-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-molly-malones-sirkeci">
+      <div class="mab-head"><h3>Molly Malone&#x27;s Pub Sirkeci</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Hüdavendigar Caddesi 25/1, 34110 Sirkeci, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Molly+Malone%27s+Pub+Sirkeci+H%C3%BCdavendigar+Caddesi+25%2F1%2C+34110+Sirkeci%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-molly-malones-sirkeci">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-karakoy-irish-pub">
+      <div class="mab-head"><h3>Karaköy Irish Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Karaköy, 34425 Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Karak%C3%B6y+Irish+Pub+Karak%C3%B6y%2C+34425+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Karaköy that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-karakoy-irish-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-harp-irish-pub">
+      <div class="mab-head"><h3>The Harp Irish Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Misbah Muhayyeş Sokak 9, 34710 Kadıköy, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=The+Harp+Irish+Pub+Misbah+Muhayye%C5%9F+Sokak+9%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-harp-irish-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-nexus-pub">
+      <div class="mab-head"><h3>Nexus Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Misbah Muhayyeş Sokak 9, 34710 Kadıköy, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Nexus+Pub+Misbah+Muhayye%C5%9F+Sokak+9%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Kadıköy that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-nexus-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-dorock-xl">
+      <div class="mab-head"><h3>Dorock XL</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Dumlupınar Sokak 21A, 34710 Kadıköy, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Dorock+XL+Dumlup%C4%B1nar+Sokak+21A%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Bar in Kadıköy that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-dorock-xl">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-dublin-corner-karakoy">
+      <div class="mab-head"><h3>Dublin Corner Irish Pub Karaköy</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Kılıç Ali Paşa Mescidi Sokak 13, 34425 Karaköy, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Dublin+Corner+Irish+Pub+Karak%C3%B6y+K%C4%B1l%C4%B1%C3%A7+Ali+Pa%C5%9Fa+Mescidi+Sokak+13%2C+34425+Karak%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-dublin-corner-karakoy">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-bristol-pub">
+      <div class="mab-head"><h3>Bristol Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Sarraf Ali Sokak 24A, 34710 Kadıköy, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Bristol+Pub+Sarraf+Ali+Sokak+24A%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Kadıköy that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-bristol-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-izlek-bar">
+      <div class="mab-head"><h3>İzlek Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Güneşlibahçe Sokak 56A, 34710 Kadıköy, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=%C4%B0zlek+Bar+G%C3%BCne%C5%9Flibah%C3%A7e+Sokak+56A%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Bar in Kadıköy that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-izlek-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-draft-pub">
+      <div class="mab-head"><h3>Draft Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Güneşlibahçe Sokak 48, 34710 Kadıköy, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Draft+Pub+G%C3%BCne%C5%9Flibah%C3%A7e+Sokak+48%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Kadıköy that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-draft-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-ilk-vapur">
+      <div class="mab-head"><h3>İlk Vapur</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Güneşlibahçe Sokak 54A, 34710 Kadıköy, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=%C4%B0lk+Vapur+G%C3%BCne%C5%9Flibah%C3%A7e+Sokak+54A%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Café in Kadıköy that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-ilk-vapur">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-kuzen-pub">
+      <div class="mab-head"><h3>Kuzen Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Dumlupınar Sokak 11-13, 34710 Kadıköy, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Kuzen+Pub+Dumlup%C4%B1nar+Sokak+11-13%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Beer pub on Dumlupınar Street, set up for watching matches in a group. Listed by S Sport Plus as a viewing spot.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-kuzen-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-gaff-pub">
+      <div class="mab-head"><h3>Gaff Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Dumlupınar Sokak 3, 34710 Kadıköy, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Gaff+Pub+Dumlup%C4%B1nar+Sokak+3%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Kadıköy that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-gaff-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-tower-pub">
+      <div class="mab-head"><h3>The Tower Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Galata Kulesi Sokak 4, 34421 Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=The+Tower+Pub+Galata+Kulesi+Sokak+4%2C+34421+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-tower-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-pablo-pub">
+      <div class="mab-head"><h3>Pablo Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Pavlonya Sokak 25B, 34710 Kadıköy, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Pablo+Pub+Pavlonya+Sokak+25B%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Kadıköy that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-pablo-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-pubstation">
+      <div class="mab-head"><h3>Pubstation</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Sakız Sokak 17, 34714 Kadıköy, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Pubstation+Sak%C4%B1z+Sokak+17%2C+34714+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-pubstation">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-play-sports-pub">
+      <div class="mab-head"><h3>Play Sports Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Kazasker Sokak 10A, 34210 Kadıköy, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Play+Sports+Pub+Kazasker+Sokak+10A%2C+34210+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-play-sports-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-belfast-irish-pub-teras">
+      <div class="mab-head"><h3>Belfast Irish Pub Teras</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Ressam Şeref Akdik Sokak 19B, 34710 Kadıköy, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Belfast+Irish+Pub+Teras+Ressam+%C5%9Eeref+Akdik+Sokak+19B%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-belfast-irish-pub-teras">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-defne-kadikoy">
+      <div class="mab-head"><h3>Defne Kadıköy</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Osmancık Sokak 9/A, 34714 Kadıköy, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Defne+Kad%C4%B1k%C3%B6y+Osmanc%C4%B1k+Sokak+9%2FA%2C+34714+Kad%C4%B1k%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-defne-kadikoy">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-celtic-irish-pub">
+      <div class="mab-head"><h3>Celtic Irish Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">İstiklal Caddesi 180, Narmanlı Han, 34430 Beyoğlu, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Celtic+Irish+Pub+%C4%B0stiklal+Caddesi+180%2C+Narmanl%C4%B1+Han%2C+34430+Beyo%C4%9Flu%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Irish pub in Narmanlı Han, on İstiklal Avenue, with several screens for football. Listed by S Sport Plus as a viewing spot.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-celtic-irish-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-mackolik">
+      <div class="mab-head"><h3>Maçkolik</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Şefikbey Sokak 1, 34724 Kızıltoprak, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Ma%C3%A7kolik+%C5%9Eefikbey+Sokak+1%2C+34724+K%C4%B1z%C4%B1ltoprak%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Four-floor venue next to Fenerbahçe&#x27;s stadium that shows several matches at once.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-mackolik">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-milena-pub-bistro">
+      <div class="mab-head"><h3>Milena Pub &amp; Bistro</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Sadri Alışık Sokak 24/A, 34443 Beyoğlu, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Milena+Pub+%26+Bistro+Sadri+Al%C4%B1%C5%9F%C4%B1k+Sokak+24%2FA%2C+34443+Beyo%C4%9Flu%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-milena-pub-bistro">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-dab-pub-pera">
+      <div class="mab-head"><h3>Dab Pub Pera</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Meşrutiyet Caddesi 39, 34490 Beyoğlu, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Dab+Pub+Pera+Me%C5%9Frutiyet+Caddesi+39%2C+34490+Beyo%C4%9Flu%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-dab-pub-pera">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-corner-irish-pub">
+      <div class="mab-head"><h3>Corner Irish Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Meşrutiyet Caddesi 11/A, 34430 Beyoğlu, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Corner+Irish+Pub+Me%C5%9Frutiyet+Caddesi+11%2FA%2C+34430+Beyo%C4%9Flu%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Irish pub in Beyoğlu with plenty of screens for football and American football, busiest at weekends.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-corner-irish-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-edinburgh-beyoglu">
+      <div class="mab-head"><h3>Edinburgh Beyoğlu</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Duduodalar Sokak 17D, 34126 Beyoğlu, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Edinburgh+Beyo%C4%9Flu+Duduodalar+Sokak+17D%2C+34126+Beyo%C4%9Flu%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Beyoğlu that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-edinburgh-beyoglu">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-james-joyce">
+      <div class="mab-head"><h3>The James Joyce Irish Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Balo Sokak 26, 34435 Beyoğlu, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=The+James+Joyce+Irish+Pub+Balo+Sokak+26%2C+34435+Beyo%C4%9Flu%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Irish pub off İstiklal Avenue with big screens for major matches and live music every night. A usual meeting point for away fans.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-james-joyce">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-u2-irish-pub">
+      <div class="mab-head"><h3>U2 Istanbul Irish Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Bekar Sokak 21, 34435 Beyoğlu, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=U2+Istanbul+Irish+Pub+Bekar+Sokak+21%2C+34435+Beyo%C4%9Flu%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Rugby</span></div>
+      <p class="mab-note">Small Irish pub near Taksim that shows football and rugby. It is run by Celtic fans and welcomes supporters of every club.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-u2-irish-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-raven-bar">
+      <div class="mab-head"><h3>Raven Sports Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Süslü Saksı Sokak 7, 34435 Beyoğlu, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Raven+Sports+Pub+S%C3%BCsl%C3%BC+Saks%C4%B1+Sokak+7%2C+34435+Beyo%C4%9Flu%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-raven-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-maltica-gastro-pub">
+      <div class="mab-head"><h3>Maltica Gastro Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Şehit Asım Caddesi 42, 34353 Beşiktaş, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Maltica+Gastro+Pub+%C5%9Eehit+As%C4%B1m+Caddesi+42%2C+34353+Be%C5%9Fikta%C5%9F%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in the centre of Beşiktaş focused on watching matches on big screens. Open from noon to 3 AM.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-maltica-gastro-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-public-town-brunder">
+      <div class="mab-head"><h3>Public Town Brunder</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Lalezar Sokak 9, 34726 Fenerbahçe, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Public+Town+Brunder+Lalezar+Sokak+9%2C+34726+Fenerbah%C3%A7e%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Fenerbahçe that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-public-town-brunder">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-rumeli-pub">
+      <div class="mab-head"><h3>Rumeli Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Kurtuluş Caddesi 37, 34375 Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Rumeli+Pub+Kurtulu%C5%9F+Caddesi+37%2C+34375+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Kurtuluş that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-rumeli-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-beer-port-besiktas">
+      <div class="mab-head"><h3>Beer Port Beşiktaş</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Barbaros Bulvarı 25C, 34353 Beşiktaş, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Beer+Port+Be%C5%9Fikta%C5%9F+Barbaros+Bulvar%C4%B1+25C%2C+34353+Be%C5%9Fikta%C5%9F%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-beer-port-besiktas">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-populist-bomonti">
+      <div class="mab-head"><h3>The Populist Bomonti</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Birahane Sokak 1/D, 34381 Bomonti, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=The+Populist+Bomonti+Birahane+Sokak+1%2FD%2C+34381+Bomonti%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Craft beer hall in the old Bomonti brewery, a popular place to meet before the match.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-populist-bomonti">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-north-shield-fisekhane">
+      <div class="mab-head"><h3>The North Shield Fişekhane</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Kennedy Caddesi 52V, 34020 Zeytinburnu, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=The+North+Shield+Fi%C5%9Fekhane+Kennedy+Caddesi+52V%2C+34020+Zeytinburnu%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-north-shield-fisekhane">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-irish-pub-ckm">
+      <div class="mab-head"><h3>The Irish Pub CKM</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Haldun Taner Sokak 11, 34728 Caddebostan, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=The+Irish+Pub+CKM+Haldun+Taner+Sokak+11%2C+34728+Caddebostan%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Irish pub near Bağdat Avenue that hosts match screenings.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-irish-pub-ckm">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-north-shield-bagdat">
+      <div class="mab-head"><h3>The North Shield Bağdat Caddesi</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Bağdat Caddesi 303/1A, 34728 Caddebostan, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=The+North+Shield+Ba%C4%9Fdat+Caddesi+Ba%C4%9Fdat+Caddesi+303%2F1A%2C+34728+Caddebostan%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-north-shield-bagdat">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-kanton-pub">
+      <div class="mab-head"><h3>Kanton Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Bağdat Caddesi 310D, 34728 Caddebostan, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Kanton+Pub+Ba%C4%9Fdat+Caddesi+310D%2C+34728+Caddebostan%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Caddebostan that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-kanton-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-irish-pub-kozzy">
+      <div class="mab-head"><h3>The Irish Pub Kozzy</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Buket Sokak 14, Kozzy AVM, 34742 Kozyatağı, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=The+Irish+Pub+Kozzy+Buket+Sokak+14%2C+Kozzy+AVM%2C+34742+Kozyata%C4%9F%C4%B1%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Irish pub on the second floor of the Kozzy shopping centre, with selected Süper Lig and European matches. Phone: +90 544 719 12 14.</p>
+      <p class="mab-ig"><a href="https://kozzytheirishpub.com/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-irish-pub-kozzy">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-hadiqa">
+      <div class="mab-head"><h3>Hadiqa İstanbul</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Pelinli Sokak 10/1A, 34295 Bakırköy, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Hadiqa+%C4%B0stanbul+Pelinli+Sokak+10%2F1A%2C+34295+Bak%C4%B1rk%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Café in Bakırköy that shows live matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-hadiqa">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-social-lounge">
+      <div class="mab-head"><h3>Social Lounge</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Begonya Sokak 7J, 34746 Ataşehir, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Social+Lounge+Begonya+Sokak+7J%2C+34746+Ata%C5%9Fehir%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Bar in Ataşehir that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-social-lounge">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-barrel-atasehir">
+      <div class="mab-head"><h3>Barrel</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Ihlamur Bulvarı 3, 34746 Ataşehir, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Barrel+Ihlamur+Bulvar%C4%B1+3%2C+34746+Ata%C5%9Fehir%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Café in Ataşehir that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-barrel-atasehir">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-taps-bebek">
+      <div class="mab-head"><h3>Taps Bebek</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Cevdet Paşa Caddesi 119, 34342 Bebek, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Taps+Bebek+Cevdet+Pa%C5%9Fa+Caddesi+119%2C+34342+Bebek%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Brewpub by the Bosphorus in Bebek that shows Turkish and international matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-taps-bebek">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-winner-sports-pub">
+      <div class="mab-head"><h3>Winner Sports Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Karanfil Sokak, Atrium AVM 193C, 34158 Ataköy, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=Winner+Sports+Pub+Karanfil+Sokak%2C+Atrium+AVM+193C%2C+34158+Atak%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Sports pub on the terrace floor of the Atrium shopping centre, with matches from beIN Sports, D-Smart and Tivibu. Phone: +90 212 560 00 56.</p>
+      <p class="mab-ig"><a href="https://www.winnersportspub.com/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-winner-sports-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-north-shield-vadi">
+      <div class="mab-head"><h3>The North Shield Vadi İstanbul</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Cendere Caddesi 109/C, 34485 Sarıyer, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=The+North+Shield+Vadi+%C4%B0stanbul+Cendere+Caddesi+109%2FC%2C+34485+Sar%C4%B1yer%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-north-shield-vadi">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-cifa-kafe">
+      <div class="mab-head"><h3>Cifa Kafe</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Cennet Sokak 3, 34640 Ataşehir, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Cifa+Kafe+Cennet+Sokak+3%2C+34640+Ata%C5%9Fehir%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Café in Ataşehir that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-cifa-kafe">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-awen">
+      <div class="mab-head"><h3>Awen</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Yeşilköy Sahil Yolu Caddesi 4C, 34149 Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Awen+Ye%C5%9Filk%C3%B6y+Sahil+Yolu+Caddesi+4C%2C+34149+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Seafront venue in Yeşilköy that shows football on a big screen.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-awen">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-alila-garden">
+      <div class="mab-head"><h3>Alila Garden</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Atatürk Caddesi 27, 34149 Yeşilköy, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Alila+Garden+Atat%C3%BCrk+Caddesi+27%2C+34149+Ye%C5%9Filk%C3%B6y%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Bar in Yeşilköy that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-alila-garden">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-irish-pub-alibeykoy">
+      <div class="mab-head"><h3>Irish Pub Alibeyköy</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1410. Sokak 11, 34260 Sultangazi, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Irish+Pub+Alibeyk%C3%B6y+1410.+Sokak+11%2C+34260+Sultangazi%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Sultangazi that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-irish-pub-alibeykoy">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-bir-patroon-cafe">
+      <div class="mab-head"><h3>Bir Patroon Cafe</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Turgut Özal Bulvarı 189, 34844 Maltepe, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Bir+Patroon+Cafe+Turgut+%C3%96zal+Bulvar%C4%B1+189%2C+34844+Maltepe%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Bar in Maltepe that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-bir-patroon-cafe">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-north-shield-bahcesehir">
+      <div class="mab-head"><h3>The North Shield Bahçeşehir</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Doğa Park, Ispartakule, 34488 Bahçeşehir, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=The+North+Shield+Bah%C3%A7e%C5%9Fehir+Do%C4%9Fa+Park%2C+Ispartakule%2C+34488+Bah%C3%A7e%C5%9Fehir%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-north-shield-bahcesehir">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-north-shield-yakuplu">
+      <div class="mab-head"><h3>The North Shield Yakuplu</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">West İstanbul Marina, Yakuplu, 34524 Beylikdüzü, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=The+North+Shield+Yakuplu+West+%C4%B0stanbul+Marina%2C+Yakuplu%2C+34524+Beylikd%C3%BCz%C3%BC%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-north-shield-yakuplu">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-z-cafe-bistro">
+      <div class="mab-head"><h3>Z Cafe Bistro</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Zafer Caddesi 4B, 34520 Beylikdüzü, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Z+Cafe+Bistro+Zafer+Caddesi+4B%2C+34520+Beylikd%C3%BCz%C3%BC%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Café in Beylikdüzü that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-z-cafe-bistro">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-north-shield-kurtkoy">
+      <div class="mab-head"><h3>The North Shield Kurtköy</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Osmanlı Bulvarı 13/122, 34912 Pendik, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=The+North+Shield+Kurtk%C3%B6y+Osmanl%C4%B1+Bulvar%C4%B1+13%2F122%2C+34912+Pendik%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-north-shield-kurtkoy">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-public-town-beylikduzu">
+      <div class="mab-head"><h3>Public Town Beylikdüzü</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Ege Sokak 1/1H, 34520 Beylikdüzü, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Public+Town+Beylikd%C3%BCz%C3%BC+Ege+Sokak+1%2F1H%2C+34520+Beylikd%C3%BCz%C3%BC%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub in Beylikdüzü that S Sport Plus lists as a viewing spot for its matches.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-public-town-beylikduzu">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-north-shield-beykent">
+      <div class="mab-head"><h3>The North Shield Beykent</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Akyurt Caddesi 3, Worldpoint, 34536 Büyükçekmece, Istanbul, Turkey · <a class="mab-maplink" href="https://maps.google.com/?q=The+North+Shield+Beykent+Akyurt+Caddesi+3%2C+Worldpoint%2C+34536+B%C3%BCy%C3%BCk%C3%A7ekmece%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-north-shield-beykent">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-north-shield-kiyi">
+      <div class="mab-head"><h3>The North Shield Kıyı İstanbul</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Avrupa Caddesi 47/20, 34536 Büyükçekmece, Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=The+North+Shield+K%C4%B1y%C4%B1+%C4%B0stanbul+Avrupa+Caddesi+47%2F20%2C+34536+B%C3%BCy%C3%BCk%C3%A7ekmece%2C+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-north-shield-kiyi">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="istanbul-north-shield-tuzla">
+      <div class="mab-head"><h3>The North Shield Tuzla</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Balıkçılar Sokak 20/70, Tuzla Marina, 34940 Istanbul, Turkey <span class="mab-approx">(approximate location)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=The+North+Shield+Tuzla+Bal%C4%B1k%C3%A7%C4%B1lar+Sokak+20%2F70%2C+Tuzla+Marina%2C+34940+Istanbul" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=istanbul-north-shield-tuzla">Run this venue? Confirm your matches →</a></p>
+    </article>
+    </div>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Sports bars in Istanbul", "description": "Match & Bars in Istanbul (data of 28 Dec 2026): 60 venues · 0 supporters clubs. This round (Mon 28 – Thu 31 Dec): 0 venues confirmed in green for at least one of its 12 matches.", "numberOfItems": 60, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "The Irish Corner Pub", "address": {"@type": "PostalAddress", "streetAddress": "Akbıyık Caddesi 14, 34122 Sultanahmet, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=The+Irish+Corner+Pub+Akb%C4%B1y%C4%B1k+Caddesi+14%2C+34122+Sultanahmet%2C+Istanbul"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Rounders Irish Bar", "address": {"@type": "PostalAddress", "streetAddress": "Akbıyık Caddesi, 34122 Sultanahmet, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.00552, "longitude": 28.98043}, "hasMap": "https://maps.google.com/?q=Rounders+Irish+Bar+Akb%C4%B1y%C4%B1k+Caddesi%2C+34122+Sultanahmet%2C+Istanbul"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "The London Bar", "address": {"@type": "PostalAddress", "streetAddress": "Akbıyık Caddesi 34, 34093 Sultanahmet, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=The+London+Bar+Akb%C4%B1y%C4%B1k+Caddesi+34%2C+34093+Sultanahmet%2C+Istanbul"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Red River Pub", "address": {"@type": "PostalAddress", "streetAddress": "Hüdavendigar Caddesi 44, 34110 Sirkeci, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.01348, "longitude": 28.97745}, "url": "https://redriverpub.com/", "hasMap": "https://maps.google.com/?q=Red+River+Pub+H%C3%BCdavendigar+Caddesi+44%2C+34110+Sirkeci%2C+Istanbul"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Molly Malone's Pub Sirkeci", "address": {"@type": "PostalAddress", "streetAddress": "Hüdavendigar Caddesi 25/1, 34110 Sirkeci, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.0138, "longitude": 28.97696}, "hasMap": "https://maps.google.com/?q=Molly+Malone%27s+Pub+Sirkeci+H%C3%BCdavendigar+Caddesi+25%2F1%2C+34110+Sirkeci%2C+Istanbul"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Karaköy Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Karaköy, 34425 Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Karak%C3%B6y+Irish+Pub+Karak%C3%B6y%2C+34425+Istanbul"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "The Harp Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Misbah Muhayyeş Sokak 9, 34710 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.98904, "longitude": 29.0221}, "hasMap": "https://maps.google.com/?q=The+Harp+Irish+Pub+Misbah+Muhayye%C5%9F+Sokak+9%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Nexus Pub", "address": {"@type": "PostalAddress", "streetAddress": "Misbah Muhayyeş Sokak 9, 34710 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.98904, "longitude": 29.0221}, "hasMap": "https://maps.google.com/?q=Nexus+Pub+Misbah+Muhayye%C5%9F+Sokak+9%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Dorock XL", "address": {"@type": "PostalAddress", "streetAddress": "Dumlupınar Sokak 21A, 34710 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.98956, "longitude": 29.02252}, "hasMap": "https://maps.google.com/?q=Dorock+XL+Dumlup%C4%B1nar+Sokak+21A%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Dublin Corner Irish Pub Karaköy", "address": {"@type": "PostalAddress", "streetAddress": "Kılıç Ali Paşa Mescidi Sokak 13, 34425 Karaköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.02525, "longitude": 28.97992}, "hasMap": "https://maps.google.com/?q=Dublin+Corner+Irish+Pub+Karak%C3%B6y+K%C4%B1l%C4%B1%C3%A7+Ali+Pa%C5%9Fa+Mescidi+Sokak+13%2C+34425+Karak%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Bristol Pub", "address": {"@type": "PostalAddress", "streetAddress": "Sarraf Ali Sokak 24A, 34710 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.98823, "longitude": 29.0236}, "hasMap": "https://maps.google.com/?q=Bristol+Pub+Sarraf+Ali+Sokak+24A%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "İzlek Bar", "address": {"@type": "PostalAddress", "streetAddress": "Güneşlibahçe Sokak 56A, 34710 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=%C4%B0zlek+Bar+G%C3%BCne%C5%9Flibah%C3%A7e+Sokak+56A%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Draft Pub", "address": {"@type": "PostalAddress", "streetAddress": "Güneşlibahçe Sokak 48, 34710 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Draft+Pub+G%C3%BCne%C5%9Flibah%C3%A7e+Sokak+48%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "İlk Vapur", "address": {"@type": "PostalAddress", "streetAddress": "Güneşlibahçe Sokak 54A, 34710 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=%C4%B0lk+Vapur+G%C3%BCne%C5%9Flibah%C3%A7e+Sokak+54A%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Kuzen Pub", "address": {"@type": "PostalAddress", "streetAddress": "Dumlupınar Sokak 11-13, 34710 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.98889, "longitude": 29.02444}, "hasMap": "https://maps.google.com/?q=Kuzen+Pub+Dumlup%C4%B1nar+Sokak+11-13%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "Gaff Pub", "address": {"@type": "PostalAddress", "streetAddress": "Dumlupınar Sokak 3, 34710 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Gaff+Pub+Dumlup%C4%B1nar+Sokak+3%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "The Tower Pub", "address": {"@type": "PostalAddress", "streetAddress": "Galata Kulesi Sokak 4, 34421 Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.02536, "longitude": 28.97401}, "hasMap": "https://maps.google.com/?q=The+Tower+Pub+Galata+Kulesi+Sokak+4%2C+34421+Istanbul"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "Pablo Pub", "address": {"@type": "PostalAddress", "streetAddress": "Pavlonya Sokak 25B, 34710 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.98964, "longitude": 29.02621}, "hasMap": "https://maps.google.com/?q=Pablo+Pub+Pavlonya+Sokak+25B%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "Pubstation", "address": {"@type": "PostalAddress", "streetAddress": "Sakız Sokak 17, 34714 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Pubstation+Sak%C4%B1z+Sokak+17%2C+34714+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "BarOrPub", "name": "Play Sports Pub", "address": {"@type": "PostalAddress", "streetAddress": "Kazasker Sokak 10A, 34210 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.98994, "longitude": 29.02726}, "hasMap": "https://maps.google.com/?q=Play+Sports+Pub+Kazasker+Sokak+10A%2C+34210+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 21, "item": {"@type": "BarOrPub", "name": "Belfast Irish Pub Teras", "address": {"@type": "PostalAddress", "streetAddress": "Ressam Şeref Akdik Sokak 19B, 34710 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Belfast+Irish+Pub+Teras+Ressam+%C5%9Eeref+Akdik+Sokak+19B%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 22, "item": {"@type": "BarOrPub", "name": "Defne Kadıköy", "address": {"@type": "PostalAddress", "streetAddress": "Osmancık Sokak 9/A, 34714 Kadıköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Defne+Kad%C4%B1k%C3%B6y+Osmanc%C4%B1k+Sokak+9%2FA%2C+34714+Kad%C4%B1k%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 23, "item": {"@type": "BarOrPub", "name": "Celtic Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "İstiklal Caddesi 180, Narmanlı Han, 34430 Beyoğlu, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.02918, "longitude": 28.97449}, "hasMap": "https://maps.google.com/?q=Celtic+Irish+Pub+%C4%B0stiklal+Caddesi+180%2C+Narmanl%C4%B1+Han%2C+34430+Beyo%C4%9Flu%2C+Istanbul"}}, {"@type": "ListItem", "position": 24, "item": {"@type": "BarOrPub", "name": "Maçkolik", "address": {"@type": "PostalAddress", "streetAddress": "Şefikbey Sokak 1, 34724 Kızıltoprak, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.98739, "longitude": 29.03478}, "hasMap": "https://maps.google.com/?q=Ma%C3%A7kolik+%C5%9Eefikbey+Sokak+1%2C+34724+K%C4%B1z%C4%B1ltoprak%2C+Istanbul"}}, {"@type": "ListItem", "position": 25, "item": {"@type": "BarOrPub", "name": "Milena Pub & Bistro", "address": {"@type": "PostalAddress", "streetAddress": "Sadri Alışık Sokak 24/A, 34443 Beyoğlu, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Milena+Pub+%26+Bistro+Sadri+Al%C4%B1%C5%9F%C4%B1k+Sokak+24%2FA%2C+34443+Beyo%C4%9Flu%2C+Istanbul"}}, {"@type": "ListItem", "position": 26, "item": {"@type": "BarOrPub", "name": "Dab Pub Pera", "address": {"@type": "PostalAddress", "streetAddress": "Meşrutiyet Caddesi 39, 34490 Beyoğlu, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Dab+Pub+Pera+Me%C5%9Frutiyet+Caddesi+39%2C+34490+Beyo%C4%9Flu%2C+Istanbul"}}, {"@type": "ListItem", "position": 27, "item": {"@type": "BarOrPub", "name": "Corner Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Meşrutiyet Caddesi 11/A, 34430 Beyoğlu, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.03384, "longitude": 28.9767}, "hasMap": "https://maps.google.com/?q=Corner+Irish+Pub+Me%C5%9Frutiyet+Caddesi+11%2FA%2C+34430+Beyo%C4%9Flu%2C+Istanbul"}}, {"@type": "ListItem", "position": 28, "item": {"@type": "BarOrPub", "name": "Edinburgh Beyoğlu", "address": {"@type": "PostalAddress", "streetAddress": "Duduodalar Sokak 17D, 34126 Beyoğlu, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Edinburgh+Beyo%C4%9Flu+Duduodalar+Sokak+17D%2C+34126+Beyo%C4%9Flu%2C+Istanbul"}}, {"@type": "ListItem", "position": 29, "item": {"@type": "BarOrPub", "name": "The James Joyce Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Balo Sokak 26, 34435 Beyoğlu, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.03507, "longitude": 28.97842}, "hasMap": "https://maps.google.com/?q=The+James+Joyce+Irish+Pub+Balo+Sokak+26%2C+34435+Beyo%C4%9Flu%2C+Istanbul"}}, {"@type": "ListItem", "position": 30, "item": {"@type": "BarOrPub", "name": "U2 Istanbul Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Bekar Sokak 21, 34435 Beyoğlu, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=U2+Istanbul+Irish+Pub+Bekar+Sokak+21%2C+34435+Beyo%C4%9Flu%2C+Istanbul"}}, {"@type": "ListItem", "position": 31, "item": {"@type": "BarOrPub", "name": "Raven Sports Pub", "address": {"@type": "PostalAddress", "streetAddress": "Süslü Saksı Sokak 7, 34435 Beyoğlu, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.03623, "longitude": 28.98127}, "hasMap": "https://maps.google.com/?q=Raven+Sports+Pub+S%C3%BCsl%C3%BC+Saks%C4%B1+Sokak+7%2C+34435+Beyo%C4%9Flu%2C+Istanbul"}}, {"@type": "ListItem", "position": 32, "item": {"@type": "BarOrPub", "name": "Maltica Gastro Pub", "address": {"@type": "PostalAddress", "streetAddress": "Şehit Asım Caddesi 42, 34353 Beşiktaş, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Maltica+Gastro+Pub+%C5%9Eehit+As%C4%B1m+Caddesi+42%2C+34353+Be%C5%9Fikta%C5%9F%2C+Istanbul"}}, {"@type": "ListItem", "position": 33, "item": {"@type": "BarOrPub", "name": "Public Town Brunder", "address": {"@type": "PostalAddress", "streetAddress": "Lalezar Sokak 9, 34726 Fenerbahçe, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Public+Town+Brunder+Lalezar+Sokak+9%2C+34726+Fenerbah%C3%A7e%2C+Istanbul"}}, {"@type": "ListItem", "position": 34, "item": {"@type": "BarOrPub", "name": "Rumeli Pub", "address": {"@type": "PostalAddress", "streetAddress": "Kurtuluş Caddesi 37, 34375 Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Rumeli+Pub+Kurtulu%C5%9F+Caddesi+37%2C+34375+Istanbul"}}, {"@type": "ListItem", "position": 35, "item": {"@type": "BarOrPub", "name": "Beer Port Beşiktaş", "address": {"@type": "PostalAddress", "streetAddress": "Barbaros Bulvarı 25C, 34353 Beşiktaş, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Beer+Port+Be%C5%9Fikta%C5%9F+Barbaros+Bulvar%C4%B1+25C%2C+34353+Be%C5%9Fikta%C5%9F%2C+Istanbul"}}, {"@type": "ListItem", "position": 36, "item": {"@type": "BarOrPub", "name": "The Populist Bomonti", "address": {"@type": "PostalAddress", "streetAddress": "Birahane Sokak 1/D, 34381 Bomonti, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.05807, "longitude": 28.98036}, "hasMap": "https://maps.google.com/?q=The+Populist+Bomonti+Birahane+Sokak+1%2FD%2C+34381+Bomonti%2C+Istanbul"}}, {"@type": "ListItem", "position": 37, "item": {"@type": "BarOrPub", "name": "The North Shield Fişekhane", "address": {"@type": "PostalAddress", "streetAddress": "Kennedy Caddesi 52V, 34020 Zeytinburnu, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.98335, "longitude": 28.90545}, "hasMap": "https://maps.google.com/?q=The+North+Shield+Fi%C5%9Fekhane+Kennedy+Caddesi+52V%2C+34020+Zeytinburnu%2C+Istanbul"}}, {"@type": "ListItem", "position": 38, "item": {"@type": "BarOrPub", "name": "The Irish Pub CKM", "address": {"@type": "PostalAddress", "streetAddress": "Haldun Taner Sokak 11, 34728 Caddebostan, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=The+Irish+Pub+CKM+Haldun+Taner+Sokak+11%2C+34728+Caddebostan%2C+Istanbul"}}, {"@type": "ListItem", "position": 39, "item": {"@type": "BarOrPub", "name": "The North Shield Bağdat Caddesi", "address": {"@type": "PostalAddress", "streetAddress": "Bağdat Caddesi 303/1A, 34728 Caddebostan, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.96758, "longitude": 29.06806}, "hasMap": "https://maps.google.com/?q=The+North+Shield+Ba%C4%9Fdat+Caddesi+Ba%C4%9Fdat+Caddesi+303%2F1A%2C+34728+Caddebostan%2C+Istanbul"}}, {"@type": "ListItem", "position": 40, "item": {"@type": "BarOrPub", "name": "Kanton Pub", "address": {"@type": "PostalAddress", "streetAddress": "Bağdat Caddesi 310D, 34728 Caddebostan, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.96686, "longitude": 29.06769}, "hasMap": "https://maps.google.com/?q=Kanton+Pub+Ba%C4%9Fdat+Caddesi+310D%2C+34728+Caddebostan%2C+Istanbul"}}, {"@type": "ListItem", "position": 41, "item": {"@type": "BarOrPub", "name": "The Irish Pub Kozzy", "address": {"@type": "PostalAddress", "streetAddress": "Buket Sokak 14, Kozzy AVM, 34742 Kozyatağı, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.96936, "longitude": 29.09179}, "url": "https://kozzytheirishpub.com/", "hasMap": "https://maps.google.com/?q=The+Irish+Pub+Kozzy+Buket+Sokak+14%2C+Kozzy+AVM%2C+34742+Kozyata%C4%9F%C4%B1%2C+Istanbul"}}, {"@type": "ListItem", "position": 42, "item": {"@type": "BarOrPub", "name": "Hadiqa İstanbul", "address": {"@type": "PostalAddress", "streetAddress": "Pelinli Sokak 10/1A, 34295 Bakırköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.99631, "longitude": 28.8727}, "hasMap": "https://maps.google.com/?q=Hadiqa+%C4%B0stanbul+Pelinli+Sokak+10%2F1A%2C+34295+Bak%C4%B1rk%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 43, "item": {"@type": "BarOrPub", "name": "Social Lounge", "address": {"@type": "PostalAddress", "streetAddress": "Begonya Sokak 7J, 34746 Ataşehir, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Social+Lounge+Begonya+Sokak+7J%2C+34746+Ata%C5%9Fehir%2C+Istanbul"}}, {"@type": "ListItem", "position": 44, "item": {"@type": "BarOrPub", "name": "Barrel", "address": {"@type": "PostalAddress", "streetAddress": "Ihlamur Bulvarı 3, 34746 Ataşehir, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.99172, "longitude": 29.10437}, "hasMap": "https://maps.google.com/?q=Barrel+Ihlamur+Bulvar%C4%B1+3%2C+34746+Ata%C5%9Fehir%2C+Istanbul"}}, {"@type": "ListItem", "position": 45, "item": {"@type": "BarOrPub", "name": "Taps Bebek", "address": {"@type": "PostalAddress", "streetAddress": "Cevdet Paşa Caddesi 119, 34342 Bebek, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.08008, "longitude": 29.05073}, "hasMap": "https://maps.google.com/?q=Taps+Bebek+Cevdet+Pa%C5%9Fa+Caddesi+119%2C+34342+Bebek%2C+Istanbul"}}, {"@type": "ListItem", "position": 46, "item": {"@type": "BarOrPub", "name": "Winner Sports Pub", "address": {"@type": "PostalAddress", "streetAddress": "Karanfil Sokak, Atrium AVM 193C, 34158 Ataköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.98876, "longitude": 28.84584}, "url": "https://www.winnersportspub.com/", "hasMap": "https://maps.google.com/?q=Winner+Sports+Pub+Karanfil+Sokak%2C+Atrium+AVM+193C%2C+34158+Atak%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 47, "item": {"@type": "BarOrPub", "name": "The North Shield Vadi İstanbul", "address": {"@type": "PostalAddress", "streetAddress": "Cendere Caddesi 109/C, 34485 Sarıyer, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.10621, "longitude": 28.9862}, "hasMap": "https://maps.google.com/?q=The+North+Shield+Vadi+%C4%B0stanbul+Cendere+Caddesi+109%2FC%2C+34485+Sar%C4%B1yer%2C+Istanbul"}}, {"@type": "ListItem", "position": 48, "item": {"@type": "BarOrPub", "name": "Cifa Kafe", "address": {"@type": "PostalAddress", "streetAddress": "Cennet Sokak 3, 34640 Ataşehir, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Cifa+Kafe+Cennet+Sokak+3%2C+34640+Ata%C5%9Fehir%2C+Istanbul"}}, {"@type": "ListItem", "position": 49, "item": {"@type": "BarOrPub", "name": "Awen", "address": {"@type": "PostalAddress", "streetAddress": "Yeşilköy Sahil Yolu Caddesi 4C, 34149 Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Awen+Ye%C5%9Filk%C3%B6y+Sahil+Yolu+Caddesi+4C%2C+34149+Istanbul"}}, {"@type": "ListItem", "position": 50, "item": {"@type": "BarOrPub", "name": "Alila Garden", "address": {"@type": "PostalAddress", "streetAddress": "Atatürk Caddesi 27, 34149 Yeşilköy, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Alila+Garden+Atat%C3%BCrk+Caddesi+27%2C+34149+Ye%C5%9Filk%C3%B6y%2C+Istanbul"}}, {"@type": "ListItem", "position": 51, "item": {"@type": "BarOrPub", "name": "Irish Pub Alibeyköy", "address": {"@type": "PostalAddress", "streetAddress": "1410. Sokak 11, 34260 Sultangazi, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Irish+Pub+Alibeyk%C3%B6y+1410.+Sokak+11%2C+34260+Sultangazi%2C+Istanbul"}}, {"@type": "ListItem", "position": 52, "item": {"@type": "BarOrPub", "name": "Bir Patroon Cafe", "address": {"@type": "PostalAddress", "streetAddress": "Turgut Özal Bulvarı 189, 34844 Maltepe, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Bir+Patroon+Cafe+Turgut+%C3%96zal+Bulvar%C4%B1+189%2C+34844+Maltepe%2C+Istanbul"}}, {"@type": "ListItem", "position": 53, "item": {"@type": "BarOrPub", "name": "The North Shield Bahçeşehir", "address": {"@type": "PostalAddress", "streetAddress": "Doğa Park, Ispartakule, 34488 Bahçeşehir, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=The+North+Shield+Bah%C3%A7e%C5%9Fehir+Do%C4%9Fa+Park%2C+Ispartakule%2C+34488+Bah%C3%A7e%C5%9Fehir%2C+Istanbul"}}, {"@type": "ListItem", "position": 54, "item": {"@type": "BarOrPub", "name": "The North Shield Yakuplu", "address": {"@type": "PostalAddress", "streetAddress": "West İstanbul Marina, Yakuplu, 34524 Beylikdüzü, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=The+North+Shield+Yakuplu+West+%C4%B0stanbul+Marina%2C+Yakuplu%2C+34524+Beylikd%C3%BCz%C3%BC%2C+Istanbul"}}, {"@type": "ListItem", "position": 55, "item": {"@type": "BarOrPub", "name": "Z Cafe Bistro", "address": {"@type": "PostalAddress", "streetAddress": "Zafer Caddesi 4B, 34520 Beylikdüzü, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Z+Cafe+Bistro+Zafer+Caddesi+4B%2C+34520+Beylikd%C3%BCz%C3%BC%2C+Istanbul"}}, {"@type": "ListItem", "position": 56, "item": {"@type": "BarOrPub", "name": "The North Shield Kurtköy", "address": {"@type": "PostalAddress", "streetAddress": "Osmanlı Bulvarı 13/122, 34912 Pendik, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.93064, "longitude": 29.30673}, "hasMap": "https://maps.google.com/?q=The+North+Shield+Kurtk%C3%B6y+Osmanl%C4%B1+Bulvar%C4%B1+13%2F122%2C+34912+Pendik%2C+Istanbul"}}, {"@type": "ListItem", "position": 57, "item": {"@type": "BarOrPub", "name": "Public Town Beylikdüzü", "address": {"@type": "PostalAddress", "streetAddress": "Ege Sokak 1/1H, 34520 Beylikdüzü, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=Public+Town+Beylikd%C3%BCz%C3%BC+Ege+Sokak+1%2F1H%2C+34520+Beylikd%C3%BCz%C3%BC%2C+Istanbul"}}, {"@type": "ListItem", "position": 58, "item": {"@type": "BarOrPub", "name": "The North Shield Beykent", "address": {"@type": "PostalAddress", "streetAddress": "Akyurt Caddesi 3, Worldpoint, 34536 Büyükçekmece, Istanbul, Turkey", "addressLocality": "Istanbul"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.01219, "longitude": 28.62052}, "hasMap": "https://maps.google.com/?q=The+North+Shield+Beykent+Akyurt+Caddesi+3%2C+Worldpoint%2C+34536+B%C3%BCy%C3%BCk%C3%A7ekmece%2C+Istanbul"}}, {"@type": "ListItem", "position": 59, "item": {"@type": "BarOrPub", "name": "The North Shield Kıyı İstanbul", "address": {"@type": "PostalAddress", "streetAddress": "Avrupa Caddesi 47/20, 34536 Büyükçekmece, Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=The+North+Shield+K%C4%B1y%C4%B1+%C4%B0stanbul+Avrupa+Caddesi+47%2F20%2C+34536+B%C3%BCy%C3%BCk%C3%A7ekmece%2C+Istanbul"}}, {"@type": "ListItem", "position": 60, "item": {"@type": "BarOrPub", "name": "The North Shield Tuzla", "address": {"@type": "PostalAddress", "streetAddress": "Balıkçılar Sokak 20/70, Tuzla Marina, 34940 Istanbul, Turkey", "addressLocality": "Istanbul"}, "hasMap": "https://maps.google.com/?q=The+North+Shield+Tuzla+Bal%C4%B1k%C3%A7%C4%B1lar+Sokak+20%2F70%2C+Tuzla+Marina%2C+34940+Istanbul"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Istanbul sports bars: quick guide</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Neighbourhood</th><th>Sports / atmosphere</th><th>Ideal for</th></tr></thead><tbody><tr><td>Red River Pub</td><td>Hüdavendigar Caddesi 44</td><td>Football, Rugby</td><td>football and rugby</td></tr><tr><td>Corner Irish Pub</td><td>Meşrutiyet Caddesi 11/A</td><td>Football, NFL</td><td>football and NFL</td></tr><tr><td>U2 Istanbul Irish Pub</td><td>Bekar Sokak 21</td><td>Football, Rugby</td><td>football and rugby</td></tr><tr><td>The Irish Corner Pub</td><td>Akbıyık Caddesi 14</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Karaköy Irish Pub</td><td>Karaköy</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Nexus Pub</td><td>Misbah Muhayyeş Sokak 9</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Dorock XL</td><td>Dumlupınar Sokak 21A</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Bristol Pub</td><td>Sarraf Ali Sokak 24A</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>İzlek Bar</td><td>Güneşlibahçe Sokak 56A</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Draft Pub</td><td>Güneşlibahçe Sokak 48</td><td>Football</td><td>Football in a bar atmosphere</td></tr></tbody></table></div>
+    <h2>Frequently asked questions</h2>
+    <h3>How many sports bars in Istanbul are on Match &amp; Bars?</h3>
+    <p>Match &amp; Bars lists 60 venues in Istanbul: 60 sports bars and 0 supporters club venues (0 supporters clubs in all).</p>
+    <h3>Which areas of Istanbul have the most sports bars?</h3>
+    <p>The areas with the most venues on Match &amp; Bars are Kadıköy (14), Beyoğlu (8) and Sultanahmet (3).</p>
+    <h3>What do the green, blue and grey pins on the map mean?</h3>
+    <p>With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match &amp; Bars and the weekly confirmations checked by Match &amp; Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go.</p>
+    <h3>Where do the addresses come from?</h3>
+    <p>From public sources: the supporters clubs&#x27; own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says &quot;approximate location&quot;.</p>
+    <h3>How can a bar get listed or confirm its matches?</h3>
+    <p>On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to &quot;Run this venue? Confirm your matches&quot;. Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How many sports bars in Istanbul are on Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars lists 60 venues in Istanbul: 60 sports bars and 0 supporters club venues (0 supporters clubs in all)."}}, {"@type": "Question", "name": "Which areas of Istanbul have the most sports bars?", "acceptedAnswer": {"@type": "Answer", "text": "The areas with the most venues on Match & Bars are Kadıköy (14), Beyoğlu (8) and Sultanahmet (3)."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/athens">Athens</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/istanbul">Istanbul</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/new-york">New York</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/rome">Rome</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
+      <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
+      <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>
