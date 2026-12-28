@@ -79289,5 +79289,69 @@
     "isPena": true,
     "team": "Philadelphia Eagles",
     "community": false
+  },
+  {
+    "id": "ottawa-pubblico-eatery",
+    "name": "Pubblico Eatery",
+    "venue": "ottawa-pubblico-eatery",
+    "venueName": "Pubblico Eatery",
+    "city": "Ottawa",
+    "zone": "Wellington West",
+    "address": "1331 Wellington St W, Ottawa, ON K1Y 3B6",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.398753,
+    "lng": -75.737107,
+    "maps": "https://maps.google.com/?q=Pubblico+Eatery+1331+Wellington+St+W,+Ottawa,+ON+K1Y+3B6",
+    "phone": "+1 613-792-8282",
+    "instagram": "@pubblico1331",
+    "web": "https://www.pubblico1331.com",
+    "tags": [
+      "football",
+      "sports bar",
+      "restaurant"
+    ],
+    "bestFor": "Matches in a New York style pub",
+    "notes": "New York style pub in Wellington West with seven TVs around the bar. If there is a game you want to watch, message them and they will try to put it on. Home of the Ottawa Red Devils, the Manchester United supporters club. Winter hours: opens at 11:30 AM Monday to Friday and at noon on weekends.",
+    "notesEs": "Pub de estilo neoyorquino en Wellington West, con siete pantallas alrededor de la barra. Si quieres ver un partido concreto, escríbeles e intentarán ponerlo. Aquí se reúnen los Ottawa Red Devils, la peña del Manchester United. Horario de invierno: abre a las 11:30 de lunes a viernes y a las 12:00 los fines de semana.",
+    "source": "Instagram @pubblico1331, @muscottawa; pubblico1331.com; kitchissippi.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-30|Manchester United|Sunderland"
+    ]
+  },
+  {
+    "id": "manutd-ottawa-red-devils-pubblico",
+    "name": "Ottawa Red Devils (Pubblico Eatery)",
+    "venue": "ottawa-pubblico-eatery",
+    "venueName": "Pubblico Eatery",
+    "city": "Ottawa",
+    "zone": "Wellington West",
+    "address": "1331 Wellington St W, Ottawa, ON K1Y 3B6 (Pubblico Eatery)",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.398753,
+    "lng": -75.737107,
+    "maps": "https://maps.google.com/?q=Pubblico+Eatery+1331+Wellington+St+W,+Ottawa,+ON+K1Y+3B6",
+    "instagram": "@muscottawa",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "manchester united"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Ottawa Red Devils, official Manchester United supporters club in Ottawa. Watch party at Pubblico Eatery: Manchester United vs Sunderland on Wed 30 Dec 2026, 2:30 PM kick-off (Ottawa time).",
+    "notesEs": "Ottawa Red Devils, peña oficial del Manchester United en Ottawa. Quedada en Pubblico Eatery: Manchester United - Sunderland el miércoles 30 de diciembre de 2026 a las 14:30 (hora de Ottawa).",
+    "source": "Instagram @muscottawa",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-30|Manchester United|Sunderland"
+    ]
   }
 ]
