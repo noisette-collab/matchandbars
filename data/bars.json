@@ -18818,8 +18818,8 @@
       "fan club"
     ],
     "bestFor": "Nottingham Forest matches",
-    "notes": "Nottingham Forest South Florida Supporters Club. Watch party at Waxy's Irish Pub: Manchester United vs Nottingham Forest on Sun 27 Dec 2026, 11:30 AM kick-off, from 10:30 AM (Fort Lauderdale time).",
-    "notesEs": "Nottingham Forest South Florida Supporters Club, peña del Nottingham Forest. Quedada en Waxy's Irish Pub: Manchester United - Nottingham Forest el domingo 27 de diciembre de 2026 a las 11:30, desde las 10:30 (hora de Fort Lauderdale).",
+    "notes": "Nottingham Forest South Florida Supporters Club. Watch parties at Waxy's Irish Pub.",
+    "notesEs": "Nottingham Forest South Florida Supporters Club, peña del Nottingham Forest. Ven los partidos en Waxy's Irish Pub.",
     "source": "Instagram @forest_south_florida",
     "instagram": "@forest_south_florida",
     "isPena": true,
@@ -26999,14 +26999,14 @@
       "manchester united"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "Broward Reds, Manchester United supporters in Broward County. Watching Arsenal vs Manchester United at Waxy's Irish Pub on Sun 20 Dec 2026, 11:30 AM kick-off (Fort Lauderdale time), alongside the Fort Lauderdale Armoury.",
-    "notesEs": "Broward Reds, peña del Manchester United en el condado de Broward. Ven el Arsenal - Manchester United en Waxy's Irish Pub el domingo 20 de diciembre de 2026 a las 11:30 (hora de Fort Lauderdale), junto a la Fort Lauderdale Armoury.",
-    "source": "Instagram @fllgooners (watch party post mentioning @thebrowardreds)",
+    "notes": "Broward Reds, Manchester United supporters in Broward County. Watch party at Waxy's Irish Pub: Manchester United vs Sunderland on Wed 30 Dec 2026, 2:30 PM kick-off (Fort Lauderdale time).",
+    "notesEs": "Broward Reds, peña del Manchester United en el condado de Broward. Quedada en Waxy's Irish Pub: Manchester United - Sunderland el miércoles 30 de diciembre de 2026 a las 14:30 (hora de Fort Lauderdale).",
+    "source": "Instagram @thebrowardreds",
     "isPena": true,
     "team": "Manchester United",
     "community": false,
     "confirmedMatches": [
-      "2026-12-20|Arsenal|Manchester United"
+      "2026-12-20|Arsenal|Manchester United", "2026-12-30|Manchester United|Sunderland"
     ]
   },
   {
@@ -79009,6 +79009,29 @@
     "notes": "Restaurant and bar by the Champs-Élysées that shows Ligue 1, La Liga, the Premier League, the Champions League and the NBA. Second entrance at 76 Avenue des Champs-Élysées.",
     "notesEs": "Restaurante y bar junto a los Campos Elíseos que pone la Ligue 1, La Liga, la Premier League, la Champions League y la NBA. Segunda entrada en el 76 de la Avenue des Champs-Élysées.",
     "source": "princepalace.fr; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "la-all-season-brewing",
+    "name": "All Season Brewing",
+    "venue": "la-all-season-brewing",
+    "venueName": "All Season Brewing",
+    "city": "Los Angeles",
+    "zone": "Mid-Wilshire",
+    "address": "800 S La Brea Ave, Los Angeles, CA 90036",
+    "sports": ["football", "f1"],
+    "lat": 34.060286,
+    "lng": -118.344391,
+    "maps": "https://maps.google.com/?q=All+Season+Brewing+800+S+La+Brea+Ave+Los+Angeles",
+    "phone": "+1 323-591-0330",
+    "instagram": "@allseasonbrewing",
+    "web": "https://www.allseasonbrewing.com",
+    "tags": ["football", "f1", "brewery"],
+    "bestFor": "Big matches in a brewery",
+    "notes": "Brewery in the old Firestone tire building on La Brea, with a full bar, Chicas Tacos, skee-ball and arcade games. It showed the 2026 World Cup final and has hosted Formula 1 watch parties. Open Mon-Thu 3 PM-midnight, Fri-Sat noon-2 AM and Sun noon-midnight.",
+    "notesEs": "Cervecería en el antiguo edificio de neumáticos Firestone de La Brea, con barra completa, Chicas Tacos, skee-ball y máquinas recreativas. Puso la final del Mundial 2026 y ha acogido watch parties de Fórmula 1. Abierto de lunes a jueves de 15:00 a 0:00, viernes y sábados de 12:00 a 2:00 y domingos de 12:00 a 0:00.",
+    "source": "Instagram @allseasonbrewing; timeout.com; ma.to; theinfatuation.com; OpenStreetMap",
     "isPena": false,
     "community": false
   },
