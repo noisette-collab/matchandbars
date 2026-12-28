@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bares deportivos en Praga: dónde ver el partido | Match &amp; Bars</title>
+  <meta name="description" content="Dónde ver la Premier League, la Champions y la NFL en Praga: pubs irlandeses junto a la plaza de la Ciudad Vieja, bares deportivos cerca de la plaza de Wenceslao, Malá Strana, Karlín y Letná." />
+  <link rel="canonical" href="https://www.matchandbars.com/es/prague" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/prague" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/prague" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/prague" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bares deportivos en Praga: dónde ver el partido | Match &amp; Bars" />
+  <meta property="og:description" content="Dónde ver la Premier League, la Champions y la NFL en Praga: pubs irlandeses junto a la plaza de la Ciudad Vieja, bares deportivos cerca de la plaza de Wenceslao, Malá Strana, Karlín y Letná." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/prague" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/es"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continente">
+              <label><input type="radio" name="menu-continent" value="all" checked />Todas (27)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europa (21)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />América (5)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europa</p>
+              <div class="cont-list">
+                <a href="/es/amsterdam">Ámsterdam</a>
+                <a href="/es/barcelona">Barcelona</a>
+                <a href="/es/berlin">Berlín</a>
+                <a href="/es/bilbao">Bilbao</a>
+                <a href="/es/brussels">Bruselas</a>
+                <a href="/es/cardiff">Cardiff</a>
+                <a href="/es/cork">Cork</a>
+                <a href="/es/krakow">Cracovia</a>
+                <a href="/es/dublin">Dublín</a>
+                <a href="/es/lisbon">Lisboa</a>
+                <a href="/es/ljubljana">Liubliana</a>
+                <a href="/es/liverpool-city">Liverpool</a>
+                <a href="/es/london">Londres</a>
+                <a href="/es/madrid">Madrid</a>
+                <a href="/es/manchester">Manchester</a>
+                <a href="/es/milan">Milán</a>
+                <a href="/es/munich">Múnich</a>
+                <a href="/es/paris">París</a>
+                <a href="/es/prague">Praga</a>
+                <a href="/es/rome">Roma</a>
+                <a href="/es/zurich">Zúrich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">América</p>
+              <div class="cont-list">
+                <a href="/es/charlotte">Charlotte</a>
+                <a href="/es/mexico-city">Ciudad de México</a>
+                <a href="/es/los-angeles">Los Ángeles</a>
+                <a href="/es/new-york">Nueva York</a>
+                <a href="/es/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/es/tokyo">Tokio</a>
+              </div>
+            </div>
+            <p class="city-note">Estas son las ciudades con guía propia: cada una tiene en nuestro mapa al menos 15 locales para ver el fútbol y otros deportes. <a href="/es">Ver todas las ciudades en el mapa</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competición">
+              <label><input type="radio" name="menu-league" value="all" checked />Todos (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Liga argentina (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/es/atletico">Atlético Madrid</a>
+                <a href="/es/barca">Barça</a>
+                <a href="/es/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/es/arsenal">Arsenal</a>
+                <a href="/es/chelsea">Chelsea</a>
+                <a href="/es/everton">Everton</a>
+                <a href="/es/leeds">Leeds United</a>
+                <a href="/es/liverpool">Liverpool</a>
+                <a href="/es/manchester-city">Manchester City</a>
+                <a href="/es/manutd">Manchester United</a>
+                <a href="/es/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/es/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Liga argentina</p>
+              <div class="cont-list">
+                <a href="/es/boca">Boca Juniors</a>
+                <a href="/es/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/es/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/prague" hreflang="en" lang="en">EN</a><a href="/es/prague" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Bares deportivos en Praga</h1><p class="lead">Dónde ver la Premier League, la Champions y la NFL</p><p><a class="maps" href="/es?city=Prague" style="color:white;border-color:white;">Abrir Praga en el mapa</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>En resumen:</strong> Match &amp; Bars recoge 20 locales para ver deporte en directo en Praga: 20 bares deportivos y 0 sedes de peñas. Las zonas con más locales son Staré Město (10), Nové Město (6) y Karlín (2). En el mapa, todos salen en azul hasta que eliges un partido: entonces las peñas de los dos equipos y los bares que lo han confirmado se ponen en verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).</p>
+    <a class="map-cta" href="/es?city=Prague" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Elige un partido y mira quién lo pone en Praga</strong><small>Mapa interactivo: elige un partido y los locales confirmados se ponen en verde</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Dónde ver el partido en Praga, zona por zona</h2>
+      <p>Casi todos los pubs deportivos de Praga están en dos zonas pegadas: la Ciudad Vieja, llena de pubs irlandeses, y las calles de la Ciudad Nueva junto a la plaza de Wenceslao. El Sparta de Praga juega en Letná, al otro lado del río hacia el norte, y el Slavia, en Vršovice, al sureste.</p>
+      <ul>
+        <li><strong>Junto a la plaza de la Ciudad Vieja:</strong> Waxy Malone's está en la propia plaza, con 11 pantallas grandes. Golden Kettle y Durty Nelly's están al principio de Melantrichova, y The Dubliner, con 2 pantallas grandes y 14 televisores, en el patio de Týn, detrás de la iglesia.</li>
+        <li><strong>Resto de la Ciudad Vieja:</strong> McCarthy's y Oktoberfest Pub están en Rytířská; O'Che's, en Liliová, camino del puente de Carlos, y The James Joyce, más al norte, cerca del barrio judío.</li>
+        <li><strong>Ciudad Nueva, junto a la plaza de Wenceslao:</strong> Rocky O'Reilly's, con 18 pantallas y proyector, y Londoners están en Štěpánská, con Paddy's Sports Bar a una calle, en Ve Smečkách. The Dock está en Vodičkova, y The Dutch Pub y Gabby's son vecinos en Vladislavova.</li>
+        <li><strong>Malá Strana:</strong> J.J. Murphy's pone deporte en directo en dos plantas en Tržiště, bajo el castillo.</li>
+        <li><strong>Karlín y Letná:</strong> U Zábranských, un restaurante checo con su propio bar deportivo, está en Křižíkova, en Karlín. Lokál Nad Stromovkou es una cervecería a un paseo corto del estadio del Sparta.</li>
+      </ul>
+      <p>El mapa y la lista muestran todos los bares deportivos y peñas que tenemos en la ciudad, los más cercanos primero si compartes tu ubicación. Elige un partido y los locales confirmados se ponen en verde: las peñas de los dos equipos y los bares que lo anuncian. Los que salen en gris aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars en Praga</strong> (datos del <time datetime="2026-12-28">28 dic 2026</time>): 20 locales · 0 peñas. Esta jornada (<time datetime="2026-12-28">lun 28</time> – <time datetime="2026-12-31">jue 31 dic</time>): 0 locales confirmados en verde para al menos uno de sus 12 partidos.</p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Prague">
+    <div class="section-head"><h2>Todos los bares deportivos y peñas de Praga</h2><p>20</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="prague-golden-kettle">
+      <div class="mab-head"><h3>Golden Kettle Irish Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Staré Město</strong> · Staroměstské náměstí 478/26, 110 00 Praha 1, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Golden+Kettle+Irish+Pub+Staroměstské+náměstí+478%2F26%2C+110+00+Praha+1" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Dardos</span></div>
+      <p class="mab-note">Pub irlandés en la Ciudad Vieja con fútbol en directo y el Mundial de dardos (Nova Sport/Oneplay); fin de semana de deporte en directo del 18 al 20 de diciembre de 2026.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/golden_kettle_prague/" target="_blank" rel="noopener">@golden_kettle_prague</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-golden-kettle">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-durty-nellys-irish-pub">
+      <div class="mab-head"><h3>Durty Nelly&#x27;s Irish Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Staré Město</strong> · Melantrichova 472/12, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Durty+Nelly%27s+Irish+Pub+Melantrichova+472%2F12%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub irlandés cerca de la plaza de la Ciudad Vieja, con deporte en directo en la tele.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-durty-nellys-irish-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-stridacka">
+      <div class="mab-head"><h3>Střídačka (The Hockey Bench)</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Staré Město</strong> · Týnská ulička 2, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=St%C5%99%C3%ADda%C4%8Dka+%28The+Hockey+Bench%29+T%C3%BDnsk%C3%A1+uli%C4%8Dka+2%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Hockey sobre hielo</span></div>
+      <p class="mab-note">Restaurante checo de temática de hockey sobre hielo.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-stridacka">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-the-dubliner-irish-bar">
+      <div class="mab-head"><h3>The Dubliner Irish Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Staré Město</strong> · Týn 639/1, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=The+Dubliner+Irish+Bar+T%C3%BDn+639%2F1%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Bar irlandés con 2 pantallas grandes y 14 televisores: Premier League, fútbol internacional y NFL.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-the-dubliner-irish-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-waxy-malones-irish-bar">
+      <div class="mab-head"><h3>Waxy Malone&#x27;s Irish Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Staré Město</strong> · Staroměstské náměstí 10, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Waxy+Malone%27s+Irish+Bar+Starom%C4%9Bstsk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD+10%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">NFL</span><span class="tag">F1</span></div>
+      <p class="mab-note">Bar irlandés en la plaza de la Ciudad Vieja con 11 pantallas grandes: Premier League, Champions, NFL, rugby, GAA y F1.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-waxy-malones-irish-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-mccarthys-irish-pub">
+      <div class="mab-head"><h3>McCarthy&#x27;s Irish Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Staré Město</strong> · Rytířská 406/10, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=McCarthy%27s+Irish+Pub+Ryt%C3%AD%C5%99sk%C3%A1+406%2F10%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub irlandés que pone los principales partidos en pantalla grande.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-mccarthys-irish-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-oktoberfest-pub">
+      <div class="mab-head"><h3>Oktoberfest Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Staré Město</strong> · Rytířská 411/4, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Oktoberfest+Pub+Ryt%C3%AD%C5%99sk%C3%A1+411%2F4%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span><span class="tag">F1</span></div>
+      <p class="mab-note">Cervecería de estilo alemán con deporte en directo a diario: Premier League, Bundesliga, Champions, F1 y NFL.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-oktoberfest-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-oches-cuban-irish-bar">
+      <div class="mab-head"><h3>O&#x27;Che&#x27;s Cuban Irish Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Staré Město</strong> · Liliová 14, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=O%27Che%27s+Cuban+Irish+Bar+Liliov%C3%A1+14%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar cubano-irlandés cerca del puente de Carlos, con deporte en directo en una pantalla de proyección grande.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-oches-cuban-irish-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-james-joyce-irish-pub">
+      <div class="mab-head"><h3>James Joyce Irish Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Staré Město</strong> · U Obecního dvora 4, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=James+Joyce+Irish+Pub+U+Obecn%C3%ADho+dvora+4%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub irlandés cerca del barrio judío, con deporte en directo en la tele.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-james-joyce-irish-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-lokal-dlouha">
+      <div class="mab-head"><h3>Lokál Dlouhá</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Staré Město</strong> · Dlouhá 33, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Lok%C3%A1l+Dlouh%C3%A1+Dlouh%C3%A1+33%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-lokal-dlouha">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-the-dutch-pub">
+      <div class="mab-head"><h3>The Dutch Pub – Steak &amp; Burger</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Nové Město</strong> · Vladislavova 1390/17, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=The+Dutch+Pub+%E2%80%93+Steak+%26+Burger+Vladislavova+1390%2F17%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub de ambiente holandés con deporte en directo en pantalla grande.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-the-dutch-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-gabbys-irish-pub">
+      <div class="mab-head"><h3>Gabby&#x27;s Irish Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Nové Město</strong> · Vladislavova 1390/15, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Gabby%27s+Irish+Pub+Vladislavova+1390%2F15%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub irlandés con deporte en directo, dardos y billar.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-gabbys-irish-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-the-dock">
+      <div class="mab-head"><h3>The Dock – Pub &amp; Brewery</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Nové Město</strong> · Vodičkova 682/20, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=The+Dock+%E2%80%93+Pub+%26+Brewery+Vodi%C4%8Dkova+682%2F20%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-the-dock">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-rocky-oreillys-irish-pub">
+      <div class="mab-head"><h3>Rocky O&#x27;Reilly&#x27;s Irish Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Nové Město</strong> · Štěpánská 32, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Rocky+O%27Reilly%27s+Irish+Pub+%C5%A0t%C4%9Bp%C3%A1nsk%C3%A1+32%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Pub irlandés cerca de la plaza de Wenceslao, con 18 pantallas y proyector.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-rocky-oreillys-irish-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-paddys-sports-bar">
+      <div class="mab-head"><h3>Paddy&#x27;s Sports Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Nové Město</strong> · Ve Smečkách 601/21, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Paddy%27s+Sports+Bar+Ve+Sme%C4%8Dk%C3%A1ch+601%2F21%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-paddys-sports-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-londoners-sports-bar">
+      <div class="mab-head"><h3>Londoners Sports Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Nové Město</strong> · Štěpánská 650/23, 110 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Londoners+Sports+Bar+%C5%A0t%C4%9Bp%C3%A1nsk%C3%A1+650%2F23%2C+110+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar deportivo de estilo británico con pantalla de proyección y varios televisores, además de dardos y billar.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-londoners-sports-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-j-j-murphys-irish-pub">
+      <div class="mab-head"><h3>J.J. Murphy&#x27;s Irish Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Malá Strana</strong> · Tržiště 4, 118 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=J.J.+Murphy%27s+Irish+Pub+Tr%C5%BEi%C5%A1t%C4%9B+4%2C+118+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub irlandés con deporte en directo en dos plantas.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-j-j-murphys-irish-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-lokal-nad-stromovkou">
+      <div class="mab-head"><h3>Lokál Nad Stromovkou</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Bubeneč</strong> · Nad Královskou oborou 232/31, 170 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Lok%C3%A1l+Nad+Stromovkou+Nad+Kr%C3%A1lovskou+oborou+232%2F31%2C+170+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-lokal-nad-stromovkou">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-lokal-hamburk">
+      <div class="mab-head"><h3>Lokál Hamburk</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Karlín</strong> · Sokolovská 55, 186 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Lok%C3%A1l+Hamburk+Sokolovsk%C3%A1+55%2C+186+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-lokal-hamburk">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="prague-restaurace-a-sportbar-u-zabranskych">
+      <div class="mab-head"><h3>Restaurace a Sportbar U Zábranských</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Karlín</strong> · Křižíkova 89, 186 00 Praha, Czechia · <a class="mab-maplink" href="https://maps.google.com/?q=Restaurace+a+Sportbar+U+Z%C3%A1bransk%C3%BDch+K%C5%99i%C5%BE%C3%ADkova+89%2C+186+00+Praha" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Restaurante checo con bar deportivo, dardos y futbolín.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=prague-restaurace-a-sportbar-u-zabranskych">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bares deportivos en Praga", "description": "Match & Bars en Praga (datos del 28 dic 2026): 20 locales · 0 peñas. Esta jornada (lun 28 – jue 31 dic): 0 locales confirmados en verde para al menos uno de sus 12 partidos.", "numberOfItems": 20, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Golden Kettle Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Staroměstské náměstí 478/26, 110 00 Praha 1, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.08654, "longitude": 14.42076}, "hasMap": "https://maps.google.com/?q=Golden+Kettle+Irish+Pub+Staroměstské+náměstí+478%2F26%2C+110+00+Praha+1", "sameAs": "https://www.instagram.com/golden_kettle_prague/"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Durty Nelly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Melantrichova 472/12, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.08579, "longitude": 14.42073}, "hasMap": "https://maps.google.com/?q=Durty+Nelly%27s+Irish+Pub+Melantrichova+472%2F12%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Střídačka (The Hockey Bench)", "address": {"@type": "PostalAddress", "streetAddress": "Týnská ulička 2, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.08811, "longitude": 14.42261}, "hasMap": "https://maps.google.com/?q=St%C5%99%C3%ADda%C4%8Dka+%28The+Hockey+Bench%29+T%C3%BDnsk%C3%A1+uli%C4%8Dka+2%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "The Dubliner Irish Bar", "address": {"@type": "PostalAddress", "streetAddress": "Týn 639/1, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.08809, "longitude": 14.42335}, "hasMap": "https://maps.google.com/?q=The+Dubliner+Irish+Bar+T%C3%BDn+639%2F1%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Waxy Malone's Irish Bar", "address": {"@type": "PostalAddress", "streetAddress": "Staroměstské náměstí 10, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.08835, "longitude": 14.4217}, "hasMap": "https://maps.google.com/?q=Waxy+Malone%27s+Irish+Bar+Starom%C4%9Bstsk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD+10%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "McCarthy's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Rytířská 406/10, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.08428, "longitude": 14.42165}, "hasMap": "https://maps.google.com/?q=McCarthy%27s+Irish+Pub+Ryt%C3%AD%C5%99sk%C3%A1+406%2F10%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Oktoberfest Pub", "address": {"@type": "PostalAddress", "streetAddress": "Rytířská 411/4, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.08392, "longitude": 14.42112}, "hasMap": "https://maps.google.com/?q=Oktoberfest+Pub+Ryt%C3%AD%C5%99sk%C3%A1+411%2F4%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "O'Che's Cuban Irish Bar", "address": {"@type": "PostalAddress", "streetAddress": "Liliová 14, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.08543, "longitude": 14.41643}, "hasMap": "https://maps.google.com/?q=O%27Che%27s+Cuban+Irish+Bar+Liliov%C3%A1+14%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "James Joyce Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "U Obecního dvora 4, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.09109, "longitude": 14.42324}, "hasMap": "https://maps.google.com/?q=James+Joyce+Irish+Pub+U+Obecn%C3%ADho+dvora+4%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Lokál Dlouhá", "address": {"@type": "PostalAddress", "streetAddress": "Dlouhá 33, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.0907, "longitude": 14.42576}, "hasMap": "https://maps.google.com/?q=Lok%C3%A1l+Dlouh%C3%A1+Dlouh%C3%A1+33%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "The Dutch Pub – Steak & Burger", "address": {"@type": "PostalAddress", "streetAddress": "Vladislavova 1390/17, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.08058, "longitude": 14.42097}, "hasMap": "https://maps.google.com/?q=The+Dutch+Pub+%E2%80%93+Steak+%26+Burger+Vladislavova+1390%2F17%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Gabby's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Vladislavova 1390/15, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.08061, "longitude": 14.42019}, "hasMap": "https://maps.google.com/?q=Gabby%27s+Irish+Pub+Vladislavova+1390%2F15%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "The Dock – Pub & Brewery", "address": {"@type": "PostalAddress", "streetAddress": "Vodičkova 682/20, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.07961, "longitude": 14.42303}, "hasMap": "https://maps.google.com/?q=The+Dock+%E2%80%93+Pub+%26+Brewery+Vodi%C4%8Dkova+682%2F20%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "Rocky O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Štěpánská 32, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.07952, "longitude": 14.42602}, "hasMap": "https://maps.google.com/?q=Rocky+O%27Reilly%27s+Irish+Pub+%C5%A0t%C4%9Bp%C3%A1nsk%C3%A1+32%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Paddy's Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "Ve Smečkách 601/21, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.07918, "longitude": 14.42705}, "hasMap": "https://maps.google.com/?q=Paddy%27s+Sports+Bar+Ve+Sme%C4%8Dk%C3%A1ch+601%2F21%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "Londoners Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "Štěpánská 650/23, 110 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.07773, "longitude": 14.42473}, "hasMap": "https://maps.google.com/?q=Londoners+Sports+Bar+%C5%A0t%C4%9Bp%C3%A1nsk%C3%A1+650%2F23%2C+110+00+Praha"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "J.J. Murphy's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Tržiště 4, 118 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.08723, "longitude": 14.40338}, "hasMap": "https://maps.google.com/?q=J.J.+Murphy%27s+Irish+Pub+Tr%C5%BEi%C5%A1t%C4%9B+4%2C+118+00+Praha"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "Lokál Nad Stromovkou", "address": {"@type": "PostalAddress", "streetAddress": "Nad Královskou oborou 232/31, 170 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.10308, "longitude": 14.41838}, "hasMap": "https://maps.google.com/?q=Lok%C3%A1l+Nad+Stromovkou+Nad+Kr%C3%A1lovskou+oborou+232%2F31%2C+170+00+Praha"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "Lokál Hamburk", "address": {"@type": "PostalAddress", "streetAddress": "Sokolovská 55, 186 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.09316, "longitude": 14.44668}, "hasMap": "https://maps.google.com/?q=Lok%C3%A1l+Hamburk+Sokolovsk%C3%A1+55%2C+186+00+Praha"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "BarOrPub", "name": "Restaurace a Sportbar U Zábranských", "address": {"@type": "PostalAddress", "streetAddress": "Křižíkova 89, 186 00 Praha, Czechia", "addressLocality": "Prague"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.09315, "longitude": 14.45325}, "hasMap": "https://maps.google.com/?q=Restaurace+a+Sportbar+U+Z%C3%A1bransk%C3%BDch+K%C5%99i%C5%BE%C3%ADkova+89%2C+186+00+Praha"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Bares deportivos de Praga: guía rápida</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Barrio</th><th>Deportes / ambiente</th><th>Ideal para</th></tr></thead><tbody><tr><td>Waxy Malone&#x27;s Irish Bar</td><td>Staré Město</td><td>Fútbol, Rugby, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Oktoberfest Pub</td><td>Staré Město</td><td>Fútbol, NFL, F1</td><td>NFL y fútbol internacional</td></tr><tr><td>Rocky O&#x27;Reilly&#x27;s Irish Pub</td><td>Nové Město</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>The Dutch Pub – Steak &amp; Burger</td><td>Nové Město</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>J.J. Murphy&#x27;s Irish Pub</td><td>Malá Strana</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Restaurace a Sportbar U Zábranských</td><td>Karlín</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Lokál Nad Stromovkou</td><td>Bubeneč</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Lokál Hamburk</td><td>Karlín</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr></tbody></table></div>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántos bares deportivos de Praga hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 20 locales en Praga: 20 bares deportivos y 0 sedes de peñas (0 peñas y supporters clubs en total).</p>
+    <h3>¿Qué barrios de Praga tienen más bares deportivos?</h3>
+    <p>Los barrios con más locales en Match &amp; Bars son Staré Město (10), Nové Město (6) y Karlín (2).</p>
+    <h3>¿Qué significan los colores verde, azul y gris del mapa?</h3>
+    <p>Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match &amp; Bars y las confirmaciones semanales que revisa Match &amp; Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    <h3>¿De dónde salen las direcciones?</h3>
+    <p>De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada».</p>
+    <h3>¿Cómo puede un bar aparecer o confirmar sus partidos?</h3>
+    <p>Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos bares deportivos de Praga hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 20 locales en Praga: 20 bares deportivos y 0 sedes de peñas (0 peñas y supporters clubs en total)."}}, {"@type": "Question", "name": "¿Qué barrios de Praga tienen más bares deportivos?", "acceptedAnswer": {"@type": "Answer", "text": "Los barrios con más locales en Match & Bars son Staré Město (10), Nové Město (6) y Karlín (2)."}}, {"@type": "Question", "name": "¿Qué significan los colores verde, azul y gris del mapa?", "acceptedAnswer": {"@type": "Answer", "text": "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."}}, {"@type": "Question", "name": "¿De dónde salen las direcciones?", "acceptedAnswer": {"@type": "Answer", "text": "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."}}, {"@type": "Question", "name": "¿Cómo puede un bar aparecer o confirmar sus partidos?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="/es/amsterdam">Ámsterdam</a> · <a href="/es/barcelona">Barcelona</a> · <a href="/es/berlin">Berlín</a> · <a href="/es/bilbao">Bilbao</a> · <a href="/es/brussels">Bruselas</a> · <a href="/es/cardiff">Cardiff</a> · <a href="/es/charlotte">Charlotte</a> · <a href="/es/mexico-city">Ciudad de México</a> · <a href="/es/cork">Cork</a> · <a href="/es/krakow">Cracovia</a> · <a href="/es/dublin">Dublín</a> · <a href="/es/lisbon">Lisboa</a> · <a href="/es/ljubljana">Liubliana</a> · <a href="/es/liverpool-city">Liverpool</a> · <a href="/es/london">Londres</a> · <a href="/es/los-angeles">Los Ángeles</a> · <a href="/es/madrid">Madrid</a> · <a href="/es/manchester">Manchester</a> · <a href="/es/milan">Milán</a> · <a href="/es/munich">Múnich</a> · <a href="/es/new-york">Nueva York</a> · <a href="/es/paris">París</a> · <a href="/es/prague">Praga</a> · <a href="/es/rome">Roma</a> · <a href="/es/tokyo">Tokio</a> · <a href="/es/washington">Washington</a> · <a href="/es/zurich">Zúrich</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="/es/barca">FC Barcelona</a> · <a href="/es/atletico">Atlético de Madrid</a> · <a href="/es/realmadrid">Real Madrid</a> · <a href="/es/boca">Boca Juniors</a> · <a href="/es/river">River Plate</a> · <a href="/es/liverpool">Liverpool FC</a> · <a href="/es/manutd">Manchester United</a> · <a href="/es/bayern">Bayern Munich</a> · <a href="/es/arsenal">Arsenal</a> · <a href="/es/everton">Everton</a> · <a href="/es/manchester-city">Manchester City</a> · <a href="/es/chelsea">Chelsea</a> · <a href="/es/tottenham">Tottenham</a> · <a href="/es/leeds">Leeds United</a> · <a href="/es/49ers">San Francisco 49ers</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="/es/realmadrid-in-madrid">Real Madrid en Madrid</a> · <a href="/es/barca-in-barcelona">FC Barcelona en Barcelona</a> · <a href="/es/atletico-in-london">Atlético de Madrid en Londres</a> · <a href="/es/atletico-in-madrid">Atlético de Madrid en Madrid</a> · <a href="/es/atletico-in-paris">Atlético de Madrid en París</a> · <a href="/es/arsenal-in-london">Arsenal en Londres</a> · <a href="/es/everton-in-liverpool">Everton en Liverpool</a> · <a href="/es/liverpool-in-liverpool">Liverpool FC en Liverpool</a> · <a href="/es/barca-in-london">FC Barcelona en Londres</a> · <a href="/es/liverpool-in-new-york">Liverpool FC en Nueva York</a> · <a href="/es/liverpool-in-paris">Liverpool FC en París</a> · <a href="/es/arsenal-in-chicago">Arsenal en Chicago</a></p>
+      <p><strong>Guías:</strong> <a href="/es/fixtures">Partidos de esta semana</a> · <a href="/es/this-week">Los grandes partidos de la semana</a> · <a href="/es/nfl-spain">NFL en España</a> · <a href="/es/nfl-france">NFL en Francia</a> · <a href="/es/nfl-germany">NFL en Alemania</a> · <a href="/es/nfl-italy">NFL en Italia</a> · <a href="/es/laliga-china">LaLiga en China</a> · <a href="/es/india">Fútbol en la India</a></p>
+      <p><a href="/es/legal">Aviso legal, privacidad y créditos de imágenes</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>
