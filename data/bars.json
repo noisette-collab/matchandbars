@@ -79508,5 +79508,67 @@
     "confirmedMatches": [
       "2026-12-30|Manchester United|Sunderland"
     ]
+  },
+  {
+    "id": "kitchener-malt-barley",
+    "name": "Malt & Barley Public House",
+    "venue": "kitchener-malt-barley",
+    "venueName": "Malt & Barley Public House",
+    "city": "Kitchener",
+    "zone": "Laurentian West",
+    "address": "1187 Fischer-Hallman Rd, Kitchener, ON N2E 4H9, Canada",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.40522,
+    "lng": -80.50161,
+    "maps": "https://maps.google.com/?q=Malt+%26+Barley+Public+House+1187+Fischer-Hallman+Rd+Kitchener+ON",
+    "phone": "+1 226-240-5249",
+    "web": "https://www.maltandbarley.ca",
+    "instagram": "@maltandbarley",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Celtic-inspired pub in Kitchener, Ontario, with live sports, trivia nights and live music. Open Sun-Mon 11:30 AM-10 PM, Tue-Thu until 11 PM and Fri-Sat until midnight. Hosts LFC Kitchener for Aston Villa vs Liverpool on Wed 30 Dec 2026, kick-off 3:15 PM (Kitchener time).",
+    "notesEs": "Pub de inspiración celta en Kitchener (Ontario), con deporte en directo, noches de trivial y música en vivo. Abre domingos y lunes de 11:30 a 22:00, de martes a jueves hasta las 23:00 y viernes y sábados hasta medianoche. Acoge a LFC Kitchener para el Aston Villa - Liverpool del miércoles 30 de diciembre de 2026, inicio a las 15:15 (hora de Kitchener).",
+    "source": "Instagram @maltandbarley, @lfckitchener; maltandbarley.ca; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-30|Aston Villa|Liverpool"
+    ]
+  },
+  {
+    "id": "liverpool-lfc-kitchener-malt-barley",
+    "name": "LFC Kitchener Supporters Club (Malt & Barley)",
+    "venue": "kitchener-malt-barley",
+    "venueName": "Malt & Barley Public House",
+    "city": "Kitchener",
+    "zone": "Laurentian West",
+    "address": "1187 Fischer-Hallman Rd, Kitchener, ON N2E 4H9, Canada",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.40522,
+    "lng": -80.50161,
+    "maps": "https://maps.google.com/?q=Malt+%26+Barley+Public+House+1187+Fischer-Hallman+Rd+Kitchener+ON",
+    "instagram": "@lfckitchener",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "LFC Kitchener Supporters Club, Liverpool supporters club in Kitchener, Ontario. Meets at Malt & Barley Public House for Aston Villa vs Liverpool on Wed 30 Dec 2026, kick-off 3:15 PM (Kitchener time).",
+    "notesEs": "LFC Kitchener Supporters Club, peña del Liverpool en Kitchener (Ontario). Se reúne en Malt & Barley Public House para el Aston Villa - Liverpool del miércoles 30 de diciembre de 2026, inicio a las 15:15 (hora de Kitchener).",
+    "source": "Instagram @lfckitchener",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-30|Aston Villa|Liverpool"
+    ]
   }
 ]
