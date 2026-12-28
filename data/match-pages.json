@@ -558,6 +558,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Portland",
+    "page": "tottenham-vs-brighton-in-portland.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
     "match": "2026-12-29|Everton|Manchester City",
     "home": "Everton",
     "away": "Manchester City",
