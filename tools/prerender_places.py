@@ -37,6 +37,7 @@ TEAM_PAGES = {
     "Boca Juniors": "boca.html", "River Plate": "river.html", "Liverpool": "liverpool.html",
     "Manchester United": "manutd.html", "Bayern": "bayern.html", "Arsenal": "arsenal.html",
     "Everton": "everton.html", "Manchester City": "manchester-city.html",
+    "Chelsea": "chelsea.html", "Tottenham": "tottenham.html", "Leeds United": "leeds.html", "San Francisco 49ers": "49ers.html",
 }
 
 # Other bars listed on a team-in-city page (the rest are on the city page)
@@ -66,9 +67,10 @@ CONTINENT_NAMES = {
 TEAM_LEAGUE = {
     "laliga": {"Barcelona": "Barça", "Atlético Madrid": "Atlético Madrid", "Real Madrid": "Real Madrid"},
     "premier": {"Arsenal": "Arsenal", "Everton": "Everton", "Liverpool": "Liverpool", "Manchester City": "Manchester City",
-                "Manchester United": "Manchester United"},
+                "Manchester United": "Manchester United", "Chelsea": "Chelsea", "Tottenham": "Tottenham", "Leeds United": "Leeds United"},
     "bundesliga": {"Bayern": "Bayern"},
     "argentina": {"Boca Juniors": "Boca Juniors", "River Plate": "River Plate"},
+    "nfl": {"San Francisco 49ers": "San Francisco 49ers"},
 }
 TEAM_ES = {"Bayern": "Bayern de Múnich"}
 LEAGUE_NAMES = {
@@ -76,6 +78,7 @@ LEAGUE_NAMES = {
     "premier": {"en": "Premier League", "es": "Premier League"},
     "bundesliga": {"en": "Bundesliga", "es": "Bundesliga"},
     "argentina": {"en": "Argentine league", "es": "Liga argentina"},
+    "nfl": {"en": "NFL", "es": "NFL"},
 }
 CITY_MIN_VENUES = 15  # minimum of physical venues for a city to get its own page (see CLAUDE.md)
 CITY_ES = {"London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
@@ -933,6 +936,20 @@ def header_menus():
             page.write_text(new, encoding="utf-8")
 
 
+# Teams with a plural name in Spanish ("de los San Francisco 49ers"): the shared texts say "del {label}" / "al {label}".
+# Same rule in mab.js › plural()
+ES_PLURAL = re.compile(r"\b(del|al|el|El) (San Francisco 49ers)( no juega\b)?")
+PLURAL_ARTICLE = {"del": "de los", "al": "a los", "el": "los", "El": "Los"}
+
+
+def plural_teams():
+    for page in sorted((ROOT / "es").glob("*.html")):
+        text = page.read_text(encoding="utf-8")
+        new = ES_PLURAL.sub(lambda m: PLURAL_ARTICLE[m.group(1)] + " " + m.group(2) + (" no juegan" if m.group(3) else ""), text)
+        if new != text:
+            page.write_text(new, encoding="utf-8")
+
+
 def footer_links(team_city, lang):
     """Crawlable links to every city page, team page and the main team-in-city pages, written into each footer."""
     popular = sorted([x for x in team_city if not x.get("noindex")], key=lambda x: (-x["clubs"], x["page"]))[:12]
@@ -1138,6 +1155,7 @@ def main():
             print(f"{page.relative_to(ROOT)}: {len(items)}")
     write_llms(bars, team_city, totals["en"][1])
     header_menus()
+    plural_teams()
     canonical_links()
     sitemap_dates()
 

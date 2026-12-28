@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dónde ver al Chelsea: peñas y bares</title>
+  <meta name="description" content="Peñas del Chelsea y bares de todo el mundo donde los blues se reúnen para ver el partido. Mapa, direcciones y próximos partidos." />
+  <link rel="canonical" href="https://www.matchandbars.com/es/chelsea" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/chelsea" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/chelsea" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/chelsea" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dónde ver al Chelsea: peñas y bares" />
+  <meta property="og:description" content="Peñas del Chelsea y bares de todo el mundo donde los blues se reúnen para ver el partido. Mapa, direcciones y próximos partidos." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/chelsea" />
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/2018-07-07_The_Crown_Sheringham%2C_FIFA_World_Cup_Match%2C_Sweden_v_England_%281%29.JPG/1280px-2018-07-07_The_Crown_Sheringham%2C_FIFA_World_Cup_Match%2C_Sweden_v_England_%281%29.JPG" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config', 'G-ZQZB8737SY');
+  </script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="logo" href="/es">
+        <img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" />
+      </a>
+      <nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continente">
+              <label><input type="radio" name="menu-continent" value="all" checked />Todas (20)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europa (19)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />América (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europa</p>
+              <div class="cont-list">
+                <a href="/es/amsterdam">Ámsterdam</a>
+                <a href="/es/barcelona">Barcelona</a>
+                <a href="/es/berlin">Berlín</a>
+                <a href="/es/bilbao">Bilbao</a>
+                <a href="/es/brussels">Bruselas</a>
+                <a href="/es/cardiff">Cardiff</a>
+                <a href="/es/cork">Cork</a>
+                <a href="/es/krakow">Cracovia</a>
+                <a href="/es/dublin">Dublín</a>
+                <a href="/es/lisbon">Lisboa</a>
+                <a href="/es/liverpool-city">Liverpool</a>
+                <a href="/es/london">Londres</a>
+                <a href="/es/madrid">Madrid</a>
+                <a href="/es/manchester">Manchester</a>
+                <a href="/es/milan">Milán</a>
+                <a href="/es/munich">Múnich</a>
+                <a href="/es/paris">París</a>
+                <a href="/es/rome">Roma</a>
+                <a href="/es/zurich">Zúrich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">América</p>
+              <div class="cont-list">
+                <a href="/es/new-york">Nueva York</a>
+              </div>
+            </div>
+            <p class="city-note">Estas son las ciudades con guía propia: cada una tiene en nuestro mapa al menos 15 locales para ver el fútbol y otros deportes. <a href="/es">Ver todas las ciudades en el mapa</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competición">
+              <label><input type="radio" name="menu-league" value="all" checked />Todos (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Liga argentina (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/es/atletico">Atlético Madrid</a>
+                <a href="/es/barca">Barça</a>
+                <a href="/es/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/es/arsenal">Arsenal</a>
+                <a href="/es/chelsea">Chelsea</a>
+                <a href="/es/everton">Everton</a>
+                <a href="/es/leeds">Leeds United</a>
+                <a href="/es/liverpool">Liverpool</a>
+                <a href="/es/manchester-city">Manchester City</a>
+                <a href="/es/manutd">Manchester United</a>
+                <a href="/es/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/es/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Liga argentina</p>
+              <div class="cont-list">
+                <a href="/es/boca">Boca Juniors</a>
+                <a href="/es/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/es/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/chelsea" hreflang="en" lang="en">EN</a><a href="/es/chelsea" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav>
+    </div>
+  </header>
+  <section class="hero" style="background-image: linear-gradient(120deg, #0a1f5c, #1546b0); background-size: cover; background-position: center; min-height: 300px; display: flex; align-items: center;">
+    <div class="wrap" style="color: #fff;">
+      <p class="kicker" style="color:#eee;">Tu equipo · Chelsea</p>
+      <h1 style="color: #fff; margin: 0 0 8px;">Dónde ver al Chelsea</h1>
+      <p class="lead" style="color: #eee; font-size: 1.15rem;">Peñas y bares donde los blues se reúnen para ver al Chelsea.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>En resumen:</strong> Match &amp; Bars recoge 21 peñas y bares de encuentro del Chelsea en 20 ciudades, cada una con su dirección. Donde más hay es en Las Vegas (2). En el mapa, todos salen en azul hasta que eliges un partido del Chelsea: entonces sus peñas y los bares que lo han confirmado se ponen en verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).</p>
+    <a class="map-cta" href="/es?team=Chelsea" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Ver todas las peñas del Chelsea en el mapa</strong><small>Mapa interactivo: elige un partido y los locales confirmados se ponen en verde</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Peñas del Chelsea en todo el mundo</h2>
+      <p>Desde los pubs que abren de madrugada en Estados Unidos hasta las proyecciones en la India e Indonesia, los aficionados del Chelsea se juntan lejos de Stamford Bridge para ver a su equipo. Debajo tienes las peñas que recoge Match &amp; Bars, con su local y los próximos partidos del Chelsea.</p>
+      <p>En el mapa, estas peñas salen siempre en verde cuando juega su equipo, igual que los bares que han confirmado el partido. Solo los locales en gris están sin confirmar: pregúntales antes de ir. ¿Quieres que salga tu peña? <a href="/es/for-bars">Añádelo aquí</a>.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>El Chelsea en Match &amp; Bars</strong> (datos del <time datetime="2026-12-28">28 dic 2026</time>): 21 peñas · 20 ciudades · 3 países. Esta jornada (<time datetime="2026-12-28">lun 28</time> – <time datetime="2026-12-31">jue 31 dic</time>): 21 locales confirmados en verde para al menos uno de sus 12 partidos.</p>
+  </section>
+  <section class="wrap" id="mab-places" data-team="Chelsea" data-label="Chelsea">
+    <h2>Dónde ver al Chelsea en tu ciudad</h2>
+    <div class="filters"><a class="chip" href="/es/chelsea-in-charlotte">Charlotte</a><a class="chip" href="/es/chelsea-in-chicago">Chicago</a><a class="chip" href="/es/chelsea-in-los-angeles">Los Angeles</a></div>
+    <div class="section-head"><h2>Peñas del Chelsea</h2><p>21</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="chelsea-bekasi-kopi-tjan">
+      <div class="mab-head"><h3>CISC Bekasi (Kedai Kopi Tjan)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Kedai Kopi Tjan, Jl. Dr. Ratna No. 28A, Jatikramat, Jatiasih, Bekasi, West Java 17421, Indonesia · <a class="mab-maplink" href="https://maps.google.com/?q=Kedai+Kopi+Tjan+Jl.+Dr.+Ratna+No.+28A+Jatiasih+Bekasi" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Chelsea Indonesia Supporters Club Bekasi. Entrada 25.000 IDR en preventa (socios), 30.000 en la puerta.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/cisc.bekasi/" target="_blank" rel="noopener">@cisc.bekasi</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-bekasi-kopi-tjan">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-bogor-kopi-nako">
+      <div class="mab-head"><h3>CISC Regional Bogor (Kopi Nako Bogor Selatan)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Jl. Kp. Wates, RT.003/RW.005, Cibanon, Kec. Sukaraja, Kabupaten Bogor, Jawa Barat 16710, Indonesia · <a class="mab-maplink" href="https://maps.google.com/?q=Kopi+Nako+Batu+Tulis+Bogor+Selatan" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Chelsea Indonesia Supporters Club, sección de Bogor. Proyecciones en Kopi Nako Bogor Selatan (socios 5.000 IDR, no socios 10.000).</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/ciscbgr/" target="_blank" rel="noopener">@ciscbgr</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-bogor-kopi-nako">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-charlotte-queen-city-blues">
+      <div class="mab-head"><h3>Queen City Blues (Courtyard Hooligans)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">140 Brevard Court, Charlotte, NC 28202 (Courtyard Hooligans) · <a class="mab-maplink" href="https://maps.google.com/?q=Courtyard+Hooligans+140+Brevard+Court%2C+Charlotte%2C+NC+28202" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Queen City Blues, peña del Chelsea en Charlotte. Se reúnen en el Upper Deck de Courtyard Hooligans.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/qcblues704/" target="_blank" rel="noopener">@qcblues704</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-charlotte-queen-city-blues">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-chicago-graystone">
+      <div class="mab-head"><h3>Chelsea Chicago (The Graystone Tavern)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">3441 N Sheffield Ave, Chicago, IL 60657 (The Graystone Tavern) · <a class="mab-maplink" href="https://maps.google.com/?q=The+Graystone+Tavern+3441+N+Sheffield+Ave+Chicago" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Chelsea Chicago, peña oficial de Chelsea in America. Ven los partidos en The Graystone Tavern.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/chelsea_chicago/" target="_blank" rel="noopener">@chelsea_chicago</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-chicago-graystone">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-el-paso-chuco-blues">
+      <div class="mab-head"><h3>Chuco Blues CFC (The District Pub &amp; Kitchen)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">1160 Airway Blvd, Suite DA 3-4 (Airway Plaza), El Paso, TX 79925, USA · <a class="mab-maplink" href="https://maps.google.com/?q=The+District+Pub+%26+Kitchen+1160+Airway+Blvd+El+Paso+TX" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Chuco Blues CFC, la peña del Chelsea de El Paso (915). Quedada en The District Pub &amp; Kitchen (Airway) para el Manchester City - Chelsea del sábado 12 de diciembre de 2026 a las 10:30 (hora de montaña), después de su limpieza Adopt-a-Highway en Chelsea St.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/chucoblues_cfc/" target="_blank" rel="noopener">@chucoblues_cfc</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-el-paso-chuco-blues">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-gurugram-beerlin">
+      <div class="mab-head"><h3>Chelsea India Supporters Club – Delhi (Beerlin)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Beerlin, Unit 312-A, 3rd Floor, South Point Mall, Golf Course Road, DLF Phase 5, Sector 53, Gurugram · <a class="mab-maplink" href="https://maps.google.com/?q=Beerlin+South+Point+Mall+Golf+Course+Road+Gurugram" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Quedada de la peña oficial Chelsea India – Delhi (@cisc_delhi) con WTF! WhatheFootball y Fanball Meet.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/cisc_delhi/" target="_blank" rel="noopener">@cisc_delhi</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-gurugram-beerlin">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-guwahati-hnd-social">
+      <div class="mab-head"><h3>Chelsea India Supporters Club – Guwahati (H&#x27;n&#x27;D Social)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">H&#x27;n&#x27;D Social, Mahamaya Complex, Jayanagar Rd, opposite ISKCON Temple, Khanapara, Guwahati, Assam · <a class="mab-maplink" href="https://maps.google.com/?q=HnD+Social+Mahamaya+Complex+Jayanagar+Rd+Guwahati" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Chelsea India Supporters Club Guwahati, peña del Chelsea. Quedada en H&#x27;n&#x27;D Social: Coventry - Chelsea el domingo 27 de diciembre de 2026 a las 19:30 (hora de la India).</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/ciscguwahati/" target="_blank" rel="noopener">@ciscguwahati</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-guwahati-hnd-social">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-houston-blues-mcelroys">
+      <div class="mab-head"><h3>Houston Blues (Johnny McElroy&#x27;s Irish Pub &amp; Patio)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Johnny McElroy&#x27;s Irish Pub &amp; Patio, 1223 Waugh Dr, Houston, TX 77019 · <a class="mab-maplink" href="https://maps.google.com/?q=Johnny+McElroy%27s+Irish+Pub+1223+Waugh+Dr+Houston+TX" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Houston Blues, la peña oficial del Chelsea en Houston (@houstonbluessc), ve los partidos en Johnny McElroy&#x27;s Irish Pub &amp; Patio. Manchester City - Chelsea el sábado 12 de diciembre de 2026 a las 11:30 (hora de Houston): llega pronto, se espera mucha gente.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/houstonbluessc/" target="_blank" rel="noopener">@houstonbluessc</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-houston-blues-mcelroys">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-hyderabad-happy-yard">
+      <div class="mab-head"><h3>Chelsea India Supporters Club – Hyderabad (The Happy Yard)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">The Happy Yard Bar &amp; Kitchen, Plot 879, CBI Colony, Road 45, Jubilee Hills, Hyderabad · <a class="mab-maplink" href="https://maps.google.com/?q=The+Happy+Yard+Bar+%26+Kitchen+Road+45+Jubilee+Hills+Hyderabad" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Proyección del Chelsea India Supporters Club (peña oficial del Chelsea) con el Star Sports Select Fan Club.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/chelseaindiaofficial/" target="_blank" rel="noopener">@chelseaindiaofficial</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-hyderabad-happy-yard">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-lasvegas-hennesseys">
+      <div class="mab-head"><h3>Vegas Blues (Hennessey&#x27;s Tavern)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">425 Fremont St #110, Las Vegas, NV 89101 (Hennessey&#x27;s Tavern) · <a class="mab-maplink" href="https://maps.google.com/?q=Hennessey&#x27;s+Tavern+425+Fremont+St+Las+Vegas" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Punto de encuentro oficial de Vegas Blues (Chelsea in America). Ven los partidos en Hennessey&#x27;s Tavern, en Fremont Street.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-lasvegas-hennesseys">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-vegas-blues">
+      <div class="mab-head"><h3>Vegas Blues @ The Irish Spot</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">1350 E. Tropicana Ave, Las Vegas, NV 89119 · <a class="mab-maplink" href="https://maps.google.com/?q=1350+E+Tropicana+Ave+Las+Vegas" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Vegas Blues, peña oficial de Chelsea in America en Las Vegas. Se reúnen en The Irish Spot (@the.irish.spot), antes The Old Crown &amp; Anchor Pub Tropicana.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/lv_blues/" target="_blank" rel="noopener">@lv_blues</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-vegas-blues">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-oc-blues-poor-richards-long-beach">
+      <div class="mab-head"><h3>OC Blues (Poor Richard&#x27;s)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">6412 E Stearns St, Long Beach, CA 90815 (Poor Richard&#x27;s) · <a class="mab-maplink" href="https://maps.google.com/?q=Poor+Richard%27s+6412+E+Stearns+St%2C+Long+Beach%2C+CA+90815" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Sede de primera hora de la mañana de OC Blues, peña del Chelsea de Orange County y el sur de California. Solo mayores de 21 años. Coventry - Chelsea el domingo 27 de diciembre de 2026 y Chelsea - Newcastle el domingo 3 de enero de 2027, ambos a las 6:00 (hora de California). Cerca de la 405, salida Palo Verde.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/oc_blues/" target="_blank" rel="noopener">@oc_blues</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-oc-blues-poor-richards-long-beach">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-la-joxer-dalys">
+      <div class="mab-head"><h3>LA Chelsea (Joxer Daly&#x27;s)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">11168 Washington Blvd, Culver City, CA 90232 (Joxer Daly&#x27;s) · <a class="mab-maplink" href="https://maps.google.com/?q=Joxer+Daly&#x27;s+11168+Washington+Blvd+Culver+City" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">LA Chelsea, peña del Chelsea en Los Ángeles, ve los partidos en Joxer Daly&#x27;s, en Culver City. Chelsea - Aston Villa el lunes 21 de diciembre de 2026 a las 12:00 (hora de Los Ángeles), con sorteo de una bufanda del club entre los socios presentes.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/lachelseablues/" target="_blank" rel="noopener">@lachelseablues</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-la-joxer-dalys">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-madison-blues-baldwin-street-grille">
+      <div class="mab-head"><h3>Madison Blues (Baldwin Street Grille)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Baldwin Street Grille, 1304 E Washington Ave, Madison, WI 53703, USA · <a class="mab-maplink" href="https://maps.google.com/?q=Baldwin+Street+Grille+1304+E+Washington+Ave+Madison+WI" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Madison Blues, peña del Chelsea en Madison, Wisconsin (fundada en 2016, filial de Chelsea in America). Quedadas en Baldwin Street Grille, en East Washington Avenue; los eventos se anuncian en Instagram @madisonbluescfc.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/madisonbluescfc/" target="_blank" rel="noopener">@madisonbluescfc</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-madison-blues-baldwin-street-grille">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-milwaukee-highbury">
+      <div class="mab-head"><h3>Milwaukee Blues (Highbury Pub)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">2322 S Kinnickinnic Ave, Milwaukee, WI 53207, USA (Highbury Pub) · <a class="mab-maplink" href="https://maps.google.com/?q=Highbury+Pub+2322+S+Kinnickinnic+Ave+Milwaukee" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Milwaukee Blues, peña del Chelsea (Chelsea in America). Quedadas a primera hora de la mañana en el Highbury Pub, en Bay View, un pub de fútbol que aparece en el buscador de bares de la Premier League en EE. UU. Premier League: Chelsea - Aston Villa el lunes 21 de diciembre de 2026 a las 14:00 (hora de Milwaukee).</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/mkeblues/" target="_blank" rel="noopener">@mkeblues</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-milwaukee-highbury">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-mumbai-dave-busters">
+      <div class="mab-head"><h3>Chelsea India Supporters Club – Mumbai (Dave &amp; Buster&#x27;s)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Dave &amp; Buster&#x27;s, Infiniti Mall, Andheri West, Mumbai 400053 · <a class="mab-maplink" href="https://maps.google.com/?q=Dave+%26+Buster&#x27;s+Infiniti+Mall+Andheri+West+Mumbai" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Chelsea India Supporters Club Mumbai (peña oficial del Chelsea) organiza aquí quedadas con WTF! WhatheFootball.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/chelseaindiaofficial/" target="_blank" rel="noopener">@chelseaindiaofficial</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-mumbai-dave-busters">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-detroit-motor-city-blues-royal-oak-brewery">
+      <div class="mab-head"><h3>Motor City Blues (The Royal Oak Brewery)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">The Royal Oak Brewery, 215 E 4th St, Royal Oak, MI 48067 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Royal+Oak+Brewery+215+E+4th+St+Royal+Oak+MI" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Motor City Blues, peña del Chelsea en el área de Detroit. Quedadas en The Royal Oak Brewery: Chelsea - Aston Villa el lunes 21 de diciembre de 2026, a las 15:00 hora del este de EE. UU.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/motorcityblues_cfc/" target="_blank" rel="noopener">@motorcityblues_cfc</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-detroit-motor-city-blues-royal-oak-brewery">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-sf-maddog">
+      <div class="mab-head"><h3>SF Bay Area Blues (Mad Dog in the Fog)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">1568 Haight St, San Francisco, CA 94117 (Mad Dog in the Fog) · <a class="mab-maplink" href="https://maps.google.com/?q=Mad+Dog+in+the+Fog+1568+Haight+St+San+Francisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Punto de encuentro oficial de SF Bay Area Blues (Chelsea in America). Ven los partidos en Mad Dog in the Fog.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-sf-maddog">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-oc-blues-omalleys-seal-beach">
+      <div class="mab-head"><h3>OC Blues (O&#x27;Malley&#x27;s on Main)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">140 Main St, Seal Beach, CA 90740, USA (O&#x27;Malley&#x27;s on Main) · <a class="mab-maplink" href="https://maps.google.com/?q=O%27Malley%27s+on+Main+140+Main+St+Seal+Beach+CA" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">OC Blues, peña del Chelsea de Orange County y el sur de California (20 años). Quedadas en O&#x27;Malley&#x27;s on Main, un pub irlandés de Main Street en Seal Beach. Los partidos de primera hora los ven en Poor Richard&#x27;s, en Long Beach: Coventry - Chelsea el domingo 27 de diciembre de 2026 y Chelsea - Newcastle el domingo 3 de enero de 2027, ambos a las 6:00 (hora de California). Los eventos se anuncian en Instagram @oc_blues.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/oc_blues/" target="_blank" rel="noopener">@oc_blues</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-oc-blues-omalleys-seal-beach">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-tucson-zerais">
+      <div class="mab-head"><h3>Tucson Blues (Zerai’s International Bar)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">2725 E. Broadway Blvd, Tucson, AZ 85716 (Zerai’s International Bar) · <a class="mab-maplink" href="https://maps.google.com/?q=Zerai’s+International+Bar+2725+E+Broadway+Blvd+Tucson" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Punto de encuentro oficial de Tucson Blues (Chelsea in America). Ven los partidos en Zerai’s International Bar.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-tucson-zerais">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="chelsea-yogyakarta-sahid-raya">
+      <div class="mab-head"><h3>CISC Regional Jogja (Baron House, Sahid Raya Hotel)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Baron House, Sahid Raya Hotel &amp; Convention, Jl. Babarsari No. 2, Caturtunggal, Depok, Sleman, Yogyakarta, Indonesia · <a class="mab-maplink" href="https://maps.google.com/?q=Sahid+Raya+Hotel+Convention+Babarsari+Yogyakarta" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/chelsea">Chelsea</a></p>
+      <p class="mab-note">Chelsea Indonesia Supporters Club, sección de Yogyakarta. Entrada 18.000 IDR socios, 20.000 no socios.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/cisc_jogja/" target="_blank" rel="noopener">@cisc_jogja</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=chelsea-yogyakarta-sahid-raya">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Peñas del Chelsea", "description": "El Chelsea en Match & Bars (datos del 28 dic 2026): 21 peñas · 20 ciudades · 3 países. Esta jornada (lun 28 – jue 31 dic): 21 locales confirmados en verde para al menos uno de sus 12 partidos.", "numberOfItems": 21, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "CISC Bekasi (Kedai Kopi Tjan)", "address": {"@type": "PostalAddress", "streetAddress": "Kedai Kopi Tjan, Jl. Dr. Ratna No. 28A, Jatikramat, Jatiasih, Bekasi, West Java 17421, Indonesia", "addressLocality": "Bekasi"}, "geo": {"@type": "GeoCoordinates", "latitude": -6.28533, "longitude": 106.949582}, "hasMap": "https://maps.google.com/?q=Kedai+Kopi+Tjan+Jl.+Dr.+Ratna+No.+28A+Jatiasih+Bekasi", "sameAs": "https://www.instagram.com/cisc.bekasi/"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "CISC Regional Bogor (Kopi Nako Bogor Selatan)", "address": {"@type": "PostalAddress", "streetAddress": "Jl. Kp. Wates, RT.003/RW.005, Cibanon, Kec. Sukaraja, Kabupaten Bogor, Jawa Barat 16710, Indonesia", "addressLocality": "Bogor"}, "geo": {"@type": "GeoCoordinates", "latitude": -6.61803, "longitude": 106.83461}, "hasMap": "https://maps.google.com/?q=Kopi+Nako+Batu+Tulis+Bogor+Selatan", "sameAs": "https://www.instagram.com/ciscbgr/"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Queen City Blues (Courtyard Hooligans)", "address": {"@type": "PostalAddress", "streetAddress": "140 Brevard Court, Charlotte, NC 28202 (Courtyard Hooligans)", "addressLocality": "Charlotte"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.225988, "longitude": -80.846731}, "hasMap": "https://maps.google.com/?q=Courtyard+Hooligans+140+Brevard+Court%2C+Charlotte%2C+NC+28202", "sameAs": "https://www.instagram.com/qcblues704/"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Chelsea Chicago (The Graystone Tavern)", "address": {"@type": "PostalAddress", "streetAddress": "3441 N Sheffield Ave, Chicago, IL 60657 (The Graystone Tavern)", "addressLocality": "Chicago"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.94479, "longitude": -87.65402}, "hasMap": "https://maps.google.com/?q=The+Graystone+Tavern+3441+N+Sheffield+Ave+Chicago", "sameAs": "https://www.instagram.com/chelsea_chicago/"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Chuco Blues CFC (The District Pub & Kitchen)", "address": {"@type": "PostalAddress", "streetAddress": "1160 Airway Blvd, Suite DA 3-4 (Airway Plaza), El Paso, TX 79925, USA", "addressLocality": "El Paso"}, "geo": {"@type": "GeoCoordinates", "latitude": 31.78272, "longitude": -106.39301}, "hasMap": "https://maps.google.com/?q=The+District+Pub+%26+Kitchen+1160+Airway+Blvd+El+Paso+TX", "sameAs": "https://www.instagram.com/chucoblues_cfc/"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Chelsea India Supporters Club – Delhi (Beerlin)", "address": {"@type": "PostalAddress", "streetAddress": "Beerlin, Unit 312-A, 3rd Floor, South Point Mall, Golf Course Road, DLF Phase 5, Sector 53, Gurugram", "addressLocality": "Gurugram"}, "geo": {"@type": "GeoCoordinates", "latitude": 28.44756, "longitude": 77.09948}, "hasMap": "https://maps.google.com/?q=Beerlin+South+Point+Mall+Golf+Course+Road+Gurugram", "sameAs": "https://www.instagram.com/cisc_delhi/"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Chelsea India Supporters Club – Guwahati (H'n'D Social)", "address": {"@type": "PostalAddress", "streetAddress": "H'n'D Social, Mahamaya Complex, Jayanagar Rd, opposite ISKCON Temple, Khanapara, Guwahati, Assam", "addressLocality": "Guwahati"}, "geo": {"@type": "GeoCoordinates", "latitude": 26.12377, "longitude": 91.80603}, "hasMap": "https://maps.google.com/?q=HnD+Social+Mahamaya+Complex+Jayanagar+Rd+Guwahati", "sameAs": "https://www.instagram.com/ciscguwahati/"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Houston Blues (Johnny McElroy's Irish Pub & Patio)", "address": {"@type": "PostalAddress", "streetAddress": "Johnny McElroy's Irish Pub & Patio, 1223 Waugh Dr, Houston, TX 77019", "addressLocality": "Houston"}, "geo": {"@type": "GeoCoordinates", "latitude": 29.7559, "longitude": -95.398}, "hasMap": "https://maps.google.com/?q=Johnny+McElroy%27s+Irish+Pub+1223+Waugh+Dr+Houston+TX", "sameAs": "https://www.instagram.com/houstonbluessc/"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Chelsea India Supporters Club – Hyderabad (The Happy Yard)", "address": {"@type": "PostalAddress", "streetAddress": "The Happy Yard Bar & Kitchen, Plot 879, CBI Colony, Road 45, Jubilee Hills, Hyderabad", "addressLocality": "Hyderabad"}, "geo": {"@type": "GeoCoordinates", "latitude": 17.42974, "longitude": 78.40344}, "hasMap": "https://maps.google.com/?q=The+Happy+Yard+Bar+%26+Kitchen+Road+45+Jubilee+Hills+Hyderabad", "sameAs": "https://www.instagram.com/chelseaindiaofficial/"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Vegas Blues (Hennessey's Tavern)", "address": {"@type": "PostalAddress", "streetAddress": "425 Fremont St #110, Las Vegas, NV 89101 (Hennessey's Tavern)", "addressLocality": "Las Vegas"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.169191, "longitude": -115.141039}, "hasMap": "https://maps.google.com/?q=Hennessey's+Tavern+425+Fremont+St+Las+Vegas"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Vegas Blues @ The Irish Spot", "address": {"@type": "PostalAddress", "streetAddress": "1350 E. Tropicana Ave, Las Vegas, NV 89119", "addressLocality": "Las Vegas"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.10104, "longitude": -115.13466}, "hasMap": "https://maps.google.com/?q=1350+E+Tropicana+Ave+Las+Vegas", "sameAs": "https://www.instagram.com/lv_blues/"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "OC Blues (Poor Richard's)", "address": {"@type": "PostalAddress", "streetAddress": "6412 E Stearns St, Long Beach, CA 90815 (Poor Richard's)", "addressLocality": "Long Beach"}, "geo": {"@type": "GeoCoordinates", "latitude": 33.795354, "longitude": -118.107607}, "hasMap": "https://maps.google.com/?q=Poor+Richard%27s+6412+E+Stearns+St%2C+Long+Beach%2C+CA+90815", "sameAs": "https://www.instagram.com/oc_blues/", "event": [{"@type": "SportsEvent", "name": "Chelsea vs Newcastle", "startDate": "2027-01-03", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "OC Blues (Poor Richard's)", "address": {"@type": "PostalAddress", "streetAddress": "6412 E Stearns St, Long Beach, CA 90815 (Poor Richard's)", "addressLocality": "Long Beach"}}, "homeTeam": {"@type": "SportsTeam", "name": "Chelsea"}, "awayTeam": {"@type": "SportsTeam", "name": "Newcastle"}}]}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "LA Chelsea (Joxer Daly's)", "address": {"@type": "PostalAddress", "streetAddress": "11168 Washington Blvd, Culver City, CA 90232 (Joxer Daly's)", "addressLocality": "Los Angeles"}, "geo": {"@type": "GeoCoordinates", "latitude": 34.00808, "longitude": -118.41235}, "hasMap": "https://maps.google.com/?q=Joxer+Daly's+11168+Washington+Blvd+Culver+City", "sameAs": "https://www.instagram.com/lachelseablues/"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "Madison Blues (Baldwin Street Grille)", "address": {"@type": "PostalAddress", "streetAddress": "Baldwin Street Grille, 1304 E Washington Ave, Madison, WI 53703, USA", "addressLocality": "Madison"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.0876071, "longitude": -89.3663254}, "hasMap": "https://maps.google.com/?q=Baldwin+Street+Grille+1304+E+Washington+Ave+Madison+WI", "sameAs": "https://www.instagram.com/madisonbluescfc/"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Milwaukee Blues (Highbury Pub)", "address": {"@type": "PostalAddress", "streetAddress": "2322 S Kinnickinnic Ave, Milwaukee, WI 53207, USA (Highbury Pub)", "addressLocality": "Milwaukee"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.00254, "longitude": -87.90373}, "hasMap": "https://maps.google.com/?q=Highbury+Pub+2322+S+Kinnickinnic+Ave+Milwaukee", "sameAs": "https://www.instagram.com/mkeblues/"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "Chelsea India Supporters Club – Mumbai (Dave & Buster's)", "address": {"@type": "PostalAddress", "streetAddress": "Dave & Buster's, Infiniti Mall, Andheri West, Mumbai 400053", "addressLocality": "Mumbai"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.14128, "longitude": 72.83095}, "hasMap": "https://maps.google.com/?q=Dave+%26+Buster's+Infiniti+Mall+Andheri+West+Mumbai", "sameAs": "https://www.instagram.com/chelseaindiaofficial/"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "Motor City Blues (The Royal Oak Brewery)", "address": {"@type": "PostalAddress", "streetAddress": "The Royal Oak Brewery, 215 E 4th St, Royal Oak, MI 48067", "addressLocality": "Royal Oak"}, "geo": {"@type": "GeoCoordinates", "latitude": 42.48745, "longitude": -83.1423}, "hasMap": "https://maps.google.com/?q=The+Royal+Oak+Brewery+215+E+4th+St+Royal+Oak+MI", "sameAs": "https://www.instagram.com/motorcityblues_cfc/"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "SF Bay Area Blues (Mad Dog in the Fog)", "address": {"@type": "PostalAddress", "streetAddress": "1568 Haight St, San Francisco, CA 94117 (Mad Dog in the Fog)", "addressLocality": "San Francisco"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.7701, "longitude": -122.4481}, "hasMap": "https://maps.google.com/?q=Mad+Dog+in+the+Fog+1568+Haight+St+San+Francisco"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "OC Blues (O'Malley's on Main)", "address": {"@type": "PostalAddress", "streetAddress": "140 Main St, Seal Beach, CA 90740, USA (O'Malley's on Main)", "addressLocality": "Seal Beach"}, "geo": {"@type": "GeoCoordinates", "latitude": 33.7407869, "longitude": -118.1050975}, "hasMap": "https://maps.google.com/?q=O%27Malley%27s+on+Main+140+Main+St+Seal+Beach+CA", "sameAs": "https://www.instagram.com/oc_blues/"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "BarOrPub", "name": "Tucson Blues (Zerai’s International Bar)", "address": {"@type": "PostalAddress", "streetAddress": "2725 E. Broadway Blvd, Tucson, AZ 85716 (Zerai’s International Bar)", "addressLocality": "Tucson"}, "geo": {"@type": "GeoCoordinates", "latitude": 32.22159, "longitude": -110.9319}, "hasMap": "https://maps.google.com/?q=Zerai’s+International+Bar+2725+E+Broadway+Blvd+Tucson"}}, {"@type": "ListItem", "position": 21, "item": {"@type": "BarOrPub", "name": "CISC Regional Jogja (Baron House, Sahid Raya Hotel)", "address": {"@type": "PostalAddress", "streetAddress": "Baron House, Sahid Raya Hotel & Convention, Jl. Babarsari No. 2, Caturtunggal, Depok, Sleman, Yogyakarta, Indonesia", "addressLocality": "Yogyakarta"}, "geo": {"@type": "GeoCoordinates", "latitude": -7.77961, "longitude": 110.41301}, "hasMap": "https://maps.google.com/?q=Sahid+Raya+Hotel+Convention+Babarsari+Yogyakarta", "sameAs": "https://www.instagram.com/cisc_jogja/"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántas peñas del Chelsea hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 21 peñas y bares de encuentro del Chelsea en 20 ciudades. Cada una es un grupo de aficionados que se reúne en un bar para ver los partidos.</p>
+    <h3>¿Qué ciudades tienen más peñas del Chelsea?</h3>
+    <p>Las ciudades con más peñas son Las Vegas (2).</p>
+    <h3>¿Qué significan los colores verde, azul y gris del mapa?</h3>
+    <p>Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match &amp; Bars y las confirmaciones semanales que revisa Match &amp; Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    <h3>¿De dónde salen las direcciones?</h3>
+    <p>De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada».</p>
+    <h3>¿Cómo puede un bar aparecer o confirmar sus partidos?</h3>
+    <p>Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántas peñas del Chelsea hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 21 peñas y bares de encuentro del Chelsea en 20 ciudades. Cada una es un grupo de aficionados que se reúne en un bar para ver los partidos."}}, {"@type": "Question", "name": "¿Qué ciudades tienen más peñas del Chelsea?", "acceptedAnswer": {"@type": "Answer", "text": "Las ciudades con más peñas son Las Vegas (2)."}}, {"@type": "Question", "name": "¿Qué significan los colores verde, azul y gris del mapa?", "acceptedAnswer": {"@type": "Answer", "text": "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."}}, {"@type": "Question", "name": "¿De dónde salen las direcciones?", "acceptedAnswer": {"@type": "Answer", "text": "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."}}, {"@type": "Question", "name": "¿Cómo puede un bar aparecer o confirmar sus partidos?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="/es/amsterdam">Ámsterdam</a> · <a href="/es/barcelona">Barcelona</a> · <a href="/es/berlin">Berlín</a> · <a href="/es/bilbao">Bilbao</a> · <a href="/es/brussels">Bruselas</a> · <a href="/es/cardiff">Cardiff</a> · <a href="/es/cork">Cork</a> · <a href="/es/krakow">Cracovia</a> · <a href="/es/dublin">Dublín</a> · <a href="/es/lisbon">Lisboa</a> · <a href="/es/liverpool-city">Liverpool</a> · <a href="/es/london">Londres</a> · <a href="/es/madrid">Madrid</a> · <a href="/es/manchester">Manchester</a> · <a href="/es/milan">Milán</a> · <a href="/es/munich">Múnich</a> · <a href="/es/new-york">Nueva York</a> · <a href="/es/paris">París</a> · <a href="/es/rome">Roma</a> · <a href="/es/zurich">Zúrich</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="/es/barca">FC Barcelona</a> · <a href="/es/atletico">Atlético de Madrid</a> · <a href="/es/realmadrid">Real Madrid</a> · <a href="/es/boca">Boca Juniors</a> · <a href="/es/river">River Plate</a> · <a href="/es/liverpool">Liverpool FC</a> · <a href="/es/manutd">Manchester United</a> · <a href="/es/bayern">Bayern Munich</a> · <a href="/es/arsenal">Arsenal</a> · <a href="/es/everton">Everton</a> · <a href="/es/manchester-city">Manchester City</a> · <a href="/es/chelsea">Chelsea</a> · <a href="/es/tottenham">Tottenham</a> · <a href="/es/leeds">Leeds United</a> · <a href="/es/49ers">San Francisco 49ers</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="/es/realmadrid-in-madrid">Real Madrid en Madrid</a> · <a href="/es/barca-in-barcelona">FC Barcelona en Barcelona</a> · <a href="/es/atletico-in-london">Atlético de Madrid en Londres</a> · <a href="/es/atletico-in-madrid">Atlético de Madrid en Madrid</a> · <a href="/es/atletico-in-paris">Atlético de Madrid en París</a> · <a href="/es/arsenal-in-london">Arsenal en Londres</a> · <a href="/es/everton-in-liverpool">Everton en Liverpool</a> · <a href="/es/liverpool-in-liverpool">Liverpool FC en Liverpool</a> · <a href="/es/barca-in-london">FC Barcelona en Londres</a> · <a href="/es/liverpool-in-new-york">Liverpool FC en Nueva York</a> · <a href="/es/liverpool-in-paris">Liverpool FC en París</a> · <a href="/es/arsenal-in-chicago">Arsenal en Chicago</a></p>
+      <p><strong>Guías:</strong> <a href="/es/fixtures">Partidos de esta semana</a> · <a href="/es/this-week">Los grandes partidos de la semana</a> · <a href="/es/nfl-spain">NFL en España</a> · <a href="/es/nfl-france">NFL en Francia</a> · <a href="/es/nfl-germany">NFL en Alemania</a> · <a href="/es/nfl-italy">NFL en Italia</a> · <a href="/es/laliga-china">LaLiga en China</a> · <a href="/es/india">Fútbol en la India</a></p>
+      <p><a href="/es/legal">Aviso legal, privacidad y créditos de imágenes</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

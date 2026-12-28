@@ -28,7 +28,7 @@
       geoApprox: (c) => `Ubicación aproximada${c ? ": " + c : ""}. ¿No estás ahí? Pulsa 📍 Cerca de mí.`
     }
   };
-  const tx = (k, ...a) => { const v = TX[LANG][k]; return typeof v === "function" ? v(...a) : v; };
+  const tx = (k, ...a) => { const v = TX[LANG][k]; return M.plural(typeof v === "function" ? v(...a) : v); };
 
   const CITY_CENTERS = {
     Barcelona: [41.387, 2.168], London: [51.507, -0.127], Paris: [48.857, 2.351], Madrid: [40.417, -3.703],
@@ -103,7 +103,8 @@
   const TEAM_SLUGS = {
     barca: "Barcelona", madrid: "Real Madrid", realmadrid: "Real Madrid", atletico: "Atlético Madrid",
     liverpool: "Liverpool", arsenal: "Arsenal", manutd: "Manchester United", "manchester-city": "Manchester City",
-    mancity: "Manchester City", everton: "Everton", bayern: "Bayern", boca: "Boca Juniors", river: "River Plate"
+    mancity: "Manchester City", everton: "Everton", bayern: "Bayern", boca: "Boca Juniors", river: "River Plate",
+    chelsea: "Chelsea", tottenham: "Tottenham", spurs: "Tottenham", leeds: "Leeds United", "49ers": "San Francisco 49ers"
   };
   function resolveTeam(raw) {
     if (!raw) return "";
