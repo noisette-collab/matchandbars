@@ -1799,5 +1799,37 @@
     "urls": [
       "https://www.oreillys.com/post/sportfrankfurt"
     ]
+  },
+  {
+    "id": "london-oneills-enfield",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=93505"
+    ]
+  },
+  {
+    "id": "london-oneills-leytonstone",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=61530"
+    ]
+  },
+  {
+    "id": "london-oneills-beckenham",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=7293"
+    ]
+  },
+  {
+    "id": "oneills-bristol",
+    "parser": "matchpint",
+    "tz": "Europe/London",
+    "urls": [
+      "https://fanzo.verseapps.co.uk/matchpint/?bun=165123"
+    ]
   }
 ]
