@@ -267,6 +267,13 @@
   },
   {
     "team": "Arsenal",
+    "city": "Athens",
+    "page": "arsenal-in-athens.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
     "city": "Barcelona",
     "page": "arsenal-in-barcelona.html",
     "clubs": 1
@@ -772,6 +779,20 @@
     "team": "Liverpool",
     "city": "Boston",
     "page": "liverpool-in-boston.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Bucharest",
+    "page": "liverpool-in-bucharest.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Budapest",
+    "page": "liverpool-in-budapest.html",
     "clubs": 1,
     "noindex": true
   },

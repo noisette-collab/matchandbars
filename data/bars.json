@@ -59569,6 +59569,2267 @@
     "community": false
   },
   {
+    "id": "budapest-the-pointer-pub",
+    "name": "The Pointer Pub",
+    "city": "Budapest",
+    "zone": "Terézváros (VI. kerület)",
+    "address": "Bajcsy-Zsilinszky út 21, 1065 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.50253,
+    "lng": 19.05526,
+    "maps": "https://maps.google.com/?q=The+Pointer+Pub+Bajcsy-Zsilinszky+%C3%BAt+21%2C+1065+Budapest",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Pub that shows the Premier League and European club football.",
+    "notesEs": "Pub que pone la Premier League y fútbol europeo de clubes.",
+    "source": "justbudapest.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-ziccer-trollfoci-sport-pub",
+    "name": "Ziccer – TrollFoci Sport Pub",
+    "city": "Budapest",
+    "zone": "Terézváros (VI. kerület)",
+    "address": "Ó utca 36, 1066 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.50501,
+    "lng": 19.0591,
+    "maps": "https://maps.google.com/?q=Ziccer+%E2%80%93+TrollFoci+Sport+Pub+%C3%93+utca+36%2C+1066+Budapest",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Football pub focused on the Hungarian league and the national team. Also shows Formula 1.",
+    "notesEs": "Pub futbolero centrado en la liga húngara y la selección. También pone Fórmula 1.",
+    "source": "budappest.com; hungaryunlocked.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-champs-sport-pub-restaurant",
+    "name": "Champs Sport Pub & Restaurant",
+    "city": "Budapest",
+    "zone": "Erzsébetváros (VII. kerület)",
+    "address": "Dohány utca 20, 1074 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.49569,
+    "lng": 19.06249,
+    "maps": "https://maps.google.com/?q=Champs+Sport+Pub+%26+Restaurant+Doh%C3%A1ny+utca+20%2C+1074+Budapest",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Sports pub that shows several matches at once on many screens. Closed on Mondays.",
+    "notesEs": "Pub deportivo que pone varios partidos a la vez en muchas pantallas. Cierra los lunes.",
+    "source": "justbudapest.com; hungaryunlocked.com; timeout.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-stifler-sports-bar",
+    "name": "Stifler Sports Bar",
+    "city": "Budapest",
+    "zone": "Erzsébetváros (VII. kerület)",
+    "address": "Erzsébet körút 19, 1073 Budapest, Hungary",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 47.49994,
+    "lng": 19.06948,
+    "maps": "https://maps.google.com/?q=Stifler+Sports+Bar+Erzs%C3%A9bet+k%C3%B6r%C3%BAt+19%2C+1073+Budapest",
+    "tags": [
+      "football",
+      "nfl",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Sports bar with 19 large TVs. Shows football and the NFL.",
+    "notesEs": "Bar deportivo con 19 televisores grandes. Pone fútbol y NFL.",
+    "source": "timeout.com; hungaryunlocked.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-becketts-irish-bar",
+    "name": "Becketts Irish Bar",
+    "city": "Budapest",
+    "zone": "Terézváros (VI. kerület)",
+    "address": "Liszt Ferenc tér 11, 1061 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.50439,
+    "lng": 19.06296,
+    "maps": "https://maps.google.com/?q=Becketts+Irish+Bar+Liszt+Ferenc+t%C3%A9r+11%2C+1061+Budapest",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Irish bar showing the Premier League, the Champions League and the big summer tournaments.",
+    "notesEs": "Bar irlandés que pone la Premier League, la Champions League y los grandes torneos de verano.",
+    "source": "timeout.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-davy-byrnes-irish-pub",
+    "name": "Davy Byrne's Irish Pub",
+    "city": "Budapest",
+    "zone": "Belváros (V. kerület)",
+    "address": "Sörház utca 4, 1056 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.48933,
+    "lng": 19.05481,
+    "maps": "https://maps.google.com/?q=Davy+Byrne%27s+Irish+Pub+S%C3%B6rh%C3%A1z+utca+4%2C+1056+Budapest",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Irish pub with plenty of televised sport.",
+    "notesEs": "Pub irlandés con mucho deporte en televisión.",
+    "source": "timeout.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-james-joyce-irish-bar",
+    "name": "James Joyce Irish Bar",
+    "city": "Budapest",
+    "zone": "Lipótváros (V. kerület)",
+    "address": "Podmaniczky Frigyes tér 4, 1054 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.50308,
+    "lng": 19.05391,
+    "maps": "https://maps.google.com/?q=James+Joyce+Irish+Bar+Podmaniczky+Frigyes+t%C3%A9r+4%2C+1054+Budapest",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Irish bar that shows several football matches a day.",
+    "notesEs": "Bar irlandés que pone varios partidos de fútbol al día.",
+    "source": "timeout.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-the-pointer-pub-szent-istvan-korut",
+    "name": "The Pointer Pub (Szent István körút)",
+    "city": "Budapest",
+    "zone": "Lipótváros (V. kerület)",
+    "address": "Szent István körút 21, 1055 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.51116,
+    "lng": 19.05303,
+    "maps": "https://maps.google.com/?q=The+Pointer+Pub+%28Szent+Istv%C3%A1n+k%C3%B6r%C3%BAt%29+Szent+Istv%C3%A1n+k%C3%B6r%C3%BAt+21%2C+1055+Budapest",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Pub that shows the Premier League and European club football.",
+    "notesEs": "Pub que pone la Premier League y fútbol europeo de clubes.",
+    "source": "justbudapest.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-stifler-beer-house-kitchen",
+    "name": "Stifler Beer House & Kitchen",
+    "city": "Budapest",
+    "zone": "Palotanegyed (VIII. kerület)",
+    "address": "Rákóczi út 29, 1088 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.49573,
+    "lng": 19.0667,
+    "maps": "https://maps.google.com/?q=Stifler+Beer+House+%26+Kitchen+R%C3%A1k%C3%B3czi+%C3%BAt+29%2C+1088+Budapest",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Beer house of the Stifler group. Screened the 2026 World Cup.",
+    "notesEs": "Cervecería del grupo Stifler. Puso el Mundial 2026.",
+    "source": "budappest.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-stifler-garden",
+    "name": "Stifler Garden",
+    "city": "Budapest",
+    "zone": "Istvánmező (XIV. kerület)",
+    "address": "Stefánia út 1, 1143 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.50285,
+    "lng": 19.10708,
+    "maps": "https://maps.google.com/?q=Stifler+Garden+Stef%C3%A1nia+%C3%BAt+1%2C+1143+Budapest",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Beer garden of the Stifler group. Screened the 2026 World Cup.",
+    "notesEs": "Terraza cervecera del grupo Stifler. Puso el Mundial 2026.",
+    "source": "budappest.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-pingvin-pub",
+    "name": "Pingvin Pub",
+    "city": "Budapest",
+    "zone": "Szentimreváros (XI. kerület)",
+    "address": "Bocskai út 33, 1113 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.47602,
+    "lng": 19.03883,
+    "maps": "https://maps.google.com/?q=Pingvin+Pub+Bocskai+%C3%BAt+33%2C+1113+Budapest",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Pub that shows matches on two large screens.",
+    "notesEs": "Pub que pone los partidos en dos pantallas grandes.",
+    "source": "welovebudapest.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-iron-bar-dartsgaleria",
+    "name": "Iron Bar & DartsGaléria",
+    "city": "Budapest",
+    "zone": "Lipótváros (V. kerület)",
+    "address": "Bajcsy-Zsilinszky út 64, 1054 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.50698,
+    "lng": 19.05475,
+    "maps": "https://maps.google.com/?q=Iron+Bar+%26+DartsGal%C3%A9ria+Bajcsy-Zsilinszky+%C3%BAt+64%2C+1054+Budapest",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-puskas-sportbar-gozsdu",
+    "name": "Puskás Sportbar Gozsdu",
+    "city": "Budapest",
+    "zone": "Erzsébetváros (VII. kerület)",
+    "address": "Király utca 13, 1075 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.49833,
+    "lng": 19.05966,
+    "maps": "https://maps.google.com/?q=Pusk%C3%A1s+Sportbar+Gozsdu+Kir%C3%A1ly+utca+13%2C+1075+Budapest",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "budapest-passport-pub",
+    "name": "Passport Pub",
+    "city": "Budapest",
+    "zone": "Pasarét (II. kerület)",
+    "address": "Pasaréti út 12, 1026 Budapest, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.51082,
+    "lng": 19.00995,
+    "maps": "https://maps.google.com/?q=Passport+Pub+Pasar%C3%A9ti+%C3%BAt+12%2C+1026+Budapest",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Pub with large screens in two rooms. Shows football and other sports.",
+    "notesEs": "Pub con pantallas grandes en dos salas. Pone fútbol y otros deportes.",
+    "source": "welovebudapest.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "gyor-paneer-sport-pub",
+    "name": "Paneer Sport Pub",
+    "city": "Győr",
+    "address": "Nagysándor József utca 31, 9027 Győr, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.69539,
+    "lng": 17.66236,
+    "maps": "https://maps.google.com/?q=Paneer+Sport+Pub+Nagys%C3%A1ndor+J%C3%B3zsef+utca+31%2C+9027+Gy%C5%91r",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Indian restaurant and sports pub on the first floor of the ETO Park shopping centre, with live broadcasts.",
+    "notesEs": "Restaurante indio y pub deportivo en la primera planta del centro comercial ETO Park, con retransmisiones en directo.",
+    "source": "sze.hu; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "szeged-fur-seals-sports-bar",
+    "name": "Fur Seals Sports Bar",
+    "city": "Szeged",
+    "address": "Klauzál tér 12, 6721 Szeged, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.25222,
+    "lng": 20.14773,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Fur+Seals+Sports+Bar+Klauz%C3%A1l+t%C3%A9r+12%2C+6721+Szeged",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "szeged-barka-szeged",
+    "name": "Bárka Szeged",
+    "city": "Szeged",
+    "address": "Roosevelt tér 1, 6720 Szeged, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.25131,
+    "lng": 20.15185,
+    "maps": "https://maps.google.com/?q=B%C3%A1rka+Szeged+Roosevelt+t%C3%A9r+1%2C+6720+Szeged",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "szeged-cheers-bar-szeged",
+    "name": "Cheers Bar Szeged",
+    "city": "Szeged",
+    "address": "Kelemen László utca 3, 6720 Szeged, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.25057,
+    "lng": 20.14789,
+    "maps": "https://maps.google.com/?q=Cheers+Bar+Szeged+Kelemen+L%C3%A1szl%C3%B3+utca+3%2C+6720+Szeged",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Bar with TVs, darts and table football.",
+    "notesEs": "Bar con televisores, dardos y futbolín.",
+    "source": "szegedtourism.hu; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "debrecen-zafir-dama-titka",
+    "name": "Zafir Dáma Titka",
+    "city": "Debrecen",
+    "address": "Hal köz, 4025 Debrecen, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.5295,
+    "lng": 21.62302,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Zafir+D%C3%A1ma+Titka+Hal+k%C3%B6z%2C+4025+Debrecen",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "miskolc-il-baffo",
+    "name": "Il Baffo",
+    "city": "Miskolc",
+    "address": "Zsigmondy Vilmos utca 2, 3527 Miskolc, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 48.10667,
+    "lng": 20.80753,
+    "maps": "https://maps.google.com/?q=Il+Baffo+Zsigmondy+Vilmos+utca+2%2C+3527+Miskolc",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bekescsaba-four-bar",
+    "name": "Four Bar",
+    "city": "Békéscsaba",
+    "address": "Szent István tér 10, 5600 Békéscsaba, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.68139,
+    "lng": 21.09727,
+    "maps": "https://maps.google.com/?q=Four+Bar+Szent+Istv%C3%A1n+t%C3%A9r+10%2C+5600+B%C3%A9k%C3%A9scsaba",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "szombathely-grund-pub",
+    "name": "Grund Pub",
+    "city": "Szombathely",
+    "address": "Kőszegi utca 9, 9700 Szombathely, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.23281,
+    "lng": 16.62096,
+    "maps": "https://maps.google.com/?q=Grund+Pub+K%C5%91szegi+utca+9%2C+9700+Szombathely",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "veszprem-nyarkert",
+    "name": "Nyárkert",
+    "city": "Veszprém",
+    "address": "Színházkert, 8200 Veszprém, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.09198,
+    "lng": 17.90686,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Ny%C3%A1rkert+Sz%C3%ADnh%C3%A1zkert%2C+8200+Veszpr%C3%A9m",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Open-air summer garden in the theatre park.",
+    "notesEs": "Terraza de verano al aire libre en el parque del teatro.",
+    "source": "veszpreminfo.hu; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "balatonfured-balaton-etterem",
+    "name": "Balaton Étterem",
+    "city": "Balatonfüred",
+    "address": "Kisfaludy utca 5, 8230 Balatonfüred, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.95479,
+    "lng": 17.89495,
+    "maps": "https://maps.google.com/?q=Balaton+%C3%89tterem+Kisfaludy+utca+5%2C+8230+Balatonf%C3%BCred",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "balatonfured-obol-piknik",
+    "name": "Öböl Piknik",
+    "city": "Balatonfüred",
+    "address": "Kerekedi utca 1, 8230 Balatonfüred, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.96642,
+    "lng": 17.90759,
+    "maps": "https://maps.google.com/?q=%C3%96b%C3%B6l+Piknik+Kerekedi+utca+1%2C+8230+Balatonf%C3%BCred",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "csopak-mas-tolcser",
+    "name": "MÁS Tölcsér",
+    "city": "Csopak",
+    "address": "Örkény István sétány 6, 8229 Csopak, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.96825,
+    "lng": 17.93238,
+    "maps": "https://maps.google.com/?q=M%C3%81S+T%C3%B6lcs%C3%A9r+%C3%96rk%C3%A9ny+Istv%C3%A1n+s%C3%A9t%C3%A1ny+6%2C+8229+Csopak",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "heviz-brix-bistro",
+    "name": "BRIX Bistro",
+    "city": "Hévíz",
+    "address": "Rákóczi utca 16-18, 8380 Hévíz, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.78876,
+    "lng": 17.18925,
+    "maps": "https://maps.google.com/?q=BRIX+Bistro+R%C3%A1k%C3%B3czi+utca+16-18%2C+8380+H%C3%A9v%C3%ADz",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "tihany-villa-pisky-terasza",
+    "name": "Villa Pisky Terasza",
+    "city": "Tihany",
+    "address": "Halász köz 9, 8237 Tihany, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.91562,
+    "lng": 17.88867,
+    "maps": "https://maps.google.com/?q=Villa+Pisky+Terasza+Hal%C3%A1sz+k%C3%B6z+9%2C+8237+Tihany",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "zamardi-zama-bar",
+    "name": "Zama Bár",
+    "city": "Zamárdi",
+    "address": "Petőfi Sándor utca 16, 8621 Zamárdi, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.88268,
+    "lng": 17.94758,
+    "maps": "https://maps.google.com/?q=Zama+B%C3%A1r+Pet%C5%91fi+S%C3%A1ndor+utca+16%2C+8621+Zam%C3%A1rdi",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dunaujvaros-pizza-paradise",
+    "name": "Pizza Paradise",
+    "city": "Dunaújváros",
+    "address": "Városháza tér 2, 2400 Dunaújváros, Hungary",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.96537,
+    "lng": 18.94065,
+    "maps": "https://maps.google.com/?q=Pizza+Paradise+V%C3%A1rosh%C3%A1za+t%C3%A9r+2%2C+2400+Duna%C3%BAjv%C3%A1ros",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bucharest-mojo-sports-bar",
+    "name": "Mojo Sports Bar",
+    "city": "Bucharest",
+    "zone": "Old Town",
+    "address": "Strada Lipscani 69, 030167 București, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.43186,
+    "lng": 26.10237,
+    "maps": "https://maps.google.com/?q=Mojo+Sports+Bar+Strada+Lipscani+69%2C+030167+Bucure%C8%99ti",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Old Town bar showing the Premier League, the Champions League, the Europa League and international tournaments.",
+    "notesEs": "Bar del casco antiguo que pone la Premier League, la Champions League, la Europa League y torneos internacionales.",
+    "source": "visitbucharest.today; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bucharest-st-patrick-irish-pub-sports-bar",
+    "name": "St. Patrick Irish Pub & Sports Bar",
+    "city": "Bucharest",
+    "zone": "Old Town",
+    "address": "Strada Smârdan 23-25, 030072 București, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.43151,
+    "lng": 26.09988,
+    "maps": "https://maps.google.com/?q=St.+Patrick+Irish+Pub+%26+Sports+Bar+Strada+Sm%C3%A2rdan+23-25%2C+030072+Bucure%C8%99ti",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bucharest-the-harp-irish-pub",
+    "name": "The Harp Irish Pub",
+    "city": "Bucharest",
+    "zone": "Piața Unirii",
+    "address": "Strada Bibescu Vodă 1, 040151 București, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.42562,
+    "lng": 26.10304,
+    "maps": "https://maps.google.com/?q=The+Harp+Irish+Pub+Strada+Bibescu+Vod%C4%83+1%2C+040151+Bucure%C8%99ti",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bucharest-the-dubliner-irish-pub",
+    "name": "The Dubliner Irish Pub",
+    "city": "Bucharest",
+    "zone": "Piața Victoriei",
+    "address": "Șoseaua Nicolae Titulescu 18, 011142 București, Romania",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 44.45223,
+    "lng": 26.07728,
+    "maps": "https://maps.google.com/?q=The+Dubliner+Irish+Pub+%C8%98oseaua+Nicolae+Titulescu+18%2C+011142+Bucure%C8%99ti",
+    "tags": [
+      "football",
+      "rugby",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Irish pub showing football, rugby and other major sports.",
+    "notesEs": "Pub irlandés con fútbol, rugby y otros grandes deportes.",
+    "source": "visitbucharest.today; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bucharest-halftime",
+    "name": "Halftime",
+    "city": "Bucharest",
+    "zone": "Old Town",
+    "address": "Strada Gabroveni 14, 030088 București, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.43118,
+    "lng": 26.10223,
+    "maps": "https://maps.google.com/?q=Halftime+Strada+Gabroveni+14%2C+030088+Bucure%C8%99ti",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Old Town sports bar with live football.",
+    "notesEs": "Bar deportivo del casco antiguo con fútbol en directo.",
+    "source": "visitbucharest.today; zilesinopti.ro; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bucharest-stadio",
+    "name": "Stadio",
+    "city": "Bucharest",
+    "zone": "City centre",
+    "address": "Strada Ion Câmpineanu 11, 010031 București, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.4372,
+    "lng": 26.09912,
+    "maps": "https://maps.google.com/?q=Stadio+Strada+Ion+C%C3%A2mpineanu+11%2C+010031+Bucure%C8%99ti",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Restaurant with football on screens around its central atrium.",
+    "notesEs": "Restaurante con fútbol en las pantallas de su patio central.",
+    "source": "visitbucharest.today; zilesinopti.ro; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bucharest-dreamers-pub",
+    "name": "Dreamer's Pub",
+    "venue": "bucharest-dreamers-pub",
+    "venueName": "Dreamer's Pub",
+    "city": "Bucharest",
+    "zone": "Cișmigiu",
+    "address": "Strada General H. M. Berthelot 111, 010172 București, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.44113,
+    "lng": 26.08168,
+    "maps": "https://maps.google.com/?q=Dreamer%27s+Pub+Strada+General+H.+M.+Berthelot+111%2C+010172+Bucure%C8%99ti",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Pub with live football and darts. Meeting place of the official Liverpool supporters club in Bucharest.",
+    "notesEs": "Pub con fútbol en directo y dardos. Punto de encuentro de la peña oficial del Liverpool en Bucarest.",
+    "source": "liverpoolfc.com; visitbucharest.today; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lfc-olsc-bucharest-dreamers",
+    "name": "OLSC Bucharest (Dreamer's Pub)",
+    "venue": "bucharest-dreamers-pub",
+    "venueName": "Dreamer's Pub",
+    "city": "Bucharest",
+    "zone": "Cișmigiu",
+    "address": "Strada General H. M. Berthelot 111, 010172 București, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.44113,
+    "lng": 26.08168,
+    "maps": "https://maps.google.com/?q=Dreamer%27s+Pub+Strada+General+H.+M.+Berthelot+111%2C+010172+Bucure%C8%99ti",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "liverpool"
+    ],
+    "bestFor": "Liverpool matches",
+    "notes": "Official Liverpool Supporters Club in Bucharest: meets at Dreamer's Pub for every Liverpool match.",
+    "notesEs": "Peña oficial del Liverpool en Bucarest: se reúne en Dreamer's Pub para todos los partidos del Liverpool.",
+    "source": "liverpoolfc.com; OpenStreetMap",
+    "isPena": true,
+    "community": false,
+    "team": "Liverpool"
+  },
+  {
+    "id": "bucharest-kilkenny-irish-pub",
+    "name": "Kilkenny Irish Pub",
+    "city": "Bucharest",
+    "zone": "Old Town",
+    "address": "Strada Franceză 46, 030105 București, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.42996,
+    "lng": 26.10001,
+    "maps": "https://maps.google.com/?q=Kilkenny+Irish+Pub+Strada+Francez%C4%83+46%2C+030105+Bucure%C8%99ti",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bucharest-primus",
+    "name": "Primus",
+    "city": "Bucharest",
+    "zone": "Piața Romană",
+    "address": "Strada George Enescu 3, 010301 București, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.4422,
+    "lng": 26.09459,
+    "maps": "https://maps.google.com/?q=Primus+Strada+George+Enescu+3%2C+010301+Bucure%C8%99ti",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-opeters-irish-pub-grill",
+    "name": "O'Peter's Irish Pub & Grill",
+    "city": "Cluj-Napoca",
+    "zone": "Centru",
+    "address": "Strada Vasile Goldiș 4, 400112 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.77154,
+    "lng": 23.58766,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=O%27Peter%27s+Irish+Pub+%26+Grill+Strada+Vasile+Goldi%C8%99+4%2C+400112+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Irish pub that shows matches on large screens.",
+    "notesEs": "Pub irlandés que pone los partidos en pantallas grandes.",
+    "source": "zilesinopti.ro; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-corner-house-lounge-sports-bar",
+    "name": "Corner House Lounge & Sports Bar",
+    "city": "Cluj-Napoca",
+    "zone": "Centru",
+    "address": "Strada Paul Chinezu 2, 400021 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.77042,
+    "lng": 23.58612,
+    "maps": "https://maps.google.com/?q=Corner+House+Lounge+%26+Sports+Bar+Strada+Paul+Chinezu+2%2C+400021+Cluj-Napoca",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-londoner-pub",
+    "name": "Londoner Pub",
+    "city": "Cluj-Napoca",
+    "zone": "Centru",
+    "address": "Strada Émile Zola 5, 400112 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.77172,
+    "lng": 23.58802,
+    "maps": "https://maps.google.com/?q=Londoner+Pub+Strada+%C3%89mile+Zola+5%2C+400112+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Pub that shows football matches.",
+    "notesEs": "Pub que pone partidos de fútbol.",
+    "source": "liberoguide.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-shepherds-pub-kitchen",
+    "name": "Shepherd's Pub & Kitchen",
+    "city": "Cluj-Napoca",
+    "zone": "Centru",
+    "address": "Strada Brassai Sámuel 3, 400104 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.77226,
+    "lng": 23.59128,
+    "maps": "https://maps.google.com/?q=Shepherd%27s+Pub+%26+Kitchen+Strada+Brassai+S%C3%A1muel+3%2C+400104+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-4-champions",
+    "name": "4 Champions",
+    "city": "Cluj-Napoca",
+    "zone": "Cluj Arena",
+    "address": "Aleea Stadionului 2, 400375 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.76692,
+    "lng": 23.5709,
+    "maps": "https://maps.google.com/?q=4+Champions+Aleea+Stadionului+2%2C+400375+Cluj-Napoca",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-marty-sports-grill",
+    "name": "Marty Sports & Grill",
+    "city": "Cluj-Napoca",
+    "zone": "Zorilor",
+    "address": "Strada Republicii 109, 400489 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.75659,
+    "lng": 23.5946,
+    "maps": "https://maps.google.com/?q=Marty+Sports+%26+Grill+Strada+Republicii+109%2C+400489+Cluj-Napoca",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-marty-plaza",
+    "name": "Marty Plaza",
+    "city": "Cluj-Napoca",
+    "zone": "Mănăștur",
+    "address": "Calea Mănăștur 2-6, 400372 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.76329,
+    "lng": 23.57168,
+    "maps": "https://maps.google.com/?q=Marty+Plaza+Calea+M%C4%83n%C4%83%C8%99tur+2-6%2C+400372+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-marty-society",
+    "name": "Marty Society",
+    "city": "Cluj-Napoca",
+    "zone": "Centru",
+    "address": "Strada Victor Babeș 39, 400012 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.76385,
+    "lng": 23.58523,
+    "maps": "https://maps.google.com/?q=Marty+Society+Strada+Victor+Babe%C8%99+39%2C+400012+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-london-pub",
+    "name": "London Pub",
+    "city": "Cluj-Napoca",
+    "zone": "Centru",
+    "address": "Strada Piezișă 22, 400371 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.76343,
+    "lng": 23.57729,
+    "maps": "https://maps.google.com/?q=London+Pub+Strada+Piezi%C8%99%C4%83+22%2C+400371+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-makeba",
+    "name": "Makeba",
+    "city": "Cluj-Napoca",
+    "zone": "Centru",
+    "address": "Strada Inocențiu Micu Klein 23, 400087 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.7671,
+    "lng": 23.58752,
+    "maps": "https://maps.google.com/?q=Makeba+Strada+Inocen%C8%9Biu+Micu+Klein+23%2C+400087+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-engels-bistro",
+    "name": "Engels Bistro",
+    "city": "Cluj-Napoca",
+    "zone": "Andrei Mureșanu",
+    "address": "Strada Brașov 56A, 400347 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.76181,
+    "lng": 23.60567,
+    "maps": "https://maps.google.com/?q=Engels+Bistro+Strada+Bra%C8%99ov+56A%2C+400347+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-engels-city",
+    "name": "Engels City",
+    "city": "Cluj-Napoca",
+    "zone": "Mărăști",
+    "address": "Strada Dorobanților 107, 400609 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.77686,
+    "lng": 23.61415,
+    "maps": "https://maps.google.com/?q=Engels+City+Strada+Doroban%C8%9Bilor+107%2C+400609+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-mates-pub",
+    "name": "Mates Pub",
+    "city": "Cluj-Napoca",
+    "zone": "Zorilor",
+    "address": "Strada Observatorului 109, 400363 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.754,
+    "lng": 23.58517,
+    "maps": "https://maps.google.com/?q=Mates+Pub+Strada+Observatorului+109%2C+400363+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-old-shepherd",
+    "name": "Old Shepherd",
+    "city": "Cluj-Napoca",
+    "zone": "Centru",
+    "address": "Calea Moților 8, 400003 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.76883,
+    "lng": 23.58454,
+    "maps": "https://maps.google.com/?q=Old+Shepherd+Calea+Mo%C8%9Bilor+8%2C+400003+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cluj-napoca-che-guevara",
+    "name": "Che Guevara",
+    "city": "Cluj-Napoca",
+    "zone": "Centru",
+    "address": "Piața Unirii 10, 400015 Cluj-Napoca, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.76899,
+    "lng": 23.58927,
+    "maps": "https://maps.google.com/?q=Che+Guevara+Pia%C8%9Ba+Unirii+10%2C+400015+Cluj-Napoca",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "brasov-champions-sports-bar",
+    "name": "Champions Sports Bar",
+    "city": "Brașov",
+    "address": "Strada Mureșenilor 28, 500030 Brașov, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.64504,
+    "lng": 25.58979,
+    "maps": "https://maps.google.com/?q=Champions+Sports+Bar+Strada+Mure%C8%99enilor+28%2C+500030+Bra%C8%99ov",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "brasov-opeters-irish-pub-brasov",
+    "name": "O'Peter's Irish Pub Brașov",
+    "city": "Brașov",
+    "address": "Strada Republicii 19, 500030 Brașov, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.64312,
+    "lng": 25.59193,
+    "maps": "https://maps.google.com/?q=O%27Peter%27s+Irish+Pub+Bra%C8%99ov+Strada+Republicii+19%2C+500030+Bra%C8%99ov",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Irish pub on the main pedestrian street, with live music.",
+    "notesEs": "Pub irlandés en la principal calle peatonal, con música en directo.",
+    "source": "zilesinopti.ro; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "brasov-piata-sfatului-pub",
+    "name": "Piața Sfatului Pub",
+    "city": "Brașov",
+    "address": "Piața Sfatului 27, 500025 Brașov, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.64285,
+    "lng": 25.58813,
+    "maps": "https://maps.google.com/?q=Pia%C8%9Ba+Sfatului+Pub+Pia%C8%9Ba+Sfatului+27%2C+500025+Bra%C8%99ov",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "timisoara-joy-pub",
+    "name": "Joy Pub",
+    "city": "Timișoara",
+    "address": "Strada Barbu Iscovescu 2, 300561 Timișoara, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.75241,
+    "lng": 21.24065,
+    "maps": "https://maps.google.com/?q=Joy+Pub+Strada+Barbu+Iscovescu+2%2C+300561+Timi%C8%99oara",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "timisoara-the-scotland-yard",
+    "name": "The Scotland Yard",
+    "city": "Timișoara",
+    "address": "Strada Eugeniu de Savoya 9, 300085 Timișoara, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.75661,
+    "lng": 21.22869,
+    "maps": "https://maps.google.com/?q=The+Scotland+Yard+Strada+Eugeniu+de+Savoya+9%2C+300085+Timi%C8%99oara",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "tripaligner.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "timisoara-josefin-pub",
+    "name": "Josefin Pub",
+    "city": "Timișoara",
+    "address": "Strada Iancu Văcărescu 31, 300179 Timișoara, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.74479,
+    "lng": 21.20837,
+    "maps": "https://maps.google.com/?q=Josefin+Pub+Strada+Iancu+V%C4%83c%C4%83rescu+31%2C+300179+Timi%C8%99oara",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Pub in the Iosefin district with sports nights.",
+    "notesEs": "Pub del barrio de Iosefin con noches dedicadas al deporte.",
+    "source": "zilesinopti.ro; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sibiu-supporter-sports-pub-grill",
+    "name": "Supporter Sports Pub & Grill",
+    "city": "Sibiu",
+    "address": "Bulevardul Victoriei 26, 550024 Sibiu, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.78913,
+    "lng": 24.14334,
+    "maps": "https://maps.google.com/?q=Supporter+Sports+Pub+%26+Grill+Bulevardul+Victoriei+26%2C+550024+Sibiu",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "constanta-irish-pub",
+    "name": "Irish Pub",
+    "city": "Constanța",
+    "address": "Strada Ștefan cel Mare 1, 900659 Constanța, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.18105,
+    "lng": 28.65217,
+    "maps": "https://maps.google.com/?q=Irish+Pub+Strada+%C8%98tefan+cel+Mare+1%2C+900659+Constan%C8%9Ba",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "constanta-social-pub-sports",
+    "name": "Social Pub & Sports",
+    "city": "Constanța",
+    "address": "Strada Șcheia 3, 900377 Constanța, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.19233,
+    "lng": 28.61333,
+    "maps": "https://maps.google.com/?q=Social+Pub+%26+Sports+Strada+%C8%98cheia+3%2C+900377+Constan%C8%9Ba",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "constanta-the-sports-bar",
+    "name": "The Sports Bar (London Pub)",
+    "city": "Constanța",
+    "address": "Strada Decebal 17, 900669 Constanța, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 44.18305,
+    "lng": 28.6487,
+    "maps": "https://maps.google.com/?q=The+Sports+Bar+%28London+Pub%29+Strada+Decebal+17%2C+900669+Constan%C8%9Ba",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "zilesinopti.ro; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "iasi-magic-sport-pub",
+    "name": "Magic Sport Pub",
+    "city": "Iași",
+    "address": "Bulevardul Tudor Vladimirescu 113, 700291 Iași, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.15756,
+    "lng": 27.6053,
+    "maps": "https://maps.google.com/?q=Magic+Sport+Pub+Bulevardul+Tudor+Vladimirescu+113%2C+700291+Ia%C8%99i",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "iasi-the-trumpets",
+    "name": "The Trumpets",
+    "city": "Iași",
+    "address": "Palas 7, 700259 Iași, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.15825,
+    "lng": 27.58956,
+    "maps": "https://maps.google.com/?q=The+Trumpets+Palas+7%2C+700259+Ia%C8%99i",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Pub that shows Premier League matches.",
+    "notesEs": "Pub que pone partidos de la Premier League.",
+    "source": "zilesinopti.ro; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "oradea-select-sports-bar",
+    "name": "Select Sports Bar",
+    "city": "Oradea",
+    "address": "Strada Vasile Alecsandri 10, 410072 Oradea, Romania",
+    "sports": [
+      "football"
+    ],
+    "lat": 47.05409,
+    "lng": 21.93077,
+    "maps": "https://maps.google.com/?q=Select+Sports+Bar+Strada+Vasile+Alecsandri+10%2C+410072+Oradea",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-sports-bar",
+    "name": "Athens Sports Bar",
+    "city": "Athens",
+    "zone": "Makrygianni",
+    "address": "Veikou 3A, 117 42 Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.96716,
+    "lng": 23.72854,
+    "maps": "https://maps.google.com/?q=Athens+Sports+Bar+Veikou+3A%2C+117+42+Athens",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Sports bar near the Acropolis, open from the morning at weekends.",
+    "notesEs": "Bar deportivo cerca de la Acrópolis, abierto desde la mañana los fines de semana.",
+    "source": "liberoguide.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-m8-kolonaki",
+    "name": "M8 Kolonaki",
+    "city": "Athens",
+    "zone": "Kolonaki",
+    "address": "Milioni 8, 106 73 Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.97748,
+    "lng": 23.73963,
+    "maps": "https://maps.google.com/?q=M8+Kolonaki+Milioni+8%2C+106+73+Athens",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Café-bar with live sport, including the Champions League.",
+    "notesEs": "Café-bar con deporte en directo, incluida la Champions League.",
+    "source": "cheersm8.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "thessaloniki-the-pub-thessaloniki",
+    "name": "The Pub Thessaloniki",
+    "city": "Thessaloniki",
+    "zone": "Ladadika",
+    "address": "Egiptou 11, 546 25 Thessaloniki, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.63528,
+    "lng": 22.93732,
+    "maps": "https://maps.google.com/?q=The+Pub+Thessaloniki+Egiptou+11%2C+546+25+Thessaloniki",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "thessaloniki-the-dubliner-irish-pub",
+    "name": "The Dubliner Irish Pub",
+    "city": "Thessaloniki",
+    "zone": "Ladadika",
+    "address": "Katouni 16, 546 25 Thessaloniki, Greece",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 40.63518,
+    "lng": 22.93779,
+    "maps": "https://maps.google.com/?q=The+Dubliner+Irish+Pub+Katouni+16%2C+546+25+Thessaloniki",
+    "tags": [
+      "football",
+      "rugby",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Irish pub showing football, rugby and other major events on five big screens.",
+    "notesEs": "Pub irlandés con fútbol, rugby y otros grandes eventos en cinco pantallas grandes.",
+    "source": "thedubliner.gr; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "rhodes-thea-ninety-sports-bar-cafe",
+    "name": "Thea Ninety Sports Bar & Cafe",
+    "city": "Rhodes",
+    "zone": "Rhodes Town",
+    "address": "Voreiou Ipeirou 17, 851 00 Rhodes, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.44619,
+    "lng": 28.21375,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Thea+Ninety+Sports+Bar+%26+Cafe+Voreiou+Ipeirou+17%2C+851+00+Rhodes",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Sports bar with twelve big screens. Shows the main European leagues, the Champions League, Formula 1 and the NBA.",
+    "notesEs": "Bar deportivo con doce pantallas grandes. Pone las principales ligas europeas, la Champions League, la Fórmula 1 y la NBA.",
+    "source": "thea90.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-the-wee-dram-scottish-pub",
+    "name": "The Wee Dram Scottish Pub",
+    "city": "Athens",
+    "zone": "Ampelokipoi",
+    "address": "Konopisopoulou 23, 115 24 Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.99491,
+    "lng": 23.76368,
+    "maps": "https://maps.google.com/?q=The+Wee+Dram+Scottish+Pub+Konopisopoulou+23%2C+115+24+Athens",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Scottish pub popular with Liverpool fans. Closed on Mondays.",
+    "notesEs": "Pub escocés frecuentado por aficionados del Liverpool. Cierra los lunes.",
+    "source": "liberoguide.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-sports-cafe-primera",
+    "name": "Sports Cafe Primera",
+    "city": "Athens",
+    "zone": "Tavros",
+    "address": "Patriarchou Grigoriou E 29, Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.96733,
+    "lng": 23.70098,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Sports+Cafe+Primera+Patriarchou+Grigoriou+E+29%2C+Athens",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-sporaki-seed-rock-irish-pub",
+    "name": "Sporaki Seed Rock Irish Pub",
+    "city": "Athens",
+    "zone": "Pangrati",
+    "address": "Archelaou 11, 116 35 Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.97113,
+    "lng": 23.74632,
+    "maps": "https://maps.google.com/?q=Sporaki+Seed+Rock+Irish+Pub+Archelaou+11%2C+116+35+Athens",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Irish pub, evenings only, that screens finals and major tournaments.",
+    "notesEs": "Pub irlandés, solo por la noche, que pone finales y grandes torneos.",
+    "source": "liberoguide.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-red-lion-pub",
+    "name": "Red Lion Pub",
+    "city": "Athens",
+    "zone": "Ilisia",
+    "address": "Niriidon 16, 116 34 Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.9745,
+    "lng": 23.74997,
+    "maps": "https://maps.google.com/?q=Red+Lion+Pub+Niriidon+16%2C+116+34+Athens",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "thisisathens.org; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-the-duke-sports-bar",
+    "name": "The Duke Sports Bar",
+    "city": "Athens",
+    "zone": "Ampelokipoi",
+    "address": "Leoforos Alexandras 173, Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.98719,
+    "lng": 23.75414,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=The+Duke+Sports+Bar+Leoforos+Alexandras+173%2C+Athens",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-the-lucky-sparrow-pub",
+    "name": "The Lucky Sparrow Pub",
+    "city": "Athens",
+    "zone": "Gazi",
+    "address": "Triptolemou 44, 118 54 Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.97796,
+    "lng": 23.71158,
+    "maps": "https://maps.google.com/?q=The+Lucky+Sparrow+Pub+Triptolemou+44%2C+118+54+Athens",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Pub that shows the big football matches. Closed on Mondays.",
+    "notesEs": "Pub que pone los partidos de fútbol importantes. Cierra los lunes.",
+    "source": "liberoguide.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-cafe-presto",
+    "name": "Café Presto",
+    "city": "Athens",
+    "zone": "Exarcheia",
+    "address": "Soultani 2-4, 106 83 Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.98586,
+    "lng": 23.73347,
+    "maps": "https://maps.google.com/?q=Caf%C3%A9+Presto+Soultani+2-4%2C+106+83+Athens",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-darts-club-sports-cafe",
+    "name": "Darts Club Sports Cafe",
+    "city": "Athens",
+    "zone": "Kallithea",
+    "address": "Agisilaou 9, 176 74 Kallithea, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.94463,
+    "lng": 23.68831,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Darts+Club+Sports+Cafe+Agisilaou+9%2C+176+74+Kallithea",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-hill-hill-pool-hall",
+    "name": "Hill Hill Pool Hall",
+    "city": "Athens",
+    "zone": "Zografou",
+    "address": "Leoforos Stratarchou Alexandrou Papagou 30-32, 157 71 Zografou, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.97885,
+    "lng": 23.76537,
+    "maps": "https://maps.google.com/?q=Hill+Hill+Pool+Hall+Leoforos+Stratarchou+Alexandrou+Papagou+30-32%2C+157+71+Zografou",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-molly-malones-irish-pub",
+    "name": "Molly Malone's Irish Pub",
+    "city": "Athens",
+    "zone": "Glyfada",
+    "address": "Giannitsopoulou 8, 166 74 Glyfada, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.86287,
+    "lng": 23.75528,
+    "maps": "https://maps.google.com/?q=Molly+Malone%27s+Irish+Pub+Giannitsopoulou+8%2C+166+74+Glyfada",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Irish pub showing top football all year on large screens.",
+    "notesEs": "Pub irlandés con el mejor fútbol todo el año en pantallas grandes.",
+    "source": "liberoguide.com; inyourpocket.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-lentzos-sport-cafe",
+    "name": "LENTZOS Sport Cafe",
+    "city": "Athens",
+    "zone": "Pangrati",
+    "address": "Imittou 129, 116 33 Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.96753,
+    "lng": 23.74668,
+    "maps": "https://maps.google.com/?q=LENTZOS+Sport+Cafe+Imittou+129%2C+116+33+Athens",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-en-aithria-acropolis",
+    "name": "En Aithria Acropolis",
+    "city": "Athens",
+    "zone": "Monastiraki",
+    "address": "Astiggos 13, 105 55 Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.97687,
+    "lng": 23.72277,
+    "maps": "https://maps.google.com/?q=En+Aithria+Acropolis+Astiggos+13%2C+105+55+Athens",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-bet-cafe",
+    "name": "Bet Cafe",
+    "city": "Athens",
+    "zone": "Psyrri",
+    "address": "Athinas 33, 105 54 Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.97864,
+    "lng": 23.7265,
+    "maps": "https://maps.google.com/?q=Bet+Cafe+Athinas+33%2C+105+54+Athens",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-the-james-joyce-irish-pub",
+    "name": "The James Joyce Irish Pub",
+    "city": "Athens",
+    "zone": "Monastiraki",
+    "address": "Astiggos 12, 105 55 Athens, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.97686,
+    "lng": 23.72268,
+    "maps": "https://maps.google.com/?q=The+James+Joyce+Irish+Pub+Astiggos+12%2C+105+55+Athens",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "notes": "Irish pub focused on sport, especially Celtic matches.",
+    "notesEs": "Pub irlandés centrado en el deporte, sobre todo en los partidos del Celtic.",
+    "source": "liberoguide.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athens-game-on-sports-cafe",
+    "name": "Game On Sports Cafe",
+    "city": "Athens",
+    "zone": "Irakleio (Attica)",
+    "address": "Konstantinou Oreopoulou 10, 141 21 Iraklio, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.0456,
+    "lng": 23.76494,
+    "maps": "https://maps.google.com/?q=Game+On+Sports+Cafe+Konstantinou+Oreopoulou+10%2C+141+21+Iraklio",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "thessaloniki-match-point-cafe-sports-bar",
+    "name": "Match Point Cafe & Sports Bar",
+    "city": "Thessaloniki",
+    "zone": "Ntepo",
+    "address": "Themistokli Sofouli 9, 546 46 Thessaloniki, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.59603,
+    "lng": 22.95488,
+    "maps": "https://maps.google.com/?q=Match+Point+Cafe+%26+Sports+Bar+Themistokli+Sofouli+9%2C+546+46+Thessaloniki",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "thessaloniki-rehab-pub",
+    "name": "ReHaB Pub",
+    "city": "Thessaloniki",
+    "zone": "Valaoritou",
+    "address": "Valaoritou 19, 546 25 Thessaloniki, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.63832,
+    "lng": 22.93854,
+    "maps": "https://maps.google.com/?q=ReHaB+Pub+Valaoritou+19%2C+546+25+Thessaloniki",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "thessaloniki-bulldogs-the-beast",
+    "name": "Bulldogs & the Beast",
+    "city": "Thessaloniki",
+    "zone": "City centre",
+    "address": "Alexandrou Svolou 1, 546 23 Thessaloniki, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.6325,
+    "lng": 22.94775,
+    "maps": "https://maps.google.com/?q=Bulldogs+%26+the+Beast+Alexandrou+Svolou+1%2C+546+23+Thessaloniki",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hersonissos-the-white-lion-gastropub-sports-bar-restaurant",
+    "name": "The White Lion Gastropub, Sports Bar & Restaurant",
+    "city": "Hersonissos",
+    "zone": "Crete",
+    "address": "Eleftheriou Venizelou 125, 700 14 Hersonissos, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.3146,
+    "lng": 25.39468,
+    "maps": "https://maps.google.com/?q=The+White+Lion+Gastropub%2C+Sports+Bar+%26+Restaurant+Eleftheriou+Venizelou+125%2C+700+14+Hersonissos",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Pub and restaurant with six screens showing live sport.",
+    "notesEs": "Pub restaurante con seis pantallas de deporte en directo.",
+    "source": "tripaligner.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "rhodes-sebastians-sport-bar-grill-house",
+    "name": "Sebastian's Sport Bar & Grill House",
+    "city": "Rhodes",
+    "zone": "Ialysos",
+    "address": "Leoforos Irakleidon 101, 851 01 Rhodes, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.4175,
+    "lng": 28.17436,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Sebastian%27s+Sport+Bar+%26+Grill+House+Leoforos+Irakleidon+101%2C+851+01+Rhodes",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Bar and grill with numerous screens showing football.",
+    "notesEs": "Bar y parrilla con numerosas pantallas de fútbol.",
+    "source": "wanderlog.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "corfu-klepsydra-sports-bar-cafe",
+    "name": "Klepsydra Sports Bar & Cafe",
+    "city": "Corfu",
+    "zone": "Corfu Town",
+    "address": "5th Parodos Ioannou Theotoki, 491 00 Corfu, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.62385,
+    "lng": 19.91503,
+    "maps": "https://maps.google.com/?q=Klepsydra+Sports+Bar+%26+Cafe+5th+Parodos+Ioannou+Theotoki%2C+491+00+Corfu",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "zakynthos-planet-pub-sports-bar",
+    "name": "Planet Pub & Sports Bar",
+    "city": "Zakynthos",
+    "zone": "Tsilivi",
+    "address": "Tsilivi, Planos, 291 00 Zakynthos, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.81312,
+    "lng": 20.87035,
+    "maps": "https://maps.google.com/?q=Planet+Pub+%26+Sports+Bar+Tsilivi%2C+Planos%2C+291+00+Zakynthos",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Pub with large sports screens.",
+    "notesEs": "Pub con pantallas grandes para ver deporte.",
+    "source": "arrivalguides.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "zakynthos-barcode-sports-bar",
+    "name": "Barcode Sports Bar",
+    "city": "Zakynthos",
+    "zone": "Laganas",
+    "address": "Laganas, 290 92 Zakynthos, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.72695,
+    "lng": 20.86594,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Barcode+Sports+Bar+Laganas%2C+290+92+Zakynthos",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Bar and restaurant with live sport on TV.",
+    "notesEs": "Bar restaurante con deporte en directo en televisión.",
+    "source": "wanderlog.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "zakynthos-must-2-sports-bar",
+    "name": "Must 2 Sports Bar",
+    "city": "Zakynthos",
+    "zone": "Laganas",
+    "address": "Laganas, 290 92 Zakynthos, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.72695,
+    "lng": 20.86594,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Must+2+Sports+Bar+Laganas%2C+290+92+Zakynthos",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "zakynthos-two-brothers-bar",
+    "name": "Two Brothers Bar",
+    "city": "Zakynthos",
+    "zone": "Tsilivi",
+    "address": "Tsilivi, Planos, 291 00 Zakynthos, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.81537,
+    "lng": 20.86535,
+    "maps": "https://maps.google.com/?q=Two+Brothers+Bar+Tsilivi%2C+Planos%2C+291+00+Zakynthos",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "skiathos-christakis-sports-bar-taverna",
+    "name": "Christakis Sports Bar & Taverna",
+    "city": "Skiathos",
+    "zone": "Troulos",
+    "address": "Troulos, 370 02 Skiathos, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.14215,
+    "lng": 23.42378,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Christakis+Sports+Bar+%26+Taverna+Troulos%2C+370+02+Skiathos",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "notes": "Sports bar and taverna with live matches on Sky Sports.",
+    "notesEs": "Bar deportivo y taberna con partidos en directo en Sky Sports.",
+    "source": "wanderlog.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "skiathos-cheers-sports-music-bar",
+    "name": "CHEERS Sports & Music Bar",
+    "city": "Skiathos",
+    "zone": "Skiathos Town",
+    "address": "Riga Ferrerou, 370 02 Skiathos, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.16369,
+    "lng": 23.48743,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=CHEERS+Sports+%26+Music+Bar+Riga+Ferrerou%2C+370+02+Skiathos",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kozani-crossroads-bar",
+    "name": "Crossroads Bar",
+    "city": "Kozani",
+    "address": "Farmaki 1, 501 31 Kozani, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.3023,
+    "lng": 21.78747,
+    "maps": "https://maps.google.com/?q=Crossroads+Bar+Farmaki+1%2C+501+31+Kozani",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mykonos-blu-blu-mykonos",
+    "name": "Blu Blu Mykonos",
+    "city": "Mykonos",
+    "zone": "Mykonos Town",
+    "address": "Old Port, 846 00 Mykonos, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.45041,
+    "lng": 25.32921,
+    "maps": "https://maps.google.com/?q=Blu+Blu+Mykonos+Old+Port%2C+846+00+Mykonos",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "santorini-tropical-bar",
+    "name": "Tropical Bar",
+    "city": "Santorini",
+    "zone": "Fira",
+    "address": "Fira, 847 00 Santorini, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.41877,
+    "lng": 25.43102,
+    "maps": "https://maps.google.com/?q=Tropical+Bar+Fira%2C+847+00+Santorini",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "corfu-cocktails-dreams",
+    "name": "Cocktails & Dreams",
+    "city": "Corfu",
+    "zone": "Sidari",
+    "address": "Sidari, 490 81 Corfu, Greece",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.79282,
+    "lng": 19.70173,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Cocktails+%26+Dreams+Sidari%2C+490+81+Corfu",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
     "id": "istanbul-celtic-irish-pub",
     "name": "Celtic Irish Pub",
     "city": "Istanbul",

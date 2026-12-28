@@ -27,7 +27,7 @@
     "Cork": "cork", "Cardiff": "cardiff", "Prague": "prague", "Ljubljana": "ljubljana",
     "Charlotte": "charlotte", "Los Angeles": "los-angeles", "Mexico City": "mexico-city", "Tokyo": "tokyo", "Washington": "washington"
   };
-  const CITY_ES = { "London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia", "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio" };
+  const CITY_ES = { "London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia", "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio" };
   const cityName = (c) => LANG === "es" ? (CITY_ES[c] || c) : c;
 
   const TX = {
