@@ -1840,5 +1840,38 @@
       "https://barwildrover.com/.netlify/functions/fixtures?v=3",
       "https://barwildrover.com/.netlify/functions/fixtures-extra?v=1"
     ]
+  },
+  {
+    "id": "bcn-dunnes",
+    "parser": "text",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://dunnesirishbar.com/live-sport/"
+    ]
+  },
+  {
+    "id": "bcn-mybar",
+    "parser": "mybar",
+    "venue": "My Bar",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://mybar.es/es/live-sports"
+    ]
+  },
+  {
+    "id": "mad-irish",
+    "parser": "semana",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://www.theirishrover.com/deportes.php"
+    ]
+  },
+  {
+    "id": "bcn-flaherty",
+    "parser": "blocks",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://docs.google.com/document/d/e/2PACX-1vTUpNSWrDwaaphVxFfudVzyNR7mBdIGK9vvXY-3HEUvgevv9mpF2k5KXpY98nXyIgO4h0rK-ooX9Ipt/pub"
+    ]
   }
 ]
