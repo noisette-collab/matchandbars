@@ -1840,5 +1840,21 @@
       "https://barwildrover.com/.netlify/functions/fixtures?v=3",
       "https://barwildrover.com/.netlify/functions/fixtures-extra?v=1"
     ]
+  },
+  {
+    "id": "par-moose",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/136405/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "manchester-courts-club",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/249299/fixture/widget-json"
+    ]
   }
 ]
