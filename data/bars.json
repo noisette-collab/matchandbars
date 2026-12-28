@@ -1626,7 +1626,8 @@
     "isPena": true,
     "team": "Liverpool",
     "community": true,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"],
+    "barrio": "Posavje"
   },
   {
     "id": "liverpool-pub-subotica",
@@ -1848,7 +1849,8 @@
     "isPena": true,
     "team": "Everton",
     "community": true,
-    "confirmedMatches": ["2026-12-13|Brighton|Everton"]
+    "confirmedMatches": ["2026-12-13|Brighton|Everton"],
+    "barrio": "Center"
   },
   {
     "id": "liverpool-shamrock-berlin",
@@ -36089,7 +36091,8 @@
     "notesEs": "Pub irlandés en la Ciudad Vieja con fútbol en directo y el Mundial de dardos (Nova Sport/Oneplay); fin de semana de deporte en directo del 18 al 20 de diciembre de 2026.",
     "source": "Instagram @golden_kettle_prague; OpenStreetMap",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Staré Město"
   },
   {
     "id": "yogyakarta-bro-n-brew",
@@ -57676,7 +57679,8 @@
     "notesEs": "Bar deportivo con diez pantallas y una grande en el patio.",
     "source": "visitljubljana.com; liberoguide.com; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Šiška"
   },
   {
     "id": "ljubljana-sportni-bar-slovan",
@@ -57694,7 +57698,8 @@
     "notesEs": "Bar deportivo en el parque de Kodeljevo, con ocho televisores y una pantalla de proyección.",
     "source": "sportnibar-slovan.si; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Moste"
   },
   {
     "id": "ljubljana-holidays-pub",
@@ -57712,7 +57717,8 @@
     "notesEs": "Pub en la calle principal de la ciudad que pone fútbol en la tele.",
     "source": "liberoguide.com; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Center"
   },
   {
     "id": "ljubljana-harats-irish-pub",
@@ -57728,7 +57734,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Center"
   },
   {
     "id": "ljubljana-premier-pub",
@@ -57746,7 +57753,8 @@
     "notesEs": "Pub junto al río decorado con bufandas de fútbol, con deporte en directo.",
     "source": "inyourpocket.com; liberoguide.com; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Center"
   },
   {
     "id": "ljubljana-england-pub",
@@ -57762,7 +57770,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Center"
   },
   {
     "id": "ljubljana-winners-lounge",
@@ -57780,7 +57789,8 @@
     "notesEs": "Restaurante y bar deportivo dentro de un hotel, con pantallas grandes para las retransmisiones.",
     "source": "ljubljana.place; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Bežigrad"
   },
   {
     "id": "ljubljana-sportni-bar-krim",
@@ -57796,7 +57806,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Rudnik"
   },
   {
     "id": "ljubljana-corner-pub",
@@ -57812,7 +57823,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Vič"
   },
   {
     "id": "ljubljana-pivnica-union",
@@ -57828,7 +57840,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Šiška"
   },
   {
     "id": "kranj-irish-pub",
@@ -57981,7 +57994,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Center"
   },
   {
     "id": "ljubljana-pops-pizza-sport",
@@ -57997,7 +58011,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Center"
   },
   {
     "id": "ljubljana-horses-pub",
@@ -58013,7 +58028,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Posavje"
   },
   {
     "id": "celje-sport-pub-celeia",
@@ -58246,7 +58262,8 @@
     "notesEs": "Pub irlandés cerca de la plaza de Wenceslao, con 18 pantallas y proyector.",
     "source": "expats.cz; pragueexperience.com; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Nové Město"
   },
   {
     "id": "prague-the-dubliner-irish-bar",
@@ -58264,7 +58281,8 @@
     "notesEs": "Bar irlandés con 2 pantallas grandes y 14 televisores: Premier League, fútbol internacional y NFL.",
     "source": "pragueexperience.com; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Staré Město"
   },
   {
     "id": "prague-the-dutch-pub",
@@ -58282,7 +58300,8 @@
     "notesEs": "Pub de ambiente holandés con deporte en directo en pantalla grande.",
     "source": "pragueexperience.com; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Nové Město"
   },
   {
     "id": "prague-gabbys-irish-pub",
@@ -58300,7 +58319,8 @@
     "notesEs": "Pub irlandés con deporte en directo, dardos y billar.",
     "source": "pragueexperience.com; firmy.cz; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Nové Město"
   },
   {
     "id": "prague-mccarthys-irish-pub",
@@ -58318,7 +58338,8 @@
     "notesEs": "Pub irlandés que pone los principales partidos en pantalla grande.",
     "source": "pragueexperience.com; expats.cz; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Staré Město"
   },
   {
     "id": "prague-james-joyce-irish-pub",
@@ -58336,7 +58357,8 @@
     "notesEs": "Pub irlandés cerca del barrio judío, con deporte en directo en la tele.",
     "source": "expats.cz; pragueexperience.com; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Staré Město"
   },
   {
     "id": "prague-oches-cuban-irish-bar",
@@ -58354,7 +58376,8 @@
     "notesEs": "Bar cubano-irlandés cerca del puente de Carlos, con deporte en directo en una pantalla de proyección grande.",
     "source": "pragueexperience.com; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Staré Město"
   },
   {
     "id": "prague-waxy-malones-irish-bar",
@@ -58372,7 +58395,8 @@
     "notesEs": "Bar irlandés en la plaza de la Ciudad Vieja con 11 pantallas grandes: Premier League, Champions, NFL, rugby, GAA y F1.",
     "source": "waxymalones.cz; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Staré Město"
   },
   {
     "id": "prague-durty-nellys-irish-pub",
@@ -58390,7 +58414,8 @@
     "notesEs": "Pub irlandés cerca de la plaza de la Ciudad Vieja, con deporte en directo en la tele.",
     "source": "pragueexperience.com; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Staré Město"
   },
   {
     "id": "prague-londoners-sports-bar",
@@ -58408,7 +58433,8 @@
     "notesEs": "Bar deportivo de estilo británico con pantalla de proyección y varios televisores, además de dardos y billar.",
     "source": "pragueexperience.com; Tripadvisor; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Nové Město"
   },
   {
     "id": "prague-j-j-murphys-irish-pub",
@@ -58426,7 +58452,8 @@
     "notesEs": "Pub irlandés con deporte en directo en dos plantas.",
     "source": "expats.cz; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Malá Strana"
   },
   {
     "id": "prague-restaurace-a-sportbar-u-zabranskych",
@@ -58444,7 +58471,8 @@
     "notesEs": "Restaurante checo con bar deportivo, dardos y futbolín.",
     "source": "firmy.cz; expats.cz; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Karlín"
   },
   {
     "id": "prague-paddys-sports-bar",
@@ -58460,7 +58488,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Nové Město"
   },
   {
     "id": "prague-the-dock",
@@ -58476,7 +58505,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Nové Město"
   },
   {
     "id": "prague-oktoberfest-pub",
@@ -58494,7 +58524,8 @@
     "notesEs": "Cervecería de estilo alemán con deporte en directo a diario: Premier League, Bundesliga, Champions, F1 y NFL.",
     "source": "oktoberfestpub.cz; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Staré Město"
   },
   {
     "id": "prague-lokal-dlouha",
@@ -58510,7 +58541,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Staré Město"
   },
   {
     "id": "prague-lokal-hamburk",
@@ -58526,7 +58558,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Karlín"
   },
   {
     "id": "prague-lokal-nad-stromovkou",
@@ -58542,7 +58575,8 @@
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Bubeneč"
   },
   {
     "id": "prague-stridacka",
@@ -58560,7 +58594,8 @@
     "notesEs": "Restaurante checo de temática de hockey sobre hielo.",
     "source": "kudyznudy.cz; OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "barrio": "Staré Město"
   },
   {
     "id": "brno-radegast-sportbar",

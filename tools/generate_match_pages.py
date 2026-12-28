@@ -74,7 +74,7 @@ CITY_PAGES = {
     "Amsterdam": "amsterdam.html", "Munich": "munich.html", "Lisbon": "lisbon.html",
     "Liverpool": "liverpool-city.html", "Manchester": "manchester.html",
     "Milan": "milan.html", "Zurich": "zurich.html", "Bilbao": "bilbao.html", "Brussels": "brussels.html", "Kraków": "krakow.html",
-    "Cork": "cork.html", "Cardiff": "cardiff.html",
+    "Cork": "cork.html", "Cardiff": "cardiff.html", "Prague": "prague.html", "Ljubljana": "ljubljana.html",
     "Charlotte": "charlotte.html", "Los Angeles": "los-angeles.html", "Mexico City": "mexico-city.html", "Tokyo": "tokyo.html", "Washington": "washington.html",
 }
 
