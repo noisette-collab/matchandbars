@@ -75,6 +75,7 @@ CITY_PAGES = {
     "Liverpool": "liverpool-city.html", "Manchester": "manchester.html",
     "Milan": "milan.html", "Zurich": "zurich.html", "Bilbao": "bilbao.html", "Brussels": "brussels.html", "Kraków": "krakow.html",
     "Cork": "cork.html", "Cardiff": "cardiff.html",
+    "Charlotte": "charlotte.html", "Los Angeles": "los-angeles.html", "Mexico City": "mexico-city.html", "Tokyo": "tokyo.html", "Washington": "washington.html",
 }
 
 def redirect_gone(slug, city):
