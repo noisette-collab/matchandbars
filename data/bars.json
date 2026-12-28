@@ -16528,7 +16528,7 @@
     "isPena": true,
     "team": "Manchester United",
     "community": false,
-    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
+    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-30|Manchester United|Sunderland"]
   },
   {
     "id": "fulham-austin-burnet-goto",
@@ -79415,6 +79415,93 @@
     "notes": "Ottawa Red Devils, official Manchester United supporters club in Ottawa. Watch party at Pubblico Eatery: Manchester United vs Sunderland on Wed 30 Dec 2026, 2:30 PM kick-off (Ottawa time).",
     "notesEs": "Ottawa Red Devils, peña oficial del Manchester United en Ottawa. Quedada en Pubblico Eatery: Manchester United - Sunderland el miércoles 30 de diciembre de 2026 a las 14:30 (hora de Ottawa).",
     "source": "Instagram @muscottawa",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-30|Manchester United|Sunderland"
+    ]
+  },
+  {
+    "id": "manutd-gomel-bunker",
+    "name": "United Belarus (Bar Bunker)",
+    "city": "Gomel",
+    "zone": "Gomel",
+    "address": "Bar Bunker, pr. Pobedy 12A, Gomel 246022, Belarus",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.43286,
+    "lng": 31.00092,
+    "maps": "https://maps.google.com/?q=Bar+Bunker+pr.+Pobedy+12A%2C+Gomel+246022%2C+Belarus",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "United Belarus, Manchester United supporters club in Belarus. They meet to watch the matches at Bar Bunker in Gomel.",
+    "notesEs": "United Belarus, peña del Manchester United en Bielorrusia. Se reúnen para ver los partidos en el Bar Bunker de Gómel.",
+    "source": "Instagram @united_belarus",
+    "instagram": "@united_belarus",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-30|Manchester United|Sunderland"
+    ]
+  },
+  {
+    "id": "manutd-vitebsk-megapool",
+    "name": "United Belarus (MegaPOOL)",
+    "city": "Vitebsk",
+    "zone": "Vitebsk",
+    "address": "MegaPOOL, pr. Pobedy 15 (ground floor), Vitebsk 210032, Belarus",
+    "sports": [
+      "football"
+    ],
+    "lat": 55.16966,
+    "lng": 30.2239,
+    "maps": "https://maps.google.com/?q=MegaPOOL+pr.+Pobedy+15+Vitebsk+Belarus",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "United Belarus, Manchester United supporters club in Belarus. They meet to watch the matches at MegaPOOL in Vitebsk, a billiards and sports bar.",
+    "notesEs": "United Belarus, peña del Manchester United en Bielorrusia. Se reúnen para ver los partidos en el MegaPOOL de Vítebsk, un bar deportivo con billares.",
+    "source": "Instagram @united_belarus; Yandex Maps",
+    "instagram": "@united_belarus",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-30|Manchester United|Sunderland"
+    ]
+  },
+  {
+    "id": "manutd-brest-belarus-territoriya",
+    "name": "United Belarus (Bar Territoriya)",
+    "city": "Brest (Belarus)",
+    "zone": "Brest",
+    "address": "Bar Territoriya, ul. Sovetskaya 62 (cinema building, 2nd floor), Brest 224030, Belarus",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.09101,
+    "lng": 23.6945,
+    "maps": "https://maps.google.com/?q=Bar+Territoriya+ul.+Sovetskaya+62+Brest+Belarus",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "United Belarus, Manchester United supporters club in Belarus. They meet to watch the matches at Bar Territoriya in Brest, on the second floor of the cinema.",
+    "notesEs": "United Belarus, peña del Manchester United en Bielorrusia. Se reúnen para ver los partidos en el Bar Territoriya de Brest, en la segunda planta del cine.",
+    "source": "Instagram @united_belarus; OpenStreetMap",
+    "instagram": "@united_belarus",
     "isPena": true,
     "team": "Manchester United",
     "community": false,
