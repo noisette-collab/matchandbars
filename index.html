@@ -86,11 +86,12 @@
           <button type="button" class="team-btn" data-i18n="navTeam">Your team ▾</button>
           <div class="team-menu city-menu club-menu city-pick">
             <div class="cont-tabs" role="radiogroup" aria-label="Competition">
-              <label><input type="radio" name="menu-league" value="all" checked />All (11)</label>
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
               <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
-              <label><input type="radio" name="menu-league" value="premier" />Premier League (5)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
               <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
               <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
             </div>
             <div class="cont" data-cont="laliga">
               <p class="cont-name">La Liga</p>
@@ -104,10 +105,13 @@
               <p class="cont-name">Premier League</p>
               <div class="cont-list">
                 <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
                 <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
                 <a href="/liverpool">Liverpool</a>
                 <a href="/manchester-city">Manchester City</a>
                 <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
               </div>
             </div>
             <div class="cont" data-cont="bundesliga">
@@ -121,6 +125,12 @@
               <div class="cont-list">
                 <a href="/boca">Boca Juniors</a>
                 <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
               </div>
             </div>
           </div><!-- /club-menu -->
@@ -312,11 +322,12 @@
     <h3 class="x-sub" data-i18n="teamsTitle">Supporters clubs by team</h3>
     <div class="city-pick" id="teams">
       <div class="cont-tabs" role="radiogroup" aria-label="Competition">
-        <label><input type="radio" name="explore-league" value="all" checked />All (11)</label>
+        <label><input type="radio" name="explore-league" value="all" checked />All (15)</label>
         <label><input type="radio" name="explore-league" value="laliga" />La Liga (3)</label>
-        <label><input type="radio" name="explore-league" value="premier" />Premier League (5)</label>
+        <label><input type="radio" name="explore-league" value="premier" />Premier League (8)</label>
         <label><input type="radio" name="explore-league" value="bundesliga" />Bundesliga (1)</label>
         <label><input type="radio" name="explore-league" value="argentina" />Argentine league (2)</label>
+        <label><input type="radio" name="explore-league" value="nfl" />NFL (1)</label>
       </div>
       <div class="cont" data-cont="laliga">
         <p class="cont-name">La Liga</p>
@@ -330,10 +341,13 @@
         <p class="cont-name">Premier League</p>
         <div class="x-grid">
           <a class="xtile" href="/arsenal"><span class="xc-name">Arsenal</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Arsenal">99</span> <span data-i18n="clubsWord">clubs</span></span></a>
+          <a class="xtile" href="/chelsea"><span class="xc-name">Chelsea</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Chelsea">21</span> <span data-i18n="clubsWord">clubs</span></span></a>
           <a class="xtile" href="/everton"><span class="xc-name">Everton</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Everton">74</span> <span data-i18n="clubsWord">clubs</span></span></a>
+          <a class="xtile" href="/leeds"><span class="xc-name">Leeds United</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Leeds United">16</span> <span data-i18n="clubsWord">clubs</span></span></a>
           <a class="xtile" href="/liverpool"><span class="xc-name">Liverpool FC</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Liverpool">108</span> <span data-i18n="clubsWord">clubs</span></span></a>
           <a class="xtile" href="/manchester-city"><span class="xc-name">Manchester City</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Manchester City">36</span> <span data-i18n="clubsWord">clubs</span></span></a>
           <a class="xtile" href="/manutd"><span class="xc-name">Manchester United</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Manchester United">39</span> <span data-i18n="clubsWord">clubs</span></span></a>
+          <a class="xtile" href="/tottenham"><span class="xc-name">Tottenham</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Tottenham">16</span> <span data-i18n="clubsWord">clubs</span></span></a>
         </div>
       </div>
       <div class="cont" data-cont="bundesliga">
@@ -347,6 +361,12 @@
         <div class="x-grid">
           <a class="xtile" href="/boca"><span class="xc-name">Boca Juniors</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Boca Juniors">8</span> <span data-i18n="clubsWord">clubs</span></span></a>
           <a class="xtile" href="/river"><span class="xc-name">River Plate</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="River Plate">2</span> <span data-i18n="clubsWord">clubs</span></span></a>
+        </div>
+      </div>
+      <div class="cont" data-cont="nfl">
+        <p class="cont-name">NFL</p>
+        <div class="x-grid">
+          <a class="xtile" href="/49ers"><span class="xc-name">San Francisco 49ers</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="San Francisco 49ers">23</span> <span data-i18n="clubsWord">clubs</span></span></a>
         </div>
       </div>
     </div><!-- /teams -->
