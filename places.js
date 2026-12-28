@@ -14,7 +14,7 @@
 
   // Names used for the same team in data/fixtures.json
   const FIXTURE_NAMES = {
-    "Bayern": ["Bayern München", "Bayern"]
+    "Bayern": ["Bayern München", "Bayern"], "Leeds United": ["Leeds", "Leeds United"]
   };
   // Other bars listed on a team-in-city page (the rest are on the city page)
   const OTHERS_SHOWN = 8;
@@ -73,7 +73,7 @@
       dateLocale: "es-ES"
     }
   };
-  const tx = (k, ...a) => { const v = TX[LANG][k]; return typeof v === "function" ? v(...a) : v; };
+  const tx = (k, ...a) => { const v = TX[LANG][k]; return M.plural(typeof v === "function" ? v(...a) : v); };
 
   let barsPromise = null;
   function loadBars() {

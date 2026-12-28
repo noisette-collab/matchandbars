@@ -47,7 +47,9 @@ TEAMS = {
     "River Plate": ("river", "River Plate"), "Liverpool": ("liverpool", "Liverpool FC"),
     "Manchester United": ("manutd", "Manchester United"), "Bayern": ("bayern", "Bayern Munich"),
     "Arsenal": ("arsenal", "Arsenal"), "Everton": ("everton", "Everton"),
-    "Manchester City": ("manchester-city", "Manchester City"),
+    "Manchester City": ("manchester-city", "Manchester City"), "Chelsea": ("chelsea", "Chelsea"),
+    "Tottenham": ("tottenham", "Tottenham"), "Leeds United": ("leeds", "Leeds United"),
+    "San Francisco 49ers": ("49ers", "San Francisco 49ers"),
 }
 
 # Team pages whose file differs from the {prefix}-in-{city} prefix above (none at the moment)
@@ -64,7 +66,9 @@ HOME = {
     "River Plate": ("Argentina", "America/Argentina/Buenos_Aires", "21:00"), "Liverpool": ("England", "Europe/London", "15:00"),
     "Manchester United": ("England", "Europe/London", "15:00"), "Bayern": ("Germany", "Europe/Berlin", "15:30"),
     "Arsenal": ("England", "Europe/London", "15:00"), "Everton": ("England", "Europe/London", "15:00"),
-    "Manchester City": ("England", "Europe/London", "15:00"),
+    "Manchester City": ("England", "Europe/London", "15:00"), "Chelsea": ("England", "Europe/London", "15:00"),
+    "Tottenham": ("England", "Europe/London", "15:00"), "Leeds United": ("England", "Europe/London", "15:00"),
+    "San Francisco 49ers": ("California", "America/Los_Angeles", "13:25"),
 }
 
 CITY_TZ = {
