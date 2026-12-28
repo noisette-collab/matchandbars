@@ -35,7 +35,7 @@ SITE = "https://www.matchandbars.com"
 MEMORY = ROOT / "i18n" / "es.json"
 
 HAND = ["index", "barcelona", "london", "new-york", "paris", "madrid", "dublin", "berlin", "rome", "amsterdam",
-        "munich", "lisbon", "liverpool-city", "manchester", "milan", "zurich", "bilbao", "brussels", "krakow", "barca", "realmadrid", "atletico", "boca", "river",
+        "munich", "lisbon", "liverpool-city", "manchester", "milan", "zurich", "bilbao", "brussels", "krakow", "cork", "cardiff", "barca", "realmadrid", "atletico", "boca", "river",
         "liverpool", "manutd", "manchester-city", "bayern", "arsenal", "everton", "nfl-spain", "nfl-france",
         "nfl-germany", "nfl-italy", "laliga-china", "india", "this-week", "fixtures", "for-bars", "legal"]
 CITY_ES = {"London": "Londres", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
