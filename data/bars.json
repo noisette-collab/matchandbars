@@ -18301,7 +18301,7 @@
     "isPena": true,
     "team": "Manchester United",
     "community": false,
-    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United"]
+    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-30|Manchester United|Sunderland"]
   },
   {
     "id": "mu-ny-long-acre",
@@ -19108,8 +19108,8 @@
     "sports": [
       "nfl"
     ],
-    "lat": 27.942,
-    "lng": -82.483,
+    "lat": 27.9417095,
+    "lng": -82.4828044,
     "maps": "https://maps.google.com/?q=Sunset+Rodeo+302+S+Howard+Ave+Tampa",
     "tags": [
       "nfl",
@@ -19118,16 +19118,17 @@
       "live music"
     ],
     "bestFor": "New England Patriots games",
-    "notes": "Tampa New England Patriots Fan Club watch party for Thursday Night Football, Patriots vs Vikings on Thu 10 Dec 2026, 8 PM (Tampa time), at Sunset Rodeo, a live music joint in SoHo. Hosted by DJ Joey Franchize. Approximate pin.",
-    "notesEs": "Quedada del Tampa New England Patriots Fan Club para el Thursday Night Football, Patriots - Vikings, el jueves 10 de diciembre de 2026 a las 20:00 (hora de Tampa), en Sunset Rodeo, un local de música en directo en SoHo. Presenta DJ Joey Franchize. Ubicación aproximada.",
-    "source": "Instagram @tampapatriotsfanclub; Creative Loafing Tampa (address)",
+    "notes": "Tampa New England Patriots Fan Club. They watch the Patriots at Sunset Rodeo, a live music joint in SoHo, with watch parties hosted by DJ Joey Franchize.",
+    "notesEs": "Tampa New England Patriots Fan Club. Ven los partidos de los Patriots en Sunset Rodeo, un local de música en directo en SoHo, con quedadas presentadas por DJ Joey Franchize.",
+    "source": "Instagram @tampapatriotsfanclub; Creative Loafing Tampa (address); OpenStreetMap",
     "instagram": "@tampapatriotsfanclub",
     "isPena": true,
     "team": "New England Patriots",
     "community": false,
     "confirmedMatches": [
       "2026-12-11|New England Patriots|Minnesota Vikings"
-    , "2026-12-22|Kansas City Chiefs|New England Patriots"]
+    , "2026-12-22|Kansas City Chiefs|New England Patriots"
+    , "2027-01-04|New England Patriots|Denver Broncos"]
   },
   {
     "id": "vikings-canada-edmonton-1st-rnd",
@@ -49939,7 +49940,8 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers",
-      "2026-12-27|Kansas City Chiefs|San Francisco 49ers"
+      "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+      "2026-12-29|Tottenham|Brighton"
     ]
   },
   {
@@ -49970,6 +49972,29 @@
     "isPena": true,
     "team": "Barcelona",
     "community": false
+  },
+  {
+    "id": "spurs-atlanta-downtown-brewhouse",
+    "name": "Atlanta Spurs Downtown (Brewhouse Cafe SoDo)",
+    "venue": "atlanta-brewhouse-cafe-sodo",
+    "venueName": "Brewhouse Cafe SoDo",
+    "city": "Atlanta",
+    "zone": "South Downtown",
+    "address": "Brewhouse Cafe SoDo, 91 Broad St SW, Atlanta, GA 30303",
+    "sports": ["football"],
+    "lat": 33.7521217,
+    "lng": -84.3932146,
+    "maps": "https://maps.google.com/?q=Brewhouse+Cafe+91+Broad+St+SW+Atlanta+GA+30303",
+    "instagram": "@atlantaspursdowntown",
+    "tags": ["football", "peña", "fan club", "tottenham"],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Atlanta Spurs Downtown, Tottenham Hotspur supporters in downtown Atlanta. They watch the matches on the big screens at Brewhouse Cafe SoDo, and all Spurs fans are welcome.",
+    "notesEs": "Atlanta Spurs Downtown, aficionados del Tottenham Hotspur en el centro de Atlanta. Ven los partidos en las pantallas grandes de Brewhouse Cafe SoDo y cualquier seguidor de los Spurs es bienvenido.",
+    "source": "Instagram @atlantaspursdowntown, @thebrewhousecafesodo",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Tottenham|Brighton"]
   },
   {
     "id": "baltimore-maxs-taphouse",
