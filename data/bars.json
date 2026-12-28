@@ -79011,5 +79011,28 @@
     "source": "princepalace.fr; OpenStreetMap",
     "isPena": false,
     "community": false
+  },
+  {
+    "id": "la-all-season-brewing",
+    "name": "All Season Brewing",
+    "venue": "la-all-season-brewing",
+    "venueName": "All Season Brewing",
+    "city": "Los Angeles",
+    "zone": "Mid-Wilshire",
+    "address": "800 S La Brea Ave, Los Angeles, CA 90036",
+    "sports": ["football", "f1"],
+    "lat": 34.060286,
+    "lng": -118.344391,
+    "maps": "https://maps.google.com/?q=All+Season+Brewing+800+S+La+Brea+Ave+Los+Angeles",
+    "phone": "+1 323-591-0330",
+    "instagram": "@allseasonbrewing",
+    "web": "https://www.allseasonbrewing.com",
+    "tags": ["football", "f1", "brewery"],
+    "bestFor": "Big matches in a brewery",
+    "notes": "Brewery in the old Firestone tire building on La Brea, with a full bar, Chicas Tacos, skee-ball and arcade games. It showed the 2026 World Cup final and has hosted Formula 1 watch parties. Open Mon-Thu 3 PM-midnight, Fri-Sat noon-2 AM and Sun noon-midnight.",
+    "notesEs": "Cervecería en el antiguo edificio de neumáticos Firestone de La Brea, con barra completa, Chicas Tacos, skee-ball y máquinas recreativas. Puso la final del Mundial 2026 y ha acogido watch parties de Fórmula 1. Abierto de lunes a jueves de 15:00 a 0:00, viernes y sábados de 12:00 a 2:00 y domingos de 12:00 a 0:00.",
+    "source": "Instagram @allseasonbrewing; timeout.com; ma.to; theinfatuation.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
   }
 ]
