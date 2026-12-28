@@ -22,7 +22,7 @@ Parsers:
   fanzo     The Fanzo widget feed that many UK pubs embed (JSON, UTC times; use "tz": "UTC").
   events_array  A JavaScript list ['2026-12-21', '21:00', 'LaLiga — Home vs Away', 'football'] (NEXO 27).
   dnb       Dave & Buster's sports schedule (JSON per location, local times; "tz" = the location's
-            time zone). Only soccer, NFL and rugby are kept. URLs may use {start} and {end}
+            time zone). Only soccer, NFL, college football and rugby are kept. URLs may use {start} and {end}
             (MM/DD/YYYY, today and today + 7 days).
   matchpint The Matchpint list that Mitchells & Butlers pubs embed (O'Neill's):
             fanzo.verseapps.co.uk/matchpint/?bun={unit}, JSON with UK local times ("tz": "Europe/London").
@@ -266,11 +266,11 @@ def parse_fanzo(page, today):
 
 def parse_dnb(page, today):
     """Dave & Buster's: datadetails.json?mode=sports&entityId=…&startDate=MM/DD/YYYY&endDate=…
-    Times are the location's local time ("7:15 pm"). Keeps soccer, NFL and rugby only."""
+    Times are the location's local time ("7:15 pm"). Keeps soccer, NFL, college football and rugby only."""
     items = []
     for e in json.loads(page).get("sportsList") or []:
         sport, cat = (e.get("sport") or "").lower(), (e.get("category") or "").lower()
-        if not (sport == "soccer" or "rugby" in sport or cat == "nfl"):
+        if not (sport == "soccer" or "rugby" in sport or cat in ("nfl", "ncaa football")):
             continue
         m = re.match(r"^(\d{1,2})/(\d{1,2})/(\d{4})$", e.get("date") or "")
         tm = re.match(r"^(\d{1,2}):(\d\d)\s*([ap])m$", (e.get("time") or "").strip(), re.I)

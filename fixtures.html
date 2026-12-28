@@ -342,6 +342,16 @@
       <a class="fixture" href="/?match=2027-01-05%7CGreen%20Bay%20Packers%7CHouston%20Texans"><div class="date" data-utc="2027-01-05T01:15:00Z">Tue 5 Jan<br>02:15</div><div class="match"><strong>Green Bay Packers vs Houston Texans</strong><div class="comp">NFL</div></div></a>
     </div>
 
+    <div class="section-header nfl-header">
+      <h2>College Football Playoff</h2>
+    </div>
+    <div class="fixtures">
+      <a class="fixture" href="/?match=2026-12-31%7CUtah%20Utes%7CMiami%20Hurricanes"><div class="date" data-utc="2026-12-31T00:30:00Z">Thu 31 Dec<br>01:30</div><div class="match"><strong>Utah Utes vs Miami Hurricanes</strong><div class="comp">College Football Playoff</div></div></a>
+      <a class="fixture" href="/?match=2027-01-01%7CNotre%20Dame%20Fighting%20Irish%7CIowa%20Hawkeyes"><div class="date" data-utc="2027-01-01T17:00:00Z">Fri 1 Jan<br>18:00</div><div class="match"><strong>Notre Dame Fighting Irish vs Iowa Hawkeyes</strong><div class="comp">College Football Playoff</div></div></a>
+      <a class="fixture" href="/?match=2027-01-01%7CGeorgia%20Bulldogs%7CBYU%20Cougars"><div class="date" data-utc="2027-01-01T21:00:00Z">Fri 1 Jan<br>22:00</div><div class="match"><strong>Georgia Bulldogs vs BYU Cougars</strong><div class="comp">College Football Playoff</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CWake%20Forest%20Demon%20Deacons%7CTexas%20Longhorns"><div class="date" data-utc="2027-01-02T01:00:00Z">Sat 2 Jan<br>02:00</div><div class="match"><strong>Wake Forest Demon Deacons vs Texas Longhorns</strong><div class="comp">College Football Playoff</div></div></a>
+    </div>
+
     <div class="section-header rugby-header">
       <h2>Gallagher Premiership</h2>
     </div>
@@ -486,7 +496,7 @@
           'name': name.textContent.trim(),
           'startDate': date.getAttribute('data-utc'),
           'eventStatus': 'https://schema.org/EventScheduled',
-          'sport': competition === 'NFL' ? 'American football' : 'Football',
+          'sport': competition === 'NFL' || competition === 'College Football Playoff' ? 'American football' : 'Football',
           'description': (competition ? competition + ': ' : '') + name.textContent.trim(),
           'url': new URL(a.getAttribute('href'), location.origin).href,
           'homeTeam': { '@type': 'SportsTeam', 'name': teams[0].trim() },
