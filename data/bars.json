@@ -7921,19 +7921,21 @@
   {
     "id": "dub-river",
     "name": "River Bar",
+    "venue": "dublin-river-bar",
+    "venueName": "River Bar",
     "city": "Dublin",
     "zone": "O'Connell Bridge",
     "barrio": "Dublin 2",
-    "address": "2-12 Aston Quay, Dublin",
+    "address": "1 Burgh Quay, Dublin 2, D02 X984",
     "sports": [
       "football",
       "rugby",
       "cricket",
       "nfl"
     ],
-    "lat": 53.347,
-    "lng": -6.2585,
-    "maps": "https://maps.google.com/?q=River+Bar+2-12+Aston+Quay+Dublin",
+    "lat": 53.34697,
+    "lng": -6.25819,
+    "maps": "https://www.google.com/maps/search/?api=1&query=The+River+Bar+1+Burgh+Quay+Dublin",
     "web": "https://riverbar.ie/",
     "instagram": "riverbardublin",
     "tags": [
@@ -10769,6 +10771,8 @@
   {
     "id": "mu-dublin",
     "name": "Man United Dublin",
+    "venue": "dublin-jr-mahons",
+    "venueName": "J.R. Mahon's",
     "city": "Dublin",
     "isPena": true,
     "team": "Manchester United",
@@ -11765,6 +11769,8 @@
 },
   {
   "id": "arsenal-dublin",
+  "venue": "dublin-river-bar",
+  "venueName": "River Bar",
   "name": "Dublin Arsenal Supporters Club",
   "city": "Dublin",
   "zone": "Europe",
@@ -19933,6 +19939,8 @@
   {
     "id": "barca-dublin-woolshed",
     "name": "Penya Barcelonista Átha Cliath (The Woolshed)",
+    "venue": "dublin-woolshed",
+    "venueName": "The Woolshed Baa & Grill",
     "city": "Dublin",
     "zone": "Parnell Street",
     "barrio": "Dublin 1",
@@ -36713,23 +36721,6 @@
     "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City"]
   },
   {
-    "id": "oneills-manchester-city-centre",
-    "name": "O'Neill's City Centre",
-    "city": "Manchester",
-    "zone": "City Centre",
-    "address": "27 Withy Grove, Manchester, M4 2BS",
-    "sports": ["football", "rugby"],
-    "lat": 53.48532,
-    "lng": -2.24081,
-    "maps": "https://maps.google.com/?q=O'Neill's+27+Withy+Grove,+Manchester,+M4+2BS",
-    "web": "https://www.oneills.co.uk/sport",
-    "tags": ["football", "rugby", "irish pub"],
-    "bestFor": "football, rugby",
-    "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
-    "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
-    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk"
-  },
-  {
     "id": "oneills-city-of-edinburgh-abbeyhill",
     "name": "O'Neill's Abbeyhill",
     "city": "Edinburgh",
@@ -37014,23 +37005,6 @@
     "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
     "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk",
     "confirmedMatches": ["2026-12-25|Philadelphia Eagles|Houston Texans", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-27|Kansas City Chiefs|San Francisco 49ers", "2026-12-29|Everton|Manchester City", "2027-01-03|Chelsea|Newcastle"]
-  },
-  {
-    "id": "oneills-london-merton-park",
-    "name": "O'Neill's Merton Park",
-    "city": "London",
-    "zone": "Merton Park",
-    "address": "66 The Broadway, London, SW19 1RQ",
-    "sports": ["football", "rugby"],
-    "lat": 51.41977,
-    "lng": -0.2026,
-    "maps": "https://maps.google.com/?q=O'Neill's+66+The+Broadway,+London,+SW19+1RQ",
-    "web": "https://www.oneills.co.uk/sport",
-    "tags": ["football", "rugby", "irish pub"],
-    "bestFor": "football, rugby",
-    "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
-    "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
-    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk"
   },
   {
     "id": "oneills-city-of-westminster-soho",
@@ -51340,5 +51314,6302 @@
     "venue": "warsaw-legia-sports-bar",
     "venueName": "Legia Sports Bar & Rest",
     "team": "Legia Warsaw"
+  },
+  {
+    "id": "accrington-the-warners-arms",
+    "name": "The Warners Arms",
+    "city": "Accrington",
+    "zone": "Accrington",
+    "address": "55-59 Warner Street, Accrington BB5 1HN",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.75176,
+    "lng": -2.36429,
+    "maps": "https://maps.google.com/?q=The+Warners+Arms+55-59+Warner+Street%2C+Accrington+BB5+1HN",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "accrington-the-stanley",
+    "name": "The Stanley",
+    "city": "Accrington",
+    "zone": "Accrington",
+    "address": "84-86 Blackburn Road, Accrington BB5 1LL",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.75361,
+    "lng": -2.36772,
+    "maps": "https://maps.google.com/?q=The+Stanley+84-86+Blackburn+Road%2C+Accrington+BB5+1LL",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "altrincham-bricklayers-arms",
+    "name": "Bricklayers Arms",
+    "city": "Altrincham",
+    "zone": "Altrincham",
+    "address": "68 George Street, Altrincham WA14 1RF",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.386979,
+    "lng": -2.350813,
+    "maps": "https://maps.google.com/?q=Bricklayers+Arms+68+George+Street%2C+Altrincham+WA14+1RF",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "altrincham-the-unicorn",
+    "name": "The Unicorn",
+    "city": "Altrincham",
+    "zone": "Altrincham",
+    "address": "1-7 Ashley Road, Altrincham WA14 2DP",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.384217,
+    "lng": -2.352008,
+    "maps": "https://maps.google.com/?q=The+Unicorn+1-7+Ashley+Road%2C+Altrincham+WA14+2DP",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "altrincham-navigation",
+    "name": "Navigation",
+    "city": "Altrincham",
+    "zone": "Altrincham",
+    "address": "122 Manchester Road, Altrincham WA14 4PY",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.397432,
+    "lng": -2.351778,
+    "maps": "https://maps.google.com/?q=Navigation+122+Manchester+Road%2C+Altrincham+WA14+4PY",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "andover-redbridge",
+    "name": "Redbridge",
+    "city": "Andover",
+    "zone": "Andover",
+    "address": "5 Bridge Street, Andover SP10 1BE",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.206126,
+    "lng": -1.479199,
+    "maps": "https://maps.google.com/?q=Redbridge+5+Bridge+Street%2C+Andover+SP10+1BE",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "andover-queen-charlotte-inn",
+    "name": "Queen Charlotte Inn",
+    "city": "Andover",
+    "zone": "Andover",
+    "address": "41 London Road, Andover SP10 2PR",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.210553,
+    "lng": -1.45749,
+    "maps": "https://maps.google.com/?q=Queen+Charlotte+Inn+41+London+Road%2C+Andover+SP10+2PR",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "ashford-george-hotel",
+    "name": "George Hotel",
+    "city": "Ashford",
+    "zone": "Ashford",
+    "address": "68 High Street, Ashford TN24 8TB",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.149439,
+    "lng": 0.87222,
+    "maps": "https://maps.google.com/?q=George+Hotel+68+High+Street%2C+Ashford+TN24+8TB",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "ashington-fox-cover",
+    "name": "Fox Cover",
+    "city": "Ashington",
+    "zone": "Ashington",
+    "address": "Freeman Way, Ashington NE63 0YB",
+    "sports": [
+      "football"
+    ],
+    "lat": 55.170492,
+    "lng": -1.547875,
+    "maps": "https://maps.google.com/?q=Fox+Cover+Freeman+Way%2C+Ashington+NE63+0YB",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "ashton-under-lyne-beau-geste",
+    "name": "Beau Geste",
+    "city": "Ashton-under-Lyne",
+    "zone": "Ashton-under-Lyne",
+    "address": "160 Katherine Street, Ashton-under-Lyne OL6 7AE",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.48894,
+    "lng": -2.09673,
+    "maps": "https://maps.google.com/?q=Beau+Geste+160+Katherine+Street%2C+Ashton-under-Lyne+OL6+7AE",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bamber-bridge-beam-and-brycg",
+    "name": "Beam & Brycg",
+    "city": "Bamber Bridge",
+    "zone": "Bamber Bridge",
+    "address": "Station Road, Bamber Bridge PR5 6QL",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.735605,
+    "lng": -2.663261,
+    "maps": "https://maps.google.com/?q=Beam+%26+Brycg+Station+Road%2C+Bamber+Bridge+PR5+6QL",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "banbury-dog-and-gun",
+    "name": "Dog & Gun",
+    "city": "Banbury",
+    "zone": "Banbury",
+    "address": "6 North Bar Street, Banbury OX16 0TB",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.06198,
+    "lng": -1.340124,
+    "maps": "https://maps.google.com/?q=Dog+%26+Gun+6+North+Bar+Street%2C+Banbury+OX16+0TB",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "banbury-the-swan",
+    "name": "The Swan",
+    "city": "Banbury",
+    "zone": "Banbury",
+    "address": "3 South Bar Street, Banbury OX16 9AA",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.059626,
+    "lng": -1.340056,
+    "maps": "https://maps.google.com/?q=The+Swan+3+South+Bar+Street%2C+Banbury+OX16+9AA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "barnsley-the-mount",
+    "name": "The Mount",
+    "city": "Barnsley",
+    "zone": "Barnsley",
+    "address": "32 Pontefract Road, Barnsley S71 1AB",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.550417,
+    "lng": -1.47264,
+    "maps": "https://maps.google.com/?q=The+Mount+32+Pontefract+Road%2C+Barnsley+S71+1AB",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "barnsley-corner-pin",
+    "name": "Corner Pin",
+    "city": "Barnsley",
+    "zone": "Barnsley",
+    "address": "2 Wellington Street, Barnsley S70 1SS",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.552087,
+    "lng": -1.481954,
+    "maps": "https://maps.google.com/?q=Corner+Pin+2+Wellington+Street%2C+Barnsley+S70+1SS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "barnstaple-horse-and-groom",
+    "name": "Horse & Groom",
+    "city": "Barnstaple",
+    "zone": "Barnstaple",
+    "address": "41 Boutport Street, Barnstaple EX31 1SE",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.079984,
+    "lng": -4.057662,
+    "maps": "https://maps.google.com/?q=Horse+%26+Groom+41+Boutport+Street%2C+Barnstaple+EX31+1SE",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "barnstaple-rising-sun",
+    "name": "Rising Sun",
+    "city": "Barnstaple",
+    "zone": "Barnstaple",
+    "address": "29 Newport Road, Barnstaple EX32 9BQ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.071294,
+    "lng": -4.046559,
+    "maps": "https://maps.google.com/?q=Rising+Sun+29+Newport+Road%2C+Barnstaple+EX32+9BQ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "barrow-in-furness-tally-ho-hotel",
+    "name": "Tally Ho Hotel",
+    "city": "Barrow-in-Furness",
+    "zone": "Barrow-in-Furness",
+    "address": "2A Schneider Road, Barrow-in-Furness LA14 5DN",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.124619,
+    "lng": -3.23035,
+    "maps": "https://maps.google.com/?q=Tally+Ho+Hotel+2A+Schneider+Road%2C+Barrow-in-Furness+LA14+5DN",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "basildon-castle-mayne",
+    "name": "Castle Mayne",
+    "city": "Basildon",
+    "zone": "Basildon",
+    "address": "The Knares, Basildon SS16 5RZ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.56395,
+    "lng": 0.44535,
+    "maps": "https://maps.google.com/?q=Castle+Mayne+The+Knares%2C+Basildon+SS16+5RZ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "basildon-plough-and-tractor",
+    "name": "Plough & Tractor",
+    "city": "Basildon",
+    "zone": "Basildon",
+    "address": "186 Great Knightleys, Basildon SS15 5HG",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.572632,
+    "lng": 0.442034,
+    "maps": "https://maps.google.com/?q=Plough+%26+Tractor+186+Great+Knightleys%2C+Basildon+SS15+5HG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "basingstoke-golden-lion",
+    "name": "Golden Lion",
+    "city": "Basingstoke",
+    "zone": "Basingstoke",
+    "address": "Jays Close, Basingstoke RG22 4BS",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.250087,
+    "lng": -1.088565,
+    "maps": "https://maps.google.com/?q=Golden+Lion+Jays+Close%2C+Basingstoke+RG22+4BS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bath-the-welly",
+    "name": "The Welly",
+    "city": "Bath",
+    "zone": "Bath",
+    "address": "9 Green Street, Bath BA1 2JY",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.383569,
+    "lng": -2.360196,
+    "maps": "https://maps.google.com/?q=The+Welly+9+Green+Street%2C+Bath+BA1+2JY",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bath-saracens-head",
+    "name": "Saracens Head",
+    "city": "Bath",
+    "zone": "Bath",
+    "address": "42 Broad Street, Bath BA1 5LP",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.383865,
+    "lng": -2.359848,
+    "maps": "https://maps.google.com/?q=Saracens+Head+42+Broad+Street%2C+Bath+BA1+5LP",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "birkenhead-kings-arms",
+    "name": "Kings Arms",
+    "city": "Birkenhead",
+    "zone": "Birkenhead",
+    "address": "Kings Lane, Birkenhead CH63 8NR",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.364398,
+    "lng": -3.016184,
+    "maps": "https://maps.google.com/?q=Kings+Arms+Kings+Lane%2C+Birkenhead+CH63+8NR",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "exhall-old-black-bank",
+    "name": "Old Black Bank",
+    "city": "Exhall",
+    "zone": "Exhall",
+    "address": "4 Black Bank, Exhall CV7 9NY",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.473608,
+    "lng": -1.477089,
+    "maps": "https://maps.google.com/?q=Old+Black+Bank+4+Black+Bank%2C+Exhall+CV7+9NY",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "beeston-white-lion",
+    "name": "White Lion",
+    "city": "Beeston",
+    "zone": "Beeston",
+    "address": "24 Middle Street, Beeston NG9 1FX",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.924989,
+    "lng": -1.212842,
+    "maps": "https://maps.google.com/?q=White+Lion+24+Middle+Street%2C+Beeston+NG9+1FX",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "beeston-the-malt-shovel",
+    "name": "The Malt Shovel",
+    "city": "Beeston",
+    "zone": "Beeston",
+    "address": "1 Union Street, Beeston NG9 2LU",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.92773,
+    "lng": -1.21334,
+    "maps": "https://maps.google.com/?q=The+Malt+Shovel+1+Union+Street%2C+Beeston+NG9+2LU",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "berkhamsted-george-inn",
+    "name": "George Inn",
+    "city": "Berkhamsted",
+    "zone": "Berkhamsted",
+    "address": "261 High Street, Berkhamsted HP4 1AB",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.761607,
+    "lng": -0.568715,
+    "maps": "https://maps.google.com/?q=George+Inn+261+High+Street%2C+Berkhamsted+HP4+1AB",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "beverley-grapes",
+    "name": "Grapes",
+    "city": "Beverley",
+    "zone": "Beverley",
+    "address": "26-27 Saturday Market, Beverley HU17 8BB",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.842845,
+    "lng": -0.432005,
+    "maps": "https://maps.google.com/?q=Grapes+26-27+Saturday+Market%2C+Beverley+HU17+8BB",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "chester-watergates-bar",
+    "name": "Watergates Bar",
+    "city": "Chester",
+    "zone": "Chester",
+    "address": "11 Watergate Street, Chester CH1 2LE",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.190132,
+    "lng": -2.892348,
+    "maps": "https://maps.google.com/?q=Watergates+Bar+11+Watergate+Street%2C+Chester+CH1+2LE",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "chester-red-lion",
+    "name": "Red Lion",
+    "city": "Chester",
+    "zone": "Chester",
+    "address": "59 Northgate Street, Chester CH1 2HQ",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.193182,
+    "lng": -2.893112,
+    "maps": "https://maps.google.com/?q=Red+Lion+59+Northgate+Street%2C+Chester+CH1+2HQ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "chester-off-the-wall",
+    "name": "Off The Wall",
+    "city": "Chester",
+    "zone": "Chester",
+    "address": "12 St John Street, Chester CH1 1DA",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.189442,
+    "lng": -2.88796,
+    "maps": "https://maps.google.com/?q=Off+The+Wall+12+St+John+Street%2C+Chester+CH1+1DA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "chester-le-street-g-w-horners",
+    "name": "G W Horners",
+    "city": "Chester-le-Street",
+    "zone": "Chester-le-Street",
+    "address": "Front Street, Chester-le-Street DH3 3DF",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.858304,
+    "lng": -1.573878,
+    "maps": "https://maps.google.com/?q=G+W+Horners+Front+Street%2C+Chester-le-Street+DH3+3DF",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "chesterfield-barley-mow",
+    "name": "Barley Mow",
+    "city": "Chesterfield",
+    "zone": "Chesterfield",
+    "address": "52 Saltergate, Chesterfield S40 1JR",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.23735,
+    "lng": -1.429517,
+    "maps": "https://maps.google.com/?q=Barley+Mow+52+Saltergate%2C+Chesterfield+S40+1JR",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "chichester-vestry",
+    "name": "Vestry",
+    "city": "Chichester",
+    "zone": "Chichester",
+    "address": "Southgate, Chichester PO19 1ES",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.833684,
+    "lng": -0.780134,
+    "maps": "https://maps.google.com/?q=Vestry+Southgate%2C+Chichester+PO19+1ES",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "chichester-old-cross",
+    "name": "Old Cross",
+    "city": "Chichester",
+    "zone": "Chichester",
+    "address": "65 North Street, Chichester PO19 1LP",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.838341,
+    "lng": -0.778558,
+    "maps": "https://maps.google.com/?q=Old+Cross+65+North+Street%2C+Chichester+PO19+1LP",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "chippenham-black-horse",
+    "name": "Black Horse",
+    "city": "Chippenham",
+    "zone": "Chippenham",
+    "address": "62 New Road, Chippenham SN15 1ES",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.460596,
+    "lng": -2.118386,
+    "maps": "https://maps.google.com/?q=Black+Horse+62+New+Road%2C+Chippenham+SN15+1ES",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "chippenham-old-lane",
+    "name": "Old Lane",
+    "city": "Chippenham",
+    "zone": "Chippenham",
+    "address": "Lodge Road, Chippenham SN15 3SY",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.447587,
+    "lng": -2.102298,
+    "maps": "https://maps.google.com/?q=Old+Lane+Lodge+Road%2C+Chippenham+SN15+3SY",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "christchurch-ye-olde-george-inn",
+    "name": "Ye Olde George Inn",
+    "city": "Christchurch",
+    "zone": "Christchurch",
+    "address": "2A Castle Street, Christchurch BH23 1DT",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.733889,
+    "lng": -1.775942,
+    "maps": "https://maps.google.com/?q=Ye+Olde+George+Inn+2A+Castle+Street%2C+Christchurch+BH23+1DT",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "coalville-black-horse",
+    "name": "Black Horse",
+    "city": "Coalville",
+    "zone": "Coalville",
+    "address": "3 Church Lane, Coalville LE67 5DN",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.741114,
+    "lng": -1.357645,
+    "maps": "https://maps.google.com/?q=Black+Horse+3+Church+Lane%2C+Coalville+LE67+5DN",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cobham-the-cricketers",
+    "name": "The Cricketers",
+    "city": "Cobham",
+    "zone": "Cobham",
+    "address": "Downside Common, Cobham KT11 3NX",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.311954,
+    "lng": -0.410801,
+    "maps": "https://maps.google.com/?q=The+Cricketers+Downside+Common%2C+Cobham+KT11+3NX",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "colchester-the-centurion",
+    "name": "The Centurion",
+    "city": "Colchester",
+    "zone": "Colchester",
+    "address": "66 North Hill, Colchester CO1 1PX",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.889875,
+    "lng": 0.896055,
+    "maps": "https://maps.google.com/?q=The+Centurion+66+North+Hill%2C+Colchester+CO1+1PX",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "corby-cardigan-arms",
+    "name": "Cardigan Arms",
+    "city": "Corby",
+    "zone": "Corby",
+    "address": "9 The Jamb, Corby NN17 1AY",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.491057,
+    "lng": -0.683802,
+    "maps": "https://maps.google.com/?q=Cardigan+Arms+9+The+Jamb%2C+Corby+NN17+1AY",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "coventry-the-castle-grounds",
+    "name": "The Castle Grounds",
+    "city": "Coventry",
+    "zone": "Coventry",
+    "address": "7 Little Park Street, Coventry CV1 2UR",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.406711,
+    "lng": -1.508701,
+    "maps": "https://maps.google.com/?q=The+Castle+Grounds+7+Little+Park+Street%2C+Coventry+CV1+2UR",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "coventry-sky-blue-tavern",
+    "name": "Sky Blue Tavern",
+    "city": "Coventry",
+    "zone": "Coventry",
+    "address": "Junction Street / Hertford Place, Coventry CV1 3DA",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.405455,
+    "lng": -1.519045,
+    "maps": "https://maps.google.com/?q=Sky+Blue+Tavern+Junction+Street+%2F+Hertford+Place%2C+Coventry+CV1+3DA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "coventry-the-squirrel",
+    "name": "The Squirrel",
+    "city": "Coventry",
+    "zone": "Coventry",
+    "address": "1 Greyfriars Lane, Coventry CV1 2GY",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.405305,
+    "lng": -1.510333,
+    "maps": "https://maps.google.com/?q=The+Squirrel+1+Greyfriars+Lane%2C+Coventry+CV1+2GY",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "coventry-the-vale",
+    "name": "The Vale",
+    "city": "Coventry",
+    "zone": "Coventry",
+    "address": "Nod Rise, Coventry CV5 7NZ",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.414837,
+    "lng": -1.569862,
+    "maps": "https://maps.google.com/?q=The+Vale+Nod+Rise%2C+Coventry+CV5+7NZ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "coventry-the-chestnut-tree",
+    "name": "The Chestnut Tree",
+    "city": "Coventry",
+    "zone": "Coventry",
+    "address": "Craven Street, Coventry CV5 8DT",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.406016,
+    "lng": -1.533817,
+    "maps": "https://maps.google.com/?q=The+Chestnut+Tree+Craven+Street%2C+Coventry+CV5+8DT",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "crewe-woodside",
+    "name": "Woodside",
+    "city": "Crewe",
+    "zone": "Crewe",
+    "address": "Valley Road, Crewe CW2 8JU",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.086149,
+    "lng": -2.467804,
+    "maps": "https://maps.google.com/?q=Woodside+Valley+Road%2C+Crewe+CW2+8JU",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "crewe-imperial",
+    "name": "Imperial",
+    "city": "Crewe",
+    "zone": "Crewe",
+    "address": "183 Edleston Road, Crewe CW2 7HR",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.092715,
+    "lng": -2.44128,
+    "maps": "https://maps.google.com/?q=Imperial+183+Edleston+Road%2C+Crewe+CW2+7HR",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dartford-the-royal-victoria-and-bull",
+    "name": "The Royal Victoria and Bull",
+    "city": "Dartford",
+    "zone": "Dartford",
+    "address": "1 High Street, Dartford DA1 1DU",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.444291,
+    "lng": 0.216938,
+    "maps": "https://maps.google.com/?q=The+Royal+Victoria+and+Bull+1+High+Street%2C+Dartford+DA1+1DU",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "derby-the-bless",
+    "name": "The Bless",
+    "city": "Derby",
+    "zone": "Derby",
+    "address": "11-17 Chapel Street, Derby DE1 3GU",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.9257,
+    "lng": -1.48045,
+    "maps": "https://maps.google.com/?q=The+Bless+11-17+Chapel+Street%2C+Derby+DE1+3GU",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "derby-the-friary",
+    "name": "The Friary",
+    "city": "Derby",
+    "zone": "Derby",
+    "address": "Friar Gate, Derby DE1 1FG",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.923194,
+    "lng": -1.483765,
+    "maps": "https://maps.google.com/?q=The+Friary+Friar+Gate%2C+Derby+DE1+1FG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "didcot-broadways",
+    "name": "Broadways",
+    "city": "Didcot",
+    "zone": "Didcot",
+    "address": "132 Broadway, Didcot OX11 8RG",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.606514,
+    "lng": -1.239936,
+    "maps": "https://maps.google.com/?q=Broadways+132+Broadway%2C+Didcot+OX11+8RG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "doncaster-black-bull-hotel",
+    "name": "Black Bull Hotel",
+    "city": "Doncaster",
+    "zone": "Doncaster",
+    "address": "12 Market Place, Doncaster DN1 1LQ",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.524993,
+    "lng": -1.133381,
+    "maps": "https://maps.google.com/?q=Black+Bull+Hotel+12+Market+Place%2C+Doncaster+DN1+1LQ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "doncaster-angel-and-royal",
+    "name": "Angel & Royal",
+    "city": "Doncaster",
+    "zone": "Doncaster",
+    "address": "Cleveland Street, Doncaster DN1 3EF",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.522137,
+    "lng": -1.133542,
+    "maps": "https://maps.google.com/?q=Angel+%26+Royal+Cleveland+Street%2C+Doncaster+DN1+3EF",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dorchester-sydney-arms",
+    "name": "Sydney Arms",
+    "city": "Dorchester",
+    "zone": "Dorchester",
+    "address": "11 Bridport Road, Dorchester DT1 2NG",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.714246,
+    "lng": -2.445886,
+    "maps": "https://maps.google.com/?q=Sydney+Arms+11+Bridport+Road%2C+Dorchester+DT1+2NG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dorchester-junction-hotel",
+    "name": "Junction Hotel",
+    "city": "Dorchester",
+    "zone": "Dorchester",
+    "address": "Great Western Road, Dorchester DT1 1UF",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.711772,
+    "lng": -2.43812,
+    "maps": "https://maps.google.com/?q=Junction+Hotel+Great+Western+Road%2C+Dorchester+DT1+1UF",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dudley-meadow-lark",
+    "name": "Meadow Lark",
+    "city": "Dudley",
+    "zone": "Dudley",
+    "address": "Dibdale Road, Dudley DY1 2RR",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.517817,
+    "lng": -2.110269,
+    "maps": "https://maps.google.com/?q=Meadow+Lark+Dibdale+Road%2C+Dudley+DY1+2RR",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "chandlers-ford-monks-brook",
+    "name": "Monks Brook",
+    "city": "Chandler's Ford",
+    "zone": "Chandler's Ford",
+    "address": "19 Hursley Road, Chandler's Ford SO53 2FS",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.987105,
+    "lng": -1.385873,
+    "maps": "https://maps.google.com/?q=Monks+Brook+19+Hursley+Road%2C+Chandler%27s+Ford+SO53+2FS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "chandlers-ford-halfway-inn",
+    "name": "Halfway Inn",
+    "city": "Chandler's Ford",
+    "zone": "Chandler's Ford",
+    "address": "114 Winchester Road, Chandler's Ford SO53 2GJ",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.987702,
+    "lng": -1.374121,
+    "maps": "https://maps.google.com/?q=Halfway+Inn+114+Winchester+Road%2C+Chandler%27s+Ford+SO53+2GJ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "epsom-the-station",
+    "name": "The Station",
+    "city": "Epsom",
+    "zone": "Epsom",
+    "address": "The Broadway, Stoneleigh, Epsom KT17 2JA",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.363021,
+    "lng": -0.247821,
+    "maps": "https://maps.google.com/?q=The+Station+The+Broadway%2C+Stoneleigh%2C+Epsom+KT17+2JA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "esher-the-bear",
+    "name": "The Bear",
+    "city": "Esher",
+    "zone": "Esher",
+    "address": "71 High Street, Esher KT10 9RQ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.369158,
+    "lng": -0.365081,
+    "maps": "https://maps.google.com/?q=The+Bear+71+High+Street%2C+Esher+KT10+9RQ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "evesham-strawberry-field",
+    "name": "Strawberry Field",
+    "city": "Evesham",
+    "zone": "Evesham",
+    "address": "Charity Crescent, Evesham WR11 2UT",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.076544,
+    "lng": -1.938449,
+    "maps": "https://maps.google.com/?q=Strawberry+Field+Charity+Crescent%2C+Evesham+WR11+2UT",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "exeter-mount-radford",
+    "name": "Mount Radford",
+    "city": "Exeter",
+    "zone": "Exeter",
+    "address": "73-75 Magdalen Road, Exeter EX2 4TA",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.72123,
+    "lng": -3.519728,
+    "maps": "https://maps.google.com/?q=Mount+Radford+73-75+Magdalen+Road%2C+Exeter+EX2+4TA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "exmouth-farmhouse",
+    "name": "Farmhouse",
+    "city": "Exmouth",
+    "zone": "Exmouth",
+    "address": "Churchill Road, Exmouth EX8 4JJ",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.637015,
+    "lng": -3.39206,
+    "maps": "https://maps.google.com/?q=Farmhouse+Churchill+Road%2C+Exmouth+EX8+4JJ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "eynsham-swan",
+    "name": "Swan",
+    "city": "Eynsham",
+    "zone": "Eynsham",
+    "address": "21 Acre End Street, Eynsham OX29 4PE",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.780509,
+    "lng": -1.376839,
+    "maps": "https://maps.google.com/?q=Swan+21+Acre+End+Street%2C+Eynsham+OX29+4PE",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hooters-nottingham",
+    "name": "Hooters Nottingham",
+    "city": "Nottingham",
+    "zone": "Nottingham",
+    "address": "Queen's Road, Nottingham NG2 3BE",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.946122,
+    "lng": -1.140707,
+    "maps": "https://maps.google.com/?q=Hooters+Nottingham+Queen%27s+Road%2C+Nottingham+NG2+3BE",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "leeds-roxy-ball-room-merrion-street",
+    "name": "Roxy Ball Room Merrion Street",
+    "city": "Leeds",
+    "zone": "Leeds",
+    "address": "9A Merrion Street, Leeds LS1 6PQ",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.800313,
+    "lng": -1.540193,
+    "maps": "https://maps.google.com/?q=Roxy+Ball+Room+Merrion+Street+9A+Merrion+Street%2C+Leeds+LS1+6PQ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "newcastle-shark-club-and-gastro-bar",
+    "name": "Shark Club & Gastro Bar",
+    "city": "Newcastle",
+    "zone": "Newcastle",
+    "address": "Gallowgate, Newcastle upon Tyne NE1 4BT",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.973572,
+    "lng": -1.621785,
+    "maps": "https://maps.google.com/?q=Shark+Club+%26+Gastro+Bar+Gallowgate%2C+Newcastle+upon+Tyne+NE1+4BT",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "london-boom-battle-bar-the-o2",
+    "name": "Boom Battle Bar The O2",
+    "city": "London",
+    "zone": "Greenwich Peninsula",
+    "address": "Entertainment Avenue, London SE10 0DX",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.503361,
+    "lng": 0.004311,
+    "maps": "https://maps.google.com/?q=Boom+Battle+Bar+The+O2+Entertainment+Avenue%2C+London+SE10+0DX",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "felsons-birmingham",
+    "name": "Felson's Birmingham",
+    "city": "Birmingham",
+    "zone": "Birmingham",
+    "address": "266 Broad Street, Birmingham B1 2EA",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.477781,
+    "lng": -1.910622,
+    "maps": "https://maps.google.com/?q=Felson%27s+Birmingham+266+Broad+Street%2C+Birmingham+B1+2EA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "liverpool-boston-pool-loft",
+    "name": "Boston Pool Loft",
+    "city": "Liverpool",
+    "zone": "Liverpool",
+    "address": "Concert Square, Liverpool L1 4NR",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.40313,
+    "lng": -2.980039,
+    "maps": "https://maps.google.com/?q=Boston+Pool+Loft+Concert+Square%2C+Liverpool+L1+4NR",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "brighton-pier-nine",
+    "name": "Pier Nine",
+    "city": "Brighton",
+    "zone": "Brighton",
+    "address": "9 Grand Junction Road, Brighton BN1 1PN",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.819437,
+    "lng": -0.138023,
+    "maps": "https://maps.google.com/?q=Pier+Nine+9+Grand+Junction+Road%2C+Brighton+BN1+1PN",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "sheffield-extra-time-sports-bar-and-grill",
+    "name": "Extra Time Sports Bar & Grill",
+    "city": "Sheffield",
+    "zone": "Sheffield",
+    "address": "60 Brown Street, Sheffield S1 2BS",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.376973,
+    "lng": -1.466784,
+    "maps": "https://maps.google.com/?q=Extra+Time+Sports+Bar+%26+Grill+60+Brown+Street%2C+Sheffield+S1+2BS",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "leeds-the-brotherhood-of-pursuits-and-pastimes",
+    "name": "The Brotherhood of Pursuits & Pastimes",
+    "city": "Leeds",
+    "zone": "Leeds",
+    "address": "54 New Briggate, Leeds LS1 6NU",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.800417,
+    "lng": -1.540782,
+    "maps": "https://maps.google.com/?q=The+Brotherhood+of+Pursuits+%26+Pastimes+54+New+Briggate%2C+Leeds+LS1+6NU",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "london-the-bat-and-ball",
+    "name": "The Bat & Ball",
+    "city": "London",
+    "zone": "Stratford",
+    "address": "Westfield Stratford City, London E20 1GL",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.542453,
+    "lng": -0.007618,
+    "maps": "https://maps.google.com/?q=The+Bat+%26+Ball+Westfield+Stratford+City%2C+London+E20+1GL",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "birmingham-jq-bar-and-grill",
+    "name": "JQ Bar & Grill",
+    "city": "Birmingham",
+    "zone": "Birmingham",
+    "address": "166 Warstone Lane, Birmingham B18 6NN",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.487195,
+    "lng": -1.913424,
+    "maps": "https://maps.google.com/?q=JQ+Bar+%26+Grill+166+Warstone+Lane%2C+Birmingham+B18+6NN",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bournemouth-sharkeys-sports-bar",
+    "name": "Sharkey's Sports Bar",
+    "city": "Bournemouth",
+    "zone": "Bournemouth",
+    "address": "215 Old Christchurch Road, Bournemouth BH1 1JZ",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.722375,
+    "lng": -1.868144,
+    "maps": "https://maps.google.com/?q=Sharkey%27s+Sports+Bar+215+Old+Christchurch+Road%2C+Bournemouth+BH1+1JZ",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hull-tribal-sports-bar-and-grill",
+    "name": "Tribal Sports Bar & Grill",
+    "city": "Hull",
+    "zone": "Hull",
+    "address": "Gibraltar Road, Kingswood, Hull HU7 3DB",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.792825,
+    "lng": -0.352088,
+    "maps": "https://maps.google.com/?q=Tribal+Sports+Bar+%26+Grill+Gibraltar+Road%2C+Kingswood%2C+Hull+HU7+3DB",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "leeds-billys-sports-bar",
+    "name": "Billy's Sports Bar",
+    "city": "Leeds",
+    "zone": "Leeds",
+    "address": "Elland Road Stadium, Leeds LS11 0ES",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.777861,
+    "lng": -1.572178,
+    "maps": "https://maps.google.com/?q=Billy%27s+Sports+Bar+Elland+Road+Stadium%2C+Leeds+LS11+0ES",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "london-pavilion-end",
+    "name": "Pavilion End",
+    "city": "London",
+    "zone": "St Paul's",
+    "address": "23 Watling Street, London EC4M 9BR",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.512984,
+    "lng": -0.093963,
+    "maps": "https://maps.google.com/?q=Pavilion+End+23+Watling+Street%2C+London+EC4M+9BR",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "leeds-the-original-oak",
+    "name": "The Original Oak",
+    "city": "Leeds",
+    "zone": "Leeds",
+    "address": "2 Otley Road, Headingley, Leeds LS6 2DG",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.819656,
+    "lng": -1.575779,
+    "maps": "https://maps.google.com/?q=The+Original+Oak+2+Otley+Road%2C+Headingley%2C+Leeds+LS6+2DG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "london-the-black-horse",
+    "name": "The Black Horse",
+    "city": "London",
+    "zone": "London",
+    "address": "63 Albert Road, Bexley, London DA5 1NT",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.444812,
+    "lng": 0.149995,
+    "maps": "https://maps.google.com/?q=The+Black+Horse+63+Albert+Road%2C+Bexley%2C+London+DA5+1NT",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "london-the-faltering-fullback",
+    "name": "The Faltering Fullback",
+    "city": "London",
+    "zone": "Stroud Green",
+    "address": "19 Perth Road, London N4 3HB",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.56852,
+    "lng": -0.108199,
+    "maps": "https://maps.google.com/?q=The+Faltering+Fullback+19+Perth+Road%2C+London+N4+3HB",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "london-king-and-queen",
+    "name": "King and Queen",
+    "city": "London",
+    "zone": "London",
+    "address": "1 Foley Street, London W1W 6DL",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.520239,
+    "lng": -0.138623,
+    "maps": "https://maps.google.com/?q=King+and+Queen+1+Foley+Street%2C+London+W1W+6DL",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "london-the-old-kings-head",
+    "name": "The Old King's Head",
+    "city": "London",
+    "zone": "London",
+    "address": "King's Head Yard, London SE1 1NA",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.504626,
+    "lng": -0.08948,
+    "maps": "https://maps.google.com/?q=The+Old+King%27s+Head+King%27s+Head+Yard%2C+London+SE1+1NA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "newcastle-akenside-traders",
+    "name": "Akenside Traders",
+    "city": "Newcastle",
+    "zone": "Newcastle",
+    "address": "Dean Street, Newcastle upon Tyne NE1 1PQ",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.969362,
+    "lng": -1.608067,
+    "maps": "https://maps.google.com/?q=Akenside+Traders+Dean+Street%2C+Newcastle+upon+Tyne+NE1+1PQ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "north-walsham-the-kings-arms-hotel",
+    "name": "The King's Arms Hotel",
+    "city": "North Walsham",
+    "zone": "North Walsham",
+    "address": "1 King's Arms Street, North Walsham NR28 9JX",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.821083,
+    "lng": 1.385872,
+    "maps": "https://maps.google.com/?q=The+King%27s+Arms+Hotel+1+King%27s+Arms+Street%2C+North+Walsham+NR28+9JX",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "norwich-the-murderers",
+    "name": "The Murderers",
+    "city": "Norwich",
+    "zone": "Norwich",
+    "address": "2-8 Timber Hill, Norwich NR1 3LB",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.626889,
+    "lng": 1.295299,
+    "maps": "https://maps.google.com/?q=The+Murderers+2-8+Timber+Hill%2C+Norwich+NR1+3LB",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "nottingham-trent-navigation-inn",
+    "name": "Trent Navigation Inn",
+    "city": "Nottingham",
+    "zone": "Nottingham",
+    "address": "17 Meadow Lane, Nottingham NG2 3HS",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.941196,
+    "lng": -1.138242,
+    "maps": "https://maps.google.com/?q=Trent+Navigation+Inn+17+Meadow+Lane%2C+Nottingham+NG2+3HS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "oxford-st-aldates-tavern",
+    "name": "St Aldates Tavern",
+    "city": "Oxford",
+    "zone": "Oxford",
+    "address": "108 St Aldate's, Oxford OX1 1BU",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.751259,
+    "lng": -1.257516,
+    "maps": "https://maps.google.com/?q=St+Aldates+Tavern+108+St+Aldate%27s%2C+Oxford+OX1+1BU",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "london-oneills-leytonstone",
+    "name": "O'Neill's Leytonstone",
+    "city": "London",
+    "zone": "London",
+    "address": "762 High Road, London E11 3AW",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 51.570569,
+    "lng": 0.015187,
+    "maps": "https://maps.google.com/?q=O%27Neill%27s+Leytonstone+762+High+Road%2C+London+E11+3AW",
+    "web": "https://www.oneills.co.uk/national-search/london/leytonstone",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub"
+    ],
+    "bestFor": "football, rugby",
+    "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
+    "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
+    "source": "oneills.co.uk; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds", "2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City", "2026-12-30|Coventry|Brentford", "2026-12-30|Crystal Palace|Bournemouth", "2026-12-30|Fulham|Arsenal", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Newcastle|Nottingham Forest", "2026-12-30|Ipswich|Chelsea", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Brighton|Manchester United"]
+  },
+  {
+    "id": "london-oneills-enfield",
+    "name": "O'Neill's Enfield",
+    "city": "London",
+    "zone": "London",
+    "address": "5 The Town, Enfield, London EN2 6LE",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 51.651963,
+    "lng": -0.081475,
+    "maps": "https://maps.google.com/?q=O%27Neill%27s+Enfield+5+The+Town%2C+Enfield%2C+London+EN2+6LE",
+    "web": "https://www.oneills.co.uk/national-search/london/enfield",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub"
+    ],
+    "bestFor": "football, rugby",
+    "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
+    "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
+    "source": "oneills.co.uk; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds", "2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City", "2026-12-30|Coventry|Brentford", "2026-12-30|Crystal Palace|Bournemouth", "2026-12-30|Fulham|Arsenal", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Newcastle|Nottingham Forest", "2026-12-30|Ipswich|Chelsea", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Brighton|Manchester United"]
+  },
+  {
+    "id": "london-oneills-beckenham",
+    "name": "O'Neill's Beckenham",
+    "city": "London",
+    "zone": "London",
+    "address": "9 High Street, Beckenham, London BR3 1AZ",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 51.41041,
+    "lng": -0.024695,
+    "maps": "https://maps.google.com/?q=O%27Neill%27s+Beckenham+9+High+Street%2C+Beckenham%2C+London+BR3+1AZ",
+    "web": "https://www.oneills.co.uk/national-search/south-east/beckenham",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub"
+    ],
+    "bestFor": "football, rugby",
+    "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
+    "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
+    "source": "oneills.co.uk; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds", "2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City", "2026-12-30|Coventry|Brentford", "2026-12-30|Crystal Palace|Bournemouth", "2026-12-30|Fulham|Arsenal", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Newcastle|Nottingham Forest", "2026-12-30|Ipswich|Chelsea", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Brighton|Manchester United"]
+  },
+  {
+    "id": "oneills-bristol",
+    "name": "O'Neill's Bristol",
+    "city": "Bristol",
+    "zone": "Bristol",
+    "address": "7-9 Baldwin Street, Bristol BS1 1RU",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 51.453486,
+    "lng": -2.596224,
+    "maps": "https://maps.google.com/?q=O%27Neill%27s+Bristol+7-9+Baldwin+Street%2C+Bristol+BS1+1RU",
+    "web": "https://www.oneills.co.uk/national-search/south-west/bristol",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub"
+    ],
+    "bestFor": "football, rugby",
+    "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
+    "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
+    "source": "oneills.co.uk; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds", "2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City", "2026-12-30|Coventry|Brentford", "2026-12-30|Crystal Palace|Bournemouth", "2026-12-30|Fulham|Arsenal", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Newcastle|Nottingham Forest", "2026-12-30|Ipswich|Chelsea", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Brighton|Manchester United"]
+  },
+  {
+    "id": "malones-glasgow",
+    "name": "Malones Glasgow",
+    "city": "Glasgow",
+    "zone": "Glasgow",
+    "address": "57-59 Sauchiehall Lane, Glasgow G2 4AB",
+    "sports": [
+      "football"
+    ],
+    "lat": 55.86435,
+    "lng": -4.258137,
+    "maps": "https://maps.google.com/?q=Malones+Glasgow+57-59+Sauchiehall+Lane%2C+Glasgow+G2+4AB",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "edinburgh-malones-leith",
+    "name": "Malones Leith",
+    "city": "Edinburgh",
+    "zone": "Edinburgh",
+    "address": "48-52 Constitution Street, Leith, Edinburgh EH6 6RS",
+    "sports": [
+      "football"
+    ],
+    "lat": 55.974734,
+    "lng": -3.167433,
+    "maps": "https://maps.google.com/?q=Malones+Leith+48-52+Constitution+Street%2C+Leith%2C+Edinburgh+EH6+6RS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "malones-aberdeen",
+    "name": "Malones Aberdeen",
+    "city": "Aberdeen",
+    "zone": "Aberdeen",
+    "address": "90 Shiprow, Aberdeen AB11 5BZ",
+    "sports": [
+      "football"
+    ],
+    "lat": 57.145975,
+    "lng": -2.09582,
+    "maps": "https://maps.google.com/?q=Malones+Aberdeen+90+Shiprow%2C+Aberdeen+AB11+5BZ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "malones-dundee",
+    "name": "Malones Dundee",
+    "city": "Dundee",
+    "zone": "Dundee",
+    "address": "2 Chamber of Commerce Buildings, Panmure Street, Dundee DD1 1ED",
+    "sports": [
+      "football"
+    ],
+    "lat": 56.463235,
+    "lng": -2.970795,
+    "maps": "https://maps.google.com/?q=Malones+Dundee+2+Chamber+of+Commerce+Buildings%2C+Panmure+Street%2C+Dundee+DD1+1ED",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "glasgow-the-horseshoe-bar",
+    "name": "The Horseshoe Bar",
+    "city": "Glasgow",
+    "zone": "Glasgow",
+    "address": "17-19 Drury Street, Glasgow G2 5AE",
+    "sports": [
+      "football"
+    ],
+    "lat": 55.860889,
+    "lng": -4.2563,
+    "maps": "https://maps.google.com/?q=The+Horseshoe+Bar+17-19+Drury+Street%2C+Glasgow+G2+5AE",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "glasgow-the-raven",
+    "name": "The Raven",
+    "city": "Glasgow",
+    "zone": "Glasgow",
+    "address": "81-85 Renfield Street, Glasgow G2 1LP",
+    "sports": [
+      "football"
+    ],
+    "lat": 55.86352,
+    "lng": -4.256084,
+    "maps": "https://maps.google.com/?q=The+Raven+81-85+Renfield+Street%2C+Glasgow+G2+1LP",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dundee-braes",
+    "name": "Braes",
+    "city": "Dundee",
+    "zone": "Dundee",
+    "address": "14-18 Perth Road, Dundee DD1 4LN",
+    "sports": [
+      "football"
+    ],
+    "lat": 56.456655,
+    "lng": -2.978893,
+    "maps": "https://maps.google.com/?q=Braes+14-18+Perth+Road%2C+Dundee+DD1+4LN",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "edinburgh-the-fountain",
+    "name": "The Fountain",
+    "city": "Edinburgh",
+    "zone": "Edinburgh",
+    "address": "131 Dundee Street, Edinburgh EH11 1AX",
+    "sports": [
+      "football"
+    ],
+    "lat": 55.940287,
+    "lng": -3.217948,
+    "maps": "https://maps.google.com/?q=The+Fountain+131+Dundee+Street%2C+Edinburgh+EH11+1AX",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "edinburgh-the-three-sisters",
+    "name": "The Three Sisters",
+    "city": "Edinburgh",
+    "zone": "Edinburgh",
+    "address": "139 Cowgate, Edinburgh EH1 1JS",
+    "sports": [
+      "football"
+    ],
+    "lat": 55.94812,
+    "lng": -3.190111,
+    "maps": "https://maps.google.com/?q=The+Three+Sisters+139+Cowgate%2C+Edinburgh+EH1+1JS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "glasgow-graces-irish-sports-bar",
+    "name": "Grace's Irish Sports Bar",
+    "city": "Glasgow",
+    "zone": "Glasgow",
+    "address": "16 Candleriggs, Glasgow G1 1LD",
+    "sports": [
+      "football"
+    ],
+    "lat": 55.857644,
+    "lng": -4.245899,
+    "maps": "https://maps.google.com/?q=Grace%27s+Irish+Sports+Bar+16+Candleriggs%2C+Glasgow+G1+1LD",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "rileys-sports-bar-cardiff",
+    "name": "Rileys Sports Bar Cardiff",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "Mary Ann Street, Cardiff CF10 2EN",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.478636,
+    "lng": -3.173273,
+    "maps": "https://maps.google.com/?q=Rileys+Sports+Bar+Cardiff+Mary+Ann+Street%2C+Cardiff+CF10+2EN",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "cardiff-ludo-sports-bar-and-live-lounge",
+    "name": "Ludo Sports Bar & Live Lounge",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "117 St Mary Street, Cardiff CF10 1DY",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.479932,
+    "lng": -3.179941,
+    "maps": "https://maps.google.com/?q=Ludo+Sports+Bar+%26+Live+Lounge+117+St+Mary+Street%2C+Cardiff+CF10+1DY",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "the-swansea-jack",
+    "name": "The Swansea Jack",
+    "city": "Swansea",
+    "zone": "Swansea",
+    "address": "19 Little Wind Street, Swansea SA1 1ED",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.618371,
+    "lng": -3.938578,
+    "maps": "https://maps.google.com/?q=The+Swansea+Jack+19+Little+Wind+Street%2C+Swansea+SA1+1ED",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "rileys-sports-bar-swansea",
+    "name": "Rileys Sports Bar Swansea",
+    "city": "Swansea",
+    "zone": "Swansea",
+    "address": "30-34 Castle Street, Swansea SA1 1HZ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.620823,
+    "lng": -3.941795,
+    "maps": "https://maps.google.com/?q=Rileys+Sports+Bar+Swansea+30-34+Castle+Street%2C+Swansea+SA1+1HZ",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "newport-potters-pub",
+    "name": "Potters Pub",
+    "city": "Newport",
+    "zone": "Newport",
+    "address": "22-24 Upper Dock Street, Newport NP20 1DL",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.587833,
+    "lng": -2.994861,
+    "maps": "https://maps.google.com/?q=Potters+Pub+22-24+Upper+Dock+Street%2C+Newport+NP20+1DL",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "newport-the-llanwern-bull",
+    "name": "The Llanwern Bull",
+    "city": "Newport",
+    "zone": "Newport",
+    "address": "Kings Wall Drive, Newport NP19 4TZ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.573573,
+    "lng": -2.93115,
+    "maps": "https://maps.google.com/?q=The+Llanwern+Bull+Kings+Wall+Drive%2C+Newport+NP19+4TZ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cardiff-the-crwys-hotel",
+    "name": "The Crwys Hotel",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "34 Crwys Road, Cardiff CF24 4NN",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.494723,
+    "lng": -3.176381,
+    "maps": "https://maps.google.com/?q=The+Crwys+Hotel+34+Crwys+Road%2C+Cardiff+CF24+4NN",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cardiff-the-city-arms",
+    "name": "The City Arms",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "Quay Street, Cardiff CF10 1EA",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.479998,
+    "lng": -3.18096,
+    "maps": "https://maps.google.com/?q=The+City+Arms+Quay+Street%2C+Cardiff+CF10+1EA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cardiff-the-old-arcade",
+    "name": "The Old Arcade",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "Church Street, Cardiff CF10 1BG",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.480432,
+    "lng": -3.179022,
+    "maps": "https://maps.google.com/?q=The+Old+Arcade+Church+Street%2C+Cardiff+CF10+1BG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cardiff-the-owain-glyndwr",
+    "name": "The Owain Glyndwr",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "10 St John Street, Cardiff CF10 1GL",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.480902,
+    "lng": -3.1788,
+    "maps": "https://maps.google.com/?q=The+Owain+Glyndwr+10+St+John+Street%2C+Cardiff+CF10+1GL",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cardiff-the-eli-jenkins",
+    "name": "The Eli Jenkins",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "7-8 Bute Crescent, Cardiff CF10 5AN",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.464122,
+    "lng": -3.16509,
+    "maps": "https://maps.google.com/?q=The+Eli+Jenkins+7-8+Bute+Crescent%2C+Cardiff+CF10+5AN",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cardiff-the-head-of-steam",
+    "name": "The Head of Steam",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "18-19 Church Street, Cardiff CF10 1BG",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.480319,
+    "lng": -3.179334,
+    "maps": "https://maps.google.com/?q=The+Head+of+Steam+18-19+Church+Street%2C+Cardiff+CF10+1BG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cardiff-the-woodville",
+    "name": "The Woodville",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "1-5 Woodville Road, Cardiff CF24 4DW",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.490592,
+    "lng": -3.18055,
+    "maps": "https://maps.google.com/?q=The+Woodville+1-5+Woodville+Road%2C+Cardiff+CF24+4DW",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "yates-cardiff",
+    "name": "Yates Cardiff",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "Greyfriars Road, Cardiff CF10 3AD",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.483254,
+    "lng": -3.175923,
+    "maps": "https://maps.google.com/?q=Yates+Cardiff+Greyfriars+Road%2C+Cardiff+CF10+3AD",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "slug-and-lettuce-cardiff-central",
+    "name": "Slug & Lettuce Cardiff Central",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "84 St Mary Street, Cardiff CF10 1AT",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.478115,
+    "lng": -3.178109,
+    "maps": "https://maps.google.com/?q=Slug+%26+Lettuce+Cardiff+Central+84+St+Mary+Street%2C+Cardiff+CF10+1AT",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cardiff-the-claude",
+    "name": "The Claude",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "Albany Road, Cardiff CF24 3FY",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.493695,
+    "lng": -3.162969,
+    "maps": "https://maps.google.com/?q=The+Claude+Albany+Road%2C+Cardiff+CF24+3FY",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "roxy-lanes-cardiff-the-friary",
+    "name": "Roxy Lanes Cardiff The Friary",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "Queenswest, Queen Street, Cardiff CF10 2AQ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.481989,
+    "lng": -3.177639,
+    "maps": "https://maps.google.com/?q=Roxy+Lanes+Cardiff+The+Friary+Queenswest%2C+Queen+Street%2C+Cardiff+CF10+2AQ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cardiff-queens-vaults",
+    "name": "Queens Vaults",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "29 Westgate Street, Cardiff CF10 1EH",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.478952,
+    "lng": -3.179381,
+    "maps": "https://maps.google.com/?q=Queens+Vaults+29+Westgate+Street%2C+Cardiff+CF10+1EH",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cardiff-glassworks",
+    "name": "Glassworks",
+    "city": "Cardiff",
+    "zone": "Cardiff",
+    "address": "4 Wharton Street, Cardiff CF10 1AG",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.479365,
+    "lng": -3.177886,
+    "maps": "https://maps.google.com/?q=Glassworks+4+Wharton+Street%2C+Cardiff+CF10+1AG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "laverys-belfast",
+    "name": "Lavery's Belfast",
+    "city": "Belfast",
+    "zone": "Belfast",
+    "address": "12-18 Bradbury Place, Belfast BT7 1RS",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.589018,
+    "lng": -5.934385,
+    "maps": "https://maps.google.com/?q=Lavery%27s+Belfast+12-18+Bradbury+Place%2C+Belfast+BT7+1RS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "belfast-ulster-sports-club",
+    "name": "Ulster Sports Club",
+    "city": "Belfast",
+    "zone": "Belfast",
+    "address": "96-98 High Street, Belfast BT1 2BG",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.60079,
+    "lng": -5.92519,
+    "maps": "https://maps.google.com/?q=Ulster+Sports+Club+96-98+High+Street%2C+Belfast+BT1+2BG",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "belfast-nancy-mulligans-bar-and-kitchen",
+    "name": "Nancy Mulligans Bar & Kitchen",
+    "city": "Belfast",
+    "zone": "Belfast",
+    "address": "95 Castle Street, Belfast BT1 1GJ",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.59934,
+    "lng": -5.934332,
+    "maps": "https://maps.google.com/?q=Nancy+Mulligans+Bar+%26+Kitchen+95+Castle+Street%2C+Belfast+BT1+1GJ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "belfast-the-whitefort-bar",
+    "name": "The Whitefort Bar",
+    "city": "Belfast",
+    "zone": "Belfast",
+    "address": "71 Andersonstown Road, Belfast BT11 9AH",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.575844,
+    "lng": -5.982699,
+    "maps": "https://maps.google.com/?q=The+Whitefort+Bar+71+Andersonstown+Road%2C+Belfast+BT11+9AH",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "belfast-the-doyen",
+    "name": "The Doyen",
+    "city": "Belfast",
+    "zone": "Belfast",
+    "address": "829 Lisburn Road, Belfast BT9 7GY",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.568223,
+    "lng": -5.968909,
+    "maps": "https://maps.google.com/?q=The+Doyen+829+Lisburn+Road%2C+Belfast+BT9+7GY",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "belfast-fountain-lane",
+    "name": "Fountain Lane",
+    "city": "Belfast",
+    "zone": "Belfast",
+    "address": "16-20 Fountain Street, Belfast BT1 5ED",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.598227,
+    "lng": -5.931677,
+    "maps": "https://maps.google.com/?q=Fountain+Lane+16-20+Fountain+Street%2C+Belfast+BT1+5ED",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "belfast-the-garrick-bar",
+    "name": "The Garrick Bar",
+    "city": "Belfast",
+    "zone": "Belfast",
+    "address": "29 Chichester Street, Belfast BT1 4JB",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.597274,
+    "lng": -5.926617,
+    "maps": "https://maps.google.com/?q=The+Garrick+Bar+29+Chichester+Street%2C+Belfast+BT1+4JB",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "belfast-the-morning-star",
+    "name": "The Morning Star",
+    "city": "Belfast",
+    "zone": "Belfast",
+    "address": "17-19 Pottinger's Entry, Belfast BT1 4DT",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.59942,
+    "lng": -5.926277,
+    "maps": "https://maps.google.com/?q=The+Morning+Star+17-19+Pottinger%27s+Entry%2C+Belfast+BT1+4DT",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "belfast-the-bowery",
+    "name": "The Bowery",
+    "city": "Belfast",
+    "zone": "Belfast",
+    "address": "701 Lisburn Road, Belfast BT9 7GU",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.572418,
+    "lng": -5.960476,
+    "maps": "https://maps.google.com/?q=The+Bowery+701+Lisburn+Road%2C+Belfast+BT9+7GU",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lisburn-the-lark",
+    "name": "The Lark",
+    "city": "Lisburn",
+    "zone": "Lisburn",
+    "address": "4 Lisburn Square, Lisburn BT28 1TS",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.51032,
+    "lng": -6.046695,
+    "maps": "https://maps.google.com/?q=The+Lark+4+Lisburn+Square%2C+Lisburn+BT28+1TS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "londonderry-canavans-bar",
+    "name": "Canavan's Bar",
+    "city": "Londonderry",
+    "zone": "Londonderry",
+    "address": "10 Magazine Street, Londonderry BT48 6AL",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.996617,
+    "lng": -7.321885,
+    "maps": "https://maps.google.com/?q=Canavan%27s+Bar+10+Magazine+Street%2C+Londonderry+BT48+6AL",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dublin-the-camden",
+    "name": "The Camden",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "84-87 Camden Street Lower, Dublin, D02 DH36",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.335973,
+    "lng": -6.265509,
+    "maps": "https://maps.google.com/?q=The+Camden+84-87+Camden+Street+Lower%2C+Dublin%2C+D02+DH36",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-bohemian-pub",
+    "name": "Bohemian Pub",
+    "city": "Dublin",
+    "zone": "Dublin 7",
+    "address": "66 Phibsborough Road, Dublin, D07 P592",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.36106,
+    "lng": -6.273115,
+    "maps": "https://maps.google.com/?q=Bohemian+Pub+66+Phibsborough+Road%2C+Dublin%2C+D07+P592",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 7"
+  },
+  {
+    "id": "brewdog-dublin",
+    "name": "BrewDog Dublin",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "Three Locks Square, Dublin, D02 E5R7",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.344709,
+    "lng": -6.230784,
+    "maps": "https://maps.google.com/?q=BrewDog+Dublin+Three+Locks+Square%2C+Dublin%2C+D02+E5R7",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-mcgowans",
+    "name": "McGowans",
+    "city": "Dublin",
+    "zone": "Dublin 7",
+    "address": "18 Phibsborough Road, Dublin, D07 A562",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.356633,
+    "lng": -6.273989,
+    "maps": "https://maps.google.com/?q=McGowans+18+Phibsborough+Road%2C+Dublin%2C+D07+A562",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 7"
+  },
+  {
+    "id": "the-auld-dubliner",
+    "name": "The Auld Dubliner",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "24-25 Temple Bar, Dublin, D02 DX09",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.345567,
+    "lng": -6.261976,
+    "maps": "https://maps.google.com/?q=The+Auld+Dubliner+24-25+Temple+Bar%2C+Dublin%2C+D02+DX09",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-the-back-page",
+    "name": "The Back Page",
+    "city": "Dublin",
+    "zone": "Dublin 7",
+    "address": "199 Phibsborough Road, Dublin, D07 A0X2",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.358522,
+    "lng": -6.27295,
+    "maps": "https://maps.google.com/?q=The+Back+Page+199+Phibsborough+Road%2C+Dublin%2C+D07+A0X2",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 7"
+  },
+  {
+    "id": "dublin-the-bleeding-horse",
+    "name": "The Bleeding Horse",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "24-25 Camden Street Upper, Dublin, D02 NP22",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.333478,
+    "lng": -6.264745,
+    "maps": "https://maps.google.com/?q=The+Bleeding+Horse+24-25+Camden+Street+Upper%2C+Dublin%2C+D02+NP22",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-dudleys",
+    "name": "Dudley's",
+    "city": "Dublin",
+    "zone": "Dublin 8",
+    "address": "47-48 Thomas Street, Dublin, D08 C44P",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.342655,
+    "lng": -6.278945,
+    "maps": "https://maps.google.com/?q=Dudley%27s+47-48+Thomas+Street%2C+Dublin%2C+D08+C44P",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 8"
+  },
+  {
+    "id": "dublin-dundrum-house",
+    "name": "Dundrum House",
+    "city": "Dublin",
+    "zone": "Dublin 14",
+    "address": "57 Main Street, Dundrum, Dublin, D14 X0T8",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.289398,
+    "lng": -6.24331,
+    "maps": "https://maps.google.com/?q=Dundrum+House+57+Main+Street%2C+Dundrum%2C+Dublin%2C+D14+X0T8",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 14"
+  },
+  {
+    "id": "dublin-harry-byrnes",
+    "name": "Harry Byrne's",
+    "city": "Dublin",
+    "zone": "Dublin 3",
+    "address": "107 Howth Road, Clontarf, Dublin, D03 KN97",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.36699,
+    "lng": -6.216421,
+    "maps": "https://maps.google.com/?q=Harry+Byrne%27s+107+Howth+Road%2C+Clontarf%2C+Dublin%2C+D03+KN97",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 3"
+  },
+  {
+    "id": "dublin-horse-show-house",
+    "name": "Horse Show House",
+    "city": "Dublin",
+    "zone": "Dublin 4",
+    "address": "34-36 Merrion Road, Dublin, D04 C535",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.32852,
+    "lng": -6.228928,
+    "maps": "https://maps.google.com/?q=Horse+Show+House+34-36+Merrion+Road%2C+Dublin%2C+D04+C535",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 4"
+  },
+  {
+    "id": "kennys-of-lucan",
+    "name": "Kenny's of Lucan",
+    "city": "Lucan",
+    "zone": "Lucan",
+    "address": "7 Main Street, Lucan, K78 Y0F1",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.357108,
+    "lng": -6.450474,
+    "maps": "https://maps.google.com/?q=Kenny%27s+of+Lucan+7+Main+Street%2C+Lucan%2C+K78+Y0F1",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dublin-murphys-of-rathmines",
+    "name": "Murphy's of Rathmines",
+    "city": "Dublin",
+    "zone": "Dublin 6",
+    "address": "93-95 Rathmines Road Upper, Dublin, D06 H3E9",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.319038,
+    "lng": -6.264753,
+    "maps": "https://maps.google.com/?q=Murphy%27s+of+Rathmines+93-95+Rathmines+Road+Upper%2C+Dublin%2C+D06+H3E9",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 6"
+  },
+  {
+    "id": "dublin-oneills-pub-and-kitchen",
+    "name": "O'Neill's Pub & Kitchen",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "2 Suffolk Street, Dublin, D02 KX03",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.343834,
+    "lng": -6.260743,
+    "maps": "https://maps.google.com/?q=O%27Neill%27s+Pub+%26+Kitchen+2+Suffolk+Street%2C+Dublin%2C+D02+KX03",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-paddy-cullens",
+    "name": "Paddy Cullen's",
+    "city": "Dublin",
+    "zone": "Dublin 4",
+    "address": "12-14 Merrion Road, Ballsbridge, Dublin, D04 Y0A9",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.329018,
+    "lng": -6.230281,
+    "maps": "https://maps.google.com/?q=Paddy+Cullen%27s+12-14+Merrion+Road%2C+Ballsbridge%2C+Dublin%2C+D04+Y0A9",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 4"
+  },
+  {
+    "id": "dublin-slatterys-d4",
+    "name": "Slattery's D4",
+    "city": "Dublin",
+    "zone": "Dublin 4",
+    "address": "62 Grand Canal Street Upper, Dublin, D04 T295",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.337324,
+    "lng": -6.234254,
+    "maps": "https://maps.google.com/?q=Slattery%27s+D4+62+Grand+Canal+Street+Upper%2C+Dublin%2C+D04+T295",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 4"
+  },
+  {
+    "id": "dublin-the-51-bar",
+    "name": "The 51 Bar",
+    "city": "Dublin",
+    "zone": "Dublin 4",
+    "address": "51 Haddington Road, Dublin, D04 FD83",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.334607,
+    "lng": -6.242357,
+    "maps": "https://maps.google.com/?q=The+51+Bar+51+Haddington+Road%2C+Dublin%2C+D04+FD83",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 4"
+  },
+  {
+    "id": "dublin-the-bernard-shaw",
+    "name": "The Bernard Shaw",
+    "city": "Dublin",
+    "zone": "Dublin 9",
+    "address": "Cross Guns Bridge, Glasnevin, Dublin, D09 XW44",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.3647,
+    "lng": -6.271361,
+    "maps": "https://maps.google.com/?q=The+Bernard+Shaw+Cross+Guns+Bridge%2C+Glasnevin%2C+Dublin%2C+D09+XW44",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 9"
+  },
+  {
+    "id": "dublin-the-black-wolf",
+    "name": "The Black Wolf",
+    "city": "Dublin",
+    "zone": "Dublin 15",
+    "address": "Main Street, Blanchardstown, Dublin, D15 V20W",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.385978,
+    "lng": -6.374395,
+    "maps": "https://maps.google.com/?q=The+Black+Wolf+Main+Street%2C+Blanchardstown%2C+Dublin%2C+D15+V20W",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 15"
+  },
+  {
+    "id": "dublin-the-comet-bar",
+    "name": "The Comet Bar",
+    "city": "Dublin",
+    "zone": "Dublin 9",
+    "address": "243 Swords Road, Dublin, D09 YW35",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.388452,
+    "lng": -6.246031,
+    "maps": "https://maps.google.com/?q=The+Comet+Bar+243+Swords+Road%2C+Dublin%2C+D09+YW35",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 9"
+  },
+  {
+    "id": "dublin-the-ivy-house",
+    "name": "The Ivy House",
+    "city": "Dublin",
+    "zone": "Dublin 9",
+    "address": "114 Drumcondra Road Upper, Dublin, D09 CX74",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.372416,
+    "lng": -6.252173,
+    "maps": "https://maps.google.com/?q=The+Ivy+House+114+Drumcondra+Road+Upper%2C+Dublin%2C+D09+CX74",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 9"
+  },
+  {
+    "id": "dublin-the-landmark",
+    "name": "The Landmark",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "40 Wexford Street, Dublin, D02 CH68",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.337441,
+    "lng": -6.265903,
+    "maps": "https://maps.google.com/?q=The+Landmark+40+Wexford+Street%2C+Dublin%2C+D02+CH68",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "swords-the-old-school-house",
+    "name": "The Old School House",
+    "city": "Swords",
+    "zone": "Swords",
+    "address": "Church Road, Swords",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.456739,
+    "lng": -6.222742,
+    "maps": "https://maps.google.com/?q=The+Old+School+House+Church+Road%2C+Swords",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dublin-walshs-stoneybatter",
+    "name": "Walsh's Stoneybatter",
+    "city": "Dublin",
+    "zone": "Dublin 7",
+    "address": "6 Stoneybatter, Dublin, D07 A382",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.350388,
+    "lng": -6.281634,
+    "maps": "https://maps.google.com/?q=Walsh%27s+Stoneybatter+6+Stoneybatter%2C+Dublin%2C+D07+A382",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 7"
+  },
+  {
+    "id": "dublin-buskers-on-the-ball",
+    "name": "Buskers on the Ball",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "13-17 Fleet Street, Dublin, D02 WD51",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.345838,
+    "lng": -6.260483,
+    "maps": "https://maps.google.com/?q=Buskers+on+the+Ball+13-17+Fleet+Street%2C+Dublin%2C+D02+WD51",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-the-bridge-1859",
+    "name": "The Bridge 1859",
+    "city": "Dublin",
+    "zone": "Dublin 4",
+    "address": "13 Ballsbridge Terrace, Dublin, D04 C7K6",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.329291,
+    "lng": -6.232,
+    "maps": "https://maps.google.com/?q=The+Bridge+1859+13+Ballsbridge+Terrace%2C+Dublin%2C+D04+C7K6",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 4"
+  },
+  {
+    "id": "dublin-the-woolshed-baa-and-grill",
+    "name": "The Woolshed Baa & Grill",
+    "venue": "dublin-woolshed",
+    "venueName": "The Woolshed Baa & Grill",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "Parnell Centre, Parnell Street, Dublin, D01 K5N8",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.35027,
+    "lng": -6.26747,
+    "maps": "https://maps.google.com/?q=The+Woolshed+Baa+%26+Grill+Parnell+Centre%2C+Parnell+Street%2C+Dublin%2C+D01+K5N8",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-dtwo",
+    "name": "Dtwo",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "60 Harcourt Street, Dublin, D02 P902",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.334453,
+    "lng": -6.262464,
+    "maps": "https://maps.google.com/?q=Dtwo+60+Harcourt+Street%2C+Dublin%2C+D02+P902",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-flannerys",
+    "name": "Flannery's",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "6 Camden Street Lower, Dublin, D02 TP83",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.336125,
+    "lng": -6.265025,
+    "maps": "https://maps.google.com/?q=Flannery%27s+6+Camden+Street+Lower%2C+Dublin%2C+D02+TP83",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-lundy-foots",
+    "name": "Lundy Foot's",
+    "city": "Dublin",
+    "zone": "Dublin 8",
+    "address": "13 Essex Gate, Dublin, D08 PN7C",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.344909,
+    "lng": -6.267949,
+    "maps": "https://maps.google.com/?q=Lundy+Foot%27s+13+Essex+Gate%2C+Dublin%2C+D08+PN7C",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 8"
+  },
+  {
+    "id": "dublin-quinns",
+    "name": "Quinn's",
+    "city": "Dublin",
+    "zone": "Dublin 9",
+    "address": "42-44 Drumcondra Road Lower, Dublin, D09 R3P9",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.363593,
+    "lng": -6.258145,
+    "maps": "https://maps.google.com/?q=Quinn%27s+42-44+Drumcondra+Road+Lower%2C+Dublin%2C+D09+R3P9",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 9"
+  },
+  {
+    "id": "dublin-the-boars-head",
+    "name": "The Boar's Head",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "149 Capel Street, Dublin, D01 T927",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.347374,
+    "lng": -6.268599,
+    "maps": "https://maps.google.com/?q=The+Boar%27s+Head+149+Capel+Street%2C+Dublin%2C+D01+T927",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-the-celt",
+    "name": "The Celt",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "81-82 Talbot Street, Dublin, D01 DK12",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.350573,
+    "lng": -6.254887,
+    "maps": "https://maps.google.com/?q=The+Celt+81-82+Talbot+Street%2C+Dublin%2C+D01+DK12",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-the-lotts",
+    "name": "The Lotts",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "Liffey Street / Lotts Lane, Dublin, D01 E3F9",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.347383,
+    "lng": -6.263319,
+    "maps": "https://maps.google.com/?q=The+Lotts+Liffey+Street+%2F+Lotts+Lane%2C+Dublin%2C+D01+E3F9",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-trinity-bar-and-venue",
+    "name": "Trinity Bar and Venue",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "46-49 Dame Street, Dublin, D02 X466",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.344328,
+    "lng": -6.263679,
+    "maps": "https://maps.google.com/?q=Trinity+Bar+and+Venue+46-49+Dame+Street%2C+Dublin%2C+D02+X466",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-astropark",
+    "name": "Astropark",
+    "city": "Dublin",
+    "zone": "Dublin 17",
+    "address": "Oscar Traynor Road, Coolock, Dublin, D17 Y998",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.390436,
+    "lng": -6.200521,
+    "maps": "https://maps.google.com/?q=Astropark+Oscar+Traynor+Road%2C+Coolock%2C+Dublin%2C+D17+Y998",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true,
+    "barrio": "Dublin 17"
+  },
+  {
+    "id": "dublin-cassidys",
+    "name": "Cassidys",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "42 Camden Street Lower, Dublin, D02 YP57",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.334062,
+    "lng": -6.264938,
+    "maps": "https://maps.google.com/?q=Cassidys+42+Camden+Street+Lower%2C+Dublin%2C+D02+YP57",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-doyles",
+    "name": "Doyle's",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "9 College Street, Dublin, D02 WN62",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.345775,
+    "lng": -6.257496,
+    "maps": "https://maps.google.com/?q=Doyle%27s+9+College+Street%2C+Dublin%2C+D02+WN62",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-fibber-magees",
+    "name": "Fibber Magees",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "80-81 Parnell Street, Dublin, D01 CK74",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.352854,
+    "lng": -6.260512,
+    "maps": "https://maps.google.com/?q=Fibber+Magees+80-81+Parnell+Street%2C+Dublin%2C+D01+CK74",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-fitzgeralds",
+    "name": "Fitzgeralds",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "22 Aston Quay, Dublin, D02 FH28",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.346632,
+    "lng": -6.259643,
+    "maps": "https://maps.google.com/?q=Fitzgeralds+22+Aston+Quay%2C+Dublin%2C+D02+FH28",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-fitzsimons",
+    "name": "Fitzsimons",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "21-22 Wellington Quay, Dublin, D02 YK79",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.345608,
+    "lng": -6.265181,
+    "maps": "https://maps.google.com/?q=Fitzsimons+21-22+Wellington+Quay%2C+Dublin%2C+D02+YK79",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-the-foggy-dew",
+    "name": "The Foggy Dew",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "1 Fownes Street Upper, Dublin, D02 WP21",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.344457,
+    "lng": -6.26346,
+    "maps": "https://maps.google.com/?q=The+Foggy+Dew+1+Fownes+Street+Upper%2C+Dublin%2C+D02+WP21",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-gin-palace",
+    "name": "Gin Palace",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "42 Middle Abbey Street, Dublin, D01 X015",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.347764,
+    "lng": -6.263412,
+    "maps": "https://maps.google.com/?q=Gin+Palace+42+Middle+Abbey+Street%2C+Dublin%2C+D01+X015",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-grand-central",
+    "name": "Grand Central",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "10-11 O'Connell Street, Dublin, D01 C1X4",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.348322,
+    "lng": -6.259195,
+    "maps": "https://maps.google.com/?q=Grand+Central+10-11+O%27Connell+Street%2C+Dublin%2C+D01+C1X4",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-hogans-bar",
+    "name": "Hogan's Bar",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "36 South Great George's Street, Dublin, D02 AX50",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.341993,
+    "lng": -6.26461,
+    "maps": "https://maps.google.com/?q=Hogan%27s+Bar+36+South+Great+George%27s+Street%2C+Dublin%2C+D02+AX50",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-hop-house",
+    "name": "Hop House",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "160 Parnell Street, Dublin, D01 Y4A7",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.353049,
+    "lng": -6.260802,
+    "maps": "https://maps.google.com/?q=Hop+House+160+Parnell+Street%2C+Dublin%2C+D01+Y4A7",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-odeon",
+    "name": "Odeon",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "57 Harcourt Street, Dublin, D02 VE22",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.333454,
+    "lng": -6.262394,
+    "maps": "https://maps.google.com/?q=Odeon+57+Harcourt+Street%2C+Dublin%2C+D02+VE22",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-oliver-st-john-gogartys",
+    "name": "Oliver St. John Gogarty's",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "58-59 Fleet Street, Dublin, D02 N159",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.345598,
+    "lng": -6.261666,
+    "maps": "https://maps.google.com/?q=Oliver+St.+John+Gogarty%27s+58-59+Fleet+Street%2C+Dublin%2C+D02+N159",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-peadar-kearneys",
+    "name": "Peadar Kearney's",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "64 Dame Street, Dublin, D02 RT72",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.344273,
+    "lng": -6.265415,
+    "maps": "https://maps.google.com/?q=Peadar+Kearney%27s+64+Dame+Street%2C+Dublin%2C+D02+RT72",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-phibsboro-house",
+    "name": "Phibsboro House",
+    "city": "Dublin",
+    "zone": "Dublin 7",
+    "address": "36 Phibsborough Road, Dublin, D07 VY01",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.358826,
+    "lng": -6.273424,
+    "maps": "https://maps.google.com/?q=Phibsboro+House+36+Phibsborough+Road%2C+Dublin%2C+D07+VY01",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 7"
+  },
+  {
+    "id": "dublin-the-church",
+    "name": "The Church",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "Junction of Mary Street and Jervis Street, Dublin, D01 YX64",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.34858,
+    "lng": -6.266917,
+    "maps": "https://maps.google.com/?q=The+Church+Junction+of+Mary+Street+and+Jervis+Street%2C+Dublin%2C+D01+YX64",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-the-grand-social",
+    "name": "The Grand Social",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "35 Lower Liffey Street, Dublin, D01 C3N0",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.346824,
+    "lng": -6.263576,
+    "maps": "https://maps.google.com/?q=The+Grand+Social+35+Lower+Liffey+Street%2C+Dublin%2C+D01+C3N0",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-the-legal-eagle",
+    "name": "The Legal Eagle",
+    "city": "Dublin",
+    "zone": "Dublin 7",
+    "address": "1-2 Chancery Place, Dublin, D07 HP40",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.345836,
+    "lng": -6.272154,
+    "maps": "https://maps.google.com/?q=The+Legal+Eagle+1-2+Chancery+Place%2C+Dublin%2C+D07+HP40",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 7"
+  },
+  {
+    "id": "dublin-the-mercantile",
+    "name": "The Mercantile",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "28 Dame Street, Dublin, D02 ND77",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.343997,
+    "lng": -6.263964,
+    "maps": "https://maps.google.com/?q=The+Mercantile+28+Dame+Street%2C+Dublin%2C+D02+ND77",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-the-oak",
+    "name": "The Oak",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "1-3 Parliament Street, Dublin, D02 A504",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.344316,
+    "lng": -6.266925,
+    "maps": "https://maps.google.com/?q=The+Oak+1-3+Parliament+Street%2C+Dublin%2C+D02+A504",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-the-quays-bar",
+    "name": "The Quays Bar",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "10-12 Temple Bar Square, Dublin, D02 EW63",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.345643,
+    "lng": -6.263355,
+    "maps": "https://maps.google.com/?q=The+Quays+Bar+10-12+Temple+Bar+Square%2C+Dublin%2C+D02+EW63",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-thomas-house",
+    "name": "Thomas House",
+    "city": "Dublin",
+    "zone": "Dublin 8",
+    "address": "86 Thomas Street, Dublin, D08 DDF1",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.343092,
+    "lng": -6.276955,
+    "maps": "https://maps.google.com/?q=Thomas+House+86+Thomas+Street%2C+Dublin%2C+D08+DDF1",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 8"
+  },
+  {
+    "id": "dublin-tp-smiths",
+    "name": "T.P. Smiths",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "9-10 Jervis Street, Dublin, D01 XV66",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.347479,
+    "lng": -6.265895,
+    "maps": "https://maps.google.com/?q=T.P.+Smiths+9-10+Jervis+Street%2C+Dublin%2C+D01+XV66",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-turks-head",
+    "name": "Turks Head",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "27 Parliament Street, Dublin, D02 DP90",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.34481,
+    "lng": -6.267631,
+    "maps": "https://maps.google.com/?q=Turks+Head+27+Parliament+Street%2C+Dublin%2C+D02+DP90",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-oconnells-bar",
+    "name": "O'Connell's Bar",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "30 Bachelor's Walk, Dublin, D01 YP70",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.347446,
+    "lng": -6.260285,
+    "maps": "https://maps.google.com/?q=O%27Connell%27s+Bar+30+Bachelor%27s+Walk%2C+Dublin%2C+D01+YP70",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-searsons",
+    "name": "Searsons",
+    "city": "Dublin",
+    "zone": "Dublin 4",
+    "address": "42-44 Baggot Street Upper, Dublin, D04 V210",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.333328,
+    "lng": -6.242901,
+    "maps": "https://maps.google.com/?q=Searsons+42-44+Baggot+Street+Upper%2C+Dublin%2C+D04+V210",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 4"
+  },
+  {
+    "id": "dublin-devitts-pub",
+    "name": "Devitt's Pub",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "78 Camden Street Lower, Dublin, D02 C642",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.335551,
+    "lng": -6.265553,
+    "maps": "https://maps.google.com/?q=Devitt%27s+Pub+78+Camden+Street+Lower%2C+Dublin%2C+D02+C642",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-mccaffertys-at-the-barge",
+    "name": "McCafferty's at The Barge",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "42 Charlemont Street, Dublin, D02 R593",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.330551,
+    "lng": -6.260588,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+at+The+Barge+42+Charlemont+Street%2C+Dublin%2C+D02+R593",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-kennedys-pub-and-restaurant",
+    "name": "Kennedy's Pub & Restaurant",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "30-32 Westland Row, Dublin, D02 DP70",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.342154,
+    "lng": -6.250752,
+    "maps": "https://maps.google.com/?q=Kennedy%27s+Pub+%26+Restaurant+30-32+Westland+Row%2C+Dublin%2C+D02+DP70",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-jr-mahons-public-house-and-brewery",
+    "name": "J.R. Mahon's Public House & Brewery",
+    "venue": "dublin-jr-mahons",
+    "venueName": "J.R. Mahon's",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "1-2 Burgh Quay, Dublin, D02 F243",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.34698,
+    "lng": -6.25814,
+    "maps": "https://maps.google.com/?q=J.R.+Mahon%27s+Public+House+%26+Brewery+1-2+Burgh+Quay%2C+Dublin%2C+D02+F243",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "dublin-plunkets",
+    "name": "Plunkets",
+    "city": "Dublin",
+    "zone": "Dublin 1",
+    "address": "52 Middle Abbey Street, Dublin, D01 W9H6",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.347936,
+    "lng": -6.262467,
+    "maps": "https://maps.google.com/?q=Plunkets+52+Middle+Abbey+Street%2C+Dublin%2C+D01+W9H6",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 1"
+  },
+  {
+    "id": "dublin-tapped-late-bar-and-kitchen",
+    "name": "Tapped Late Bar & Kitchen",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "47 Nassau Street, Dublin, D02 RP20",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.343012,
+    "lng": -6.258934,
+    "maps": "https://maps.google.com/?q=Tapped+Late+Bar+%26+Kitchen+47+Nassau+Street%2C+Dublin%2C+D02+RP20",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "cork-mount-oval-bar",
+    "name": "Mount Oval Bar",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "The Square, Mount Oval Village, Rochestown, Cork, T12 DDA0",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.870171,
+    "lng": -8.406998,
+    "maps": "https://maps.google.com/?q=Mount+Oval+Bar+The+Square%2C+Mount+Oval+Village%2C+Rochestown%2C+Cork%2C+T12+DDA0",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-rising-sons-brewery",
+    "name": "Rising Sons Brewery",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "Unit 3A, Cornmarket Street, Cork, T12 Y8K8",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.899582,
+    "lng": -8.476465,
+    "maps": "https://maps.google.com/?q=Rising+Sons+Brewery+Unit+3A%2C+Cornmarket+Street%2C+Cork%2C+T12+Y8K8",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-the-corner-flag",
+    "name": "The Corner Flag",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "10 Curragh Road, Turners Cross, Cork, T12 WK19",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.885097,
+    "lng": -8.466799,
+    "maps": "https://maps.google.com/?q=The+Corner+Flag+10+Curragh+Road%2C+Turners+Cross%2C+Cork%2C+T12+WK19",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "cork-reardens",
+    "name": "Reardens",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "26 Washington Street, Cork, T12 WNP8",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.897564,
+    "lng": -8.478116,
+    "maps": "https://maps.google.com/?q=Reardens+26+Washington+Street%2C+Cork%2C+T12+WNP8",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-callanans",
+    "name": "Callanan's",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "24 George's Quay, Cork, T12 RY11",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.895474,
+    "lng": -8.472318,
+    "maps": "https://maps.google.com/?q=Callanan%27s+24+George%27s+Quay%2C+Cork%2C+T12+RY11",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-rob-roy-sports-bar",
+    "name": "Rob Roy Sports Bar",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "28-29 Cook Street, Cork, T12 YF70",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.897424,
+    "lng": -8.471732,
+    "maps": "https://maps.google.com/?q=Rob+Roy+Sports+Bar+28-29+Cook+Street%2C+Cork%2C+T12+YF70",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-the-thomond-bar",
+    "name": "The Thomond Bar",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "2 Marlboro Street, Cork, T12 NF84",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.897903,
+    "lng": -8.472711,
+    "maps": "https://maps.google.com/?q=The+Thomond+Bar+2+Marlboro+Street%2C+Cork%2C+T12+NF84",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-the-welcome-inn",
+    "name": "The Welcome Inn",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "24 Parnell Place, Cork, T12 HV2X",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.898514,
+    "lng": -8.467546,
+    "maps": "https://maps.google.com/?q=The+Welcome+Inn+24+Parnell+Place%2C+Cork%2C+T12+HV2X",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-the-woolshed-baa-and-grill",
+    "name": "The Woolshed Baa & Grill",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "Mardyke Entertainment Complex, Sheares Street, Cork, T12 CX7A",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.898092,
+    "lng": -8.481097,
+    "maps": "https://maps.google.com/?q=The+Woolshed+Baa+%26+Grill+Mardyke+Entertainment+Complex%2C+Sheares+Street%2C+Cork%2C+T12+CX7A",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-the-anglers",
+    "name": "The Anglers",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "Leemount Terrace, Carrigrohane, Cork, T12 N290",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.897501,
+    "lng": -8.574017,
+    "maps": "https://maps.google.com/?q=The+Anglers+Leemount+Terrace%2C+Carrigrohane%2C+Cork%2C+T12+N290",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "cork-the-blackrock-inn",
+    "name": "The Blackrock Inn",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "Skehard Road, Blackrock, Cork, T12 T625",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.88523,
+    "lng": -8.41958,
+    "maps": "https://maps.google.com/?q=The+Blackrock+Inn+Skehard+Road%2C+Blackrock%2C+Cork%2C+T12+T625",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-jim-cashmans",
+    "name": "Jim Cashman's",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "26 Academy Street, Cork, T12 HD62",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.899463,
+    "lng": -8.473699,
+    "maps": "https://maps.google.com/?q=Jim+Cashman%27s+26+Academy+Street%2C+Cork%2C+T12+HD62",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-the-gallows-bar",
+    "name": "The Gallows Bar",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "160 Bandon Road, Cork, T12 TH22",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.892727,
+    "lng": -8.481337,
+    "maps": "https://maps.google.com/?q=The+Gallows+Bar+160+Bandon+Road%2C+Cork%2C+T12+TH22",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-bru-bar",
+    "name": "Brú Bar",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "57 MacCurtain Street, Cork, T23 CD00",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.90143,
+    "lng": -8.466034,
+    "maps": "https://maps.google.com/?q=Br%C3%BA+Bar+57+MacCurtain+Street%2C+Cork%2C+T23+CD00",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-cantys-bar",
+    "name": "Canty's Bar",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "6 Pembroke Street, Cork, T12 A378",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.897651,
+    "lng": -8.469931,
+    "maps": "https://maps.google.com/?q=Canty%27s+Bar+6+Pembroke+Street%2C+Cork%2C+T12+A378",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-costigans-pub",
+    "name": "Costigan's Pub",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "11 Washington Street West, Cork, T12 N768",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.897368,
+    "lng": -8.480204,
+    "maps": "https://maps.google.com/?q=Costigan%27s+Pub+11+Washington+Street+West%2C+Cork%2C+T12+N768",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-coughlans-bar",
+    "name": "Coughlan's Bar",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "7 Douglas Street, Cork, T12 DX39",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.892528,
+    "lng": -8.468392,
+    "maps": "https://maps.google.com/?q=Coughlan%27s+Bar+7+Douglas+Street%2C+Cork%2C+T12+DX39",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dwyers-of-cork",
+    "name": "Dwyer's of Cork",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "28 Washington Street, Cork, T12 WC93",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.897532,
+    "lng": -8.478452,
+    "maps": "https://maps.google.com/?q=Dwyer%27s+of+Cork+28+Washington+Street%2C+Cork%2C+T12+WC93",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-sober-lane",
+    "name": "Sober Lane",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "5 Sullivan's Quay, Cork, T12 H771",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.895572,
+    "lng": -8.472891,
+    "maps": "https://maps.google.com/?q=Sober+Lane+5+Sullivan%27s+Quay%2C+Cork%2C+T12+H771",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-the-alibi-bar-and-kitchen",
+    "name": "The Alibi Bar & Kitchen",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "31 Washington Street West, Cork, T12 VW67",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.897599,
+    "lng": -8.479568,
+    "maps": "https://maps.google.com/?q=The+Alibi+Bar+%26+Kitchen+31+Washington+Street+West%2C+Cork%2C+T12+VW67",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-the-old-oak",
+    "name": "The Old Oak",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "113 Oliver Plunkett Street, Cork, T12 PY8A",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.898324,
+    "lng": -8.470141,
+    "maps": "https://maps.google.com/?q=The+Old+Oak+113+Oliver+Plunkett+Street%2C+Cork%2C+T12+PY8A",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-the-oliver-plunkett",
+    "name": "The Oliver Plunkett",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "116 Oliver Plunkett Street, Cork, T12 P957",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.89824,
+    "lng": -8.469606,
+    "maps": "https://maps.google.com/?q=The+Oliver+Plunkett+116+Oliver+Plunkett+Street%2C+Cork%2C+T12+P957",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-the-poor-relation",
+    "name": "The Poor Relation",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "19 Parnell Place, Cork, T12 HX98",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.898224,
+    "lng": -8.467579,
+    "maps": "https://maps.google.com/?q=The+Poor+Relation+19+Parnell+Place%2C+Cork%2C+T12+HX98",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galway-an-pucan",
+    "name": "An Púcán",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "11 Forster Street, Galway, H91 P65D",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.274508,
+    "lng": -9.047454,
+    "maps": "https://maps.google.com/?q=An+P%C3%BAc%C3%A1n+11+Forster+Street%2C+Galway%2C+H91+P65D",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galway-the-skeff",
+    "name": "The Skeff",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "Eyre Square, Galway, H91 CFX5",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.274128,
+    "lng": -9.050001,
+    "maps": "https://maps.google.com/?q=The+Skeff+Eyre+Square%2C+Galway%2C+H91+CFX5",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galway-blakes-corner-bar",
+    "name": "Blake's Corner Bar",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "25 Eglinton Street, Galway, H91 VY1F",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.274442,
+    "lng": -9.052101,
+    "maps": "https://maps.google.com/?q=Blake%27s+Corner+Bar+25+Eglinton+Street%2C+Galway%2C+H91+VY1F",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "galway-mcginns-hop-house",
+    "name": "McGinn's Hop House",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "19 Woodquay, Galway, H91 AW2P",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.275915,
+    "lng": -9.052919,
+    "maps": "https://maps.google.com/?q=McGinn%27s+Hop+House+19+Woodquay%2C+Galway%2C+H91+AW2P",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galway-oconnells-bar",
+    "name": "O'Connell's Bar",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "8 Eyre Square, Galway, H91 FT22",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.274593,
+    "lng": -9.048322,
+    "maps": "https://maps.google.com/?q=O%27Connell%27s+Bar+8+Eyre+Square%2C+Galway%2C+H91+FT22",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "oranmore-mcdonaghs-thatch",
+    "name": "McDonagh's Thatch",
+    "city": "Oranmore",
+    "zone": "Oranmore",
+    "address": "Main Street, Oranmore",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.26401,
+    "lng": -8.926576,
+    "maps": "https://maps.google.com/?q=McDonagh%27s+Thatch+Main+Street%2C+Oranmore",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "galway-the-cellar",
+    "name": "The Cellar",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "Eglinton Street, Galway, H91 D278",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.27418,
+    "lng": -9.051481,
+    "maps": "https://maps.google.com/?q=The+Cellar+Eglinton+Street%2C+Galway%2C+H91+D278",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galway-the-dail-bar",
+    "name": "The Dáil Bar",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "42-44 Middle Street, Galway, H91 R8W3",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.271425,
+    "lng": -9.053432,
+    "maps": "https://maps.google.com/?q=The+D%C3%A1il+Bar+42-44+Middle+Street%2C+Galway%2C+H91+R8W3",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galway-tom-sheridans",
+    "name": "Tom Sheridan's",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "Clybaun Road Lower, Galway, H91 H027",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.267728,
+    "lng": -9.105624,
+    "maps": "https://maps.google.com/?q=Tom+Sheridan%27s+Clybaun+Road+Lower%2C+Galway%2C+H91+H027",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galway-massimo-bar",
+    "name": "Massimo Bar",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "10 William Street West, Galway, H91 C2X3",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.269988,
+    "lng": -9.059917,
+    "maps": "https://maps.google.com/?q=Massimo+Bar+10+William+Street+West%2C+Galway%2C+H91+C2X3",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galway-sally-longs",
+    "name": "Sally Longs",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "33 Abbeygate Street Upper, Galway, H91 F2RV",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.274037,
+    "lng": -9.053626,
+    "maps": "https://maps.google.com/?q=Sally+Longs+33+Abbeygate+Street+Upper%2C+Galway%2C+H91+F2RV",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galway-the-kings-head",
+    "name": "The Kings Head",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "15 High Street, Galway, H91 AY6P",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.272134,
+    "lng": -9.053302,
+    "maps": "https://maps.google.com/?q=The+Kings+Head+15+High+Street%2C+Galway%2C+H91+AY6P",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-jerry-flannerys-bar",
+    "name": "Jerry Flannery's Bar",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "20 Catherine Street, Limerick, V94 X751",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.661266,
+    "lng": -8.627032,
+    "maps": "https://maps.google.com/?q=Jerry+Flannery%27s+Bar+20+Catherine+Street%2C+Limerick%2C+V94+X751",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-the-glen-tavern",
+    "name": "The Glen Tavern",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "1-2 Lower Glentworth Street, Limerick, V94 WF63",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.661119,
+    "lng": -8.630731,
+    "maps": "https://maps.google.com/?q=The+Glen+Tavern+1-2+Lower+Glentworth+Street%2C+Limerick%2C+V94+WF63",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "annacotty-the-top-house",
+    "name": "The Top House",
+    "city": "Annacotty",
+    "zone": "Annacotty",
+    "address": "Main Street, Annacotty, V94 N66X",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.663467,
+    "lng": -8.537607,
+    "maps": "https://maps.google.com/?q=The+Top+House+Main+Street%2C+Annacotty%2C+V94+N66X",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-hunters-sports-bar",
+    "name": "Hunter's Sports Bar",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "109 O'Connell Street, Limerick, V94 V3HH",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.662224,
+    "lng": -8.628628,
+    "maps": "https://maps.google.com/?q=Hunter%27s+Sports+Bar+109+O%27Connell+Street%2C+Limerick%2C+V94+V3HH",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-myles-breens",
+    "name": "Myles Breen's",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "18 Shannon Street, Limerick, V94 DXN3",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.662729,
+    "lng": -8.628757,
+    "maps": "https://maps.google.com/?q=Myles+Breen%27s+18+Shannon+Street%2C+Limerick%2C+V94+DXN3",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-nancy-blakes",
+    "name": "Nancy Blake's",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "19 Denmark Street Upper, Limerick, V94 T284",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.663516,
+    "lng": -8.623866,
+    "maps": "https://maps.google.com/?q=Nancy+Blake%27s+19+Denmark+Street+Upper%2C+Limerick%2C+V94+T284",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-souths-pub",
+    "name": "South's Pub",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "4 Quinlan Street, Limerick, V94 A430",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.658282,
+    "lng": -8.632569,
+    "maps": "https://maps.google.com/?q=South%27s+Pub+4+Quinlan+Street%2C+Limerick%2C+V94+A430",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-the-locke-bar",
+    "name": "The Locke Bar",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "3 George's Quay, Limerick, V94 K8KX",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.667184,
+    "lng": -8.623167,
+    "maps": "https://maps.google.com/?q=The+Locke+Bar+3+George%27s+Quay%2C+Limerick%2C+V94+K8KX",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-the-old-quarter",
+    "name": "The Old Quarter",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "3 Little Ellen Street, Limerick, V94 H278",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.664275,
+    "lng": -8.62448,
+    "maps": "https://maps.google.com/?q=The+Old+Quarter+3+Little+Ellen+Street%2C+Limerick%2C+V94+H278",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dromcollogher-timmy-martins-bar",
+    "name": "Timmy Martin's Bar",
+    "city": "Dromcollogher",
+    "zone": "Dromcollogher",
+    "address": "The Square, Dromcollogher, P56 PX21",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.339667,
+    "lng": -8.909027,
+    "maps": "https://maps.google.com/?q=Timmy+Martin%27s+Bar+The+Square%2C+Dromcollogher%2C+P56+PX21",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "limerick-charlie-malones",
+    "name": "Charlie Malone's",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "13 Wolfe Tone Street, Limerick, V94 KX23",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.656316,
+    "lng": -8.632097,
+    "maps": "https://maps.google.com/?q=Charlie+Malone%27s+13+Wolfe+Tone+Street%2C+Limerick%2C+V94+KX23",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-charlie-st-george",
+    "name": "Charlie St. George",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "41 Parnell Street, Limerick, V94 Y328",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.659388,
+    "lng": -8.625438,
+    "maps": "https://maps.google.com/?q=Charlie+St.+George+41+Parnell+Street%2C+Limerick%2C+V94+Y328",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-fordes-courtyard",
+    "name": "Forde's Courtyard",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "Little Ellen Street, Limerick, V94 P620",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.664547,
+    "lng": -8.624155,
+    "maps": "https://maps.google.com/?q=Forde%27s+Courtyard+Little+Ellen+Street%2C+Limerick%2C+V94+P620",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-jj-bowles",
+    "name": "JJ Bowles",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "8 Thomondgate, Limerick, V94 HK74",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.6704,
+    "lng": -8.628595,
+    "maps": "https://maps.google.com/?q=JJ+Bowles+8+Thomondgate%2C+Limerick%2C+V94+HK74",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-mcgettigans-bar-kitchen",
+    "name": "McGettigan's Bar + Kitchen",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "Limerick City Hotel, Lower Mallow Street, Limerick",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.66092,
+    "lng": -8.633023,
+    "maps": "https://maps.google.com/?q=McGettigan%27s+Bar+%2B+Kitchen+Limerick+City+Hotel%2C+Lower+Mallow+Street%2C+Limerick",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "limerick-flannerys-bar",
+    "name": "Flannery's Bar",
+    "city": "Limerick",
+    "zone": "Limerick",
+    "address": "19 Shannon Street, Limerick, V94 XV27",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.662695,
+    "lng": -8.62856,
+    "maps": "https://maps.google.com/?q=Flannery%27s+Bar+19+Shannon+Street%2C+Limerick%2C+V94+XV27",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "waterford-the-reg",
+    "name": "The Reg",
+    "city": "Waterford",
+    "zone": "Waterford",
+    "address": "2 The Mall, Waterford, X91 W866",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.260374,
+    "lng": -7.105543,
+    "maps": "https://maps.google.com/?q=The+Reg+2+The+Mall%2C+Waterford%2C+X91+W866",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "waterford-the-woodman-bar",
+    "name": "The Woodman Bar",
+    "city": "Waterford",
+    "zone": "Waterford",
+    "address": "43 John Street, Waterford, X91 H273",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.257087,
+    "lng": -7.111159,
+    "maps": "https://maps.google.com/?q=The+Woodman+Bar+43+John+Street%2C+Waterford%2C+X91+H273",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "waterford-jarrz",
+    "name": "Jarrz",
+    "city": "Waterford",
+    "zone": "Waterford",
+    "address": "38-39 John Street, Waterford, X91 K5DH",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.25687,
+    "lng": -7.110987,
+    "maps": "https://maps.google.com/?q=Jarrz+38-39+John+Street%2C+Waterford%2C+X91+K5DH",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "waterford-the-kazbar",
+    "name": "The Kazbar",
+    "city": "Waterford",
+    "zone": "Waterford",
+    "address": "57 John Street, Waterford, X91 F974",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.25803,
+    "lng": -7.111597,
+    "maps": "https://maps.google.com/?q=The+Kazbar+57+John+Street%2C+Waterford%2C+X91+F974",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "waterford-revolution-craft-bar",
+    "name": "Revolution Craft Bar",
+    "city": "Waterford",
+    "zone": "Waterford",
+    "address": "19 John Street, Waterford, X91 V520",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.257498,
+    "lng": -7.111934,
+    "maps": "https://maps.google.com/?q=Revolution+Craft+Bar+19+John+Street%2C+Waterford%2C+X91+V520",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kilkenny-lanigans",
+    "name": "Lanigan's",
+    "city": "Kilkenny",
+    "zone": "Kilkenny",
+    "address": "28-29 Rose Inn Street, Kilkenny, R95 F954",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.651553,
+    "lng": -7.251399,
+    "maps": "https://maps.google.com/?q=Lanigan%27s+28-29+Rose+Inn+Street%2C+Kilkenny%2C+R95+F954",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kilkenny-christys-bar",
+    "name": "Christy's Bar",
+    "city": "Kilkenny",
+    "zone": "Kilkenny",
+    "address": "34 Upper Patrick Street, Kilkenny, R95 HK12",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.645795,
+    "lng": -7.250102,
+    "maps": "https://maps.google.com/?q=Christy%27s+Bar+34+Upper+Patrick+Street%2C+Kilkenny%2C+R95+HK12",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kilkenny-matt-the-millers",
+    "name": "Matt the Millers",
+    "city": "Kilkenny",
+    "zone": "Kilkenny",
+    "address": "1 John Street Lower, Kilkenny, R95 PY7D",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.652287,
+    "lng": -7.249873,
+    "maps": "https://maps.google.com/?q=Matt+the+Millers+1+John+Street+Lower%2C+Kilkenny%2C+R95+PY7D",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kilkenny-egans",
+    "name": "Egan's",
+    "city": "Kilkenny",
+    "zone": "Kilkenny",
+    "address": "45-46 John Street Upper, Kilkenny, R95 FP98",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.654526,
+    "lng": -7.246806,
+    "maps": "https://maps.google.com/?q=Egan%27s+45-46+John+Street+Upper%2C+Kilkenny%2C+R95+FP98",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kilkenny-jb-burkes",
+    "name": "J.B. Burkes",
+    "city": "Kilkenny",
+    "zone": "Kilkenny",
+    "address": "42 John Street Upper, Kilkenny, R95 C2WK",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.654717,
+    "lng": -7.246367,
+    "maps": "https://maps.google.com/?q=J.B.+Burkes+42+John+Street+Upper%2C+Kilkenny%2C+R95+C2WK",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "ogormans-kilkenny-house",
+    "name": "O'Gormans Kilkenny House",
+    "city": "Kilkenny",
+    "zone": "Kilkenny",
+    "address": "41 John Street Lower, Kilkenny, R95 XW14",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.653475,
+    "lng": -7.248167,
+    "maps": "https://maps.google.com/?q=O%27Gormans+Kilkenny+House+41+John+Street+Lower%2C+Kilkenny%2C+R95+XW14",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "athlone-the-bounty",
+    "name": "The Bounty",
+    "city": "Athlone",
+    "zone": "Athlone",
+    "address": "2 Coosan Road, Cornamagh, Athlone",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.434769,
+    "lng": -7.924162,
+    "maps": "https://maps.google.com/?q=The+Bounty+2+Coosan+Road%2C+Cornamagh%2C+Athlone",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "athlone-the-shack",
+    "name": "The Shack",
+    "city": "Athlone",
+    "zone": "Athlone",
+    "address": "Loughandonning, Athlone, N37 W726",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.41992,
+    "lng": -7.923786,
+    "maps": "https://maps.google.com/?q=The+Shack+Loughandonning%2C+Athlone%2C+N37+W726",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "tralee-the-castle-bar",
+    "name": "The Castle Bar",
+    "city": "Tralee",
+    "zone": "Tralee",
+    "address": "77 Rock Street, Tralee, V92 YK77",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.272087,
+    "lng": -9.707313,
+    "maps": "https://maps.google.com/?q=The+Castle+Bar+77+Rock+Street%2C+Tralee%2C+V92+YK77",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "killarney-dan-linehans",
+    "name": "Dan Linehan's",
+    "city": "Killarney",
+    "zone": "Killarney",
+    "address": "13 College Street, Killarney, V93 P903",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.058931,
+    "lng": -9.506868,
+    "maps": "https://maps.google.com/?q=Dan+Linehan%27s+13+College+Street%2C+Killarney%2C+V93+P903",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "killarney-corkerys-bar",
+    "name": "Corkery's Bar",
+    "city": "Killarney",
+    "zone": "Killarney",
+    "address": "66 High Street, Killarney, V93 RX97",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.059914,
+    "lng": -9.50991,
+    "maps": "https://maps.google.com/?q=Corkery%27s+Bar+66+High+Street%2C+Killarney%2C+V93+RX97",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bray-the-boomerang",
+    "name": "The Boomerang",
+    "city": "Bray",
+    "zone": "Bray",
+    "address": "7 Quinsborough Road, Bray, A98 H280",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.204465,
+    "lng": -6.108091,
+    "maps": "https://maps.google.com/?q=The+Boomerang+7+Quinsborough+Road%2C+Bray%2C+A98+H280",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bray-the-martello",
+    "name": "The Martello",
+    "city": "Bray",
+    "zone": "Bray",
+    "address": "47 Strand Road, Bray, A98 P7X4",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.20203,
+    "lng": -6.098272,
+    "maps": "https://maps.google.com/?q=The+Martello+47+Strand+Road%2C+Bray%2C+A98+P7X4",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sligo-maeves-bar",
+    "name": "Maeve's Bar",
+    "city": "Sligo",
+    "zone": "Sligo",
+    "address": "Queen Maeve's Square, Sligo, F91 TPP8",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.27185,
+    "lng": -8.472854,
+    "maps": "https://maps.google.com/?q=Maeve%27s+Bar+Queen+Maeve%27s+Square%2C+Sligo%2C+F91+TPP8",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "sligo-the-railway-bar",
+    "name": "The Railway Bar",
+    "city": "Sligo",
+    "zone": "Sligo",
+    "address": "18-19 Lord Edward Street, Sligo, F91 X4VH",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.271344,
+    "lng": -8.481918,
+    "maps": "https://maps.google.com/?q=The+Railway+Bar+18-19+Lord+Edward+Street%2C+Sligo%2C+F91+X4VH",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "gracies-bar-sligo",
+    "name": "Gracie's Bar Sligo",
+    "city": "Sligo",
+    "zone": "Sligo",
+    "address": "24 Grattan Street, Sligo, F91 E544",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.270492,
+    "lng": -8.474544,
+    "maps": "https://maps.google.com/?q=Gracie%27s+Bar+Sligo+24+Grattan+Street%2C+Sligo%2C+F91+E544",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "gracies-bar-carrick-on-shannon",
+    "name": "Gracie's Bar Carrick-on-Shannon",
+    "city": "Carrick-on-Shannon",
+    "zone": "Carrick-on-Shannon",
+    "address": "2 Main Street, Townparks, Carrick-on-Shannon, N41 V9D5",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.946619,
+    "lng": -8.093281,
+    "maps": "https://maps.google.com/?q=Gracie%27s+Bar+Carrick-on-Shannon+2+Main+Street%2C+Townparks%2C+Carrick-on-Shannon%2C+N41+V9D5",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "naas-33-south-main",
+    "name": "33 South Main",
+    "city": "Naas",
+    "zone": "Naas",
+    "address": "33 South Main Street, Naas, W91 C9ER",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.216159,
+    "lng": -6.664694,
+    "maps": "https://maps.google.com/?q=33+South+Main+33+South+Main+Street%2C+Naas%2C+W91+C9ER",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "naas-haydens-bar",
+    "name": "Haydens Bar",
+    "city": "Naas",
+    "zone": "Naas",
+    "address": "9 Poplar Square, Naas, W91 XC94",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.219519,
+    "lng": -6.661386,
+    "maps": "https://maps.google.com/?q=Haydens+Bar+9+Poplar+Square%2C+Naas%2C+W91+XC94",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "drogheda-market-bar",
+    "name": "Market Bar",
+    "city": "Drogheda",
+    "zone": "Drogheda",
+    "address": "17 Magdalene Street, Drogheda, A92 ND66",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.717351,
+    "lng": -6.351597,
+    "maps": "https://maps.google.com/?q=Market+Bar+17+Magdalene+Street%2C+Drogheda%2C+A92+ND66",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dundalk-the-bartender",
+    "name": "The Bartender",
+    "city": "Dundalk",
+    "zone": "Dundalk",
+    "address": "12 Park Street, Dundalk, A91 V120",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.00324,
+    "lng": -6.40235,
+    "maps": "https://maps.google.com/?q=The+Bartender+12+Park+Street%2C+Dundalk%2C+A91+V120",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "gracies-bar-carlow",
+    "name": "Gracie's Bar Carlow",
+    "city": "Carlow",
+    "zone": "Carlow",
+    "address": "56 Dublin Street, Carlow, R93 PD26",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.837031,
+    "lng": -6.932019,
+    "maps": "https://maps.google.com/?q=Gracie%27s+Bar+Carlow+56+Dublin+Street%2C+Carlow%2C+R93+PD26",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kilkenny-the-front-room",
+    "name": "The Front Room",
+    "city": "Kilkenny",
+    "zone": "Kilkenny",
+    "address": "82 John Street Lower, Kilkenny, R95 PW98",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.652363,
+    "lng": -7.249206,
+    "maps": "https://maps.google.com/?q=The+Front+Room+82+John+Street+Lower%2C+Kilkenny%2C+R95+PW98",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kilkenny-the-field-bar-and-restaurant",
+    "name": "The Field Bar & Restaurant",
+    "city": "Kilkenny",
+    "zone": "Kilkenny",
+    "address": "2 High Street, Kilkenny, R95 W429",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.650523,
+    "lng": -7.252094,
+    "maps": "https://maps.google.com/?q=The+Field+Bar+%26+Restaurant+2+High+Street%2C+Kilkenny%2C+R95+W429",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dublin-the-hairy-lemon",
+    "name": "The Hairy Lemon",
+    "city": "Dublin",
+    "zone": "Dublin 2",
+    "address": "42 Stephens Street Lower, Dublin, D02 NV08",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.341271,
+    "lng": -6.263829,
+    "maps": "https://maps.google.com/?q=The+Hairy+Lemon+42+Stephens+Street+Lower%2C+Dublin%2C+D02+NV08",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 2"
+  },
+  {
+    "id": "galway-screenes-on-the-square",
+    "name": "Screene's on the Square",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "9-11 Prospect Hill, Galway, H91 VK27",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.275554,
+    "lng": -9.048952,
+    "maps": "https://maps.google.com/?q=Screene%27s+on+the+Square+9-11+Prospect+Hill%2C+Galway%2C+H91+VK27",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galway-taaffes-bar",
+    "name": "Taaffes Bar",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "Shop Street, Galway, H91 WF20",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.272571,
+    "lng": -9.053029,
+    "maps": "https://maps.google.com/?q=Taaffes+Bar+Shop+Street%2C+Galway%2C+H91+WF20",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "galway-taylors-bar",
+    "name": "Taylor's Bar",
+    "city": "Galway",
+    "zone": "Galway",
+    "address": "7 Dominick Street Upper, Galway, H91 RP48",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.270161,
+    "lng": -9.05834,
+    "maps": "https://maps.google.com/?q=Taylor%27s+Bar+7+Dominick+Street+Upper%2C+Galway%2C+H91+RP48",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "cork-the-mardyke-bar",
+    "name": "The Mardyke Bar",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "Sheares Street, Cork, T12 CX7A",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.898288,
+    "lng": -8.481662,
+    "maps": "https://maps.google.com/?q=The+Mardyke+Bar+Sheares+Street%2C+Cork%2C+T12+CX7A",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "cork-the-rock-bar",
+    "name": "The Rock Bar",
+    "city": "Cork",
+    "zone": "Cork",
+    "address": "29-30 Gillabbey Street, Cork, T12 HE30",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.8938,
+    "lng": -8.484759,
+    "maps": "https://maps.google.com/?q=The+Rock+Bar+29-30+Gillabbey+Street%2C+Cork%2C+T12+HE30",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dublin-the-tolka-house",
+    "name": "The Tolka House",
+    "city": "Dublin",
+    "zone": "Dublin 9",
+    "address": "Glasnevin Hill, Dublin, D09 VH02",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.3738,
+    "lng": -6.268964,
+    "maps": "https://maps.google.com/?q=The+Tolka+House+Glasnevin+Hill%2C+Dublin%2C+D09+VH02",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 9"
+  },
+  {
+    "id": "dublin-the-autobahn-roadhouse",
+    "name": "The Autobahn Roadhouse",
+    "city": "Dublin",
+    "zone": "Dublin 11",
+    "address": "73-77 Glasnevin Avenue, Dublin, D11 N500",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.389668,
+    "lng": -6.271056,
+    "maps": "https://maps.google.com/?q=The+Autobahn+Roadhouse+73-77+Glasnevin+Avenue%2C+Dublin%2C+D11+N500",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 11"
+  },
+  {
+    "id": "dublin-the-terenure-inn",
+    "name": "The Terenure Inn",
+    "city": "Dublin",
+    "zone": "Dublin 6W",
+    "address": "94-96 Terenure Road North, Dublin, D6W TY70",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.311356,
+    "lng": -6.283055,
+    "maps": "https://maps.google.com/?q=The+Terenure+Inn+94-96+Terenure+Road+North%2C+Dublin%2C+D6W+TY70",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 6W"
+  },
+  {
+    "id": "dublin-the-beachcomber",
+    "name": "The Beachcomber",
+    "city": "Dublin",
+    "zone": "Dublin 3",
+    "address": "Howth Road, Killester, Dublin, D03 R892",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.370696,
+    "lng": -6.206128,
+    "maps": "https://maps.google.com/?q=The+Beachcomber+Howth+Road%2C+Killester%2C+Dublin%2C+D03+R892",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 3"
+  },
+  {
+    "id": "dublin-the-merry-cobbler",
+    "name": "The Merry Cobbler",
+    "city": "Dublin",
+    "zone": "Dublin 4",
+    "address": "8-9 Irishtown Road, Irishtown, Dublin, D04 H6W7",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.338673,
+    "lng": -6.22247,
+    "maps": "https://maps.google.com/?q=The+Merry+Cobbler+8-9+Irishtown+Road%2C+Irishtown%2C+Dublin%2C+D04+H6W7",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "football matches",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "barrio": "Dublin 4"
   }
 ]
