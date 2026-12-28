@@ -38,7 +38,7 @@ Regla de 3 estados, la misma en tarjetas, leyenda y marcadores de todas las pág
 ### 5. Cabecera, navegación y pie consistentes
 Al modificar `<header class="top">`, `<nav>` o `<footer>`, aplicar el mismo cambio en **todos** los `.html` activos:
 - **Home y partidos:** `index.html`, `fixtures.html`
-- **Ciudades:** `barcelona`, `london`, `new-york`, `paris`, `madrid`, `dublin`, `berlin`, `rome`, `amsterdam`, `munich`, `lisbon`, `liverpool-city`, `manchester`, `milan`, `zurich`, `bilbao`, `brussels`, `krakow`. Mínimo para crear una: 15 locales físicos (mismo `venue` = 1) en la ciudad e introducción propia por zonas, no copiada de otra. Al añadirla: `CITY_PAGES` en `places.js`, `tools/prerender_places.py` y `tools/generate_match_pages.py`, `HAND` en `tools/build_es.py`, menú de ciudades, `#cities` de `index.html`, `sitemap.xml` y traducción en `i18n/es.json`
+- **Ciudades:** `barcelona`, `london`, `new-york`, `paris`, `madrid`, `dublin`, `berlin`, `rome`, `amsterdam`, `munich`, `lisbon`, `liverpool-city`, `manchester`, `milan`, `zurich`, `bilbao`, `brussels`, `krakow`, `cork`, `cardiff`. Mínimo para crear una: 15 locales físicos (mismo `venue` = 1) en la ciudad e introducción propia por zonas, no copiada de otra. Al añadirla: `CITY_PAGES` en `places.js`, `tools/prerender_places.py` y `tools/generate_match_pages.py`, `HAND` en `tools/build_es.py`, menú de ciudades, `#cities` de `index.html`, `sitemap.xml` y traducción en `i18n/es.json`
 - **Equipos:** `barca`, `realmadrid`, `boca`, `river`, `liverpool`, `manutd`, `bayern`, `arsenal`, `manchester-city`
 - **Guías:** `nfl-spain`, `nfl-france`, `laliga-china`, `india`
 
