@@ -15,6 +15,7 @@ is what search engines and visitors without JavaScript see.
 Run it from the repo root after changing data/bars.json:
     python3 tools/prerender_places.py
 """
+import hashlib
 import html
 import json
 import math
@@ -1004,6 +1005,7 @@ def main():
             print(f"{page.relative_to(ROOT)}: {len(items)}")
     write_llms(bars, team_city, totals["en"][1])
     canonical_links()
+    sitemap_dates()
 
 
 SITE = "https://www.matchandbars.com"
@@ -1112,6 +1114,43 @@ def canonical_links():
             page.write_text(new, encoding="utf-8")
             changed += 1
     print(f"canonical links: {changed} pages updated")
+
+
+# ---------- Sitemap dates ----------
+# Google only trusts <lastmod> when it matches real changes. The date moves only when the main content of the page
+# changes (title, description, text of the page), not with the daily counters, the menus or the footer.
+PAGE_DATES = ROOT / "data" / "page-dates.json"
+NOT_CONTENT = re.compile(r'<(script|style|header|nav|footer)\b.*?</\1>|<section id="mab-stats".*?</section>', re.S)
+
+
+def content_hash(text):
+    head = re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>', text, re.S)
+    body = re.sub(r"<[^>]+>", " ", NOT_CONTENT.sub(" ", text[text.find("<body"):]))
+    return hashlib.sha1(" ".join(" ".join(head + [body]).split()).encode("utf-8")).hexdigest()[:12]
+
+
+def sitemap_dates():
+    f = ROOT / "sitemap.xml"
+    known = json.loads(PAGE_DATES.read_text(encoding="utf-8")) if PAGE_DATES.exists() else {}
+    today = madrid_today().isoformat()
+    dates = {}
+
+    def fix(m):
+        path = m.group(2).replace(SITE, "").strip("/")
+        page = ROOT / f"{'es/index' if path == 'es' else path or 'index'}.html"
+        if not page.exists():
+            return m.group(0)
+        digest = content_hash(page.read_text(encoding="utf-8"))
+        old = known.get("/" + path)
+        dates["/" + path] = old if old and old[0] == digest else [digest, today]
+        rest = re.sub(r"\s*<lastmod>[^<]*</lastmod>", "", m.group(3))
+        return f"{m.group(1)}\n    <lastmod>{dates['/' + path][1]}</lastmod>{rest}"
+    text = f.read_text(encoding="utf-8")
+    new = re.sub(r"(<loc>([^<]*)</loc>)(.*?</url>)", fix, text, flags=re.S)
+    if new != text:
+        f.write_text(new, encoding="utf-8")
+    PAGE_DATES.write_text("{\n" + ",\n".join(f"  {json.dumps(k)}: {json.dumps(dates[k])}" for k in sorted(dates)) + "\n}\n", encoding="utf-8")
+    print(f"sitemap dates: {sum(d[1] == today for d in dates.values())} of {len(dates)} pages changed today")
 
 
 if __name__ == "__main__":
