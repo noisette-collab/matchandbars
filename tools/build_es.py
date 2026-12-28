@@ -52,6 +52,8 @@ SKIP_BLOCKS = [
     re.compile(r'\n  <section class="wrap" id="mab-stats">.*?</section>', re.S),
     re.compile(r'<nav class="wrap foot-links" id="mab-links".*?</nav>', re.S),
     re.compile(r'<div class="team-menu city-menu city-pick">.*?</div><!-- /city-menu -->', re.S),
+    re.compile(r'<div class="team-menu city-menu club-menu city-pick">.*?</div><!-- /club-menu -->', re.S),
+    re.compile(r'<div class="city-pick" id="teams">.*?</div><!-- /teams -->', re.S),
     re.compile(r'<div class="city-pick" id="cities">.*?</div><!-- /cities -->', re.S),
     re.compile(r'<div class="grid" id="home-featured">.*?</div><!-- /home-featured -->', re.S),
     re.compile(r'<script\b.*?</script>', re.S),

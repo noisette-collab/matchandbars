@@ -82,19 +82,46 @@
         </div>
         <div class="team-drop">
           <button type="button" class="team-btn">Your team ▾</button>
-          <div class="team-menu">
-            <a href="/barca">Barça</a>
-            <a href="/atletico">Atlético Madrid</a>
-            <a href="/realmadrid">Real Madrid</a>
-            <a href="/boca">Boca Juniors</a>
-            <a href="/river">River Plate</a>
-            <a href="/liverpool">Liverpool</a>
-            <a href="/everton">Everton</a>
-            <a href="/manutd">Manchester United</a>
-            <a href="/manchester-city">Manchester City</a>
-            <a href="/bayern">Bayern</a>
-            <a href="/arsenal">Arsenal</a>
-          </div>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (11)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (5)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/everton">Everton</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
         </div>
         <div class="langs" aria-label="Language"><a href="/liverpool-in-washington" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/liverpool-in-washington" hreflang="es" lang="es">ES</a></div>
       </nav>

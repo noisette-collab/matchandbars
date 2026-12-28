@@ -62,6 +62,21 @@ CONTINENT_NAMES = {
     "asia": {"en": "Asia", "es": "Asia"},
     "oceania": {"en": "Oceania", "es": "Oceanía"},
 }
+# League of each team page (header menu and home explorer) with its short name for the menu; every team of TEAMS must be here
+TEAM_LEAGUE = {
+    "laliga": {"Barcelona": "Barça", "Atlético Madrid": "Atlético Madrid", "Real Madrid": "Real Madrid"},
+    "premier": {"Arsenal": "Arsenal", "Everton": "Everton", "Liverpool": "Liverpool", "Manchester City": "Manchester City",
+                "Manchester United": "Manchester United"},
+    "bundesliga": {"Bayern": "Bayern"},
+    "argentina": {"Boca Juniors": "Boca Juniors", "River Plate": "River Plate"},
+}
+TEAM_ES = {"Bayern": "Bayern de Múnich"}
+LEAGUE_NAMES = {
+    "laliga": {"en": "La Liga", "es": "La Liga"},
+    "premier": {"en": "Premier League", "es": "Premier League"},
+    "bundesliga": {"en": "Bundesliga", "es": "Bundesliga"},
+    "argentina": {"en": "Argentine league", "es": "Liga argentina"},
+}
 CITY_MIN_VENUES = 15  # minimum of physical venues for a city to get its own page (see CLAUDE.md)
 CITY_ES = {"London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
            "Munich": "Múnich", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Düsseldorf": "Düsseldorf",
@@ -87,6 +102,7 @@ TX = {
         "colSports": "Sports / atmosphere", "colFor": "Ideal for", "faq": "Frequently asked questions",
         "clubsHere": "{n} supporters clubs", "fans": "{teams} fans",
         "continent": "Continent", "allCities": "All", "venuesWord": "venues",
+        "league": "Competition", "allTeams": "All", "clubsWord": "clubs",
         "cityNote": "These are the cities with their own guide: each one has at least {n} places on our map to watch football and other sports.",
         "cityNoteMap": "See every city on the map",
         "footCities": "Sports bars by city", "footTeams": "Supporters clubs by team", "footWhere": "Where to watch your team",
@@ -107,6 +123,7 @@ TX = {
         "colSports": "Deportes / ambiente", "colFor": "Ideal para", "faq": "Preguntas frecuentes",
         "clubsHere": "{n} peñas", "fans": "aficionados del {teams}",
         "continent": "Continente", "allCities": "Todas", "venuesWord": "locales",
+        "league": "Competición", "allTeams": "Todos", "clubsWord": "peñas",
         "cityNote": "Estas son las ciudades con guía propia: cada una tiene en nuestro mapa al menos {n} locales para ver el fútbol y otros deportes.",
         "cityNoteMap": "Ver todas las ciudades en el mapa",
         "footCities": "Bares deportivos por ciudad", "footTeams": "Peñas por equipo", "footWhere": "Dónde ver a tu equipo",
@@ -823,31 +840,48 @@ GUIDES = {
 }
 
 
+def az(s):
+    return unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
+
+
 def cities_az(lang):
     """City pages in alphabetical order of their name in that language (accents ignored: Ámsterdam goes with the A)."""
-    plain = lambda s: unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
-    return sorted(CITY_PAGES.items(), key=lambda x: plain(city_name(x[0], lang)))
+    return sorted(CITY_PAGES.items(), key=lambda x: az(city_name(x[0], lang)))
 
 
 CITY_MENU = re.compile(r'<div class="team-menu city-menu city-pick">.*?</div><!-- /city-menu -->', re.S)
 CITY_EXPLORER = re.compile(r'<div class="city-pick" id="cities">.*?</div><!-- /cities -->', re.S)
 
 
-def city_picker(lang, group, link, list_class, pad):
-    """Continent filter + the city pages by continent, each one in alphabetical order. `link` writes one city."""
+def picker(lang, name, label, all_label, groups, names, link, list_class, pad):
+    """Filter (radio buttons) + links by group. `groups`: [(key, items)], already in order; `link` writes one item."""
+    groups = [(k, items) for k, items in groups if items]
+    tab = lambda value, text, on="": f'{pad}  <label><input type="radio" name="{name}" value="{value}"{on} />{text}</label>'
+    out = f'{pad}<div class="cont-tabs" role="radiogroup" aria-label="{label}">'
+    out += tab("all", f"{all_label} ({sum(len(items) for _, items in groups)})", " checked")
+    out += "".join(tab(k, f"{names[k][lang]} ({len(items)})") for k, items in groups) + f"{pad}</div>"
+    for k, items in groups:
+        out += (f'{pad}<div class="cont" data-cont="{k}">{pad}  <p class="cont-name">{names[k][lang]}</p>'
+                f'{pad}  <div class="{list_class}">' + "".join(f"{pad}    {link(*x)}" for x in items) + f"{pad}  </div>{pad}</div>")
+    return out
+
+
+def city_picker(lang, name, link, list_class, pad):
+    """City pages by continent, each one in alphabetical order."""
     left = set(CITY_PAGES) - {c for cities in CITY_CONTINENT.values() for c in cities}
     if left:
         raise SystemExit(f"CITY_CONTINENT: no continent for {', '.join(sorted(left))}")
-    by_cont = [(k, [(c, p) for c, p in cities_az(lang) if c in CITY_CONTINENT.get(k, [])]) for k in CONTINENT_NAMES]
-    by_cont = [(k, cities) for k, cities in by_cont if cities]
-    tab = lambda value, label, on="": f'{pad}  <label><input type="radio" name="{group}" value="{value}"{on} />{label}</label>'
-    out = f'{pad}<div class="cont-tabs" role="radiogroup" aria-label="{tx(lang, "continent")}">'
-    out += tab("all", f'{tx(lang, "allCities")} ({len(CITY_PAGES)})', " checked")
-    out += "".join(tab(k, f"{CONTINENT_NAMES[k][lang]} ({len(cities)})") for k, cities in by_cont) + f"{pad}</div>"
-    for k, cities in by_cont:
-        out += (f'{pad}<div class="cont" data-cont="{k}">{pad}  <p class="cont-name">{CONTINENT_NAMES[k][lang]}</p>'
-                f'{pad}  <div class="{list_class}">' + "".join(f"{pad}    {link(c, p)}" for c, p in cities) + f"{pad}  </div>{pad}</div>")
-    return out
+    groups = [(k, [(c, p) for c, p in cities_az(lang) if c in CITY_CONTINENT.get(k, [])]) for k in CONTINENT_NAMES]
+    return picker(lang, name, tx(lang, "continent"), tx(lang, "allCities"), groups, CONTINENT_NAMES, link, list_class, pad)
+
+
+def team_picker(lang, name, link, list_class, pad):
+    """Team pages by league, each one in alphabetical order of the short name."""
+    left = set(TEAMS) - {t for teams in TEAM_LEAGUE.values() for t in teams}
+    if left:
+        raise SystemExit(f"TEAM_LEAGUE: no league for {', '.join(sorted(left))}")
+    groups = [(k, sorted(((t, short) for t, short in TEAM_LEAGUE[k].items() if t in TEAMS), key=lambda x: az(x[1]))) for k in LEAGUE_NAMES]
+    return picker(lang, name, tx(lang, "league"), tx(lang, "allTeams"), groups, LEAGUE_NAMES, link, list_class, pad)
 
 
 def city_note(lang):
@@ -870,12 +904,31 @@ def city_explorer(lang):
             + city_picker(lang, "explore-continent", link, "x-grid", pad) + "\n    </div><!-- /cities -->")
 
 
-def city_menus():
-    """Header menu of every page, in the language of the page."""
-    menus = {lang: city_menu(lang) for lang in ("en", "es")}
+TEAMS_MENU = re.compile(r'<div class="team-menu city-menu club-menu city-pick">.*?</div><!-- /club-menu -->', re.S)
+TEAMS_EXPLORER = re.compile(r'<div class="city-pick" id="teams">.*?</div><!-- /teams -->', re.S)
+
+
+def team_menu(lang):
+    link = lambda team, short: f'<a href="{team_page_file(TEAMS[team][0])}">{esc(short)}</a>'
+    return ('<div class="team-menu city-menu club-menu city-pick">' + team_picker(lang, "menu-league", link, "cont-list", "\n            ")
+            + "\n          </div><!-- /club-menu -->")
+
+
+def team_explorer(lang):
+    """Home explorer (#teams); render_home() fills in the counts afterwards."""
+    link = lambda team, short: (f'<a class="xtile" href="{team_page_file(TEAMS[team][0])}"><span class="xc-name">{esc(TEAM_ES.get(team, TEAMS[team][1]) if lang == "es" else TEAMS[team][1])}</span><span class="xc-meta">'
+                                f'<span class="xc-n" data-count="team" data-key="{esc(team)}">0</span> <span data-i18n="clubsWord">{tx(lang, "clubsWord")}</span></span></a>')
+    return ('<div class="city-pick" id="teams">' + team_picker(lang, "explore-league", link, "x-grid", "\n      ")
+            + "\n    </div><!-- /teams -->")
+
+
+def header_menus():
+    """Header menus (cities and teams) of every page, in the language of the page."""
+    menus = {lang: (city_menu(lang), team_menu(lang)) for lang in ("en", "es")}
     for page in sorted(ROOT.glob("*.html")) + sorted((ROOT / "es").glob("*.html")):
         text = page.read_text(encoding="utf-8")
-        new = CITY_MENU.sub(lambda m: menus[page_lang(text)], text)
+        cities, teams = menus[page_lang(text)]
+        new = TEAMS_MENU.sub(lambda m: teams, CITY_MENU.sub(lambda m: cities, text))
         if new != text:
             page.write_text(new, encoding="utf-8")
 
@@ -942,6 +995,7 @@ def render_home(text, bars, lang, stats):
         m = HOME_GRID.search(text)
         text = text[:m.end()] + ld + text[m.end():]
     text = CITY_EXPLORER.sub(lambda m: city_explorer(lang), text)
+    text = TEAMS_EXPLORER.sub(lambda m: team_explorer(lang), text)
     # Real counts of unique venues per city and supporters clubs per team in the explorer grid
     city_counts = Counter(v["city"] for v in venues)
     team_counts = Counter(c["team"] for v in venues for c in v["clubs"] if c["team"])
@@ -1083,7 +1137,7 @@ def main():
             page.write_text(new, encoding="utf-8")
             print(f"{page.relative_to(ROOT)}: {len(items)}")
     write_llms(bars, team_city, totals["en"][1])
-    city_menus()
+    header_menus()
     canonical_links()
     sitemap_dates()
 

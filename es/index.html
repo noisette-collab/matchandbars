@@ -85,19 +85,46 @@
         </div>
         <div class="team-drop">
           <button type="button" class="team-btn" data-i18n="navTeam">Tu equipo ▾</button>
-          <div class="team-menu">
-            <a href="/es/barca">Barça</a>
-            <a href="/es/atletico">Atlético Madrid</a>
-            <a href="/es/realmadrid">Real Madrid</a>
-            <a href="/es/boca">Boca Juniors</a>
-            <a href="/es/river">River Plate</a>
-            <a href="/es/liverpool">Liverpool</a>
-            <a href="/es/everton">Everton</a>
-            <a href="/es/manutd">Manchester United</a>
-            <a href="/es/manchester-city">Manchester City</a>
-            <a href="/es/bayern">Bayern</a>
-            <a href="/es/arsenal">Arsenal</a>
-          </div>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competición">
+              <label><input type="radio" name="menu-league" value="all" checked />Todos (11)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (5)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Liga argentina (2)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/es/atletico">Atlético Madrid</a>
+                <a href="/es/barca">Barça</a>
+                <a href="/es/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/es/arsenal">Arsenal</a>
+                <a href="/es/everton">Everton</a>
+                <a href="/es/liverpool">Liverpool</a>
+                <a href="/es/manchester-city">Manchester City</a>
+                <a href="/es/manutd">Manchester United</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/es/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Liga argentina</p>
+              <div class="cont-list">
+                <a href="/es/boca">Boca Juniors</a>
+                <a href="/es/river">River Plate</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
         </div>
         <a class="nav-bars" href="/es/for-bars" data-i18n="navOwners">¿Tienes un bar?</a>
         <span id="auth-box" hidden><button type="button" id="open-auth">Entrar</button></span>
@@ -284,19 +311,46 @@
       </div>
     </div><!-- /cities -->
     <h3 class="x-sub" data-i18n="teamsTitle">Peñas por equipo</h3>
-    <div class="x-grid" id="teams">
-      <a class="xtile" href="/es/barca"><span class="xc-name">FC Barcelona</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Barcelona">83</span> <span data-i18n="clubsWord">peñas</span></span></a>
-      <a class="xtile" href="/es/realmadrid"><span class="xc-name">Real Madrid</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Real Madrid">63</span> <span data-i18n="clubsWord">peñas</span></span></a>
-      <a class="xtile" href="/es/atletico"><span class="xc-name">Atlético de Madrid</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Atlético Madrid">61</span> <span data-i18n="clubsWord">peñas</span></span></a>
-      <a class="xtile" href="/es/liverpool"><span class="xc-name">Liverpool FC</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Liverpool">108</span> <span data-i18n="clubsWord">peñas</span></span></a>
-      <a class="xtile" href="/es/arsenal"><span class="xc-name">Arsenal</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Arsenal">99</span> <span data-i18n="clubsWord">peñas</span></span></a>
-      <a class="xtile" href="/es/manutd"><span class="xc-name">Manchester United</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Manchester United">39</span> <span data-i18n="clubsWord">peñas</span></span></a>
-      <a class="xtile" href="/es/manchester-city"><span class="xc-name">Manchester City</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Manchester City">36</span> <span data-i18n="clubsWord">peñas</span></span></a>
-      <a class="xtile" href="/es/everton"><span class="xc-name">Everton</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Everton">74</span> <span data-i18n="clubsWord">peñas</span></span></a>
-      <a class="xtile" href="/es/bayern"><span class="xc-name">Bayern de Múnich</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Bayern">6</span> <span data-i18n="clubsWord">peñas</span></span></a>
-      <a class="xtile" href="/es/boca"><span class="xc-name">Boca Juniors</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Boca Juniors">8</span> <span data-i18n="clubsWord">peñas</span></span></a>
-      <a class="xtile" href="/es/river"><span class="xc-name">River Plate</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="River Plate">2</span> <span data-i18n="clubsWord">peñas</span></span></a>
-    </div>
+    <div class="city-pick" id="teams">
+      <div class="cont-tabs" role="radiogroup" aria-label="Competición">
+        <label><input type="radio" name="explore-league" value="all" checked />Todos (11)</label>
+        <label><input type="radio" name="explore-league" value="laliga" />La Liga (3)</label>
+        <label><input type="radio" name="explore-league" value="premier" />Premier League (5)</label>
+        <label><input type="radio" name="explore-league" value="bundesliga" />Bundesliga (1)</label>
+        <label><input type="radio" name="explore-league" value="argentina" />Liga argentina (2)</label>
+      </div>
+      <div class="cont" data-cont="laliga">
+        <p class="cont-name">La Liga</p>
+        <div class="x-grid">
+          <a class="xtile" href="/es/atletico"><span class="xc-name">Atlético de Madrid</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Atlético Madrid">61</span> <span data-i18n="clubsWord">peñas</span></span></a>
+          <a class="xtile" href="/es/barca"><span class="xc-name">FC Barcelona</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Barcelona">83</span> <span data-i18n="clubsWord">peñas</span></span></a>
+          <a class="xtile" href="/es/realmadrid"><span class="xc-name">Real Madrid</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Real Madrid">63</span> <span data-i18n="clubsWord">peñas</span></span></a>
+        </div>
+      </div>
+      <div class="cont" data-cont="premier">
+        <p class="cont-name">Premier League</p>
+        <div class="x-grid">
+          <a class="xtile" href="/es/arsenal"><span class="xc-name">Arsenal</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Arsenal">99</span> <span data-i18n="clubsWord">peñas</span></span></a>
+          <a class="xtile" href="/es/everton"><span class="xc-name">Everton</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Everton">74</span> <span data-i18n="clubsWord">peñas</span></span></a>
+          <a class="xtile" href="/es/liverpool"><span class="xc-name">Liverpool FC</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Liverpool">108</span> <span data-i18n="clubsWord">peñas</span></span></a>
+          <a class="xtile" href="/es/manchester-city"><span class="xc-name">Manchester City</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Manchester City">36</span> <span data-i18n="clubsWord">peñas</span></span></a>
+          <a class="xtile" href="/es/manutd"><span class="xc-name">Manchester United</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Manchester United">39</span> <span data-i18n="clubsWord">peñas</span></span></a>
+        </div>
+      </div>
+      <div class="cont" data-cont="bundesliga">
+        <p class="cont-name">Bundesliga</p>
+        <div class="x-grid">
+          <a class="xtile" href="/es/bayern"><span class="xc-name">Bayern de Múnich</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Bayern">6</span> <span data-i18n="clubsWord">peñas</span></span></a>
+        </div>
+      </div>
+      <div class="cont" data-cont="argentina">
+        <p class="cont-name">Liga argentina</p>
+        <div class="x-grid">
+          <a class="xtile" href="/es/boca"><span class="xc-name">Boca Juniors</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Boca Juniors">8</span> <span data-i18n="clubsWord">peñas</span></span></a>
+          <a class="xtile" href="/es/river"><span class="xc-name">River Plate</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="River Plate">2</span> <span data-i18n="clubsWord">peñas</span></span></a>
+        </div>
+      </div>
+    </div><!-- /teams -->
     <h3 class="x-sub" data-i18n="guidesTitle">Guías</h3>
     <div class="filters" id="guides">
       <a class="chip" href="/es/fixtures" data-i18n="gFixtures">Partidos de esta semana</a>

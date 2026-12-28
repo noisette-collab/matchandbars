@@ -31,7 +31,7 @@ a { color: inherit; }
 .leaflet-container { isolation: isolate; }
 .team-menu a { display: block; padding: 6px 12px; color: #eee; text-decoration: none; }
 .team-menu a:hover { background: #222; }
-/* City menu and home city explorer: continent filter (radio buttons, no JavaScript) + cities in alphabetical order.
+/* City and team menus and home explorer: filter by continent or league (radio buttons, no JavaScript) + alphabetical lists.
    Written by tools/prerender_places.py */
 .team-menu.city-menu { left: auto; right: -70px; width: 440px; padding: 14px; white-space: normal; }
 .cont-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; padding: 0; border: 0; }
@@ -45,7 +45,11 @@ a { color: inherit; }
 .city-pick:has([value="americas"]:checked) .cont:not([data-cont="americas"]),
 .city-pick:has([value="africa"]:checked) .cont:not([data-cont="africa"]),
 .city-pick:has([value="asia"]:checked) .cont:not([data-cont="asia"]),
-.city-pick:has([value="oceania"]:checked) .cont:not([data-cont="oceania"]) { display: none; }
+.city-pick:has([value="oceania"]:checked) .cont:not([data-cont="oceania"]),
+.city-pick:has([value="laliga"]:checked) .cont:not([data-cont="laliga"]),
+.city-pick:has([value="premier"]:checked) .cont:not([data-cont="premier"]),
+.city-pick:has([value="bundesliga"]:checked) .cont:not([data-cont="bundesliga"]),
+.city-pick:has([value="argentina"]:checked) .cont:not([data-cont="argentina"]) { display: none; }
 .cont-name { margin: 0 0 8px; color: var(--muted); font-size: .85rem; font-weight: 600; }
 .cont .x-grid { margin-bottom: 16px; }
 .city-menu .cont-name { margin: 0 0 2px; padding: 0 10px; color: #aaa; }
