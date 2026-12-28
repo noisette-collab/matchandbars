@@ -697,6 +697,23 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
+    "city": "Los Angeles",
+    "page": "everton-vs-manchester-city-in-los-angeles.html",
+    "venues": 4,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
     "city": "Manchester",
     "page": "everton-vs-manchester-city-in-manchester.html",
     "venues": 4,
@@ -769,23 +786,6 @@
     "page": "everton-vs-manchester-city-in-glasgow.html",
     "venues": 3,
     "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Everton|Manchester City",
-    "home": "Everton",
-    "away": "Manchester City",
-    "teams": [
-      "Everton",
-      "Manchester City"
-    ],
-    "date": "2026-12-29",
-    "time": "20:15",
-    "competition": "Premier League",
-    "city": "Los Angeles",
-    "page": "everton-vs-manchester-city-in-los-angeles.html",
-    "venues": 3,
-    "confirmed": 3,
     "noindex": true
   },
   {
