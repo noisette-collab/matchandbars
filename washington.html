@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports Bars in Washington: Where to Watch the Match | Match & Bars</title>
+  <meta name="description" content="Where to watch football and the NFL in Washington, DC: sports bars and supporters clubs in Navy Yard, Dupont Circle, Adams Morgan, U Street, H Street and Arlington." />
+  <link rel="canonical" href="https://www.matchandbars.com/washington" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/washington" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/washington" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/washington" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sports Bars in Washington: Where to Watch the Match | Match &amp; Bars" />
+  <meta property="og:description" content="Where to watch football and the NFL in Washington, DC: sports bars and supporters clubs in Navy Yard, Dupont Circle, Adams Morgan, U Street, H Street and Arlington." />
+  <meta property="og:url" content="https://www.matchandbars.com/washington" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/for-bars">Got a bar?</a>
+        <a href="/">Directory</a>
+        <a href="/fixtures">Fixtures</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Cities ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (25)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (19)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (5)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/london">London</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/paris">Paris</a>
+                <a href="/rome">Rome</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/charlotte">Charlotte</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/new-york">New York</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Your team ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Language"><a href="/washington" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/washington" hreflang="es" lang="es">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Sports Bars in Washington</h1><p class="lead">Where to watch the Premier League, the Champions League and the NFL</p><p><a class="maps" href="/?city=Washington" style="color:white;border-color:white;">Open Washington on the map</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>In short:</strong> Match &amp; Bars lists 18 places to watch live sport in Washington: 6 sports bars and 12 supporters club venues. On the map every venue is blue until you pick a match: then the supporters clubs of both teams and the bars that have confirmed it turn green, and the rest turn grey because they have not confirmed it yet (ask before you go).</p>
+    <a class="map-cta" href="/?city=Washington" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Pick a match and see who&#x27;s showing it in Washington</strong><small>Interactive map: choose a match and confirmed venues turn green</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Where to watch the match in Washington, area by area</h2>
+      <p>Premier League clubs are well represented in the US capital, each with its own bar, and the biggest screens are in Navy Yard, next to Nationals Park. This page also covers the pubs just across the river in Arlington and in Bethesda.</p>
+      <ul>
+        <li><strong>Navy Yard:</strong> Tom's Watch Bar and Mission Navy Yard for the NFL, Solace Outpost for Manchester United and Suzie Q's for Fulham.</li>
+        <li><strong>Dupont Circle and Adams Morgan:</strong> Public Bar Live, with more than 40 screens, Madhatter and Across The Pond, home of the DC Toffees. Easy Tiger Tavern and The Town Tavern are in Adams Morgan.</li>
+        <li><strong>U Street, Shaw and Mount Vernon Square:</strong> Whitlow's for Manchester City, Franklin Hall for Arsenal, TallBoy for Leeds United and the German beer hall Prost.</li>
+        <li><strong>H Street and Cleveland Park:</strong> The Queen Vic, a British pub with Liverpool supporters, and Nanny O'Briens, an Irish pub on Connecticut Avenue.</li>
+        <li><strong>Arlington and Bethesda:</strong> Ireland's Four Courts for Tottenham, plus Crystal City Sports Pub and The Barking Dog, two more Liverpool pubs.</li>
+      </ul>
+      <p>The map and the list below show every sports bar and supporters club we have in the city, nearest first when you share your location. Pick a match and the venues confirmed for it turn green: the supporters clubs of both teams and the bars that announced it. The ones in grey have not confirmed it yet, so ask before you go.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in Washington</strong> (data of <time datetime="2026-12-28">28 Dec 2026</time>): 18 venues · 13 supporters clubs. This round (<time datetime="2026-12-28">Mon 28</time> – <time datetime="2026-12-31">Thu 31 Dec</time>): 9 venues confirmed in green for at least one of its 12 matches.</p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Washington">
+    <div class="section-head"><h2>All sports bars and supporters clubs in Washington</h2><p>18</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="dc-public-bar-live">
+      <div class="mab-head"><h3>Public Bar Live</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1214 18th St NW, Washington, DC 20036 · <a class="mab-maplink" href="https://maps.google.com/?q=Public+Bar+Live+1214+18th+St+NW+Washington+DC" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">NBA</span><span class="tag">Ice hockey</span></div>
+      <p class="mab-note">Three-floor sports bar in Dupont Circle with more than 40 screens and a rooftop that turns into a nightclub after dark. Shows Browns at Ravens on Sun 27 Dec 2026, 1 PM ET kick-off.</p>
+      <p class="mab-ig"><a href="https://www.publicbarlive.com" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/publicbarlivedc/" target="_blank" rel="noopener">@publicbarlivedc</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=dc-public-bar-live">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="dc-madhatter-dupont">
+      <div class="mab-head"><h3>Madhatter</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1319 Connecticut Ave NW, Washington, DC 20036 · <a class="mab-maplink" href="https://maps.google.com/?q=Madhatter+1319+Connecticut+Ave+NW%2C+Washington%2C+DC+20036" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub on Connecticut Avenue, south of Dupont Circle, listed as the meeting place of the DC Irons, West Ham United fans. Open from 10 AM on Saturdays and Sundays.</p>
+      <p class="mab-ig"><a href="https://www.madhatterdc.com" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=dc-madhatter-dupont">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="dc-prost-mount-vernon">
+      <div class="mab-head"><h3>Prost DC</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">919 5th St NW, Washington, DC 20001 · <a class="mab-maplink" href="https://maps.google.com/?q=Prost+DC+919+5th+St+NW%2C+Washington%2C+DC+20001" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">NFL</span></div>
+      <p class="mab-note">German beer hall near Mount Vernon Square, listed as a Borussia Dortmund watch bar. Open from 10 AM on Saturdays and Sundays.</p>
+      <p class="mab-ig"><a href="https://www.prostdc.com" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=dc-prost-mount-vernon">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="dc-nanny-obriens">
+      <div class="mab-head"><h3>Nanny O&#x27;Briens</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">3319 Connecticut Ave NW, Washington, DC 20008 · <a class="mab-maplink" href="https://maps.google.com/?q=Nanny+O&#x27;Briens+3319+Connecticut+Ave+NW+Washington+DC" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">Ice hockey</span></div>
+      <p class="mab-note">Irish pub in Cleveland Park, a meeting place for New York Giants fans on NFL Sundays. Also shows Premier League, rugby, Capitals and Nationals games. Trivia on Tuesdays.</p>
+      <p class="mab-ig"><a href="https://www.nannyobriens.com" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/nannyobriensdc/" target="_blank" rel="noopener">@nannyobriensdc</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=dc-nanny-obriens">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="dc-toms-watch-bar-navy-yard">
+      <div class="mab-head"><h3>Tom&#x27;s Watch Bar Navy Yard</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1250 Half St SE, Washington, DC 20003 · <a class="mab-maplink" href="https://maps.google.com/?q=Tom%27s+Watch+Bar+Navy+Yard+1250+Half+St+SE%2C+Washington%2C+DC+20003" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span><span class="tag">NBA</span><span class="tag">Ice hockey</span><span class="tag">ufc</span></div>
+      <p class="mab-note">Large sports bar next to Nationals Park that shows every NFL Sunday game, the Premier League, the Champions League, Liga MX, NBA, NHL and UFC. Phone: +1 202-350-0124.</p>
+      <p class="mab-ig"><a href="https://www.tomswatchbar.com/navy-yard" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=dc-toms-watch-bar-navy-yard">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="dc-suzie-qs-navy-yard">
+      <div class="mab-head"><h3>Suzie Q&#x27;s</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">71 Potomac Ave SE, Washington, DC 20003 · <a class="mab-maplink" href="https://maps.google.com/?q=Suzie+Q%27s+71+Potomac+Ave+SE%2C+Washington%2C+DC+20003" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Navy Yard bar, steps from Nationals Park, where Fulham fans meet on match mornings. It also shows Canada and Scotland when they play.</p>
+      <p class="mab-ig"><a href="https://www.suzieqsdc.com" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=dc-suzie-qs-navy-yard">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="dc-tallboy-shaw">
+      <div class="mab-head"><h3>TallBoy</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">TallBoy, 1239 9th St NW, Washington, DC 20001 · <a class="mab-maplink" href="https://maps.google.com/?q=TallBoy+1239+9th+St+NW+Washington+DC" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/leeds">Leeds United DMV</a></p>
+      <p class="mab-note">TallBoy is the Leeds United bar for the DMV area (DC, Maryland and Virginia). Neighborhood bar in Shaw with food and indoor and outdoor seating.</p>
+      <p class="mab-ig"><a href="https://www.tallboybar.com" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/tallboybar/" target="_blank" rel="noopener">@tallboybar</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=dc-tallboy-shaw">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="mancity-capcityblues-dc">
+      <div class="mab-head"><h3>Capital City Blues (Whitlow&#x27;s on U Street)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">901 U St NW, Washington, DC 20001 (Whitlow&#x27;s on U Street) · <a class="mab-maplink" href="https://maps.google.com/?q=Whitlow&#x27;s+on+U+Street+901+U+St+NW+Washington+DC" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/manchester-city">Manchester City</a></p>
+      <p class="mab-note">Official meeting point of Capital City Blues. Watch parties at Whitlow&#x27;s on U Street. City vs Barcelona (Champions League) watch party on Tue 8 Dec 2026 at 3 PM ET (Instagram @capcityblues).</p>
+      <p class="mab-claim"><a href="/for-bars?venue=mancity-capcityblues-dc">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="everton-dc">
+      <div class="mab-head"><h3>DC Toffees (Across The Pond)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">1732 Connecticut Ave NW, Washington, DC 20009 (Across The Pond) · <a class="mab-maplink" href="https://maps.google.com/?q=Across+The+Pond+1732+Connecticut+Ave+NW+Washington" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/everton">Everton</a></p>
+      <p class="mab-note">DC Toffees Everton supporters venue.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=everton-dc">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="arsenal-dc">
+      <div class="mab-head"><h3>DC Armoury</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">1348 Florida Ave NW, Washington, DC 20009 (Franklin Hall) · <a class="mab-maplink" href="https://maps.google.com/?q=Franklin+Hall+1348+Florida+Ave+NW+Washington" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/arsenal">Arsenal</a></p>
+      <p class="mab-note">DC Armoury, Arsenal supporters club in Washington, DC. They watch the matches at Franklin Hall.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/dcarmoury/" target="_blank" rel="noopener">@dcarmoury</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=arsenal-dc">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="dc-town-tavern-adams-morgan">
+      <div class="mab-head"><h3>The Town Tavern</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">The Town Tavern, 2323 18th St NW, Washington, DC 20009 · <a class="mab-maplink" href="https://maps.google.com/?q=Town+Tavern+2323+18th+St+NW+Washington+DC" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/49ers">DC Niner Empire (San Francisco 49ers)</a></p>
+      <p class="mab-note">DC Niner Empire, San Francisco 49ers fan club in Washington. Game watch at The Town Tavern in Adams Morgan: Chargers vs 49ers (Thursday Night Football) on Thu 17 Dec 2026, 8:15 PM ET kick-off, with drink specials for Niner fans.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/dcninerempire/" target="_blank" rel="noopener">@dcninerempire</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=dc-town-tavern-adams-morgan">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="dc-easy-tiger-tavern">
+      <div class="mab-head"><h3>Easy Tiger Tavern</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">1817 Columbia Rd NW, Washington, DC 20009 · <a class="mab-maplink" href="https://maps.google.com/?q=Easy+Tiger+Tavern+1817+Columbia+Rd+NW+Washington+DC" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><span class="tag">Football</span><span class="tag">NFL</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: Ravens Fans of DC (Baltimore Ravens)</p>
+      <p class="mab-note">Two-floor tavern in Adams Morgan. Shows every Arsenal match with sound on all its TVs, upstairs and downstairs, and is the meeting place of Ravens Fans of DC. No reservations: all tables are first come, first served.</p>
+      <p class="mab-ig"><a href="https://www.easytigerdc.com" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/easytigerdc/" target="_blank" rel="noopener">@easytigerdc</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=dc-easy-tiger-tavern">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="lfc-olsc-dc-queen-vic">
+      <div class="mab-head"><h3>OLSC Washington D.C. (The Queen Vic)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">The Queen Vic, 1206 H St NE, Washington, DC 20002 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Queen+Vic+1206+H+St+NE+Washington+DC" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/liverpool">Liverpool</a></p>
+      <p class="mab-note">Official Liverpool Supporters Club Washington D.C. (LFCDC). Watches matches at The Queen Vic, a British pub on H Street NE; also meets at Crystal City Sports Pub (Arlington) and The Barking Dog (Bethesda).</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/olscwashingtondc/" target="_blank" rel="noopener">@olscwashingtondc</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=lfc-olsc-dc-queen-vic">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="dc-mission-navy-yard">
+      <div class="mab-head"><h3>Mission Navy Yard</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">1221 Van St SE, Washington, DC 20003 · <a class="mab-maplink" href="https://maps.google.com/?q=Mission+Navy+Yard+1221+Van+St+SE+Washington+DC" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><span class="tag">NFL</span><span class="tag">NBA</span><span class="tag">Ice hockey</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: Atlanta Falcons watch bar · Carolina Panthers watch bar</p>
+      <p class="mab-note">Two-story Tex-Mex bar across from Nationals Park and three blocks from Audi Field, with 21 TVs for NFL, NBA, hockey and baseball, four bars and outdoor balconies. Official watch bar for the Atlanta Falcons, the Carolina Panthers, Iowa and Texas A&amp;M.</p>
+      <p class="mab-ig"><a href="https://www.missionnavyyard.com/" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/missionnavyyard/" target="_blank" rel="noopener">@missionnavyyard</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=dc-mission-navy-yard">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="mufc-dc-solaceoutpost">
+      <div class="mab-head"><h3>Red Devils DC (Solace Outpost Navy Yard)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">71 Potomac Ave SE, Washington, DC 20003 (Solace Outpost Navy Yard) · <a class="mab-maplink" href="https://maps.google.com/?q=Solace+Outpost+71+Potomac+Ave+SE+Washington+DC" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/manutd">Manchester United</a></p>
+      <p class="mab-note">Official meeting point of Red Devils DC (Manchester United Supporters Club). Watch parties at Solace Outpost Navy Yard. Champions League: Manchester United vs RB Leipzig on Tue 8 Dec 2026, kickoff 3:00 PM (Washington time), doors open at noon.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/reddevilsdc/" target="_blank" rel="noopener">@reddevilsdc</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=mufc-dc-solaceoutpost">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="spurs-arlington-irelands-four-courts">
+      <div class="mab-head"><h3>Arlington Spurs (Ireland&#x27;s Four Courts)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">2051 Wilson Blvd, Arlington, VA 22201 (Ireland&#x27;s Four Courts) · <a class="mab-maplink" href="https://maps.google.com/?q=Ireland&#x27;s+Four+Courts+2051+Wilson+Blvd+Arlington+VA" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/tottenham">Tottenham</a></p>
+      <p class="mab-note">Arlington Spurs, official Tottenham Hotspur supporters club, watch matches at Ireland&#x27;s Four Courts in Arlington, across the river from DC (Hull vs Tottenham on Mon 14 Dec 2026, 3 PM).</p>
+      <p class="mab-claim"><a href="/for-bars?venue=spurs-arlington-irelands-four-courts">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="lfc-olsc-dc-crystal-city-sports-pub">
+      <div class="mab-head"><h3>OLSC Washington D.C. (Crystal City Sports Pub)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">Crystal City Sports Pub, 529 23rd St S, Arlington, VA 22202 · <a class="mab-maplink" href="https://maps.google.com/?q=Crystal+City+Sports+Pub+529+23rd+St+S+Arlington+VA" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/liverpool">Liverpool</a></p>
+      <p class="mab-note">Official Liverpool Supporters Club Washington D.C. (LFCDC) also watches matches on the main level of Crystal City Sports Pub in Arlington.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/olscwashingtondc/" target="_blank" rel="noopener">@olscwashingtondc</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=lfc-olsc-dc-crystal-city-sports-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="lfc-olsc-dc-barking-dog-bethesda">
+      <div class="mab-head"><h3>OLSC Washington D.C. (The Barking Dog, Bethesda)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">The Barking Dog, 4723 Elm St, Bethesda, MD 20814 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Barking+Dog+4723+Elm+St+Bethesda+MD" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/liverpool">Liverpool</a></p>
+      <p class="mab-note">Official Liverpool Supporters Club Washington D.C. (LFCDC) also watches matches at The Barking Dog on Elm Street, Bethesda Row.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/olscwashingtondc/" target="_blank" rel="noopener">@olscwashingtondc</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=lfc-olsc-dc-barking-dog-bethesda">Run this venue? Confirm your matches →</a></p>
+    </article>
+    </div>
+    <p>Where to watch your team in Washington: <a href="/liverpool-in-washington">Liverpool</a> · <a href="/arsenal-in-washington">Arsenal</a> · <a href="/everton-in-washington">Everton</a> · <a href="/leeds-in-washington">Leeds United</a> · <a href="/manchester-city-in-washington">Manchester City</a> · <a href="/manutd-in-washington">Manchester United</a> · <a href="/49ers-in-washington">San Francisco 49ers</a> · <a href="/tottenham-in-washington">Tottenham</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Sports bars in Washington", "description": "Match & Bars in Washington (data of 28 Dec 2026): 18 venues · 13 supporters clubs. This round (Mon 28 – Thu 31 Dec): 9 venues confirmed in green for at least one of its 12 matches.", "numberOfItems": 18, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Public Bar Live", "address": {"@type": "PostalAddress", "streetAddress": "1214 18th St NW, Washington, DC 20036", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.90631, "longitude": -77.0419}, "url": "https://www.publicbarlive.com", "hasMap": "https://maps.google.com/?q=Public+Bar+Live+1214+18th+St+NW+Washington+DC", "sameAs": "https://www.instagram.com/publicbarlivedc/"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Madhatter", "address": {"@type": "PostalAddress", "streetAddress": "1319 Connecticut Ave NW, Washington, DC 20036", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.9078618, "longitude": -77.042093}, "url": "https://www.madhatterdc.com", "hasMap": "https://maps.google.com/?q=Madhatter+1319+Connecticut+Ave+NW%2C+Washington%2C+DC+20036"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Prost DC", "address": {"@type": "PostalAddress", "streetAddress": "919 5th St NW, Washington, DC 20001", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.9019213, "longitude": -77.0186434}, "url": "https://www.prostdc.com", "hasMap": "https://maps.google.com/?q=Prost+DC+919+5th+St+NW%2C+Washington%2C+DC+20001"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Nanny O'Briens", "address": {"@type": "PostalAddress", "streetAddress": "3319 Connecticut Ave NW, Washington, DC 20008", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.934114, "longitude": -77.0572132}, "url": "https://www.nannyobriens.com", "hasMap": "https://maps.google.com/?q=Nanny+O'Briens+3319+Connecticut+Ave+NW+Washington+DC", "sameAs": "https://www.instagram.com/nannyobriensdc/"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Tom's Watch Bar Navy Yard", "address": {"@type": "PostalAddress", "streetAddress": "1250 Half St SE, Washington, DC 20003", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.8752991, "longitude": -77.0072621}, "url": "https://www.tomswatchbar.com/navy-yard", "hasMap": "https://maps.google.com/?q=Tom%27s+Watch+Bar+Navy+Yard+1250+Half+St+SE%2C+Washington%2C+DC+20003"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Suzie Q's", "address": {"@type": "PostalAddress", "streetAddress": "71 Potomac Ave SE, Washington, DC 20003", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.8714949, "longitude": -77.0069691}, "url": "https://www.suzieqsdc.com", "hasMap": "https://maps.google.com/?q=Suzie+Q%27s+71+Potomac+Ave+SE%2C+Washington%2C+DC+20003"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "TallBoy", "address": {"@type": "PostalAddress", "streetAddress": "TallBoy, 1239 9th St NW, Washington, DC 20001", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.906577, "longitude": -77.023705}, "url": "https://www.tallboybar.com", "hasMap": "https://maps.google.com/?q=TallBoy+1239+9th+St+NW+Washington+DC", "sameAs": "https://www.instagram.com/tallboybar/"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Capital City Blues (Whitlow's on U Street)", "address": {"@type": "PostalAddress", "streetAddress": "901 U St NW, Washington, DC 20001 (Whitlow's on U Street)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.91716, "longitude": -77.02417}, "hasMap": "https://maps.google.com/?q=Whitlow's+on+U+Street+901+U+St+NW+Washington+DC"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "DC Toffees (Across The Pond)", "address": {"@type": "PostalAddress", "streetAddress": "1732 Connecticut Ave NW, Washington, DC 20009 (Across The Pond)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.91314, "longitude": -77.04535}, "hasMap": "https://maps.google.com/?q=Across+The+Pond+1732+Connecticut+Ave+NW+Washington"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "DC Armoury", "address": {"@type": "PostalAddress", "streetAddress": "1348 Florida Ave NW, Washington, DC 20009 (Franklin Hall)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.92005, "longitude": -77.03125}, "hasMap": "https://maps.google.com/?q=Franklin+Hall+1348+Florida+Ave+NW+Washington", "sameAs": "https://www.instagram.com/dcarmoury/"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "The Town Tavern", "address": {"@type": "PostalAddress", "streetAddress": "The Town Tavern, 2323 18th St NW, Washington, DC 20009", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.920311, "longitude": -77.041629}, "hasMap": "https://maps.google.com/?q=Town+Tavern+2323+18th+St+NW+Washington+DC", "sameAs": "https://www.instagram.com/dcninerempire/"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Easy Tiger Tavern", "address": {"@type": "PostalAddress", "streetAddress": "1817 Columbia Rd NW, Washington, DC 20009", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.921944, "longitude": -77.043616}, "url": "https://www.easytigerdc.com", "hasMap": "https://maps.google.com/?q=Easy+Tiger+Tavern+1817+Columbia+Rd+NW+Washington+DC", "sameAs": "https://www.instagram.com/easytigerdc/"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "OLSC Washington D.C. (The Queen Vic)", "address": {"@type": "PostalAddress", "streetAddress": "The Queen Vic, 1206 H St NE, Washington, DC 20002", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.9003573, "longitude": -76.9898735}, "hasMap": "https://maps.google.com/?q=The+Queen+Vic+1206+H+St+NE+Washington+DC", "sameAs": "https://www.instagram.com/olscwashingtondc/"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "Mission Navy Yard", "address": {"@type": "PostalAddress", "streetAddress": "1221 Van St SE, Washington, DC 20003", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.87487, "longitude": -77.00835}, "url": "https://www.missionnavyyard.com/", "hasMap": "https://maps.google.com/?q=Mission+Navy+Yard+1221+Van+St+SE+Washington+DC", "sameAs": "https://www.instagram.com/missionnavyyard/"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Red Devils DC (Solace Outpost Navy Yard)", "address": {"@type": "PostalAddress", "streetAddress": "71 Potomac Ave SE, Washington, DC 20003 (Solace Outpost Navy Yard)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.87149, "longitude": -77.00697}, "hasMap": "https://maps.google.com/?q=Solace+Outpost+71+Potomac+Ave+SE+Washington+DC", "sameAs": "https://www.instagram.com/reddevilsdc/"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "Arlington Spurs (Ireland's Four Courts)", "address": {"@type": "PostalAddress", "streetAddress": "2051 Wilson Blvd, Arlington, VA 22201 (Ireland's Four Courts)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.8919, "longitude": -77.08422}, "hasMap": "https://maps.google.com/?q=Ireland's+Four+Courts+2051+Wilson+Blvd+Arlington+VA"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "OLSC Washington D.C. (Crystal City Sports Pub)", "address": {"@type": "PostalAddress", "streetAddress": "Crystal City Sports Pub, 529 23rd St S, Arlington, VA 22202", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.853563, "longitude": -77.0543145}, "hasMap": "https://maps.google.com/?q=Crystal+City+Sports+Pub+529+23rd+St+S+Arlington+VA", "sameAs": "https://www.instagram.com/olscwashingtondc/"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "OLSC Washington D.C. (The Barking Dog, Bethesda)", "address": {"@type": "PostalAddress", "streetAddress": "The Barking Dog, 4723 Elm St, Bethesda, MD 20814", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.9823022, "longitude": -77.0952358}, "hasMap": "https://maps.google.com/?q=The+Barking+Dog+4723+Elm+St+Bethesda+MD", "sameAs": "https://www.instagram.com/olscwashingtondc/"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Washington sports bars: quick guide</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Neighbourhood</th><th>Sports / atmosphere</th><th>Ideal for</th></tr></thead><tbody><tr><td>Mission Navy Yard</td><td>1221 Van St SE</td><td>NFL, NBA, Ice hockey · 2 supporters clubs</td><td>Atlanta Falcons and Carolina Panthers matches</td></tr><tr><td>Tom&#x27;s Watch Bar Navy Yard</td><td>1250 Half St SE</td><td>NFL, Football, NBA</td><td>NFL and Premier League</td></tr><tr><td>Easy Tiger Tavern</td><td>1817 Columbia Rd NW</td><td>Football, NFL · Baltimore Ravens fans</td><td>Baltimore Ravens matches</td></tr><tr><td>Nanny O&#x27;Briens</td><td>3319 Connecticut Ave NW</td><td>NFL, Football, Rugby</td><td>New York Giants games</td></tr><tr><td>Public Bar Live</td><td>1214 18th St NW</td><td>NFL, NBA, Ice hockey</td><td>NFL games</td></tr><tr><td>Prost DC</td><td>919 5th St NW</td><td>Football, NFL</td><td>Bundesliga</td></tr><tr><td>TallBoy</td><td>TallBoy</td><td>Football · Leeds United fans</td><td>Leeds United matches</td></tr><tr><td>Madhatter</td><td>1319 Connecticut Ave NW</td><td>Football</td><td>West Ham matches</td></tr><tr><td>Capital City Blues (Whitlow&#x27;s on U Street)</td><td>901 U St NW</td><td>Football · Manchester City fans</td><td>Manchester City matches</td></tr><tr><td>DC Toffees (Across The Pond)</td><td>1732 Connecticut Ave NW</td><td>Football · Everton fans</td><td>Everton matches</td></tr></tbody></table></div>
+    <h2>Frequently asked questions</h2>
+    <h3>How many sports bars in Washington are on Match &amp; Bars?</h3>
+    <p>Match &amp; Bars lists 18 venues in Washington: 6 sports bars and 12 supporters club venues (13 supporters clubs in all; 2 of those venues are also sports bars open to everyone).</p>
+    <h3>Which teams have supporters clubs in Washington?</h3>
+    <p>In Washington there are supporters clubs of Liverpool (3), Leeds United (1), Manchester City (1), Everton (1), Arsenal (1) and San Francisco 49ers (1). Each one meets at a bar to watch the matches.</p>
+    <h3>Which areas of Washington have the most sports bars?</h3>
+    <p>The areas with the most venues on Match &amp; Bars are Navy Yard (3), Dupont Circle (2) and Adams Morgan (2).</p>
+    <h3>What do the green, blue and grey pins on the map mean?</h3>
+    <p>With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match &amp; Bars and the weekly confirmations checked by Match &amp; Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go.</p>
+    <h3>Where do the addresses come from?</h3>
+    <p>From public sources: the supporters clubs&#x27; own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says &quot;approximate location&quot;.</p>
+    <h3>How can a bar get listed or confirm its matches?</h3>
+    <p>On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to &quot;Run this venue? Confirm your matches&quot;. Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How many sports bars in Washington are on Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars lists 18 venues in Washington: 6 sports bars and 12 supporters club venues (13 supporters clubs in all; 2 of those venues are also sports bars open to everyone)."}}, {"@type": "Question", "name": "Which teams have supporters clubs in Washington?", "acceptedAnswer": {"@type": "Answer", "text": "In Washington there are supporters clubs of Liverpool (3), Leeds United (1), Manchester City (1), Everton (1), Arsenal (1) and San Francisco 49ers (1). Each one meets at a bar to watch the matches."}}, {"@type": "Question", "name": "Which areas of Washington have the most sports bars?", "acceptedAnswer": {"@type": "Answer", "text": "The areas with the most venues on Match & Bars are Navy Yard (3), Dupont Circle (2) and Adams Morgan (2)."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/barcelona">Barcelona</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/brussels">Brussels</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/new-york">New York</a> · <a href="/paris">Paris</a> · <a href="/rome">Rome</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
+      <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
+      <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
+      <p><a href="/legal">Legal notice, privacy and image credits</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

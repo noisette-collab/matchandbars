@@ -49,12 +49,14 @@ CITY_PAGES = {
     "Liverpool": "liverpool-city.html", "Manchester": "manchester.html",
     "Milan": "milan.html", "Zurich": "zurich.html", "Bilbao": "bilbao.html", "Brussels": "brussels.html", "Kraków": "krakow.html",
     "Cork": "cork.html", "Cardiff": "cardiff.html",
+    "Charlotte": "charlotte.html", "Los Angeles": "los-angeles.html", "Mexico City": "mexico-city.html", "Tokyo": "tokyo.html", "Washington": "washington.html",
 }
 # Continent of each city page (header menu and home explorer); every city of CITY_PAGES must be here
 CITY_CONTINENT = {
     "europe": ["Barcelona", "London", "Paris", "Madrid", "Dublin", "Berlin", "Rome", "Amsterdam", "Munich", "Lisbon", "Liverpool",
                "Manchester", "Milan", "Zurich", "Bilbao", "Brussels", "Kraków", "Cork", "Cardiff"],
-    "americas": ["New York"],
+    "americas": ["New York", "Charlotte", "Los Angeles", "Mexico City", "Washington"],
+    "asia": ["Tokyo"],
 }
 CONTINENT_NAMES = {
     "europe": {"en": "Europe", "es": "Europa"},
@@ -83,7 +85,8 @@ LEAGUE_NAMES = {
 CITY_MIN_VENUES = 15  # minimum of physical venues for a city to get its own page (see CLAUDE.md)
 CITY_ES = {"London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
            "Munich": "Múnich", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Düsseldorf": "Düsseldorf",
-           "Frankfurt": "Fráncfort", "Milan": "Milán", "Vienna": "Viena", "Florence": "Florencia", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia"}
+           "Frankfurt": "Fráncfort", "Milan": "Milán", "Vienna": "Viena", "Florence": "Florencia", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia",
+           "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio"}
 SECTION = re.compile(r'(<section class="wrap" id="mab-places" (data-[^>]*)>)(.*?)(</section>)', re.S)
 SPORT_NAMES = {
     "en": {"football": "Football", "nfl": "NFL", "rugby": "Rugby", "nba": "NBA", "cricket": "Cricket", "tennis": "Tennis",
@@ -439,6 +442,11 @@ def faq_team_city(team, label, city, clubs, shown, others, lang):
     return qas
 
 
+def count(n, one, many):
+    """"1 sports bar", "15 sports bars"."""
+    return f"{n} {one if n == 1 else many}"
+
+
 def faq_city(city, venues, lang):
     """FAQs with unique counts: one physical bar = one venue, even when it hosts several supporters clubs."""
     qas, cn = [], city_name(city, lang)
@@ -448,13 +456,13 @@ def faq_city(city, venues, lang):
     shared = sum(1 for v in club_venues if v["has_bar"])
     if lang == "es":
         qas.append((f"¿Cuántos bares deportivos de {cn} hay en Match & Bars?",
-                    f"Match & Bars recoge {len(venues)} locales en {cn}: {len(bars)} bares deportivos y {len(club_venues)} sedes de peñas"
-                    f" ({n_clubs} peñas y supporters clubs en total"
+                    f"Match & Bars recoge {len(venues)} locales en {cn}: {count(len(bars), 'bar deportivo', 'bares deportivos')} y {count(len(club_venues), 'sede', 'sedes')} de peñas"
+                    f" ({count(n_clubs, 'peña o supporters club', 'peñas y supporters clubs')} en total"
                     + (f"; {shared} de esas sedes son también bares deportivos abiertos a todo el mundo" if shared else "") + ")."))
     else:
         qas.append((f"How many sports bars in {cn} are on Match & Bars?",
-                    f"Match & Bars lists {len(venues)} venues in {cn}: {len(bars)} sports bars and {len(club_venues)} supporters club venues"
-                    f" ({n_clubs} supporters clubs in all"
+                    f"Match & Bars lists {len(venues)} venues in {cn}: {count(len(bars), 'sports bar', 'sports bars')} and {count(len(club_venues), 'supporters club venue', 'supporters club venues')}"
+                    f" ({count(n_clubs, 'supporters club', 'supporters clubs')} in all"
                     + (f"; {shared} of those venues are also sports bars open to everyone" if shared else "") + ")."))
     teams = Counter(c["team"] for v in club_venues for c in v["clubs"] if c["team"]).most_common(6)
     if teams:
@@ -638,10 +646,10 @@ def answer_city(city, venues, lang):
     clubs = sum(1 for v in venues if v["kind"] == "pena")
     top = top_places([v["barrio"] for v in venues if v["barrio"] not in (city, cn)], lang)
     if lang == "es":
-        return (f"Match & Bars recoge {len(venues)} locales para ver deporte en directo en {cn}: {bars} bares deportivos y"
+        return (f"Match & Bars recoge {len(venues)} locales para ver deporte en directo en {cn}: {count(bars, 'bar deportivo', 'bares deportivos')} y"
                 f" {clubs} {'sedes' if clubs != 1 else 'sede'} de peñas." + (f" Las zonas con más locales son {top}." if top else "")
                 + colours(lang, "un partido", "las peñas de los dos equipos"))
-    return (f"Match & Bars lists {len(venues)} places to watch live sport in {cn}: {bars} sports bars and"
+    return (f"Match & Bars lists {len(venues)} places to watch live sport in {cn}: {count(bars, 'sports bar', 'sports bars')} and"
             f" {clubs} supporters club venue{'s' if clubs != 1 else ''}." + (f" The areas with most venues are {top}." if top else "")
             + colours(lang, "a match", "the supporters clubs of both teams"))
 

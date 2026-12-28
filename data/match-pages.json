@@ -1217,6 +1217,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Tokyo",
+    "page": "aston-villa-vs-liverpool-in-tokyo.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
     "match": "2026-12-30|Ipswich|Chelsea",
     "home": "Ipswich",
     "away": "Chelsea",

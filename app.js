@@ -38,7 +38,8 @@
     Dortmund: [51.5136, 7.4653], Nuremberg: [49.4521, 11.0767], Hannover: [52.3759, 9.7320],
     Liverpool: [53.4084, -2.9916], Manchester: [53.4808, -2.2426],
     Milan: [45.464, 9.19], Zurich: [47.377, 8.54], Bilbao: [43.263, -2.935], Brussels: [50.847, 4.352], "Kraków": [50.062, 19.94],
-    Cork: [51.8975, -8.4735], Cardiff: [51.4805, -3.1785]
+    Cork: [51.8975, -8.4735], Cardiff: [51.4805, -3.1785],
+    Charlotte: [35.2271, -80.8431], "Los Angeles": [34.0522, -118.2937], "Mexico City": [19.41, -99.166], Tokyo: [35.667, 139.71], Washington: [38.905, -77.03]
   };
   const CITY_ES = {
     "Addis Ababa": "Adís Abeba", Amsterdam: "Ámsterdam", Antwerp: "Amberes", Athens: "Atenas", Avignon: "Aviñón", Basel: "Basilea", Bayonne: "Bayona", Bergamo: "Bérgamo", Berlin: "Berlín", Bern: "Berna", Bologna: "Bolonia", Bordeaux: "Burdeos", Bruges: "Brujas", Brussels: "Bruselas", Cairo: "El Cairo", "Cape Town": "Ciudad del Cabo",
