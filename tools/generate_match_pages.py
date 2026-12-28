@@ -40,7 +40,7 @@ MIN_INDEX_VENUES = 5  # with 3, 85 match pages filled the sitemap and Google had
 MIN_CONFIRMED_BIG = 2
 MAX_OTHERS = 12
 # Shown in the fixtures and on the map only: about 150 Dave & Buster's list these games, which would create a page per city
-NO_MATCH_PAGES = {"College Football Playoff"}
+NO_MATCH_PAGES = {"College Football Playoff", "NBA"}
 
 # Names in data/fixtures.json -> names used in data/bars.json (same as normalizeTeamName() in index.html)
 ALIASES = {
