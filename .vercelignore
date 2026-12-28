@@ -19,6 +19,7 @@
 # Data only read by the tools
 /data/bar-sources.json
 /data/countries.json
+/data/page-dates.json
 
 # Images that no page shows (new ones in images/social are published: Metricool reads them by URL)
 /images/social/barca-city
