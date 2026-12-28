@@ -32061,19 +32061,28 @@
     "zone": "Portugal",
     "address": "Rua do Norte 86, 1200-470 Lisboa",
     "sports": [
-      "football"
+      "football",
+      "nfl",
+      "rugby",
+      "cricket"
     ],
     "lat": 38.71263,
     "lng": -9.14354,
     "maps": "https://maps.google.com/?q=The+Spot+Lisboa+Rua+do+Norte+86,+1200-470+Lisboa",
+    "web": "https://spotlisboa.com/live-sports",
+    "phone": "+351 920 346 432",
+    "instagram": "@spot.lisboa",
     "tags": [
       "football",
+      "nfl",
+      "rugby",
+      "cricket",
       "bar"
     ],
-    "bestFor": "football",
-    "notes": "Bar in Lisbon. Confirm fixture with the venue.",
-    "notesEs": "Bar en Lisbon. Confirma el partido con el local.",
-    "source": "Public guides",
+    "bestFor": "football, NFL RedZone and rugby",
+    "notes": "Sports bar in Bairro Alto with several screens: football, NFL and RedZone, rugby and cricket. Closed on Mondays, except for announced special openings.",
+    "notesEs": "Bar deportivo en el Bairro Alto con varias pantallas: fútbol, NFL y RedZone, rugby y críquet. Cierra los lunes, salvo aperturas especiales anunciadas.",
+    "source": "The venue; spotlisboa.com",
     "isPena": false
   },
   {
