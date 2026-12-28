@@ -1831,5 +1831,14 @@
     "urls": [
       "https://fanzo.verseapps.co.uk/matchpint/?bun=165123"
     ]
+  },
+  {
+    "id": "bcn-wild",
+    "parser": "wildrover",
+    "tz": "UTC",
+    "urls": [
+      "https://barwildrover.com/.netlify/functions/fixtures?v=3",
+      "https://barwildrover.com/.netlify/functions/fixtures-extra?v=1"
+    ]
   }
 ]

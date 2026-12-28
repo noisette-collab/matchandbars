@@ -45,6 +45,9 @@ Parsers:
             time, hours before the kick-off, so they set "max_diff_min" (instead of MAX_DIFF_MIN).
   spielplan  Stadion an der Schleißheimer Straße: "Samstag 09.01.", then "15.30 Uhr, Bundesliga:
             Frankfurt-Schalke und Köln-Freiburg".
+  wildrover Wild Rover (Barcelona): the two JSON feeds behind "This week's matches" on its website
+            (UTC times, "tz": "UTC"). The feeds are filled automatically, so only matches that kick off
+            during its opening hours count, the ones its website highlights.
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -538,7 +541,31 @@ def parse_spielplan(page, today):
     return items
 
 
-PARSERS = {"spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+# Opening hours by weekday (Monday = 0), as in the script of barwildrover.com, in minutes from
+# midnight in Madrid; a closing time after midnight goes over 24 h. Monday and Tuesday: on demand only.
+WILDROVER_HOURS = {2: (1080, 1440), 3: (1080, 1440), 4: (1080, 1620), 5: (900, 1620), 6: (900, 1590)}
+
+
+def parse_wildrover(page, today):
+    """Wild Rover (Barcelona): {"matches": [{"utcDate": "2027-01-02T20:00:00Z", "label": "Home vs Away"}]}.
+    Entries with no kick-off time (NBA) or outside the opening hours are skipped."""
+    items = []
+    for e in json.loads(page).get("matches") or []:
+        m = re.match(r"^(.+?)\s+vs?\.?\s+(.+)$", e.get("label") or "", re.I)
+        if not m or "T" not in (e.get("utcDate") or ""):
+            continue
+        ko = datetime.fromisoformat(e["utcDate"].replace("Z", "+00:00")).astimezone(timezone.utc)
+        local = ko.astimezone(ZoneInfo("Europe/Madrid"))
+        mins = local.hour * 60 + local.minute
+        # The second check is for the hours after midnight, which belong to the previous day's opening.
+        if any(o <= x < c for x, (o, c) in (
+                (mins, WILDROVER_HOURS.get(local.weekday(), (0, 0))),
+                (mins + 1440, WILDROVER_HOURS.get((local.weekday() - 1) % 7, (0, 0))))):
+            items.append((ko.date(), ko.strftime("%H:%M"), m.group(1), m.group(2), e["label"]))
+    return items
+
+
+PARSERS = {"wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
