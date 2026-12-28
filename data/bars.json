@@ -6777,7 +6777,8 @@
     "sports": [
       "football",
       "rugby",
-      "nfl"
+      "nfl",
+      "nba"
     ],
     "lat": 48.87933,
     "lng": 2.35806,
@@ -6864,25 +6865,21 @@
   },
   {
     "id": "par-canadian",
-    "name": "The Great Canadian",
+    "name": "The Great Canadian Pub",
     "city": "Paris",
-    "zone": "9e",
-    "barrio": "2e arrondissement",
-    "address": "4 Rue Volney",
-    "sports": [
-      "football",
-      "nfl"
-    ],
-    "lat": 48.86903,
-    "lng": 2.32966,
-    "maps": "https://maps.google.com/?q=The+Great+Canadian+4+Rue+Volney+Paris",
-    "tags": [
-      "football",
-      "nfl"
-    ],
-    "bestFor": "football, nfl",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
+    "zone": "Saint-Michel",
+    "barrio": "6e arrondissement",
+    "address": "25 Quai des Grands Augustins, 75006 Paris",
+    "sports": ["football", "rugby", "nfl", "nba", "ice hockey"],
+    "lat": 48.8542,
+    "lng": 2.34297,
+    "maps": "https://maps.google.com/?q=The+Great+Canadian+Pub+25+Quai+des+Grands+Augustins+75006+Paris",
+    "tags": ["football", "rugby", "nfl", "nba", "ice hockey"],
+    "bestFor": "football, rugby, nfl, nba",
+    "notes": "Canadian pub on the Seine near Saint-Michel that shows football, rugby, ice hockey, the NFL and the NBA.",
+    "notesEs": "Pub canadiense a orillas del Sena, cerca de Saint-Michel, que pone fútbol, rugby, hockey sobre hielo, NFL y NBA.",
+    "source": "sortiraparis.com; OpenStreetMap",
+    "instagram": "@thegreatcanadianpub"
   },
   {
     "id": "par-hideout",
@@ -8982,7 +8979,8 @@
     "bestFor": "nfl, nba, football, rugby",
     "notes": "Canadian pub; football, rugby, NHL, NBA and NFL.",
     "notesEs": "Pub canadiense; fútbol, rugby, NHL, NBA y NFL.",
-    "source": "Public guides"
+    "source": "Public guides",
+    "confirmedMatches": ["2026-12-29|Tottenham|Brighton", "2026-12-29|Hull|Leeds", "2026-12-29|Everton|Manchester City", "2026-12-30|Fulham|Arsenal"]
   },
   {
     "id": "ny-woodford",
@@ -18820,8 +18818,8 @@
       "fan club"
     ],
     "bestFor": "Nottingham Forest matches",
-    "notes": "Nottingham Forest South Florida Supporters Club. Watch party at Waxy's Irish Pub: Manchester United vs Nottingham Forest on Sun 27 Dec 2026, 11:30 AM kick-off, from 10:30 AM (Fort Lauderdale time).",
-    "notesEs": "Nottingham Forest South Florida Supporters Club, peña del Nottingham Forest. Quedada en Waxy's Irish Pub: Manchester United - Nottingham Forest el domingo 27 de diciembre de 2026 a las 11:30, desde las 10:30 (hora de Fort Lauderdale).",
+    "notes": "Nottingham Forest South Florida Supporters Club. Watch parties at Waxy's Irish Pub.",
+    "notesEs": "Nottingham Forest South Florida Supporters Club, peña del Nottingham Forest. Ven los partidos en Waxy's Irish Pub.",
     "source": "Instagram @forest_south_florida",
     "instagram": "@forest_south_florida",
     "isPena": true,
@@ -21857,7 +21855,8 @@
     "address": "159 Rue de Crimée, 75019 Paris",
     "sports": [
       "football",
-      "rugby"
+      "rugby",
+      "nba"
     ],
     "lat": 48.88859,
     "lng": 2.37896,
@@ -27000,14 +26999,14 @@
       "manchester united"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "Broward Reds, Manchester United supporters in Broward County. Watching Arsenal vs Manchester United at Waxy's Irish Pub on Sun 20 Dec 2026, 11:30 AM kick-off (Fort Lauderdale time), alongside the Fort Lauderdale Armoury.",
-    "notesEs": "Broward Reds, peña del Manchester United en el condado de Broward. Ven el Arsenal - Manchester United en Waxy's Irish Pub el domingo 20 de diciembre de 2026 a las 11:30 (hora de Fort Lauderdale), junto a la Fort Lauderdale Armoury.",
-    "source": "Instagram @fllgooners (watch party post mentioning @thebrowardreds)",
+    "notes": "Broward Reds, Manchester United supporters in Broward County. Watch party at Waxy's Irish Pub: Manchester United vs Sunderland on Wed 30 Dec 2026, 2:30 PM kick-off (Fort Lauderdale time).",
+    "notesEs": "Broward Reds, peña del Manchester United en el condado de Broward. Quedada en Waxy's Irish Pub: Manchester United - Sunderland el miércoles 30 de diciembre de 2026 a las 14:30 (hora de Fort Lauderdale).",
+    "source": "Instagram @thebrowardreds",
     "isPena": true,
     "team": "Manchester United",
     "community": false,
     "confirmedMatches": [
-      "2026-12-20|Arsenal|Manchester United"
+      "2026-12-20|Arsenal|Manchester United", "2026-12-30|Manchester United|Sunderland"
     ]
   },
   {
@@ -44312,7 +44311,7 @@
     "zone": "Paris",
     "barrio": "18e arrondissement",
     "address": "118 Boulevard de Clichy, 75018 Paris",
-    "sports": ["football"],
+    "sports": ["football", "nba"],
     "lat": 48.88455,
     "lng": 2.33032,
     "maps": "https://maps.google.com/?q=The+Harp+Bar+118+Boulevard+de+Clichy%2C+75018+Paris",
@@ -78968,6 +78967,71 @@
     "tags": ["football", "nfl", "pub"],
     "bestFor": "football matches",
     "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "manchester-courts-club",
+    "name": "Courts Club",
+    "city": "Manchester",
+    "zone": "Spinningfields",
+    "barrio": "Castlefield",
+    "address": "Goods Yard Street, Manchester M3 3BG",
+    "sports": ["football", "nfl", "nba", "rugby"],
+    "lat": 53.47936,
+    "lng": -2.25535,
+    "maps": "https://maps.google.com/?q=Courts+Club+Goods+Yard+Street+Manchester+M3+3BG",
+    "web": "https://courtsclub.co.uk/live-sport",
+    "instagram": "@courtsclubmcr",
+    "tags": ["football", "nfl", "nba", "rugby", "sports bar"],
+    "bestFor": "football, nfl, nba",
+    "notes": "Basketball and tennis themed sports bar with giant indoor and outdoor screens. Shows the Premier League, the Champions League, the NFL and the NBA. Book ahead for big games.",
+    "notesEs": "Bar deportivo inspirado en el baloncesto y el tenis, con pantallas gigantes dentro y fuera. Pone la Premier League, la Champions League, la NFL y la NBA. Reserva para los partidos grandes.",
+    "source": "courtsclub.co.uk; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Everton|Manchester City", "2026-12-30|Manchester United|Sunderland", "2027-01-02|Brighton|Manchester United"]
+  },
+  {
+    "id": "paris-prince-palace",
+    "name": "Prince Palace",
+    "city": "Paris",
+    "zone": "Champs-Élysées",
+    "barrio": "8e arrondissement",
+    "address": "59 Rue de Ponthieu, 75008 Paris",
+    "sports": ["football", "nba"],
+    "lat": 48.87203,
+    "lng": 2.30499,
+    "maps": "https://maps.google.com/?q=Prince+Palace+59+Rue+de+Ponthieu+75008+Paris",
+    "web": "https://princepalace.fr/matchs-diffuses/",
+    "tags": ["football", "nba", "sports bar"],
+    "bestFor": "football, nba",
+    "notes": "Restaurant and bar by the Champs-Élysées that shows Ligue 1, La Liga, the Premier League, the Champions League and the NBA. Second entrance at 76 Avenue des Champs-Élysées.",
+    "notesEs": "Restaurante y bar junto a los Campos Elíseos que pone la Ligue 1, La Liga, la Premier League, la Champions League y la NBA. Segunda entrada en el 76 de la Avenue des Champs-Élysées.",
+    "source": "princepalace.fr; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "la-all-season-brewing",
+    "name": "All Season Brewing",
+    "venue": "la-all-season-brewing",
+    "venueName": "All Season Brewing",
+    "city": "Los Angeles",
+    "zone": "Mid-Wilshire",
+    "address": "800 S La Brea Ave, Los Angeles, CA 90036",
+    "sports": ["football", "f1"],
+    "lat": 34.060286,
+    "lng": -118.344391,
+    "maps": "https://maps.google.com/?q=All+Season+Brewing+800+S+La+Brea+Ave+Los+Angeles",
+    "phone": "+1 323-591-0330",
+    "instagram": "@allseasonbrewing",
+    "web": "https://www.allseasonbrewing.com",
+    "tags": ["football", "f1", "brewery"],
+    "bestFor": "Big matches in a brewery",
+    "notes": "Brewery in the old Firestone tire building on La Brea, with a full bar, Chicas Tacos, skee-ball and arcade games. It showed the 2026 World Cup final and has hosted Formula 1 watch parties. Open Mon-Thu 3 PM-midnight, Fri-Sat noon-2 AM and Sun noon-midnight.",
+    "notesEs": "Cervecería en el antiguo edificio de neumáticos Firestone de La Brea, con barra completa, Chicas Tacos, skee-ball y máquinas recreativas. Puso la final del Mundial 2026 y ha acogido watch parties de Fórmula 1. Abierto de lunes a jueves de 15:00 a 0:00, viernes y sábados de 12:00 a 2:00 y domingos de 12:00 a 0:00.",
+    "source": "Instagram @allseasonbrewing; timeout.com; ma.to; theinfatuation.com; OpenStreetMap",
     "isPena": false,
     "community": false
   }

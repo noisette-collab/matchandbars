@@ -1873,5 +1873,21 @@
     "urls": [
       "https://docs.google.com/document/d/e/2PACX-1vTUpNSWrDwaaphVxFfudVzyNR7mBdIGK9vvXY-3HEUvgevv9mpF2k5KXpY98nXyIgO4h0rK-ooX9Ipt/pub"
     ]
+  },
+  {
+    "id": "par-moose",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/136405/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "manchester-courts-club",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/249299/fixture/widget-json"
+    ]
   }
 ]
