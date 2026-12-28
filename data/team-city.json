@@ -237,8 +237,7 @@
     "team": "Liverpool",
     "city": "Philadelphia",
     "page": "liverpool-in-philadelphia.html",
-    "clubs": 2,
-    "noindex": true
+    "clubs": 2
   },
   {
     "team": "Liverpool",
@@ -250,6 +249,12 @@
     "team": "Real Madrid",
     "city": "Los Angeles",
     "page": "realmadrid-in-los-angeles.html",
+    "clubs": 2
+  },
+  {
+    "team": "Real Madrid",
+    "city": "Providence",
+    "page": "realmadrid-in-providence.html",
     "clubs": 2
   },
   {
@@ -359,6 +364,13 @@
     "team": "Arsenal",
     "city": "Paris",
     "page": "arsenal-in-paris.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "Pittsburgh",
+    "page": "arsenal-in-pittsburgh.html",
     "clubs": 1,
     "noindex": true
   },
@@ -917,6 +929,13 @@
   },
   {
     "team": "Liverpool",
+    "city": "Providence",
+    "page": "liverpool-in-providence.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
     "city": "Tokyo",
     "page": "liverpool-in-tokyo.html",
     "clubs": 1,
@@ -1115,6 +1134,13 @@
     "team": "River Plate",
     "city": "Málaga",
     "page": "river-in-malaga.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "San Francisco 49ers",
+    "city": "Philadelphia",
+    "page": "49ers-in-philadelphia.html",
     "clubs": 1,
     "noindex": true
   },
