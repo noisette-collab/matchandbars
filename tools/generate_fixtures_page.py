@@ -44,6 +44,7 @@ SECTIONS = [
     ("DFB-Pokal", "DFB-Pokal", "bundes-header"),
     ("NFL", "NFL", "nfl-header"),
     ("College Football Playoff", "College Football Playoff", "nfl-header"),
+    ("NBA", "NBA", "nba-header"),
     ("Gallagher Premiership", "Gallagher Premiership", "rugby-header"),
     ("United Rugby Championship", "United Rugby Championship", "rugby-header"),
     ("Top 14", "Top 14", "rugby-header"),

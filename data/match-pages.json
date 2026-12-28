@@ -2271,7 +2271,7 @@
     "city": "Paris",
     "page": "aston-villa-vs-liverpool-in-paris.html",
     "venues": 5,
-    "confirmed": 1
+    "confirmed": 2
   },
   {
     "match": "2026-12-30|Aston Villa|Liverpool",
@@ -2478,6 +2478,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-30|Ipswich|Chelsea",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "teams": [
+      "Ipswich",
+      "Chelsea"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Toulouse",
+    "page": "ipswich-vs-chelsea-in-toulouse.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
     "match": "2026-12-30|Aston Villa|Liverpool",
     "home": "Aston Villa",
     "away": "Liverpool",
@@ -2492,6 +2509,23 @@
     "page": "aston-villa-vs-liverpool-in-berlin.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Bordeaux",
+    "page": "aston-villa-vs-liverpool-in-bordeaux.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -2915,23 +2949,6 @@
     "competition": "Premier League",
     "city": "Philadelphia",
     "page": "ipswich-vs-chelsea-in-philadelphia.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Ipswich|Chelsea",
-    "home": "Ipswich",
-    "away": "Chelsea",
-    "teams": [
-      "Ipswich",
-      "Chelsea"
-    ],
-    "date": "2026-12-30",
-    "time": "20:15",
-    "competition": "Premier League",
-    "city": "Toulouse",
-    "page": "ipswich-vs-chelsea-in-toulouse.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true

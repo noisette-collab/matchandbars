@@ -554,6 +554,65 @@
       ]
     },
     {
+      "name": "NBA",
+      "matches": [
+        {
+          "home": "Dallas Mavericks",
+          "away": "Miami Heat",
+          "date": "2026-12-30",
+          "time": "01:00"
+        },
+        {
+          "home": "Los Angeles Lakers",
+          "away": "Houston Rockets",
+          "date": "2026-12-30",
+          "time": "03:30"
+        },
+        {
+          "home": "Charlotte Hornets",
+          "away": "San Antonio Spurs",
+          "date": "2026-12-31",
+          "time": "18:00"
+        },
+        {
+          "home": "Minnesota Timberwolves",
+          "away": "Denver Nuggets",
+          "date": "2026-12-31",
+          "time": "21:00"
+        },
+        {
+          "home": "Washington Wizards",
+          "away": "San Antonio Spurs",
+          "date": "2027-01-01",
+          "time": "22:00"
+        },
+        {
+          "home": "Denver Nuggets",
+          "away": "New York Knicks",
+          "date": "2027-01-02",
+          "time": "22:00"
+        },
+        {
+          "home": "Indiana Pacers",
+          "away": "Chicago Bulls",
+          "date": "2027-01-05",
+          "time": "00:00"
+        },
+        {
+          "home": "New Orleans Pelicans",
+          "away": "San Antonio Spurs",
+          "date": "2027-01-14",
+          "time": "19:00"
+        },
+        {
+          "home": "San Antonio Spurs",
+          "away": "New Orleans Pelicans",
+          "date": "2027-01-17",
+          "time": "15:30"
+        }
+      ]
+    },
+    {
       "name": "Champions League",
       "matches": []
     },
