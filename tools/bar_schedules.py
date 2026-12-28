@@ -48,6 +48,10 @@ Parsers:
   wildrover Wild Rover (Barcelona): the two JSON feeds behind "This week's matches" on its website
             (UTC times, "tz": "UTC"). The feeds are filled automatically, so only matches that kick off
             during its opening hours count, the ones its website highlights.
+  semana    The Irish Rover (Madrid): "MARTES 29" or "VIERNES 1 de ENERO", then "Home v Away - 20:30".
+  mybar     My Bar (Barcelona): "Home VS Away", "29 DIC", "20:30" and the venue. Only the next match day.
+  blocks    Flaherty's (Barcelona), a public Google Doc: a day heading, "16.oo Premier League" and the
+            "Home v Away" lines that share that time.
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -187,7 +191,7 @@ def clean_time(t):
 
 
 TIME = r"(\d{1,2}(?:[:.]\d{2}|h\d{0,2}))"
-LINE_A = re.compile(r"^\W*%s\s+(.+?)\s+(?:v|vs|-)\.?\s+(.+?)\s*$" % TIME, re.I)   # 21h Home v Away
+LINE_A = re.compile(r"^\W*%s\s+(?:[–-]\s+(?:[A-Z0-9]{2,4}\s+[–-]\s+)?)?(.+?)\s+(?:v|vs|-)\.?\s+(.+?)\s*$" % TIME, re.I)   # 21h Home v Away, 21:00 – PL – Home vs Away
 LINE_B = re.compile(r"^\W*(.+?)\s+(?:v|vs)\.?\s+(.+?)(?:\s*(?:@|-|–|/)\s*|\s+)%s\s*$" % TIME, re.I)  # Home vs Away @ 21:00, / 21:00 or 21:00
 
 
@@ -565,7 +569,61 @@ def parse_wildrover(page, today):
     return items
 
 
-PARSERS = {"wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+SPANISH_MONTHS = {m: i + 1 for i, m in enumerate(
+    ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"])}
+SPANISH_DAYS = ["lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"]
+
+
+def parse_semana(page, today):
+    """The Irish Rover: "MARTES 29" or "VIERNES 1 de ENERO", then "Home v Away - 20:30" lines."""
+    items, current = [], None
+    for line in page_lines(page):
+        d = re.match(r"^(%s) (\d{1,2})(?: de ([a-z]+))?$" % "|".join(SPANISH_DAYS), norm(line))
+        if d:
+            mon = SPANISH_MONTHS.get(d.group(3) or "")
+            current = (guess_year(mon, int(d.group(2)), today) if mon else
+                       weekday_day("%s %s" % (WEEKDAY_NAMES[SPANISH_DAYS.index(d.group(1))], d.group(2)), today))
+            continue
+        m = LINE_B.match(line)
+        if m and current:
+            items.append((current, clean_time(m.group(3)), m.group(1), m.group(2), line))
+    return items
+
+
+def parse_mybar(page, today):
+    """My Bar: "Home VS Away", "29 DIC", "20:30", "My Bar" (the venue of its group that shows it)."""
+    lines, items = page_lines(page), []
+    for title, day, ko, venue in zip(lines, lines[1:], lines[2:], lines[3:]):
+        m = re.match(r"^(.+?)\s+vs\.?\s+(.+)$", title, re.I)
+        d = re.match(r"^(\d{1,2}) ([a-z]{3})[a-z]*$", norm(day))
+        mon = next((n for name, n in SPANISH_MONTHS.items() if d and name.startswith(d.group(2))), None)
+        if m and mon and re.match(r"^\d{1,2}:\d{2}$", ko):
+            when = guess_year(mon, int(d.group(1)), today)
+            if when:
+                items.append((when, clean_time(ko), m.group(1), m.group(2), "%s %s %s %s" % (title, day, ko, venue)))
+    return items
+
+
+def parse_blocks(page, today):
+    """Flaherty's: "Saturday 26th December", then "16.oo Premier League" (sometimes with letters o
+    for zeros) and one or more "Home v Away" lines that share that time."""
+    items, current, ko = [], None, None
+    for line in page_lines(page):
+        d = day_heading(line, today)
+        if d:
+            current, ko = d, None
+            continue
+        t = re.match(r"^(\d{1,2})[.:]([\do]{2})\b", line, re.I)
+        if t:
+            ko = "%02d:%s" % (int(t.group(1)), t.group(2).lower().replace("o", "0"))
+            continue
+        m = re.match(r"^(.+?)\s+vs?\.?\s+(.+)$", line, re.I)
+        if m and current and ko:
+            items.append((current, ko, m.group(1), m.group(2), line))
+    return items
+
+
+PARSERS = {"semana": parse_semana, "mybar": parse_mybar, "blocks": parse_blocks, "wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
@@ -604,7 +662,9 @@ def add_confirmed(txt, bar_id, keys):
     k = txt.find('"id": %s,' % json.dumps(bar_id, ensure_ascii=False))
     if k < 0:
         raise SystemExit("bar id not found in data/bars.json: " + bar_id)
-    s, e = txt.rfind("\n  {", 0, k), txt.find("\n  }", k)
+    # Some records are indented differently ("}" at the start of the line), so the closing brace is
+    # the first one after the id, whatever its indentation (records have no nested objects).
+    s, e = txt.rfind("{", 0, k), re.compile(r"\n *\}").search(txt, k).start()
     blk = txt[s:e]
     m = re.search(r'\n(\s*)"confirmedMatches": (\[[^\]]*\])', blk)
     if m:
