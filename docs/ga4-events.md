@@ -2,6 +2,8 @@
 
 Propiedad de GA4: flujo `Mnb` (`G-ZQZB8737SY`). Ningún evento lleva datos personales: los nombres son de locales, nunca de personas, y el email, el teléfono o el texto de los formularios no se envían. `?mab_internal=1` desactiva GA4 en ese navegador (usarlo en los dispositivos del equipo).
 
+GA4 solo se carga si la persona acepta las cookies (`consent.js`): quien rechaza o no responde no se cuenta, así que las cifras son menores que las visitas reales y no se comparan con las de antes del aviso.
+
 ## Eventos clave (los únicos que deben llevar la estrella en GA4)
 
 | Evento | Cuándo se envía | Parámetros | Archivo |

@@ -20,7 +20,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="favicon.png" type="image/png" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script src="/consent.js" defer></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -150,6 +150,7 @@
         <label>WhatsApp or email <span class="fb-opt">(only to confirm with you, never shown)</span> <input type="text" name="contact" required maxlength="120" autocomplete="email" /></label>
         <label>Matches you show <span class="fb-opt">(optional)</span> <textarea name="matches" rows="2" maxlength="500" placeholder="LaLiga, Champions League, Premier League this weekend…"></textarea></label>
         <div class="fb-actions"><button type="submit" class="fb-btn fb-btn-big">Confirm my matches</button> <a class="fb-btn fb-wa fb-btn-big" id="fb-wa" href="/api/whatsapp" target="_blank" rel="noopener">💬 Or send it on WhatsApp</a></div>
+        <p class="fb-muted" style="margin:12px 0 0;font-size:.85rem">We use these details only to check your venue and its matches. <a href="/legal#privacy">Privacy policy</a></p>
         <p class="fb-status" id="fb-quick-status" aria-live="polite"></p>
       </form>
     </div>
@@ -189,6 +190,7 @@
         <button type="submit" class="fb-btn">Log in / Sign up</button>
         <button type="button" class="fb-btn ghost" id="fb-forgot">Forgot your password?</button>
       </form>
+      <p class="fb-muted" style="margin:12px 0 0;font-size:.85rem">We use these details only to check your venue and its matches. <a href="/legal#privacy">Privacy policy</a></p>
       <p class="fb-status" id="fb-auth-status"></p>
     </div>
 
@@ -296,7 +298,7 @@
       <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
       <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
       <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
-      <p><a href="/legal">Legal notice, privacy and image credits</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
 
   <script src="/mab.js"></script>
