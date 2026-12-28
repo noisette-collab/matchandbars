@@ -2900,6 +2900,8 @@
   {
     "id": "spurs-la-greyhound",
     "name": "LA Spurs (The Greyhound)",
+    "venue": "la-the-greyhound-highland-park",
+    "venueName": "The Greyhound Bar & Grill",
     "city": "Los Angeles",
     "zone": "Highland Park",
     "address": "5570 N Figueroa St, Los Angeles, CA 90042 (The Greyhound Bar & Grill)",
@@ -21242,9 +21244,12 @@
     "maps": "https://maps.google.com/?q=The+Fox+and+Hounds+11100+Ventura+Blvd+Studio+City",
     "tags": ["football", "sports bar", "pub"],
     "bestFor": "Premier League and English cup matches",
-    "notes": "British pub in Studio City, home of Arsenal Los Angeles, that also shows other English football: Manchester City vs Bradford City (Carabao Cup quarter-final) on Tue 15 Dec 2026 at noon LA time.",
-    "notesEs": "Pub británico de Studio City, sede de Arsenal Los Angeles, que también pone otros partidos del fútbol inglés: Manchester City - Bradford City (cuartos de la Carabao Cup) el martes 15 de diciembre de 2026 a las 12:00, hora de Los Ángeles.",
-    "source": "Instagram flyer (The Fox and Hounds)",
+    "notes": "British pub in Studio City, home of Arsenal Los Angeles and Hollywood MCFC (Manchester City), that also shows other English football. Open daily noon-2 AM, and earlier on match days.",
+    "notesEs": "Pub británico de Studio City, sede de Arsenal Los Angeles y de Hollywood MCFC (Manchester City), que también pone otros partidos del fútbol inglés. Abre cada día de 12:00 a 2:00, y antes los días de partido.",
+    "source": "Instagram @thefoxandhounds; thefoxandhounds.net",
+    "phone": "+1 818-763-7837",
+    "instagram": "@thefoxandhounds",
+    "web": "https://www.thefoxandhounds.net",
     "isPena": false,
     "community": false,
     "confirmedMatches": ["2026-12-15|Manchester City|Bradford City"]
@@ -79107,6 +79112,182 @@
     "notesEs": "Pub y restaurante irlandés-americano en el centro de Steamboat Springs, con muchas pantallas y ambiente de partido en la temporada de fútbol americano, según la cámara de comercio local. Happy hour de fútbol americano en temporada: lunes y jueves desde las 18:00 hasta el cierre y todo el domingo. Abre a las 12:00 de lunes a viernes y a las 11:00 los fines de semana.",
     "source": "Instagram @oneils.tavern; oneilstavernandgrill.com; steamboatchamber.com; mapquest.com; wanderlog.com; OpenStreetMap",
     "isPena": false,
+    "community": false
+  },
+  {
+    "id": "la-the-thirsty-merchant",
+    "name": "The Thirsty Merchant",
+    "venue": "la-the-thirsty-merchant",
+    "venueName": "The Thirsty Merchant",
+    "city": "Los Angeles",
+    "zone": "Valley Village",
+    "address": "The Thirsty Merchant, 12430 Riverside Dr, Valley Village, Los Angeles, CA 91607",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 34.157536,
+    "lng": -118.403733,
+    "maps": "https://maps.google.com/?q=The+Thirsty+Merchant+12430+Riverside+Dr+Valley+Village",
+    "phone": "+1 818-821-1169",
+    "instagram": "@thirstymerchant",
+    "web": "https://www.thethirstymerchant.com",
+    "tags": [
+      "nfl",
+      "sports bar",
+      "pub"
+    ],
+    "bestFor": "Kansas City Chiefs and NFL games",
+    "notes": "Neighborhood bar in Valley Village with several TVs, an outdoor area, pool, darts and bocce. Home bar of the Kansas City Chiefs fans in Los Angeles. Opens at 9 AM on weekends; happy hour daily until 7 PM.",
+    "notesEs": "Bar de barrio en Valley Village con varias teles, zona exterior, billar, dardos y petanca. Es el bar de los seguidores de los Kansas City Chiefs en Los Ángeles. Los fines de semana abre a las 9:00; happy hour todos los días hasta las 19:00.",
+    "source": "Instagram @thirstymerchant; thethirstymerchant.com; lamag.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "chiefs-la-thirsty-merchant",
+    "name": "Chiefs Los Angeles (The Thirsty Merchant)",
+    "venue": "la-the-thirsty-merchant",
+    "venueName": "The Thirsty Merchant",
+    "city": "Los Angeles",
+    "zone": "Valley Village",
+    "address": "The Thirsty Merchant, 12430 Riverside Dr, Valley Village, Los Angeles, CA 91607",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 34.157536,
+    "lng": -118.403733,
+    "maps": "https://maps.google.com/?q=The+Thirsty+Merchant+12430+Riverside+Dr+Valley+Village",
+    "instagram": "@chiefsla",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Kansas City Chiefs games",
+    "notes": "Kansas City Chiefs fan club in Los Angeles. They watch the games at The Thirsty Merchant, with a raffle at halftime.",
+    "notesEs": "Club de fans de los Kansas City Chiefs en Los Ángeles. Ven los partidos en The Thirsty Merchant, con sorteo en el descanso.",
+    "source": "lamag.com (Sep 2026); 2ndhomesports.com (Feb 2026); watchpartyradar.com",
+    "isPena": true,
+    "team": "Kansas City Chiefs",
+    "community": false
+  },
+  {
+    "id": "santa-monica-brew-works",
+    "name": "Santa Monica Brew Works",
+    "venue": "santa-monica-brew-works",
+    "venueName": "Santa Monica Brew Works",
+    "city": "Santa Monica",
+    "zone": "Mid-City",
+    "address": "1920 Colorado Ave, Suite C, Santa Monica, CA 90404",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 34.025485,
+    "lng": -118.476763,
+    "maps": "https://maps.google.com/?q=Santa+Monica+Brew+Works+1920+Colorado+Ave+Santa+Monica",
+    "phone": "+1 310-828-7629",
+    "instagram": "@santamonicabrewworks",
+    "web": "https://santamonicabrewworks.com",
+    "tags": [
+      "nfl",
+      "football",
+      "brewery"
+    ],
+    "bestFor": "Big games on an outdoor LED screen",
+    "notes": "Craft brewery with Emmy Squared pizza and an outdoor LED video wall installed in April 2026 for the World Cup, also meant for the NFL, college football, Lakers and Dodgers games. Football happy hour on Sundays after 5 PM and all day Monday. Open daily from noon.",
+    "notesEs": "Cervecería artesana con pizza de Emmy Squared y una pantalla LED gigante al aire libre, instalada en abril de 2026 para el Mundial y pensada también para la NFL, el fútbol americano universitario, los Lakers y los Dodgers. Happy hour de fútbol americano los domingos desde las 17:00 y todo el lunes. Abre cada día a las 12:00.",
+    "source": "Instagram @santamonicabrewworks; santamonicabrewworks.com; smdp.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "la-the-oaks-tavern",
+    "name": "The Oaks Tavern",
+    "venue": "la-the-oaks-tavern",
+    "venueName": "The Oaks Tavern",
+    "city": "Los Angeles",
+    "zone": "Sherman Oaks",
+    "address": "The Oaks Tavern, 13625 Moorpark St, Sherman Oaks, Los Angeles, CA 91423",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 34.150434,
+    "lng": -118.430068,
+    "maps": "https://maps.google.com/?q=The+Oaks+Tavern+13625+Moorpark+St+Sherman+Oaks",
+    "phone": "+1 818-789-0401",
+    "instagram": "@theoakstavern",
+    "web": "https://theoakstavern.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Philadelphia Eagles games",
+    "notes": "Sherman Oaks tavern with TVs on every wall and karaoke every night. On NFL Sundays it is Eagles only: it opens 30 minutes before kickoff for every Philadelphia Eagles game. It also opened early for the 2026 World Cup.",
+    "notesEs": "Taberna de Sherman Oaks con teles en todas las paredes y karaoke cada noche. Los domingos de NFL son solo para los Eagles: abre 30 minutos antes de cada partido de los Philadelphia Eagles. También abrió antes de hora para el Mundial 2026.",
+    "source": "Instagram @theoakstavern; theoakstavern.com; theinfatuation.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|San Francisco 49ers|Philadelphia Eagles"
+    ]
+  },
+  {
+    "id": "mancity-hollywood-fox-and-hounds",
+    "name": "Hollywood MCFC (The Fox and Hounds)",
+    "venue": "la-the-fox-and-hounds-studio-city",
+    "venueName": "The Fox and Hounds",
+    "city": "Los Angeles",
+    "zone": "Studio City",
+    "address": "The Fox and Hounds, 11100 Ventura Blvd, Studio City, Los Angeles, CA 91604",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.14111,
+    "lng": -118.37218,
+    "maps": "https://maps.google.com/?q=The+Fox+and+Hounds+11100+Ventura+Blvd+Studio+City",
+    "instagram": "@hollywoodmcfc",
+    "web": "https://bsky.app/profile/hollywoodmcfc.bsky.social",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Official Manchester City supporters club in Los Angeles. They show City matches at The Fox and Hounds, including the 4:30 AM kickoffs.",
+    "notesEs": "Peña oficial del Manchester City en Los Ángeles. Ven los partidos del City en The Fox and Hounds, también los que empiezan a las 4:30 de la mañana.",
+    "source": "Bluesky @hollywoodmcfc.bsky.social; sports.yahoo.com (Jun 2025)",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false
+  },
+  {
+    "id": "eagles-la-greyhound",
+    "name": "Swoop City LA (The Greyhound)",
+    "venue": "la-the-greyhound-highland-park",
+    "venueName": "The Greyhound Bar & Grill",
+    "city": "Los Angeles",
+    "zone": "Highland Park",
+    "address": "5570 N Figueroa St, Los Angeles, CA 90042 (The Greyhound Bar & Grill)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 34.10881,
+    "lng": -118.194,
+    "maps": "https://maps.google.com/?q=The+Greyhound+Bar+Grill+5570+N+Figueroa+St+Los+Angeles",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Philadelphia Eagles games",
+    "notes": "Swoop City LA, the Philadelphia Eagles supporters club in Los Angeles. They watch the games at The Greyhound in Highland Park, with burgers and wings.",
+    "notesEs": "Swoop City LA, club de fans de los Philadelphia Eagles en Los Ángeles. Ven los partidos en The Greyhound, en Highland Park, con hamburguesas y alitas.",
+    "source": "lamag.com (Sep 2026)",
+    "isPena": true,
+    "team": "Philadelphia Eagles",
     "community": false
   }
 ]
