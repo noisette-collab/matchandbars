@@ -201,6 +201,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Paris",
+    "page": "tottenham-vs-brighton-in-paris.html",
+    "venues": 4,
+    "confirmed": 4,
+    "noindex": true
+  },
+  {
     "match": "2026-12-29|Hull|Leeds",
     "home": "Hull",
     "away": "Leeds",
@@ -313,23 +330,6 @@
     "date": "2026-12-29",
     "time": "19:30",
     "competition": "Premier League",
-    "city": "Paris",
-    "page": "tottenham-vs-brighton-in-paris.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Tottenham|Brighton",
-    "home": "Tottenham",
-    "away": "Brighton",
-    "teams": [
-      "Tottenham",
-      "Brighton"
-    ],
-    "date": "2026-12-29",
-    "time": "19:30",
-    "competition": "Premier League",
     "city": "Toulouse",
     "page": "tottenham-vs-brighton-in-toulouse.html",
     "venues": 3,
@@ -402,6 +402,23 @@
     "page": "hull-vs-leeds-in-nashville.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Hull|Leeds",
+    "home": "Hull",
+    "away": "Leeds",
+    "teams": [
+      "Hull",
+      "Leeds United"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Paris",
+    "page": "hull-vs-leeds-in-paris.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -541,6 +558,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Portland",
+    "page": "tottenham-vs-brighton-in-portland.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
     "match": "2026-12-29|Everton|Manchester City",
     "home": "Everton",
     "away": "Manchester City",
@@ -569,8 +603,8 @@
     "competition": "Premier League",
     "city": "Paris",
     "page": "everton-vs-manchester-city-in-paris.html",
-    "venues": 8,
-    "confirmed": 4
+    "venues": 9,
+    "confirmed": 5
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -663,6 +697,40 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
+    "city": "Los Angeles",
+    "page": "everton-vs-manchester-city-in-los-angeles.html",
+    "venues": 4,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Manchester",
+    "page": "everton-vs-manchester-city-in-manchester.html",
+    "venues": 4,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
     "city": "Philadelphia",
     "page": "everton-vs-manchester-city-in-philadelphia.html",
     "venues": 4,
@@ -718,40 +786,6 @@
     "page": "everton-vs-manchester-city-in-glasgow.html",
     "venues": 3,
     "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Everton|Manchester City",
-    "home": "Everton",
-    "away": "Manchester City",
-    "teams": [
-      "Everton",
-      "Manchester City"
-    ],
-    "date": "2026-12-29",
-    "time": "20:15",
-    "competition": "Premier League",
-    "city": "Los Angeles",
-    "page": "everton-vs-manchester-city-in-los-angeles.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Everton|Manchester City",
-    "home": "Everton",
-    "away": "Manchester City",
-    "teams": [
-      "Everton",
-      "Manchester City"
-    ],
-    "date": "2026-12-29",
-    "time": "20:15",
-    "competition": "Premier League",
-    "city": "Manchester",
-    "page": "everton-vs-manchester-city-in-manchester.html",
-    "venues": 3,
-    "confirmed": 0,
     "noindex": true
   },
   {
@@ -1269,11 +1303,10 @@
     "date": "2026-12-30",
     "time": "19:30",
     "competition": "Premier League",
-    "city": "New York",
-    "page": "fulham-vs-arsenal-in-new-york.html",
-    "venues": 4,
-    "confirmed": 3,
-    "noindex": true
+    "city": "Paris",
+    "page": "fulham-vs-arsenal-in-paris.html",
+    "venues": 5,
+    "confirmed": 4
   },
   {
     "match": "2026-12-30|Fulham|Arsenal",
@@ -1286,8 +1319,8 @@
     "date": "2026-12-30",
     "time": "19:30",
     "competition": "Premier League",
-    "city": "Paris",
-    "page": "fulham-vs-arsenal-in-paris.html",
+    "city": "New York",
+    "page": "fulham-vs-arsenal-in-new-york.html",
     "venues": 4,
     "confirmed": 3,
     "noindex": true
@@ -1374,7 +1407,7 @@
     "city": "Houston",
     "page": "fulham-vs-arsenal-in-houston.html",
     "venues": 3,
-    "confirmed": 1,
+    "confirmed": 2,
     "noindex": true
   },
   {
