@@ -43,9 +43,9 @@
   const CITY_ES = {
     "Addis Ababa": "Adís Abeba", Amsterdam: "Ámsterdam", Antwerp: "Amberes", Athens: "Atenas", Avignon: "Aviñón", Basel: "Basilea", Bayonne: "Bayona", Bergamo: "Bérgamo", Berlin: "Berlín", Bern: "Berna", Bologna: "Bolonia", Bordeaux: "Burdeos", Bruges: "Brujas", Brussels: "Bruselas", Cairo: "El Cairo", "Cape Town": "Ciudad del Cabo",
     Cologne: "Colonia", Copenhagen: "Copenhague", Dublin: "Dublín", Edinburgh: "Edimburgo", Florence: "Florencia", Frankfurt: "Fráncfort", Freiburg: "Friburgo de Brisgovia", Fribourg: "Friburgo", Geneva: "Ginebra", Genoa: "Génova", Ghent: "Gante",
-    Hamburg: "Hamburgo", Johannesburg: "Johannesburgo", Koblenz: "Coblenza", "Kraków": "Cracovia", Lausanne: "Lausana", Leuven: "Lovaina", "Liège": "Lieja", Lisbon: "Lisboa", Luxembourg: "Luxemburgo", London: "Londres", Lucerne: "Lucerna", Marseille: "Marsella", "Mexico City": "Ciudad de México",
+    Hamburg: "Hamburgo", Johannesburg: "Johannesburgo", Koblenz: "Coblenza", "Kraków": "Cracovia", Lausanne: "Lausana", Leuven: "Lovaina", "Liège": "Lieja", Lisbon: "Lisboa", Ljubljana: "Liubliana", Luxembourg: "Luxemburgo", London: "Londres", Lucerne: "Lucerna", Marseille: "Marsella", "Mexico City": "Ciudad de México",
     Milan: "Milán", Modena: "Módena", Munich: "Múnich", Naples: "Nápoles", "New York": "Nueva York", Nice: "Niza", "Nîmes": "Nimes", Nuremberg: "Núremberg",
-    Paris: "París", Perpignan: "Perpiñán", Philadelphia: "Filadelfia", Rome: "Roma", Seoul: "Seúl", Singapore: "Singapur", "St. Gallen": "San Galo", Stockholm: "Estocolmo", Strasbourg: "Estrasburgo", "The Hague": "La Haya",
+    Paris: "París", Perpignan: "Perpiñán", Philadelphia: "Filadelfia", "Plzeň": "Pilsen", Prague: "Praga", Rome: "Roma", Seoul: "Seúl", Singapore: "Singapur", "St. Gallen": "San Galo", Stockholm: "Estocolmo", Strasbourg: "Estrasburgo", "The Hague": "La Haya",
     Sydney: "Sídney", Tokyo: "Tokio", Tunis: "Túnez", Turin: "Turín", Venice: "Venecia", Vienna: "Viena", Warsaw: "Varsovia", "Wrocław": "Breslavia", Zurich: "Zúrich"
   };
   const cityName = (c) => LANG === "es" ? (CITY_ES[c] || c) : c;
