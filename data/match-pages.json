@@ -68,6 +68,57 @@
     "noindex": true
   },
   {
+    "match": "2026-12-29|Hull|Leeds",
+    "home": "Hull",
+    "away": "Leeds",
+    "teams": [
+      "Hull",
+      "Leeds United"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "hull-vs-leeds-in-london.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "tottenham-vs-brighton-in-london.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Hull|Leeds",
+    "home": "Hull",
+    "away": "Leeds",
+    "teams": [
+      "Hull",
+      "Leeds United"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Denver",
+    "page": "hull-vs-leeds-in-denver.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
     "match": "2026-12-29|Everton|Manchester City",
     "home": "Everton",
     "away": "Manchester City",
@@ -80,8 +131,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "everton-vs-manchester-city-in-london.html",
-    "venues": 11,
-    "confirmed": 9
+    "venues": 14,
+    "confirmed": 12
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -333,6 +384,23 @@
     "page": "everton-vs-manchester-city-in-berlin.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Bristol",
+    "page": "everton-vs-manchester-city-in-bristol.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -654,6 +722,835 @@
     "competition": "Premier League",
     "city": "Washington",
     "page": "everton-vs-manchester-city-in-washington.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "fulham-vs-arsenal-in-london.html",
+    "venues": 8,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Chicago",
+    "page": "fulham-vs-arsenal-in-chicago.html",
+    "venues": 3,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Coventry|Brentford",
+    "home": "Coventry",
+    "away": "Brentford",
+    "teams": [
+      "Coventry",
+      "Brentford"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "coventry-vs-brentford-in-london.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Crystal Palace|Bournemouth",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "teams": [
+      "Crystal Palace",
+      "Bournemouth"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "crystal-palace-vs-bournemouth-in-london.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Manchester United|Sunderland",
+    "home": "Manchester United",
+    "away": "Sunderland",
+    "teams": [
+      "Manchester United",
+      "Sunderland"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "manchester-united-vs-sunderland-in-london.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Newcastle|Nottingham Forest",
+    "home": "Newcastle",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Newcastle",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "newcastle-vs-nottingham-forest-in-london.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Atlanta",
+    "page": "fulham-vs-arsenal-in-atlanta.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Austin",
+    "page": "fulham-vs-arsenal-in-austin.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Baghdad",
+    "page": "fulham-vs-arsenal-in-baghdad.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Belgrade",
+    "page": "fulham-vs-arsenal-in-belgrade.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Boston",
+    "page": "fulham-vs-arsenal-in-boston.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Charlotte",
+    "page": "fulham-vs-arsenal-in-charlotte.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Houston",
+    "page": "fulham-vs-arsenal-in-houston.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Los Angeles",
+    "page": "fulham-vs-arsenal-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Portland",
+    "page": "fulham-vs-arsenal-in-portland.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Seattle",
+    "page": "fulham-vs-arsenal-in-seattle.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "aston-villa-vs-liverpool-in-london.html",
+    "venues": 6,
+    "confirmed": 3
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Liverpool",
+    "page": "aston-villa-vs-liverpool-in-liverpool.html",
+    "venues": 5,
+    "confirmed": 0
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "aston-villa-vs-liverpool-in-new-york.html",
+    "venues": 4,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Paris",
+    "page": "aston-villa-vs-liverpool-in-paris.html",
+    "venues": 4,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Washington",
+    "page": "aston-villa-vs-liverpool-in-washington.html",
+    "venues": 3,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Ipswich|Chelsea",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "teams": [
+      "Ipswich",
+      "Chelsea"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "ipswich-vs-chelsea-in-london.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "aston-villa-vs-liverpool-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Berlin",
+    "page": "aston-villa-vs-liverpool-in-berlin.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Cape Town",
+    "page": "aston-villa-vs-liverpool-in-cape-town.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Columbus",
+    "page": "aston-villa-vs-liverpool-in-columbus.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Lagos",
+    "page": "aston-villa-vs-liverpool-in-lagos.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Philadelphia",
+    "page": "aston-villa-vs-liverpool-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Rome",
+    "page": "aston-villa-vs-liverpool-in-rome.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Ipswich|Chelsea",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "teams": [
+      "Ipswich",
+      "Chelsea"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Las Vegas",
+    "page": "ipswich-vs-chelsea-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Liverpool",
+    "page": "leeds-vs-everton-in-liverpool.html",
+    "venues": 5,
+    "confirmed": 0
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "leeds-vs-everton-in-london.html",
+    "venues": 4,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Paris",
+    "page": "leeds-vs-everton-in-paris.html",
+    "venues": 3,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Vienna",
+    "page": "leeds-vs-everton-in-vienna.html",
+    "venues": 3,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Bangkok",
+    "page": "leeds-vs-everton-in-bangkok.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "leeds-vs-everton-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Berlin",
+    "page": "leeds-vs-everton-in-berlin.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Bordeaux",
+    "page": "leeds-vs-everton-in-bordeaux.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Bristol",
+    "page": "leeds-vs-everton-in-bristol.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Cape Town",
+    "page": "leeds-vs-everton-in-cape-town.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Chicago",
+    "page": "leeds-vs-everton-in-chicago.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Denver",
+    "page": "leeds-vs-everton-in-denver.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Johannesburg",
+    "page": "leeds-vs-everton-in-johannesburg.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "leeds-vs-everton-in-new-york.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Rome",
+    "page": "leeds-vs-everton-in-rome.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "San Francisco",
+    "page": "leeds-vs-everton-in-san-francisco.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Sydney",
+    "page": "leeds-vs-everton-in-sydney.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Toronto",
+    "page": "leeds-vs-everton-in-toronto.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Washington",
+    "page": "leeds-vs-everton-in-washington.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true
