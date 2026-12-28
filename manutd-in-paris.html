@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="icon" href="favicon.png" type="image/png" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script src="/consent.js" defer></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -39,41 +39,126 @@
         <a href="/fixtures">Fixtures</a>
         <div class="team-drop">
           <button type="button" class="team-btn">Cities ▾</button>
-          <div class="team-menu">
-            <a href="/barcelona">Barcelona</a>
-            <a href="/london">London</a>
-            <a href="/new-york">New York</a>
-            <a href="/paris">Paris</a>
-            <a href="/madrid">Madrid</a>
-            <a href="/dublin">Dublin</a>
-            <a href="/berlin">Berlin</a>
-            <a href="/rome">Rome</a>
-            <a href="/amsterdam">Amsterdam</a>
-            <a href="/munich">Munich</a>
-            <a href="/lisbon">Lisbon</a>
-            <a href="/liverpool-city">Liverpool</a>
-            <a href="/manchester">Manchester</a>
-            <a href="/milan">Milan</a>
-            <a href="/zurich">Zurich</a>
-            <a href="/bilbao">Bilbao</a>
-            <a href="/brussels">Brussels</a>
-          </div>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/athens">Athens</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/benidorm">Benidorm</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/budapest">Budapest</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cluj-napoca">Cluj-Napoca</a>
+                <a href="/copenhagen">Copenhagen</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/galway">Galway</a>
+                <a href="/istanbul">Istanbul</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/ljubljana">Ljubljana</a>
+                <a href="/london">London</a>
+                <a href="/luxembourg">Luxembourg</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/oslo">Oslo</a>
+                <a href="/paris">Paris</a>
+                <a href="/prague">Prague</a>
+                <a href="/rome">Rome</a>
+                <a href="/stockholm">Stockholm</a>
+                <a href="/tampere">Tampere</a>
+                <a href="/tilburg">Tilburg</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/boston">Boston</a>
+                <a href="/charlotte">Charlotte</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/new-york">New York</a>
+                <a href="/philadelphia">Philadelphia</a>
+                <a href="/pittsburgh">Pittsburgh</a>
+                <a href="/providence">Providence</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
         </div>
         <div class="team-drop">
           <button type="button" class="team-btn">Your team ▾</button>
-          <div class="team-menu">
-            <a href="/barca">Barça</a>
-            <a href="/atletico">Atlético Madrid</a>
-            <a href="/realmadrid">Real Madrid</a>
-            <a href="/boca">Boca Juniors</a>
-            <a href="/river">River Plate</a>
-            <a href="/liverpool">Liverpool</a>
-            <a href="/everton">Everton</a>
-            <a href="/manutd">Manchester United</a>
-            <a href="/manchester-city">Manchester City</a>
-            <a href="/bayern">Bayern</a>
-            <a href="/arsenal">Arsenal</a>
-          </div>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
         </div>
         <div class="langs" aria-label="Language"><a href="/manutd-in-paris" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es?city=Paris&amp;team=Manchester%20United" hreflang="es" lang="es">ES</a></div>
       </nav>
@@ -99,13 +184,6 @@
     </div>
     <div class="section-head"><h2>Sports bars near the Manchester United clubs in Paris</h2><p>8 of 45</p></div>
     <div class="grid">
-    <article class="card mab-card st-blue" data-venue="paris-halls-beer-tavern">
-      <div class="mab-head"><h3>Hall&#x27;s Beer Tavern</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
-      <p class="meta"><strong>1er arrondissement</strong> · 68 Rue Saint-Denis, 75001 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=Hall%27s+Beer+Tavern+68+Rue+Saint-Denis%2C+75001+Paris" target="_blank" rel="noopener">📍 Map</a></p>
-      <div class="tags"><span class="tag">Football</span></div>
-      <p class="mab-ig"><a href="https://www.hallsbeertavern.fr/" target="_blank" rel="noopener">🌐 Website</a></p>
-      <p class="mab-claim"><a href="/for-bars?venue=paris-halls-beer-tavern">Run this venue? Confirm your matches →</a></p>
-    </article>
     <article class="card mab-card st-blue" data-venue="paris-the-bombardier">
       <div class="mab-head"><h3>The Bombardier</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
       <p class="meta"><strong>5e arrondissement</strong> · 2 Place du Panthéon · <a class="mab-maplink" href="https://maps.google.com/?q=The+Bombardier+2+Place+du+Panthéon+Paris" target="_blank" rel="noopener">📍 Map</a></p>
@@ -120,15 +198,6 @@
       <p class="meta"><strong>18e arrondissement</strong> · 118 Boulevard de Clichy, 75018 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=The+Harp+Bar+118+Boulevard+de+Clichy%2C+75018+Paris" target="_blank" rel="noopener">📍 Map</a></p>
       <div class="tags"><span class="tag">Football</span></div>
       <p class="mab-claim"><a href="/for-bars?venue=paris-the-harp-bar">Run this venue? Confirm your matches →</a></p>
-    </article>
-    <article class="card mab-card st-blue" data-venue="paris-belushi-s-canal">
-      <div class="mab-head"><h3>Belushi&#x27;s Paris Canal</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
-      <p class="meta"><strong>19e arrondissement</strong> · 159 Rue de Crimée, 75019 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=Belushi&#x27;s+Paris+Canal+159+Rue+de+Crimée+75019+Paris" target="_blank" rel="noopener">📍 Map</a></p>
-      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><span class="tag">Football</span><span class="tag">Rugby</span></div>
-      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/atletico">Belushi&#x27;s Canal Bar (Atlético Madrid)</a></p>
-      <p class="mab-note">Official meeting point of Peña Rojiblanca Francesa in Paris.</p>
-      <p class="mab-ig"><a href="https://www.belushis.com" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/belushis_pariscanal/" target="_blank" rel="noopener">@belushis_pariscanal</a></p>
-      <p class="mab-claim"><a href="/for-bars?venue=paris-belushi-s-canal">Run this venue? Confirm your matches →</a></p>
     </article>
     <article class="card mab-card st-blue" data-venue="par-highlander">
       <div class="mab-head"><h3>The Highlander</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
@@ -158,36 +227,51 @@
       <p class="mab-ig"><a href="https://www.pubsaintgermain.com/" target="_blank" rel="noopener">🌐 Website</a></p>
       <p class="mab-claim"><a href="/for-bars?venue=paris-pub-st-germain">Run this venue? Confirm your matches →</a></p>
     </article>
+    <article class="card mab-card st-blue" data-venue="paris-oculto">
+      <div class="mab-head"><h3>Oculto</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta"><strong>4e arrondissement</strong> · 27 Rue Quincampoix, 75004 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=Oculto+27+Rue+Quincampoix%2C+75004+Paris" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-ig"><a href="https://www.ocultoparis.fr/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=paris-oculto">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="paris-mcbrides-irish-pub">
+      <div class="mab-head"><h3>McBride&#x27;s Irish Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta"><strong>1er arrondissement</strong> · 54 Rue Saint-Denis, 75001 Paris · <a class="mab-maplink" href="https://maps.google.com/?q=McBride%27s+Irish+Pub+54+Rue+Saint-Denis%2C+75001+Paris" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-ig"><a href="https://www.corcoransirishpubs.fr/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=paris-mcbrides-irish-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
     </div>
     <p><a href="/paris">See all 45 sports bars in Paris</a></p>
     <p class="other-fans">Other fans in Paris: <a href="/atletico-in-paris">Atlético de Madrid</a> · <a href="/liverpool-in-paris">Liverpool FC</a> · <a href="/everton-in-paris">Everton</a></p>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Manchester United supporters clubs in Paris", "numberOfItems": 8, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Hall's Beer Tavern", "address": {"@type": "PostalAddress", "streetAddress": "68 Rue Saint-Denis, 75001 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.86164, "longitude": 2.34918}, "url": "https://www.hallsbeertavern.fr/", "hasMap": "https://maps.google.com/?q=Hall%27s+Beer+Tavern+68+Rue+Saint-Denis%2C+75001+Paris", "event": [{"@type": "SportsEvent", "name": "Crystal Palace vs Arsenal", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Hall's Beer Tavern", "address": {"@type": "PostalAddress", "streetAddress": "68 Rue Saint-Denis, 75001 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Crystal Palace"}, "awayTeam": {"@type": "SportsTeam", "name": "Arsenal"}}, {"@type": "SportsEvent", "name": "Manchester United vs Nottingham Forest", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Hall's Beer Tavern", "address": {"@type": "PostalAddress", "streetAddress": "68 Rue Saint-Denis, 75001 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Manchester United"}, "awayTeam": {"@type": "SportsTeam", "name": "Nottingham Forest"}}, {"@type": "SportsEvent", "name": "Racing 92 vs Stade Français", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Hall's Beer Tavern", "address": {"@type": "PostalAddress", "streetAddress": "68 Rue Saint-Denis, 75001 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Racing 92"}, "awayTeam": {"@type": "SportsTeam", "name": "Stade Français"}}, {"@type": "SportsEvent", "name": "Stade Toulousain vs RC Toulon", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Hall's Beer Tavern", "address": {"@type": "PostalAddress", "streetAddress": "68 Rue Saint-Denis, 75001 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Stade Toulousain"}, "awayTeam": {"@type": "SportsTeam", "name": "RC Toulon"}}, {"@type": "SportsEvent", "name": "Everton vs Manchester City", "startDate": "2026-12-29", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Hall's Beer Tavern", "address": {"@type": "PostalAddress", "streetAddress": "68 Rue Saint-Denis, 75001 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Everton"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}]}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.84686, "longitude": 2.3477}, "url": "https://www.bombardierpub.fr/", "hasMap": "https://maps.google.com/?q=The+Bombardier+2+Place+du+Panthéon+Paris", "event": [{"@type": "SportsEvent", "name": "Coventry vs Chelsea", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Coventry"}, "awayTeam": {"@type": "SportsTeam", "name": "Chelsea"}}, {"@type": "SportsEvent", "name": "Crystal Palace vs Arsenal", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Crystal Palace"}, "awayTeam": {"@type": "SportsTeam", "name": "Arsenal"}}, {"@type": "SportsEvent", "name": "Exeter Chiefs vs Saracens", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Exeter Chiefs"}, "awayTeam": {"@type": "SportsTeam", "name": "Saracens"}}, {"@type": "SportsEvent", "name": "Kansas City Chiefs vs San Francisco 49ers", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Kansas City Chiefs"}, "awayTeam": {"@type": "SportsTeam", "name": "San Francisco 49ers"}}, {"@type": "SportsEvent", "name": "Manchester United vs Nottingham Forest", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Manchester United"}, "awayTeam": {"@type": "SportsTeam", "name": "Nottingham Forest"}}, {"@type": "SportsEvent", "name": "Racing 92 vs Stade Français", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Racing 92"}, "awayTeam": {"@type": "SportsTeam", "name": "Stade Français"}}]}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.88455, "longitude": 2.33032}, "hasMap": "https://maps.google.com/?q=The+Harp+Bar+118+Boulevard+de+Clichy%2C+75018+Paris", "event": [{"@type": "SportsEvent", "name": "Castres vs Bordeaux-Bègles", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Castres"}, "awayTeam": {"@type": "SportsTeam", "name": "Bordeaux-Bègles"}}, {"@type": "SportsEvent", "name": "Coventry vs Chelsea", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Coventry"}, "awayTeam": {"@type": "SportsTeam", "name": "Chelsea"}}, {"@type": "SportsEvent", "name": "Crystal Palace vs Arsenal", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Crystal Palace"}, "awayTeam": {"@type": "SportsTeam", "name": "Arsenal"}}, {"@type": "SportsEvent", "name": "Manchester United vs Nottingham Forest", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Manchester United"}, "awayTeam": {"@type": "SportsTeam", "name": "Nottingham Forest"}}, {"@type": "SportsEvent", "name": "Montpellier vs Bayonne", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Montpellier"}, "awayTeam": {"@type": "SportsTeam", "name": "Bayonne"}}, {"@type": "SportsEvent", "name": "Munster vs Leinster", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Munster"}, "awayTeam": {"@type": "SportsTeam", "name": "Leinster"}}, {"@type": "SportsEvent", "name": "Pau vs Clermont", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Pau"}, "awayTeam": {"@type": "SportsTeam", "name": "Clermont"}}, {"@type": "SportsEvent", "name": "Perpignan vs Lyon OU", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Perpignan"}, "awayTeam": {"@type": "SportsTeam", "name": "Lyon OU"}}, {"@type": "SportsEvent", "name": "Racing 92 vs Stade Français", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Racing 92"}, "awayTeam": {"@type": "SportsTeam", "name": "Stade Français"}}, {"@type": "SportsEvent", "name": "Vannes vs La Rochelle", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Vannes"}, "awayTeam": {"@type": "SportsTeam", "name": "La Rochelle"}}]}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Belushi's Paris Canal", "address": {"@type": "PostalAddress", "streetAddress": "159 Rue de Crimée, 75019 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.88859, "longitude": 2.37896}, "url": "https://www.belushis.com", "hasMap": "https://maps.google.com/?q=Belushi's+Paris+Canal+159+Rue+de+Crimée+75019+Paris", "sameAs": "https://www.instagram.com/belushis_pariscanal/", "event": [{"@type": "SportsEvent", "name": "Coventry vs Chelsea", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Belushi's Paris Canal", "address": {"@type": "PostalAddress", "streetAddress": "159 Rue de Crimée, 75019 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Coventry"}, "awayTeam": {"@type": "SportsTeam", "name": "Chelsea"}}, {"@type": "SportsEvent", "name": "Crystal Palace vs Arsenal", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Belushi's Paris Canal", "address": {"@type": "PostalAddress", "streetAddress": "159 Rue de Crimée, 75019 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Crystal Palace"}, "awayTeam": {"@type": "SportsTeam", "name": "Arsenal"}}, {"@type": "SportsEvent", "name": "Manchester United vs Nottingham Forest", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Belushi's Paris Canal", "address": {"@type": "PostalAddress", "streetAddress": "159 Rue de Crimée, 75019 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Manchester United"}, "awayTeam": {"@type": "SportsTeam", "name": "Nottingham Forest"}}, {"@type": "SportsEvent", "name": "Pau vs Clermont", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Belushi's Paris Canal", "address": {"@type": "PostalAddress", "streetAddress": "159 Rue de Crimée, 75019 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Pau"}, "awayTeam": {"@type": "SportsTeam", "name": "Clermont"}}, {"@type": "SportsEvent", "name": "Racing 92 vs Stade Français", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Belushi's Paris Canal", "address": {"@type": "PostalAddress", "streetAddress": "159 Rue de Crimée, 75019 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Racing 92"}, "awayTeam": {"@type": "SportsTeam", "name": "Stade Français"}}, {"@type": "SportsEvent", "name": "Stade Toulousain vs RC Toulon", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Belushi's Paris Canal", "address": {"@type": "PostalAddress", "streetAddress": "159 Rue de Crimée, 75019 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Stade Toulousain"}, "awayTeam": {"@type": "SportsTeam", "name": "RC Toulon"}}]}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "The Highlander", "address": {"@type": "PostalAddress", "streetAddress": "8 Rue de Nevers", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85598, "longitude": 2.33977}, "hasMap": "https://maps.google.com/?q=The+Highlander+8+Rue+de+Nevers+Paris"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Rosie's Smokehouse BBQ", "address": {"@type": "PostalAddress", "streetAddress": "13 Rue de la Huchette, 75005 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85286, "longitude": 2.34594}, "url": "https://rosies-smokehouse.eatbu.com/", "hasMap": "https://maps.google.com/?q=Rosie%27s+Smokehouse+BBQ+13+Rue+de+la+Huchette%2C+75005+Paris"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Café Oz Châtelet (Atlético fans Paris)", "address": {"@type": "PostalAddress", "streetAddress": "18 Rue Saint-Denis, 75001 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85936, "longitude": 2.34796}, "hasMap": "https://maps.google.com/?q=18+Rue+Saint-Denis+75001+Paris"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Pub St Germain", "address": {"@type": "PostalAddress", "streetAddress": "17 Rue de l'Ancienne Comédie, 75006 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85282, "longitude": 2.33882}, "url": "https://www.pubsaintgermain.com/", "hasMap": "https://maps.google.com/?q=Pub+St+Germain+17+Rue+de+l%27Ancienne+Com%C3%A9die%2C+75006+Paris"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Manchester United supporters clubs in Paris", "numberOfItems": 8, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.84686, "longitude": 2.3477}, "url": "https://www.bombardierpub.fr/", "hasMap": "https://maps.google.com/?q=The+Bombardier+2+Place+du+Panthéon+Paris", "event": [{"@type": "SportsEvent", "name": "Harlequins vs Northampton Saints", "startDate": "2026-12-28", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Harlequins"}, "awayTeam": {"@type": "SportsTeam", "name": "Northampton Saints"}}, {"@type": "SportsEvent", "name": "Everton vs Manchester City", "startDate": "2026-12-29", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Everton"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Tottenham vs Brighton", "startDate": "2026-12-29", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Tottenham"}, "awayTeam": {"@type": "SportsTeam", "name": "Brighton"}}, {"@type": "SportsEvent", "name": "Fulham vs Arsenal", "startDate": "2026-12-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Fulham"}, "awayTeam": {"@type": "SportsTeam", "name": "Arsenal"}}, {"@type": "SportsEvent", "name": "Ipswich vs Chelsea", "startDate": "2026-12-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Ipswich"}, "awayTeam": {"@type": "SportsTeam", "name": "Chelsea"}}, {"@type": "SportsEvent", "name": "Manchester United vs Sunderland", "startDate": "2026-12-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Bombardier", "address": {"@type": "PostalAddress", "streetAddress": "2 Place du Panthéon", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Manchester United"}, "awayTeam": {"@type": "SportsTeam", "name": "Sunderland"}}]}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.88455, "longitude": 2.33032}, "hasMap": "https://maps.google.com/?q=The+Harp+Bar+118+Boulevard+de+Clichy%2C+75018+Paris", "event": [{"@type": "SportsEvent", "name": "Everton vs Manchester City", "startDate": "2026-12-29", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Everton"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Tottenham vs Brighton", "startDate": "2026-12-29", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Tottenham"}, "awayTeam": {"@type": "SportsTeam", "name": "Brighton"}}, {"@type": "SportsEvent", "name": "Fulham vs Arsenal", "startDate": "2026-12-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Fulham"}, "awayTeam": {"@type": "SportsTeam", "name": "Arsenal"}}, {"@type": "SportsEvent", "name": "Manchester United vs Sunderland", "startDate": "2026-12-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "The Harp Bar", "address": {"@type": "PostalAddress", "streetAddress": "118 Boulevard de Clichy, 75018 Paris", "addressLocality": "Paris"}}, "homeTeam": {"@type": "SportsTeam", "name": "Manchester United"}, "awayTeam": {"@type": "SportsTeam", "name": "Sunderland"}}]}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "The Highlander", "address": {"@type": "PostalAddress", "streetAddress": "8 Rue de Nevers", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85598, "longitude": 2.33977}, "hasMap": "https://maps.google.com/?q=The+Highlander+8+Rue+de+Nevers+Paris"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Rosie's Smokehouse BBQ", "address": {"@type": "PostalAddress", "streetAddress": "13 Rue de la Huchette, 75005 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85286, "longitude": 2.34594}, "url": "https://rosies-smokehouse.eatbu.com/", "hasMap": "https://maps.google.com/?q=Rosie%27s+Smokehouse+BBQ+13+Rue+de+la+Huchette%2C+75005+Paris"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Café Oz Châtelet (Atlético fans Paris)", "address": {"@type": "PostalAddress", "streetAddress": "18 Rue Saint-Denis, 75001 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85936, "longitude": 2.34796}, "hasMap": "https://maps.google.com/?q=18+Rue+Saint-Denis+75001+Paris"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Pub St Germain", "address": {"@type": "PostalAddress", "streetAddress": "17 Rue de l'Ancienne Comédie, 75006 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.85282, "longitude": 2.33882}, "url": "https://www.pubsaintgermain.com/", "hasMap": "https://maps.google.com/?q=Pub+St+Germain+17+Rue+de+l%27Ancienne+Com%C3%A9die%2C+75006+Paris"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Oculto", "address": {"@type": "PostalAddress", "streetAddress": "27 Rue Quincampoix, 75004 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.86024, "longitude": 2.35008}, "url": "https://www.ocultoparis.fr/", "hasMap": "https://maps.google.com/?q=Oculto+27+Rue+Quincampoix%2C+75004+Paris"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "McBride's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "54 Rue Saint-Denis, 75001 Paris", "addressLocality": "Paris"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.861, "longitude": 2.34883}, "url": "https://www.corcoransirishpubs.fr/", "hasMap": "https://maps.google.com/?q=McBride%27s+Irish+Pub+54+Rue+Saint-Denis%2C+75001+Paris"}}]}</script>
   </section>
   <section class="wrap" id="mab-faq">
     <h2>Frequently asked questions</h2>
     <h3>What time are Manchester United matches in Paris?</h3>
     <p>Paris is usually 1 hour ahead of England, so a 15:00 kick-off there is at 16:00 in Paris. Always confirm the kick-off time with the club or the bar.</p>
     <h3>Which other bars in Paris show football?</h3>
-    <p>Near the Manchester United clubs you can also watch football at Hall&#x27;s Beer Tavern, The Bombardier and The Harp Bar. Match &amp; Bars lists 45 other sports bars in Paris.</p>
+    <p>Near the Manchester United clubs you can also watch football at The Bombardier, The Harp Bar and The Highlander. Match &amp; Bars lists 45 other sports bars in Paris.</p>
     <h3>What do the green, blue and grey pins on the map mean?</h3>
     <p>With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match &amp; Bars and the weekly confirmations checked by Match &amp; Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go.</p>
     <h3>Where do the addresses come from?</h3>
     <p>From public sources: the supporters clubs&#x27; own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says &quot;approximate location&quot;.</p>
     <h3>How can a bar get listed or confirm its matches?</h3>
     <p>On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to &quot;Run this venue? Confirm your matches&quot;. Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com.</p>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "What time are Manchester United matches in Paris?", "acceptedAnswer": {"@type": "Answer", "text": "Paris is usually 1 hour ahead of England, so a 15:00 kick-off there is at 16:00 in Paris. Always confirm the kick-off time with the club or the bar."}}, {"@type": "Question", "name": "Which other bars in Paris show football?", "acceptedAnswer": {"@type": "Answer", "text": "Near the Manchester United clubs you can also watch football at Hall's Beer Tavern, The Bombardier and The Harp Bar. Match & Bars lists 45 other sports bars in Paris."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "What time are Manchester United matches in Paris?", "acceptedAnswer": {"@type": "Answer", "text": "Paris is usually 1 hour ahead of England, so a 15:00 kick-off there is at 16:00 in Paris. Always confirm the kick-off time with the club or the bar."}}, {"@type": "Question", "name": "Which other bars in Paris show football?", "acceptedAnswer": {"@type": "Answer", "text": "Near the Manchester United clubs you can also watch football at The Bombardier, The Harp Bar and The Highlander. Match & Bars lists 45 other sports bars in Paris."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
   </section>
   <footer>
     <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
-      <p><strong>Sports bars by city:</strong> <a href="/barcelona">Barcelona</a> · <a href="/london">London</a> · <a href="/new-york">New York</a> · <a href="/paris">Paris</a> · <a href="/madrid">Madrid</a> · <a href="/dublin">Dublin</a> · <a href="/berlin">Berlin</a> · <a href="/rome">Rome</a> · <a href="/amsterdam">Amsterdam</a> · <a href="/munich">Munich</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/manchester">Manchester</a> · <a href="/milan">Milan</a> · <a href="/zurich">Zurich</a> · <a href="/bilbao">Bilbao</a> · <a href="/brussels">Brussels</a></p>
-      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a></p>
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/athens">Athens</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/istanbul">Istanbul</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/new-york">New York</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/rome">Rome</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
       <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
       <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
-      <p><a href="/legal">Legal notice, privacy and image credits</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="/mab.js"></script>
   <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
   <script src="/track.js" defer></script>
 </body>
 </html>

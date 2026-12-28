@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bares deportivos en Estocolmo: dónde ver el partido | Match &amp; Bars</title>
+  <meta name="description" content="Dónde ver fútbol en Estocolmo: bares deportivos y pubs en Södermalm, Vasastan, Norrmalm, Gamla stan, Kungsholmen y junto a los estadios de Johanneshov." />
+  <link rel="canonical" href="https://www.matchandbars.com/es/stockholm" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/stockholm" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/stockholm" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/stockholm" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bares deportivos en Estocolmo: dónde ver el partido | Match &amp; Bars" />
+  <meta property="og:description" content="Dónde ver fútbol en Estocolmo: bares deportivos y pubs en Södermalm, Vasastan, Norrmalm, Gamla stan, Kungsholmen y junto a los estadios de Johanneshov." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/stockholm" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <script src="/consent.js" defer></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/es"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continente">
+              <label><input type="radio" name="menu-continent" value="all" checked />Todas (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europa (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />América (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europa</p>
+              <div class="cont-list">
+                <a href="/es/amsterdam">Ámsterdam</a>
+                <a href="/es/athens">Atenas</a>
+                <a href="/es/barcelona">Barcelona</a>
+                <a href="/es/benidorm">Benidorm</a>
+                <a href="/es/berlin">Berlín</a>
+                <a href="/es/bilbao">Bilbao</a>
+                <a href="/es/brussels">Bruselas</a>
+                <a href="/es/budapest">Budapest</a>
+                <a href="/es/cardiff">Cardiff</a>
+                <a href="/es/cluj-napoca">Cluj-Napoca</a>
+                <a href="/es/copenhagen">Copenhague</a>
+                <a href="/es/cork">Cork</a>
+                <a href="/es/krakow">Cracovia</a>
+                <a href="/es/dublin">Dublín</a>
+                <a href="/es/istanbul">Estambul</a>
+                <a href="/es/stockholm">Estocolmo</a>
+                <a href="/es/galway">Galway</a>
+                <a href="/es/lisbon">Lisboa</a>
+                <a href="/es/ljubljana">Liubliana</a>
+                <a href="/es/liverpool-city">Liverpool</a>
+                <a href="/es/london">Londres</a>
+                <a href="/es/luxembourg">Luxemburgo</a>
+                <a href="/es/madrid">Madrid</a>
+                <a href="/es/manchester">Manchester</a>
+                <a href="/es/milan">Milán</a>
+                <a href="/es/munich">Múnich</a>
+                <a href="/es/oslo">Oslo</a>
+                <a href="/es/paris">París</a>
+                <a href="/es/prague">Praga</a>
+                <a href="/es/rome">Roma</a>
+                <a href="/es/tampere">Tampere</a>
+                <a href="/es/tilburg">Tilburg</a>
+                <a href="/es/zurich">Zúrich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">América</p>
+              <div class="cont-list">
+                <a href="/es/boston">Boston</a>
+                <a href="/es/charlotte">Charlotte</a>
+                <a href="/es/mexico-city">Ciudad de México</a>
+                <a href="/es/philadelphia">Filadelfia</a>
+                <a href="/es/los-angeles">Los Ángeles</a>
+                <a href="/es/new-york">Nueva York</a>
+                <a href="/es/pittsburgh">Pittsburgh</a>
+                <a href="/es/providence">Providence</a>
+                <a href="/es/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/es/tokyo">Tokio</a>
+              </div>
+            </div>
+            <p class="city-note">Estas son las ciudades con guía propia: cada una tiene en nuestro mapa al menos 15 locales para ver el fútbol y otros deportes. <a href="/es">Ver todas las ciudades en el mapa</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competición">
+              <label><input type="radio" name="menu-league" value="all" checked />Todos (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Liga argentina (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/es/atletico">Atlético Madrid</a>
+                <a href="/es/barca">Barça</a>
+                <a href="/es/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/es/arsenal">Arsenal</a>
+                <a href="/es/chelsea">Chelsea</a>
+                <a href="/es/everton">Everton</a>
+                <a href="/es/leeds">Leeds United</a>
+                <a href="/es/liverpool">Liverpool</a>
+                <a href="/es/manchester-city">Manchester City</a>
+                <a href="/es/manutd">Manchester United</a>
+                <a href="/es/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/es/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Liga argentina</p>
+              <div class="cont-list">
+                <a href="/es/boca">Boca Juniors</a>
+                <a href="/es/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/es/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/stockholm" hreflang="en" lang="en">EN</a><a href="/es/stockholm" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Bares deportivos en Estocolmo</h1><p class="lead">Dónde ver la Premier League, la Allsvenskan, la Champions y hockey sobre hielo</p><p><a class="maps" href="/es?city=Stockholm" style="color:white;border-color:white;">Abrir Estocolmo en el mapa</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>En resumen:</strong> Match &amp; Bars recoge 33 locales para ver deporte en directo en Estocolmo: 33 bares deportivos y 0 sedes de peñas. Las zonas con más locales son Södermalm (10), Vasastan (6) y Norrmalm (5). En el mapa, todos salen en azul hasta que eliges un partido: entonces las peñas de los dos equipos y los bares que lo han confirmado se ponen en verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).</p>
+    <a class="map-cta" href="/es?city=Stockholm" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Elige un partido y mira quién lo pone en Estocolmo</strong><small>Mapa interactivo: elige un partido y los locales confirmados se ponen en verde</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Dónde ver el partido en Estocolmo, zona por zona</h2>
+      <p>Los bares deportivos de Estocolmo se reparten por varias islas. Hay dos nombres que se repiten, Retro y O'Learys, con locales en distintos barrios, y Södermalm es donde hay más para elegir.</p>
+      <ul>
+        <li><strong>Södermalm:</strong> Retro tiene un bar en Hornstull, con muchas pantallas, y otro en SoFo. En Götgatan están Brother Tuck, Hallen, The Central Bar y Lagerbaren, y en Hornsgatan, Southside Pub.</li>
+        <li><strong>Gamla stan:</strong> Dos pubs en Stora Nygatan: O'Connell's, que admite reservas, y Wirströms, que suele añadir rugby, deportes gaélicos y la NFL.</li>
+        <li><strong>Norrmalm y Östermalm:</strong> The Auld Dub, un pub futbolero muy popular, O'Learys Hötorget, The King's Fox y Harry B James, con otro O'Learys en Östermalm.</li>
+        <li><strong>Vasastan y Kungsholmen:</strong> Bryggeriet Sportbar pone las ligas española, inglesa y sueca, y Retro, The Crib y O'Learys están en Sveavägen. En Kungsholmen, Retro y The Ship están en Sankt Eriksgatan.</li>
+        <li><strong>Johanneshov y Hammarby:</strong> O'Learys Tolv está junto a los estadios, Willis Pub queda cerca y The Picts Bar está en Hammarby allé.</li>
+      </ul>
+      <p>El mapa y la lista muestran todos los bares deportivos y peñas que tenemos en la ciudad, los más cercanos primero si compartes tu ubicación. Elige un partido y los locales confirmados se ponen en verde: las peñas de los dos equipos y los bares que lo anuncian. Los que salen en gris aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars en Estocolmo</strong> (datos del <time datetime="2026-12-28">28 dic 2026</time>): 33 locales · 0 peñas. Esta jornada (<time datetime="2026-12-28">lun 28</time> – <time datetime="2026-12-31">jue 31 dic</time>): 0 locales confirmados en verde para al menos uno de sus 12 partidos.</p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Stockholm">
+    <div class="section-head"><h2>Todos los bares deportivos y peñas de Estocolmo</h2><p>33</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="stockholm-wirstroms-pub">
+      <div class="mab-head"><h3>Wirströms Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Gamla stan</strong> · Stora Nygatan 13, 111 27 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Wirstr%C3%B6ms+Pub+Stora+Nygatan+13%2C+111+27+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Rugby</span><span class="tag">NFL</span><span class="tag">F1</span></div>
+      <p class="mab-note">Pub que suele poner la Premier League, la Champions, rugby, deportes gaélicos, NFL y Fórmula 1.</p>
+      <p class="mab-ig"><a href="https://www.wirstromspub.se/" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-wirstroms-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="sto-oconnells-gamla-stan">
+      <div class="mab-head"><h3>O&#x27;Connell&#x27;s Irish Pub &amp; Bar Gamla stan</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Gamla stan</strong> · Stora Nygatan 21, 111 27 Stockholm · <a class="mab-maplink" href="https://maps.google.com/?q=O&#x27;Connell&#x27;s+Irish+Pub+&amp;+Bar+Gamla+stan+Stora+Nygatan+21,+111+27+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub irlandés en Gamla stan que emite fútbol en directo; admite reservas. Teléfono: +46 8 22 30 70.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=sto-oconnells-gamla-stan">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="troll-stockholm">
+      <div class="mab-head"><h3>Troll Stockholm</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södermalm</strong> · Hornsgatan 66B, 118 21 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Troll+Stockholm+Hornsgatan+66B%2C+118+21+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=troll-stockholm">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-krukan">
+      <div class="mab-head"><h3>Krukan</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södermalm</strong> · Rosenlundsgatan 16, 118 53 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Krukan+Rosenlundsgatan+16%2C+118+53+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://www.krukansportbar.se" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-krukan">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-kungsbiljarden">
+      <div class="mab-head"><h3>Kungsbiljarden</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Norrmalm</strong> · Blekholmsterrassen 15, 111 64 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Kungsbiljarden+Blekholmsterrassen+15%2C+111+64+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://kungsbiljarden.se" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-kungsbiljarden">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-harry-b-james">
+      <div class="mab-head"><h3>Harry B James</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Norrmalm</strong> · Kungsträdgården, 111 47 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Harry+B+James+Kungstr%C3%A4dg%C3%A5rden%2C+111+47+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://harrybjames.se/" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-harry-b-james">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-southside-pub">
+      <div class="mab-head"><h3>Southside Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södermalm</strong> · Hornsgatan 104, 117 26 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Southside+Pub+Hornsgatan+104%2C+117+26+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-southside-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-olearys-hotorget">
+      <div class="mab-head"><h3>O&#x27;Learys Hötorget</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Norrmalm</strong> · Slöjdgatan 11, 111 57 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=O%27Learys+H%C3%B6torget+Sl%C3%B6jdgatan+11%2C+111+57+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://olearys.com/en-se/stockholm-hoetorget/" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-olearys-hotorget">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="sto-auld-dub">
+      <div class="mab-head"><h3>The Auld Dub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Norrmalm</strong> · Holländargatan 1, 111 36 Stockholm · <a class="mab-maplink" href="https://maps.google.com/?q=The+Auld+Dub+Holländargatan+1,+111+36+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub futbolero popular para ver partidos en directo; admite reservas. Teléfono: +46 8 679 77 07.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=sto-auld-dub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-the-kings-fox-by-bolaget">
+      <div class="mab-head"><h3>The King&#x27;s Fox by Bolaget</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Norrmalm</strong> · Kungsgatan 24, 111 35 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=The+King%27s+Fox+by+Bolaget+Kungsgatan+24%2C+111+35+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-the-kings-fox-by-bolaget">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-retro-sports-bar-hornstull">
+      <div class="mab-head"><h3>Retro Sports Bar Hornstull</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södermalm</strong> · Hornsgatan 136, 117 28 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Retro+Sports+Bar+Hornstull+Hornsgatan+136%2C+117+28+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Bar deportivo con muchas pantallas: Premier League, Champions, LaLiga, Serie A, Bundesliga y NFL.</p>
+      <p class="mab-ig"><a href="https://hornsgatan.retrobar.se/en/sports-bar" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-retro-sports-bar-hornstull">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-beer-n-play-hornstull">
+      <div class="mab-head"><h3>Beer n&#x27; Play Hornstull</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södermalm</strong> · Hornsgatan 138, 117 28 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Beer+n%27+Play+Hornstull+Hornsgatan+138%2C+117+28+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-beer-n-play-hornstull">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-the-central-bar">
+      <div class="mab-head"><h3>The Central Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södermalm</strong> · Götgatan 84, 118 62 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=The+Central+Bar+G%C3%B6tgatan+84%2C+118+62+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://www.thecentralbars.se" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-the-central-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-the-crib-by-retro">
+      <div class="mab-head"><h3>The Crib by Retro</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Vasastan</strong> · Sveavägen 55, 113 59 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=The+Crib+by+Retro+Sveav%C3%A4gen+55%2C+113+59+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://crib.retrobar.se/en/sports-bar" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-the-crib-by-retro">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-retro-sports-bar-kungsholmen">
+      <div class="mab-head"><h3>Retro Sports Bar Kungsholmen</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Kungsholmen</strong> · Sankt Eriksgatan 22, 112 39 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Retro+Sports+Bar+Kungsholmen+Sankt+Eriksgatan+22%2C+112+39+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://kungsholmen.retrobar.se/en/sport-bar" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-retro-sports-bar-kungsholmen">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-retro-sports-bar-sofo">
+      <div class="mab-head"><h3>Retro Sports Bar SoFo</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södermalm</strong> · Bondegatan 25A, 116 33 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Retro+Sports+Bar+SoFo+Bondegatan+25A%2C+116+33+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://sofo.retrobar.se/en/sports-bar" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-retro-sports-bar-sofo">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-the-ship">
+      <div class="mab-head"><h3>The Ship</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Kungsholmen</strong> · Sankt Eriksgatan 36, 112 34 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=The+Ship+Sankt+Eriksgatan+36%2C+112+34+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://theship.se" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-the-ship">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-olearys-ostermalm">
+      <div class="mab-head"><h3>O&#x27;Learys Östermalm</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Östermalm</strong> · Storgatan 27, 114 55 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=O%27Learys+%C3%96stermalm+Storgatan+27%2C+114+55+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://olearys.com/en-se/stockholm-oestermalm/" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-olearys-ostermalm">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-hallen-sodermalm">
+      <div class="mab-head"><h3>Hallen Södermalm</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södermalm</strong> · Götgatan 85A, 116 62 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Hallen+S%C3%B6dermalm+G%C3%B6tgatan+85A%2C+116+62+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://www.hallen.one" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-hallen-sodermalm">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-brother-tuck">
+      <div class="mab-head"><h3>Brother Tuck</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södermalm</strong> · Götgatan 85, 116 62 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Brother+Tuck+G%C3%B6tgatan+85%2C+116+62+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://brothertuck.se" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-brother-tuck">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-lagerbaren">
+      <div class="mab-head"><h3>Lagerbaren</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södermalm</strong> · Götgatan 97, 116 62 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Lagerbaren+G%C3%B6tgatan+97%2C+116+62+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-lagerbaren">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-bryggeriet-sportbar">
+      <div class="mab-head"><h3>Bryggeriet Sportbar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Vasastan</strong> · Odengatan 60, 113 22 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Bryggeriet+Sportbar+Odengatan+60%2C+113+22+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">Hockey sobre hielo</span></div>
+      <p class="mab-note">Bar deportivo con pantallas grandes: LaLiga, Premier League, liga sueca y hockey sobre hielo.</p>
+      <p class="mab-ig"><a href="https://www.bryggerietbar.se/" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-bryggeriet-sportbar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-birka-bowling-och-dart">
+      <div class="mab-head"><h3>Birka Bowling och Dart</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Vasastan</strong> · Birkagatan 16, 113 39 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Birka+Bowling+och+Dart+Birkagatan+16%2C+113+39+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-birka-bowling-och-dart">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-retro-sports-bar-sveavagen">
+      <div class="mab-head"><h3>Retro Sports Bar Sveavägen</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Vasastan</strong> · Sveavägen 120, 113 50 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Retro+Sports+Bar+Sveav%C3%A4gen+Sveav%C3%A4gen+120%2C+113+50+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://svea.retrobar.se/en/sport-bar" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-retro-sports-bar-sveavagen">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="kappa-bar-stockholm">
+      <div class="mab-head"><h3>Kappa Bar Stockholm</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Vasastan</strong> · Sveavägen 105, 113 50 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Kappa+Bar+Stockholm+Sveav%C3%A4gen+105%2C+113+50+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://www.kappabar.se/" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=kappa-bar-stockholm">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-olearys-sveaplan">
+      <div class="mab-head"><h3>O&#x27;Learys Sveaplan</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Vasastan</strong> · Sveavägen 143, 113 46 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=O%27Learys+Sveaplan+Sveav%C3%A4gen+143%2C+113+46+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://olearys.com/en-se/stockholm-sveaplan/" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-olearys-sveaplan">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-ballbreaker">
+      <div class="mab-head"><h3>Ballbreaker</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Stadshagen</strong> · Lindhagensgatan 114, 112 51 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Ballbreaker+Lindhagensgatan+114%2C+112+51+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://www.ballbreaker.se/" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-ballbreaker">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-the-picts-bar">
+      <div class="mab-head"><h3>The Picts Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södra Hammarbyhamnen</strong> · Hammarby allé 125, 120 64 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=The+Picts+Bar+Hammarby+all%C3%A9+125%2C+120+64+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://thepictsbar.se" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-the-picts-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-alle-kok-bar">
+      <div class="mab-head"><h3>Allé Kök &amp; Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Södra Hammarbyhamnen</strong> · Hammarby allé 129, 120 64 Stockholm, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=All%C3%A9+K%C3%B6k+%26+Bar+Hammarby+all%C3%A9+129%2C+120+64+Stockholm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://www.allekokbar.se/" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-alle-kok-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-willis-pub">
+      <div class="mab-head"><h3>Willis Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Johanneshov</strong> · Olaus Magnus väg 13, 121 37 Johanneshov, Sweden <span class="mab-approx">(ubicación aproximada)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=Willis+Pub+Olaus+Magnus+v%C3%A4g+13%2C+121+37+Johanneshov" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-willis-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="sto-olearys-tolv">
+      <div class="mab-head"><h3>O&#x27;Learys Tolv</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Johanneshov</strong> · Arenavägen 69, 121 77 Johanneshov · <a class="mab-maplink" href="https://maps.google.com/?q=O&#x27;Learys+Tolv+Arenavägen+69,+121+77+Johanneshov" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Gran bar deportivo junto a los estadios de Johanneshov; admite reservas. Teléfono: +46 20 10 40 00.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=sto-olearys-tolv">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-parma-kok-bar">
+      <div class="mab-head"><h3>Parma Kök &amp; Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Fruängen</strong> · Fruängsgången 12, 129 52 Hägersten, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Parma+K%C3%B6k+%26+Bar+Fru%C3%A4ngsg%C3%A5ngen+12%2C+129+52+H%C3%A4gersten" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://parmakokbar.se/" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-parma-kok-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="stockholm-cheers-sportsbar-spanga">
+      <div class="mab-head"><h3>Cheers Sportsbar Spånga</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta"><strong>Solhem</strong> · Spånga Torgväg 11, 163 51 Spånga, Sweden · <a class="mab-maplink" href="https://maps.google.com/?q=Cheers+Sportsbar+Sp%C3%A5nga+Sp%C3%A5nga+Torgv%C3%A4g+11%2C+163+51+Sp%C3%A5nga" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=stockholm-cheers-sportsbar-spanga">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bares deportivos en Estocolmo", "description": "Match & Bars en Estocolmo (datos del 28 dic 2026): 33 locales · 0 peñas. Esta jornada (lun 28 – jue 31 dic): 0 locales confirmados en verde para al menos uno de sus 12 partidos.", "numberOfItems": 33, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Wirströms Pub", "address": {"@type": "PostalAddress", "streetAddress": "Stora Nygatan 13, 111 27 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.32485, "longitude": 18.0683}, "url": "https://www.wirstromspub.se/", "hasMap": "https://maps.google.com/?q=Wirstr%C3%B6ms+Pub+Stora+Nygatan+13%2C+111+27+Stockholm"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "O'Connell's Irish Pub & Bar Gamla stan", "address": {"@type": "PostalAddress", "streetAddress": "Stora Nygatan 21, 111 27 Stockholm", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.32443, "longitude": 18.06909}, "hasMap": "https://maps.google.com/?q=O'Connell's+Irish+Pub+&+Bar+Gamla+stan+Stora+Nygatan+21,+111+27+Stockholm"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Troll Stockholm", "address": {"@type": "PostalAddress", "streetAddress": "Hornsgatan 66B, 118 21 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.31861, "longitude": 18.05957}, "hasMap": "https://maps.google.com/?q=Troll+Stockholm+Hornsgatan+66B%2C+118+21+Stockholm"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Krukan", "address": {"@type": "PostalAddress", "streetAddress": "Rosenlundsgatan 16, 118 53 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.31712, "longitude": 18.05533}, "url": "https://www.krukansportbar.se", "hasMap": "https://maps.google.com/?q=Krukan+Rosenlundsgatan+16%2C+118+53+Stockholm"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Kungsbiljarden", "address": {"@type": "PostalAddress", "streetAddress": "Blekholmsterrassen 15, 111 64 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.33184, "longitude": 18.05137}, "url": "https://kungsbiljarden.se", "hasMap": "https://maps.google.com/?q=Kungsbiljarden+Blekholmsterrassen+15%2C+111+64+Stockholm"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Harry B James", "address": {"@type": "PostalAddress", "streetAddress": "Kungsträdgården, 111 47 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.33173, "longitude": 18.07029}, "url": "https://harrybjames.se/", "hasMap": "https://maps.google.com/?q=Harry+B+James+Kungstr%C3%A4dg%C3%A5rden%2C+111+47+Stockholm"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Southside Pub", "address": {"@type": "PostalAddress", "streetAddress": "Hornsgatan 104, 117 26 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.31745, "longitude": 18.05005}, "hasMap": "https://maps.google.com/?q=Southside+Pub+Hornsgatan+104%2C+117+26+Stockholm"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "O'Learys Hötorget", "address": {"@type": "PostalAddress", "streetAddress": "Slöjdgatan 11, 111 57 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.33431, "longitude": 18.06195}, "url": "https://olearys.com/en-se/stockholm-hoetorget/", "hasMap": "https://maps.google.com/?q=O%27Learys+H%C3%B6torget+Sl%C3%B6jdgatan+11%2C+111+57+Stockholm"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "The Auld Dub", "address": {"@type": "PostalAddress", "streetAddress": "Holländargatan 1, 111 36 Stockholm", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.33539, "longitude": 18.0615}, "hasMap": "https://maps.google.com/?q=The+Auld+Dub+Holländargatan+1,+111+36+Stockholm"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "The King's Fox by Bolaget", "address": {"@type": "PostalAddress", "streetAddress": "Kungsgatan 24, 111 35 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.33605, "longitude": 18.06723}, "hasMap": "https://maps.google.com/?q=The+King%27s+Fox+by+Bolaget+Kungsgatan+24%2C+111+35+Stockholm"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Retro Sports Bar Hornstull", "address": {"@type": "PostalAddress", "streetAddress": "Hornsgatan 136, 117 28 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.31648, "longitude": 18.04204}, "url": "https://hornsgatan.retrobar.se/en/sports-bar", "hasMap": "https://maps.google.com/?q=Retro+Sports+Bar+Hornstull+Hornsgatan+136%2C+117+28+Stockholm"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Beer n' Play Hornstull", "address": {"@type": "PostalAddress", "streetAddress": "Hornsgatan 138, 117 28 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.31642, "longitude": 18.04153}, "hasMap": "https://maps.google.com/?q=Beer+n%27+Play+Hornstull+Hornsgatan+138%2C+117+28+Stockholm"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "The Central Bar", "address": {"@type": "PostalAddress", "streetAddress": "Götgatan 84, 118 62 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.31114, "longitude": 18.07452}, "url": "https://www.thecentralbars.se", "hasMap": "https://maps.google.com/?q=The+Central+Bar+G%C3%B6tgatan+84%2C+118+62+Stockholm"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "The Crib by Retro", "address": {"@type": "PostalAddress", "streetAddress": "Sveavägen 55, 113 59 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.34057, "longitude": 18.05846}, "url": "https://crib.retrobar.se/en/sports-bar", "hasMap": "https://maps.google.com/?q=The+Crib+by+Retro+Sveav%C3%A4gen+55%2C+113+59+Stockholm"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Retro Sports Bar Kungsholmen", "address": {"@type": "PostalAddress", "streetAddress": "Sankt Eriksgatan 22, 112 39 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.33161, "longitude": 18.03123}, "url": "https://kungsholmen.retrobar.se/en/sport-bar", "hasMap": "https://maps.google.com/?q=Retro+Sports+Bar+Kungsholmen+Sankt+Eriksgatan+22%2C+112+39+Stockholm"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "Retro Sports Bar SoFo", "address": {"@type": "PostalAddress", "streetAddress": "Bondegatan 25A, 116 33 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.31342, "longitude": 18.08275}, "url": "https://sofo.retrobar.se/en/sports-bar", "hasMap": "https://maps.google.com/?q=Retro+Sports+Bar+SoFo+Bondegatan+25A%2C+116+33+Stockholm"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "The Ship", "address": {"@type": "PostalAddress", "streetAddress": "Sankt Eriksgatan 36, 112 34 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.33387, "longitude": 18.03252}, "url": "https://theship.se", "hasMap": "https://maps.google.com/?q=The+Ship+Sankt+Eriksgatan+36%2C+112+34+Stockholm"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "O'Learys Östermalm", "address": {"@type": "PostalAddress", "streetAddress": "Storgatan 27, 114 55 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.33477, "longitude": 18.08571}, "url": "https://olearys.com/en-se/stockholm-oestermalm/", "hasMap": "https://maps.google.com/?q=O%27Learys+%C3%96stermalm+Storgatan+27%2C+114+55+Stockholm"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "Hallen Södermalm", "address": {"@type": "PostalAddress", "streetAddress": "Götgatan 85A, 116 62 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.30992, "longitude": 18.07579}, "url": "https://www.hallen.one", "hasMap": "https://maps.google.com/?q=Hallen+S%C3%B6dermalm+G%C3%B6tgatan+85A%2C+116+62+Stockholm"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "BarOrPub", "name": "Brother Tuck", "address": {"@type": "PostalAddress", "streetAddress": "Götgatan 85, 116 62 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.30982, "longitude": 18.07584}, "url": "https://brothertuck.se", "hasMap": "https://maps.google.com/?q=Brother+Tuck+G%C3%B6tgatan+85%2C+116+62+Stockholm"}}, {"@type": "ListItem", "position": 21, "item": {"@type": "BarOrPub", "name": "Lagerbaren", "address": {"@type": "PostalAddress", "streetAddress": "Götgatan 97, 116 62 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.30813, "longitude": 18.07667}, "hasMap": "https://maps.google.com/?q=Lagerbaren+G%C3%B6tgatan+97%2C+116+62+Stockholm"}}, {"@type": "ListItem", "position": 22, "item": {"@type": "BarOrPub", "name": "Bryggeriet Sportbar", "address": {"@type": "PostalAddress", "streetAddress": "Odengatan 60, 113 22 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.34344, "longitude": 18.0526}, "url": "https://www.bryggerietbar.se/", "hasMap": "https://maps.google.com/?q=Bryggeriet+Sportbar+Odengatan+60%2C+113+22+Stockholm"}}, {"@type": "ListItem", "position": 23, "item": {"@type": "BarOrPub", "name": "Birka Bowling och Dart", "address": {"@type": "PostalAddress", "streetAddress": "Birkagatan 16, 113 39 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.34027, "longitude": 18.03499}, "hasMap": "https://maps.google.com/?q=Birka+Bowling+och+Dart+Birkagatan+16%2C+113+39+Stockholm"}}, {"@type": "ListItem", "position": 24, "item": {"@type": "BarOrPub", "name": "Retro Sports Bar Sveavägen", "address": {"@type": "PostalAddress", "streetAddress": "Sveavägen 120, 113 50 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.34495, "longitude": 18.05498}, "url": "https://svea.retrobar.se/en/sport-bar", "hasMap": "https://maps.google.com/?q=Retro+Sports+Bar+Sveav%C3%A4gen+Sveav%C3%A4gen+120%2C+113+50+Stockholm"}}, {"@type": "ListItem", "position": 25, "item": {"@type": "BarOrPub", "name": "Kappa Bar Stockholm", "address": {"@type": "PostalAddress", "streetAddress": "Sveavägen 105, 113 50 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.34563, "longitude": 18.05364}, "url": "https://www.kappabar.se/", "hasMap": "https://maps.google.com/?q=Kappa+Bar+Stockholm+Sveav%C3%A4gen+105%2C+113+50+Stockholm"}}, {"@type": "ListItem", "position": 26, "item": {"@type": "BarOrPub", "name": "O'Learys Sveaplan", "address": {"@type": "PostalAddress", "streetAddress": "Sveavägen 143, 113 46 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.3499, "longitude": 18.04879}, "url": "https://olearys.com/en-se/stockholm-sveaplan/", "hasMap": "https://maps.google.com/?q=O%27Learys+Sveaplan+Sveav%C3%A4gen+143%2C+113+46+Stockholm"}}, {"@type": "ListItem", "position": 27, "item": {"@type": "BarOrPub", "name": "Ballbreaker", "address": {"@type": "PostalAddress", "streetAddress": "Lindhagensgatan 114, 112 51 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.33638, "longitude": 18.01134}, "url": "https://www.ballbreaker.se/", "hasMap": "https://maps.google.com/?q=Ballbreaker+Lindhagensgatan+114%2C+112+51+Stockholm"}}, {"@type": "ListItem", "position": 28, "item": {"@type": "BarOrPub", "name": "The Picts Bar", "address": {"@type": "PostalAddress", "streetAddress": "Hammarby allé 125, 120 64 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.3035, "longitude": 18.09944}, "url": "https://thepictsbar.se", "hasMap": "https://maps.google.com/?q=The+Picts+Bar+Hammarby+all%C3%A9+125%2C+120+64+Stockholm"}}, {"@type": "ListItem", "position": 29, "item": {"@type": "BarOrPub", "name": "Allé Kök & Bar", "address": {"@type": "PostalAddress", "streetAddress": "Hammarby allé 129, 120 64 Stockholm, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.30337, "longitude": 18.09983}, "url": "https://www.allekokbar.se/", "hasMap": "https://maps.google.com/?q=All%C3%A9+K%C3%B6k+%26+Bar+Hammarby+all%C3%A9+129%2C+120+64+Stockholm"}}, {"@type": "ListItem", "position": 30, "item": {"@type": "BarOrPub", "name": "Willis Pub", "address": {"@type": "PostalAddress", "streetAddress": "Olaus Magnus väg 13, 121 37 Johanneshov, Sweden", "addressLocality": "Stockholm"}, "hasMap": "https://maps.google.com/?q=Willis+Pub+Olaus+Magnus+v%C3%A4g+13%2C+121+37+Johanneshov"}}, {"@type": "ListItem", "position": 31, "item": {"@type": "BarOrPub", "name": "O'Learys Tolv", "address": {"@type": "PostalAddress", "streetAddress": "Arenavägen 69, 121 77 Johanneshov", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.29142, "longitude": 18.08316}, "hasMap": "https://maps.google.com/?q=O'Learys+Tolv+Arenavägen+69,+121+77+Johanneshov"}}, {"@type": "ListItem", "position": 32, "item": {"@type": "BarOrPub", "name": "Parma Kök & Bar", "address": {"@type": "PostalAddress", "streetAddress": "Fruängsgången 12, 129 52 Hägersten, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.28579, "longitude": 17.96335}, "url": "https://parmakokbar.se/", "hasMap": "https://maps.google.com/?q=Parma+K%C3%B6k+%26+Bar+Fru%C3%A4ngsg%C3%A5ngen+12%2C+129+52+H%C3%A4gersten"}}, {"@type": "ListItem", "position": 33, "item": {"@type": "BarOrPub", "name": "Cheers Sportsbar Spånga", "address": {"@type": "PostalAddress", "streetAddress": "Spånga Torgväg 11, 163 51 Spånga, Sweden", "addressLocality": "Stockholm"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.38103, "longitude": 17.89782}, "hasMap": "https://maps.google.com/?q=Cheers+Sportsbar+Sp%C3%A5nga+Sp%C3%A5nga+Torgv%C3%A4g+11%2C+163+51+Sp%C3%A5nga"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Bares deportivos de Estocolmo: guía rápida</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Barrio</th><th>Deportes / ambiente</th><th>Ideal para</th></tr></thead><tbody><tr><td>Wirströms Pub</td><td>Gamla stan</td><td>Fútbol, Rugby, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Retro Sports Bar Hornstull</td><td>Södermalm</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Bryggeriet Sportbar</td><td>Vasastan</td><td>Fútbol, Hockey sobre hielo</td><td>Fútbol con ambiente de bar</td></tr><tr><td>O&#x27;Connell&#x27;s Irish Pub &amp; Bar Gamla stan</td><td>Gamla stan</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>The Auld Dub</td><td>Norrmalm</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>O&#x27;Learys Tolv</td><td>Johanneshov</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Troll Stockholm</td><td>Södermalm</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Kungsbiljarden</td><td>Norrmalm</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>The Crib by Retro</td><td>Vasastan</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Retro Sports Bar Kungsholmen</td><td>Kungsholmen</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr></tbody></table></div>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántos bares deportivos de Estocolmo hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 33 locales en Estocolmo: 33 bares deportivos y 0 sedes de peñas (0 peñas y supporters clubs en total).</p>
+    <h3>¿Qué barrios de Estocolmo tienen más bares deportivos?</h3>
+    <p>Los barrios con más locales en Match &amp; Bars son Södermalm (10), Vasastan (6) y Norrmalm (5).</p>
+    <h3>¿Qué significan los colores verde, azul y gris del mapa?</h3>
+    <p>Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match &amp; Bars y las confirmaciones semanales que revisa Match &amp; Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    <h3>¿De dónde salen las direcciones?</h3>
+    <p>De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada».</p>
+    <h3>¿Cómo puede un bar aparecer o confirmar sus partidos?</h3>
+    <p>Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos bares deportivos de Estocolmo hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 33 locales en Estocolmo: 33 bares deportivos y 0 sedes de peñas (0 peñas y supporters clubs en total)."}}, {"@type": "Question", "name": "¿Qué barrios de Estocolmo tienen más bares deportivos?", "acceptedAnswer": {"@type": "Answer", "text": "Los barrios con más locales en Match & Bars son Södermalm (10), Vasastan (6) y Norrmalm (5)."}}, {"@type": "Question", "name": "¿Qué significan los colores verde, azul y gris del mapa?", "acceptedAnswer": {"@type": "Answer", "text": "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."}}, {"@type": "Question", "name": "¿De dónde salen las direcciones?", "acceptedAnswer": {"@type": "Answer", "text": "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."}}, {"@type": "Question", "name": "¿Cómo puede un bar aparecer o confirmar sus partidos?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="/es/amsterdam">Ámsterdam</a> · <a href="/es/athens">Atenas</a> · <a href="/es/barcelona">Barcelona</a> · <a href="/es/benidorm">Benidorm</a> · <a href="/es/berlin">Berlín</a> · <a href="/es/bilbao">Bilbao</a> · <a href="/es/boston">Boston</a> · <a href="/es/brussels">Bruselas</a> · <a href="/es/budapest">Budapest</a> · <a href="/es/cardiff">Cardiff</a> · <a href="/es/charlotte">Charlotte</a> · <a href="/es/mexico-city">Ciudad de México</a> · <a href="/es/cluj-napoca">Cluj-Napoca</a> · <a href="/es/copenhagen">Copenhague</a> · <a href="/es/cork">Cork</a> · <a href="/es/krakow">Cracovia</a> · <a href="/es/dublin">Dublín</a> · <a href="/es/istanbul">Estambul</a> · <a href="/es/stockholm">Estocolmo</a> · <a href="/es/philadelphia">Filadelfia</a> · <a href="/es/galway">Galway</a> · <a href="/es/lisbon">Lisboa</a> · <a href="/es/ljubljana">Liubliana</a> · <a href="/es/liverpool-city">Liverpool</a> · <a href="/es/london">Londres</a> · <a href="/es/los-angeles">Los Ángeles</a> · <a href="/es/luxembourg">Luxemburgo</a> · <a href="/es/madrid">Madrid</a> · <a href="/es/manchester">Manchester</a> · <a href="/es/milan">Milán</a> · <a href="/es/munich">Múnich</a> · <a href="/es/new-york">Nueva York</a> · <a href="/es/oslo">Oslo</a> · <a href="/es/paris">París</a> · <a href="/es/pittsburgh">Pittsburgh</a> · <a href="/es/prague">Praga</a> · <a href="/es/providence">Providence</a> · <a href="/es/rome">Roma</a> · <a href="/es/tampere">Tampere</a> · <a href="/es/tilburg">Tilburg</a> · <a href="/es/tokyo">Tokio</a> · <a href="/es/washington">Washington</a> · <a href="/es/zurich">Zúrich</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="/es/barca">FC Barcelona</a> · <a href="/es/atletico">Atlético de Madrid</a> · <a href="/es/realmadrid">Real Madrid</a> · <a href="/es/boca">Boca Juniors</a> · <a href="/es/river">River Plate</a> · <a href="/es/liverpool">Liverpool FC</a> · <a href="/es/manutd">Manchester United</a> · <a href="/es/bayern">Bayern Munich</a> · <a href="/es/arsenal">Arsenal</a> · <a href="/es/everton">Everton</a> · <a href="/es/manchester-city">Manchester City</a> · <a href="/es/chelsea">Chelsea</a> · <a href="/es/tottenham">Tottenham</a> · <a href="/es/leeds">Leeds United</a> · <a href="/es/49ers">San Francisco 49ers</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="/es/realmadrid-in-madrid">Real Madrid en Madrid</a> · <a href="/es/barca-in-barcelona">FC Barcelona en Barcelona</a> · <a href="/es/atletico-in-london">Atlético de Madrid en Londres</a> · <a href="/es/atletico-in-madrid">Atlético de Madrid en Madrid</a> · <a href="/es/atletico-in-paris">Atlético de Madrid en París</a> · <a href="/es/arsenal-in-london">Arsenal en Londres</a> · <a href="/es/everton-in-liverpool">Everton en Liverpool</a> · <a href="/es/liverpool-in-liverpool">Liverpool FC en Liverpool</a> · <a href="/es/barca-in-london">FC Barcelona en Londres</a> · <a href="/es/liverpool-in-new-york">Liverpool FC en Nueva York</a> · <a href="/es/liverpool-in-paris">Liverpool FC en París</a> · <a href="/es/arsenal-in-chicago">Arsenal en Chicago</a></p>
+      <p><strong>Guías:</strong> <a href="/es/fixtures">Partidos de esta semana</a> · <a href="/es/this-week">Los grandes partidos de la semana</a> · <a href="/es/nfl-spain">NFL en España</a> · <a href="/es/nfl-france">NFL en Francia</a> · <a href="/es/nfl-germany">NFL en Alemania</a> · <a href="/es/nfl-italy">NFL en Italia</a> · <a href="/es/laliga-china">LaLiga en China</a> · <a href="/es/india">Fútbol en la India</a></p>
+      <p><a href="/es/legal">Aviso legal, privacidad y cookies</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

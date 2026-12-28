@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Dónde ver al Arsenal en Washington | Match &amp; Bars</title>
-  <meta name="description" content="La peña del Arsenal en Washington y 9 bares deportivos más. Mapa, direcciones y próximos partidos." />
+  <meta name="description" content="La peña del Arsenal en Washington y 20 bares deportivos más. Mapa, direcciones y próximos partidos." />
   <link rel="canonical" href="https://www.matchandbars.com/es/arsenal-in-washington" />
   <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/arsenal-in-washington" />
   <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/arsenal-in-washington" />
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="es_ES" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Dónde ver al Arsenal en Washington | Match &amp; Bars" />
-  <meta property="og:description" content="La peña del Arsenal en Washington y 9 bares deportivos más. Mapa, direcciones y próximos partidos." />
+  <meta property="og:description" content="La peña del Arsenal en Washington y 20 bares deportivos más. Mapa, direcciones y próximos partidos." />
   <meta property="og:url" content="https://www.matchandbars.com/es/arsenal-in-washington" />
   <meta property="og:image" content="https://www.matchandbars.com/images/arsenal-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="/styles.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="icon" href="/favicon.png" type="image/png" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script src="/consent.js" defer></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -43,41 +43,126 @@
         <a href="/es/fixtures">Partidos</a>
         <div class="team-drop">
           <button type="button" class="team-btn">Ciudades ▾</button>
-          <div class="team-menu">
-            <a href="/es/barcelona">Barcelona</a>
-            <a href="/es/london">Londres</a>
-            <a href="/es/new-york">Nueva York</a>
-            <a href="/es/paris">París</a>
-            <a href="/es/madrid">Madrid</a>
-            <a href="/es/dublin">Dublín</a>
-            <a href="/es/berlin">Berlín</a>
-            <a href="/es/rome">Roma</a>
-            <a href="/es/amsterdam">Ámsterdam</a>
-            <a href="/es/munich">Múnich</a>
-            <a href="/es/lisbon">Lisboa</a>
-            <a href="/es/liverpool-city">Liverpool</a>
-            <a href="/es/manchester">Manchester</a>
-            <a href="/es/milan">Milán</a>
-            <a href="/es/zurich">Zúrich</a>
-            <a href="/es/bilbao">Bilbao</a>
-            <a href="/es/brussels">Bruselas</a>
-          </div>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continente">
+              <label><input type="radio" name="menu-continent" value="all" checked />Todas (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europa (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />América (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europa</p>
+              <div class="cont-list">
+                <a href="/es/amsterdam">Ámsterdam</a>
+                <a href="/es/athens">Atenas</a>
+                <a href="/es/barcelona">Barcelona</a>
+                <a href="/es/benidorm">Benidorm</a>
+                <a href="/es/berlin">Berlín</a>
+                <a href="/es/bilbao">Bilbao</a>
+                <a href="/es/brussels">Bruselas</a>
+                <a href="/es/budapest">Budapest</a>
+                <a href="/es/cardiff">Cardiff</a>
+                <a href="/es/cluj-napoca">Cluj-Napoca</a>
+                <a href="/es/copenhagen">Copenhague</a>
+                <a href="/es/cork">Cork</a>
+                <a href="/es/krakow">Cracovia</a>
+                <a href="/es/dublin">Dublín</a>
+                <a href="/es/istanbul">Estambul</a>
+                <a href="/es/stockholm">Estocolmo</a>
+                <a href="/es/galway">Galway</a>
+                <a href="/es/lisbon">Lisboa</a>
+                <a href="/es/ljubljana">Liubliana</a>
+                <a href="/es/liverpool-city">Liverpool</a>
+                <a href="/es/london">Londres</a>
+                <a href="/es/luxembourg">Luxemburgo</a>
+                <a href="/es/madrid">Madrid</a>
+                <a href="/es/manchester">Manchester</a>
+                <a href="/es/milan">Milán</a>
+                <a href="/es/munich">Múnich</a>
+                <a href="/es/oslo">Oslo</a>
+                <a href="/es/paris">París</a>
+                <a href="/es/prague">Praga</a>
+                <a href="/es/rome">Roma</a>
+                <a href="/es/tampere">Tampere</a>
+                <a href="/es/tilburg">Tilburg</a>
+                <a href="/es/zurich">Zúrich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">América</p>
+              <div class="cont-list">
+                <a href="/es/boston">Boston</a>
+                <a href="/es/charlotte">Charlotte</a>
+                <a href="/es/mexico-city">Ciudad de México</a>
+                <a href="/es/philadelphia">Filadelfia</a>
+                <a href="/es/los-angeles">Los Ángeles</a>
+                <a href="/es/new-york">Nueva York</a>
+                <a href="/es/pittsburgh">Pittsburgh</a>
+                <a href="/es/providence">Providence</a>
+                <a href="/es/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/es/tokyo">Tokio</a>
+              </div>
+            </div>
+            <p class="city-note">Estas son las ciudades con guía propia: cada una tiene en nuestro mapa al menos 15 locales para ver el fútbol y otros deportes. <a href="/es">Ver todas las ciudades en el mapa</a></p>
+          </div><!-- /city-menu -->
         </div>
         <div class="team-drop">
           <button type="button" class="team-btn">Tu equipo ▾</button>
-          <div class="team-menu">
-            <a href="/es/barca">Barça</a>
-            <a href="/es/atletico">Atlético Madrid</a>
-            <a href="/es/realmadrid">Real Madrid</a>
-            <a href="/es/boca">Boca Juniors</a>
-            <a href="/es/river">River Plate</a>
-            <a href="/es/liverpool">Liverpool</a>
-            <a href="/es/everton">Everton</a>
-            <a href="/es/manutd">Manchester United</a>
-            <a href="/es/manchester-city">Manchester City</a>
-            <a href="/es/bayern">Bayern</a>
-            <a href="/es/arsenal">Arsenal</a>
-          </div>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competición">
+              <label><input type="radio" name="menu-league" value="all" checked />Todos (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Liga argentina (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/es/atletico">Atlético Madrid</a>
+                <a href="/es/barca">Barça</a>
+                <a href="/es/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/es/arsenal">Arsenal</a>
+                <a href="/es/chelsea">Chelsea</a>
+                <a href="/es/everton">Everton</a>
+                <a href="/es/leeds">Leeds United</a>
+                <a href="/es/liverpool">Liverpool</a>
+                <a href="/es/manchester-city">Manchester City</a>
+                <a href="/es/manutd">Manchester United</a>
+                <a href="/es/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/es/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Liga argentina</p>
+              <div class="cont-list">
+                <a href="/es/boca">Boca Juniors</a>
+                <a href="/es/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/es/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
         </div>
         <div class="langs" aria-label="Idioma"><a href="/arsenal-in-washington" hreflang="en" lang="en">EN</a><a href="/es/arsenal-in-washington" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
       </nav>
@@ -91,13 +176,13 @@
     </div>
   </section>
   <section class="wrap" id="mab-answer">
-    <p class="mab-answer"><strong>En resumen:</strong> Los aficionados del Arsenal en Washington se reúnen en DC Armoury. Match &amp; Bars recoge además 9 locales más en Washington. En el mapa, todos salen en azul hasta que eliges un partido del Arsenal: entonces sus peñas y los bares que lo han confirmado se ponen en verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).</p>
+    <p class="mab-answer"><strong>En resumen:</strong> Los aficionados del Arsenal en Washington se reúnen en DC Armoury. Match &amp; Bars recoge además 17 locales más en Washington. En el mapa, todos salen en azul hasta que eliges un partido del Arsenal: entonces sus peñas y los bares que lo han confirmado se ponen en verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).</p>
     <a class="map-cta" href="/es?city=Washington&amp;team=Arsenal" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Peñas y bares del Arsenal en Washington, en el mapa</strong><small>Mapa interactivo: elige un partido y los locales confirmados se ponen en verde</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
   </section>
   <section class="wrap">
     <div class="intro">
       <h2>Aficionados del Arsenal en Washington</h2>
-      <p>Los aficionados del Arsenal en Washington se reúnen en DC Armoury en 1348 Florida Ave NW. Si no puedes ir, Washington tiene 9 bares deportivos más en el mapa, como Public Bar Live.</p>
+      <p>Los aficionados del Arsenal en Washington se reúnen en DC Armoury en 1348 Florida Ave NW. Si no puedes ir, Washington tiene 20 bares deportivos más en el mapa, como Public Bar Live y Easy Tiger Tavern.</p>
       <p>Debajo tienes sus locales en el mapa, los próximos partidos del Arsenal y otros bares deportivos de Washington. En el mapa, las peñas del Arsenal salen siempre en verde cuando juega su equipo, igual que los bares que han confirmado el partido. Solo los locales en gris están sin confirmar: pregúntales antes de ir. ¿Quieres que salga tu peña o tu bar? <a href="/es/for-bars">Escríbenos aquí</a>.</p>
     </div>
   </section>
@@ -114,7 +199,7 @@
       <p class="mab-claim"><a href="/es/for-bars?venue=arsenal-dc">¿Gestionas este local? Confirma tus partidos →</a></p>
     </article>
     </div>
-    <div class="section-head"><h2>Bares deportivos cerca de las peñas del Arsenal en Washington</h2><p>8 de 9</p></div>
+    <div class="section-head"><h2>Bares deportivos cerca de las peñas del Arsenal en Washington</h2><p>8 de 17</p></div>
     <div class="grid">
     <article class="card mab-card st-blue" data-venue="mancity-capcityblues-dc">
       <div class="mab-head"><h3>Capital City Blues (Whitlow&#x27;s on U Street)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
@@ -128,10 +213,19 @@
       <div class="mab-head"><h3>The Town Tavern</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
       <p class="meta">The Town Tavern, 2323 18th St NW, Washington, DC 20009 · <a class="mab-maplink" href="https://maps.google.com/?q=Town+Tavern+2323+18th+St+NW+Washington+DC" target="_blank" rel="noopener">📍 Mapa</a></p>
       <div class="tags"><span class="tag">NFL</span></div>
-      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: DC Niner Empire (San Francisco 49ers)</p>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/49ers">DC Niner Empire (San Francisco 49ers)</a></p>
       <p class="mab-note">DC Niner Empire, peña de los San Francisco 49ers en Washington. Ven el partido en The Town Tavern, en Adams Morgan: Chargers - 49ers (Thursday Night Football) el jueves 17 de diciembre de 2026 a las 20:15 (hora del este), con ofertas de bebida para los aficionados de los Niners.</p>
       <p class="mab-ig"><a href="https://www.instagram.com/dcninerempire/" target="_blank" rel="noopener">@dcninerempire</a></p>
       <p class="mab-claim"><a href="/es/for-bars?venue=dc-town-tavern-adams-morgan">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="dc-easy-tiger-tavern">
+      <div class="mab-head"><h3>Easy Tiger Tavern</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">1817 Columbia Rd NW, Washington, DC 20009 · <a class="mab-maplink" href="https://maps.google.com/?q=Easy+Tiger+Tavern+1817+Columbia+Rd+NW+Washington+DC" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Bar deportivo</span><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: Ravens Fans of DC (Baltimore Ravens)</p>
+      <p class="mab-note">Taberna de dos plantas en Adams Morgan. Ponen todos los partidos del Arsenal con sonido en todas sus pantallas, arriba y abajo, y es el punto de encuentro de Ravens Fans of DC. No admiten reservas: las mesas se ocupan por orden de llegada.</p>
+      <p class="mab-ig"><a href="https://www.easytigerdc.com" target="_blank" rel="noopener">🌐 Web</a> · <a href="https://www.instagram.com/easytigerdc/" target="_blank" rel="noopener">@easytigerdc</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=dc-easy-tiger-tavern">¿Gestionas este local? Confirma tus partidos →</a></p>
     </article>
     <article class="card mab-card st-blue" data-venue="everton-dc">
       <div class="mab-head"><h3>DC Toffees (Across The Pond)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
@@ -141,6 +235,23 @@
       <p class="mab-note">Local de la peña DC Toffees del Everton.</p>
       <p class="mab-claim"><a href="/es/for-bars?venue=everton-dc">¿Gestionas este local? Confirma tus partidos →</a></p>
     </article>
+    <article class="card mab-card st-blue" data-venue="dc-tallboy-shaw">
+      <div class="mab-head"><h3>TallBoy</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">TallBoy, 1239 9th St NW, Washington, DC 20001 · <a class="mab-maplink" href="https://maps.google.com/?q=TallBoy+1239+9th+St+NW+Washington+DC" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/leeds">Leeds United DMV</a></p>
+      <p class="mab-note">TallBoy es el bar del Leeds United en la zona DMV (Washington, Maryland y Virginia). Bar de barrio en Shaw, con cocina, interior y terraza.</p>
+      <p class="mab-ig"><a href="https://www.tallboybar.com" target="_blank" rel="noopener">🌐 Web</a> · <a href="https://www.instagram.com/tallboybar/" target="_blank" rel="noopener">@tallboybar</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=dc-tallboy-shaw">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="dc-madhatter-dupont">
+      <div class="mab-head"><h3>Madhatter</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">1319 Connecticut Ave NW, Washington, DC 20036 · <a class="mab-maplink" href="https://maps.google.com/?q=Madhatter+1319+Connecticut+Ave+NW%2C+Washington%2C+DC+20036" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub en Connecticut Avenue, al sur de Dupont Circle, que figura como punto de encuentro de los DC Irons, aficionados del West Ham. Los sábados y domingos abre a las 10:00.</p>
+      <p class="mab-ig"><a href="https://www.madhatterdc.com" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=dc-madhatter-dupont">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
     <article class="card mab-card st-blue" data-venue="dc-public-bar-live">
       <div class="mab-head"><h3>Public Bar Live</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
       <p class="meta">1214 18th St NW, Washington, DC 20036 · <a class="mab-maplink" href="https://maps.google.com/?q=Public+Bar+Live+1214+18th+St+NW+Washington+DC" target="_blank" rel="noopener">📍 Mapa</a></p>
@@ -149,71 +260,45 @@
       <p class="mab-ig"><a href="https://www.publicbarlive.com" target="_blank" rel="noopener">🌐 Web</a> · <a href="https://www.instagram.com/publicbarlivedc/" target="_blank" rel="noopener">@publicbarlivedc</a></p>
       <p class="mab-claim"><a href="/es/for-bars?venue=dc-public-bar-live">¿Gestionas este local? Confirma tus partidos →</a></p>
     </article>
-    <article class="card mab-card st-blue" data-venue="lfc-olsc-dc-queen-vic">
-      <div class="mab-head"><h3>OLSC Washington D.C. (The Queen Vic)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
-      <p class="meta">The Queen Vic, 1206 H St NE, Washington, DC 20002 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Queen+Vic+1206+H+St+NE+Washington+DC" target="_blank" rel="noopener">📍 Mapa</a></p>
-      <div class="tags"><span class="tag">Fútbol</span></div>
-      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/liverpool">Liverpool</a></p>
-      <p class="mab-note">Peña oficial del Liverpool en Washington D.C. (LFCDC). Ve los partidos en The Queen Vic, pub británico de H Street NE; también se reúne en Crystal City Sports Pub (Arlington) y The Barking Dog (Bethesda).</p>
-      <p class="mab-ig"><a href="https://www.instagram.com/olscwashingtondc/" target="_blank" rel="noopener">@olscwashingtondc</a></p>
-      <p class="mab-claim"><a href="/es/for-bars?venue=lfc-olsc-dc-queen-vic">¿Gestionas este local? Confirma tus partidos →</a></p>
-    </article>
-    <article class="card mab-card st-blue" data-venue="spurs-arlington-irelands-four-courts">
-      <div class="mab-head"><h3>Arlington Spurs (Ireland&#x27;s Four Courts)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
-      <p class="meta">2051 Wilson Blvd, Arlington, VA 22201 (Ireland&#x27;s Four Courts) · <a class="mab-maplink" href="https://maps.google.com/?q=Ireland&#x27;s+Four+Courts+2051+Wilson+Blvd+Arlington+VA" target="_blank" rel="noopener">📍 Mapa</a></p>
-      <div class="tags"><span class="tag">Fútbol</span></div>
-      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: Tottenham</p>
-      <p class="mab-note">Arlington Spurs, peña oficial del Tottenham Hotspur, ve los partidos en Ireland&#x27;s Four Courts, en Arlington, al otro lado del río desde Washington (el Hull - Tottenham del lunes 14 de diciembre de 2026, a las 15:00).</p>
-      <p class="mab-claim"><a href="/es/for-bars?venue=spurs-arlington-irelands-four-courts">¿Gestionas este local? Confirma tus partidos →</a></p>
-    </article>
-    <article class="card mab-card st-blue" data-venue="mufc-dc-solaceoutpost">
-      <div class="mab-head"><h3>Red Devils DC (Solace Outpost Navy Yard)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
-      <p class="meta">71 Potomac Ave SE, Washington, DC 20003 (Solace Outpost Navy Yard) · <a class="mab-maplink" href="https://maps.google.com/?q=Solace+Outpost+71+Potomac+Ave+SE+Washington+DC" target="_blank" rel="noopener">📍 Mapa</a></p>
-      <div class="tags"><span class="tag">Fútbol</span></div>
-      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/manutd">Manchester United</a></p>
-      <p class="mab-note">Punto de encuentro oficial de Red Devils DC (Manchester United Supporters Club). Ven los partidos en Solace Outpost Navy Yard. Champions League: Manchester United - RB Leipzig el martes 8 de diciembre de 2026 a las 15:00 (hora de Washington), abren a mediodía.</p>
-      <p class="mab-ig"><a href="https://www.instagram.com/reddevilsdc/" target="_blank" rel="noopener">@reddevilsdc</a></p>
-      <p class="mab-claim"><a href="/es/for-bars?venue=mufc-dc-solaceoutpost">¿Gestionas este local? Confirma tus partidos →</a></p>
-    </article>
-    <article class="card mab-card st-blue" data-venue="lfc-olsc-dc-crystal-city-sports-pub">
-      <div class="mab-head"><h3>OLSC Washington D.C. (Crystal City Sports Pub)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
-      <p class="meta">Crystal City Sports Pub, 529 23rd St S, Arlington, VA 22202 · <a class="mab-maplink" href="https://maps.google.com/?q=Crystal+City+Sports+Pub+529+23rd+St+S+Arlington+VA" target="_blank" rel="noopener">📍 Mapa</a></p>
-      <div class="tags"><span class="tag">Fútbol</span></div>
-      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/liverpool">Liverpool</a></p>
-      <p class="mab-note">La peña oficial del Liverpool en Washington D.C. (LFCDC) también ve los partidos en la planta principal de Crystal City Sports Pub, en Arlington.</p>
-      <p class="mab-ig"><a href="https://www.instagram.com/olscwashingtondc/" target="_blank" rel="noopener">@olscwashingtondc</a></p>
-      <p class="mab-claim"><a href="/es/for-bars?venue=lfc-olsc-dc-crystal-city-sports-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    <article class="card mab-card st-blue" data-venue="dc-prost-mount-vernon">
+      <div class="mab-head"><h3>Prost DC</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">919 5th St NW, Washington, DC 20001 · <a class="mab-maplink" href="https://maps.google.com/?q=Prost+DC+919+5th+St+NW%2C+Washington%2C+DC+20001" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Cervecería alemana cerca de Mount Vernon Square, que figura como bar del Borussia Dortmund. Los sábados y domingos abre a las 10:00.</p>
+      <p class="mab-ig"><a href="https://www.prostdc.com" target="_blank" rel="noopener">🌐 Web</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=dc-prost-mount-vernon">¿Gestionas este local? Confirma tus partidos →</a></p>
     </article>
     </div>
-    <p><a href="/es?city=Washington">Ver los 9 bares deportivos de Washington</a></p>
+    <p><a href="/es/washington">Ver los 17 bares deportivos de Washington</a></p>
     <p class="other-fans">Otras aficiones en Washington: <a href="/es/liverpool-in-washington">Liverpool FC</a></p>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Peñas del Arsenal en Washington", "numberOfItems": 9, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "DC Armoury", "address": {"@type": "PostalAddress", "streetAddress": "1348 Florida Ave NW, Washington, DC 20009 (Franklin Hall)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.92005, "longitude": -77.03125}, "hasMap": "https://maps.google.com/?q=Franklin+Hall+1348+Florida+Ave+NW+Washington", "sameAs": "https://www.instagram.com/dcarmoury/", "event": [{"@type": "SportsEvent", "name": "Crystal Palace vs Arsenal", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "DC Armoury", "address": {"@type": "PostalAddress", "streetAddress": "1348 Florida Ave NW, Washington, DC 20009 (Franklin Hall)", "addressLocality": "Washington"}}, "homeTeam": {"@type": "SportsTeam", "name": "Crystal Palace"}, "awayTeam": {"@type": "SportsTeam", "name": "Arsenal"}}]}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Capital City Blues (Whitlow's on U Street)", "address": {"@type": "PostalAddress", "streetAddress": "901 U St NW, Washington, DC 20001 (Whitlow's on U Street)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.91716, "longitude": -77.02417}, "hasMap": "https://maps.google.com/?q=Whitlow's+on+U+Street+901+U+St+NW+Washington+DC"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "The Town Tavern", "address": {"@type": "PostalAddress", "streetAddress": "The Town Tavern, 2323 18th St NW, Washington, DC 20009", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.920311, "longitude": -77.041629}, "hasMap": "https://maps.google.com/?q=Town+Tavern+2323+18th+St+NW+Washington+DC", "sameAs": "https://www.instagram.com/dcninerempire/"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "DC Toffees (Across The Pond)", "address": {"@type": "PostalAddress", "streetAddress": "1732 Connecticut Ave NW, Washington, DC 20009 (Across The Pond)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.91314, "longitude": -77.04535}, "hasMap": "https://maps.google.com/?q=Across+The+Pond+1732+Connecticut+Ave+NW+Washington"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Public Bar Live", "address": {"@type": "PostalAddress", "streetAddress": "1214 18th St NW, Washington, DC 20036", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.90631, "longitude": -77.0419}, "url": "https://www.publicbarlive.com", "hasMap": "https://maps.google.com/?q=Public+Bar+Live+1214+18th+St+NW+Washington+DC", "sameAs": "https://www.instagram.com/publicbarlivedc/", "event": [{"@type": "SportsEvent", "name": "Baltimore Ravens vs Cleveland Browns", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Public Bar Live", "address": {"@type": "PostalAddress", "streetAddress": "1214 18th St NW, Washington, DC 20036", "addressLocality": "Washington"}}, "homeTeam": {"@type": "SportsTeam", "name": "Baltimore Ravens"}, "awayTeam": {"@type": "SportsTeam", "name": "Cleveland Browns"}}]}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "OLSC Washington D.C. (The Queen Vic)", "address": {"@type": "PostalAddress", "streetAddress": "The Queen Vic, 1206 H St NE, Washington, DC 20002", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.9003573, "longitude": -76.9898735}, "hasMap": "https://maps.google.com/?q=The+Queen+Vic+1206+H+St+NE+Washington+DC", "sameAs": "https://www.instagram.com/olscwashingtondc/"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Arlington Spurs (Ireland's Four Courts)", "address": {"@type": "PostalAddress", "streetAddress": "2051 Wilson Blvd, Arlington, VA 22201 (Ireland's Four Courts)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.8919, "longitude": -77.08422}, "hasMap": "https://maps.google.com/?q=Ireland's+Four+Courts+2051+Wilson+Blvd+Arlington+VA"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Red Devils DC (Solace Outpost Navy Yard)", "address": {"@type": "PostalAddress", "streetAddress": "71 Potomac Ave SE, Washington, DC 20003 (Solace Outpost Navy Yard)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.87149, "longitude": -77.00697}, "hasMap": "https://maps.google.com/?q=Solace+Outpost+71+Potomac+Ave+SE+Washington+DC", "sameAs": "https://www.instagram.com/reddevilsdc/"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "OLSC Washington D.C. (Crystal City Sports Pub)", "address": {"@type": "PostalAddress", "streetAddress": "Crystal City Sports Pub, 529 23rd St S, Arlington, VA 22202", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.853563, "longitude": -77.0543145}, "hasMap": "https://maps.google.com/?q=Crystal+City+Sports+Pub+529+23rd+St+S+Arlington+VA", "sameAs": "https://www.instagram.com/olscwashingtondc/"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Peñas del Arsenal en Washington", "numberOfItems": 9, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "DC Armoury", "address": {"@type": "PostalAddress", "streetAddress": "1348 Florida Ave NW, Washington, DC 20009 (Franklin Hall)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.92005, "longitude": -77.03125}, "hasMap": "https://maps.google.com/?q=Franklin+Hall+1348+Florida+Ave+NW+Washington", "sameAs": "https://www.instagram.com/dcarmoury/"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Capital City Blues (Whitlow's on U Street)", "address": {"@type": "PostalAddress", "streetAddress": "901 U St NW, Washington, DC 20001 (Whitlow's on U Street)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.91716, "longitude": -77.02417}, "hasMap": "https://maps.google.com/?q=Whitlow's+on+U+Street+901+U+St+NW+Washington+DC"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "The Town Tavern", "address": {"@type": "PostalAddress", "streetAddress": "The Town Tavern, 2323 18th St NW, Washington, DC 20009", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.920311, "longitude": -77.041629}, "hasMap": "https://maps.google.com/?q=Town+Tavern+2323+18th+St+NW+Washington+DC", "sameAs": "https://www.instagram.com/dcninerempire/"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Easy Tiger Tavern", "address": {"@type": "PostalAddress", "streetAddress": "1817 Columbia Rd NW, Washington, DC 20009", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.921944, "longitude": -77.043616}, "url": "https://www.easytigerdc.com", "hasMap": "https://maps.google.com/?q=Easy+Tiger+Tavern+1817+Columbia+Rd+NW+Washington+DC", "sameAs": "https://www.instagram.com/easytigerdc/"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "DC Toffees (Across The Pond)", "address": {"@type": "PostalAddress", "streetAddress": "1732 Connecticut Ave NW, Washington, DC 20009 (Across The Pond)", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.91314, "longitude": -77.04535}, "hasMap": "https://maps.google.com/?q=Across+The+Pond+1732+Connecticut+Ave+NW+Washington"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "TallBoy", "address": {"@type": "PostalAddress", "streetAddress": "TallBoy, 1239 9th St NW, Washington, DC 20001", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.906577, "longitude": -77.023705}, "url": "https://www.tallboybar.com", "hasMap": "https://maps.google.com/?q=TallBoy+1239+9th+St+NW+Washington+DC", "sameAs": "https://www.instagram.com/tallboybar/"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Madhatter", "address": {"@type": "PostalAddress", "streetAddress": "1319 Connecticut Ave NW, Washington, DC 20036", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.9078618, "longitude": -77.042093}, "url": "https://www.madhatterdc.com", "hasMap": "https://maps.google.com/?q=Madhatter+1319+Connecticut+Ave+NW%2C+Washington%2C+DC+20036"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Public Bar Live", "address": {"@type": "PostalAddress", "streetAddress": "1214 18th St NW, Washington, DC 20036", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.90631, "longitude": -77.0419}, "url": "https://www.publicbarlive.com", "hasMap": "https://maps.google.com/?q=Public+Bar+Live+1214+18th+St+NW+Washington+DC", "sameAs": "https://www.instagram.com/publicbarlivedc/"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Prost DC", "address": {"@type": "PostalAddress", "streetAddress": "919 5th St NW, Washington, DC 20001", "addressLocality": "Washington"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.9019213, "longitude": -77.0186434}, "url": "https://www.prostdc.com", "hasMap": "https://maps.google.com/?q=Prost+DC+919+5th+St+NW%2C+Washington%2C+DC+20001"}}]}</script>
   </section>
   <section class="wrap" id="mab-faq">
     <h2>Preguntas frecuentes</h2>
     <h3>¿Dónde ven los partidos los aficionados del Arsenal en Washington?</h3>
     <p>Los aficionados del Arsenal en Washington se reúnen en DC Armoury (1348 Florida Ave NW). Sus locales salen en verde en el mapa siempre que juega el Arsenal.</p>
     <h3>¿Qué otros bares de Washington ponen fútbol?</h3>
-    <p>Cerca de las peñas del Arsenal también puedes ver fútbol en Capital City Blues (Whitlow&#x27;s on U Street), DC Toffees (Across The Pond) y OLSC Washington D.C. (The Queen Vic). Match &amp; Bars tiene 9 bares deportivos más en Washington.</p>
+    <p>Cerca de las peñas del Arsenal también puedes ver fútbol en Capital City Blues (Whitlow&#x27;s on U Street), Easy Tiger Tavern y DC Toffees (Across The Pond). Match &amp; Bars tiene 17 bares deportivos más en Washington.</p>
     <h3>¿Qué significan los colores verde, azul y gris del mapa?</h3>
     <p>Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match &amp; Bars y las confirmaciones semanales que revisa Match &amp; Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir.</p>
     <h3>¿De dónde salen las direcciones?</h3>
     <p>De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada».</p>
     <h3>¿Cómo puede un bar aparecer o confirmar sus partidos?</h3>
     <p>Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com.</p>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Dónde ven los partidos los aficionados del Arsenal en Washington?", "acceptedAnswer": {"@type": "Answer", "text": "Los aficionados del Arsenal en Washington se reúnen en DC Armoury (1348 Florida Ave NW). Sus locales salen en verde en el mapa siempre que juega el Arsenal."}}, {"@type": "Question", "name": "¿Qué otros bares de Washington ponen fútbol?", "acceptedAnswer": {"@type": "Answer", "text": "Cerca de las peñas del Arsenal también puedes ver fútbol en Capital City Blues (Whitlow's on U Street), DC Toffees (Across The Pond) y OLSC Washington D.C. (The Queen Vic). Match & Bars tiene 9 bares deportivos más en Washington."}}, {"@type": "Question", "name": "¿Qué significan los colores verde, azul y gris del mapa?", "acceptedAnswer": {"@type": "Answer", "text": "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."}}, {"@type": "Question", "name": "¿De dónde salen las direcciones?", "acceptedAnswer": {"@type": "Answer", "text": "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."}}, {"@type": "Question", "name": "¿Cómo puede un bar aparecer o confirmar sus partidos?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Dónde ven los partidos los aficionados del Arsenal en Washington?", "acceptedAnswer": {"@type": "Answer", "text": "Los aficionados del Arsenal en Washington se reúnen en DC Armoury (1348 Florida Ave NW). Sus locales salen en verde en el mapa siempre que juega el Arsenal."}}, {"@type": "Question", "name": "¿Qué otros bares de Washington ponen fútbol?", "acceptedAnswer": {"@type": "Answer", "text": "Cerca de las peñas del Arsenal también puedes ver fútbol en Capital City Blues (Whitlow's on U Street), Easy Tiger Tavern y DC Toffees (Across The Pond). Match & Bars tiene 17 bares deportivos más en Washington."}}, {"@type": "Question", "name": "¿Qué significan los colores verde, azul y gris del mapa?", "acceptedAnswer": {"@type": "Answer", "text": "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."}}, {"@type": "Question", "name": "¿De dónde salen las direcciones?", "acceptedAnswer": {"@type": "Answer", "text": "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."}}, {"@type": "Question", "name": "¿Cómo puede un bar aparecer o confirmar sus partidos?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com."}}]}</script>
   </section>
   <footer>
     <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
-      <p><strong>Bares deportivos por ciudad:</strong> <a href="/es/barcelona">Barcelona</a> · <a href="/es/london">Londres</a> · <a href="/es/new-york">Nueva York</a> · <a href="/es/paris">París</a> · <a href="/es/madrid">Madrid</a> · <a href="/es/dublin">Dublin</a> · <a href="/es/berlin">Berlín</a> · <a href="/es/rome">Roma</a> · <a href="/es/amsterdam">Ámsterdam</a> · <a href="/es/munich">Múnich</a> · <a href="/es/lisbon">Lisboa</a> · <a href="/es/liverpool-city">Liverpool</a> · <a href="/es/manchester">Manchester</a> · <a href="/es/milan">Milán</a> · <a href="/es/zurich">Zúrich</a> · <a href="/es/bilbao">Bilbao</a> · <a href="/es/brussels">Bruselas</a></p>
-      <p><strong>Peñas por equipo:</strong> <a href="/es/barca">FC Barcelona</a> · <a href="/es/atletico">Atlético de Madrid</a> · <a href="/es/realmadrid">Real Madrid</a> · <a href="/es/boca">Boca Juniors</a> · <a href="/es/river">River Plate</a> · <a href="/es/liverpool">Liverpool FC</a> · <a href="/es/manutd">Manchester United</a> · <a href="/es/bayern">Bayern Munich</a> · <a href="/es/arsenal">Arsenal</a> · <a href="/es/everton">Everton</a> · <a href="/es/manchester-city">Manchester City</a></p>
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="/es/amsterdam">Ámsterdam</a> · <a href="/es/athens">Atenas</a> · <a href="/es/barcelona">Barcelona</a> · <a href="/es/benidorm">Benidorm</a> · <a href="/es/berlin">Berlín</a> · <a href="/es/bilbao">Bilbao</a> · <a href="/es/boston">Boston</a> · <a href="/es/brussels">Bruselas</a> · <a href="/es/budapest">Budapest</a> · <a href="/es/cardiff">Cardiff</a> · <a href="/es/charlotte">Charlotte</a> · <a href="/es/mexico-city">Ciudad de México</a> · <a href="/es/cluj-napoca">Cluj-Napoca</a> · <a href="/es/copenhagen">Copenhague</a> · <a href="/es/cork">Cork</a> · <a href="/es/krakow">Cracovia</a> · <a href="/es/dublin">Dublín</a> · <a href="/es/istanbul">Estambul</a> · <a href="/es/stockholm">Estocolmo</a> · <a href="/es/philadelphia">Filadelfia</a> · <a href="/es/galway">Galway</a> · <a href="/es/lisbon">Lisboa</a> · <a href="/es/ljubljana">Liubliana</a> · <a href="/es/liverpool-city">Liverpool</a> · <a href="/es/london">Londres</a> · <a href="/es/los-angeles">Los Ángeles</a> · <a href="/es/luxembourg">Luxemburgo</a> · <a href="/es/madrid">Madrid</a> · <a href="/es/manchester">Manchester</a> · <a href="/es/milan">Milán</a> · <a href="/es/munich">Múnich</a> · <a href="/es/new-york">Nueva York</a> · <a href="/es/oslo">Oslo</a> · <a href="/es/paris">París</a> · <a href="/es/pittsburgh">Pittsburgh</a> · <a href="/es/prague">Praga</a> · <a href="/es/providence">Providence</a> · <a href="/es/rome">Roma</a> · <a href="/es/tampere">Tampere</a> · <a href="/es/tilburg">Tilburg</a> · <a href="/es/tokyo">Tokio</a> · <a href="/es/washington">Washington</a> · <a href="/es/zurich">Zúrich</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="/es/barca">FC Barcelona</a> · <a href="/es/atletico">Atlético de Madrid</a> · <a href="/es/realmadrid">Real Madrid</a> · <a href="/es/boca">Boca Juniors</a> · <a href="/es/river">River Plate</a> · <a href="/es/liverpool">Liverpool FC</a> · <a href="/es/manutd">Manchester United</a> · <a href="/es/bayern">Bayern Munich</a> · <a href="/es/arsenal">Arsenal</a> · <a href="/es/everton">Everton</a> · <a href="/es/manchester-city">Manchester City</a> · <a href="/es/chelsea">Chelsea</a> · <a href="/es/tottenham">Tottenham</a> · <a href="/es/leeds">Leeds United</a> · <a href="/es/49ers">San Francisco 49ers</a></p>
       <p><strong>Dónde ver a tu equipo:</strong> <a href="/es/realmadrid-in-madrid">Real Madrid en Madrid</a> · <a href="/es/barca-in-barcelona">FC Barcelona en Barcelona</a> · <a href="/es/atletico-in-london">Atlético de Madrid en Londres</a> · <a href="/es/atletico-in-madrid">Atlético de Madrid en Madrid</a> · <a href="/es/atletico-in-paris">Atlético de Madrid en París</a> · <a href="/es/arsenal-in-london">Arsenal en Londres</a> · <a href="/es/everton-in-liverpool">Everton en Liverpool</a> · <a href="/es/liverpool-in-liverpool">Liverpool FC en Liverpool</a> · <a href="/es/barca-in-london">FC Barcelona en Londres</a> · <a href="/es/liverpool-in-new-york">Liverpool FC en Nueva York</a> · <a href="/es/liverpool-in-paris">Liverpool FC en París</a> · <a href="/es/arsenal-in-chicago">Arsenal en Chicago</a></p>
       <p><strong>Guías:</strong> <a href="/es/fixtures">Partidos de esta semana</a> · <a href="/es/this-week">Los grandes partidos de la semana</a> · <a href="/es/nfl-spain">NFL en España</a> · <a href="/es/nfl-france">NFL en Francia</a> · <a href="/es/nfl-germany">NFL en Alemania</a> · <a href="/es/nfl-italy">NFL en Italia</a> · <a href="/es/laliga-china">LaLiga en China</a> · <a href="/es/india">Fútbol en la India</a></p>
-      <p><a href="/es/legal">Aviso legal, privacidad y créditos de imágenes</a></p>
+      <p><a href="/es/legal">Aviso legal, privacidad y cookies</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="/mab.js"></script>
   <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
   <script src="/track.js" defer></script>
 </body>
 </html>

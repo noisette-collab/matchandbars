@@ -20,7 +20,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="favicon.png" type="image/png" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script src="/consent.js" defer></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -138,7 +138,7 @@
   </section>
 
   <section class="wrap" id="mab-stats">
-    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in figures</strong> (data of <time datetime="2026-12-27">27 Dec 2026</time>): 2,184 venues · 736 cities · 74 countries · 736 supporters clubs. This round (<time datetime="2026-12-25">Fri 25</time> – <time datetime="2026-12-27">Sun 27 Dec</time>): 650 venues confirmed in green for at least one of its 41 matches.</p>
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in figures</strong> (data of <time datetime="2026-12-28">28 Dec 2026</time>): 3,767 venues · 1,160 cities · 79 countries · 744 supporters clubs. This round (<time datetime="2026-12-28">Mon 28</time> – <time datetime="2026-12-31">Thu 31 Dec</time>): 602 venues confirmed in green for at least one of its 12 matches.</p>
   </section>
   <section class="wrap" id="for-bars">
     <div class="fb-box fb-quick" id="confirm">
@@ -150,6 +150,7 @@
         <label>WhatsApp or email <span class="fb-opt">(only to confirm with you, never shown)</span> <input type="text" name="contact" required maxlength="120" autocomplete="email" /></label>
         <label>Matches you show <span class="fb-opt">(optional)</span> <textarea name="matches" rows="2" maxlength="500" placeholder="LaLiga, Champions League, Premier League this weekend…"></textarea></label>
         <div class="fb-actions"><button type="submit" class="fb-btn fb-btn-big">Confirm my matches</button> <a class="fb-btn fb-wa fb-btn-big" id="fb-wa" href="/api/whatsapp" target="_blank" rel="noopener">💬 Or send it on WhatsApp</a></div>
+        <p class="fb-muted" style="margin:12px 0 0;font-size:.85rem">We use these details only to check your venue and its matches. <a href="/legal#privacy">Privacy policy</a></p>
         <p class="fb-status" id="fb-quick-status" aria-live="polite"></p>
       </form>
     </div>
@@ -189,6 +190,7 @@
         <button type="submit" class="fb-btn">Log in / Sign up</button>
         <button type="button" class="fb-btn ghost" id="fb-forgot">Forgot your password?</button>
       </form>
+      <p class="fb-muted" style="margin:12px 0 0;font-size:.85rem">We use these details only to check your venue and its matches. <a href="/legal#privacy">Privacy policy</a></p>
       <p class="fb-status" id="fb-auth-status"></p>
     </div>
 
@@ -292,11 +294,11 @@
 
   <footer>
     <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
-      <p><strong>Sports bars by city:</strong> <a href="/barcelona">Barcelona</a> · <a href="/london">London</a> · <a href="/new-york">New York</a> · <a href="/paris">Paris</a> · <a href="/madrid">Madrid</a> · <a href="/dublin">Dublin</a> · <a href="/berlin">Berlin</a> · <a href="/rome">Rome</a> · <a href="/amsterdam">Amsterdam</a> · <a href="/munich">Munich</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/manchester">Manchester</a> · <a href="/milan">Milan</a> · <a href="/zurich">Zurich</a> · <a href="/bilbao">Bilbao</a> · <a href="/brussels">Brussels</a></p>
-      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a></p>
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/athens">Athens</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/istanbul">Istanbul</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/new-york">New York</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/rome">Rome</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
       <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
       <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
-      <p><a href="/legal">Legal notice, privacy and image credits</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
 
   <script src="/mab.js"></script>

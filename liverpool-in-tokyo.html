@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Where to Watch Liverpool FC in Tokyo | Match &amp; Bars</title>
-  <meta name="description" content="Liverpool FC fans in Tokyo meet at OLSC Japan (Public House Epilogue) at Ebisu 1-6-3. Map, next fixtures and 7 more sports bars." />
+  <meta name="description" content="Liverpool FC fans in Tokyo meet at OLSC Japan (Public House Epilogue) at Ebisu 1-6-3. Map, next fixtures and 17 more sports bars." />
   <link rel="canonical" href="https://www.matchandbars.com/liverpool-in-tokyo" />
   <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/liverpool-in-tokyo" />
   <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/liverpool-in-tokyo" />
@@ -12,7 +12,7 @@
   <meta name="robots" content="noindex, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Where to Watch Liverpool FC in Tokyo | Match &amp; Bars" />
-  <meta property="og:description" content="Liverpool FC fans in Tokyo meet at OLSC Japan (Public House Epilogue) at Ebisu 1-6-3. Map, next fixtures and 7 more sports bars." />
+  <meta property="og:description" content="Liverpool FC fans in Tokyo meet at OLSC Japan (Public House Epilogue) at Ebisu 1-6-3. Map, next fixtures and 17 more sports bars." />
   <meta property="og:url" content="https://www.matchandbars.com/liverpool-in-tokyo" />
   <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/The_Kop_at_Anfield_Stadium%2C_Liverpool_-_geograph.org.uk_-_5885064.jpg/1280px-The_Kop_at_Anfield_Stadium%2C_Liverpool_-_geograph.org.uk_-_5885064.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,7 +22,7 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="icon" href="favicon.png" type="image/png" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script src="/consent.js" defer></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -42,41 +42,126 @@
         <a href="/fixtures">Fixtures</a>
         <div class="team-drop">
           <button type="button" class="team-btn">Cities ▾</button>
-          <div class="team-menu">
-            <a href="/barcelona">Barcelona</a>
-            <a href="/london">London</a>
-            <a href="/new-york">New York</a>
-            <a href="/paris">Paris</a>
-            <a href="/madrid">Madrid</a>
-            <a href="/dublin">Dublin</a>
-            <a href="/berlin">Berlin</a>
-            <a href="/rome">Rome</a>
-            <a href="/amsterdam">Amsterdam</a>
-            <a href="/munich">Munich</a>
-            <a href="/lisbon">Lisbon</a>
-            <a href="/liverpool-city">Liverpool</a>
-            <a href="/manchester">Manchester</a>
-            <a href="/milan">Milan</a>
-            <a href="/zurich">Zurich</a>
-            <a href="/bilbao">Bilbao</a>
-            <a href="/brussels">Brussels</a>
-          </div>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/athens">Athens</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/benidorm">Benidorm</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/budapest">Budapest</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cluj-napoca">Cluj-Napoca</a>
+                <a href="/copenhagen">Copenhagen</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/galway">Galway</a>
+                <a href="/istanbul">Istanbul</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/ljubljana">Ljubljana</a>
+                <a href="/london">London</a>
+                <a href="/luxembourg">Luxembourg</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/oslo">Oslo</a>
+                <a href="/paris">Paris</a>
+                <a href="/prague">Prague</a>
+                <a href="/rome">Rome</a>
+                <a href="/stockholm">Stockholm</a>
+                <a href="/tampere">Tampere</a>
+                <a href="/tilburg">Tilburg</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/boston">Boston</a>
+                <a href="/charlotte">Charlotte</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/new-york">New York</a>
+                <a href="/philadelphia">Philadelphia</a>
+                <a href="/pittsburgh">Pittsburgh</a>
+                <a href="/providence">Providence</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
         </div>
         <div class="team-drop">
           <button type="button" class="team-btn">Your team ▾</button>
-          <div class="team-menu">
-            <a href="/barca">Barça</a>
-            <a href="/atletico">Atlético Madrid</a>
-            <a href="/realmadrid">Real Madrid</a>
-            <a href="/boca">Boca Juniors</a>
-            <a href="/river">River Plate</a>
-            <a href="/liverpool">Liverpool</a>
-            <a href="/everton">Everton</a>
-            <a href="/manutd">Manchester United</a>
-            <a href="/manchester-city">Manchester City</a>
-            <a href="/bayern">Bayern</a>
-            <a href="/arsenal">Arsenal</a>
-          </div>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
         </div>
         <div class="langs" aria-label="Language"><a href="/liverpool-in-tokyo" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/liverpool-in-tokyo" hreflang="es" lang="es">ES</a></div>
       </nav>
@@ -90,13 +175,13 @@
     </div>
   </section>
   <section class="wrap" id="mab-answer">
-    <p class="mab-answer"><strong>In short:</strong> Liverpool FC fans in Tokyo meet at OLSC Japan (Public House Epilogue). Match &amp; Bars also lists 7 other venues in Tokyo. On the map every venue is blue until you pick a Liverpool FC match: then these clubs and the bars that have confirmed it turn green, and the rest turn grey because they have not confirmed it yet (ask before you go).</p>
+    <p class="mab-answer"><strong>In short:</strong> Liverpool FC fans in Tokyo meet at OLSC Japan (Public House Epilogue). Match &amp; Bars also lists 17 other venues in Tokyo. On the map every venue is blue until you pick a Liverpool FC match: then these clubs and the bars that have confirmed it turn green, and the rest turn grey because they have not confirmed it yet (ask before you go).</p>
     <a class="map-cta" href="/?city=Tokyo&amp;team=Liverpool" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Liverpool FC clubs and bars in Tokyo on the map</strong><small>Interactive map: choose a match and confirmed venues turn green</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
   </section>
   <section class="wrap">
     <div class="intro">
       <h2>Liverpool FC fans in Tokyo</h2>
-      <p>Liverpool FC fans in Tokyo meet at OLSC Japan (Public House Epilogue) at Ebisu 1-6-3. If you can't make it, Tokyo has 7 other sports bars on the map, such as ESTADIO Shibuya and THE FooTNiK Ebisu.</p>
+      <p>Liverpool FC fans in Tokyo meet at OLSC Japan (Public House Epilogue) at Ebisu 1-6-3. If you can't make it, Tokyo has 17 other sports bars on the map, such as ESTADIO Shibuya and THE FooTNiK Ebisu.</p>
       <p>Below you will find their meeting venues on the map, the next Liverpool FC matches and other sports bars in Tokyo. On the map, Liverpool FC supporters clubs are always green when Liverpool FC play, and so are the bars that have confirmed the match. Only the venues in grey are not confirmed yet: ask them before you go. Want your club listed? <a href="/for-bars">Add it here</a>.</p>
     </div>
   </section>
@@ -113,14 +198,46 @@
       <p class="mab-claim"><a href="/for-bars?venue=lfc-japan">Run this venue? Confirm your matches →</a></p>
     </article>
     </div>
-    <div class="section-head"><h2>Sports bars near the Liverpool FC clubs in Tokyo</h2><p>7 of 7</p></div>
+    <div class="section-head"><h2>Sports bars near the Liverpool FC clubs in Tokyo</h2><p>8 of 17</p></div>
     <div class="grid">
+    <article class="card mab-card st-blue" data-venue="tokyo-sports-bar-fiori">
+      <div class="mab-head"><h3>Sports Bar Fiori</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Shinjuku Q Flat Bldg. 2F, 5-4-1 Shinjuku, Shinjuku-ku, Tokyo 160-0022 · <a class="mab-maplink" href="https://maps.google.com/?q=Sports+Bar+Fiori+Shinjuku+Q+Flat+Bldg.+2F%2C+5-4-1+Shinjuku%2C+Shinjuku-ku%2C+Tokyo+160-0022" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Boxing</span></div>
+      <p class="mab-note">Sports bar near Shinjuku-sanchome and Shinjuku-gyoemmae stations, mainly for football, with ticketed screenings of Premier League matches. Opening hours follow the matches; closed on Mondays.</p>
+      <p class="mab-ig"><a href="https://fiori-net.com/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tokyo-sports-bar-fiori">Run this venue? Confirm your matches →</a></p>
+    </article>
     <article class="card mab-card st-blue" data-venue="tokyo-footnik-ebisu">
       <div class="mab-head"><h3>THE FooTNiK Ebisu</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
       <p class="meta">Asahi Bldg. 1F, 1-11-2 Ebisu, Shibuya, Tokyo 150-0013 · <a class="mab-maplink" href="https://maps.google.com/?q=THE+FooTNiK+Ebisu+Asahi+Bldg.+1F,+1-11-2+Ebisu,+Shibuya,+Tokyo+150-0013" target="_blank" rel="noopener">📍 Map</a></p>
       <div class="tags"><span class="tag">Football</span></div>
       <p class="mab-note">British-style pub a short walk from Ebisu Station that screens live Premier League matches on a projector, with fish and chips and English pies. Reservations accepted. Phone: +81 3-5795-0144.</p>
       <p class="mab-claim"><a href="/for-bars?venue=tokyo-footnik-ebisu">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tokyo-kitsune-shibuya">
+      <div class="mab-head"><h3>Dining &amp; Bar KITSUNE</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">B1, 2-20-13 Higashi, Shibuya-ku, Tokyo 150-0011 · <a class="mab-maplink" href="https://maps.google.com/?q=Dining+%26+Bar+KITSUNE+B1%2C+2-20-13+Higashi%2C+Shibuya-ku%2C+Tokyo+150-0011" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Restaurant and bar between Shibuya and Ebisu that shows football, baseball and the NFL. It announced a live viewing of the Super Bowl in 2026.</p>
+      <p class="mab-ig"><a href="https://kitsune-web.jp/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tokyo-kitsune-shibuya">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tokyo-cafe-bar-noi">
+      <div class="mab-head"><h3>Cafe &amp; Bar Noi</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Aoyama NS Bldg. B1F, 5-50-5 Jingumae, Shibuya-ku, Tokyo 150-0001 · <a class="mab-maplink" href="https://maps.google.com/?q=Cafe+%26+Bar+Noi+Aoyama+NS+Bldg.+B1F%2C+5-50-5+Jingumae%2C+Shibuya-ku%2C+Tokyo+150-0001" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">NBA</span><span class="tag">F1</span></div>
+      <p class="mab-note">Basement bar in Aoyama that shows the J.League, the AFC Champions League, European football, rugby, baseball and F1. Closed on Sundays. Phone: +81 3-6427-2881.</p>
+      <p class="mab-ig"><a href="https://www.bar-noi.com/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tokyo-cafe-bar-noi">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="tokyo-hub-shibuya-2">
+      <div class="mab-head"><h3>HUB Shibuya 2nd</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Shu Shibuya, 25-9 Udagawacho, Shibuya-ku, Tokyo 150-0042 · <a class="mab-maplink" href="https://maps.google.com/?q=HUB+Shibuya+2nd+Shu+Shibuya%2C+25-9+Udagawacho%2C+Shibuya-ku%2C+Tokyo+150-0042" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Rugby</span></div>
+      <p class="mab-note">Branch of the HUB chain of British-style pubs, on Center Gai in Shibuya, with monitors for football, baseball and rugby.</p>
+      <p class="mab-ig"><a href="https://r.gnavi.co.jp/nr9uh1gt0000/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tokyo-hub-shibuya-2">Run this venue? Confirm your matches →</a></p>
     </article>
     <article class="card mab-card st-blue" data-venue="tokyo-estadio-shibuya">
       <div class="mab-head"><h3>ESTADIO Shibuya</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
@@ -130,72 +247,52 @@
       <p class="mab-ig"><a href="https://www.instagram.com/fusio_japan/" target="_blank" rel="noopener">@fusio_japan</a></p>
       <p class="mab-claim"><a href="/for-bars?venue=tokyo-estadio-shibuya">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card mab-card st-blue" data-venue="barca-japan">
-      <div class="mab-head"><h3>Penya Barcelonista Japan</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
-      <p class="meta">Japan, 〒150-0047 Tokyo, Shibuya, Kamiyamachō, 11−１７ 日興パレス渋谷504号室 · <a class="mab-maplink" href="https://maps.google.com/?q=Tokyo" target="_blank" rel="noopener">📍 Map</a></p>
-      <div class="tags"><span class="tag">Football</span></div>
-      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/barca">Barcelona</a></p>
-      <p class="mab-note">Penya / supporters club del Barça al Japó.</p>
-      <p class="mab-claim"><a href="/for-bars?venue=barca-japan">Run this venue? Confirm your matches →</a></p>
+    <article class="card mab-card st-blue" data-venue="tokyo-the-grafton-gotanda">
+      <div class="mab-head"><h3>The Grafton</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Itoh Bldg. Part 3 B1F, 2-26-5 Nishi-Gotanda, Shinagawa-ku, Tokyo 141-0031 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Grafton+Itoh+Bldg.+Part+3+B1F%2C+2-26-5+Nishi-Gotanda%2C+Shinagawa-ku%2C+Tokyo+141-0031" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">NBA</span></div>
+      <p class="mab-note">Craft beer pub in Gotanda with a big projector screen for Japan matches, football, rugby, baseball and basketball. Open Mon-Fri 6 PM-2 AM, Sat 4 PM-midnight; closed on Sundays.</p>
+      <p class="mab-ig"><a href="https://the-grafton.com/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tokyo-the-grafton-gotanda">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card mab-card st-blue" data-venue="tokyo-footnik-osaki">
-      <div class="mab-head"><h3>The Footnik Osaki</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
-      <p class="meta">ThinkPark Plaza 1F, 2-1-1 Osaki, Shinagawa, Tokyo 141-0032 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Footnik+Osaki+ThinkPark+Plaza+1F,+2-1-1+Osaki,+Shinagawa,+Tokyo+141-0032" target="_blank" rel="noopener">📍 Map</a></p>
-      <div class="tags"><span class="tag">Football</span></div>
-      <p class="mab-note">Sports bar with large screens and house-brewed craft beer; group reservations. Phone: +81 50-5485-7726.</p>
-      <p class="mab-claim"><a href="/for-bars?venue=tokyo-footnik-osaki">Run this venue? Confirm your matches →</a></p>
-    </article>
-    <article class="card mab-card st-blue" data-venue="tokyo-man-in-the-moon">
-      <div class="mab-head"><h3>Man In The Moon Irish Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
-      <p class="meta">TKK 2nd Shinbashi Bldg. 1F, 3-15-4 Shinbashi, Minato City, Tokyo 105-0004 · <a class="mab-maplink" href="https://maps.google.com/?q=Man+In+The+Moon+Irish+Pub+TKK+2nd+Shinbashi+Bldg.+1F,+3-15-4+Shinbashi,+Minato+City,+Tokyo+105-0004" target="_blank" rel="noopener">📍 Map</a></p>
-      <div class="tags"><span class="tag">Football</span></div>
-      <p class="mab-note">Irish pub in Shinbashi listed among Tokyo pubs showing Premier League matches.</p>
-      <p class="mab-claim"><a href="/for-bars?venue=tokyo-man-in-the-moon">Run this venue? Confirm your matches →</a></p>
-    </article>
-    <article class="card mab-card st-blue" data-venue="tokyo-morris-lamb-chop">
-      <div class="mab-head"><h3>Morris Lamb Chop</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
-      <p class="meta">B1, 3-20-8 Shinjuku, Shinjuku City, Tokyo 160-0022 · <a class="mab-maplink" href="https://maps.google.com/?q=Morris+Lamb+Chop+B1,+3-20-8+Shinjuku,+Shinjuku+City,+Tokyo+160-0022" target="_blank" rel="noopener">📍 Map</a></p>
-      <div class="tags"><span class="tag">Football</span></div>
-      <p class="mab-note">British-style basement pub that shows Manchester United and Premier League games, with British ales on tap. Phone: +81 3-5341-4038.</p>
-      <p class="mab-claim"><a href="/for-bars?venue=tokyo-morris-lamb-chop">Run this venue? Confirm your matches →</a></p>
-    </article>
-    <article class="card mab-card st-blue" data-venue="newcastle-tokyo-2nd-half">
-      <div class="mab-head"><h3>Japan Mags (British Pub 2nd Half, Takadanobaba)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
-      <p class="meta">British Pub 2nd Half, Domus Sani Yanagawa 3F, 3-2-13 Takadanobaba, Shinjuku-ku, Tokyo 169-0075, Japan · <a class="mab-maplink" href="https://maps.google.com/?q=British+Pub+2ND+HALF+3-2-13+Takadanobaba+Shinjuku+Tokyo" target="_blank" rel="noopener">📍 Map</a></p>
-      <div class="tags"><span class="tag">Football</span></div>
-      <p class="mab-clubs">🛡️ Supporters clubs that meet here: Newcastle</p>
-      <p class="mab-note">Japan Mags, the Newcastle United supporters club in Japan.</p>
-      <p class="mab-ig"><a href="https://www.instagram.com/japanmags/" target="_blank" rel="noopener">@japanmags</a></p>
-      <p class="mab-claim"><a href="/for-bars?venue=newcastle-tokyo-2nd-half">Run this venue? Confirm your matches →</a></p>
+    <article class="card mab-card st-blue" data-venue="tokyo-two-dogs-taproom">
+      <div class="mab-head"><h3>Two Dogs Taproom</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Aries Bldg. 2F, 3-15-24 Roppongi, Minato-ku, Tokyo 106-0032 · <a class="mab-maplink" href="https://maps.google.com/?q=Two+Dogs+Taproom+Aries+Bldg.+2F%2C+3-15-24+Roppongi%2C+Minato-ku%2C+Tokyo+106-0032" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">NBA</span><span class="tag">ufc</span></div>
+      <p class="mab-note">Craft beer and pizza bar in Roppongi that shows live sport, above all American: NFL, NBA Finals and UFC. Open Mon-Sat 5 PM-11 PM.</p>
+      <p class="mab-ig"><a href="https://www.twodogs-tokyo.com/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=tokyo-two-dogs-taproom">Run this venue? Confirm your matches →</a></p>
     </article>
     </div>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Liverpool FC supporters clubs in Tokyo", "numberOfItems": 8, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "OLSC Japan (Public House Epilogue)", "address": {"@type": "PostalAddress", "streetAddress": "Ebisu 1-6-3, General Bldg Ebisu East B1F, Shibuya, Tokyo 150-0013 (Public House Epilogue)", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.646295, "longitude": 139.714385}, "url": "https://www.liverpoolsc.jp", "hasMap": "https://maps.google.com/?q=Ebisu+1-6-3,+General+Bldg+Ebisu+East+B1F,+Shibuya,+Tokyo+150-0013"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "THE FooTNiK Ebisu", "address": {"@type": "PostalAddress", "streetAddress": "Asahi Bldg. 1F, 1-11-2 Ebisu, Shibuya, Tokyo 150-0013", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.64662, "longitude": 139.71145}, "hasMap": "https://maps.google.com/?q=THE+FooTNiK+Ebisu+Asahi+Bldg.+1F,+1-11-2+Ebisu,+Shibuya,+Tokyo+150-0013"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "ESTADIO Shibuya", "address": {"@type": "PostalAddress", "streetAddress": "Shibuya Football Tower B1F, 3-10 Udagawacho, Shibuya-ku, Tokyo", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.66252, "longitude": 139.69862}, "hasMap": "https://maps.google.com/?q=ESTADIO+Shibuya+Udagawacho+3-10", "sameAs": "https://www.instagram.com/fusio_japan/"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Penya Barcelonista Japan", "address": {"@type": "PostalAddress", "streetAddress": "Japan, 〒150-0047 Tokyo, Shibuya, Kamiyamachō, 11−１７ 日興パレス渋谷504号室", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.66368, "longitude": 139.69389}, "hasMap": "https://maps.google.com/?q=Tokyo"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "The Footnik Osaki", "address": {"@type": "PostalAddress", "streetAddress": "ThinkPark Plaza 1F, 2-1-1 Osaki, Shinagawa, Tokyo 141-0032", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.6186, "longitude": 139.72774}, "hasMap": "https://maps.google.com/?q=The+Footnik+Osaki+ThinkPark+Plaza+1F,+2-1-1+Osaki,+Shinagawa,+Tokyo+141-0032"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Man In The Moon Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "TKK 2nd Shinbashi Bldg. 1F, 3-15-4 Shinbashi, Minato City, Tokyo 105-0004", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.66538, "longitude": 139.75617}, "hasMap": "https://maps.google.com/?q=Man+In+The+Moon+Irish+Pub+TKK+2nd+Shinbashi+Bldg.+1F,+3-15-4+Shinbashi,+Minato+City,+Tokyo+105-0004"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Morris Lamb Chop", "address": {"@type": "PostalAddress", "streetAddress": "B1, 3-20-8 Shinjuku, Shinjuku City, Tokyo 160-0022", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.69286, "longitude": 139.70304}, "hasMap": "https://maps.google.com/?q=Morris+Lamb+Chop+B1,+3-20-8+Shinjuku,+Shinjuku+City,+Tokyo+160-0022"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Japan Mags (British Pub 2nd Half, Takadanobaba)", "address": {"@type": "PostalAddress", "streetAddress": "British Pub 2nd Half, Domus Sani Yanagawa 3F, 3-2-13 Takadanobaba, Shinjuku-ku, Tokyo 169-0075, Japan", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.71436, "longitude": 139.70329}, "hasMap": "https://maps.google.com/?q=British+Pub+2ND+HALF+3-2-13+Takadanobaba+Shinjuku+Tokyo", "sameAs": "https://www.instagram.com/japanmags/"}}]}</script>
+    <p><a href="/tokyo">See all 17 sports bars in Tokyo</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Liverpool FC supporters clubs in Tokyo", "numberOfItems": 9, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "OLSC Japan (Public House Epilogue)", "address": {"@type": "PostalAddress", "streetAddress": "Ebisu 1-6-3, General Bldg Ebisu East B1F, Shibuya, Tokyo 150-0013 (Public House Epilogue)", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.646295, "longitude": 139.714385}, "url": "https://www.liverpoolsc.jp", "hasMap": "https://maps.google.com/?q=Ebisu+1-6-3,+General+Bldg+Ebisu+East+B1F,+Shibuya,+Tokyo+150-0013"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Sports Bar Fiori", "address": {"@type": "PostalAddress", "streetAddress": "Shinjuku Q Flat Bldg. 2F, 5-4-1 Shinjuku, Shinjuku-ku, Tokyo 160-0022", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.691673, "longitude": 139.710617}, "url": "https://fiori-net.com/", "hasMap": "https://maps.google.com/?q=Sports+Bar+Fiori+Shinjuku+Q+Flat+Bldg.+2F%2C+5-4-1+Shinjuku%2C+Shinjuku-ku%2C+Tokyo+160-0022", "event": [{"@type": "SportsEvent", "name": "Aston Villa vs Liverpool", "startDate": "2026-12-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Sports Bar Fiori", "address": {"@type": "PostalAddress", "streetAddress": "Shinjuku Q Flat Bldg. 2F, 5-4-1 Shinjuku, Shinjuku-ku, Tokyo 160-0022", "addressLocality": "Tokyo"}}, "homeTeam": {"@type": "SportsTeam", "name": "Aston Villa"}, "awayTeam": {"@type": "SportsTeam", "name": "Liverpool"}}, {"@type": "SportsEvent", "name": "Fulham vs Arsenal", "startDate": "2026-12-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Sports Bar Fiori", "address": {"@type": "PostalAddress", "streetAddress": "Shinjuku Q Flat Bldg. 2F, 5-4-1 Shinjuku, Shinjuku-ku, Tokyo 160-0022", "addressLocality": "Tokyo"}}, "homeTeam": {"@type": "SportsTeam", "name": "Fulham"}, "awayTeam": {"@type": "SportsTeam", "name": "Arsenal"}}]}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "THE FooTNiK Ebisu", "address": {"@type": "PostalAddress", "streetAddress": "Asahi Bldg. 1F, 1-11-2 Ebisu, Shibuya, Tokyo 150-0013", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.64662, "longitude": 139.71145}, "hasMap": "https://maps.google.com/?q=THE+FooTNiK+Ebisu+Asahi+Bldg.+1F,+1-11-2+Ebisu,+Shibuya,+Tokyo+150-0013"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Dining & Bar KITSUNE", "address": {"@type": "PostalAddress", "streetAddress": "B1, 2-20-13 Higashi, Shibuya-ku, Tokyo 150-0011", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.653352, "longitude": 139.7090188}, "url": "https://kitsune-web.jp/", "hasMap": "https://maps.google.com/?q=Dining+%26+Bar+KITSUNE+B1%2C+2-20-13+Higashi%2C+Shibuya-ku%2C+Tokyo+150-0011"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Cafe & Bar Noi", "address": {"@type": "PostalAddress", "streetAddress": "Aoyama NS Bldg. B1F, 5-50-5 Jingumae, Shibuya-ku, Tokyo 150-0001", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.66304, "longitude": 139.710159}, "url": "https://www.bar-noi.com/", "hasMap": "https://maps.google.com/?q=Cafe+%26+Bar+Noi+Aoyama+NS+Bldg.+B1F%2C+5-50-5+Jingumae%2C+Shibuya-ku%2C+Tokyo+150-0001"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "HUB Shibuya 2nd", "address": {"@type": "PostalAddress", "streetAddress": "Shu Shibuya, 25-9 Udagawacho, Shibuya-ku, Tokyo 150-0042", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.660667, "longitude": 139.698914}, "url": "https://r.gnavi.co.jp/nr9uh1gt0000/", "hasMap": "https://maps.google.com/?q=HUB+Shibuya+2nd+Shu+Shibuya%2C+25-9+Udagawacho%2C+Shibuya-ku%2C+Tokyo+150-0042"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "ESTADIO Shibuya", "address": {"@type": "PostalAddress", "streetAddress": "Shibuya Football Tower B1F, 3-10 Udagawacho, Shibuya-ku, Tokyo", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.66252, "longitude": 139.69862}, "hasMap": "https://maps.google.com/?q=ESTADIO+Shibuya+Udagawacho+3-10", "sameAs": "https://www.instagram.com/fusio_japan/"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "The Grafton", "address": {"@type": "PostalAddress", "streetAddress": "Itoh Bldg. Part 3 B1F, 2-26-5 Nishi-Gotanda, Shinagawa-ku, Tokyo 141-0031", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.624893, "longitude": 139.720551}, "url": "https://the-grafton.com/", "hasMap": "https://maps.google.com/?q=The+Grafton+Itoh+Bldg.+Part+3+B1F%2C+2-26-5+Nishi-Gotanda%2C+Shinagawa-ku%2C+Tokyo+141-0031"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Two Dogs Taproom", "address": {"@type": "PostalAddress", "streetAddress": "Aries Bldg. 2F, 3-15-24 Roppongi, Minato-ku, Tokyo 106-0032", "addressLocality": "Tokyo"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.6626331, "longitude": 139.7352113}, "url": "https://www.twodogs-tokyo.com/", "hasMap": "https://maps.google.com/?q=Two+Dogs+Taproom+Aries+Bldg.+2F%2C+3-15-24+Roppongi%2C+Minato-ku%2C+Tokyo+106-0032"}}]}</script>
   </section>
   <section class="wrap" id="mab-faq">
     <h2>Frequently asked questions</h2>
     <h3>Where do Liverpool FC fans watch matches in Tokyo?</h3>
     <p>Liverpool FC fans in Tokyo meet at OLSC Japan (Public House Epilogue) (Ebisu 1-6-3). Their venues show in green on the map whenever Liverpool FC play.</p>
     <h3>Which other bars in Tokyo show football?</h3>
-    <p>Near the Liverpool FC clubs you can also watch football at THE FooTNiK Ebisu, ESTADIO Shibuya and Penya Barcelonista Japan. Match &amp; Bars lists 7 other sports bars in Tokyo.</p>
+    <p>Near the Liverpool FC clubs you can also watch football at Sports Bar Fiori, THE FooTNiK Ebisu and Dining &amp; Bar KITSUNE. Match &amp; Bars lists 17 other sports bars in Tokyo.</p>
     <h3>What do the green, blue and grey pins on the map mean?</h3>
     <p>With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match &amp; Bars and the weekly confirmations checked by Match &amp; Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go.</p>
     <h3>Where do the addresses come from?</h3>
     <p>From public sources: the supporters clubs&#x27; own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says &quot;approximate location&quot;.</p>
     <h3>How can a bar get listed or confirm its matches?</h3>
     <p>On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to &quot;Run this venue? Confirm your matches&quot;. Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com.</p>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Where do Liverpool FC fans watch matches in Tokyo?", "acceptedAnswer": {"@type": "Answer", "text": "Liverpool FC fans in Tokyo meet at OLSC Japan (Public House Epilogue) (Ebisu 1-6-3). Their venues show in green on the map whenever Liverpool FC play."}}, {"@type": "Question", "name": "Which other bars in Tokyo show football?", "acceptedAnswer": {"@type": "Answer", "text": "Near the Liverpool FC clubs you can also watch football at THE FooTNiK Ebisu, ESTADIO Shibuya and Penya Barcelonista Japan. Match & Bars lists 7 other sports bars in Tokyo."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Where do Liverpool FC fans watch matches in Tokyo?", "acceptedAnswer": {"@type": "Answer", "text": "Liverpool FC fans in Tokyo meet at OLSC Japan (Public House Epilogue) (Ebisu 1-6-3). Their venues show in green on the map whenever Liverpool FC play."}}, {"@type": "Question", "name": "Which other bars in Tokyo show football?", "acceptedAnswer": {"@type": "Answer", "text": "Near the Liverpool FC clubs you can also watch football at Sports Bar Fiori, THE FooTNiK Ebisu and Dining & Bar KITSUNE. Match & Bars lists 17 other sports bars in Tokyo."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
   </section>
   <footer>
     <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
-      <p><strong>Sports bars by city:</strong> <a href="/barcelona">Barcelona</a> · <a href="/london">London</a> · <a href="/new-york">New York</a> · <a href="/paris">Paris</a> · <a href="/madrid">Madrid</a> · <a href="/dublin">Dublin</a> · <a href="/berlin">Berlin</a> · <a href="/rome">Rome</a> · <a href="/amsterdam">Amsterdam</a> · <a href="/munich">Munich</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/manchester">Manchester</a> · <a href="/milan">Milan</a> · <a href="/zurich">Zurich</a> · <a href="/bilbao">Bilbao</a> · <a href="/brussels">Brussels</a></p>
-      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a></p>
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/athens">Athens</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/istanbul">Istanbul</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/new-york">New York</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/rome">Rome</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
       <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
       <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
-      <p><a href="/legal">Legal notice, privacy and image credits</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="/mab.js"></script>
   <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
   <script src="/track.js" defer></script>
 </body>
 </html>

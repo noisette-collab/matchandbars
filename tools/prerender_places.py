@@ -15,6 +15,7 @@ is what search engines and visitors without JavaScript see.
 Run it from the repo root after changing data/bars.json:
     python3 tools/prerender_places.py
 """
+import hashlib
 import html
 import json
 import math
@@ -36,6 +37,7 @@ TEAM_PAGES = {
     "Boca Juniors": "boca.html", "River Plate": "river.html", "Liverpool": "liverpool.html",
     "Manchester United": "manutd.html", "Bayern": "bayern.html", "Arsenal": "arsenal.html",
     "Everton": "everton.html", "Manchester City": "manchester-city.html",
+    "Chelsea": "chelsea.html", "Tottenham": "tottenham.html", "Leeds United": "leeds.html", "San Francisco 49ers": "49ers.html",
 }
 
 # Other bars listed on a team-in-city page (the rest are on the city page)
@@ -45,11 +47,52 @@ CITY_PAGES = {
     "Madrid": "madrid.html", "Dublin": "dublin.html", "Berlin": "berlin.html", "Rome": "rome.html",
     "Amsterdam": "amsterdam.html", "Munich": "munich.html", "Lisbon": "lisbon.html",
     "Liverpool": "liverpool-city.html", "Manchester": "manchester.html",
-    "Milan": "milan.html", "Zurich": "zurich.html", "Bilbao": "bilbao.html", "Brussels": "brussels.html",
+    "Milan": "milan.html", "Zurich": "zurich.html", "Bilbao": "bilbao.html", "Brussels": "brussels.html", "Kraków": "krakow.html",
+    "Cork": "cork.html", "Cardiff": "cardiff.html", "Prague": "prague.html", "Ljubljana": "ljubljana.html",
+    "Charlotte": "charlotte.html", "Los Angeles": "los-angeles.html", "Mexico City": "mexico-city.html", "Tokyo": "tokyo.html", "Washington": "washington.html",
+    "Istanbul": "istanbul.html", "Oslo": "oslo.html", "Stockholm": "stockholm.html", "Boston": "boston.html", "Copenhagen": "copenhagen.html", "Philadelphia": "philadelphia.html",
+    "Benidorm": "benidorm.html", "Athens": "athens.html", "Tilburg": "tilburg.html", "Luxembourg": "luxembourg.html", "Pittsburgh": "pittsburgh.html", "Providence": "providence.html",
+    "Galway": "galway.html", "Budapest": "budapest.html", "Cluj-Napoca": "cluj-napoca.html", "Tampere": "tampere.html",
 }
-CITY_ES = {"London": "Londres", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
-           "Munich": "Múnich", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Düsseldorf": "Düsseldorf",
-           "Frankfurt": "Fráncfort", "Milan": "Milán", "Vienna": "Viena", "Florence": "Florencia", "Zurich": "Zúrich", "Brussels": "Bruselas"}
+# Continent of each city page (header menu and home explorer); every city of CITY_PAGES must be here
+CITY_CONTINENT = {
+    "europe": ["Barcelona", "London", "Paris", "Madrid", "Dublin", "Berlin", "Rome", "Amsterdam", "Munich", "Lisbon", "Liverpool",
+               "Manchester", "Milan", "Zurich", "Bilbao", "Brussels", "Kraków", "Cork", "Cardiff", "Prague", "Ljubljana",
+               "Istanbul", "Oslo", "Stockholm", "Copenhagen", "Benidorm", "Athens", "Tilburg",
+               "Luxembourg", "Galway", "Budapest", "Cluj-Napoca", "Tampere"],
+    "americas": ["New York", "Charlotte", "Los Angeles", "Mexico City", "Washington", "Boston", "Philadelphia", "Pittsburgh", "Providence"],
+    "asia": ["Tokyo"],
+}
+CONTINENT_NAMES = {
+    "europe": {"en": "Europe", "es": "Europa"},
+    "americas": {"en": "Americas", "es": "América"},
+    "africa": {"en": "Africa", "es": "África"},
+    "asia": {"en": "Asia", "es": "Asia"},
+    "oceania": {"en": "Oceania", "es": "Oceanía"},
+}
+# League of each team page (header menu and home explorer) with its short name for the menu; every team of TEAMS must be here
+TEAM_LEAGUE = {
+    "laliga": {"Barcelona": "Barça", "Atlético Madrid": "Atlético Madrid", "Real Madrid": "Real Madrid"},
+    "premier": {"Arsenal": "Arsenal", "Everton": "Everton", "Liverpool": "Liverpool", "Manchester City": "Manchester City",
+                "Manchester United": "Manchester United", "Chelsea": "Chelsea", "Tottenham": "Tottenham", "Leeds United": "Leeds United"},
+    "bundesliga": {"Bayern": "Bayern"},
+    "argentina": {"Boca Juniors": "Boca Juniors", "River Plate": "River Plate"},
+    "nfl": {"San Francisco 49ers": "San Francisco 49ers"},
+}
+TEAM_ES = {"Bayern": "Bayern de Múnich"}
+LEAGUE_NAMES = {
+    "laliga": {"en": "La Liga", "es": "La Liga"},
+    "premier": {"en": "Premier League", "es": "Premier League"},
+    "bundesliga": {"en": "Bundesliga", "es": "Bundesliga"},
+    "argentina": {"en": "Argentine league", "es": "Liga argentina"},
+    "nfl": {"en": "NFL", "es": "NFL"},
+}
+CITY_MIN_VENUES = 15  # minimum of physical venues for a city to get its own page (see CLAUDE.md)
+CITY_ES = {"London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
+           "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Düsseldorf": "Düsseldorf",
+           "Frankfurt": "Fráncfort", "Milan": "Milán", "Vienna": "Viena", "Florence": "Florencia", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia",
+           "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio",
+           "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo"}
 SECTION = re.compile(r'(<section class="wrap" id="mab-places" (data-[^>]*)>)(.*?)(</section>)', re.S)
 SPORT_NAMES = {
     "en": {"football": "Football", "nfl": "NFL", "rugby": "Rugby", "nba": "NBA", "cricket": "Cricket", "tennis": "Tennis",
@@ -70,9 +113,13 @@ TX = {
         "guide": "{city} sports bars: quick guide", "colBar": "Bar", "colArea": "Neighbourhood",
         "colSports": "Sports / atmosphere", "colFor": "Ideal for", "faq": "Frequently asked questions",
         "clubsHere": "{n} supporters clubs", "fans": "{teams} fans",
+        "continent": "Continent", "allCities": "All", "venuesWord": "venues",
+        "league": "Competition", "allTeams": "All", "clubsWord": "clubs",
+        "cityNote": "These are the cities with their own guide: each one has at least {n} places on our map to watch football and other sports.",
+        "cityNoteMap": "See every city on the map",
         "footCities": "Sports bars by city", "footTeams": "Supporters clubs by team", "footWhere": "Where to watch your team",
         "teamIn": "{label} in {city}",
-        "legal": "Legal notice, privacy and image credits",
+        "legal": "Legal notice, privacy and cookies",
         "footGuides": "Guides", "otherFans": "Other fans in {city}: ",
         "approx": "approximate location",
     },
@@ -87,9 +134,13 @@ TX = {
         "guide": "Bares deportivos de {city}: guía rápida", "colBar": "Bar", "colArea": "Barrio",
         "colSports": "Deportes / ambiente", "colFor": "Ideal para", "faq": "Preguntas frecuentes",
         "clubsHere": "{n} peñas", "fans": "aficionados del {teams}",
+        "continent": "Continente", "allCities": "Todas", "venuesWord": "locales",
+        "league": "Competición", "allTeams": "Todos", "clubsWord": "peñas",
+        "cityNote": "Estas son las ciudades con guía propia: cada una tiene en nuestro mapa al menos {n} locales para ver el fútbol y otros deportes.",
+        "cityNoteMap": "Ver todas las ciudades en el mapa",
         "footCities": "Bares deportivos por ciudad", "footTeams": "Peñas por equipo", "footWhere": "Dónde ver a tu equipo",
         "teamIn": "{label} en {city}",
-        "legal": "Aviso legal, privacidad y créditos de imágenes",
+        "legal": "Aviso legal, privacidad y cookies",
         "footGuides": "Guías", "otherFans": "Otras aficiones en {city}: ",
         "approx": "ubicación aproximada",
     },
@@ -397,6 +448,11 @@ def faq_team_city(team, label, city, clubs, shown, others, lang):
     return qas
 
 
+def count(n, one, many):
+    """"1 sports bar", "15 sports bars"."""
+    return f"{n} {one if n == 1 else many}"
+
+
 def faq_city(city, venues, lang):
     """FAQs with unique counts: one physical bar = one venue, even when it hosts several supporters clubs."""
     qas, cn = [], city_name(city, lang)
@@ -406,13 +462,13 @@ def faq_city(city, venues, lang):
     shared = sum(1 for v in club_venues if v["has_bar"])
     if lang == "es":
         qas.append((f"¿Cuántos bares deportivos de {cn} hay en Match & Bars?",
-                    f"Match & Bars recoge {len(venues)} locales en {cn}: {len(bars)} bares deportivos y {len(club_venues)} sedes de peñas"
-                    f" ({n_clubs} peñas y supporters clubs en total"
+                    f"Match & Bars recoge {len(venues)} locales en {cn}: {count(len(bars), 'bar deportivo', 'bares deportivos')} y {count(len(club_venues), 'sede', 'sedes')} de peñas"
+                    f" ({count(n_clubs, 'peña o supporters club', 'peñas y supporters clubs')} en total"
                     + (f"; {shared} de esas sedes son también bares deportivos abiertos a todo el mundo" if shared else "") + ")."))
     else:
         qas.append((f"How many sports bars in {cn} are on Match & Bars?",
-                    f"Match & Bars lists {len(venues)} venues in {cn}: {len(bars)} sports bars and {len(club_venues)} supporters club venues"
-                    f" ({n_clubs} supporters clubs in all"
+                    f"Match & Bars lists {len(venues)} venues in {cn}: {count(len(bars), 'sports bar', 'sports bars')} and {count(len(club_venues), 'supporters club venue', 'supporters club venues')}"
+                    f" ({count(n_clubs, 'supporters club', 'supporters clubs')} in all"
                     + (f"; {shared} of those venues are also sports bars open to everyone" if shared else "") + ")."))
     teams = Counter(c["team"] for v in club_venues for c in v["clubs"] if c["team"]).most_common(6)
     if teams:
@@ -596,10 +652,10 @@ def answer_city(city, venues, lang):
     clubs = sum(1 for v in venues if v["kind"] == "pena")
     top = top_places([v["barrio"] for v in venues if v["barrio"] not in (city, cn)], lang)
     if lang == "es":
-        return (f"Match & Bars recoge {len(venues)} locales para ver deporte en directo en {cn}: {bars} bares deportivos y"
+        return (f"Match & Bars recoge {len(venues)} locales para ver deporte en directo en {cn}: {count(bars, 'bar deportivo', 'bares deportivos')} y"
                 f" {clubs} {'sedes' if clubs != 1 else 'sede'} de peñas." + (f" Las zonas con más locales son {top}." if top else "")
                 + colours(lang, "un partido", "las peñas de los dos equipos"))
-    return (f"Match & Bars lists {len(venues)} places to watch live sport in {cn}: {bars} sports bars and"
+    return (f"Match & Bars lists {len(venues)} places to watch live sport in {cn}: {count(bars, 'sports bar', 'sports bars')} and"
             f" {clubs} supporters club venue{'s' if clubs != 1 else ''}." + (f" The areas with most venues are {top}." if top else "")
             + colours(lang, "a match", "the supporters clubs of both teams"))
 
@@ -801,6 +857,113 @@ GUIDES = {
 }
 
 
+def az(s):
+    return unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
+
+
+def cities_az(lang):
+    """City pages in alphabetical order of their name in that language (accents ignored: Ámsterdam goes with the A)."""
+    return sorted(CITY_PAGES.items(), key=lambda x: az(city_name(x[0], lang)))
+
+
+CITY_MENU = re.compile(r'<div class="team-menu city-menu city-pick">.*?</div><!-- /city-menu -->', re.S)
+CITY_EXPLORER = re.compile(r'<div class="city-pick" id="cities">.*?</div><!-- /cities -->', re.S)
+
+
+def picker(lang, name, label, all_label, groups, names, link, list_class, pad):
+    """Filter (radio buttons) + links by group. `groups`: [(key, items)], already in order; `link` writes one item."""
+    groups = [(k, items) for k, items in groups if items]
+    tab = lambda value, text, on="": f'{pad}  <label><input type="radio" name="{name}" value="{value}"{on} />{text}</label>'
+    out = f'{pad}<div class="cont-tabs" role="radiogroup" aria-label="{label}">'
+    out += tab("all", f"{all_label} ({sum(len(items) for _, items in groups)})", " checked")
+    out += "".join(tab(k, f"{names[k][lang]} ({len(items)})") for k, items in groups) + f"{pad}</div>"
+    for k, items in groups:
+        out += (f'{pad}<div class="cont" data-cont="{k}">{pad}  <p class="cont-name">{names[k][lang]}</p>'
+                f'{pad}  <div class="{list_class}">' + "".join(f"{pad}    {link(*x)}" for x in items) + f"{pad}  </div>{pad}</div>")
+    return out
+
+
+def city_picker(lang, name, link, list_class, pad):
+    """City pages by continent, each one in alphabetical order."""
+    left = set(CITY_PAGES) - {c for cities in CITY_CONTINENT.values() for c in cities}
+    if left:
+        raise SystemExit(f"CITY_CONTINENT: no continent for {', '.join(sorted(left))}")
+    groups = [(k, [(c, p) for c, p in cities_az(lang) if c in CITY_CONTINENT.get(k, [])]) for k in CONTINENT_NAMES]
+    return picker(lang, name, tx(lang, "continent"), tx(lang, "allCities"), groups, CONTINENT_NAMES, link, list_class, pad)
+
+
+def team_picker(lang, name, link, list_class, pad):
+    """Team pages by league, each one in alphabetical order of the short name."""
+    left = set(TEAMS) - {t for teams in TEAM_LEAGUE.values() for t in teams}
+    if left:
+        raise SystemExit(f"TEAM_LEAGUE: no league for {', '.join(sorted(left))}")
+    groups = [(k, sorted(((t, short) for t, short in TEAM_LEAGUE[k].items() if t in TEAMS), key=lambda x: az(x[1]))) for k in LEAGUE_NAMES]
+    return picker(lang, name, tx(lang, "league"), tx(lang, "allTeams"), groups, LEAGUE_NAMES, link, list_class, pad)
+
+
+def city_note(lang):
+    return f'<p class="city-note">{tx(lang, "cityNote", n=CITY_MIN_VENUES)} <a href="{"/es" if lang == "es" else "/"}">{tx(lang, "cityNoteMap")}</a></p>'
+
+
+def city_menu(lang):
+    pad = "\n            "
+    link = lambda city, page: f'<a href="{page}">{esc(city_name(city, lang))}</a>'
+    return ('<div class="team-menu city-menu city-pick">' + city_picker(lang, "menu-continent", link, "cont-list", pad)
+            + pad + city_note(lang) + "\n          </div><!-- /city-menu -->")
+
+
+def city_explorer(lang):
+    """Home explorer (#cities); render_home() fills in the counts afterwards."""
+    pad = "\n      "
+    link = lambda city, page: (f'<a class="xtile" href="{page}"><span class="xc-name">{esc(city_name(city, lang))}</span><span class="xc-meta">'
+                               f'<span class="xc-n" data-count="city" data-key="{esc(city)}">0</span> <span data-i18n="venuesWord">{tx(lang, "venuesWord")}</span></span></a>')
+    return ('<div class="city-pick" id="cities">' + pad + city_note(lang)
+            + city_picker(lang, "explore-continent", link, "x-grid", pad) + "\n    </div><!-- /cities -->")
+
+
+TEAMS_MENU = re.compile(r'<div class="team-menu city-menu club-menu city-pick">.*?</div><!-- /club-menu -->', re.S)
+TEAMS_EXPLORER = re.compile(r'<div class="city-pick" id="teams">.*?</div><!-- /teams -->', re.S)
+
+
+def team_menu(lang):
+    link = lambda team, short: f'<a href="{team_page_file(TEAMS[team][0])}">{esc(short)}</a>'
+    return ('<div class="team-menu city-menu club-menu city-pick">' + team_picker(lang, "menu-league", link, "cont-list", "\n            ")
+            + "\n          </div><!-- /club-menu -->")
+
+
+def team_explorer(lang):
+    """Home explorer (#teams); render_home() fills in the counts afterwards."""
+    link = lambda team, short: (f'<a class="xtile" href="{team_page_file(TEAMS[team][0])}"><span class="xc-name">{esc(TEAM_ES.get(team, TEAMS[team][1]) if lang == "es" else TEAMS[team][1])}</span><span class="xc-meta">'
+                                f'<span class="xc-n" data-count="team" data-key="{esc(team)}">0</span> <span data-i18n="clubsWord">{tx(lang, "clubsWord")}</span></span></a>')
+    return ('<div class="city-pick" id="teams">' + team_picker(lang, "explore-league", link, "x-grid", "\n      ")
+            + "\n    </div><!-- /teams -->")
+
+
+def header_menus():
+    """Header menus (cities and teams) of every page, in the language of the page."""
+    menus = {lang: (city_menu(lang), team_menu(lang)) for lang in ("en", "es")}
+    for page in sorted(ROOT.glob("*.html")) + sorted((ROOT / "es").glob("*.html")):
+        text = page.read_text(encoding="utf-8")
+        cities, teams = menus[page_lang(text)]
+        new = TEAMS_MENU.sub(lambda m: teams, CITY_MENU.sub(lambda m: cities, text))
+        if new != text:
+            page.write_text(new, encoding="utf-8")
+
+
+# Teams with a plural name in Spanish ("de los San Francisco 49ers"): the shared texts say "del {label}" / "al {label}".
+# Same rule in mab.js › plural()
+ES_PLURAL = re.compile(r"\b(del|al|el|El) (San Francisco 49ers)( no juega\b)?")
+PLURAL_ARTICLE = {"del": "de los", "al": "a los", "el": "los", "El": "Los"}
+
+
+def plural_teams():
+    for page in sorted((ROOT / "es").glob("*.html")):
+        text = page.read_text(encoding="utf-8")
+        new = ES_PLURAL.sub(lambda m: PLURAL_ARTICLE[m.group(1)] + " " + m.group(2) + (" no juegan" if m.group(3) else ""), text)
+        if new != text:
+            page.write_text(new, encoding="utf-8")
+
+
 def footer_links(team_city, lang):
     """Crawlable links to every city page, team page and the main team-in-city pages, written into each footer."""
     popular = sorted([x for x in team_city if not x.get("noindex")], key=lambda x: (-x["clubs"], x["page"]))[:12]
@@ -808,7 +971,7 @@ def footer_links(team_city, lang):
     row = lambda title, links: (f'\n      <p><strong>{title}:</strong> '
                                 + " · ".join(f'<a href="{href}">{esc(text)}</a>' for href, text in links) + "</p>")
     return ('\n    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">'
-            + row(tx(lang, "footCities"), [(page, city_name(city, lang)) for city, page in CITY_PAGES.items()])
+            + row(tx(lang, "footCities"), [(page, city_name(city, lang)) for city, page in cities_az(lang)])
             + row(tx(lang, "footTeams"), [(team_page_file(page), label) for page, label in TEAMS.values()])
             + row(tx(lang, "footWhere"), [(x["page"], tx(lang, "teamIn", label=labels.get(x["team"], x["team"]), city=city_name(x["city"], lang))) for x in popular])
             + row(tx(lang, "footGuides"), [(f"{slug}.html", GUIDES[slug][lang]) for slug in GUIDES])
@@ -862,6 +1025,8 @@ def render_home(text, bars, lang, stats):
         text = HOME_LD.sub("", text)
         m = HOME_GRID.search(text)
         text = text[:m.end()] + ld + text[m.end():]
+    text = CITY_EXPLORER.sub(lambda m: city_explorer(lang), text)
+    text = TEAMS_EXPLORER.sub(lambda m: team_explorer(lang), text)
     # Real counts of unique venues per city and supporters clubs per team in the explorer grid
     city_counts = Counter(v["city"] for v in venues)
     team_counts = Counter(c["team"] for v in venues for c in v["clubs"] if c["team"])
@@ -1003,7 +1168,10 @@ def main():
             page.write_text(new, encoding="utf-8")
             print(f"{page.relative_to(ROOT)}: {len(items)}")
     write_llms(bars, team_city, totals["en"][1])
+    header_menus()
+    plural_teams()
     canonical_links()
+    sitemap_dates()
 
 
 SITE = "https://www.matchandbars.com"
@@ -1056,7 +1224,7 @@ def write_llms(bars, team_city, figures):
     lines += [f"- [{GUIDES[slug]['en']}]({SITE}/{slug})" for slug in GUIDES if slug not in ("fixtures", "this-week")
               and not NOINDEX.search((ROOT / f"{slug}.html").read_text(encoding="utf-8"))]
     lines += [f"- [For bars: confirm the matches you show]({SITE}/for-bars)",
-              f"- [Legal notice, data sources and privacy]({SITE}/legal)",
+              f"- [Legal notice, privacy, cookies and data sources]({SITE}/legal)",
               f"- [Sitemap]({SITE}/sitemap.xml)",
               "",
               "## Sources",
@@ -1112,6 +1280,43 @@ def canonical_links():
             page.write_text(new, encoding="utf-8")
             changed += 1
     print(f"canonical links: {changed} pages updated")
+
+
+# ---------- Sitemap dates ----------
+# Google only trusts <lastmod> when it matches real changes. The date moves only when the main content of the page
+# changes (title, description, text of the page), not with the daily counters, the menus or the footer.
+PAGE_DATES = ROOT / "data" / "page-dates.json"
+NOT_CONTENT = re.compile(r'<(script|style|header|nav|footer)\b.*?</\1>|<section id="mab-stats".*?</section>', re.S)
+
+
+def content_hash(text):
+    head = re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>', text, re.S)
+    body = re.sub(r"<[^>]+>", " ", NOT_CONTENT.sub(" ", text[text.find("<body"):]))
+    return hashlib.sha1(" ".join(" ".join(head + [body]).split()).encode("utf-8")).hexdigest()[:12]
+
+
+def sitemap_dates():
+    f = ROOT / "sitemap.xml"
+    known = json.loads(PAGE_DATES.read_text(encoding="utf-8")) if PAGE_DATES.exists() else {}
+    today = madrid_today().isoformat()
+    dates = {}
+
+    def fix(m):
+        path = m.group(2).replace(SITE, "").strip("/")
+        page = ROOT / f"{'es/index' if path == 'es' else path or 'index'}.html"
+        if not page.exists():
+            return m.group(0)
+        digest = content_hash(page.read_text(encoding="utf-8"))
+        old = known.get("/" + path)
+        dates["/" + path] = old if old and old[0] == digest else [digest, today]
+        rest = re.sub(r"\s*<lastmod>[^<]*</lastmod>", "", m.group(3))
+        return f"{m.group(1)}\n    <lastmod>{dates['/' + path][1]}</lastmod>{rest}"
+    text = f.read_text(encoding="utf-8")
+    new = re.sub(r"(<loc>([^<]*)</loc>)(.*?</url>)", fix, text, flags=re.S)
+    if new != text:
+        f.write_text(new, encoding="utf-8")
+    PAGE_DATES.write_text("{\n" + ",\n".join(f"  {json.dumps(k)}: {json.dumps(dates[k])}" for k in sorted(dates)) + "\n}\n", encoding="utf-8")
+    print(f"sitemap dates: {sum(d[1] == today for d in dates.values())} of {len(dates)} pages changed today")
 
 
 if __name__ == "__main__":

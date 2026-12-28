@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Where to Watch Bayern Munich in London | Match &amp; Bars</title>
-  <meta name="description" content="Bayern Munich fans in London meet at Red Dragons London at 2-4 Tooley St. Map, next fixtures and 77 more sports bars." />
+  <meta name="description" content="Bayern Munich fans in London meet at Red Dragons London at 2-4 Tooley St. Map, next fixtures and 86 more sports bars." />
   <link rel="canonical" href="https://www.matchandbars.com/bayern-in-london" />
   <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/bayern-in-london" />
   <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/bayern-in-london" />
@@ -12,7 +12,7 @@
   <meta name="robots" content="noindex, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Where to Watch Bayern Munich in London | Match &amp; Bars" />
-  <meta property="og:description" content="Bayern Munich fans in London meet at Red Dragons London at 2-4 Tooley St. Map, next fixtures and 77 more sports bars." />
+  <meta property="og:description" content="Bayern Munich fans in London meet at Red Dragons London at 2-4 Tooley St. Map, next fixtures and 86 more sports bars." />
   <meta property="og:url" content="https://www.matchandbars.com/bayern-in-london" />
   <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Allianz_Arena_in_red_%28Pixabay_1181668%29.jpg/1280px-Allianz_Arena_in_red_%28Pixabay_1181668%29.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,7 +22,7 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="icon" href="favicon.png" type="image/png" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script src="/consent.js" defer></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -42,41 +42,126 @@
         <a href="/fixtures">Fixtures</a>
         <div class="team-drop">
           <button type="button" class="team-btn">Cities ▾</button>
-          <div class="team-menu">
-            <a href="/barcelona">Barcelona</a>
-            <a href="/london">London</a>
-            <a href="/new-york">New York</a>
-            <a href="/paris">Paris</a>
-            <a href="/madrid">Madrid</a>
-            <a href="/dublin">Dublin</a>
-            <a href="/berlin">Berlin</a>
-            <a href="/rome">Rome</a>
-            <a href="/amsterdam">Amsterdam</a>
-            <a href="/munich">Munich</a>
-            <a href="/lisbon">Lisbon</a>
-            <a href="/liverpool-city">Liverpool</a>
-            <a href="/manchester">Manchester</a>
-            <a href="/milan">Milan</a>
-            <a href="/zurich">Zurich</a>
-            <a href="/bilbao">Bilbao</a>
-            <a href="/brussels">Brussels</a>
-          </div>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/athens">Athens</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/benidorm">Benidorm</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/budapest">Budapest</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cluj-napoca">Cluj-Napoca</a>
+                <a href="/copenhagen">Copenhagen</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/galway">Galway</a>
+                <a href="/istanbul">Istanbul</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/ljubljana">Ljubljana</a>
+                <a href="/london">London</a>
+                <a href="/luxembourg">Luxembourg</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/oslo">Oslo</a>
+                <a href="/paris">Paris</a>
+                <a href="/prague">Prague</a>
+                <a href="/rome">Rome</a>
+                <a href="/stockholm">Stockholm</a>
+                <a href="/tampere">Tampere</a>
+                <a href="/tilburg">Tilburg</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/boston">Boston</a>
+                <a href="/charlotte">Charlotte</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/new-york">New York</a>
+                <a href="/philadelphia">Philadelphia</a>
+                <a href="/pittsburgh">Pittsburgh</a>
+                <a href="/providence">Providence</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
         </div>
         <div class="team-drop">
           <button type="button" class="team-btn">Your team ▾</button>
-          <div class="team-menu">
-            <a href="/barca">Barça</a>
-            <a href="/atletico">Atlético Madrid</a>
-            <a href="/realmadrid">Real Madrid</a>
-            <a href="/boca">Boca Juniors</a>
-            <a href="/river">River Plate</a>
-            <a href="/liverpool">Liverpool</a>
-            <a href="/everton">Everton</a>
-            <a href="/manutd">Manchester United</a>
-            <a href="/manchester-city">Manchester City</a>
-            <a href="/bayern">Bayern</a>
-            <a href="/arsenal">Arsenal</a>
-          </div>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
         </div>
         <div class="langs" aria-label="Language"><a href="/bayern-in-london" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/bayern-in-london" hreflang="es" lang="es">ES</a></div>
       </nav>
@@ -90,13 +175,13 @@
     </div>
   </section>
   <section class="wrap" id="mab-answer">
-    <p class="mab-answer"><strong>In short:</strong> Bayern Munich fans in London meet at Red Dragons London. Match &amp; Bars also lists 74 other venues in London. On the map every venue is blue until you pick a Bayern Munich match: then these clubs and the bars that have confirmed it turn green, and the rest turn grey because they have not confirmed it yet (ask before you go).</p>
+    <p class="mab-answer"><strong>In short:</strong> Bayern Munich fans in London meet at Red Dragons London. Match &amp; Bars also lists 83 other venues in London. On the map every venue is blue until you pick a Bayern Munich match: then these clubs and the bars that have confirmed it turn green, and the rest turn grey because they have not confirmed it yet (ask before you go).</p>
     <a class="map-cta" href="/?city=London&amp;team=Bayern" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Bayern Munich clubs and bars in London on the map</strong><small>Interactive map: choose a match and confirmed venues turn green</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
   </section>
   <section class="wrap">
     <div class="intro">
       <h2>Bayern Munich fans in London</h2>
-      <p>Bayern Munich fans in London meet at Red Dragons London at 2-4 Tooley St. London is usually 1 hour behind Germany, so a 15:30 kick-off there is at 14:30 in London. If you can't make it, London has 77 other sports bars on the map, such as Walkabout Temple and Draft House Tower Bridge.</p>
+      <p>Bayern Munich fans in London meet at Red Dragons London at 2-4 Tooley St. London is usually 1 hour behind Germany, so a 15:30 kick-off there is at 14:30 in London. If you can't make it, London has 86 other sports bars on the map, such as Walkabout Temple and Draft House Tower Bridge.</p>
       <p>Below you will find their meeting venues on the map, the next Bayern Munich matches and other sports bars in London. On the map, Bayern Munich supporters clubs are always green when Bayern Munich play, and so are the bars that have confirmed the match. Only the venues in grey are not confirmed yet: ask them before you go. Want your club listed? <a href="/for-bars">Add it here</a>.</p>
     </div>
   </section>
@@ -112,7 +197,7 @@
       <p class="mab-claim"><a href="/for-bars?venue=bayern-london">Run this venue? Confirm your matches →</a></p>
     </article>
     </div>
-    <div class="section-head"><h2>Sports bars near the Bayern Munich clubs in London</h2><p>8 of 74</p></div>
+    <div class="section-head"><h2>Sports bars near the Bayern Munich clubs in London</h2><p>8 of 83</p></div>
     <div class="grid">
     <article class="card mab-card st-blue" data-venue="lon-redwood-sports-pub">
       <div class="mab-head"><h3>Redwood Sports Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
@@ -135,6 +220,12 @@
       <div class="tags"><span class="tag">Football</span><span class="tag">Cricket</span><span class="tag">NFL</span></div>
       <p class="mab-claim"><a href="/for-bars?venue=lon-draft">Run this venue? Confirm your matches →</a></p>
     </article>
+    <article class="card mab-card st-blue" data-venue="london-the-old-kings-head">
+      <div class="mab-head"><h3>The Old King&#x27;s Head</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">King&#x27;s Head Yard, London SE1 1NA · <a class="mab-maplink" href="https://maps.google.com/?q=The+Old+King%27s+Head+King%27s+Head+Yard%2C+London+SE1+1NA" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=london-the-old-kings-head">Run this venue? Confirm your matches →</a></p>
+    </article>
     <article class="card mab-card st-blue" data-venue="lon-belushi&#x27;s-london-bri">
       <div class="mab-head"><h3>Belushi&#x27;s London Bridge</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
       <p class="meta"><strong>The Borough</strong> · 161 Borough High Street, London SE1 1HR · <a class="mab-maplink" href="https://maps.google.com/?q=Belushi&#x27;s+London+Bridge+London" target="_blank" rel="noopener">📍 Map</a></p>
@@ -149,6 +240,12 @@
       <p class="mab-note">Pub in Wapping, near Tower Hill. Yinzer Mob UK (Pittsburgh Steelers fans) London meetup: Steelers vs Ravens on Sun 20 Dec 2026 from 5:30 PM, kick-off 6:00 PM (London time).</p>
       <p class="mab-claim"><a href="/for-bars?venue=london-moretown-belle">Run this venue? Confirm your matches →</a></p>
     </article>
+    <article class="card mab-card st-blue" data-venue="london-pavilion-end">
+      <div class="mab-head"><h3>Pavilion End</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">23 Watling Street, London EC4M 9BR · <a class="mab-maplink" href="https://maps.google.com/?q=Pavilion+End+23+Watling+Street%2C+London+EC4M+9BR" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=london-pavilion-end">Run this venue? Confirm your matches →</a></p>
+    </article>
     <article class="card mab-card st-blue" data-venue="atletico-goldwood-sports-london">
       <div class="mab-head"><h3>Goldwood Sports Pub &amp; Kitchen (Atlético fans London)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
       <p class="meta"><strong>Bank</strong> · 30 Old Jewry, London EC2R 8DQ · <a class="mab-maplink" href="https://maps.google.com/?q=30+Old+Jewry+London" target="_blank" rel="noopener">📍 Map</a></p>
@@ -157,26 +254,10 @@
       <p class="mab-note">Central London sports pub for Atlético matches.</p>
       <p class="mab-claim"><a href="/for-bars?venue=atletico-goldwood-sports-london">Run this venue? Confirm your matches →</a></p>
     </article>
-    <article class="card mab-card st-blue" data-venue="lon-the-dog-public-house">
-      <div class="mab-head"><h3>The Dog Public House</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
-      <p class="meta"><strong>Whitechapel</strong> · 72 Back Church Ln, London E1 1LX · <a class="mab-maplink" href="https://maps.google.com/?q=The+Dog+Public+House+72+Back+Church+Ln%2C+London+E1+1LX" target="_blank" rel="noopener">📍 Map</a></p>
-      <div class="tags"><span class="tag">Football</span></div>
-      <p class="mab-note">Irish pub in Whitechapel showing all live sport. Premier League: Chelsea vs Aston Villa on Mon 21 Dec 2026 at 20:00, plus the PDC World Darts Championship.</p>
-      <p class="mab-ig"><a href="https://www.instagram.com/thedogpublichouse/" target="_blank" rel="noopener">@thedogpublichouse</a></p>
-      <p class="mab-claim"><a href="/for-bars?venue=lon-the-dog-public-house">Run this venue? Confirm your matches →</a></p>
-    </article>
-    <article class="card mab-card st-blue" data-venue="london-kerb-sports-bar">
-      <div class="mab-head"><h3>KERB Sports Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
-      <p class="meta"><strong>Spitalfields</strong> · KERB Sports Bar, Old Spitalfields Market, 4 Horner Square, London E1 6EW · <a class="mab-maplink" href="https://maps.google.com/?q=KERB+Sports+Bar+Old+Spitalfields+Market+London" target="_blank" rel="noopener">📍 Map</a></p>
-      <div class="tags"><span class="tag">Football</span></div>
-      <p class="mab-note">Sports bar in Old Spitalfields Market run by KERB, with burgers by Banjax, private rooms, karaoke, pool and darts.</p>
-      <p class="mab-ig"><a href="https://kerbsportsbar.com/" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/kerbsportsbar/" target="_blank" rel="noopener">@kerbsportsbar</a></p>
-      <p class="mab-claim"><a href="/for-bars?venue=london-kerb-sports-bar">Run this venue? Confirm your matches →</a></p>
-    </article>
     </div>
-    <p><a href="/london">See all 74 sports bars in London</a></p>
+    <p><a href="/london">See all 83 sports bars in London</a></p>
     <p class="other-fans">Other fans in London: <a href="/atletico-in-london">Atlético de Madrid</a> · <a href="/arsenal-in-london">Arsenal</a> · <a href="/barca-in-london">FC Barcelona</a> · <a href="/liverpool-in-london">Liverpool FC</a></p>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bayern Munich supporters clubs in London", "numberOfItems": 9, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Red Dragons London", "address": {"@type": "PostalAddress", "streetAddress": "2-4 Tooley St, London SE1 2SY (Bermondsey Bierkeller)", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.504278, "longitude": -0.082102}, "hasMap": "https://maps.google.com/?q=2-4+Tooley+St,+London+SE1+2SY"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Redwood Sports Pub", "address": {"@type": "PostalAddress", "streetAddress": "London Bridge Station, London SE1 9SP", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.50488, "longitude": -0.08515}, "url": "https://www.redwoodpub.co.uk", "hasMap": "https://maps.google.com/?q=Redwood+Sports+Pub+London"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Redwood Sports Pub & Kitchen (Atlético fans London)", "address": {"@type": "PostalAddress", "streetAddress": "Arch 15-16 London Bridge Station, London SE1 9SP", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.505, "longitude": -0.086}, "hasMap": "https://maps.google.com/?q=Redwood+Sports+Pub+London+Bridge+Station"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Draft House Tower Bridge", "address": {"@type": "PostalAddress", "streetAddress": "Unit C, 1 Tower Bridge", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.50311, "longitude": -0.07734}, "hasMap": "https://maps.google.com/?q=Draft+House+Tower+Bridge+Unit+C,+1+Tower+Bridge+London"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Belushi's London Bridge", "address": {"@type": "PostalAddress", "streetAddress": "161 Borough High Street, London SE1 1HR", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.50276, "longitude": -0.09163}, "url": "https://www.belushis.com", "hasMap": "https://maps.google.com/?q=Belushi's+London+Bridge+London"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "The Moretown Belle", "address": {"@type": "PostalAddress", "streetAddress": "The Moretown Belle, 5 Thomas More St, London E1W 1YY", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.50716, "longitude": -0.0675}, "hasMap": "https://maps.google.com/?q=The+Moretown+Belle+5+Thomas+More+St+London+E1W+1YY"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Goldwood Sports Pub & Kitchen (Atlético fans London)", "address": {"@type": "PostalAddress", "streetAddress": "30 Old Jewry, London EC2R 8DQ", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.51446, "longitude": -0.09087}, "hasMap": "https://maps.google.com/?q=30+Old+Jewry+London"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "The Dog Public House", "address": {"@type": "PostalAddress", "streetAddress": "72 Back Church Ln, London E1 1LX", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5127, "longitude": -0.0669}, "hasMap": "https://maps.google.com/?q=The+Dog+Public+House+72+Back+Church+Ln%2C+London+E1+1LX", "sameAs": "https://www.instagram.com/thedogpublichouse/"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "KERB Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "KERB Sports Bar, Old Spitalfields Market, 4 Horner Square, London E1 6EW", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.5196, "longitude": -0.07536}, "url": "https://kerbsportsbar.com/", "hasMap": "https://maps.google.com/?q=KERB+Sports+Bar+Old+Spitalfields+Market+London", "sameAs": "https://www.instagram.com/kerbsportsbar/"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bayern Munich supporters clubs in London", "numberOfItems": 9, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Red Dragons London", "address": {"@type": "PostalAddress", "streetAddress": "2-4 Tooley St, London SE1 2SY (Bermondsey Bierkeller)", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.504278, "longitude": -0.082102}, "hasMap": "https://maps.google.com/?q=2-4+Tooley+St,+London+SE1+2SY"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Redwood Sports Pub", "address": {"@type": "PostalAddress", "streetAddress": "London Bridge Station, London SE1 9SP", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.50488, "longitude": -0.08515}, "url": "https://www.redwoodpub.co.uk", "hasMap": "https://maps.google.com/?q=Redwood+Sports+Pub+London"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Redwood Sports Pub & Kitchen (Atlético fans London)", "address": {"@type": "PostalAddress", "streetAddress": "Arch 15-16 London Bridge Station, London SE1 9SP", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.505, "longitude": -0.086}, "hasMap": "https://maps.google.com/?q=Redwood+Sports+Pub+London+Bridge+Station"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Draft House Tower Bridge", "address": {"@type": "PostalAddress", "streetAddress": "Unit C, 1 Tower Bridge", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.50311, "longitude": -0.07734}, "hasMap": "https://maps.google.com/?q=Draft+House+Tower+Bridge+Unit+C,+1+Tower+Bridge+London"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "The Old King's Head", "address": {"@type": "PostalAddress", "streetAddress": "King's Head Yard, London SE1 1NA", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.504626, "longitude": -0.08948}, "hasMap": "https://maps.google.com/?q=The+Old+King%27s+Head+King%27s+Head+Yard%2C+London+SE1+1NA"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Belushi's London Bridge", "address": {"@type": "PostalAddress", "streetAddress": "161 Borough High Street, London SE1 1HR", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.50276, "longitude": -0.09163}, "url": "https://www.belushis.com", "hasMap": "https://maps.google.com/?q=Belushi's+London+Bridge+London"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "The Moretown Belle", "address": {"@type": "PostalAddress", "streetAddress": "The Moretown Belle, 5 Thomas More St, London E1W 1YY", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.50716, "longitude": -0.0675}, "hasMap": "https://maps.google.com/?q=The+Moretown+Belle+5+Thomas+More+St+London+E1W+1YY"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Pavilion End", "address": {"@type": "PostalAddress", "streetAddress": "23 Watling Street, London EC4M 9BR", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.512984, "longitude": -0.093963}, "hasMap": "https://maps.google.com/?q=Pavilion+End+23+Watling+Street%2C+London+EC4M+9BR"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Goldwood Sports Pub & Kitchen (Atlético fans London)", "address": {"@type": "PostalAddress", "streetAddress": "30 Old Jewry, London EC2R 8DQ", "addressLocality": "London"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.51446, "longitude": -0.09087}, "hasMap": "https://maps.google.com/?q=30+Old+Jewry+London"}}]}</script>
   </section>
   <section class="wrap" id="mab-faq">
     <h2>Frequently asked questions</h2>
@@ -185,26 +266,27 @@
     <h3>What time are Bayern Munich matches in London?</h3>
     <p>London is usually 1 hour behind Germany, so a 15:30 kick-off there is at 14:30 in London. Always confirm the kick-off time with the club or the bar.</p>
     <h3>Which other bars in London show football?</h3>
-    <p>Near the Bayern Munich clubs you can also watch football at Redwood Sports Pub, Redwood Sports Pub &amp; Kitchen (Atlético fans London) and Draft House Tower Bridge. Match &amp; Bars lists 74 other sports bars in London.</p>
+    <p>Near the Bayern Munich clubs you can also watch football at Redwood Sports Pub, Redwood Sports Pub &amp; Kitchen (Atlético fans London) and Draft House Tower Bridge. Match &amp; Bars lists 83 other sports bars in London.</p>
     <h3>What do the green, blue and grey pins on the map mean?</h3>
     <p>With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match &amp; Bars and the weekly confirmations checked by Match &amp; Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go.</p>
     <h3>Where do the addresses come from?</h3>
     <p>From public sources: the supporters clubs&#x27; own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says &quot;approximate location&quot;.</p>
     <h3>How can a bar get listed or confirm its matches?</h3>
     <p>On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to &quot;Run this venue? Confirm your matches&quot;. Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com.</p>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Where do Bayern Munich fans watch matches in London?", "acceptedAnswer": {"@type": "Answer", "text": "Bayern Munich fans in London meet at Red Dragons London (2-4 Tooley St). Their venues show in green on the map whenever Bayern Munich play."}}, {"@type": "Question", "name": "What time are Bayern Munich matches in London?", "acceptedAnswer": {"@type": "Answer", "text": "London is usually 1 hour behind Germany, so a 15:30 kick-off there is at 14:30 in London. Always confirm the kick-off time with the club or the bar."}}, {"@type": "Question", "name": "Which other bars in London show football?", "acceptedAnswer": {"@type": "Answer", "text": "Near the Bayern Munich clubs you can also watch football at Redwood Sports Pub, Redwood Sports Pub & Kitchen (Atlético fans London) and Draft House Tower Bridge. Match & Bars lists 74 other sports bars in London."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Where do Bayern Munich fans watch matches in London?", "acceptedAnswer": {"@type": "Answer", "text": "Bayern Munich fans in London meet at Red Dragons London (2-4 Tooley St). Their venues show in green on the map whenever Bayern Munich play."}}, {"@type": "Question", "name": "What time are Bayern Munich matches in London?", "acceptedAnswer": {"@type": "Answer", "text": "London is usually 1 hour behind Germany, so a 15:30 kick-off there is at 14:30 in London. Always confirm the kick-off time with the club or the bar."}}, {"@type": "Question", "name": "Which other bars in London show football?", "acceptedAnswer": {"@type": "Answer", "text": "Near the Bayern Munich clubs you can also watch football at Redwood Sports Pub, Redwood Sports Pub & Kitchen (Atlético fans London) and Draft House Tower Bridge. Match & Bars lists 83 other sports bars in London."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
   </section>
   <footer>
     <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
-      <p><strong>Sports bars by city:</strong> <a href="/barcelona">Barcelona</a> · <a href="/london">London</a> · <a href="/new-york">New York</a> · <a href="/paris">Paris</a> · <a href="/madrid">Madrid</a> · <a href="/dublin">Dublin</a> · <a href="/berlin">Berlin</a> · <a href="/rome">Rome</a> · <a href="/amsterdam">Amsterdam</a> · <a href="/munich">Munich</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/manchester">Manchester</a> · <a href="/milan">Milan</a> · <a href="/zurich">Zurich</a> · <a href="/bilbao">Bilbao</a> · <a href="/brussels">Brussels</a></p>
-      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a></p>
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/athens">Athens</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/istanbul">Istanbul</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/new-york">New York</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/rome">Rome</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
       <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
       <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
-      <p><a href="/legal">Legal notice, privacy and image credits</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="/mab.js"></script>
   <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
   <script src="/track.js" defer></script>
 </body>
 </html>

@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="icon" href="favicon.png" type="image/png" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script src="/consent.js" defer></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
   <style>
     .hero-city { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat; color: white; padding: 100px 20px 80px; text-align: center; }
@@ -34,41 +34,126 @@
         <a href="/fixtures">Fixtures</a>
         <div class="team-drop">
           <button type="button" class="team-btn">Cities ▾</button>
-          <div class="team-menu">
-            <a href="/barcelona">Barcelona</a>
-            <a href="/london">London</a>
-            <a href="/new-york">New York</a>
-            <a href="/paris">Paris</a>
-            <a href="/madrid">Madrid</a>
-            <a href="/dublin">Dublin</a>
-            <a href="/berlin">Berlin</a>
-            <a href="/rome">Rome</a>
-            <a href="/amsterdam">Amsterdam</a>
-            <a href="/munich">Munich</a>
-            <a href="/lisbon">Lisbon</a>
-            <a href="/liverpool-city">Liverpool</a>
-            <a href="/manchester">Manchester</a>
-            <a href="/milan">Milan</a>
-            <a href="/zurich">Zurich</a>
-            <a href="/bilbao">Bilbao</a>
-            <a href="/brussels">Brussels</a>
-          </div>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/athens">Athens</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/benidorm">Benidorm</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/budapest">Budapest</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cluj-napoca">Cluj-Napoca</a>
+                <a href="/copenhagen">Copenhagen</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/galway">Galway</a>
+                <a href="/istanbul">Istanbul</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/ljubljana">Ljubljana</a>
+                <a href="/london">London</a>
+                <a href="/luxembourg">Luxembourg</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/oslo">Oslo</a>
+                <a href="/paris">Paris</a>
+                <a href="/prague">Prague</a>
+                <a href="/rome">Rome</a>
+                <a href="/stockholm">Stockholm</a>
+                <a href="/tampere">Tampere</a>
+                <a href="/tilburg">Tilburg</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/boston">Boston</a>
+                <a href="/charlotte">Charlotte</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/new-york">New York</a>
+                <a href="/philadelphia">Philadelphia</a>
+                <a href="/pittsburgh">Pittsburgh</a>
+                <a href="/providence">Providence</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
         </div>
         <div class="team-drop">
           <button type="button" class="team-btn">Your team ▾</button>
-          <div class="team-menu">
-            <a href="/barca">Barça</a>
-            <a href="/atletico">Atlético Madrid</a>
-            <a href="/realmadrid">Real Madrid</a>
-            <a href="/boca">Boca Juniors</a>
-            <a href="/river">River Plate</a>
-            <a href="/liverpool">Liverpool</a>
-            <a href="/everton">Everton</a>
-            <a href="/manutd">Manchester United</a>
-            <a href="/manchester-city">Manchester City</a>
-            <a href="/bayern">Bayern</a>
-            <a href="/arsenal">Arsenal</a>
-          </div>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
         </div>
         <div class="langs" aria-label="Language"><a href="/berlin" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/berlin" hreflang="es" lang="es">ES</a></div>
       </nav></div></header>
@@ -92,7 +177,7 @@
     </div>
   </section>
   <section class="wrap" id="mab-stats">
-    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in Berlin</strong> (data of <time datetime="2026-12-27">27 Dec 2026</time>): 19 venues · 9 supporters clubs. This round (<time datetime="2026-12-25">Fri 25</time> – <time datetime="2026-12-27">Sun 27 Dec</time>): 4 venues confirmed in green for at least one of its 41 matches.</p>
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in Berlin</strong> (data of <time datetime="2026-12-28">28 Dec 2026</time>): 19 venues · 9 supporters clubs. This round (<time datetime="2026-12-28">Mon 28</time> – <time datetime="2026-12-31">Thu 31 Dec</time>): 4 venues confirmed in green for at least one of its 12 matches.</p>
   </section>
   <section class="wrap" id="mab-places" data-city="Berlin">
     <div class="section-head"><h2>All sports bars and supporters clubs in Berlin</h2><p>19</p></div>
@@ -236,7 +321,7 @@
     </article>
     </div>
     <p>Where to watch your team in Berlin: <a href="/atletico-in-berlin">Atlético Madrid</a> · <a href="/everton-in-berlin">Everton</a> · <a href="/liverpool-in-berlin">Liverpool</a> · <a href="/arsenal-in-berlin">Arsenal</a> · <a href="/river-in-berlin">River Plate</a></p>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Sports bars in Berlin", "description": "Match & Bars in Berlin (data of 27 Dec 2026): 19 venues · 9 supporters clubs. This round (Fri 25 – Sun 27 Dec): 4 venues confirmed in green for at least one of its 41 matches.", "numberOfItems": 19, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Belushi's Berlin Mitte", "address": {"@type": "PostalAddress", "streetAddress": "Ziegelstraße 28, 10117 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.523669, "longitude": 13.390938}, "url": "https://www.belushis.com/bars/berlin/mitte", "hasMap": "https://maps.google.com/?q=Belushi's+Berlin+Mitte+Ziegelstra%C3%9Fe+28%2C+10117+Berlin"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Oscar Wilde Pub", "address": {"@type": "PostalAddress", "streetAddress": "Friedrichstraße 112A, 10117 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.5254599, "longitude": 13.3876106}, "hasMap": "https://maps.google.com/?q=Oscar+Wilde+Pub+Friedrichstraße+112A+10117+Berlin"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Sportsbar Tor 133", "address": {"@type": "PostalAddress", "streetAddress": "Torstraße 133, 10119 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.52973, "longitude": 13.39972}, "hasMap": "https://maps.google.com/?q=Sportsbar+Tor+133+Torstraße+133,+10119+Berlin"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Country Cheers", "address": {"@type": "PostalAddress", "streetAddress": "Karl-Marx-Allee 65, 10243 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.51859, "longitude": 13.43207}, "hasMap": "https://maps.google.com/?q=Country+Cheers+Karl-Marx-Allee+65+10243+Berlin"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Meanie Bar", "address": {"@type": "PostalAddress", "streetAddress": "Skalitzer Straße", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.4992, "longitude": 13.4185}, "hasMap": "https://maps.google.com/?q=Meanie+Bar+Skalitzer+Straße+Berlin"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "El Greco", "address": {"@type": "PostalAddress", "streetAddress": "Karl-Heinrich-Ulrichs-Straße 2, 10787 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.500328, "longitude": 13.354319}, "hasMap": "https://maps.google.com/?q=El+Greco+Karl-Heinrich-Ulrichs-Stra%C3%9Fe+2%2C+10787+Berlin"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "The Lir", "address": {"@type": "PostalAddress", "streetAddress": "Flensburger Straße 7, Berlin (Moabit)", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.52021, "longitude": 13.34434}, "url": "https://www.thelir.de/", "hasMap": "https://maps.google.com/?q=The+Lir+Flensburger+Straße+7+Berlin"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "The Irish Pub Berlin", "address": {"@type": "PostalAddress", "streetAddress": "Tauentzienstraße 9-12 (Europa-Center), 10789 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.50437, "longitude": 13.33749}, "hasMap": "https://maps.google.com/?q=The+Irish+Pub+Berlin+Europa-Center+Tauentzienstraße+10789+Berlin"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Traffic Bar", "address": {"@type": "PostalAddress", "streetAddress": "Weserstraße", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.4825, "longitude": 13.437}, "hasMap": "https://maps.google.com/?q=Traffic+Bar+Weserstraße+Berlin"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Naumanns", "address": {"@type": "PostalAddress", "streetAddress": "Wilhelm-Kabus-Straße 70", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.47982, "longitude": 13.36487}, "hasMap": "https://maps.google.com/?q=Naumanns+Wilhelm-Kabus-Straße+70+Berlin"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Kilkenny Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Zwirngraben 17-20 (S-Bahnhof Hackescher Markt), 10178 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.522444, "longitude": 13.401561}, "url": "https://www.kilkenny-pub.de/", "hasMap": "https://maps.google.com/?q=Kilkenny+Irish+Pub,+Am+Zwirngraben+17-20,+10178+Berlin"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "The Shamrock Irish Pub (German Reds Berlin)", "address": {"@type": "PostalAddress", "streetAddress": "Münzstraße 21, 10178 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.52478, "longitude": 13.40676}, "hasMap": "https://maps.google.com/?q=The+Shamrock+Irish+Pub+Münzstraße+21+Berlin"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Belushi's Alexanderplatz", "address": {"@type": "PostalAddress", "streetAddress": "Rosa-Luxemburg-Straße 41, 10178 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.5268736, "longitude": 13.4106518}, "url": "https://www.belushis.com", "hasMap": "https://maps.google.com/?q=Belushi's+Alexanderplatz+Rosa-Luxemburg-Straße+41+10178+Berlin"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "FC Magnet Bar", "address": {"@type": "PostalAddress", "streetAddress": "Veteranenstraße 26", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.53297, "longitude": 13.39992}, "hasMap": "https://maps.google.com/?q=FC+Magnet+Bar+Veteranenstraße+26+Berlin"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Filial River Plate Berlín (Tante Käthe)", "address": {"@type": "PostalAddress", "streetAddress": "Sportbar Tante Käthe, Bernauer Str. 63-64, 13355 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.5404473, "longitude": 13.4030041}, "hasMap": "https://maps.google.com/?q=Tante+K%C3%A4the+Bernauer+Str.+63-64+13355+Berlin", "sameAs": "https://www.instagram.com/riverplateberlin/"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "Blarney Pub", "address": {"@type": "PostalAddress", "streetAddress": "Methfesselstraße 4, 10965 Berlin (Kreuzberg)", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.4895, "longitude": 13.38535}, "url": "https://blarney-pub.de/", "hasMap": "https://maps.google.com/?q=Blarney+Pub+Methfesselstraße+4+Berlin"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "OLSC Berlin", "address": {"@type": "PostalAddress", "streetAddress": "Panenka, Weichselstraße 27, 10247 Berlin (Friedrichshain)", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.511705, "longitude": 13.469613}, "hasMap": "https://maps.google.com/?q=Panenka+Weichselstra%C3%9Fe+27+10247+Berlin"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "The Irish Harp (German Toffees Berlin)", "address": {"@type": "PostalAddress", "streetAddress": "Giesebrechtstraße 15, 10629 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.50187, "longitude": 13.31051}, "hasMap": "https://maps.google.com/?q=The+Irish+Harp+Giesebrechtstraße+15+Berlin"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "Bauernstübchen Lichtenrade", "address": {"@type": "PostalAddress", "streetAddress": "Bahnhofstraße 39, 12305 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.386555, "longitude": 13.399357}, "hasMap": "https://maps.google.com/?q=Bauernst%C3%BCbchen+Lichtenrade+Bahnhofstra%C3%9Fe+39%2C+12305+Berlin"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Sports bars in Berlin", "description": "Match & Bars in Berlin (data of 28 Dec 2026): 19 venues · 9 supporters clubs. This round (Mon 28 – Thu 31 Dec): 4 venues confirmed in green for at least one of its 12 matches.", "numberOfItems": 19, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Belushi's Berlin Mitte", "address": {"@type": "PostalAddress", "streetAddress": "Ziegelstraße 28, 10117 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.523669, "longitude": 13.390938}, "url": "https://www.belushis.com/bars/berlin/mitte", "hasMap": "https://maps.google.com/?q=Belushi's+Berlin+Mitte+Ziegelstra%C3%9Fe+28%2C+10117+Berlin"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Oscar Wilde Pub", "address": {"@type": "PostalAddress", "streetAddress": "Friedrichstraße 112A, 10117 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.5254599, "longitude": 13.3876106}, "hasMap": "https://maps.google.com/?q=Oscar+Wilde+Pub+Friedrichstraße+112A+10117+Berlin"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Sportsbar Tor 133", "address": {"@type": "PostalAddress", "streetAddress": "Torstraße 133, 10119 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.52973, "longitude": 13.39972}, "hasMap": "https://maps.google.com/?q=Sportsbar+Tor+133+Torstraße+133,+10119+Berlin"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Country Cheers", "address": {"@type": "PostalAddress", "streetAddress": "Karl-Marx-Allee 65, 10243 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.51859, "longitude": 13.43207}, "hasMap": "https://maps.google.com/?q=Country+Cheers+Karl-Marx-Allee+65+10243+Berlin"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Meanie Bar", "address": {"@type": "PostalAddress", "streetAddress": "Skalitzer Straße", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.4992, "longitude": 13.4185}, "hasMap": "https://maps.google.com/?q=Meanie+Bar+Skalitzer+Straße+Berlin"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "El Greco", "address": {"@type": "PostalAddress", "streetAddress": "Karl-Heinrich-Ulrichs-Straße 2, 10787 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.500328, "longitude": 13.354319}, "hasMap": "https://maps.google.com/?q=El+Greco+Karl-Heinrich-Ulrichs-Stra%C3%9Fe+2%2C+10787+Berlin"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "The Lir", "address": {"@type": "PostalAddress", "streetAddress": "Flensburger Straße 7, Berlin (Moabit)", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.52021, "longitude": 13.34434}, "url": "https://www.thelir.de/", "hasMap": "https://maps.google.com/?q=The+Lir+Flensburger+Straße+7+Berlin"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "The Irish Pub Berlin", "address": {"@type": "PostalAddress", "streetAddress": "Tauentzienstraße 9-12 (Europa-Center), 10789 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.50437, "longitude": 13.33749}, "hasMap": "https://maps.google.com/?q=The+Irish+Pub+Berlin+Europa-Center+Tauentzienstraße+10789+Berlin"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Traffic Bar", "address": {"@type": "PostalAddress", "streetAddress": "Weserstraße", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.4825, "longitude": 13.437}, "hasMap": "https://maps.google.com/?q=Traffic+Bar+Weserstraße+Berlin"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Naumanns", "address": {"@type": "PostalAddress", "streetAddress": "Wilhelm-Kabus-Straße 70", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.47982, "longitude": 13.36487}, "hasMap": "https://maps.google.com/?q=Naumanns+Wilhelm-Kabus-Straße+70+Berlin"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Kilkenny Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Zwirngraben 17-20 (S-Bahnhof Hackescher Markt), 10178 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.522444, "longitude": 13.401561}, "url": "https://www.kilkenny-pub.de/", "hasMap": "https://maps.google.com/?q=Kilkenny+Irish+Pub,+Am+Zwirngraben+17-20,+10178+Berlin"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "The Shamrock Irish Pub (German Reds Berlin)", "address": {"@type": "PostalAddress", "streetAddress": "Münzstraße 21, 10178 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.52478, "longitude": 13.40676}, "hasMap": "https://maps.google.com/?q=The+Shamrock+Irish+Pub+Münzstraße+21+Berlin"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Belushi's Alexanderplatz", "address": {"@type": "PostalAddress", "streetAddress": "Rosa-Luxemburg-Straße 41, 10178 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.5268736, "longitude": 13.4106518}, "url": "https://www.belushis.com", "hasMap": "https://maps.google.com/?q=Belushi's+Alexanderplatz+Rosa-Luxemburg-Straße+41+10178+Berlin"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "FC Magnet Bar", "address": {"@type": "PostalAddress", "streetAddress": "Veteranenstraße 26", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.53297, "longitude": 13.39992}, "hasMap": "https://maps.google.com/?q=FC+Magnet+Bar+Veteranenstraße+26+Berlin"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Filial River Plate Berlín (Tante Käthe)", "address": {"@type": "PostalAddress", "streetAddress": "Sportbar Tante Käthe, Bernauer Str. 63-64, 13355 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.5404473, "longitude": 13.4030041}, "hasMap": "https://maps.google.com/?q=Tante+K%C3%A4the+Bernauer+Str.+63-64+13355+Berlin", "sameAs": "https://www.instagram.com/riverplateberlin/"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "Blarney Pub", "address": {"@type": "PostalAddress", "streetAddress": "Methfesselstraße 4, 10965 Berlin (Kreuzberg)", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.4895, "longitude": 13.38535}, "url": "https://blarney-pub.de/", "hasMap": "https://maps.google.com/?q=Blarney+Pub+Methfesselstraße+4+Berlin"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "OLSC Berlin", "address": {"@type": "PostalAddress", "streetAddress": "Panenka, Weichselstraße 27, 10247 Berlin (Friedrichshain)", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.511705, "longitude": 13.469613}, "hasMap": "https://maps.google.com/?q=Panenka+Weichselstra%C3%9Fe+27+10247+Berlin"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "The Irish Harp (German Toffees Berlin)", "address": {"@type": "PostalAddress", "streetAddress": "Giesebrechtstraße 15, 10629 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.50187, "longitude": 13.31051}, "hasMap": "https://maps.google.com/?q=The+Irish+Harp+Giesebrechtstraße+15+Berlin"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "Bauernstübchen Lichtenrade", "address": {"@type": "PostalAddress", "streetAddress": "Bahnhofstraße 39, 12305 Berlin", "addressLocality": "Berlin"}, "geo": {"@type": "GeoCoordinates", "latitude": 52.386555, "longitude": 13.399357}, "hasMap": "https://maps.google.com/?q=Bauernst%C3%BCbchen+Lichtenrade+Bahnhofstra%C3%9Fe+39%2C+12305+Berlin"}}]}</script>
   </section>
   <section class="wrap" id="mab-faq">
     <h2>Berlin sports bars: quick guide</h2>
@@ -258,15 +343,16 @@
   </section>
   <footer>
     <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
-      <p><strong>Sports bars by city:</strong> <a href="/barcelona">Barcelona</a> · <a href="/london">London</a> · <a href="/new-york">New York</a> · <a href="/paris">Paris</a> · <a href="/madrid">Madrid</a> · <a href="/dublin">Dublin</a> · <a href="/berlin">Berlin</a> · <a href="/rome">Rome</a> · <a href="/amsterdam">Amsterdam</a> · <a href="/munich">Munich</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/manchester">Manchester</a> · <a href="/milan">Milan</a> · <a href="/zurich">Zurich</a> · <a href="/bilbao">Bilbao</a> · <a href="/brussels">Brussels</a></p>
-      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a></p>
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/athens">Athens</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/istanbul">Istanbul</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/new-york">New York</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/rome">Rome</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
       <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
       <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
-      <p><a href="/legal">Legal notice, privacy and image credits</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="/mab.js"></script>
   <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
   <script src="/track.js" defer></script>
 </body>
 </html>

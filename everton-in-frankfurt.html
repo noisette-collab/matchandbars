@@ -22,7 +22,7 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="icon" href="favicon.png" type="image/png" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script src="/consent.js" defer></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -42,41 +42,126 @@
         <a href="/fixtures">Fixtures</a>
         <div class="team-drop">
           <button type="button" class="team-btn">Cities ▾</button>
-          <div class="team-menu">
-            <a href="/barcelona">Barcelona</a>
-            <a href="/london">London</a>
-            <a href="/new-york">New York</a>
-            <a href="/paris">Paris</a>
-            <a href="/madrid">Madrid</a>
-            <a href="/dublin">Dublin</a>
-            <a href="/berlin">Berlin</a>
-            <a href="/rome">Rome</a>
-            <a href="/amsterdam">Amsterdam</a>
-            <a href="/munich">Munich</a>
-            <a href="/lisbon">Lisbon</a>
-            <a href="/liverpool-city">Liverpool</a>
-            <a href="/manchester">Manchester</a>
-            <a href="/milan">Milan</a>
-            <a href="/zurich">Zurich</a>
-            <a href="/bilbao">Bilbao</a>
-            <a href="/brussels">Brussels</a>
-          </div>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/athens">Athens</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/benidorm">Benidorm</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/budapest">Budapest</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cluj-napoca">Cluj-Napoca</a>
+                <a href="/copenhagen">Copenhagen</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/galway">Galway</a>
+                <a href="/istanbul">Istanbul</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/ljubljana">Ljubljana</a>
+                <a href="/london">London</a>
+                <a href="/luxembourg">Luxembourg</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/oslo">Oslo</a>
+                <a href="/paris">Paris</a>
+                <a href="/prague">Prague</a>
+                <a href="/rome">Rome</a>
+                <a href="/stockholm">Stockholm</a>
+                <a href="/tampere">Tampere</a>
+                <a href="/tilburg">Tilburg</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/boston">Boston</a>
+                <a href="/charlotte">Charlotte</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/new-york">New York</a>
+                <a href="/philadelphia">Philadelphia</a>
+                <a href="/pittsburgh">Pittsburgh</a>
+                <a href="/providence">Providence</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
         </div>
         <div class="team-drop">
           <button type="button" class="team-btn">Your team ▾</button>
-          <div class="team-menu">
-            <a href="/barca">Barça</a>
-            <a href="/atletico">Atlético Madrid</a>
-            <a href="/realmadrid">Real Madrid</a>
-            <a href="/boca">Boca Juniors</a>
-            <a href="/river">River Plate</a>
-            <a href="/liverpool">Liverpool</a>
-            <a href="/everton">Everton</a>
-            <a href="/manutd">Manchester United</a>
-            <a href="/manchester-city">Manchester City</a>
-            <a href="/bayern">Bayern</a>
-            <a href="/arsenal">Arsenal</a>
-          </div>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
         </div>
         <div class="langs" aria-label="Language"><a href="/everton-in-frankfurt" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/everton-in-frankfurt" hreflang="es" lang="es">ES</a></div>
       </nav>
@@ -162,7 +247,7 @@
       <p class="mab-claim"><a href="/for-bars?venue=fenerbahce-frankfurt">Run this venue? Confirm your matches →</a></p>
     </article>
     </div>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Everton supporters clubs in Frankfurt", "numberOfItems": 7, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Waxys Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Taubenstraße 11, 60313 Frankfurt am Main", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.11604, "longitude": 8.67763}, "hasMap": "https://maps.google.com/?q=Taubenstraße+11+60313+Frankfurt"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.10657, "longitude": 8.66564}, "hasMap": "https://maps.google.com/?q=O%27Reilly%27s+Irish+Pub,+Am+Hauptbahnhof+4,+60329+Frankfurt+am+Main", "event": [{"@type": "SportsEvent", "name": "Coventry vs Chelsea", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Coventry"}, "awayTeam": {"@type": "SportsTeam", "name": "Chelsea"}}, {"@type": "SportsEvent", "name": "Crystal Palace vs Arsenal", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Crystal Palace"}, "awayTeam": {"@type": "SportsTeam", "name": "Arsenal"}}, {"@type": "SportsEvent", "name": "Manchester United vs Nottingham Forest", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Manchester United"}, "awayTeam": {"@type": "SportsTeam", "name": "Nottingham Forest"}}, {"@type": "SportsEvent", "name": "Everton vs Manchester City", "startDate": "2026-12-29", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Everton"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Chelsea vs Newcastle", "startDate": "2027-01-03", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Chelsea"}, "awayTeam": {"@type": "SportsTeam", "name": "Newcastle"}}]}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Waxy's Irish Pub & Restaurant", "address": {"@type": "PostalAddress", "streetAddress": "Rahmhofstraße 1 / Taubenstraße 11, Frankfurt", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.1135, "longitude": 8.679}, "url": "https://www.waxys.de", "hasMap": "https://maps.google.com/?q=Waxy's+Irish+Pub+Rahmhofstraße+1+Frankfurt"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Francis Sportsbar and Restaurant", "address": {"@type": "PostalAddress", "streetAddress": "Mainzer Landstraße 27, Frankfurt", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.11105, "longitude": 8.66555}, "url": "https://francissportsbar.com", "hasMap": "https://maps.google.com/?q=Francis+Sportsbar+Mainzer+Landstraße+27+Frankfurt"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Anglo Irish", "address": {"@type": "PostalAddress", "streetAddress": "Kleine Rittergasse 1, Sachsenhausen, Frankfurt", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.10589, "longitude": 8.69074}, "url": "https://angloirish.de", "hasMap": "https://maps.google.com/?q=Anglo+Irish+Kleine+Rittergasse+1+Frankfurt"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Champions Sportsbar", "address": {"@type": "PostalAddress", "streetAddress": "Champions, Hamburger Allee 2, 60486 Frankfurt am Main, Germany", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.11465, "longitude": 8.65064}, "hasMap": "https://maps.google.com/?q=Champions+Sportsbar+Frankfurt"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Hessen Fenerbahçeliler Derneği", "address": {"@type": "PostalAddress", "streetAddress": "Adam-Opel-Straße 5, 60386 Frankfurt am Main", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.122432, "longitude": 8.751189}, "hasMap": "https://maps.google.com/?q=Hessen+Fenerbah%C3%A7eliler+Derne%C4%9Fi+Adam-Opel-Stra%C3%9Fe+5%2C+60386+Frankfurt+am+Main"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Everton supporters clubs in Frankfurt", "numberOfItems": 7, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Waxys Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Taubenstraße 11, 60313 Frankfurt am Main", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.11604, "longitude": 8.67763}, "hasMap": "https://maps.google.com/?q=Taubenstraße+11+60313+Frankfurt"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.10657, "longitude": 8.66564}, "hasMap": "https://maps.google.com/?q=O%27Reilly%27s+Irish+Pub,+Am+Hauptbahnhof+4,+60329+Frankfurt+am+Main", "event": [{"@type": "SportsEvent", "name": "Everton vs Manchester City", "startDate": "2026-12-29", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Everton"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester City"}}, {"@type": "SportsEvent", "name": "Hull vs Leeds", "startDate": "2026-12-29", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Hull"}, "awayTeam": {"@type": "SportsTeam", "name": "Leeds"}}, {"@type": "SportsEvent", "name": "Tottenham vs Brighton", "startDate": "2026-12-29", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Tottenham"}, "awayTeam": {"@type": "SportsTeam", "name": "Brighton"}}, {"@type": "SportsEvent", "name": "Aston Villa vs Liverpool", "startDate": "2026-12-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Aston Villa"}, "awayTeam": {"@type": "SportsTeam", "name": "Liverpool"}}, {"@type": "SportsEvent", "name": "Fulham vs Arsenal", "startDate": "2026-12-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Fulham"}, "awayTeam": {"@type": "SportsTeam", "name": "Arsenal"}}, {"@type": "SportsEvent", "name": "Manchester United vs Sunderland", "startDate": "2026-12-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Manchester United"}, "awayTeam": {"@type": "SportsTeam", "name": "Sunderland"}}, {"@type": "SportsEvent", "name": "Leeds vs Everton", "startDate": "2027-01-01", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Leeds"}, "awayTeam": {"@type": "SportsTeam", "name": "Everton"}}, {"@type": "SportsEvent", "name": "Bournemouth vs Aston Villa", "startDate": "2027-01-02", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Bournemouth"}, "awayTeam": {"@type": "SportsTeam", "name": "Aston Villa"}}, {"@type": "SportsEvent", "name": "Liverpool vs Coventry", "startDate": "2027-01-02", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Coventry"}}, {"@type": "SportsEvent", "name": "Chelsea vs Newcastle", "startDate": "2027-01-03", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Chelsea"}, "awayTeam": {"@type": "SportsTeam", "name": "Newcastle"}}, {"@type": "SportsEvent", "name": "Manchester City vs Tottenham", "startDate": "2027-01-03", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "O'Reilly's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Am Hauptbahnhof 4, 60329 Frankfurt am Main", "addressLocality": "Frankfurt"}}, "homeTeam": {"@type": "SportsTeam", "name": "Manchester City"}, "awayTeam": {"@type": "SportsTeam", "name": "Tottenham"}}]}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Waxy's Irish Pub & Restaurant", "address": {"@type": "PostalAddress", "streetAddress": "Rahmhofstraße 1 / Taubenstraße 11, Frankfurt", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.1135, "longitude": 8.679}, "url": "https://www.waxys.de", "hasMap": "https://maps.google.com/?q=Waxy's+Irish+Pub+Rahmhofstraße+1+Frankfurt"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Francis Sportsbar and Restaurant", "address": {"@type": "PostalAddress", "streetAddress": "Mainzer Landstraße 27, Frankfurt", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.11105, "longitude": 8.66555}, "url": "https://francissportsbar.com", "hasMap": "https://maps.google.com/?q=Francis+Sportsbar+Mainzer+Landstraße+27+Frankfurt"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Anglo Irish", "address": {"@type": "PostalAddress", "streetAddress": "Kleine Rittergasse 1, Sachsenhausen, Frankfurt", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.10589, "longitude": 8.69074}, "url": "https://angloirish.de", "hasMap": "https://maps.google.com/?q=Anglo+Irish+Kleine+Rittergasse+1+Frankfurt"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Champions Sportsbar", "address": {"@type": "PostalAddress", "streetAddress": "Champions, Hamburger Allee 2, 60486 Frankfurt am Main, Germany", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.11465, "longitude": 8.65064}, "hasMap": "https://maps.google.com/?q=Champions+Sportsbar+Frankfurt"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Hessen Fenerbahçeliler Derneği", "address": {"@type": "PostalAddress", "streetAddress": "Adam-Opel-Straße 5, 60386 Frankfurt am Main", "addressLocality": "Frankfurt"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.122432, "longitude": 8.751189}, "hasMap": "https://maps.google.com/?q=Hessen+Fenerbah%C3%A7eliler+Derne%C4%9Fi+Adam-Opel-Stra%C3%9Fe+5%2C+60386+Frankfurt+am+Main"}}]}</script>
   </section>
   <section class="wrap" id="mab-faq">
     <h2>Frequently asked questions</h2>
@@ -182,15 +267,16 @@
   </section>
   <footer>
     <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
-      <p><strong>Sports bars by city:</strong> <a href="/barcelona">Barcelona</a> · <a href="/london">London</a> · <a href="/new-york">New York</a> · <a href="/paris">Paris</a> · <a href="/madrid">Madrid</a> · <a href="/dublin">Dublin</a> · <a href="/berlin">Berlin</a> · <a href="/rome">Rome</a> · <a href="/amsterdam">Amsterdam</a> · <a href="/munich">Munich</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/manchester">Manchester</a> · <a href="/milan">Milan</a> · <a href="/zurich">Zurich</a> · <a href="/bilbao">Bilbao</a> · <a href="/brussels">Brussels</a></p>
-      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a></p>
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/athens">Athens</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/istanbul">Istanbul</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/new-york">New York</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/rome">Rome</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
       <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
       <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
-      <p><a href="/legal">Legal notice, privacy and image credits</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="/mab.js"></script>
   <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
   <script src="/track.js" defer></script>
 </body>
 </html>

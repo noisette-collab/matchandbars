@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dónde ver al Arsenal en Mexico City | Match &amp; Bars</title>
-  <meta name="description" content="La peña del Arsenal en Mexico City y 23 bares deportivos más. Mapa, direcciones y próximos partidos." />
+  <title>Dónde ver al Arsenal en Ciudad de México | Match &amp; Bars</title>
+  <meta name="description" content="La peña del Arsenal en Ciudad de México y 23 bares deportivos más. Mapa, direcciones y próximos partidos." />
   <link rel="canonical" href="https://www.matchandbars.com/es/arsenal-in-mexico-city" />
   <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/arsenal-in-mexico-city" />
   <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/arsenal-in-mexico-city" />
@@ -12,8 +12,8 @@
   <meta name="robots" content="noindex, follow" />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Dónde ver al Arsenal en Mexico City | Match &amp; Bars" />
-  <meta property="og:description" content="La peña del Arsenal en Mexico City y 23 bares deportivos más. Mapa, direcciones y próximos partidos." />
+  <meta property="og:title" content="Dónde ver al Arsenal en Ciudad de México | Match &amp; Bars" />
+  <meta property="og:description" content="La peña del Arsenal en Ciudad de México y 23 bares deportivos más. Mapa, direcciones y próximos partidos." />
   <meta property="og:url" content="https://www.matchandbars.com/es/arsenal-in-mexico-city" />
   <meta property="og:image" content="https://www.matchandbars.com/images/arsenal-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="/styles.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="icon" href="/favicon.png" type="image/png" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script src="/consent.js" defer></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -43,41 +43,126 @@
         <a href="/es/fixtures">Partidos</a>
         <div class="team-drop">
           <button type="button" class="team-btn">Ciudades ▾</button>
-          <div class="team-menu">
-            <a href="/es/barcelona">Barcelona</a>
-            <a href="/es/london">Londres</a>
-            <a href="/es/new-york">Nueva York</a>
-            <a href="/es/paris">París</a>
-            <a href="/es/madrid">Madrid</a>
-            <a href="/es/dublin">Dublín</a>
-            <a href="/es/berlin">Berlín</a>
-            <a href="/es/rome">Roma</a>
-            <a href="/es/amsterdam">Ámsterdam</a>
-            <a href="/es/munich">Múnich</a>
-            <a href="/es/lisbon">Lisboa</a>
-            <a href="/es/liverpool-city">Liverpool</a>
-            <a href="/es/manchester">Manchester</a>
-            <a href="/es/milan">Milán</a>
-            <a href="/es/zurich">Zúrich</a>
-            <a href="/es/bilbao">Bilbao</a>
-            <a href="/es/brussels">Bruselas</a>
-          </div>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continente">
+              <label><input type="radio" name="menu-continent" value="all" checked />Todas (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europa (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />América (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europa</p>
+              <div class="cont-list">
+                <a href="/es/amsterdam">Ámsterdam</a>
+                <a href="/es/athens">Atenas</a>
+                <a href="/es/barcelona">Barcelona</a>
+                <a href="/es/benidorm">Benidorm</a>
+                <a href="/es/berlin">Berlín</a>
+                <a href="/es/bilbao">Bilbao</a>
+                <a href="/es/brussels">Bruselas</a>
+                <a href="/es/budapest">Budapest</a>
+                <a href="/es/cardiff">Cardiff</a>
+                <a href="/es/cluj-napoca">Cluj-Napoca</a>
+                <a href="/es/copenhagen">Copenhague</a>
+                <a href="/es/cork">Cork</a>
+                <a href="/es/krakow">Cracovia</a>
+                <a href="/es/dublin">Dublín</a>
+                <a href="/es/istanbul">Estambul</a>
+                <a href="/es/stockholm">Estocolmo</a>
+                <a href="/es/galway">Galway</a>
+                <a href="/es/lisbon">Lisboa</a>
+                <a href="/es/ljubljana">Liubliana</a>
+                <a href="/es/liverpool-city">Liverpool</a>
+                <a href="/es/london">Londres</a>
+                <a href="/es/luxembourg">Luxemburgo</a>
+                <a href="/es/madrid">Madrid</a>
+                <a href="/es/manchester">Manchester</a>
+                <a href="/es/milan">Milán</a>
+                <a href="/es/munich">Múnich</a>
+                <a href="/es/oslo">Oslo</a>
+                <a href="/es/paris">París</a>
+                <a href="/es/prague">Praga</a>
+                <a href="/es/rome">Roma</a>
+                <a href="/es/tampere">Tampere</a>
+                <a href="/es/tilburg">Tilburg</a>
+                <a href="/es/zurich">Zúrich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">América</p>
+              <div class="cont-list">
+                <a href="/es/boston">Boston</a>
+                <a href="/es/charlotte">Charlotte</a>
+                <a href="/es/mexico-city">Ciudad de México</a>
+                <a href="/es/philadelphia">Filadelfia</a>
+                <a href="/es/los-angeles">Los Ángeles</a>
+                <a href="/es/new-york">Nueva York</a>
+                <a href="/es/pittsburgh">Pittsburgh</a>
+                <a href="/es/providence">Providence</a>
+                <a href="/es/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/es/tokyo">Tokio</a>
+              </div>
+            </div>
+            <p class="city-note">Estas son las ciudades con guía propia: cada una tiene en nuestro mapa al menos 15 locales para ver el fútbol y otros deportes. <a href="/es">Ver todas las ciudades en el mapa</a></p>
+          </div><!-- /city-menu -->
         </div>
         <div class="team-drop">
           <button type="button" class="team-btn">Tu equipo ▾</button>
-          <div class="team-menu">
-            <a href="/es/barca">Barça</a>
-            <a href="/es/atletico">Atlético Madrid</a>
-            <a href="/es/realmadrid">Real Madrid</a>
-            <a href="/es/boca">Boca Juniors</a>
-            <a href="/es/river">River Plate</a>
-            <a href="/es/liverpool">Liverpool</a>
-            <a href="/es/everton">Everton</a>
-            <a href="/es/manutd">Manchester United</a>
-            <a href="/es/manchester-city">Manchester City</a>
-            <a href="/es/bayern">Bayern</a>
-            <a href="/es/arsenal">Arsenal</a>
-          </div>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competición">
+              <label><input type="radio" name="menu-league" value="all" checked />Todos (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Liga argentina (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/es/atletico">Atlético Madrid</a>
+                <a href="/es/barca">Barça</a>
+                <a href="/es/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/es/arsenal">Arsenal</a>
+                <a href="/es/chelsea">Chelsea</a>
+                <a href="/es/everton">Everton</a>
+                <a href="/es/leeds">Leeds United</a>
+                <a href="/es/liverpool">Liverpool</a>
+                <a href="/es/manchester-city">Manchester City</a>
+                <a href="/es/manutd">Manchester United</a>
+                <a href="/es/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/es/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Liga argentina</p>
+              <div class="cont-list">
+                <a href="/es/boca">Boca Juniors</a>
+                <a href="/es/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/es/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
         </div>
         <div class="langs" aria-label="Idioma"><a href="/arsenal-in-mexico-city" hreflang="en" lang="en">EN</a><a href="/es/arsenal-in-mexico-city" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
       </nav>
@@ -85,24 +170,24 @@
   </header>
   <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('images/arsenal-hero.jpg'); background-size: cover; background-position: center; min-height: 300px; display: flex; align-items: center;">
     <div class="wrap" style="color: #fff;">
-      <p class="kicker" style="color:#eee;">Tu equipo · Arsenal · Mexico City</p>
-      <h1 style="color: #fff; margin: 0 0 8px;">Dónde ver al Arsenal en Mexico City</h1>
-      <p class="lead" style="color: #eee; font-size: 1.15rem;">Peñas del Arsenal y bares deportivos en Mexico City.</p>
+      <p class="kicker" style="color:#eee;">Tu equipo · Arsenal · Ciudad de México</p>
+      <h1 style="color: #fff; margin: 0 0 8px;">Dónde ver al Arsenal en Ciudad de México</h1>
+      <p class="lead" style="color: #eee; font-size: 1.15rem;">Peñas del Arsenal y bares deportivos en Ciudad de México.</p>
     </div>
   </section>
   <section class="wrap" id="mab-answer">
-    <p class="mab-answer"><strong>En resumen:</strong> Los aficionados del Arsenal en Mexico City se reúnen en North London Red México (Crown &amp; Hart Public House). Match &amp; Bars recoge además 15 locales más en Mexico City. En el mapa, todos salen en azul hasta que eliges un partido del Arsenal: entonces sus peñas y los bares que lo han confirmado se ponen en verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).</p>
-    <a class="map-cta" href="/es?city=Mexico%20City&amp;team=Arsenal" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Peñas y bares del Arsenal en Mexico City, en el mapa</strong><small>Mapa interactivo: elige un partido y los locales confirmados se ponen en verde</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+    <p class="mab-answer"><strong>En resumen:</strong> Los aficionados del Arsenal en Ciudad de México se reúnen en North London Red México (Crown &amp; Hart Public House). Match &amp; Bars recoge además 15 locales más en Ciudad de México. En el mapa, todos salen en azul hasta que eliges un partido del Arsenal: entonces sus peñas y los bares que lo han confirmado se ponen en verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).</p>
+    <a class="map-cta" href="/es?city=Mexico%20City&amp;team=Arsenal" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Peñas y bares del Arsenal en Ciudad de México, en el mapa</strong><small>Mapa interactivo: elige un partido y los locales confirmados se ponen en verde</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
   </section>
   <section class="wrap">
     <div class="intro">
-      <h2>Aficionados del Arsenal en Mexico City</h2>
-      <p>Los aficionados del Arsenal en Mexico City se reúnen en North London Red México (Crown &amp; Hart Public House) en Roma Norte. Si no puedes ir, Mexico City tiene 23 bares deportivos más en el mapa, como Central 43 (watch party culé, Coyoacán) y Rebel Wings Portal Centro.</p>
-      <p>Debajo tienes sus locales en el mapa, los próximos partidos del Arsenal y otros bares deportivos de Mexico City. En el mapa, las peñas del Arsenal salen siempre en verde cuando juega su equipo, igual que los bares que han confirmado el partido. Solo los locales en gris están sin confirmar: pregúntales antes de ir. ¿Quieres que salga tu peña o tu bar? <a href="/es/for-bars">Escríbenos aquí</a>.</p>
+      <h2>Aficionados del Arsenal en Ciudad de México</h2>
+      <p>Los aficionados del Arsenal en Ciudad de México se reúnen en North London Red México (Crown &amp; Hart Public House) en Roma Norte. Si no puedes ir, Ciudad de México tiene 23 bares deportivos más en el mapa, como Central 43 (watch party culé, Coyoacán) y Rebel Wings Portal Centro.</p>
+      <p>Debajo tienes sus locales en el mapa, los próximos partidos del Arsenal y otros bares deportivos de Ciudad de México. En el mapa, las peñas del Arsenal salen siempre en verde cuando juega su equipo, igual que los bares que han confirmado el partido. Solo los locales en gris están sin confirmar: pregúntales antes de ir. ¿Quieres que salga tu peña o tu bar? <a href="/es/for-bars">Escríbenos aquí</a>.</p>
     </div>
   </section>
   <section class="wrap" id="mab-places" data-team="Arsenal" data-label="Arsenal" data-city="Mexico City">
-    <div class="section-head"><h2>Peñas del Arsenal en Mexico City</h2><p>1</p></div>
+    <div class="section-head"><h2>Peñas del Arsenal en Ciudad de México</h2><p>1</p></div>
     <div class="grid">
     <article class="card mab-card st-blue" data-venue="arsenal-cdmx-crown-hart">
       <div class="mab-head"><h3>North London Red México (Crown &amp; Hart Public House)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
@@ -114,7 +199,7 @@
       <p class="mab-claim"><a href="/es/for-bars?venue=arsenal-cdmx-crown-hart">¿Gestionas este local? Confirma tus partidos →</a></p>
     </article>
     </div>
-    <div class="section-head"><h2>Bares deportivos cerca de las peñas del Arsenal en Mexico City</h2><p>8 de 15</p></div>
+    <div class="section-head"><h2>Bares deportivos cerca de las peñas del Arsenal en Ciudad de México</h2><p>8 de 15</p></div>
     <div class="grid">
     <article class="card mab-card st-blue" data-venue="madrid-12">
       <div class="mab-head"><h3>Peña Madridista México</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
@@ -127,7 +212,7 @@
       <div class="mab-head"><h3>Club 49ers México (Al Bat)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
       <p class="meta">Al Bat, Av. Paseo de la Reforma 227, Ciudad de México (frente a Reforma 222) · <a class="mab-maplink" href="https://maps.google.com/?q=Al+Bat+Paseo+de+la+Reforma+227+Ciudad+de+Mexico" target="_blank" rel="noopener">📍 Mapa</a></p>
       <div class="tags"><span class="tag">NFL</span></div>
-      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: San Francisco 49ers</p>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/49ers">San Francisco 49ers</a></p>
       <p class="mab-note">Club 49ers México, peña de los San Francisco 49ers en Ciudad de México. Watch party en el bar deportivo Al Bat, en Paseo de la Reforma (frente a Reforma 222): Chargers - 49ers (semana 15) el jueves 17 de diciembre de 2026 a las 19:15 (hora de Ciudad de México). Ambiente familiar.</p>
       <p class="mab-ig"><a href="https://www.instagram.com/club49ersmexico/" target="_blank" rel="noopener">@club49ersmexico</a></p>
       <p class="mab-claim"><a href="/es/for-bars?venue=niners-mexico-club-49ers-al-bat">¿Gestionas este local? Confirma tus partidos →</a></p>
@@ -154,7 +239,7 @@
       <div class="mab-head"><h3>Gallo Cervecero Sports Bar</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
       <p class="meta">Gallo Cervecero Sports Bar, Av. Insurgentes Nte. 14A, Santa María la Ribera, Cuauhtémoc, Ciudad de México · <a class="mab-maplink" href="https://maps.google.com/?q=Av.+Insurgentes+Norte+14A,+Santa+Maria+la+Ribera,+Cuauhtemoc,+CDMX" target="_blank" rel="noopener">📍 Mapa</a></p>
       <div class="tags"><span class="tag">NFL</span></div>
-      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: Mina 49 MX (San Francisco 49ers)</p>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/49ers">Mina 49 MX (San Francisco 49ers)</a></p>
       <p class="mab-note">Mina 49 MX, peña de los San Francisco 49ers en Ciudad de México (Niner Empire). Watch party en Gallo Cervecero Sports Bar, al principio de Insurgentes Norte, en Santa María la Ribera: Chargers - 49ers el jueves 17 de diciembre de 2026, desde las 19:00 (hora de Ciudad de México).</p>
       <p class="mab-ig"><a href="https://www.instagram.com/mina49.mx/" target="_blank" rel="noopener">@mina49.mx</a></p>
       <p class="mab-claim"><a href="/es/for-bars?venue=cdmx-gallo-cervecero-insurgentes">¿Gestionas este local? Confirma tus partidos →</a></p>
@@ -187,34 +272,36 @@
       <p class="mab-claim"><a href="/es/for-bars?venue=cdmx-rebel-wings-portal-centro">¿Gestionas este local? Confirma tus partidos →</a></p>
     </article>
     </div>
-    <p><a href="/es?city=Mexico%20City">Ver los 15 bares deportivos de Mexico City</a></p>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Peñas del Arsenal en Mexico City", "numberOfItems": 9, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "North London Red México (Crown & Hart Public House)", "address": {"@type": "PostalAddress", "streetAddress": "Crown & Hart Public House, Monterrey 147, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, Mexico", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.4175, "longitude": -99.1642}, "hasMap": "https://maps.google.com/?q=Crown+%26+Hart+Public+House+Monterrey+147+Roma+Norte+CDMX", "sameAs": "https://www.instagram.com/crownandhartpub/"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Peña Madridista México", "address": {"@type": "PostalAddress", "streetAddress": "Calle Cozumel, 60, Roma Norte, 06700 Ciudad de México", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.41814, "longitude": -99.170534}, "hasMap": "https://maps.google.com/?q=Calle+Cozumel,+60,+Roma+Norte,+06700+Ciudad+de+M%C3%A9xico"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Club 49ers México (Al Bat)", "address": {"@type": "PostalAddress", "streetAddress": "Al Bat, Av. Paseo de la Reforma 227, Ciudad de México (frente a Reforma 222)", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.42945, "longitude": -99.16125}, "hasMap": "https://maps.google.com/?q=Al+Bat+Paseo+de+la+Reforma+227+Ciudad+de+Mexico", "sameAs": "https://www.instagram.com/club49ersmexico/"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Skol Vikings CdMx (Los Tritones Nápoles)", "address": {"@type": "PostalAddress", "streetAddress": "Av. Insurgentes Sur 575, Col. Nápoles, Benito Juárez, Ciudad de México (Los Tritones, next to Metrobús La Piedad)", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.3984, "longitude": -99.1718}, "hasMap": "https://maps.google.com/?q=Los+Tritones+Insurgentes+Sur+575+Napoles", "sameAs": "https://www.instagram.com/skolvikingscdmx/", "event": [{"@type": "SportsEvent", "name": "Minnesota Vikings vs Washington Commanders", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Skol Vikings CdMx (Los Tritones Nápoles)", "address": {"@type": "PostalAddress", "streetAddress": "Av. Insurgentes Sur 575, Col. Nápoles, Benito Juárez, Ciudad de México (Los Tritones, next to Metrobús La Piedad)", "addressLocality": "Mexico City"}}, "homeTeam": {"@type": "SportsTeam", "name": "Minnesota Vikings"}, "awayTeam": {"@type": "SportsTeam", "name": "Washington Commanders"}}]}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Wingstop Alameda", "address": {"@type": "PostalAddress", "streetAddress": "Wingstop Alameda, Av. Juárez 76, Centro, Cuauhtémoc, 06010 Ciudad de México", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.43461, "longitude": -99.14682}, "hasMap": "https://maps.google.com/?q=Wingstop+Alameda+Av+Juarez+76+Ciudad+de+Mexico", "sameAs": "https://www.instagram.com/fampatrimex/", "event": [{"@type": "SportsEvent", "name": "New York Jets vs New England Patriots", "startDate": "2026-12-27", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Wingstop Alameda", "address": {"@type": "PostalAddress", "streetAddress": "Wingstop Alameda, Av. Juárez 76, Centro, Cuauhtémoc, 06010 Ciudad de México", "addressLocality": "Mexico City"}}, "homeTeam": {"@type": "SportsTeam", "name": "New York Jets"}, "awayTeam": {"@type": "SportsTeam", "name": "New England Patriots"}}]}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Gallo Cervecero Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "Gallo Cervecero Sports Bar, Av. Insurgentes Nte. 14A, Santa María la Ribera, Cuauhtémoc, Ciudad de México", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.44055, "longitude": -99.15605}, "hasMap": "https://maps.google.com/?q=Av.+Insurgentes+Norte+14A,+Santa+Maria+la+Ribera,+Cuauhtemoc,+CDMX", "sameAs": "https://www.instagram.com/mina49.mx/"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Legión Patriota CDMX (Pinche Gringo BBQ Narvarte)", "address": {"@type": "PostalAddress", "streetAddress": "Cumbres de Maltrata 360, Narvarte, Benito Juárez, 03610 Ciudad de México (Pinche Gringo BBQ)", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.3955, "longitude": -99.1485}, "hasMap": "https://maps.google.com/?q=Pinche+Gringo+BBQ+Cumbres+de+Maltrata+360+Narvarte", "sameAs": "https://www.instagram.com/legionpatriotacdmx/"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Wingstop Parques Polanco", "address": {"@type": "PostalAddress", "streetAddress": "Wingstop, Parques Polanco (PB, local S01), Lago Alberto 320, Granada, Miguel Hidalgo, 11520 Ciudad de México", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.440388, "longitude": -99.185332}, "hasMap": "https://maps.google.com/?q=Wingstop+Parques+Polanco+Lago+Alberto+320+Ciudad+de+M%C3%A9xico", "sameAs": "https://www.instagram.com/buffalobills.family.mex/"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Rebel Wings Portal Centro", "address": {"@type": "PostalAddress", "streetAddress": "Rebel Wings Portal Centro, Lorenzo Boturini 258, Col. Tránsito, Cuauhtémoc, 15820 Ciudad de México", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.41895, "longitude": -99.13062}, "url": "https://rebelwings.mx/", "hasMap": "https://maps.google.com/?q=Rebel+Wings+Portal+Centro+Lorenzo+Boturini+258+Ciudad+de+Mexico", "sameAs": "https://www.instagram.com/labandavaquera/"}}]}</script>
+    <p><a href="/es/mexico-city">Ver los 15 bares deportivos de Ciudad de México</a></p>
+    <p class="other-fans">Otras aficiones en Ciudad de México: <a href="/es/49ers-in-mexico-city">San Francisco 49ers</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Peñas del Arsenal en Ciudad de México", "numberOfItems": 9, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "North London Red México (Crown & Hart Public House)", "address": {"@type": "PostalAddress", "streetAddress": "Crown & Hart Public House, Monterrey 147, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, Mexico", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.4175, "longitude": -99.1642}, "hasMap": "https://maps.google.com/?q=Crown+%26+Hart+Public+House+Monterrey+147+Roma+Norte+CDMX", "sameAs": "https://www.instagram.com/crownandhartpub/"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Peña Madridista México", "address": {"@type": "PostalAddress", "streetAddress": "Calle Cozumel, 60, Roma Norte, 06700 Ciudad de México", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.41814, "longitude": -99.170534}, "hasMap": "https://maps.google.com/?q=Calle+Cozumel,+60,+Roma+Norte,+06700+Ciudad+de+M%C3%A9xico"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Club 49ers México (Al Bat)", "address": {"@type": "PostalAddress", "streetAddress": "Al Bat, Av. Paseo de la Reforma 227, Ciudad de México (frente a Reforma 222)", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.42945, "longitude": -99.16125}, "hasMap": "https://maps.google.com/?q=Al+Bat+Paseo+de+la+Reforma+227+Ciudad+de+Mexico", "sameAs": "https://www.instagram.com/club49ersmexico/"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Skol Vikings CdMx (Los Tritones Nápoles)", "address": {"@type": "PostalAddress", "streetAddress": "Av. Insurgentes Sur 575, Col. Nápoles, Benito Juárez, Ciudad de México (Los Tritones, next to Metrobús La Piedad)", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.3984, "longitude": -99.1718}, "hasMap": "https://maps.google.com/?q=Los+Tritones+Insurgentes+Sur+575+Napoles", "sameAs": "https://www.instagram.com/skolvikingscdmx/"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Wingstop Alameda", "address": {"@type": "PostalAddress", "streetAddress": "Wingstop Alameda, Av. Juárez 76, Centro, Cuauhtémoc, 06010 Ciudad de México", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.43461, "longitude": -99.14682}, "hasMap": "https://maps.google.com/?q=Wingstop+Alameda+Av+Juarez+76+Ciudad+de+Mexico", "sameAs": "https://www.instagram.com/fampatrimex/"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Gallo Cervecero Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "Gallo Cervecero Sports Bar, Av. Insurgentes Nte. 14A, Santa María la Ribera, Cuauhtémoc, Ciudad de México", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.44055, "longitude": -99.15605}, "hasMap": "https://maps.google.com/?q=Av.+Insurgentes+Norte+14A,+Santa+Maria+la+Ribera,+Cuauhtemoc,+CDMX", "sameAs": "https://www.instagram.com/mina49.mx/"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Legión Patriota CDMX (Pinche Gringo BBQ Narvarte)", "address": {"@type": "PostalAddress", "streetAddress": "Cumbres de Maltrata 360, Narvarte, Benito Juárez, 03610 Ciudad de México (Pinche Gringo BBQ)", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.3955, "longitude": -99.1485}, "hasMap": "https://maps.google.com/?q=Pinche+Gringo+BBQ+Cumbres+de+Maltrata+360+Narvarte", "sameAs": "https://www.instagram.com/legionpatriotacdmx/"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Wingstop Parques Polanco", "address": {"@type": "PostalAddress", "streetAddress": "Wingstop, Parques Polanco (PB, local S01), Lago Alberto 320, Granada, Miguel Hidalgo, 11520 Ciudad de México", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.440388, "longitude": -99.185332}, "hasMap": "https://maps.google.com/?q=Wingstop+Parques+Polanco+Lago+Alberto+320+Ciudad+de+M%C3%A9xico", "sameAs": "https://www.instagram.com/buffalobills.family.mex/"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Rebel Wings Portal Centro", "address": {"@type": "PostalAddress", "streetAddress": "Rebel Wings Portal Centro, Lorenzo Boturini 258, Col. Tránsito, Cuauhtémoc, 15820 Ciudad de México", "addressLocality": "Mexico City"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.41895, "longitude": -99.13062}, "url": "https://rebelwings.mx/", "hasMap": "https://maps.google.com/?q=Rebel+Wings+Portal+Centro+Lorenzo+Boturini+258+Ciudad+de+Mexico", "sameAs": "https://www.instagram.com/labandavaquera/"}}]}</script>
   </section>
   <section class="wrap" id="mab-faq">
     <h2>Preguntas frecuentes</h2>
-    <h3>¿Dónde ven los partidos los aficionados del Arsenal en Mexico City?</h3>
-    <p>Los aficionados del Arsenal en Mexico City se reúnen en North London Red México (Crown &amp; Hart Public House) (Crown &amp; Hart Public House). Sus locales salen en verde en el mapa siempre que juega el Arsenal.</p>
-    <h3>¿Qué otros bares de Mexico City ponen fútbol?</h3>
-    <p>Cerca de las peñas del Arsenal también puedes ver fútbol en Peña Madridista México. Match &amp; Bars tiene 15 bares deportivos más en Mexico City.</p>
+    <h3>¿Dónde ven los partidos los aficionados del Arsenal en Ciudad de México?</h3>
+    <p>Los aficionados del Arsenal en Ciudad de México se reúnen en North London Red México (Crown &amp; Hart Public House) (Crown &amp; Hart Public House). Sus locales salen en verde en el mapa siempre que juega el Arsenal.</p>
+    <h3>¿Qué otros bares de Ciudad de México ponen fútbol?</h3>
+    <p>Cerca de las peñas del Arsenal también puedes ver fútbol en Peña Madridista México. Match &amp; Bars tiene 15 bares deportivos más en Ciudad de México.</p>
     <h3>¿Qué significan los colores verde, azul y gris del mapa?</h3>
     <p>Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match &amp; Bars y las confirmaciones semanales que revisa Match &amp; Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir.</p>
     <h3>¿De dónde salen las direcciones?</h3>
     <p>De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada».</p>
     <h3>¿Cómo puede un bar aparecer o confirmar sus partidos?</h3>
     <p>Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com.</p>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Dónde ven los partidos los aficionados del Arsenal en Mexico City?", "acceptedAnswer": {"@type": "Answer", "text": "Los aficionados del Arsenal en Mexico City se reúnen en North London Red México (Crown & Hart Public House) (Crown & Hart Public House). Sus locales salen en verde en el mapa siempre que juega el Arsenal."}}, {"@type": "Question", "name": "¿Qué otros bares de Mexico City ponen fútbol?", "acceptedAnswer": {"@type": "Answer", "text": "Cerca de las peñas del Arsenal también puedes ver fútbol en Peña Madridista México. Match & Bars tiene 15 bares deportivos más en Mexico City."}}, {"@type": "Question", "name": "¿Qué significan los colores verde, azul y gris del mapa?", "acceptedAnswer": {"@type": "Answer", "text": "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."}}, {"@type": "Question", "name": "¿De dónde salen las direcciones?", "acceptedAnswer": {"@type": "Answer", "text": "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."}}, {"@type": "Question", "name": "¿Cómo puede un bar aparecer o confirmar sus partidos?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Dónde ven los partidos los aficionados del Arsenal en Ciudad de México?", "acceptedAnswer": {"@type": "Answer", "text": "Los aficionados del Arsenal en Ciudad de México se reúnen en North London Red México (Crown & Hart Public House) (Crown & Hart Public House). Sus locales salen en verde en el mapa siempre que juega el Arsenal."}}, {"@type": "Question", "name": "¿Qué otros bares de Ciudad de México ponen fútbol?", "acceptedAnswer": {"@type": "Answer", "text": "Cerca de las peñas del Arsenal también puedes ver fútbol en Peña Madridista México. Match & Bars tiene 15 bares deportivos más en Ciudad de México."}}, {"@type": "Question", "name": "¿Qué significan los colores verde, azul y gris del mapa?", "acceptedAnswer": {"@type": "Answer", "text": "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."}}, {"@type": "Question", "name": "¿De dónde salen las direcciones?", "acceptedAnswer": {"@type": "Answer", "text": "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."}}, {"@type": "Question", "name": "¿Cómo puede un bar aparecer o confirmar sus partidos?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com."}}]}</script>
   </section>
   <footer>
     <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
-      <p><strong>Bares deportivos por ciudad:</strong> <a href="/es/barcelona">Barcelona</a> · <a href="/es/london">Londres</a> · <a href="/es/new-york">Nueva York</a> · <a href="/es/paris">París</a> · <a href="/es/madrid">Madrid</a> · <a href="/es/dublin">Dublin</a> · <a href="/es/berlin">Berlín</a> · <a href="/es/rome">Roma</a> · <a href="/es/amsterdam">Ámsterdam</a> · <a href="/es/munich">Múnich</a> · <a href="/es/lisbon">Lisboa</a> · <a href="/es/liverpool-city">Liverpool</a> · <a href="/es/manchester">Manchester</a> · <a href="/es/milan">Milán</a> · <a href="/es/zurich">Zúrich</a> · <a href="/es/bilbao">Bilbao</a> · <a href="/es/brussels">Bruselas</a></p>
-      <p><strong>Peñas por equipo:</strong> <a href="/es/barca">FC Barcelona</a> · <a href="/es/atletico">Atlético de Madrid</a> · <a href="/es/realmadrid">Real Madrid</a> · <a href="/es/boca">Boca Juniors</a> · <a href="/es/river">River Plate</a> · <a href="/es/liverpool">Liverpool FC</a> · <a href="/es/manutd">Manchester United</a> · <a href="/es/bayern">Bayern Munich</a> · <a href="/es/arsenal">Arsenal</a> · <a href="/es/everton">Everton</a> · <a href="/es/manchester-city">Manchester City</a></p>
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="/es/amsterdam">Ámsterdam</a> · <a href="/es/athens">Atenas</a> · <a href="/es/barcelona">Barcelona</a> · <a href="/es/benidorm">Benidorm</a> · <a href="/es/berlin">Berlín</a> · <a href="/es/bilbao">Bilbao</a> · <a href="/es/boston">Boston</a> · <a href="/es/brussels">Bruselas</a> · <a href="/es/budapest">Budapest</a> · <a href="/es/cardiff">Cardiff</a> · <a href="/es/charlotte">Charlotte</a> · <a href="/es/mexico-city">Ciudad de México</a> · <a href="/es/cluj-napoca">Cluj-Napoca</a> · <a href="/es/copenhagen">Copenhague</a> · <a href="/es/cork">Cork</a> · <a href="/es/krakow">Cracovia</a> · <a href="/es/dublin">Dublín</a> · <a href="/es/istanbul">Estambul</a> · <a href="/es/stockholm">Estocolmo</a> · <a href="/es/philadelphia">Filadelfia</a> · <a href="/es/galway">Galway</a> · <a href="/es/lisbon">Lisboa</a> · <a href="/es/ljubljana">Liubliana</a> · <a href="/es/liverpool-city">Liverpool</a> · <a href="/es/london">Londres</a> · <a href="/es/los-angeles">Los Ángeles</a> · <a href="/es/luxembourg">Luxemburgo</a> · <a href="/es/madrid">Madrid</a> · <a href="/es/manchester">Manchester</a> · <a href="/es/milan">Milán</a> · <a href="/es/munich">Múnich</a> · <a href="/es/new-york">Nueva York</a> · <a href="/es/oslo">Oslo</a> · <a href="/es/paris">París</a> · <a href="/es/pittsburgh">Pittsburgh</a> · <a href="/es/prague">Praga</a> · <a href="/es/providence">Providence</a> · <a href="/es/rome">Roma</a> · <a href="/es/tampere">Tampere</a> · <a href="/es/tilburg">Tilburg</a> · <a href="/es/tokyo">Tokio</a> · <a href="/es/washington">Washington</a> · <a href="/es/zurich">Zúrich</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="/es/barca">FC Barcelona</a> · <a href="/es/atletico">Atlético de Madrid</a> · <a href="/es/realmadrid">Real Madrid</a> · <a href="/es/boca">Boca Juniors</a> · <a href="/es/river">River Plate</a> · <a href="/es/liverpool">Liverpool FC</a> · <a href="/es/manutd">Manchester United</a> · <a href="/es/bayern">Bayern Munich</a> · <a href="/es/arsenal">Arsenal</a> · <a href="/es/everton">Everton</a> · <a href="/es/manchester-city">Manchester City</a> · <a href="/es/chelsea">Chelsea</a> · <a href="/es/tottenham">Tottenham</a> · <a href="/es/leeds">Leeds United</a> · <a href="/es/49ers">San Francisco 49ers</a></p>
       <p><strong>Dónde ver a tu equipo:</strong> <a href="/es/realmadrid-in-madrid">Real Madrid en Madrid</a> · <a href="/es/barca-in-barcelona">FC Barcelona en Barcelona</a> · <a href="/es/atletico-in-london">Atlético de Madrid en Londres</a> · <a href="/es/atletico-in-madrid">Atlético de Madrid en Madrid</a> · <a href="/es/atletico-in-paris">Atlético de Madrid en París</a> · <a href="/es/arsenal-in-london">Arsenal en Londres</a> · <a href="/es/everton-in-liverpool">Everton en Liverpool</a> · <a href="/es/liverpool-in-liverpool">Liverpool FC en Liverpool</a> · <a href="/es/barca-in-london">FC Barcelona en Londres</a> · <a href="/es/liverpool-in-new-york">Liverpool FC en Nueva York</a> · <a href="/es/liverpool-in-paris">Liverpool FC en París</a> · <a href="/es/arsenal-in-chicago">Arsenal en Chicago</a></p>
       <p><strong>Guías:</strong> <a href="/es/fixtures">Partidos de esta semana</a> · <a href="/es/this-week">Los grandes partidos de la semana</a> · <a href="/es/nfl-spain">NFL en España</a> · <a href="/es/nfl-france">NFL en Francia</a> · <a href="/es/nfl-germany">NFL en Alemania</a> · <a href="/es/nfl-italy">NFL en Italia</a> · <a href="/es/laliga-china">LaLiga en China</a> · <a href="/es/india">Fútbol en la India</a></p>
-      <p><a href="/es/legal">Aviso legal, privacidad y créditos de imágenes</a></p>
+      <p><a href="/es/legal">Aviso legal, privacidad y cookies</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="/mab.js"></script>
   <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
   <script src="/track.js" defer></script>
 </body>
 </html>

@@ -35,12 +35,16 @@ SITE = "https://www.matchandbars.com"
 MEMORY = ROOT / "i18n" / "es.json"
 
 HAND = ["index", "barcelona", "london", "new-york", "paris", "madrid", "dublin", "berlin", "rome", "amsterdam",
-        "munich", "lisbon", "liverpool-city", "manchester", "milan", "zurich", "bilbao", "brussels", "barca", "realmadrid", "atletico", "boca", "river",
-        "liverpool", "manutd", "manchester-city", "bayern", "arsenal", "everton", "nfl-spain", "nfl-france",
+        "munich", "lisbon", "liverpool-city", "manchester", "milan", "zurich", "bilbao", "brussels", "krakow", "cork", "cardiff", "prague", "ljubljana", "charlotte", "los-angeles", "mexico-city", "tokyo", "washington",
+        "istanbul", "oslo", "stockholm", "boston", "copenhagen", "philadelphia", "benidorm", "athens", "tilburg", "luxembourg", "pittsburgh", "providence", "galway", "budapest", "cluj-napoca", "tampere",
+        "barca", "realmadrid", "atletico", "boca", "river",
+        "liverpool", "manutd", "manchester-city", "bayern", "arsenal", "everton", "chelsea", "tottenham", "leeds", "49ers", "nfl-spain", "nfl-france",
         "nfl-germany", "nfl-italy", "laliga-china", "india", "this-week", "fixtures", "for-bars", "legal"]
 CITY_ES = {"London": "Londres", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
-           "Munich": "Múnich", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Frankfurt": "Fráncfort", "Milan": "Milán",
-           "Vienna": "Viena", "Florence": "Florencia", "Dublin": "Dublín", "Zurich": "Zúrich", "Brussels": "Bruselas"}
+           "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Frankfurt": "Fráncfort", "Milan": "Milán",
+           "Vienna": "Viena", "Florence": "Florencia", "Dublin": "Dublín", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia",
+           "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio",
+           "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo"}
 
 # Generated blocks: prerender_places.py rewrites them in the page language
 SKIP_BLOCKS = [
@@ -51,6 +55,10 @@ SKIP_BLOCKS = [
     re.compile(r'\n  <section class="wrap" id="mab-answer">.*?</section>', re.S),
     re.compile(r'\n  <section class="wrap" id="mab-stats">.*?</section>', re.S),
     re.compile(r'<nav class="wrap foot-links" id="mab-links".*?</nav>', re.S),
+    re.compile(r'<div class="team-menu city-menu city-pick">.*?</div><!-- /city-menu -->', re.S),
+    re.compile(r'<div class="team-menu city-menu club-menu city-pick">.*?</div><!-- /club-menu -->', re.S),
+    re.compile(r'<div class="city-pick" id="teams">.*?</div><!-- /teams -->', re.S),
+    re.compile(r'<div class="city-pick" id="cities">.*?</div><!-- /cities -->', re.S),
     re.compile(r'<div class="grid" id="home-featured">.*?</div><!-- /home-featured -->', re.S),
     re.compile(r'<script\b.*?</script>', re.S),
     re.compile(r'<style\b.*?</style>', re.S),

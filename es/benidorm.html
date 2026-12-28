@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bares deportivos en Benidorm: dónde ver el partido | Match &amp; Bars</title>
+  <meta name="description" content="Dónde ver fútbol en Benidorm: pubs británicos y bares deportivos en el Rincón de Loix, la calle Gerona, la avenida del Mediterráneo y el casco antiguo." />
+  <link rel="canonical" href="https://www.matchandbars.com/es/benidorm" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/benidorm" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/benidorm" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/benidorm" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bares deportivos en Benidorm: dónde ver el partido | Match &amp; Bars" />
+  <meta property="og:description" content="Dónde ver fútbol en Benidorm: pubs británicos y bares deportivos en el Rincón de Loix, la calle Gerona, la avenida del Mediterráneo y el casco antiguo." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/benidorm" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <script src="/consent.js" defer></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/es"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continente">
+              <label><input type="radio" name="menu-continent" value="all" checked />Todas (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europa (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />América (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europa</p>
+              <div class="cont-list">
+                <a href="/es/amsterdam">Ámsterdam</a>
+                <a href="/es/athens">Atenas</a>
+                <a href="/es/barcelona">Barcelona</a>
+                <a href="/es/benidorm">Benidorm</a>
+                <a href="/es/berlin">Berlín</a>
+                <a href="/es/bilbao">Bilbao</a>
+                <a href="/es/brussels">Bruselas</a>
+                <a href="/es/budapest">Budapest</a>
+                <a href="/es/cardiff">Cardiff</a>
+                <a href="/es/cluj-napoca">Cluj-Napoca</a>
+                <a href="/es/copenhagen">Copenhague</a>
+                <a href="/es/cork">Cork</a>
+                <a href="/es/krakow">Cracovia</a>
+                <a href="/es/dublin">Dublín</a>
+                <a href="/es/istanbul">Estambul</a>
+                <a href="/es/stockholm">Estocolmo</a>
+                <a href="/es/galway">Galway</a>
+                <a href="/es/lisbon">Lisboa</a>
+                <a href="/es/ljubljana">Liubliana</a>
+                <a href="/es/liverpool-city">Liverpool</a>
+                <a href="/es/london">Londres</a>
+                <a href="/es/luxembourg">Luxemburgo</a>
+                <a href="/es/madrid">Madrid</a>
+                <a href="/es/manchester">Manchester</a>
+                <a href="/es/milan">Milán</a>
+                <a href="/es/munich">Múnich</a>
+                <a href="/es/oslo">Oslo</a>
+                <a href="/es/paris">París</a>
+                <a href="/es/prague">Praga</a>
+                <a href="/es/rome">Roma</a>
+                <a href="/es/tampere">Tampere</a>
+                <a href="/es/tilburg">Tilburg</a>
+                <a href="/es/zurich">Zúrich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">América</p>
+              <div class="cont-list">
+                <a href="/es/boston">Boston</a>
+                <a href="/es/charlotte">Charlotte</a>
+                <a href="/es/mexico-city">Ciudad de México</a>
+                <a href="/es/philadelphia">Filadelfia</a>
+                <a href="/es/los-angeles">Los Ángeles</a>
+                <a href="/es/new-york">Nueva York</a>
+                <a href="/es/pittsburgh">Pittsburgh</a>
+                <a href="/es/providence">Providence</a>
+                <a href="/es/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/es/tokyo">Tokio</a>
+              </div>
+            </div>
+            <p class="city-note">Estas son las ciudades con guía propia: cada una tiene en nuestro mapa al menos 15 locales para ver el fútbol y otros deportes. <a href="/es">Ver todas las ciudades en el mapa</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competición">
+              <label><input type="radio" name="menu-league" value="all" checked />Todos (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Liga argentina (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/es/atletico">Atlético Madrid</a>
+                <a href="/es/barca">Barça</a>
+                <a href="/es/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/es/arsenal">Arsenal</a>
+                <a href="/es/chelsea">Chelsea</a>
+                <a href="/es/everton">Everton</a>
+                <a href="/es/leeds">Leeds United</a>
+                <a href="/es/liverpool">Liverpool</a>
+                <a href="/es/manchester-city">Manchester City</a>
+                <a href="/es/manutd">Manchester United</a>
+                <a href="/es/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/es/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Liga argentina</p>
+              <div class="cont-list">
+                <a href="/es/boca">Boca Juniors</a>
+                <a href="/es/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/es/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/benidorm" hreflang="en" lang="en">EN</a><a href="/es/benidorm" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Bares deportivos en Benidorm</h1><p class="lead">Dónde ver la Premier League, la liga escocesa y La Liga</p><p><a class="maps" href="/es?city=Benidorm" style="color:white;border-color:white;">Abrir Benidorm en el mapa</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>En resumen:</strong> Match &amp; Bars recoge 18 locales para ver deporte en directo en Benidorm: 16 bares deportivos y 2 sedes de peñas. En el mapa, todos salen en azul hasta que eliges un partido: entonces las peñas de los dos equipos y los bares que lo han confirmado se ponen en verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).</p>
+    <a class="map-cta" href="/es?city=Benidorm" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Elige un partido y mira quién lo pone en Benidorm</strong><small>Mapa interactivo: elige un partido y los locales confirmados se ponen en verde</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Dónde ver el partido en Benidorm, zona por zona</h2>
+      <p>Pocos sitios de España tienen tantos pubs británicos por calle como Benidorm. La mayoría está en la zona de Levante, detrás de la playa, y se puede ir andando de uno a otro hasta dar con tu partido.</p>
+      <ul>
+        <li><strong>Calle Gerona:</strong> The Red Lion, Shamrock Irish Pub, Stardust y Wild Duck Sports Bar están a pocos portales unos de otros.</li>
+        <li><strong>Avenida del Mediterráneo y alrededores:</strong> Silver City Sports Bar y The Bullpen en la propia avenida, y Champions Bar y The Crown Pub en calles cercanas.</li>
+        <li><strong>Rincón de Loix:</strong> The 12th Man Sports Bar, en el extremo este de la playa de Levante.</li>
+        <li><strong>Peñas:</strong> Los Benidorm Reds se reúnen en Wooky Hollow 2, un pub lleno de recuerdos del Liverpool, y los Benidorm Toffees del Everton, en Vincent's Old Town.</li>
+        <li><strong>Avinguda Alcoi:</strong> The City Sports Bar y Daytona Rock Bar, junto al paseo marítimo.</li>
+      </ul>
+      <p>El mapa y la lista muestran todos los bares deportivos y peñas que tenemos en la ciudad, los más cercanos primero si compartes tu ubicación. Elige un partido y los locales confirmados se ponen en verde: las peñas de los dos equipos y los bares que lo anuncian. Los que salen en gris aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars en Benidorm</strong> (datos del <time datetime="2026-12-28">28 dic 2026</time>): 18 locales · 2 peñas. Esta jornada (<time datetime="2026-12-28">lun 28</time> – <time datetime="2026-12-31">jue 31 dic</time>): 2 locales confirmados en verde para al menos uno de sus 12 partidos.</p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Benidorm">
+    <div class="section-head"><h2>Todos los bares deportivos y peñas de Benidorm</h2><p>18</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="benidorm-the-bullpen">
+      <div class="mab-head"><h3>The Bullpen (Grill House)</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. del Mediterráneo, 33, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=The+Bullpen+%28Grill+House%29+Av.+del+Mediterr%C3%A1neo,+33,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-the-bullpen">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-the-red-lion-benidorm">
+      <div class="mab-head"><h3>The Red Lion Benidorm</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. Gerona, 34, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=The+Red+Lion+Benidorm+C.+Gerona,+34,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-the-red-lion-benidorm">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-silver-city-sports-bar">
+      <div class="mab-head"><h3>Silver City Sports Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. del Mediterráneo, 29, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=Silver+City+Sports+Bar+Av.+del+Mediterr%C3%A1neo,+29,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar deportivo en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-silver-city-sports-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-champions-bar-benidorm">
+      <div class="mab-head"><h3>Champions Bar Benidorm</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. de Madrid, 22, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=Champions+Bar+Benidorm+Av.+de+Madrid,+22,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-champions-bar-benidorm">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-shamrock-irish-pub-benidorm">
+      <div class="mab-head"><h3>Shamrock Irish Pub Benidorm</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. Gerona, 22, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=Shamrock+Irish+Pub+Benidorm+C.+Gerona,+22,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub irlandés en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-shamrock-irish-pub-benidorm">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-stardust-benidorm">
+      <div class="mab-head"><h3>Stardust Benidorm</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Calle Gerona, 37, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=Stardust+Benidorm+Calle+Gerona,+37,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-stardust-benidorm">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-the-crown-pub">
+      <div class="mab-head"><h3>The Crown Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. de Almería, 6, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=The+Crown+Pub+Av.+de+Almer%C3%ADa,+6,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-the-crown-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-wild-duck-sports-bar">
+      <div class="mab-head"><h3>Wild Duck Sports Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. Gerona, 38, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=Wild+Duck+Sports+Bar+C.+Gerona,+38,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar deportivo en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-wild-duck-sports-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-uncle-ped-s-british-pub">
+      <div class="mab-head"><h3>Uncle Ped&#x27;s British Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. Derramador, 3, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=Uncle+Ped&#x27;s+British+Pub+C.+Derramador,+3,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-uncle-ped-s-british-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-ibrox-bar">
+      <div class="mab-head"><h3>Ibrox Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C/ Lepanto, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=Ibrox+Bar+C%2F+Lepanto,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-ibrox-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-daytona-rock-bar">
+      <div class="mab-head"><h3>Daytona Rock Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Avinguda Alcoi, 15, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=Daytona+Rock+Bar+Avinguda+Alcoi,+15,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-daytona-rock-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-the-12th-man-sports-bar">
+      <div class="mab-head"><h3>The 12th Man Sports Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Rincón de Loix, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=The+12th+Man+Sports+Bar+Rinc%C3%B3n+de+Loix,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar deportivo en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-the-12th-man-sports-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-the-pub">
+      <div class="mab-head"><h3>The PUB</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. de Londres, 3, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=The+PUB+C.+de+Londres,+3,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Pub en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-the-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-the-red-lion-2">
+      <div class="mab-head"><h3>The Red Lion 2</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Dr. Severo Ochoa, 233, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=The+Red+Lion+2+Av.+Dr.+Severo+Ochoa,+233,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-the-red-lion-2">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-tiki-town-beach-club">
+      <div class="mab-head"><h3>Tiki Town Beach Club</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. de Valencia, 1, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=Tiki+Town+Beach+Club+C.+de+Valencia,+1,+03503+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-tiki-town-beach-club">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-the-city-sports-bar">
+      <div class="mab-head"><h3>The City Sports Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Avinguda Alcoi, 1, 03501 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=The+City+Sports+Bar+Avinguda+Alcoi,+1,+03501+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-note">Bar deportivo en Benidorm. Confirma el partido con el local.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-the-city-sports-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="benidorm-reds-wooky">
+      <div class="mab-head"><h3>Benidorm Reds (Wooky Hollow 2)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Avenida de Cuenca 18-20, 03503 Benidorm · <a class="mab-maplink" href="https://maps.google.com/?q=Wooky+Hollow+2+Avenida+de+Cuenca+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/liverpool">Liverpool</a></p>
+      <p class="mab-note">Pub de temática del Liverpool con recuerdos del club. Sede de los Benidorm Reds.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=benidorm-reds-wooky">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="everton-benidorm">
+      <div class="mab-head"><h3>Benidorm Toffees (Vincent&#x27;s Old Town)</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Av. de los Almendros, 8, 03501 Benidorm, Alicante (Vincent&#x27;s Old Town) · <a class="mab-maplink" href="https://maps.google.com/?q=Vincent&#x27;s+Old+Town+Av+de+los+Almendros+8+Benidorm" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/everton">Everton</a></p>
+      <p class="mab-note">Local de la peña Benidorm Toffees del Everton.</p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=everton-benidorm">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <p>Dónde ver a tu equipo en Benidorm: <a href="/es/everton-in-benidorm">Everton</a> · <a href="/es/liverpool-in-benidorm">Liverpool</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bares deportivos en Benidorm", "description": "Match & Bars en Benidorm (datos del 28 dic 2026): 18 locales · 2 peñas. Esta jornada (lun 28 – jue 31 dic): 2 locales confirmados en verde para al menos uno de sus 12 partidos.", "numberOfItems": 18, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "The Bullpen (Grill House)", "address": {"@type": "PostalAddress", "streetAddress": "Av. del Mediterráneo, 33, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53646, "longitude": -0.1151}, "hasMap": "https://maps.google.com/?q=The+Bullpen+%28Grill+House%29+Av.+del+Mediterr%C3%A1neo,+33,+03503+Benidorm"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "The Red Lion Benidorm", "address": {"@type": "PostalAddress", "streetAddress": "C. Gerona, 34, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53696, "longitude": -0.11398}, "hasMap": "https://maps.google.com/?q=The+Red+Lion+Benidorm+C.+Gerona,+34,+03503+Benidorm"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Silver City Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "Av. del Mediterráneo, 29, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53659, "longitude": -0.11605}, "hasMap": "https://maps.google.com/?q=Silver+City+Sports+Bar+Av.+del+Mediterr%C3%A1neo,+29,+03503+Benidorm"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Champions Bar Benidorm", "address": {"@type": "PostalAddress", "streetAddress": "Av. de Madrid, 22, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53811, "longitude": -0.11577}, "hasMap": "https://maps.google.com/?q=Champions+Bar+Benidorm+Av.+de+Madrid,+22,+03503+Benidorm"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Shamrock Irish Pub Benidorm", "address": {"@type": "PostalAddress", "streetAddress": "C. Gerona, 22, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.5372, "longitude": -0.1167}, "hasMap": "https://maps.google.com/?q=Shamrock+Irish+Pub+Benidorm+C.+Gerona,+22,+03503+Benidorm"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Stardust Benidorm", "address": {"@type": "PostalAddress", "streetAddress": "Calle Gerona, 37, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53712, "longitude": -0.11313}, "hasMap": "https://maps.google.com/?q=Stardust+Benidorm+Calle+Gerona,+37,+03503+Benidorm"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "The Crown Pub", "address": {"@type": "PostalAddress", "streetAddress": "Av. de Almería, 6, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53706, "longitude": -0.11283}, "hasMap": "https://maps.google.com/?q=The+Crown+Pub+Av.+de+Almer%C3%ADa,+6,+03503+Benidorm"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Wild Duck Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "C. Gerona, 38, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.537, "longitude": -0.11243}, "hasMap": "https://maps.google.com/?q=Wild+Duck+Sports+Bar+C.+Gerona,+38,+03503+Benidorm"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Uncle Ped's British Pub", "address": {"@type": "PostalAddress", "streetAddress": "C. Derramador, 3, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53811, "longitude": -0.11201}, "hasMap": "https://maps.google.com/?q=Uncle+Ped's+British+Pub+C.+Derramador,+3,+03503+Benidorm"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Ibrox Bar", "address": {"@type": "PostalAddress", "streetAddress": "C/ Lepanto, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53903, "longitude": -0.11922}, "hasMap": "https://maps.google.com/?q=Ibrox+Bar+C%2F+Lepanto,+03503+Benidorm"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Daytona Rock Bar", "address": {"@type": "PostalAddress", "streetAddress": "Avinguda Alcoi, 15, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.5359, "longitude": -0.12218}, "hasMap": "https://maps.google.com/?q=Daytona+Rock+Bar+Avinguda+Alcoi,+15,+03503+Benidorm"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "The 12th Man Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "Rincón de Loix, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53769, "longitude": -0.10706}, "hasMap": "https://maps.google.com/?q=The+12th+Man+Sports+Bar+Rinc%C3%B3n+de+Loix,+03503+Benidorm"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "The PUB", "address": {"@type": "PostalAddress", "streetAddress": "C. de Londres, 3, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53648, "longitude": -0.10583}, "hasMap": "https://maps.google.com/?q=The+PUB+C.+de+Londres,+3,+03503+Benidorm"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "The Red Lion 2", "address": {"@type": "PostalAddress", "streetAddress": "Av. Dr. Severo Ochoa, 233, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53969, "longitude": -0.10481}, "hasMap": "https://maps.google.com/?q=The+Red+Lion+2+Av.+Dr.+Severo+Ochoa,+233,+03503+Benidorm"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Tiki Town Beach Club", "address": {"@type": "PostalAddress", "streetAddress": "C. de Valencia, 1, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53637, "longitude": -0.12676}, "hasMap": "https://maps.google.com/?q=Tiki+Town+Beach+Club+C.+de+Valencia,+1,+03503+Benidorm"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "The City Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "Avinguda Alcoi, 1, 03501 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53556, "longitude": -0.12769}, "hasMap": "https://maps.google.com/?q=The+City+Sports+Bar+Avinguda+Alcoi,+1,+03501+Benidorm"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "Benidorm Reds (Wooky Hollow 2)", "address": {"@type": "PostalAddress", "streetAddress": "Avenida de Cuenca 18-20, 03503 Benidorm", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.541, "longitude": -0.122}, "hasMap": "https://maps.google.com/?q=Wooky+Hollow+2+Avenida+de+Cuenca+Benidorm"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "Benidorm Toffees (Vincent's Old Town)", "address": {"@type": "PostalAddress", "streetAddress": "Av. de los Almendros, 8, 03501 Benidorm, Alicante (Vincent's Old Town)", "addressLocality": "Benidorm"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.53733, "longitude": -0.13239}, "hasMap": "https://maps.google.com/?q=Vincent's+Old+Town+Av+de+los+Almendros+8+Benidorm"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Bares deportivos de Benidorm: guía rápida</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Barrio</th><th>Deportes / ambiente</th><th>Ideal para</th></tr></thead><tbody><tr><td>The Bullpen (Grill House)</td><td>Av. del Mediterráneo</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>The Red Lion Benidorm</td><td>C. Gerona</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Silver City Sports Bar</td><td>Av. del Mediterráneo</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Champions Bar Benidorm</td><td>Av. de Madrid</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Shamrock Irish Pub Benidorm</td><td>C. Gerona</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Stardust Benidorm</td><td>Calle Gerona</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>The Crown Pub</td><td>Av. de Almería</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Uncle Ped&#x27;s British Pub</td><td>C. Derramador</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Ibrox Bar</td><td>C/ Lepanto</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>Daytona Rock Bar</td><td>Avinguda Alcoi</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr></tbody></table></div>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántos bares deportivos de Benidorm hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 18 locales en Benidorm: 16 bares deportivos y 2 sedes de peñas (2 peñas y supporters clubs en total).</p>
+    <h3>¿Qué equipos tienen peña en Benidorm?</h3>
+    <p>En Benidorm hay peñas y supporters clubs de Liverpool (1) y Everton (1). Cada una se reúne en un bar para ver los partidos.</p>
+    <h3>¿Qué barrios de Benidorm tienen más bares deportivos?</h3>
+    <p>Los barrios con más locales en Match &amp; Bars son Costa Blanca (16).</p>
+    <h3>¿Qué significan los colores verde, azul y gris del mapa?</h3>
+    <p>Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match &amp; Bars y las confirmaciones semanales que revisa Match &amp; Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    <h3>¿De dónde salen las direcciones?</h3>
+    <p>De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada».</p>
+    <h3>¿Cómo puede un bar aparecer o confirmar sus partidos?</h3>
+    <p>Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos bares deportivos de Benidorm hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 18 locales en Benidorm: 16 bares deportivos y 2 sedes de peñas (2 peñas y supporters clubs en total)."}}, {"@type": "Question", "name": "¿Qué equipos tienen peña en Benidorm?", "acceptedAnswer": {"@type": "Answer", "text": "En Benidorm hay peñas y supporters clubs de Liverpool (1) y Everton (1). Cada una se reúne en un bar para ver los partidos."}}, {"@type": "Question", "name": "¿Qué barrios de Benidorm tienen más bares deportivos?", "acceptedAnswer": {"@type": "Answer", "text": "Los barrios con más locales en Match & Bars son Costa Blanca (16)."}}, {"@type": "Question", "name": "¿Qué significan los colores verde, azul y gris del mapa?", "acceptedAnswer": {"@type": "Answer", "text": "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."}}, {"@type": "Question", "name": "¿De dónde salen las direcciones?", "acceptedAnswer": {"@type": "Answer", "text": "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."}}, {"@type": "Question", "name": "¿Cómo puede un bar aparecer o confirmar sus partidos?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="/es/amsterdam">Ámsterdam</a> · <a href="/es/athens">Atenas</a> · <a href="/es/barcelona">Barcelona</a> · <a href="/es/benidorm">Benidorm</a> · <a href="/es/berlin">Berlín</a> · <a href="/es/bilbao">Bilbao</a> · <a href="/es/boston">Boston</a> · <a href="/es/brussels">Bruselas</a> · <a href="/es/budapest">Budapest</a> · <a href="/es/cardiff">Cardiff</a> · <a href="/es/charlotte">Charlotte</a> · <a href="/es/mexico-city">Ciudad de México</a> · <a href="/es/cluj-napoca">Cluj-Napoca</a> · <a href="/es/copenhagen">Copenhague</a> · <a href="/es/cork">Cork</a> · <a href="/es/krakow">Cracovia</a> · <a href="/es/dublin">Dublín</a> · <a href="/es/istanbul">Estambul</a> · <a href="/es/stockholm">Estocolmo</a> · <a href="/es/philadelphia">Filadelfia</a> · <a href="/es/galway">Galway</a> · <a href="/es/lisbon">Lisboa</a> · <a href="/es/ljubljana">Liubliana</a> · <a href="/es/liverpool-city">Liverpool</a> · <a href="/es/london">Londres</a> · <a href="/es/los-angeles">Los Ángeles</a> · <a href="/es/luxembourg">Luxemburgo</a> · <a href="/es/madrid">Madrid</a> · <a href="/es/manchester">Manchester</a> · <a href="/es/milan">Milán</a> · <a href="/es/munich">Múnich</a> · <a href="/es/new-york">Nueva York</a> · <a href="/es/oslo">Oslo</a> · <a href="/es/paris">París</a> · <a href="/es/pittsburgh">Pittsburgh</a> · <a href="/es/prague">Praga</a> · <a href="/es/providence">Providence</a> · <a href="/es/rome">Roma</a> · <a href="/es/tampere">Tampere</a> · <a href="/es/tilburg">Tilburg</a> · <a href="/es/tokyo">Tokio</a> · <a href="/es/washington">Washington</a> · <a href="/es/zurich">Zúrich</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="/es/barca">FC Barcelona</a> · <a href="/es/atletico">Atlético de Madrid</a> · <a href="/es/realmadrid">Real Madrid</a> · <a href="/es/boca">Boca Juniors</a> · <a href="/es/river">River Plate</a> · <a href="/es/liverpool">Liverpool FC</a> · <a href="/es/manutd">Manchester United</a> · <a href="/es/bayern">Bayern Munich</a> · <a href="/es/arsenal">Arsenal</a> · <a href="/es/everton">Everton</a> · <a href="/es/manchester-city">Manchester City</a> · <a href="/es/chelsea">Chelsea</a> · <a href="/es/tottenham">Tottenham</a> · <a href="/es/leeds">Leeds United</a> · <a href="/es/49ers">San Francisco 49ers</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="/es/realmadrid-in-madrid">Real Madrid en Madrid</a> · <a href="/es/barca-in-barcelona">FC Barcelona en Barcelona</a> · <a href="/es/atletico-in-london">Atlético de Madrid en Londres</a> · <a href="/es/atletico-in-madrid">Atlético de Madrid en Madrid</a> · <a href="/es/atletico-in-paris">Atlético de Madrid en París</a> · <a href="/es/arsenal-in-london">Arsenal en Londres</a> · <a href="/es/everton-in-liverpool">Everton en Liverpool</a> · <a href="/es/liverpool-in-liverpool">Liverpool FC en Liverpool</a> · <a href="/es/barca-in-london">FC Barcelona en Londres</a> · <a href="/es/liverpool-in-new-york">Liverpool FC en Nueva York</a> · <a href="/es/liverpool-in-paris">Liverpool FC en París</a> · <a href="/es/arsenal-in-chicago">Arsenal en Chicago</a></p>
+      <p><strong>Guías:</strong> <a href="/es/fixtures">Partidos de esta semana</a> · <a href="/es/this-week">Los grandes partidos de la semana</a> · <a href="/es/nfl-spain">NFL en España</a> · <a href="/es/nfl-france">NFL en Francia</a> · <a href="/es/nfl-germany">NFL en Alemania</a> · <a href="/es/nfl-italy">NFL en Italia</a> · <a href="/es/laliga-china">LaLiga en China</a> · <a href="/es/india">Fútbol en la India</a></p>
+      <p><a href="/es/legal">Aviso legal, privacidad y cookies</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

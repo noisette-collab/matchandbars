@@ -91,7 +91,9 @@
   function track(name, params) {
     try { if (typeof window.gtag === "function") window.gtag("event", name, Object.assign({ page_lang: LANG }, params || {})); } catch (e) { /* analytics must never break the page */ }
   }
-  const t = (k, ...a) => { const v = T[LANG][k] !== undefined ? T[LANG][k] : T.en[k]; return typeof v === "function" ? v(...a) : v; };
+  // Teams with a plural name in Spanish: "del San Francisco 49ers" -> "de los San Francisco 49ers" (same rule in prerender_places.py)
+  const plural = (s) => LANG === "es" && typeof s === "string" ? s.replace(/\b(del|al) (?=San Francisco 49ers\b)/g, (m, p) => (p === "del" ? "de" : "a") + " los ") : s;
+  const t = (k, ...a) => { const v = T[LANG][k] !== undefined ? T[LANG][k] : T.en[k]; return plural(typeof v === "function" ? v(...a) : v); };
 
   // Pages that exist in both languages: links stay in the visitor's language
   function link(page) {
@@ -105,13 +107,14 @@
   const TEAM_PAGES = {
     "Barcelona": "barca", "Atlético Madrid": "atletico", "Real Madrid": "realmadrid", "Boca Juniors": "boca",
     "River Plate": "river", "Liverpool": "liverpool", "Manchester United": "manutd", "Bayern": "bayern",
-    "Arsenal": "arsenal", "Everton": "everton", "Manchester City": "manchester-city"
+    "Arsenal": "arsenal", "Everton": "everton", "Manchester City": "manchester-city",
+    "Chelsea": "chelsea", "Tottenham": "tottenham", "Leeds United": "leeds", "San Francisco 49ers": "49ers"
   };
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
-  const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/ł/g, "l");
   const hasCoords = (b) => typeof b.lat === "number" && typeof b.lng === "number";
 
   function km(a, b, c, d) {
@@ -668,5 +671,5 @@
     return inner ? items : `<div class="mab-legend">${items}</div>`;
   }
 
-  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, track, link, esc, mapHref, mapCta, norm, km, groupVenues, loadConfirmations, isConfirmed, confirmedBy, roundOf, roundMatches, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
+  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, plural, track, link, esc, mapHref, mapCta, norm, km, groupVenues, loadConfirmations, isConfirmed, confirmedBy, roundOf, roundMatches, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
 })();

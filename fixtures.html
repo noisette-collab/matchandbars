@@ -70,7 +70,7 @@
       .section-header h2 { font-size: 1.55rem; padding: 16px 18px; }
     }
   </style>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQZB8737SY"></script>
+  <script src="/consent.js" defer></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -90,41 +90,126 @@
         <a href="/fixtures" class="on">Fixtures</a>
         <div class="team-drop">
           <button type="button" class="team-btn">Cities ▾</button>
-          <div class="team-menu">
-            <a href="/barcelona">Barcelona</a>
-            <a href="/london">London</a>
-            <a href="/new-york">New York</a>
-            <a href="/paris">Paris</a>
-            <a href="/madrid">Madrid</a>
-            <a href="/dublin">Dublin</a>
-            <a href="/berlin">Berlin</a>
-            <a href="/rome">Rome</a>
-            <a href="/amsterdam">Amsterdam</a>
-            <a href="/munich">Munich</a>
-            <a href="/lisbon">Lisbon</a>
-            <a href="/liverpool-city">Liverpool</a>
-            <a href="/manchester">Manchester</a>
-            <a href="/milan">Milan</a>
-            <a href="/zurich">Zurich</a>
-            <a href="/bilbao">Bilbao</a>
-            <a href="/brussels">Brussels</a>
-          </div>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/athens">Athens</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/benidorm">Benidorm</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/budapest">Budapest</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cluj-napoca">Cluj-Napoca</a>
+                <a href="/copenhagen">Copenhagen</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/galway">Galway</a>
+                <a href="/istanbul">Istanbul</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/ljubljana">Ljubljana</a>
+                <a href="/london">London</a>
+                <a href="/luxembourg">Luxembourg</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/oslo">Oslo</a>
+                <a href="/paris">Paris</a>
+                <a href="/prague">Prague</a>
+                <a href="/rome">Rome</a>
+                <a href="/stockholm">Stockholm</a>
+                <a href="/tampere">Tampere</a>
+                <a href="/tilburg">Tilburg</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/boston">Boston</a>
+                <a href="/charlotte">Charlotte</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/new-york">New York</a>
+                <a href="/philadelphia">Philadelphia</a>
+                <a href="/pittsburgh">Pittsburgh</a>
+                <a href="/providence">Providence</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
         </div>
         <div class="team-drop">
           <button type="button" class="team-btn">Your team ▾</button>
-          <div class="team-menu">
-            <a href="/barca">Barça</a>
-            <a href="/atletico">Atlético Madrid</a>
-            <a href="/realmadrid">Real Madrid</a>
-            <a href="/boca">Boca Juniors</a>
-            <a href="/river">River Plate</a>
-            <a href="/liverpool">Liverpool</a>
-            <a href="/everton">Everton</a>
-            <a href="/manutd">Manchester United</a>
-            <a href="/manchester-city">Manchester City</a>
-            <a href="/bayern">Bayern</a>
-            <a href="/arsenal">Arsenal</a>
-          </div>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
         </div>
         <div class="langs" aria-label="Language"><a href="/fixtures" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/fixtures" hreflang="es" lang="es">ES</a></div>
       </nav>
@@ -147,40 +232,42 @@
       <h2>Highlights</h2>
     </div>
     <div class="fixtures">
-      <a class="fixture" href="/?match=2026-12-21%7CAthletic%20Club%7CReal%20Betis"><div class="date" data-utc="2026-12-21T20:00:00Z">Mon 21 Dec<br>21:00</div><div class="match"><strong>Athletic Club vs Real Betis</strong><div class="comp">La Liga</div></div></a>
-      <a class="fixture" href="/?match=2026-12-21%7CChelsea%7CAston%20Villa"><div class="date" data-utc="2026-12-21T20:00:00Z">Mon 21 Dec<br>21:00</div><div class="match"><strong>Chelsea vs Aston Villa</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-22%7CKansas%20City%20Chiefs%7CNew%20England%20Patriots"><div class="date" data-utc="2026-12-22T01:15:00Z">Tue 22 Dec<br>02:15</div><div class="match"><strong>Kansas City Chiefs vs New England Patriots</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-25%7CChicago%20Bears%7CGreen%20Bay%20Packers"><div class="date" data-utc="2026-12-25T18:00:00Z">Fri 25 Dec<br>19:00</div><div class="match"><strong>Chicago Bears vs Green Bay Packers</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-25%7CDenver%20Broncos%7CBuffalo%20Bills"><div class="date" data-utc="2026-12-25T21:30:00Z">Fri 25 Dec<br>22:30</div><div class="match"><strong>Denver Broncos vs Buffalo Bills</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7CSeattle%20Seahawks%7CLos%20Angeles%20Rams"><div class="date" data-utc="2026-12-26T01:15:00Z">Sat 26 Dec<br>02:15</div><div class="match"><strong>Seattle Seahawks vs Los Angeles Rams</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?team=liverpool&amp;match=2026-12-26%7CHull%7CLiverpool"><div class="date" data-utc="2026-12-26T17:30:00Z">Sat 26 Dec<br>18:30</div><div class="match"><strong>Hull vs Liverpool</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7CNewcastle%7CManchester%20City"><div class="date" data-utc="2026-12-26T20:00:00Z">Sat 26 Dec<br>21:00</div><div class="match"><strong>Newcastle vs Manchester City</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CManchester%20United%7CNottingham%20Forest"><div class="date" data-utc="2026-12-27T16:30:00Z">Sun 27 Dec<br>17:30</div><div class="match"><strong>Manchester United vs Nottingham Forest</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CCrystal%20Palace%7CArsenal"><div class="date" data-utc="2026-12-27T19:00:00Z">Sun 27 Dec<br>20:00</div><div class="match"><strong>Crystal Palace vs Arsenal</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CMunster%7CLeinster"><div class="date" data-utc="2026-12-27T19:45:00Z">Sun 27 Dec<br>20:45</div><div class="match"><strong>Munster vs Leinster</strong><div class="comp">United Rugby Championship</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CKansas%20City%20Chiefs%7CSan%20Francisco%2049ers"><div class="date" data-utc="2026-12-27T21:25:00Z">Sun 27 Dec<br>22:25</div><div class="match"><strong>Kansas City Chiefs vs San Francisco 49ers</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2026-12-29%7CEverton%7CManchester%20City"><div class="date" data-utc="2026-12-29T20:15:00Z">Tue 29 Dec<br>21:15</div><div class="match"><strong>Everton vs Manchester City</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2026-12-30%7CFulham%7CArsenal"><div class="date" data-utc="2026-12-30T19:30:00Z">Wed 30 Dec<br>20:30</div><div class="match"><strong>Fulham vs Arsenal</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?team=liverpool&amp;match=2026-12-30%7CAston%20Villa%7CLiverpool"><div class="date" data-utc="2026-12-30T20:15:00Z">Wed 30 Dec<br>21:15</div><div class="match"><strong>Aston Villa vs Liverpool</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2027-01-01%7CCincinnati%20Bengals%7CBaltimore%20Ravens"><div class="date" data-utc="2027-01-01T01:15:00Z">Fri 1 Jan<br>02:15</div><div class="match"><strong>Cincinnati Bengals vs Baltimore Ravens</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CBrighton%7CManchester%20United"><div class="date" data-utc="2027-01-02T12:30:00Z">Sat 2 Jan<br>13:30</div><div class="match"><strong>Brighton vs Manchester United</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CRayo%20Vallecano%7CAtl%C3%A9tico%20Madrid"><div class="date" data-utc="2027-01-02T13:00:00Z">Sat 2 Jan<br>14:00</div><div class="match"><strong>Rayo Vallecano vs Atlético Madrid</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?team=barca&amp;match=2027-01-02%7CEspanyol%7CBarcelona"><div class="date" data-utc="2027-01-02T20:00:00Z">Sat 2 Jan<br>21:00</div><div class="match"><strong>Espanyol vs Barcelona</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?team=madrid&amp;match=2027-01-03%7CReal%20Madrid%7CGetafe"><div class="date" data-utc="2027-01-03T15:15:00Z">Sun 3 Jan<br>16:15</div><div class="match"><strong>Real Madrid vs Getafe</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CManchester%20City%7CTottenham"><div class="date" data-utc="2027-01-03T16:30:00Z">Sun 3 Jan<br>17:30</div><div class="match"><strong>Manchester City vs Tottenham</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CBologna%7CJuventus"><div class="date" data-utc="2027-01-03T19:45:00Z">Sun 3 Jan<br>20:45</div><div class="match"><strong>Bologna vs Juventus</strong><div class="comp">Serie A</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CLens%7CParis%20Saint-Germain"><div class="date" data-utc="2027-01-03T19:45:00Z">Sun 3 Jan<br>20:45</div><div class="match"><strong>Lens vs Paris Saint-Germain</strong><div class="comp">Ligue 1</div></div></a>
+      <a class="fixture" href="/?match=2027-01-04%7CNew%20England%20Patriots%7CDenver%20Broncos"><div class="date" data-utc="2027-01-04T01:20:00Z">Mon 4 Jan<br>02:20</div><div class="match"><strong>New England Patriots vs Denver Broncos</strong><div class="comp">NFL</div></div></a>
     </div>
 
     <div class="section-header pl-header">
       <h2>Premier League</h2>
     </div>
     <div class="fixtures">
-      <a class="fixture" href="/?match=2026-12-21%7CChelsea%7CAston%20Villa"><div class="date" data-utc="2026-12-21T20:00:00Z">Mon 21 Dec<br>21:00</div><div class="match"><strong>Chelsea vs Aston Villa</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7CAston%20Villa%7CLeeds"><div class="date" data-utc="2026-12-26T12:30:00Z">Sat 26 Dec<br>13:30</div><div class="match"><strong>Aston Villa vs Leeds</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7CEverton%7CSunderland"><div class="date" data-utc="2026-12-26T15:00:00Z">Sat 26 Dec<br>16:00</div><div class="match"><strong>Everton vs Sunderland</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7CFulham%7CBrighton"><div class="date" data-utc="2026-12-26T15:00:00Z">Sat 26 Dec<br>16:00</div><div class="match"><strong>Fulham vs Brighton</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7CIpswich%7CBrentford"><div class="date" data-utc="2026-12-26T15:00:00Z">Sat 26 Dec<br>16:00</div><div class="match"><strong>Ipswich vs Brentford</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7CTottenham%7CBournemouth"><div class="date" data-utc="2026-12-26T15:00:00Z">Sat 26 Dec<br>16:00</div><div class="match"><strong>Tottenham vs Bournemouth</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?team=liverpool&amp;match=2026-12-26%7CHull%7CLiverpool"><div class="date" data-utc="2026-12-26T17:30:00Z">Sat 26 Dec<br>18:30</div><div class="match"><strong>Hull vs Liverpool</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7CNewcastle%7CManchester%20City"><div class="date" data-utc="2026-12-26T20:00:00Z">Sat 26 Dec<br>21:00</div><div class="match"><strong>Newcastle vs Manchester City</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CCoventry%7CChelsea"><div class="date" data-utc="2026-12-27T14:00:00Z">Sun 27 Dec<br>15:00</div><div class="match"><strong>Coventry vs Chelsea</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CManchester%20United%7CNottingham%20Forest"><div class="date" data-utc="2026-12-27T16:30:00Z">Sun 27 Dec<br>17:30</div><div class="match"><strong>Manchester United vs Nottingham Forest</strong><div class="comp">Premier League</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CCrystal%20Palace%7CArsenal"><div class="date" data-utc="2026-12-27T19:00:00Z">Sun 27 Dec<br>20:00</div><div class="match"><strong>Crystal Palace vs Arsenal</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2026-12-29%7CHull%7CLeeds"><div class="date" data-utc="2026-12-29T19:30:00Z">Tue 29 Dec<br>20:30</div><div class="match"><strong>Hull vs Leeds</strong><div class="comp">Premier League</div></div></a>
       <a class="fixture" href="/?match=2026-12-29%7CTottenham%7CBrighton"><div class="date" data-utc="2026-12-29T19:30:00Z">Tue 29 Dec<br>20:30</div><div class="match"><strong>Tottenham vs Brighton</strong><div class="comp">Premier League</div></div></a>
       <a class="fixture" href="/?match=2026-12-29%7CEverton%7CManchester%20City"><div class="date" data-utc="2026-12-29T20:15:00Z">Tue 29 Dec<br>21:15</div><div class="match"><strong>Everton vs Manchester City</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2026-12-30%7CCoventry%7CBrentford"><div class="date" data-utc="2026-12-30T19:30:00Z">Wed 30 Dec<br>20:30</div><div class="match"><strong>Coventry vs Brentford</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2026-12-30%7CCrystal%20Palace%7CBournemouth"><div class="date" data-utc="2026-12-30T19:30:00Z">Wed 30 Dec<br>20:30</div><div class="match"><strong>Crystal Palace vs Bournemouth</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2026-12-30%7CFulham%7CArsenal"><div class="date" data-utc="2026-12-30T19:30:00Z">Wed 30 Dec<br>20:30</div><div class="match"><strong>Fulham vs Arsenal</strong><div class="comp">Premier League</div></div></a>
       <a class="fixture" href="/?match=2026-12-30%7CManchester%20United%7CSunderland"><div class="date" data-utc="2026-12-30T19:30:00Z">Wed 30 Dec<br>20:30</div><div class="match"><strong>Manchester United vs Sunderland</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2026-12-30%7CNewcastle%7CNottingham%20Forest"><div class="date" data-utc="2026-12-30T19:30:00Z">Wed 30 Dec<br>20:30</div><div class="match"><strong>Newcastle vs Nottingham Forest</strong><div class="comp">Premier League</div></div></a>
       <a class="fixture" href="/?team=liverpool&amp;match=2026-12-30%7CAston%20Villa%7CLiverpool"><div class="date" data-utc="2026-12-30T20:15:00Z">Wed 30 Dec<br>21:15</div><div class="match"><strong>Aston Villa vs Liverpool</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2026-12-30%7CIpswich%7CChelsea"><div class="date" data-utc="2026-12-30T20:15:00Z">Wed 30 Dec<br>21:15</div><div class="match"><strong>Ipswich vs Chelsea</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2027-01-01%7CLeeds%7CEverton"><div class="date" data-utc="2027-01-01T20:00:00Z">Fri 1 Jan<br>21:00</div><div class="match"><strong>Leeds vs Everton</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CBrighton%7CManchester%20United"><div class="date" data-utc="2027-01-02T12:30:00Z">Sat 2 Jan<br>13:30</div><div class="match"><strong>Brighton vs Manchester United</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CArsenal%7CIpswich"><div class="date" data-utc="2027-01-02T15:00:00Z">Sat 2 Jan<br>16:00</div><div class="match"><strong>Arsenal vs Ipswich</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CBrentford%7CCrystal%20Palace"><div class="date" data-utc="2027-01-02T15:00:00Z">Sat 2 Jan<br>16:00</div><div class="match"><strong>Brentford vs Crystal Palace</strong><div class="comp">Premier League</div></div></a>
       <a class="fixture" href="/?team=liverpool&amp;match=2027-01-02%7CLiverpool%7CCoventry"><div class="date" data-utc="2027-01-02T15:00:00Z">Sat 2 Jan<br>16:00</div><div class="match"><strong>Liverpool vs Coventry</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CNottingham%20Forest%7CFulham"><div class="date" data-utc="2027-01-02T15:00:00Z">Sat 2 Jan<br>16:00</div><div class="match"><strong>Nottingham Forest vs Fulham</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CSunderland%7CHull"><div class="date" data-utc="2027-01-02T15:00:00Z">Sat 2 Jan<br>16:00</div><div class="match"><strong>Sunderland vs Hull</strong><div class="comp">Premier League</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CBournemouth%7CAston%20Villa"><div class="date" data-utc="2027-01-02T17:30:00Z">Sat 2 Jan<br>18:30</div><div class="match"><strong>Bournemouth vs Aston Villa</strong><div class="comp">Premier League</div></div></a>
       <a class="fixture" href="/?match=2027-01-03%7CChelsea%7CNewcastle"><div class="date" data-utc="2027-01-03T14:00:00Z">Sun 3 Jan<br>15:00</div><div class="match"><strong>Chelsea vs Newcastle</strong><div class="comp">Premier League</div></div></a>
       <a class="fixture" href="/?match=2027-01-03%7CManchester%20City%7CTottenham"><div class="date" data-utc="2027-01-03T16:30:00Z">Sun 3 Jan<br>17:30</div><div class="match"><strong>Manchester City vs Tottenham</strong><div class="comp">Premier League</div></div></a>
     </div>
@@ -189,75 +276,109 @@
       <h2>La Liga</h2>
     </div>
     <div class="fixtures">
-      <a class="fixture" href="/?match=2026-12-21%7CAthletic%20Club%7CReal%20Betis"><div class="date" data-utc="2026-12-21T20:00:00Z">Mon 21 Dec<br>21:00</div><div class="match"><strong>Athletic Club vs Real Betis</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CRayo%20Vallecano%7CAtl%C3%A9tico%20Madrid"><div class="date" data-utc="2027-01-02T13:00:00Z">Sat 2 Jan<br>14:00</div><div class="match"><strong>Rayo Vallecano vs Atlético Madrid</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CLevante%7CValencia"><div class="date" data-utc="2027-01-02T15:15:00Z">Sat 2 Jan<br>16:15</div><div class="match"><strong>Levante vs Valencia</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CReal%20Sociedad%7COsasuna"><div class="date" data-utc="2027-01-02T17:30:00Z">Sat 2 Jan<br>18:30</div><div class="match"><strong>Real Sociedad vs Osasuna</strong><div class="comp">La Liga</div></div></a>
       <a class="fixture" href="/?team=barca&amp;match=2027-01-02%7CEspanyol%7CBarcelona"><div class="date" data-utc="2027-01-02T20:00:00Z">Sat 2 Jan<br>21:00</div><div class="match"><strong>Espanyol vs Barcelona</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CVillarreal%7CSevilla"><div class="date" data-utc="2027-01-03T13:00:00Z">Sun 3 Jan<br>14:00</div><div class="match"><strong>Villarreal vs Sevilla</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?team=madrid&amp;match=2027-01-03%7CReal%20Madrid%7CGetafe"><div class="date" data-utc="2027-01-03T15:15:00Z">Sun 3 Jan<br>16:15</div><div class="match"><strong>Real Madrid vs Getafe</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CM%C3%A1laga%7CElche"><div class="date" data-utc="2027-01-03T17:30:00Z">Sun 3 Jan<br>18:30</div><div class="match"><strong>Málaga vs Elche</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CRacing%20Santander%7CAthletic%20Club"><div class="date" data-utc="2027-01-03T17:30:00Z">Sun 3 Jan<br>18:30</div><div class="match"><strong>Racing Santander vs Athletic Club</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CCelta%7CDeportivo"><div class="date" data-utc="2027-01-03T20:00:00Z">Sun 3 Jan<br>21:00</div><div class="match"><strong>Celta vs Deportivo</strong><div class="comp">La Liga</div></div></a>
+      <a class="fixture" href="/?match=2027-01-04%7CReal%20Betis%7CAlav%C3%A9s"><div class="date" data-utc="2027-01-04T20:00:00Z">Mon 4 Jan<br>21:00</div><div class="match"><strong>Real Betis vs Alavés</strong><div class="comp">La Liga</div></div></a>
+    </div>
+
+    <div class="section-header seriea-header">
+      <h2>Serie A</h2>
+    </div>
+    <div class="fixtures">
+      <a class="fixture" href="/?match=2027-01-02%7CCagliari%7CGenoa"><div class="date" data-utc="2027-01-02T11:30:00Z">Sat 2 Jan<br>12:30</div><div class="match"><strong>Cagliari vs Genoa</strong><div class="comp">Serie A</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CFiorentina%7CLazio"><div class="date" data-utc="2027-01-02T14:00:00Z">Sat 2 Jan<br>15:00</div><div class="match"><strong>Fiorentina vs Lazio</strong><div class="comp">Serie A</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CTorino%7CVenezia"><div class="date" data-utc="2027-01-02T14:00:00Z">Sat 2 Jan<br>15:00</div><div class="match"><strong>Torino vs Venezia</strong><div class="comp">Serie A</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CAS%20Roma%7CFrosinone"><div class="date" data-utc="2027-01-02T17:00:00Z">Sat 2 Jan<br>18:00</div><div class="match"><strong>AS Roma vs Frosinone</strong><div class="comp">Serie A</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CMonza%7CAC%20Milan"><div class="date" data-utc="2027-01-02T19:45:00Z">Sat 2 Jan<br>20:45</div><div class="match"><strong>Monza vs AC Milan</strong><div class="comp">Serie A</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CInter%7CSassuolo"><div class="date" data-utc="2027-01-03T11:30:00Z">Sun 3 Jan<br>12:30</div><div class="match"><strong>Inter vs Sassuolo</strong><div class="comp">Serie A</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CComo%7CLecce"><div class="date" data-utc="2027-01-03T14:00:00Z">Sun 3 Jan<br>15:00</div><div class="match"><strong>Como vs Lecce</strong><div class="comp">Serie A</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CUdinese%7CAtalanta"><div class="date" data-utc="2027-01-03T14:00:00Z">Sun 3 Jan<br>15:00</div><div class="match"><strong>Udinese vs Atalanta</strong><div class="comp">Serie A</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CParma%7CNapoli"><div class="date" data-utc="2027-01-03T17:00:00Z">Sun 3 Jan<br>18:00</div><div class="match"><strong>Parma vs Napoli</strong><div class="comp">Serie A</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CBologna%7CJuventus"><div class="date" data-utc="2027-01-03T19:45:00Z">Sun 3 Jan<br>20:45</div><div class="match"><strong>Bologna vs Juventus</strong><div class="comp">Serie A</div></div></a>
+    </div>
+
+    <div class="section-header ligue1-header">
+      <h2>Ligue 1</h2>
+    </div>
+    <div class="fixtures">
+      <a class="fixture" href="/?match=2027-01-02%7CBrest%7CMarseille"><div class="date" data-utc="2027-01-02T16:00:00Z">Sat 2 Jan<br>17:00</div><div class="match"><strong>Brest vs Marseille</strong><div class="comp">Ligue 1</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CLorient%7CAuxerre"><div class="date" data-utc="2027-01-02T20:00:00Z">Sat 2 Jan<br>21:00</div><div class="match"><strong>Lorient vs Auxerre</strong><div class="comp">Ligue 1</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CMonaco%7CNice"><div class="date" data-utc="2027-01-02T20:00:00Z">Sat 2 Jan<br>21:00</div><div class="match"><strong>Monaco vs Nice</strong><div class="comp">Ligue 1</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CParis%20FC%7CLe%20Havre"><div class="date" data-utc="2027-01-02T20:00:00Z">Sat 2 Jan<br>21:00</div><div class="match"><strong>Paris FC vs Le Havre</strong><div class="comp">Ligue 1</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CToulouse%7CAngers"><div class="date" data-utc="2027-01-02T20:00:00Z">Sat 2 Jan<br>21:00</div><div class="match"><strong>Toulouse vs Angers</strong><div class="comp">Ligue 1</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CTroyes%7CRennes"><div class="date" data-utc="2027-01-02T20:00:00Z">Sat 2 Jan<br>21:00</div><div class="match"><strong>Troyes vs Rennes</strong><div class="comp">Ligue 1</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CLe%20Mans%7CLyon"><div class="date" data-utc="2027-01-03T14:00:00Z">Sun 3 Jan<br>15:00</div><div class="match"><strong>Le Mans vs Lyon</strong><div class="comp">Ligue 1</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CLille%7CStrasbourg"><div class="date" data-utc="2027-01-03T16:15:00Z">Sun 3 Jan<br>17:15</div><div class="match"><strong>Lille vs Strasbourg</strong><div class="comp">Ligue 1</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CLens%7CParis%20Saint-Germain"><div class="date" data-utc="2027-01-03T19:45:00Z">Sun 3 Jan<br>20:45</div><div class="match"><strong>Lens vs Paris Saint-Germain</strong><div class="comp">Ligue 1</div></div></a>
     </div>
 
     <div class="section-header nfl-header">
       <h2>NFL</h2>
     </div>
     <div class="fixtures">
-      <a class="fixture" href="/?match=2026-12-22%7CKansas%20City%20Chiefs%7CNew%20England%20Patriots"><div class="date" data-utc="2026-12-22T01:15:00Z">Tue 22 Dec<br>02:15</div><div class="match"><strong>Kansas City Chiefs vs New England Patriots</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-25%7CPhiladelphia%20Eagles%7CHouston%20Texans"><div class="date" data-utc="2026-12-25T01:15:00Z">Fri 25 Dec<br>02:15</div><div class="match"><strong>Philadelphia Eagles vs Houston Texans</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-25%7CChicago%20Bears%7CGreen%20Bay%20Packers"><div class="date" data-utc="2026-12-25T18:00:00Z">Fri 25 Dec<br>19:00</div><div class="match"><strong>Chicago Bears vs Green Bay Packers</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-25%7CDenver%20Broncos%7CBuffalo%20Bills"><div class="date" data-utc="2026-12-25T21:30:00Z">Fri 25 Dec<br>22:30</div><div class="match"><strong>Denver Broncos vs Buffalo Bills</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7CSeattle%20Seahawks%7CLos%20Angeles%20Rams"><div class="date" data-utc="2026-12-26T01:15:00Z">Sat 26 Dec<br>02:15</div><div class="match"><strong>Seattle Seahawks vs Los Angeles Rams</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7CIndianapolis%20Colts%7CCincinnati%20Bengals"><div class="date" data-utc="2026-12-26T21:30:00Z">Sat 26 Dec<br>22:30</div><div class="match"><strong>Indianapolis Colts vs Cincinnati Bengals</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CMinnesota%20Vikings%7CWashington%20Commanders"><div class="date" data-utc="2026-12-27T01:00:00Z">Sun 27 Dec<br>02:00</div><div class="match"><strong>Minnesota Vikings vs Washington Commanders</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CAtlanta%20Falcons%7CTampa%20Bay%20Buccaneers"><div class="date" data-utc="2026-12-27T18:00:00Z">Sun 27 Dec<br>19:00</div><div class="match"><strong>Atlanta Falcons vs Tampa Bay Buccaneers</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CBaltimore%20Ravens%7CCleveland%20Browns"><div class="date" data-utc="2026-12-27T18:00:00Z">Sun 27 Dec<br>19:00</div><div class="match"><strong>Baltimore Ravens vs Cleveland Browns</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CMiami%20Dolphins%7CLos%20Angeles%20Chargers"><div class="date" data-utc="2026-12-27T18:00:00Z">Sun 27 Dec<br>19:00</div><div class="match"><strong>Miami Dolphins vs Los Angeles Chargers</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CNew%20Orleans%20Saints%7CArizona%20Cardinals"><div class="date" data-utc="2026-12-27T18:00:00Z">Sun 27 Dec<br>19:00</div><div class="match"><strong>New Orleans Saints vs Arizona Cardinals</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CNew%20York%20Jets%7CNew%20England%20Patriots"><div class="date" data-utc="2026-12-27T18:00:00Z">Sun 27 Dec<br>19:00</div><div class="match"><strong>New York Jets vs New England Patriots</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CPittsburgh%20Steelers%7CCarolina%20Panthers"><div class="date" data-utc="2026-12-27T18:00:00Z">Sun 27 Dec<br>19:00</div><div class="match"><strong>Pittsburgh Steelers vs Carolina Panthers</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CLas%20Vegas%20Raiders%7CTennessee%20Titans"><div class="date" data-utc="2026-12-27T21:05:00Z">Sun 27 Dec<br>22:05</div><div class="match"><strong>Las Vegas Raiders vs Tennessee Titans</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CKansas%20City%20Chiefs%7CSan%20Francisco%2049ers"><div class="date" data-utc="2026-12-27T21:25:00Z">Sun 27 Dec<br>22:25</div><div class="match"><strong>Kansas City Chiefs vs San Francisco 49ers</strong><div class="comp">NFL</div></div></a>
-      <a class="fixture" href="/?match=2026-12-28%7CDallas%20Cowboys%7CJacksonville%20Jaguars"><div class="date" data-utc="2026-12-28T01:20:00Z">Mon 28 Dec<br>02:20</div><div class="match"><strong>Dallas Cowboys vs Jacksonville Jaguars</strong><div class="comp">NFL</div></div></a>
       <a class="fixture" href="/?match=2026-12-29%7CDetroit%20Lions%7CNew%20York%20Giants"><div class="date" data-utc="2026-12-29T01:15:00Z">Tue 29 Dec<br>02:15</div><div class="match"><strong>Detroit Lions vs New York Giants</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-01%7CCincinnati%20Bengals%7CBaltimore%20Ravens"><div class="date" data-utc="2027-01-01T01:15:00Z">Fri 1 Jan<br>02:15</div><div class="match"><strong>Cincinnati Bengals vs Baltimore Ravens</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CJacksonville%20Jaguars%7CWashington%20Commanders"><div class="date" data-utc="2027-01-02T21:30:00Z">Sat 2 Jan<br>22:30</div><div class="match"><strong>Jacksonville Jaguars vs Washington Commanders</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CLos%20Angeles%20Chargers%7CKansas%20City%20Chiefs"><div class="date" data-utc="2027-01-03T01:00:00Z">Sun 3 Jan<br>02:00</div><div class="match"><strong>Los Angeles Chargers vs Kansas City Chiefs</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CAtlanta%20Falcons%7CNew%20Orleans%20Saints"><div class="date" data-utc="2027-01-03T18:00:00Z">Sun 3 Jan<br>19:00</div><div class="match"><strong>Atlanta Falcons vs New Orleans Saints</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CCarolina%20Panthers%7CSeattle%20Seahawks"><div class="date" data-utc="2027-01-03T18:00:00Z">Sun 3 Jan<br>19:00</div><div class="match"><strong>Carolina Panthers vs Seattle Seahawks</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CCleveland%20Browns%7CIndianapolis%20Colts"><div class="date" data-utc="2027-01-03T18:00:00Z">Sun 3 Jan<br>19:00</div><div class="match"><strong>Cleveland Browns vs Indianapolis Colts</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CDallas%20Cowboys%7CNew%20York%20Giants"><div class="date" data-utc="2027-01-03T18:00:00Z">Sun 3 Jan<br>19:00</div><div class="match"><strong>Dallas Cowboys vs New York Giants</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CMiami%20Dolphins%7CBuffalo%20Bills"><div class="date" data-utc="2027-01-03T18:00:00Z">Sun 3 Jan<br>19:00</div><div class="match"><strong>Miami Dolphins vs Buffalo Bills</strong><div class="comp">NFL</div></div></a>
       <a class="fixture" href="/?match=2027-01-03%7CNew%20York%20Jets%7CMinnesota%20Vikings"><div class="date" data-utc="2027-01-03T18:00:00Z">Sun 3 Jan<br>19:00</div><div class="match"><strong>New York Jets vs Minnesota Vikings</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CTampa%20Bay%20Buccaneers%7CLos%20Angeles%20Rams"><div class="date" data-utc="2027-01-03T18:00:00Z">Sun 3 Jan<br>19:00</div><div class="match"><strong>Tampa Bay Buccaneers vs Los Angeles Rams</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CTennessee%20Titans%7CPittsburgh%20Steelers"><div class="date" data-utc="2027-01-03T18:00:00Z">Sun 3 Jan<br>19:00</div><div class="match"><strong>Tennessee Titans vs Pittsburgh Steelers</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CArizona%20Cardinals%7CLas%20Vegas%20Raiders"><div class="date" data-utc="2027-01-03T21:05:00Z">Sun 3 Jan<br>22:05</div><div class="match"><strong>Arizona Cardinals vs Las Vegas Raiders</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CChicago%20Bears%7CDetroit%20Lions"><div class="date" data-utc="2027-01-03T21:25:00Z">Sun 3 Jan<br>22:25</div><div class="match"><strong>Chicago Bears vs Detroit Lions</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CSan%20Francisco%2049ers%7CPhiladelphia%20Eagles"><div class="date" data-utc="2027-01-03T21:25:00Z">Sun 3 Jan<br>22:25</div><div class="match"><strong>San Francisco 49ers vs Philadelphia Eagles</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-04%7CNew%20England%20Patriots%7CDenver%20Broncos"><div class="date" data-utc="2027-01-04T01:20:00Z">Mon 4 Jan<br>02:20</div><div class="match"><strong>New England Patriots vs Denver Broncos</strong><div class="comp">NFL</div></div></a>
+      <a class="fixture" href="/?match=2027-01-05%7CGreen%20Bay%20Packers%7CHouston%20Texans"><div class="date" data-utc="2027-01-05T01:15:00Z">Tue 5 Jan<br>02:15</div><div class="match"><strong>Green Bay Packers vs Houston Texans</strong><div class="comp">NFL</div></div></a>
     </div>
 
     <div class="section-header rugby-header">
       <h2>Gallagher Premiership</h2>
     </div>
     <div class="fixtures">
-      <a class="fixture" href="/?match=2026-12-26%7CBristol%20Bears%7CNewcastle%20Red%20Bulls"><div class="date" data-utc="2026-12-26T15:05:00Z">Sat 26 Dec<br>16:05</div><div class="match"><strong>Bristol Bears vs Newcastle Red Bulls</strong><div class="comp">Gallagher Premiership</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7CSale%20Sharks%7CGloucester"><div class="date" data-utc="2026-12-26T17:30:00Z">Sat 26 Dec<br>18:30</div><div class="match"><strong>Sale Sharks vs Gloucester</strong><div class="comp">Gallagher Premiership</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CExeter%20Chiefs%7CSaracens"><div class="date" data-utc="2026-12-27T15:05:00Z">Sun 27 Dec<br>16:05</div><div class="match"><strong>Exeter Chiefs vs Saracens</strong><div class="comp">Gallagher Premiership</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CBath%7CLeicester%20Tigers"><div class="date" data-utc="2026-12-27T17:30:00Z">Sun 27 Dec<br>18:30</div><div class="match"><strong>Bath vs Leicester Tigers</strong><div class="comp">Gallagher Premiership</div></div></a>
       <a class="fixture" href="/?match=2026-12-28%7CHarlequins%7CNorthampton%20Saints"><div class="date" data-utc="2026-12-28T17:00:00Z">Mon 28 Dec<br>18:00</div><div class="match"><strong>Harlequins vs Northampton Saints</strong><div class="comp">Gallagher Premiership</div></div></a>
+      <a class="fixture" href="/?match=2027-01-01%7CGloucester%7CBristol%20Bears"><div class="date" data-utc="2027-01-01T19:45:00Z">Fri 1 Jan<br>20:45</div><div class="match"><strong>Gloucester vs Bristol Bears</strong><div class="comp">Gallagher Premiership</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CSaracens%7CBath"><div class="date" data-utc="2027-01-02T15:05:00Z">Sat 2 Jan<br>16:05</div><div class="match"><strong>Saracens vs Bath</strong><div class="comp">Gallagher Premiership</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CLeicester%20Tigers%7CExeter%20Chiefs"><div class="date" data-utc="2027-01-02T17:30:00Z">Sat 2 Jan<br>18:30</div><div class="match"><strong>Leicester Tigers vs Exeter Chiefs</strong><div class="comp">Gallagher Premiership</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CNewcastle%20Red%20Bulls%7CHarlequins"><div class="date" data-utc="2027-01-02T17:30:00Z">Sat 2 Jan<br>18:30</div><div class="match"><strong>Newcastle Red Bulls vs Harlequins</strong><div class="comp">Gallagher Premiership</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CNorthampton%20Saints%7CSale%20Sharks"><div class="date" data-utc="2027-01-03T15:00:00Z">Sun 3 Jan<br>16:00</div><div class="match"><strong>Northampton Saints vs Sale Sharks</strong><div class="comp">Gallagher Premiership</div></div></a>
     </div>
 
     <div class="section-header rugby-header">
       <h2>United Rugby Championship</h2>
     </div>
     <div class="fixtures">
-      <a class="fixture" href="/?match=2026-12-26%7CDragons%7CCardiff"><div class="date" data-utc="2026-12-26T15:00:00Z">Sat 26 Dec<br>16:00</div><div class="match"><strong>Dragons vs Cardiff</strong><div class="comp">United Rugby Championship</div></div></a>
-      <a class="fixture" href="/?match=2026-12-26%7COspreys%7CScarlets"><div class="date" data-utc="2026-12-26T17:30:00Z">Sat 26 Dec<br>18:30</div><div class="match"><strong>Ospreys vs Scarlets</strong><div class="comp">United Rugby Championship</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CBenetton%7CZebre"><div class="date" data-utc="2026-12-27T13:30:00Z">Sun 27 Dec<br>14:30</div><div class="match"><strong>Benetton vs Zebre</strong><div class="comp">United Rugby Championship</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CEdinburgh%7CGlasgow%20Warriors"><div class="date" data-utc="2026-12-27T15:00:00Z">Sun 27 Dec<br>16:00</div><div class="match"><strong>Edinburgh vs Glasgow Warriors</strong><div class="comp">United Rugby Championship</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CUlster%7CConnacht"><div class="date" data-utc="2026-12-27T17:30:00Z">Sun 27 Dec<br>18:30</div><div class="match"><strong>Ulster vs Connacht</strong><div class="comp">United Rugby Championship</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CMunster%7CLeinster"><div class="date" data-utc="2026-12-27T19:45:00Z">Sun 27 Dec<br>20:45</div><div class="match"><strong>Munster vs Leinster</strong><div class="comp">United Rugby Championship</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CScarlets%7CDragons"><div class="date" data-utc="2027-01-02T15:00:00Z">Sat 2 Jan<br>16:00</div><div class="match"><strong>Scarlets vs Dragons</strong><div class="comp">United Rugby Championship</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CSharks%7CLions"><div class="date" data-utc="2027-01-02T15:00:00Z">Sat 2 Jan<br>16:00</div><div class="match"><strong>Sharks vs Lions</strong><div class="comp">United Rugby Championship</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CZebre%7CGlasgow%20Warriors"><div class="date" data-utc="2027-01-02T15:00:00Z">Sat 2 Jan<br>16:00</div><div class="match"><strong>Zebre vs Glasgow Warriors</strong><div class="comp">United Rugby Championship</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CConnacht%7CMunster"><div class="date" data-utc="2027-01-02T17:15:00Z">Sat 2 Jan<br>18:15</div><div class="match"><strong>Connacht vs Munster</strong><div class="comp">United Rugby Championship</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CCardiff%7COspreys"><div class="date" data-utc="2027-01-02T17:30:00Z">Sat 2 Jan<br>18:30</div><div class="match"><strong>Cardiff vs Ospreys</strong><div class="comp">United Rugby Championship</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CEdinburgh%7CBenetton"><div class="date" data-utc="2027-01-02T17:30:00Z">Sat 2 Jan<br>18:30</div><div class="match"><strong>Edinburgh vs Benetton</strong><div class="comp">United Rugby Championship</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CLeinster%7CUlster"><div class="date" data-utc="2027-01-02T19:45:00Z">Sat 2 Jan<br>20:45</div><div class="match"><strong>Leinster vs Ulster</strong><div class="comp">United Rugby Championship</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CStormers%7CBulls"><div class="date" data-utc="2027-01-03T14:00:00Z">Sun 3 Jan<br>15:00</div><div class="match"><strong>Stormers vs Bulls</strong><div class="comp">United Rugby Championship</div></div></a>
     </div>
 
     <div class="section-header rugby-header">
       <h2>Top 14</h2>
     </div>
     <div class="fixtures">
-      <a class="fixture" href="/?match=2026-12-27%7CPau%7CClermont"><div class="date" data-utc="2026-12-27T13:00:00Z">Sun 27 Dec<br>14:00</div><div class="match"><strong>Pau vs Clermont</strong><div class="comp">Top 14</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CMontpellier%7CBayonne"><div class="date" data-utc="2026-12-27T15:00:00Z">Sun 27 Dec<br>16:00</div><div class="match"><strong>Montpellier vs Bayonne</strong><div class="comp">Top 14</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CVannes%7CLa%20Rochelle"><div class="date" data-utc="2026-12-27T15:00:00Z">Sun 27 Dec<br>16:00</div><div class="match"><strong>Vannes vs La Rochelle</strong><div class="comp">Top 14</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CCastres%7CBordeaux-B%C3%A8gles"><div class="date" data-utc="2026-12-27T15:00:00Z">Sun 27 Dec<br>16:00</div><div class="match"><strong>Castres vs Bordeaux-Bègles</strong><div class="comp">Top 14</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CPerpignan%7CLyon%20OU"><div class="date" data-utc="2026-12-27T15:00:00Z">Sun 27 Dec<br>16:00</div><div class="match"><strong>Perpignan vs Lyon OU</strong><div class="comp">Top 14</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CRacing%2092%7CStade%20Fran%C3%A7ais"><div class="date" data-utc="2026-12-27T17:05:00Z">Sun 27 Dec<br>18:05</div><div class="match"><strong>Racing 92 vs Stade Français</strong><div class="comp">Top 14</div></div></a>
-      <a class="fixture" href="/?match=2026-12-27%7CStade%20Toulousain%7CRC%20Toulon"><div class="date" data-utc="2026-12-27T20:05:00Z">Sun 27 Dec<br>21:05</div><div class="match"><strong>Stade Toulousain vs RC Toulon</strong><div class="comp">Top 14</div></div></a>
-    </div>
-
-    <div class="section-header more-header">
-      <h2>More football</h2>
-    </div>
-    <div class="fixtures">
-      <a class="fixture" href="/?match=2026-12-22%7CInter%7CLazio"><div class="date" data-utc="2026-12-22T20:00:00Z">Tue 22 Dec<br>21:00</div><div class="match"><strong>Inter vs Lazio</strong><div class="comp">Supercoppa Italiana</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CLa%20Rochelle%7CPau"><div class="date" data-utc="2027-01-02T13:30:00Z">Sat 2 Jan<br>14:30</div><div class="match"><strong>La Rochelle vs Pau</strong><div class="comp">Top 14</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CBordeaux-B%C3%A8gles%7CPerpignan"><div class="date" data-utc="2027-01-02T15:35:00Z">Sat 2 Jan<br>16:35</div><div class="match"><strong>Bordeaux-Bègles vs Perpignan</strong><div class="comp">Top 14</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CClermont%7CVannes"><div class="date" data-utc="2027-01-02T15:35:00Z">Sat 2 Jan<br>16:35</div><div class="match"><strong>Clermont vs Vannes</strong><div class="comp">Top 14</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CLyon%20OU%7CRacing%2092"><div class="date" data-utc="2027-01-02T15:35:00Z">Sat 2 Jan<br>16:35</div><div class="match"><strong>Lyon OU vs Racing 92</strong><div class="comp">Top 14</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CStade%20Fran%C3%A7ais%7CCastres"><div class="date" data-utc="2027-01-02T15:35:00Z">Sat 2 Jan<br>16:35</div><div class="match"><strong>Stade Français vs Castres</strong><div class="comp">Top 14</div></div></a>
+      <a class="fixture" href="/?match=2027-01-02%7CBayonne%7CStade%20Toulousain"><div class="date" data-utc="2027-01-02T20:00:00Z">Sat 2 Jan<br>21:00</div><div class="match"><strong>Bayonne vs Stade Toulousain</strong><div class="comp">Top 14</div></div></a>
+      <a class="fixture" href="/?match=2027-01-03%7CRC%20Toulon%7CMontpellier"><div class="date" data-utc="2027-01-03T20:05:00Z">Sun 3 Jan<br>21:05</div><div class="match"><strong>RC Toulon vs Montpellier</strong><div class="comp">Top 14</div></div></a>
     </div>
 
     <p style="margin-top:48px; font-size:0.9rem; color:#666;" id="fixtures-end">Times convert automatically to your local timezone. Pick a match to see the venues confirmed for it in green; grey ones have not confirmed it yet. Want a bar listed? Email hello@matchandbars.com</p>
@@ -265,11 +386,11 @@
 
   <footer>
     <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
-      <p><strong>Sports bars by city:</strong> <a href="/barcelona">Barcelona</a> · <a href="/london">London</a> · <a href="/new-york">New York</a> · <a href="/paris">Paris</a> · <a href="/madrid">Madrid</a> · <a href="/dublin">Dublin</a> · <a href="/berlin">Berlin</a> · <a href="/rome">Rome</a> · <a href="/amsterdam">Amsterdam</a> · <a href="/munich">Munich</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/manchester">Manchester</a> · <a href="/milan">Milan</a> · <a href="/zurich">Zurich</a> · <a href="/bilbao">Bilbao</a> · <a href="/brussels">Brussels</a></p>
-      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a></p>
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/athens">Athens</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/istanbul">Istanbul</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/new-york">New York</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/rome">Rome</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
       <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
       <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
-      <p><a href="/legal">Legal notice, privacy and image credits</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
     </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
 
   <script>
@@ -381,6 +502,7 @@
       }
     })();
   </script>
+  <script src="/nav.js" defer></script>
   <script src="/track.js" defer></script>
 </body>
 </html>

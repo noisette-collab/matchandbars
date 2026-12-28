@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports Bars in Budapest: Where to Watch the Match | Match & Bars</title>
+  <meta name="description" content="Where to watch football in Budapest: sports pubs and Irish bars in the Jewish Quarter, the inner city, around Nyugati station and on the Buda side." />
+  <link rel="canonical" href="https://www.matchandbars.com/budapest" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/budapest" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/budapest" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/budapest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sports Bars in Budapest: Where to Watch the Match | Match &amp; Bars" />
+  <meta property="og:description" content="Where to watch football in Budapest: sports pubs and Irish bars in the Jewish Quarter, the inner city, around Nyugati station and on the Buda side." />
+  <meta property="og:url" content="https://www.matchandbars.com/budapest" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <script src="/consent.js" defer></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/for-bars">Got a bar?</a>
+        <a href="/">Directory</a>
+        <a href="/fixtures">Fixtures</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Cities ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (43)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (9)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/athens">Athens</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/benidorm">Benidorm</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/budapest">Budapest</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cluj-napoca">Cluj-Napoca</a>
+                <a href="/copenhagen">Copenhagen</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/galway">Galway</a>
+                <a href="/istanbul">Istanbul</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/ljubljana">Ljubljana</a>
+                <a href="/london">London</a>
+                <a href="/luxembourg">Luxembourg</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/oslo">Oslo</a>
+                <a href="/paris">Paris</a>
+                <a href="/prague">Prague</a>
+                <a href="/rome">Rome</a>
+                <a href="/stockholm">Stockholm</a>
+                <a href="/tampere">Tampere</a>
+                <a href="/tilburg">Tilburg</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/boston">Boston</a>
+                <a href="/charlotte">Charlotte</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/new-york">New York</a>
+                <a href="/philadelphia">Philadelphia</a>
+                <a href="/pittsburgh">Pittsburgh</a>
+                <a href="/providence">Providence</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Your team ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Language"><a href="/budapest" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/budapest" hreflang="es" lang="es">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Sports Bars in Budapest</h1><p class="lead">Where to watch the Premier League, the Champions League and the NFL</p><p><a class="maps" href="/?city=Budapest" style="color:white;border-color:white;">Open Budapest on the map</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>In short:</strong> Match &amp; Bars lists 15 places to watch live sport in Budapest: 14 sports bars and 1 supporters club venue. On the map every venue is blue until you pick a match: then the supporters clubs of both teams and the bars that have confirmed it turn green, and the rest turn grey because they have not confirmed it yet (ask before you go).</p>
+    <a class="map-cta" href="/?city=Budapest" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Pick a match and see who&#x27;s showing it in Budapest</strong><small>Interactive map: choose a match and confirmed venues turn green</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Where to watch the match in Budapest, area by area</h2>
+      <p>Pest has nearly all the sports bars, and most of them are along the ring boulevards or in the party streets of the Jewish Quarter. On the Buda side there are two quieter pubs with large screens.</p>
+      <ul>
+        <li><strong>Jewish Quarter and Erzsébet körút:</strong> Champs Sport Pub on Dohány Street shows several matches at once, Stifler Sports Bar has 19 large TVs and follows the NFL too, and Puskás Sportbar is in Gozsdu.</li>
+        <li><strong>Around Nyugati station:</strong> James Joyce Irish Bar shows several matches a day, and there are two Pointer pubs and Iron Bar on the boulevards.</li>
+        <li><strong>Inner city and Liszt Ferenc Square:</strong> Liverpool's official club meets at Fat Mo's Music Pub. Davy Byrne's and Becketts are the Irish options.</li>
+        <li><strong>Rákóczi Street and Zugló:</strong> Stifler Beer House on Rákóczi and the Stifler Garden beer garden on Stefánia Street, near the Puskás Aréna.</li>
+        <li><strong>Buda:</strong> Passport Pub on Pasaréti Street and Pingvin Pub on Bocskai Street.</li>
+      </ul>
+      <p>The map and the list below show every sports bar and supporters club we have in the city, nearest first when you share your location. Pick a match and the venues confirmed for it turn green: the supporters clubs of both teams and the bars that announced it. The ones in grey have not confirmed it yet, so ask before you go.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in Budapest</strong> (data of <time datetime="2026-12-28">28 Dec 2026</time>): 15 venues · 1 supporters clubs. This round (<time datetime="2026-12-28">Mon 28</time> – <time datetime="2026-12-31">Thu 31 Dec</time>): 1 venues confirmed in green for at least one of its 12 matches.</p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Budapest">
+    <div class="section-head"><h2>All sports bars and supporters clubs in Budapest</h2><p>15</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="budapest-the-pointer-pub">
+      <div class="mab-head"><h3>The Pointer Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Bajcsy-Zsilinszky út 21, 1065 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=The+Pointer+Pub+Bajcsy-Zsilinszky+%C3%BAt+21%2C+1065+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub that shows the Premier League and European club football.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-the-pointer-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-james-joyce-irish-bar">
+      <div class="mab-head"><h3>James Joyce Irish Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Podmaniczky Frigyes tér 4, 1054 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=James+Joyce+Irish+Bar+Podmaniczky+Frigyes+t%C3%A9r+4%2C+1054+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Irish bar that shows several football matches a day.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-james-joyce-irish-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-ziccer-trollfoci-sport-pub">
+      <div class="mab-head"><h3>Ziccer – TrollFoci Sport Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Ó utca 36, 1066 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=Ziccer+%E2%80%93+TrollFoci+Sport+Pub+%C3%93+utca+36%2C+1066+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Football pub focused on the Hungarian league and the national team. Also shows Formula 1.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-ziccer-trollfoci-sport-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-iron-bar-dartsgaleria">
+      <div class="mab-head"><h3>Iron Bar &amp; DartsGaléria</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Bajcsy-Zsilinszky út 64, 1054 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=Iron+Bar+%26+DartsGal%C3%A9ria+Bajcsy-Zsilinszky+%C3%BAt+64%2C+1054+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-iron-bar-dartsgaleria">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-puskas-sportbar-gozsdu">
+      <div class="mab-head"><h3>Puskás Sportbar Gozsdu</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Király utca 13, 1075 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=Pusk%C3%A1s+Sportbar+Gozsdu+Kir%C3%A1ly+utca+13%2C+1075+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-puskas-sportbar-gozsdu">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-becketts-irish-bar">
+      <div class="mab-head"><h3>Becketts Irish Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Liszt Ferenc tér 11, 1061 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=Becketts+Irish+Bar+Liszt+Ferenc+t%C3%A9r+11%2C+1061+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Irish bar showing the Premier League, the Champions League and the big summer tournaments.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-becketts-irish-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-champs-sport-pub-restaurant">
+      <div class="mab-head"><h3>Champs Sport Pub &amp; Restaurant</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Dohány utca 20, 1074 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=Champs+Sport+Pub+%26+Restaurant+Doh%C3%A1ny+utca+20%2C+1074+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Sports pub that shows several matches at once on many screens. Closed on Mondays.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-champs-sport-pub-restaurant">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-the-pointer-pub-szent-istvan-korut">
+      <div class="mab-head"><h3>The Pointer Pub (Szent István körút)</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Szent István körút 21, 1055 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=The+Pointer+Pub+%28Szent+Istv%C3%A1n+k%C3%B6r%C3%BAt%29+Szent+Istv%C3%A1n+k%C3%B6r%C3%BAt+21%2C+1055+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub that shows the Premier League and European club football.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-the-pointer-pub-szent-istvan-korut">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-stifler-sports-bar">
+      <div class="mab-head"><h3>Stifler Sports Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Erzsébet körút 19, 1073 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=Stifler+Sports+Bar+Erzs%C3%A9bet+k%C3%B6r%C3%BAt+19%2C+1073+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">NFL</span></div>
+      <p class="mab-note">Sports bar with 19 large TVs. Shows football and the NFL.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-stifler-sports-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-stifler-beer-house-kitchen">
+      <div class="mab-head"><h3>Stifler Beer House &amp; Kitchen</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Rákóczi út 29, 1088 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=Stifler+Beer+House+%26+Kitchen+R%C3%A1k%C3%B3czi+%C3%BAt+29%2C+1088+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Beer house of the Stifler group. Screened the 2026 World Cup.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-stifler-beer-house-kitchen">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-davy-byrnes-irish-pub">
+      <div class="mab-head"><h3>Davy Byrne&#x27;s Irish Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Sörház utca 4, 1056 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=Davy+Byrne%27s+Irish+Pub+S%C3%B6rh%C3%A1z+utca+4%2C+1056+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Irish pub with plenty of televised sport.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-davy-byrnes-irish-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-pingvin-pub">
+      <div class="mab-head"><h3>Pingvin Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Bocskai út 33, 1113 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=Pingvin+Pub+Bocskai+%C3%BAt+33%2C+1113+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub that shows matches on two large screens.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-pingvin-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-passport-pub">
+      <div class="mab-head"><h3>Passport Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Pasaréti út 12, 1026 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=Passport+Pub+Pasar%C3%A9ti+%C3%BAt+12%2C+1026+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Pub with large screens in two rooms. Shows football and other sports.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-passport-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="budapest-stifler-garden">
+      <div class="mab-head"><h3>Stifler Garden</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">Stefánia út 1, 1143 Budapest, Hungary · <a class="mab-maplink" href="https://maps.google.com/?q=Stifler+Garden+Stef%C3%A1nia+%C3%BAt+1%2C+1143+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Beer garden of the Stifler group. Screened the 2026 World Cup.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=budapest-stifler-garden">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="lfc-olsc-hungary-budapest-fat-mos">
+      <div class="mab-head"><h3>OLSC Hungary – Budapest (Fat Mo&#x27;s Music Pub)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">Fat Mo&#x27;s Music Pub Restaurant, Nyáry Pál utca 11, 1056 Budapest · <a class="mab-maplink" href="https://maps.google.com/?q=Fat+Mo%27s+Nyary+Pal+utca+11+Budapest" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/liverpool">Liverpool</a></p>
+      <p class="mab-note">Official Liverpool Supporters Club Hungary: match screenings in Budapest at Fat Mo&#x27;s Music Pub Restaurant, in the city centre.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/olsc_hungary/" target="_blank" rel="noopener">@olsc_hungary</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=lfc-olsc-hungary-budapest-fat-mos">Run this venue? Confirm your matches →</a></p>
+    </article>
+    </div>
+    <p>Where to watch your team in Budapest: <a href="/liverpool-in-budapest">Liverpool</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Sports bars in Budapest", "description": "Match & Bars in Budapest (data of 28 Dec 2026): 15 venues · 1 supporters clubs. This round (Mon 28 – Thu 31 Dec): 1 venues confirmed in green for at least one of its 12 matches.", "numberOfItems": 15, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "The Pointer Pub", "address": {"@type": "PostalAddress", "streetAddress": "Bajcsy-Zsilinszky út 21, 1065 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.50253, "longitude": 19.05526}, "hasMap": "https://maps.google.com/?q=The+Pointer+Pub+Bajcsy-Zsilinszky+%C3%BAt+21%2C+1065+Budapest"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "James Joyce Irish Bar", "address": {"@type": "PostalAddress", "streetAddress": "Podmaniczky Frigyes tér 4, 1054 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.50308, "longitude": 19.05391}, "hasMap": "https://maps.google.com/?q=James+Joyce+Irish+Bar+Podmaniczky+Frigyes+t%C3%A9r+4%2C+1054+Budapest"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Ziccer – TrollFoci Sport Pub", "address": {"@type": "PostalAddress", "streetAddress": "Ó utca 36, 1066 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.50501, "longitude": 19.0591}, "hasMap": "https://maps.google.com/?q=Ziccer+%E2%80%93+TrollFoci+Sport+Pub+%C3%93+utca+36%2C+1066+Budapest"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Iron Bar & DartsGaléria", "address": {"@type": "PostalAddress", "streetAddress": "Bajcsy-Zsilinszky út 64, 1054 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.50698, "longitude": 19.05475}, "hasMap": "https://maps.google.com/?q=Iron+Bar+%26+DartsGal%C3%A9ria+Bajcsy-Zsilinszky+%C3%BAt+64%2C+1054+Budapest"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Puskás Sportbar Gozsdu", "address": {"@type": "PostalAddress", "streetAddress": "Király utca 13, 1075 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.49833, "longitude": 19.05966}, "hasMap": "https://maps.google.com/?q=Pusk%C3%A1s+Sportbar+Gozsdu+Kir%C3%A1ly+utca+13%2C+1075+Budapest"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Becketts Irish Bar", "address": {"@type": "PostalAddress", "streetAddress": "Liszt Ferenc tér 11, 1061 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.50439, "longitude": 19.06296}, "hasMap": "https://maps.google.com/?q=Becketts+Irish+Bar+Liszt+Ferenc+t%C3%A9r+11%2C+1061+Budapest"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Champs Sport Pub & Restaurant", "address": {"@type": "PostalAddress", "streetAddress": "Dohány utca 20, 1074 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.49569, "longitude": 19.06249}, "hasMap": "https://maps.google.com/?q=Champs+Sport+Pub+%26+Restaurant+Doh%C3%A1ny+utca+20%2C+1074+Budapest"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "The Pointer Pub (Szent István körút)", "address": {"@type": "PostalAddress", "streetAddress": "Szent István körút 21, 1055 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.51116, "longitude": 19.05303}, "hasMap": "https://maps.google.com/?q=The+Pointer+Pub+%28Szent+Istv%C3%A1n+k%C3%B6r%C3%BAt%29+Szent+Istv%C3%A1n+k%C3%B6r%C3%BAt+21%2C+1055+Budapest"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Stifler Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "Erzsébet körút 19, 1073 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.49994, "longitude": 19.06948}, "hasMap": "https://maps.google.com/?q=Stifler+Sports+Bar+Erzs%C3%A9bet+k%C3%B6r%C3%BAt+19%2C+1073+Budapest"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Stifler Beer House & Kitchen", "address": {"@type": "PostalAddress", "streetAddress": "Rákóczi út 29, 1088 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.49573, "longitude": 19.0667}, "hasMap": "https://maps.google.com/?q=Stifler+Beer+House+%26+Kitchen+R%C3%A1k%C3%B3czi+%C3%BAt+29%2C+1088+Budapest"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Davy Byrne's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "Sörház utca 4, 1056 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.48933, "longitude": 19.05481}, "hasMap": "https://maps.google.com/?q=Davy+Byrne%27s+Irish+Pub+S%C3%B6rh%C3%A1z+utca+4%2C+1056+Budapest"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Pingvin Pub", "address": {"@type": "PostalAddress", "streetAddress": "Bocskai út 33, 1113 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.47602, "longitude": 19.03883}, "hasMap": "https://maps.google.com/?q=Pingvin+Pub+Bocskai+%C3%BAt+33%2C+1113+Budapest"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Passport Pub", "address": {"@type": "PostalAddress", "streetAddress": "Pasaréti út 12, 1026 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.51082, "longitude": 19.00995}, "hasMap": "https://maps.google.com/?q=Passport+Pub+Pasar%C3%A9ti+%C3%BAt+12%2C+1026+Budapest"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "Stifler Garden", "address": {"@type": "PostalAddress", "streetAddress": "Stefánia út 1, 1143 Budapest, Hungary", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.50285, "longitude": 19.10708}, "hasMap": "https://maps.google.com/?q=Stifler+Garden+Stef%C3%A1nia+%C3%BAt+1%2C+1143+Budapest"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "OLSC Hungary – Budapest (Fat Mo's Music Pub)", "address": {"@type": "PostalAddress", "streetAddress": "Fat Mo's Music Pub Restaurant, Nyáry Pál utca 11, 1056 Budapest", "addressLocality": "Budapest"}, "geo": {"@type": "GeoCoordinates", "latitude": 47.490699, "longitude": 19.056001}, "hasMap": "https://maps.google.com/?q=Fat+Mo%27s+Nyary+Pal+utca+11+Budapest", "sameAs": "https://www.instagram.com/olsc_hungary/"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Budapest sports bars: quick guide</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Neighbourhood</th><th>Sports / atmosphere</th><th>Ideal for</th></tr></thead><tbody><tr><td>Stifler Sports Bar</td><td>Erzsébet körút 19</td><td>Football, NFL</td><td>NFL and international football</td></tr><tr><td>The Pointer Pub</td><td>Bajcsy-Zsilinszky út 21</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>James Joyce Irish Bar</td><td>Podmaniczky Frigyes tér 4</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Ziccer – TrollFoci Sport Pub</td><td>Ó utca 36</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Becketts Irish Bar</td><td>Liszt Ferenc tér 11</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Champs Sport Pub &amp; Restaurant</td><td>Dohány utca 20</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>The Pointer Pub (Szent István körút)</td><td>Szent István körút 21</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>Stifler Beer House &amp; Kitchen</td><td>Rákóczi út 29</td><td>Football</td><td>Football in a bar atmosphere</td></tr><tr><td>OLSC Hungary – Budapest (Fat Mo&#x27;s Music Pub)</td><td>Fat Mo&#x27;s Music Pub Restaurant</td><td>Football · Liverpool fans</td><td>Liverpool matches</td></tr><tr><td>Davy Byrne&#x27;s Irish Pub</td><td>Sörház utca 4</td><td>Football</td><td>Football in a bar atmosphere</td></tr></tbody></table></div>
+    <h2>Frequently asked questions</h2>
+    <h3>How many sports bars in Budapest are on Match &amp; Bars?</h3>
+    <p>Match &amp; Bars lists 15 venues in Budapest: 14 sports bars and 1 supporters club venue (1 supporters club in all).</p>
+    <h3>Which teams have supporters clubs in Budapest?</h3>
+    <p>In Budapest there are supporters clubs of Liverpool (1). Each one meets at a bar to watch the matches.</p>
+    <h3>Which areas of Budapest have the most sports bars?</h3>
+    <p>The areas with the most venues on Match &amp; Bars are Terézváros (VI. kerület) (3), Lipótváros (V. kerület) (3) and Erzsébetváros (VII. kerület) (3).</p>
+    <h3>What do the green, blue and grey pins on the map mean?</h3>
+    <p>With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match &amp; Bars and the weekly confirmations checked by Match &amp; Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go.</p>
+    <h3>Where do the addresses come from?</h3>
+    <p>From public sources: the supporters clubs&#x27; own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says &quot;approximate location&quot;.</p>
+    <h3>How can a bar get listed or confirm its matches?</h3>
+    <p>On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to &quot;Run this venue? Confirm your matches&quot;. Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How many sports bars in Budapest are on Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars lists 15 venues in Budapest: 14 sports bars and 1 supporters club venue (1 supporters club in all)."}}, {"@type": "Question", "name": "Which teams have supporters clubs in Budapest?", "acceptedAnswer": {"@type": "Answer", "text": "In Budapest there are supporters clubs of Liverpool (1). Each one meets at a bar to watch the matches."}}, {"@type": "Question", "name": "Which areas of Budapest have the most sports bars?", "acceptedAnswer": {"@type": "Answer", "text": "The areas with the most venues on Match & Bars are Terézváros (VI. kerület) (3), Lipótváros (V. kerület) (3) and Erzsébetváros (VII. kerület) (3)."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/athens">Athens</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/istanbul">Istanbul</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/new-york">New York</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/rome">Rome</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
+      <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
+      <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>
