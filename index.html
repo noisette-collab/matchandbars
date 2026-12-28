@@ -43,28 +43,44 @@
         <a href="/fixtures" data-i18n="navFix">Fixtures</a>
         <div class="team-drop">
           <button type="button" class="team-btn" data-i18n="navCities">Cities ▾</button>
-          <div class="team-menu">
-            <a href="/barcelona" data-city="Barcelona">Barcelona</a>
-            <a href="/london" data-city="London">London</a>
-            <a href="/new-york" data-city="New York">New York</a>
-            <a href="/paris" data-city="Paris">Paris</a>
-            <a href="/madrid" data-city="Madrid">Madrid</a>
-            <a href="/dublin" data-city="Dublin">Dublin</a>
-            <a href="/berlin" data-city="Berlin">Berlin</a>
-            <a href="/rome" data-city="Rome">Rome</a>
-            <a href="/amsterdam" data-city="Amsterdam">Amsterdam</a>
-            <a href="/munich" data-city="Munich">Munich</a>
-            <a href="/lisbon" data-city="Lisbon">Lisbon</a>
-            <a href="/liverpool-city" data-city="Liverpool">Liverpool</a>
-            <a href="/manchester" data-city="Manchester">Manchester</a>
-            <a href="/milan" data-city="Milan">Milan</a>
-            <a href="/zurich" data-city="Zurich">Zurich</a>
-            <a href="/bilbao" data-city="Bilbao">Bilbao</a>
-            <a href="/brussels" data-city="Brussels">Brussels</a>
-            <a href="/krakow" data-city="Kraków">Kraków</a>
-            <a href="/cork" data-city="Cork">Cork</a>
-            <a href="/cardiff" data-city="Cardiff">Cardiff</a>
-          </div>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (20)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (19)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/london">London</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/paris">Paris</a>
+                <a href="/rome">Rome</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/new-york">New York</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
         </div>
         <div class="team-drop">
           <button type="button" class="team-btn" data-i18n="navTeam">Your team ▾</button>
@@ -228,28 +244,44 @@
   <section class="wrap" id="explore">
     <div class="section-head"><h2 data-i18n="exploreTitle">Explore by city and team</h2></div>
     <h3 class="x-sub" data-i18n="citiesTitle">Sports bars by city</h3>
-    <div class="x-grid" id="cities">
-      <a class="xtile" href="/barcelona"><span class="xc-name">Barcelona</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Barcelona">54</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/london"><span class="xc-name">London</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="London">84</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/madrid"><span class="xc-name">Madrid</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Madrid">76</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/new-york"><span class="xc-name">New York</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="New York">31</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/paris"><span class="xc-name">Paris</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Paris">45</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/dublin"><span class="xc-name">Dublin</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Dublin">86</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/berlin"><span class="xc-name">Berlin</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Berlin">19</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/rome"><span class="xc-name">Rome</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Rome">24</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/amsterdam"><span class="xc-name">Amsterdam</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Amsterdam">17</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/munich"><span class="xc-name">Munich</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Munich">19</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/lisbon"><span class="xc-name">Lisbon</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Lisbon">38</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/liverpool-city"><span class="xc-name">Liverpool</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Liverpool">26</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/manchester"><span class="xc-name">Manchester</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Manchester">15</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/milan"><span class="xc-name">Milan</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Milan">34</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/zurich"><span class="xc-name">Zurich</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Zurich">22</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/bilbao"><span class="xc-name">Bilbao</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Bilbao">21</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/brussels"><span class="xc-name">Brussels</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Brussels">19</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/krakow"><span class="xc-name">Kraków</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Kraków">15</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/cork"><span class="xc-name">Cork</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Cork">25</span> <span data-i18n="venuesWord">venues</span></span></a>
-      <a class="xtile" href="/cardiff"><span class="xc-name">Cardiff</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Cardiff">16</span> <span data-i18n="venuesWord">venues</span></span></a>
-    </div>
+    <div class="city-pick" id="cities">
+      <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+      <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+        <label><input type="radio" name="explore-continent" value="all" checked />All (20)</label>
+        <label><input type="radio" name="explore-continent" value="europe" />Europe (19)</label>
+        <label><input type="radio" name="explore-continent" value="americas" />Americas (1)</label>
+      </div>
+      <div class="cont" data-cont="europe">
+        <p class="cont-name">Europe</p>
+        <div class="x-grid">
+          <a class="xtile" href="/amsterdam"><span class="xc-name">Amsterdam</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Amsterdam">17</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/barcelona"><span class="xc-name">Barcelona</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Barcelona">54</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/berlin"><span class="xc-name">Berlin</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Berlin">19</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/bilbao"><span class="xc-name">Bilbao</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Bilbao">21</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/brussels"><span class="xc-name">Brussels</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Brussels">19</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/cardiff"><span class="xc-name">Cardiff</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Cardiff">16</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/cork"><span class="xc-name">Cork</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Cork">25</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/dublin"><span class="xc-name">Dublin</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Dublin">86</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/krakow"><span class="xc-name">Kraków</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Kraków">15</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/lisbon"><span class="xc-name">Lisbon</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Lisbon">38</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/liverpool-city"><span class="xc-name">Liverpool</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Liverpool">26</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/london"><span class="xc-name">London</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="London">84</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/madrid"><span class="xc-name">Madrid</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Madrid">76</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/manchester"><span class="xc-name">Manchester</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Manchester">15</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/milan"><span class="xc-name">Milan</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Milan">34</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/munich"><span class="xc-name">Munich</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Munich">19</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/paris"><span class="xc-name">Paris</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Paris">45</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/rome"><span class="xc-name">Rome</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Rome">24</span> <span data-i18n="venuesWord">venues</span></span></a>
+          <a class="xtile" href="/zurich"><span class="xc-name">Zurich</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="Zurich">22</span> <span data-i18n="venuesWord">venues</span></span></a>
+        </div>
+      </div>
+      <div class="cont" data-cont="americas">
+        <p class="cont-name">Americas</p>
+        <div class="x-grid">
+          <a class="xtile" href="/new-york"><span class="xc-name">New York</span><span class="xc-meta"><span class="xc-n" data-count="city" data-key="New York">31</span> <span data-i18n="venuesWord">venues</span></span></a>
+        </div>
+      </div>
+    </div><!-- /cities -->
     <h3 class="x-sub" data-i18n="teamsTitle">Supporters clubs by team</h3>
     <div class="x-grid" id="teams">
       <a class="xtile" href="/barca"><span class="xc-name">FC Barcelona</span><span class="xc-meta"><span class="xc-n" data-count="team" data-key="Barcelona">83</span> <span data-i18n="clubsWord">clubs</span></span></a>
@@ -303,6 +335,7 @@
   <script src="/mab.js"></script>
   <script src="/app.js"></script>
   <script type="module" src="/community.js"></script>
+  <script src="/nav.js" defer></script>
   <script src="/track.js" defer></script>
 </body>
 </html>

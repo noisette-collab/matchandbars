@@ -136,6 +136,7 @@ TEMPLATE = """<!DOCTYPE html>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="/mab.js"></script>
   <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
   <script src="/track.js" defer></script>
 </body>
 </html>

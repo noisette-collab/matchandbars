@@ -26,7 +26,7 @@
     "Milan": "milan", "Zurich": "zurich", "Bilbao": "bilbao", "Brussels": "brussels", "Kraków": "krakow",
     "Cork": "cork", "Cardiff": "cardiff"
   };
-  const CITY_ES = { "London": "Londres", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia" };
+  const CITY_ES = { "London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia" };
   const cityName = (c) => LANG === "es" ? (CITY_ES[c] || c) : c;
 
   const TX = {

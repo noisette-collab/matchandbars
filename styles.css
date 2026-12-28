@@ -25,9 +25,36 @@ a { color: inherit; }
 .team-drop { position: relative; }
 .team-btn { background: none; border: 0; color: inherit; font: inherit; cursor: pointer; }
 .team-menu { display: none; position: absolute; top: 100%; left: 0; background: #111; border: 1px solid #333; min-width: 140px; padding: 6px 0; z-index: 20; }
-.team-drop:hover .team-menu, .team-drop:focus-within .team-menu { display: block; }
+.team-drop.open .team-menu, html:not(.js-nav) .team-drop:focus-within .team-menu { display: block; }
+@media (hover: hover) { .team-drop:hover .team-menu { display: block; } }
+/* The map keeps its panes and buttons (z-index up to 1000) to itself, so the header menus always open above it */
+.leaflet-container { isolation: isolate; }
 .team-menu a { display: block; padding: 6px 12px; color: #eee; text-decoration: none; }
 .team-menu a:hover { background: #222; }
+/* City menu and home city explorer: continent filter (radio buttons, no JavaScript) + cities in alphabetical order.
+   Written by tools/prerender_places.py */
+.team-menu.city-menu { left: auto; right: -70px; width: 440px; padding: 14px; white-space: normal; }
+.cont-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; padding: 0; border: 0; }
+.cont-tabs label { position: relative; display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; font-size: .9rem; font-weight: 600; cursor: pointer; }
+.cont-tabs input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.cont-tabs label:has(:checked) { background: #111; border-color: #111; color: #fff; }
+.cont-tabs label:has(:focus-visible) { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.city-menu .cont-tabs label { border-color: #444; color: #eee; }
+.city-menu .cont-tabs label:has(:checked) { background: var(--accent); border-color: var(--accent); color: #111; }
+.city-pick:has([value="europe"]:checked) .cont:not([data-cont="europe"]),
+.city-pick:has([value="americas"]:checked) .cont:not([data-cont="americas"]),
+.city-pick:has([value="africa"]:checked) .cont:not([data-cont="africa"]),
+.city-pick:has([value="asia"]:checked) .cont:not([data-cont="asia"]),
+.city-pick:has([value="oceania"]:checked) .cont:not([data-cont="oceania"]) { display: none; }
+.cont-name { margin: 0 0 8px; color: var(--muted); font-size: .85rem; font-weight: 600; }
+.cont .x-grid { margin-bottom: 16px; }
+.city-menu .cont-name { margin: 0 0 2px; padding: 0 10px; color: #aaa; }
+.city-menu .cont-list { display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: 10px; }
+.city-menu .cont-list a { padding: 8px 10px; border-radius: 8px; }
+.city-note { max-width: 640px; margin: 0 0 14px; color: var(--muted); line-height: 1.45; }
+.city-menu .city-note { margin: 0; padding: 12px 10px 0; border-top: 1px solid #333; color: #bbb; font-size: .85rem; }
+.team-menu .city-note a { display: inline; padding: 0; color: var(--accent); text-decoration: underline; }
+.team-menu .city-note a:hover { background: none; }
 .langs { display: flex; gap: 4px; margin-left: 8px; }
 .langs button {
   background: transparent; border: 1px solid #444; color: #ccc;
@@ -174,6 +201,13 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; color: var(--m
   .nav nav::-webkit-scrollbar { display: none; }
   .nav nav > * { flex-shrink: 0; }
   .nav nav:has(.team-drop) { overflow: visible; flex-wrap: wrap; row-gap: 8px; white-space: normal; }
+  /* Header menus: full-width panel under the header, with its own scroll */
+  .team-drop { position: static; }
+  .team-menu, .team-menu.city-menu { left: 0; right: 0; width: auto; max-height: calc(100vh - var(--top-h, 150px)); max-height: calc(100dvh - var(--top-h, 150px)); overflow-y: auto; overscroll-behavior: contain; border-width: 1px 0; padding: 14px 16px 20px; box-shadow: 0 12px 24px rgba(0,0,0,.35); }
+  .team-menu a { padding: 11px 10px; font-size: 1rem; }
+  .city-menu .cont-list { grid-template-columns: 1fr 1fr; }
+  .city-menu .cont-list a { padding: 11px 10px; }
+  .cont-tabs label { min-height: 44px; }
   .langs { margin-left: 0; }
   .owners-inner { grid-template-columns: 1fr; }
   .search { flex-direction: column; }
