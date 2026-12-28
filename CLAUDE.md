@@ -60,7 +60,8 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 | `admin-confirm.html` + `admin-confirm.js` | Panel privado (noindex): confirmar locales para el finde o el intersemanal con caducidad automática (Supabase `venue_confirmations`, solo admin) |
 | `api/geo.js` | Devuelve `{lat, lng, city}` aproximados del visitante desde las cabeceras de geolocalización por IP de Vercel (sin guardar nada) |
 | `api/whatsapp.js` | Redirige a `wa.me` con el número de la variable de entorno `NEXT_PUBLIC_WHATSAPP_NUMBER` (nunca en el repo) |
-| `legal.html` | Aviso legal, privacidad, fuentes (OpenStreetMap ODbL) y créditos de imágenes |
+| `legal.html` | Aviso legal (responsable), política de privacidad, cookies, fuentes (OpenStreetMap ODbL) y créditos de imágenes. Al añadir un servicio externo, una cookie, una clave de `localStorage` o un dato nuevo en un formulario, actualizar sus tablas |
+| `consent.js` | Aviso de cookies (EN/ES) en todas las páginas: Google Analytics (`gtag.js`) solo se descarga si la persona acepta. Nunca poner `<script src="…googletagmanager…">` directo en una página: usar `<script src="/consent.js" defer></script>` junto al snippet de `gtag`. Los dos botones llevan el mismo estilo a propósito (guía de cookies de la AEPD) |
 | `es/*.html` | Versión en español (`/es/...`), generada por `tools/build_es.py` con la memoria `i18n/es.json`: no editar a mano |
 | `for-bars.html` + `bar-owners.js` | Formulario para bares: pantallas, equipos preferidos y partidos de la semana confirmados (Supabase); panel de aprobación para el admin |
 | `community.js` | Módulo de comunidad/admin (comentarios, amenities) cargado como `type="module"` |

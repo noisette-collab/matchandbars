@@ -113,7 +113,7 @@ TX = {
         "cityNoteMap": "See every city on the map",
         "footCities": "Sports bars by city", "footTeams": "Supporters clubs by team", "footWhere": "Where to watch your team",
         "teamIn": "{label} in {city}",
-        "legal": "Legal notice, privacy and image credits",
+        "legal": "Legal notice, privacy and cookies",
         "footGuides": "Guides", "otherFans": "Other fans in {city}: ",
         "approx": "approximate location",
     },
@@ -134,7 +134,7 @@ TX = {
         "cityNoteMap": "Ver todas las ciudades en el mapa",
         "footCities": "Bares deportivos por ciudad", "footTeams": "Peñas por equipo", "footWhere": "Dónde ver a tu equipo",
         "teamIn": "{label} en {city}",
-        "legal": "Aviso legal, privacidad y créditos de imágenes",
+        "legal": "Aviso legal, privacidad y cookies",
         "footGuides": "Guías", "otherFans": "Otras aficiones en {city}: ",
         "approx": "ubicación aproximada",
     },
@@ -1218,7 +1218,7 @@ def write_llms(bars, team_city, figures):
     lines += [f"- [{GUIDES[slug]['en']}]({SITE}/{slug})" for slug in GUIDES if slug not in ("fixtures", "this-week")
               and not NOINDEX.search((ROOT / f"{slug}.html").read_text(encoding="utf-8"))]
     lines += [f"- [For bars: confirm the matches you show]({SITE}/for-bars)",
-              f"- [Legal notice, data sources and privacy]({SITE}/legal)",
+              f"- [Legal notice, privacy, cookies and data sources]({SITE}/legal)",
               f"- [Sitemap]({SITE}/sitemap.xml)",
               "",
               "## Sources",

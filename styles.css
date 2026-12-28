@@ -379,3 +379,15 @@ a.mab-tag.club:hover { text-decoration: underline; }
 .map-cta-go { margin-left: auto; font-size: 1.4rem; font-weight: 800; color: var(--accent); }
 .map-cta-wrap { padding-top: 8px; }
 @media (max-width: 720px) { .map-cta { padding: 12px 14px; gap: 10px; } .map-cta small { font-size: .8rem; } }
+
+/* Cookie banner (consent.js): both buttons look the same on purpose, rejecting must be as easy as accepting */
+.mab-cookies { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 1200; max-width: 760px; margin: 0 auto; display: flex; align-items: center; gap: 16px; padding: 14px 18px; background: #0f1412; color: #fff; border: 1px solid #333; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.35); font-size: .9rem; line-height: 1.45; }
+.mab-cookies p { margin: 0; flex: 1 1 auto; }
+.mab-cookies a { color: #fff; text-decoration: underline; }
+.mab-cookies-btns { display: flex; gap: 10px; flex: none; }
+.mab-cookies-btns button { min-width: 104px; min-height: 42px; padding: 0 16px; border: 1px solid #fff; border-radius: 999px; background: #fff; color: #111; font: inherit; font-weight: 700; cursor: pointer; }
+.cookie-link { align-self: flex-start; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+@media (max-width: 640px) {
+  .mab-cookies { flex-direction: column; align-items: stretch; gap: 12px; left: 10px; right: 10px; bottom: 10px; }
+  .mab-cookies-btns button { flex: 1 1 0; }
+}
