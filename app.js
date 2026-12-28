@@ -42,11 +42,11 @@
     Charlotte: [35.2271, -80.8431], "Los Angeles": [34.0522, -118.2937], "Mexico City": [19.41, -99.166], Tokyo: [35.667, 139.71], Washington: [38.905, -77.03]
   };
   const CITY_ES = {
-    "Addis Ababa": "Adís Abeba", Amsterdam: "Ámsterdam", Antwerp: "Amberes", Athens: "Atenas", Avignon: "Aviñón", Basel: "Basilea", Bayonne: "Bayona", Bergamo: "Bérgamo", Berlin: "Berlín", Bern: "Berna", Bologna: "Bolonia", Bordeaux: "Burdeos", Bruges: "Brujas", Brussels: "Bruselas", Bucharest: "Bucarest", Cairo: "El Cairo", "Cape Town": "Ciudad del Cabo",
+    "Addis Ababa": "Adís Abeba", Amsterdam: "Ámsterdam", Antwerp: "Amberes", Athens: "Atenas", Avignon: "Aviñón", Basel: "Basilea", Bayonne: "Bayona", Belgrade: "Belgrado", Bergamo: "Bérgamo", Berlin: "Berlín", Bern: "Berna", Bologna: "Bolonia", Bordeaux: "Burdeos", Bruges: "Brujas", Brussels: "Bruselas", Bucharest: "Bucarest", Cairo: "El Cairo", "Cape Town": "Ciudad del Cabo",
     Cologne: "Colonia", Copenhagen: "Copenhague", Corfu: "Corfú", Dublin: "Dublín", Edinburgh: "Edimburgo", Florence: "Florencia", Frankfurt: "Fráncfort", Freiburg: "Friburgo de Brisgovia", Fribourg: "Friburgo", Geneva: "Ginebra", Genoa: "Génova", Ghent: "Gante",
-    Hamburg: "Hamburgo", Johannesburg: "Johannesburgo", Koblenz: "Coblenza", "Kraków": "Cracovia", Lausanne: "Lausana", Leuven: "Lovaina", "Liège": "Lieja", Lisbon: "Lisboa", Ljubljana: "Liubliana", Luxembourg: "Luxemburgo", London: "Londres", Lucerne: "Lucerna", Marseille: "Marsella", "Mexico City": "Ciudad de México",
+    Hamburg: "Hamburgo", Istanbul: "Estambul", Izmir: "Esmirna", Johannesburg: "Johannesburgo", Koblenz: "Coblenza", "Kraków": "Cracovia", Lausanne: "Lausana", Leuven: "Lovaina", "Liège": "Lieja", Lisbon: "Lisboa", Ljubljana: "Liubliana", Luxembourg: "Luxemburgo", London: "Londres", Lucerne: "Lucerna", Marseille: "Marsella", "Mexico City": "Ciudad de México",
     Milan: "Milán", Modena: "Módena", Munich: "Múnich", Naples: "Nápoles", "New York": "Nueva York", Nice: "Niza", "Nîmes": "Nimes", Nuremberg: "Núremberg",
-    Paris: "París", Perpignan: "Perpiñán", Philadelphia: "Filadelfia", "Plzeň": "Pilsen", Prague: "Praga", Rhodes: "Rodas", Rome: "Roma", Seoul: "Seúl", Singapore: "Singapur", "St. Gallen": "San Galo", Stockholm: "Estocolmo", Strasbourg: "Estrasburgo", "The Hague": "La Haya", Thessaloniki: "Salónica",
+    Paris: "París", Perpignan: "Perpiñán", Philadelphia: "Filadelfia", "Plzeň": "Pilsen", Prague: "Praga", Rhodes: "Rodas", Rome: "Roma", Seoul: "Seúl", Singapore: "Singapur", Sofia: "Sofía", "St. Gallen": "San Galo", Stockholm: "Estocolmo", Strasbourg: "Estrasburgo", "The Hague": "La Haya", Thessaloniki: "Salónica",
     Sydney: "Sídney", Tokyo: "Tokio", Tunis: "Túnez", Turin: "Turín", Venice: "Venecia", Vienna: "Viena", Warsaw: "Varsovia", "Wrocław": "Breslavia", Zurich: "Zúrich"
   };
   const cityName = (c) => LANG === "es" ? (CITY_ES[c] || c) : c;
