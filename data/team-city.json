@@ -135,6 +135,12 @@
   },
   {
     "team": "Arsenal",
+    "city": "Belgrade",
+    "page": "arsenal-in-belgrade.html",
+    "clubs": 2
+  },
+  {
+    "team": "Arsenal",
     "city": "Charlotte",
     "page": "arsenal-in-charlotte.html",
     "clubs": 2
@@ -575,6 +581,13 @@
   },
   {
     "team": "Everton",
+    "city": "Belgrade",
+    "page": "everton-in-belgrade.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Everton",
     "city": "Benidorm",
     "page": "everton-in-benidorm.html",
     "clubs": 1,
@@ -731,6 +744,13 @@
     "team": "Leeds United",
     "city": "Washington",
     "page": "leeds-in-washington.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Belgrade",
+    "page": "liverpool-in-belgrade.html",
     "clubs": 1,
     "noindex": true
   },

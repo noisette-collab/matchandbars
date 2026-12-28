@@ -39,7 +39,7 @@ HAND = ["index", "barcelona", "london", "new-york", "paris", "madrid", "dublin",
         "liverpool", "manutd", "manchester-city", "bayern", "arsenal", "everton", "chelsea", "tottenham", "leeds", "49ers", "nfl-spain", "nfl-france",
         "nfl-germany", "nfl-italy", "laliga-china", "india", "this-week", "fixtures", "for-bars", "legal"]
 CITY_ES = {"London": "Londres", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
-           "Munich": "Múnich", "Prague": "Praga", "Ljubljana": "Liubliana", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Frankfurt": "Fráncfort", "Milan": "Milán",
+           "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Frankfurt": "Fráncfort", "Milan": "Milán",
            "Vienna": "Viena", "Florence": "Florencia", "Dublin": "Dublín", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia",
            "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio"}
 
