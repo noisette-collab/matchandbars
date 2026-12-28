@@ -2900,6 +2900,8 @@
   {
     "id": "spurs-la-greyhound",
     "name": "LA Spurs (The Greyhound)",
+    "venue": "la-the-greyhound-highland-park",
+    "venueName": "The Greyhound Bar & Grill",
     "city": "Los Angeles",
     "zone": "Highland Park",
     "address": "5570 N Figueroa St, Los Angeles, CA 90042 (The Greyhound Bar & Grill)",
@@ -79230,6 +79232,33 @@
     "source": "Bluesky @hollywoodmcfc.bsky.social; sports.yahoo.com (Jun 2025)",
     "isPena": true,
     "team": "Manchester City",
+    "community": false
+  },
+  {
+    "id": "eagles-la-greyhound",
+    "name": "Swoop City LA (The Greyhound)",
+    "venue": "la-the-greyhound-highland-park",
+    "venueName": "The Greyhound Bar & Grill",
+    "city": "Los Angeles",
+    "zone": "Highland Park",
+    "address": "5570 N Figueroa St, Los Angeles, CA 90042 (The Greyhound Bar & Grill)",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 34.10881,
+    "lng": -118.194,
+    "maps": "https://maps.google.com/?q=The+Greyhound+Bar+Grill+5570+N+Figueroa+St+Los+Angeles",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Philadelphia Eagles games",
+    "notes": "Swoop City LA, the Philadelphia Eagles supporters club in Los Angeles. They watch the games at The Greyhound in Highland Park, with burgers and wings.",
+    "notesEs": "Swoop City LA, club de fans de los Philadelphia Eagles en Los Ángeles. Ven los partidos en The Greyhound, en Highland Park, con hamburguesas y alitas.",
+    "source": "lamag.com (Sep 2026)",
+    "isPena": true,
+    "team": "Philadelphia Eagles",
     "community": false
   }
 ]
