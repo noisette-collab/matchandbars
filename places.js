@@ -25,9 +25,12 @@
     "Liverpool": "liverpool-city", "Manchester": "manchester",
     "Milan": "milan", "Zurich": "zurich", "Bilbao": "bilbao", "Brussels": "brussels", "Kraków": "krakow",
     "Cork": "cork", "Cardiff": "cardiff", "Prague": "prague", "Ljubljana": "ljubljana",
-    "Charlotte": "charlotte", "Los Angeles": "los-angeles", "Mexico City": "mexico-city", "Tokyo": "tokyo", "Washington": "washington"
+    "Charlotte": "charlotte", "Los Angeles": "los-angeles", "Mexico City": "mexico-city", "Tokyo": "tokyo", "Washington": "washington",
+    "Istanbul": "istanbul", "Oslo": "oslo", "Stockholm": "stockholm", "Boston": "boston", "Copenhagen": "copenhagen", "Philadelphia": "philadelphia",
+    "Benidorm": "benidorm", "Athens": "athens", "Tilburg": "tilburg", "Luxembourg": "luxembourg", "Pittsburgh": "pittsburgh", "Providence": "providence",
+    "Galway": "galway", "Budapest": "budapest", "Cluj-Napoca": "cluj-napoca", "Tampere": "tampere"
   };
-  const CITY_ES = { "London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia", "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio" };
+  const CITY_ES = { "London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia", "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio", "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo" };
   const cityName = (c) => LANG === "es" ? (CITY_ES[c] || c) : c;
 
   const TX = {

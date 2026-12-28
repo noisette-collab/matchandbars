@@ -39,7 +39,11 @@
     Liverpool: [53.4084, -2.9916], Manchester: [53.4808, -2.2426],
     Milan: [45.464, 9.19], Zurich: [47.377, 8.54], Bilbao: [43.263, -2.935], Brussels: [50.847, 4.352], "Kraków": [50.062, 19.94],
     Cork: [51.8975, -8.4735], Cardiff: [51.4805, -3.1785], Prague: [50.0855, 14.4215], Ljubljana: [46.0525, 14.507],
-    Charlotte: [35.2271, -80.8431], "Los Angeles": [34.0522, -118.2937], "Mexico City": [19.41, -99.166], Tokyo: [35.667, 139.71], Washington: [38.905, -77.03]
+    Charlotte: [35.2271, -80.8431], "Los Angeles": [34.0522, -118.2937], "Mexico City": [19.41, -99.166], Tokyo: [35.667, 139.71], Washington: [38.905, -77.03],
+    Istanbul: [41.02, 29.0], Oslo: [59.916, 10.745], Stockholm: [59.326, 18.06], Boston: [42.361, -71.07], Copenhagen: [55.68, 12.571],
+    Philadelphia: [39.95, -75.16], Benidorm: [38.5371, -0.1151], Athens: [37.978, 23.735], Tilburg: [51.5571, 5.0902], Luxembourg: [49.6114, 6.133],
+    Pittsburgh: [40.4457, -79.985], Providence: [41.8237, -71.4156], Galway: [53.2741, -9.0529], Budapest: [47.5025, 19.056], "Cluj-Napoca": [46.7671, 23.5875],
+    Tampere: [61.4978, 23.765]
   };
   const CITY_ES = {
     "Addis Ababa": "Adís Abeba", Amsterdam: "Ámsterdam", Antwerp: "Amberes", Athens: "Atenas", Avignon: "Aviñón", Basel: "Basilea", Bayonne: "Bayona", Belgrade: "Belgrado", Bergamo: "Bérgamo", Berlin: "Berlín", Bern: "Berna", Bologna: "Bolonia", Bordeaux: "Burdeos", Bruges: "Brujas", Brussels: "Bruselas", Bucharest: "Bucarest", Cairo: "El Cairo", "Cape Town": "Ciudad del Cabo",
