@@ -28539,22 +28539,26 @@
     "id": "valencia-finnegans-of-dublin",
     "name": "Finnegans of Dublin",
     "city": "Valencia",
-    "zone": "Valencia",
+    "zone": "Ciutat Vella",
     "address": "Plaça de la Reina, 19, 46003 València",
     "sports": [
-      "football"
+      "football",
+      "rugby"
     ],
     "lat": 39.4744,
     "lng": -0.37505,
     "maps": "https://maps.google.com/?q=Finnegans+of+Dublin+Pla%C3%A7a+de+la+Reina,+19,+46003+Val%C3%A8ncia",
+    "instagram": "@finnegansvalencia",
     "tags": [
       "football",
-      "bar"
+      "rugby",
+      "irish pub",
+      "sports bar"
     ],
-    "bestFor": "football",
-    "notes": "Bar in Valencia. Confirm fixture with the venue.",
-    "notesEs": "Bar en Valencia. Confirma el partido con el local.",
-    "source": "Public guides",
+    "bestFor": "Premier League, Champions League, LaLiga and Six Nations rugby",
+    "notes": "One of the first Irish pubs in Valencia, on Plaça de la Reina in the old town, with several screens, Guinness on tap and a kitchen. It shows the Premier League, Champions League and LaLiga, and is a regular spot for Six Nations rugby.",
+    "notesEs": "Uno de los primeros pubs irlandeses de Valencia, en la plaza de la Reina, en el casco antiguo, con varias pantallas, Guinness de grifo y cocina. Pone Premier League, Champions League y LaLiga, y es un clásico para ver el Seis Naciones de rugby.",
+    "source": "Instagram @finnegansvalencia; valenciamove.com; valencia-fiesta.es; valenciaplaza.com",
     "isPena": false
   },
   {
