@@ -1327,8 +1327,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "fulham-vs-arsenal-in-london.html",
-    "venues": 17,
-    "confirmed": 12
+    "venues": 18,
+    "confirmed": 13
   },
   {
     "match": "2026-12-30|Coventry|Brentford",
@@ -4212,6 +4212,22 @@
     "confirmed": 5
   },
   {
+    "match": "2027-01-02|Arsenal|Ipswich",
+    "home": "Arsenal",
+    "away": "Ipswich",
+    "teams": [
+      "Arsenal",
+      "Ipswich"
+    ],
+    "date": "2027-01-02",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "arsenal-vs-ipswich-in-london.html",
+    "venues": 6,
+    "confirmed": 1
+  },
+  {
     "match": "2027-01-02|Liverpool|Coventry",
     "home": "Liverpool",
     "away": "Coventry",
@@ -4226,22 +4242,6 @@
     "page": "liverpool-vs-coventry-in-barcelona.html",
     "venues": 6,
     "confirmed": 5
-  },
-  {
-    "match": "2027-01-02|Arsenal|Ipswich",
-    "home": "Arsenal",
-    "away": "Ipswich",
-    "teams": [
-      "Arsenal",
-      "Ipswich"
-    ],
-    "date": "2027-01-02",
-    "time": "15:00",
-    "competition": "Premier League",
-    "city": "London",
-    "page": "arsenal-vs-ipswich-in-london.html",
-    "venues": 5,
-    "confirmed": 0
   },
   {
     "match": "2027-01-02|Liverpool|Coventry",
