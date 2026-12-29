@@ -129,8 +129,24 @@
     "competition": "Premier League",
     "city": "Barcelona",
     "page": "tottenham-vs-brighton-in-barcelona.html",
-    "venues": 5,
-    "confirmed": 5
+    "venues": 9,
+    "confirmed": 9
+  },
+  {
+    "match": "2026-12-29|Hull|Leeds",
+    "home": "Hull",
+    "away": "Leeds",
+    "teams": [
+      "Hull",
+      "Leeds United"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "hull-vs-leeds-in-barcelona.html",
+    "venues": 6,
+    "confirmed": 6
   },
   {
     "match": "2026-12-29|Hull|Leeds",
@@ -215,23 +231,6 @@
     "page": "tottenham-vs-brighton-in-paris.html",
     "venues": 4,
     "confirmed": 4,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Hull|Leeds",
-    "home": "Hull",
-    "away": "Leeds",
-    "teams": [
-      "Hull",
-      "Leeds United"
-    ],
-    "date": "2026-12-29",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "Barcelona",
-    "page": "hull-vs-leeds-in-barcelona.html",
-    "venues": 3,
-    "confirmed": 3,
     "noindex": true
   },
   {
@@ -534,6 +533,23 @@
     "date": "2026-12-29",
     "time": "19:30",
     "competition": "Premier League",
+    "city": "Madrid",
+    "page": "tottenham-vs-brighton-in-madrid.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
     "city": "Nashville",
     "page": "tottenham-vs-brighton-in-nashville.html",
     "venues": 2,
@@ -601,10 +617,10 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
-    "city": "Paris",
-    "page": "everton-vs-manchester-city-in-paris.html",
+    "city": "Barcelona",
+    "page": "everton-vs-manchester-city-in-barcelona.html",
     "venues": 9,
-    "confirmed": 5
+    "confirmed": 9
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -617,9 +633,9 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
-    "city": "Barcelona",
-    "page": "everton-vs-manchester-city-in-barcelona.html",
-    "venues": 7,
+    "city": "Paris",
+    "page": "everton-vs-manchester-city-in-paris.html",
+    "venues": 9,
     "confirmed": 5
   },
   {
@@ -1071,6 +1087,23 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
+    "city": "Madrid",
+    "page": "everton-vs-manchester-city-in-madrid.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
     "city": "Miami",
     "page": "everton-vs-manchester-city-in-miami.html",
     "venues": 2,
@@ -1287,6 +1320,22 @@
     "date": "2026-12-30",
     "time": "19:30",
     "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "fulham-vs-arsenal-in-barcelona.html",
+    "venues": 5,
+    "confirmed": 4
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
     "city": "Los Angeles",
     "page": "fulham-vs-arsenal-in-los-angeles.html",
     "venues": 5,
@@ -1305,6 +1354,22 @@
     "competition": "Premier League",
     "city": "Paris",
     "page": "fulham-vs-arsenal-in-paris.html",
+    "venues": 5,
+    "confirmed": 4
+  },
+  {
+    "match": "2026-12-30|Manchester United|Sunderland",
+    "home": "Manchester United",
+    "away": "Sunderland",
+    "teams": [
+      "Manchester United",
+      "Sunderland"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "manchester-united-vs-sunderland-in-barcelona.html",
     "venues": 5,
     "confirmed": 4
   },
@@ -1472,23 +1537,6 @@
     "date": "2026-12-30",
     "time": "19:30",
     "competition": "Premier League",
-    "city": "Barcelona",
-    "page": "manchester-united-vs-sunderland-in-barcelona.html",
-    "venues": 3,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Manchester United|Sunderland",
-    "home": "Manchester United",
-    "away": "Sunderland",
-    "teams": [
-      "Manchester United",
-      "Sunderland"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
     "city": "Birmingham",
     "page": "manchester-united-vs-sunderland-in-birmingham.html",
     "venues": 3,
@@ -1578,23 +1626,6 @@
     "page": "fulham-vs-arsenal-in-baghdad.html",
     "venues": 2,
     "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Fulham|Arsenal",
-    "home": "Fulham",
-    "away": "Arsenal",
-    "teams": [
-      "Fulham",
-      "Arsenal"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "Barcelona",
-    "page": "fulham-vs-arsenal-in-barcelona.html",
-    "venues": 2,
-    "confirmed": 1,
     "noindex": true
   },
   {
@@ -1781,7 +1812,7 @@
     "city": "Madrid",
     "page": "fulham-vs-arsenal-in-madrid.html",
     "venues": 2,
-    "confirmed": 1,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -2001,6 +2032,23 @@
     "competition": "Premier League",
     "city": "Tampa",
     "page": "fulham-vs-arsenal-in-tampa.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Zurich",
+    "page": "fulham-vs-arsenal-in-zurich.html",
     "venues": 2,
     "confirmed": 1,
     "noindex": true
@@ -2285,6 +2333,22 @@
     "date": "2026-12-30",
     "time": "20:15",
     "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "aston-villa-vs-liverpool-in-barcelona.html",
+    "venues": 6,
+    "confirmed": 4
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
     "city": "Liverpool",
     "page": "aston-villa-vs-liverpool-in-liverpool.html",
     "venues": 6,
@@ -2358,6 +2422,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Toulouse",
+    "page": "aston-villa-vs-liverpool-in-toulouse.html",
+    "venues": 4,
+    "confirmed": 4,
+    "noindex": true
+  },
+  {
     "match": "2026-12-30|Ipswich|Chelsea",
     "home": "Ipswich",
     "away": "Chelsea",
@@ -2372,23 +2453,6 @@
     "page": "ipswich-vs-chelsea-in-los-angeles.html",
     "venues": 4,
     "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Aston Villa|Liverpool",
-    "home": "Aston Villa",
-    "away": "Liverpool",
-    "teams": [
-      "Aston Villa",
-      "Liverpool"
-    ],
-    "date": "2026-12-30",
-    "time": "20:15",
-    "competition": "Premier League",
-    "city": "Barcelona",
-    "page": "aston-villa-vs-liverpool-in-barcelona.html",
-    "venues": 3,
-    "confirmed": 1,
     "noindex": true
   },
   {
@@ -2436,10 +2500,10 @@
     "date": "2026-12-30",
     "time": "20:15",
     "competition": "Premier League",
-    "city": "Toulouse",
-    "page": "aston-villa-vs-liverpool-in-toulouse.html",
+    "city": "Madrid",
+    "page": "aston-villa-vs-liverpool-in-madrid.html",
     "venues": 3,
-    "confirmed": 3,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -2725,23 +2789,6 @@
     "date": "2026-12-30",
     "time": "20:15",
     "competition": "Premier League",
-    "city": "Madrid",
-    "page": "aston-villa-vs-liverpool-in-madrid.html",
-    "venues": 2,
-    "confirmed": 1,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Aston Villa|Liverpool",
-    "home": "Aston Villa",
-    "away": "Liverpool",
-    "teams": [
-      "Aston Villa",
-      "Liverpool"
-    ],
-    "date": "2026-12-30",
-    "time": "20:15",
-    "competition": "Premier League",
     "city": "Miami",
     "page": "aston-villa-vs-liverpool-in-miami.html",
     "venues": 2,
@@ -2899,6 +2946,23 @@
     "page": "aston-villa-vs-liverpool-in-tokyo.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Ipswich|Chelsea",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "teams": [
+      "Ipswich",
+      "Chelsea"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "ipswich-vs-chelsea-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -3113,6 +3177,22 @@
     "date": "2027-01-01",
     "time": "20:00",
     "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "leeds-vs-everton-in-barcelona.html",
+    "venues": 5,
+    "confirmed": 4
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
     "city": "New York",
     "page": "leeds-vs-everton-in-new-york.html",
     "venues": 5,
@@ -3129,10 +3209,10 @@
     "date": "2027-01-01",
     "time": "20:00",
     "competition": "Premier League",
-    "city": "Barcelona",
-    "page": "leeds-vs-everton-in-barcelona.html",
-    "venues": 4,
-    "confirmed": 2,
+    "city": "Birmingham",
+    "page": "leeds-vs-everton-in-birmingham.html",
+    "venues": 3,
+    "confirmed": 3,
     "noindex": true
   },
   {
@@ -3146,10 +3226,10 @@
     "date": "2027-01-01",
     "time": "20:00",
     "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "leeds-vs-everton-in-birmingham.html",
+    "city": "Bordeaux",
+    "page": "leeds-vs-everton-in-bordeaux.html",
     "venues": 3,
-    "confirmed": 3,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -3301,23 +3381,6 @@
     "competition": "Premier League",
     "city": "Berlin",
     "page": "leeds-vs-everton-in-berlin.html",
-    "venues": 2,
-    "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2027-01-01|Leeds|Everton",
-    "home": "Leeds",
-    "away": "Everton",
-    "teams": [
-      "Leeds United",
-      "Everton"
-    ],
-    "date": "2027-01-01",
-    "time": "20:00",
-    "competition": "Premier League",
-    "city": "Bordeaux",
-    "page": "leeds-vs-everton-in-bordeaux.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true
@@ -3503,6 +3566,23 @@
     "date": "2027-01-01",
     "time": "20:00",
     "competition": "Premier League",
+    "city": "Madrid",
+    "page": "leeds-vs-everton-in-madrid.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
     "city": "Miami",
     "page": "leeds-vs-everton-in-miami.html",
     "venues": 2,
@@ -3657,9 +3737,8 @@
     "competition": "Premier League",
     "city": "Barcelona",
     "page": "brighton-vs-manchester-united-in-barcelona.html",
-    "venues": 3,
-    "confirmed": 2,
-    "noindex": true
+    "venues": 6,
+    "confirmed": 5
   },
   {
     "match": "2027-01-02|Brighton|Manchester United",
@@ -3706,10 +3785,211 @@
     "date": "2027-01-02",
     "time": "12:30",
     "competition": "Premier League",
+    "city": "Madrid",
+    "page": "brighton-vs-manchester-united-in-madrid.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Brighton|Manchester United",
+    "home": "Brighton",
+    "away": "Manchester United",
+    "teams": [
+      "Brighton",
+      "Manchester United"
+    ],
+    "date": "2027-01-02",
+    "time": "12:30",
+    "competition": "Premier League",
     "city": "Toulouse",
     "page": "brighton-vs-manchester-united-in-toulouse.html",
     "venues": 2,
     "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Rayo Vallecano",
+      "Atlético Madrid"
+    ],
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Madrid",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-madrid.html",
+    "venues": 8,
+    "confirmed": 2
+  },
+  {
+    "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Rayo Vallecano",
+      "Atlético Madrid"
+    ],
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "London",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-london.html",
+    "venues": 7,
+    "confirmed": 0
+  },
+  {
+    "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Rayo Vallecano",
+      "Atlético Madrid"
+    ],
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Paris",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-paris.html",
+    "venues": 6,
+    "confirmed": 0
+  },
+  {
+    "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Rayo Vallecano",
+      "Atlético Madrid"
+    ],
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Barcelona",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-barcelona.html",
+    "venues": 3,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Rayo Vallecano",
+      "Atlético Madrid"
+    ],
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Berlin",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-berlin.html",
+    "venues": 3,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Rayo Vallecano",
+      "Atlético Madrid"
+    ],
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Milan",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-milan.html",
+    "venues": 3,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Rayo Vallecano",
+      "Atlético Madrid"
+    ],
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Rome",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-rome.html",
+    "venues": 3,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Rayo Vallecano",
+      "Atlético Madrid"
+    ],
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Düsseldorf",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-dusseldorf.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Rayo Vallecano",
+      "Atlético Madrid"
+    ],
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Frankfurt",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-frankfurt.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Rayo Vallecano",
+      "Atlético Madrid"
+    ],
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Granada",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-granada.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "teams": [
+      "Rayo Vallecano",
+      "Atlético Madrid"
+    ],
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Munich",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-munich.html",
+    "venues": 2,
+    "confirmed": 0,
     "noindex": true
   },
   {
@@ -3744,6 +4024,38 @@
     "page": "liverpool-vs-coventry-in-new-york.html",
     "venues": 7,
     "confirmed": 3
+  },
+  {
+    "match": "2027-01-02|Arsenal|Ipswich",
+    "home": "Arsenal",
+    "away": "Ipswich",
+    "teams": [
+      "Arsenal",
+      "Ipswich"
+    ],
+    "date": "2027-01-02",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "arsenal-vs-ipswich-in-barcelona.html",
+    "venues": 6,
+    "confirmed": 5
+  },
+  {
+    "match": "2027-01-02|Liverpool|Coventry",
+    "home": "Liverpool",
+    "away": "Coventry",
+    "teams": [
+      "Liverpool",
+      "Coventry"
+    ],
+    "date": "2027-01-02",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "liverpool-vs-coventry-in-barcelona.html",
+    "venues": 6,
+    "confirmed": 5
   },
   {
     "match": "2027-01-02|Arsenal|Ipswich",
@@ -3822,23 +4134,6 @@
     "date": "2027-01-02",
     "time": "15:00",
     "competition": "Premier League",
-    "city": "Barcelona",
-    "page": "arsenal-vs-ipswich-in-barcelona.html",
-    "venues": 3,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2027-01-02|Arsenal|Ipswich",
-    "home": "Arsenal",
-    "away": "Ipswich",
-    "teams": [
-      "Arsenal",
-      "Ipswich"
-    ],
-    "date": "2027-01-02",
-    "time": "15:00",
-    "competition": "Premier League",
     "city": "Chicago",
     "page": "arsenal-vs-ipswich-in-chicago.html",
     "venues": 3,
@@ -3858,23 +4153,6 @@
     "competition": "Premier League",
     "city": "New York",
     "page": "brentford-vs-crystal-palace-in-new-york.html",
-    "venues": 3,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2027-01-02|Liverpool|Coventry",
-    "home": "Liverpool",
-    "away": "Coventry",
-    "teams": [
-      "Liverpool",
-      "Coventry"
-    ],
-    "date": "2027-01-02",
-    "time": "15:00",
-    "competition": "Premier League",
-    "city": "Barcelona",
-    "page": "liverpool-vs-coventry-in-barcelona.html",
     "venues": 3,
     "confirmed": 2,
     "noindex": true
@@ -4063,7 +4341,7 @@
     "city": "Madrid",
     "page": "arsenal-vs-ipswich-in-madrid.html",
     "venues": 2,
-    "confirmed": 1,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -4166,6 +4444,23 @@
     "page": "arsenal-vs-ipswich-in-seattle.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Arsenal|Ipswich",
+    "home": "Arsenal",
+    "away": "Ipswich",
+    "teams": [
+      "Arsenal",
+      "Ipswich"
+    ],
+    "date": "2027-01-02",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "Zurich",
+    "page": "arsenal-vs-ipswich-in-zurich.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -4509,18 +4804,18 @@
     "noindex": true
   },
   {
-    "match": "2027-01-02|Bournemouth|Aston Villa",
-    "home": "Bournemouth",
-    "away": "Aston Villa",
+    "match": "2027-01-02|Connacht|Munster",
+    "home": "Connacht",
+    "away": "Munster",
     "teams": [
-      "Bournemouth",
-      "Aston Villa"
+      "Connacht",
+      "Munster"
     ],
     "date": "2027-01-02",
-    "time": "17:30",
-    "competition": "Premier League",
-    "city": "Los Angeles",
-    "page": "bournemouth-vs-aston-villa-in-los-angeles.html",
+    "time": "17:15",
+    "competition": "United Rugby Championship",
+    "city": "Barcelona",
+    "page": "connacht-vs-munster-in-barcelona.html",
     "venues": 3,
     "confirmed": 3,
     "noindex": true
@@ -4538,8 +4833,25 @@
     "competition": "Premier League",
     "city": "Barcelona",
     "page": "bournemouth-vs-aston-villa-in-barcelona.html",
-    "venues": 2,
-    "confirmed": 2,
+    "venues": 4,
+    "confirmed": 4,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Bournemouth|Aston Villa",
+    "home": "Bournemouth",
+    "away": "Aston Villa",
+    "teams": [
+      "Bournemouth",
+      "Aston Villa"
+    ],
+    "date": "2027-01-02",
+    "time": "17:30",
+    "competition": "Premier League",
+    "city": "Los Angeles",
+    "page": "bournemouth-vs-aston-villa-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
     "noindex": true
   },
   {
@@ -4604,6 +4916,23 @@
     "date": "2027-01-02",
     "time": "17:30",
     "competition": "Premier League",
+    "city": "Madrid",
+    "page": "bournemouth-vs-aston-villa-in-madrid.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Bournemouth|Aston Villa",
+    "home": "Bournemouth",
+    "away": "Aston Villa",
+    "teams": [
+      "Bournemouth",
+      "Aston Villa"
+    ],
+    "date": "2027-01-02",
+    "time": "17:30",
+    "competition": "Premier League",
     "city": "Philadelphia",
     "page": "bournemouth-vs-aston-villa-in-philadelphia.html",
     "venues": 2,
@@ -4640,6 +4969,23 @@
     "competition": "Serie A",
     "city": "Los Angeles",
     "page": "monza-vs-ac-milan-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Leinster|Ulster",
+    "home": "Leinster",
+    "away": "Ulster",
+    "teams": [
+      "Leinster",
+      "Ulster"
+    ],
+    "date": "2027-01-02",
+    "time": "19:45",
+    "competition": "United Rugby Championship",
+    "city": "Barcelona",
+    "page": "leinster-vs-ulster-in-barcelona.html",
     "venues": 3,
     "confirmed": 3,
     "noindex": true
@@ -4696,6 +5042,23 @@
     "noindex": true
   },
   {
+    "match": "2027-01-02|Leinster|Ulster",
+    "home": "Leinster",
+    "away": "Ulster",
+    "teams": [
+      "Leinster",
+      "Ulster"
+    ],
+    "date": "2027-01-02",
+    "time": "19:45",
+    "competition": "United Rugby Championship",
+    "city": "Munich",
+    "page": "leinster-vs-ulster-in-munich.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
     "match": "2027-01-02|Espanyol|Barcelona",
     "home": "Espanyol",
     "away": "Barcelona",
@@ -4708,8 +5071,8 @@
     "competition": "La Liga",
     "city": "Barcelona",
     "page": "espanyol-vs-barcelona-in-barcelona.html",
-    "venues": 12,
-    "confirmed": 2
+    "venues": 15,
+    "confirmed": 5
   },
   {
     "match": "2027-01-02|Espanyol|Barcelona",
@@ -4755,10 +5118,10 @@
     "date": "2027-01-02",
     "time": "20:00",
     "competition": "La Liga",
-    "city": "New York",
-    "page": "espanyol-vs-barcelona-in-new-york.html",
+    "city": "Madrid",
+    "page": "espanyol-vs-barcelona-in-madrid.html",
     "venues": 4,
-    "confirmed": 3,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -4772,10 +5135,10 @@
     "date": "2027-01-02",
     "time": "20:00",
     "competition": "La Liga",
-    "city": "Madrid",
-    "page": "espanyol-vs-barcelona-in-madrid.html",
-    "venues": 3,
-    "confirmed": 1,
+    "city": "New York",
+    "page": "espanyol-vs-barcelona-in-new-york.html",
+    "venues": 4,
+    "confirmed": 3,
     "noindex": true
   },
   {
@@ -5082,6 +5445,23 @@
     "page": "jacksonville-jaguars-vs-washington-commanders-in-new-york.html",
     "venues": 3,
     "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Jacksonville Jaguars|Washington Commanders",
+    "home": "Jacksonville Jaguars",
+    "away": "Washington Commanders",
+    "teams": [
+      "Jacksonville Jaguars",
+      "Washington Commanders"
+    ],
+    "date": "2027-01-02",
+    "time": "21:30",
+    "competition": "NFL",
+    "city": "Barcelona",
+    "page": "jacksonville-jaguars-vs-washington-commanders-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
