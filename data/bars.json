@@ -3458,6 +3458,8 @@
   {
   "id": "arsenal-svgooners-jacks",
   "name": "Silicon Valley Gooners (Jack's Bar & Lounge)",
+  "venue": "san-jose-jacks-bar",
+  "venueName": "Jack's Bar & Lounge",
   "city": "San Jose",
   "zone": "North America",
   "address": "167 E Taylor St, San Jose, CA 95112 (Jack's Bar & Lounge)",
@@ -3474,7 +3476,7 @@
   "isPena": true,
   "team": "Arsenal",
   "community": true,
-  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-30|Fulham|Arsenal"]
 },
   {
   "id": "arsenal-savannah-mcdonoughs",
@@ -79659,5 +79661,49 @@
     "source": "Instagram @highfives613; highfivessportspub.com; bellscornersbia.ca; bestinottawa.com; OpenStreetMap",
     "isPena": false,
     "community": false
+  },
+  {
+    "id": "san-jose-jacks-bar",
+    "name": "Jack's Bar & Lounge",
+    "venue": "san-jose-jacks-bar",
+    "venueName": "Jack's Bar & Lounge",
+    "city": "San Jose",
+    "zone": "Japantown",
+    "address": "167 E Taylor St, San Jose, CA 95112",
+    "sports": ["football"],
+    "lat": 37.35095,
+    "lng": -121.89674,
+    "maps": "https://maps.google.com/?q=Jack's+Bar+167+E+Taylor+St+San+Jose",
+    "phone": "+1 408-816-8939",
+    "instagram": "@jacksbar",
+    "web": "https://jacksbar.com/",
+    "tags": ["football", "sports bar"],
+    "bestFor": "Arsenal matches with Silicon Valley Gooners",
+    "notes": "Neighborhood bar in Japantown with five big-screen TVs, where Silicon Valley Gooners watch Arsenal matches. Open Mon-Fri 11 AM-2 AM and Sat-Sun 6 AM-2 AM. Next: Fulham vs Arsenal on Wed 30 Dec 2026, 11:30 AM (San Jose time).",
+    "notesEs": "Bar de barrio en Japantown con cinco pantallas grandes, donde Silicon Valley Gooners ve los partidos del Arsenal. Abre de lunes a viernes de 11:00 a 2:00 y sábados y domingos de 6:00 a 2:00. Próximo: Fulham - Arsenal el miércoles 30 de diciembre de 2026, a las 11:30 (hora de San José).",
+    "source": "Instagram @jacksbar, @siliconvalleygooners; sanjose.org; jacksbar.com",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Fulham|Arsenal"]
+  },
+  {
+    "id": "charlotte-nc-tavern",
+    "name": "NC Tavern",
+    "city": "Charlotte",
+    "zone": "University City",
+    "address": "8225 University City Blvd, Charlotte, NC 28213",
+    "sports": ["nfl"],
+    "lat": 35.295134,
+    "lng": -80.746476,
+    "maps": "https://maps.google.com/?q=NC+Tavern+8225+University+City+Blvd%2C+Charlotte%2C+NC+28213",
+    "instagram": "@nctavernclt",
+    "tags": ["nfl", "seafood", "bar"],
+    "bestFor": "NFL games",
+    "notes": "Seafood restaurant and bar in University City with cocktails, hookah and live DJs, open daily 4 PM-2 AM. It hosted the Dawg Pound Charlotte (Cleveland Browns fans) watch party for Ravens vs Browns on Sun 27 Dec 2026.",
+    "notesEs": "Restaurante de marisco y bar en University City con cócteles, cachimba y DJ en directo, abierto todos los días de 16:00 a 2:00. Acogió la quedada de Dawg Pound Charlotte (aficionados de los Cleveland Browns) para ver el Ravens - Browns el domingo 27 de diciembre de 2026.",
+    "source": "Instagram @nctavernclt, @dawgpoundcharlotte; dawgpoundcharlotte.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Baltimore Ravens|Cleveland Browns"]
   }
 ]
