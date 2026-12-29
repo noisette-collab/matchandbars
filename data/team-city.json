@@ -271,6 +271,12 @@
     "clubs": 2
   },
   {
+    "team": "Tottenham",
+    "city": "New York",
+    "page": "tottenham-in-new-york.html",
+    "clubs": 2
+  },
+  {
     "team": "Arsenal",
     "city": "Athens",
     "page": "arsenal-in-athens.html",
@@ -1190,13 +1196,6 @@
     "team": "Tottenham",
     "city": "Los Angeles",
     "page": "tottenham-in-los-angeles.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Tottenham",
-    "city": "New York",
-    "page": "tottenham-in-new-york.html",
     "clubs": 1,
     "noindex": true
   },

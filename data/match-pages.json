@@ -85,22 +85,6 @@
     "noindex": true
   },
   {
-    "match": "2026-12-29|Hull|Leeds",
-    "home": "Hull",
-    "away": "Leeds",
-    "teams": [
-      "Hull",
-      "Leeds United"
-    ],
-    "date": "2026-12-29",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "London",
-    "page": "hull-vs-leeds-in-london.html",
-    "venues": 12,
-    "confirmed": 12
-  },
-  {
     "match": "2026-12-29|Tottenham|Brighton",
     "home": "Tottenham",
     "away": "Brighton",
@@ -113,6 +97,22 @@
     "competition": "Premier League",
     "city": "London",
     "page": "tottenham-vs-brighton-in-london.html",
+    "venues": 13,
+    "confirmed": 13
+  },
+  {
+    "match": "2026-12-29|Hull|Leeds",
+    "home": "Hull",
+    "away": "Leeds",
+    "teams": [
+      "Hull",
+      "Leeds United"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "hull-vs-leeds-in-london.html",
     "venues": 12,
     "confirmed": 12
   },
@@ -147,6 +147,22 @@
     "page": "hull-vs-leeds-in-barcelona.html",
     "venues": 6,
     "confirmed": 6
+  },
+  {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "tottenham-vs-brighton-in-new-york.html",
+    "venues": 5,
+    "confirmed": 4
   },
   {
     "match": "2026-12-29|Hull|Leeds",
@@ -195,23 +211,6 @@
     "competition": "Premier League",
     "city": "Los Angeles",
     "page": "tottenham-vs-brighton-in-los-angeles.html",
-    "venues": 4,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Tottenham|Brighton",
-    "home": "Tottenham",
-    "away": "Brighton",
-    "teams": [
-      "Tottenham",
-      "Brighton"
-    ],
-    "date": "2026-12-29",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "New York",
-    "page": "tottenham-vs-brighton-in-new-york.html",
     "venues": 4,
     "confirmed": 3,
     "noindex": true
@@ -671,8 +670,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "everton-vs-manchester-city-in-london.html",
-    "venues": 14,
-    "confirmed": 12
+    "venues": 15,
+    "confirmed": 13
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -1982,7 +1981,7 @@
     "city": "Nashville",
     "page": "fulham-vs-arsenal-in-nashville.html",
     "venues": 2,
-    "confirmed": 1,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -3926,7 +3925,7 @@
     "city": "Washington",
     "page": "leeds-vs-everton-in-washington.html",
     "venues": 2,
-    "confirmed": 0,
+    "confirmed": 1,
     "noindex": true
   },
   {

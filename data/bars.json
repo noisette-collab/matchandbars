@@ -10458,7 +10458,7 @@
     "isPena": true,
     "team": "Arsenal",
     "community": true,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-20|Arsenal|Manchester United"]
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-20|Arsenal|Manchester United", "2026-12-30|Fulham|Arsenal"]
   },
   {
     "id": "arsenal-serbia-old-town-gastro-bar-belgrade",
@@ -17494,15 +17494,15 @@
       "british pub"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "MUFC Pensacola, Manchester United supporters group in Pensacola. Watch parties at Sir Richard's Public House (@sirrichardspublichouse), with big screens and drink specials during the match. Arsenal vs Manchester United on Sun 20 Dec 2026, kick-off 10:30 AM (Pensacola time).",
-    "notesEs": "MUFC Pensacola, peña del Manchester United en Pensacola. Ven los partidos en Sir Richard's Public House (@sirrichardspublichouse), con pantallas grandes y ofertas de bebida durante el partido. Arsenal - Manchester United el domingo 20 de diciembre de 2026, inicio a las 10:30 (hora de Pensacola).",
+    "notes": "MUFC Pensacola, Manchester United supporters group in Pensacola. Watch parties at Sir Richard's Public House (@sirrichardspublichouse), with big screens and drink specials during the match. Manchester United vs Sunderland on Wed 30 Dec 2026, kick-off 1:30 PM (Pensacola time).",
+    "notesEs": "MUFC Pensacola, peña del Manchester United en Pensacola. Ven los partidos en Sir Richard's Public House (@sirrichardspublichouse), con pantallas grandes y ofertas de bebida durante el partido. Manchester United - Sunderland el miércoles 30 de diciembre de 2026, inicio a las 13:30 (hora de Pensacola).",
     "source": "Instagram @mufcpensacola",
     "instagram": "@mufcpensacola",
     "isPena": true,
     "team": "Manchester United",
     "community": false,
     "confirmedMatches": [
-      "2026-12-05|Manchester United|Coventry", "2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United"]
+      "2026-12-05|Manchester United|Coventry", "2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United", "2026-12-30|Manchester United|Sunderland"]
   },
   {
     "id": "boca-valencia-saints-scholars",
@@ -19454,7 +19454,7 @@
     "source": "Instagram @thecommonwealthpub",
     "instagram": "@thecommonwealthpub",
     "isPena": false,
-    "confirmedMatches": ["2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal"]
+    "confirmedMatches": ["2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City", "2026-12-30|Fulham|Arsenal", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Arsenal|Ipswich", "2027-01-02|Liverpool|Coventry", "2027-01-03|Chelsea|Newcastle", "2027-01-03|Manchester City|Tottenham"]
   },
   {
     "id": "liverpool-bend-commonwealth-pub",
@@ -19483,7 +19483,7 @@
     "isPena": true,
     "team": "Liverpool",
     "community": false,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-26|Hull|Liverpool"]
+    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-30|Aston Villa|Liverpool", "2027-01-02|Liverpool|Coventry"]
   },
   {
     "id": "grand-rapids-logans-alley",
@@ -21110,8 +21110,8 @@
       "british pub"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "British pub in Printers Alley, downtown Nashville, that shows Premier League matches (Arsenal vs Bournemouth on 13 Dec 2026, Arsenal vs Manchester United on 20 Dec 2026 with the Nashville Gooners). 21+.",
-    "notesEs": "Pub británico en Printers Alley, en el centro de Nashville, que pone partidos de la Premier League (el Arsenal - Bournemouth del 13 de diciembre y el Arsenal - Manchester United del 20 de diciembre de 2026 con los Nashville Gooners). Solo mayores de 21 años.",
+    "notes": "British pub in Printers Alley, downtown Nashville, that shows Premier League matches. The Nashville Gooners watch Arsenal here (Fulham vs Arsenal on 30 Dec 2026). 21+.",
+    "notesEs": "Pub británico en Printers Alley, en el centro de Nashville, que pone partidos de la Premier League. Los Nashville Gooners ven aquí al Arsenal (Fulham - Arsenal del 30 de diciembre de 2026). Solo mayores de 21 años.",
     "source": "Instagram flyer (Fleet Street Pub); OpenStreetMap",
     "isPena": false,
     "community": false,
@@ -21119,7 +21119,8 @@
     "venueName": "Fleet Street Pub",
     "instagram": "@fleetstreetpub",
     "confirmedMatches": [
-      "2026-12-20|Arsenal|Manchester United"
+      "2026-12-20|Arsenal|Manchester United",
+      "2026-12-30|Fulham|Arsenal"
     ]
   },
   {
@@ -22104,6 +22105,31 @@
     "isPena": true,
     "team": "Tottenham",
     "community": true
+  },
+  {
+    "id": "spurs-new-york-flannerys",
+    "name": "New York Spurs (Flannery's Bar)",
+    "venue": "new-york-flannerys",
+    "venueName": "Flannery's Bar",
+    "city": "New York",
+    "zone": "West Village",
+    "barrio": "West Village",
+    "address": "205 W 14th St, New York, NY 10011",
+    "sports": ["football"],
+    "lat": 40.7388621,
+    "lng": -73.9999234,
+    "maps": "https://maps.google.com/?q=Flannery's+Bar+205+W+14th+St+New+York+NY+10011",
+    "phone": "+1 212-229-2122",
+    "instagram": "@nyspurs",
+    "tags": ["football", "peña", "fan club", "tottenham"],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "New York Spurs, Tottenham Hotspur supporters club listed by the club. They meet at Flannery's Bar, a neighborhood pub on West 14th Street at the corner of 7th Avenue.",
+    "notesEs": "New York Spurs, peña del Tottenham Hotspur incluida en la lista del club. Se reúnen en Flannery's Bar, un pub de barrio en West 14th Street, esquina con la 7.ª Avenida.",
+    "source": "Instagram (@nyspurs, @flannerys_bar); tottenhamhotspur.com supporters clubs; premierleague.com bar finder; OpenStreetMap",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Tottenham|Brighton"]
   },
   {
     "id": "arsenal-pikes-peak-gooners-urban-animal",
@@ -33999,12 +34025,12 @@
       "british pub"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "Full-service British-style bar by Bayou Texar, open since 1966, daily 11 AM to 3 AM. Home of MUFC Pensacola: Arsenal vs Manchester United on Sun 20 Dec 2026, kick-off 10:30 AM (Pensacola time), with drink specials.",
-    "notesEs": "Bar de estilo británico junto al Bayou Texar, abierto desde 1966, todos los días de 11:00 a 3:00. Sede de MUFC Pensacola: Arsenal - Manchester United el domingo 20 de diciembre de 2026, inicio a las 10:30 (hora de Pensacola), con ofertas de bebida.",
+    "notes": "Full-service British-style bar by Bayou Texar, open since 1966, daily 11 AM to 3 AM. Home of MUFC Pensacola: Manchester United vs Sunderland on Wed 30 Dec 2026, kick-off 1:30 PM (Pensacola time), with drink specials.",
+    "notesEs": "Bar de estilo británico junto al Bayou Texar, abierto desde 1966, todos los días de 11:00 a 3:00. Sede de MUFC Pensacola: Manchester United - Sunderland el miércoles 30 de diciembre de 2026, inicio a las 13:30 (hora de Pensacola), con ofertas de bebida.",
     "source": "Instagram @sirrichardspublichouse, @mufcpensacola",
     "isPena": false,
     "confirmedMatches": [
-      "2026-12-20|Arsenal|Manchester United"
+      "2026-12-20|Arsenal|Manchester United", "2026-12-30|Manchester United|Sunderland"
     ]
   },
   {
@@ -35227,7 +35253,8 @@
     "isPena": false,
     "community": false,
     "confirmedMatches": [
-      "2026-12-27|Kansas City Chiefs|San Francisco 49ers"
+      "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+      "2027-01-03|San Francisco 49ers|Philadelphia Eagles"
     ]
   },
   {
@@ -35252,14 +35279,15 @@
       "49ers"
     ],
     "bestFor": "49ers games",
-    "notes": "951 Faithfuls, San Francisco 49ers fan club in Hemet (Niner Empire). Next watch party at Shooters: 49ers at Chiefs on Sun 27 Dec 2026, hosted by DJ D Garcia.",
-    "notesEs": "951 Faithfuls, peña de los San Francisco 49ers en Hemet (Niner Empire). Próxima quedada en Shooters: Chiefs - 49ers el domingo 27 de diciembre de 2026, con DJ D Garcia.",
+    "notes": "951 Faithfuls, San Francisco 49ers fan club in Hemet (Niner Empire). Next watch party at Shooters: 49ers vs Eagles on Sun 3 Jan 2027, 1:25 PM (local time), with DJ D Garcia.",
+    "notesEs": "951 Faithfuls, peña de los San Francisco 49ers en Hemet (Niner Empire). Próxima quedada en Shooters: 49ers - Eagles el domingo 3 de enero de 2027 a las 13:25 (hora local), con DJ D Garcia.",
     "source": "Instagram @951.faithfuls",
     "isPena": true,
     "team": "San Francisco 49ers",
     "community": false,
     "confirmedMatches": [
-      "2026-12-27|Kansas City Chiefs|San Francisco 49ers"
+      "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
+      "2027-01-03|San Francisco 49ers|Philadelphia Eagles"
     ]
   },
   {
@@ -35824,6 +35852,10 @@
     "bestFor": "Football",
     "notes": "Irish pub by Ealing Common that shows live football.",
     "notesEs": "Pub irlandés junto a Ealing Common que pone fútbol en directo.",
+    "confirmedMatches": [
+      "2026-12-29|Tottenham|Brighton",
+      "2026-12-29|Everton|Manchester City"
+    ],
     "source": "Instagram @jonos.ealing; OpenStreetMap",
     "isPena": false,
     "community": false
@@ -36406,14 +36438,15 @@
       "fan club"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Nashville Gooners, Arsenal supporters club. Watch party at Fleet Street Pub (21+): Arsenal vs Manchester United on Sun 20 Dec 2026, 10:30 AM (Nashville time).",
-    "notesEs": "Nashville Gooners, peña del Arsenal. Watch party en Fleet Street Pub (solo mayores de 21): Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 10:30 (hora de Nashville).",
+    "notes": "Nashville Gooners, Arsenal supporters club. Watch parties at Fleet Street Pub (21+). Next: Fulham vs Arsenal on Wed 30 Dec 2026, 1:30 PM (Nashville time).",
+    "notesEs": "Nashville Gooners, peña del Arsenal. Ven los partidos en Fleet Street Pub (solo mayores de 21). Próximo: Fulham - Arsenal el miércoles 30 de diciembre de 2026 a las 13:30 (hora de Nashville).",
     "source": "Instagram @nashgooners",
     "isPena": true,
     "team": "Arsenal",
     "community": false,
     "confirmedMatches": [
-      "2026-12-20|Arsenal|Manchester United"
+      "2026-12-20|Arsenal|Manchester United",
+      "2026-12-30|Fulham|Arsenal"
     ]
   },
   {
@@ -50692,7 +50725,7 @@
     "lng": -77.023705,
     "maps": "https://maps.google.com/?q=TallBoy+1239+9th+St+NW+Washington+DC",
     "phone": "+1 202-465-4822",
-    "instagram": "@tallboybar",
+    "instagram": "@luscdc",
     "web": "https://www.tallboybar.com",
     "tags": [
       "football",
@@ -50701,12 +50734,13 @@
       "leeds united"
     ],
     "bestFor": "Leeds United matches",
-    "notes": "TallBoy is the Leeds United bar for the DMV area (DC, Maryland and Virginia). Neighborhood bar in Shaw with food and indoor and outdoor seating.",
-    "notesEs": "TallBoy es el bar del Leeds United en la zona DMV (Washington, Maryland y Virginia). Bar de barrio en Shaw, con cocina, interior y terraza.",
-    "source": "Instagram @tallboybar; tallboybar.com; OpenStreetMap",
+    "notes": "TallBoy is the Leeds United bar for the DMV area (DC, Maryland and Virginia) and home of the Leeds United DC supporters club. Premier League: Hull City vs Leeds United on Tue 29 Dec 2026, 2:30 PM, and Leeds United vs Everton on Fri 1 Jan 2027, 3:00 PM (Washington time). Neighborhood bar in Shaw with food and indoor and outdoor seating.",
+    "notesEs": "TallBoy es el bar del Leeds United en la zona DMV (Washington, Maryland y Virginia) y la sede de la peña Leeds United DC. Premier League: Hull City - Leeds United el martes 29 de diciembre de 2026 a las 14:30 y Leeds United - Everton el viernes 1 de enero de 2027 a las 15:00 (hora de Washington). Bar de barrio en Shaw, con cocina, interior y terraza.",
+    "source": "Instagram @luscdc and @tallboybar; tallboybar.com; OpenStreetMap",
     "isPena": true,
     "team": "Leeds United",
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds", "2027-01-01|Leeds|Everton"]
   },
   {
     "id": "warsaw-nines",
