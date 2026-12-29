@@ -13672,8 +13672,10 @@
   {
     "id": "lfc-la",
     "name": "OLSC Los Angeles (The Irish Times)",
+    "venue": "la-the-irish-times",
+    "venueName": "The Irish Times",
     "city": "Los Angeles",
-    "zone": "Central",
+    "zone": "Palms",
     "address": "3267 Motor Ave, Los Angeles, CA 90034 (The Irish Times)",
     "sports": [
       "football"
@@ -13683,15 +13685,16 @@
     "maps": "https://maps.google.com/?q=3267+Motor+Ave,+Los+Angeles,+CA+90034",
     "isPena": true,
     "team": "Liverpool",
-    "notes": "Official OLSC Los Angeles.",
-    "notesEs": "OLSC Los Angeles oficial.",
-    "source": "Official OLSC",
+    "instagram": "@thelfcla",
+    "notes": "LFC LA, the official Liverpool supporters club in Los Angeles. They watch the matches at The Irish Times, in Palms.",
+    "notesEs": "LFC LA, peña oficial del Liverpool en Los Ángeles. Ven los partidos en The Irish Times, en Palms.",
+    "source": "Official OLSC; Instagram @thelfcla",
     "tags": [
       "football",
       "liverpool",
       "peña"
     ],
-  "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds"]
+  "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-30|Aston Villa|Liverpool"]
   },
   {
     "id": "lfc-houston",
@@ -18076,14 +18079,14 @@
       "fan club"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "MUFC Birmingham, Manchester United supporters club in Birmingham, Alabama. Premier League: Arsenal vs Manchester United on Sun 20 Dec 2026, 10:30 AM (Birmingham time), at Crestwood Tavern.",
-    "notesEs": "MUFC Birmingham, peña del Manchester United en Birmingham (Alabama). Premier League: Arsenal - Manchester United el domingo 20 de diciembre de 2026 a las 10:30 (hora de Birmingham), en Crestwood Tavern.",
+    "notes": "MUFC Birmingham, Manchester United supporters club in Birmingham, Alabama. Premier League: Manchester United vs Sunderland on Wed 30 Dec 2026, 1:30 PM (Birmingham time), at Crestwood Tavern.",
+    "notesEs": "MUFC Birmingham, peña del Manchester United en Birmingham (Alabama). Premier League: Manchester United - Sunderland el miércoles 30 de diciembre de 2026 a las 13:30 (hora de Birmingham), en Crestwood Tavern.",
     "source": "Instagram @mufcbham",
     "instagram": "@mufcbham",
     "isPena": true,
     "team": "Manchester United",
     "community": false,
-    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United"]
+    "confirmedMatches": ["2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United", "2026-12-30|Manchester United|Sunderland"]
   },
   {
     "id": "tottenham-birmingham-al-harrington",
@@ -80155,5 +80158,38 @@
     "team": "Newcastle",
     "community": false,
     "confirmedMatches": ["2026-12-30|Newcastle|Nottingham Forest"]
+  },
+  {
+    "id": "la-the-irish-times",
+    "name": "The Irish Times",
+    "venue": "la-the-irish-times",
+    "venueName": "The Irish Times",
+    "city": "Los Angeles",
+    "zone": "Palms",
+    "address": "The Irish Times, 3267 Motor Ave, Los Angeles, CA 90034",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 34.029541,
+    "lng": -118.411063,
+    "maps": "https://maps.google.com/?q=The+Irish+Times+3267+Motor+Ave+Los+Angeles",
+    "phone": "+1 310-559-9648",
+    "instagram": "@theirishtimesla",
+    "web": "https://www.irishtimesla.com",
+    "tags": [
+      "football",
+      "nfl",
+      "irish pub"
+    ],
+    "bestFor": "Liverpool matches and Chicago Bears games",
+    "notes": "Irish pub and restaurant in Palms, open every day from 11 AM to 2 AM and earlier for games. Home of LFC LA, the official Liverpool supporters club, and a Chicago Bears bar. Trivia on Tuesdays and Thursdays at 9 PM.",
+    "notesEs": "Pub y restaurante irlandés en Palms, abierto cada día de 11:00 a 2:00 y antes si hay partido. Es la sede de LFC LA, la peña oficial del Liverpool, y también es bar de los Chicago Bears. Trivial los martes y jueves a las 21:00.",
+    "source": "Instagram @theirishtimesla and @thelfcla; irishtimesla.com; timeout.com",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-30|Aston Villa|Liverpool"
+    ]
   }
 ]
