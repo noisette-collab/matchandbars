@@ -472,6 +472,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-29|Hull|Leeds",
+    "home": "Hull",
+    "away": "Leeds",
+    "teams": [
+      "Hull",
+      "Leeds United"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Vancouver",
+    "page": "hull-vs-leeds-in-vancouver.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
     "match": "2026-12-29|Tottenham|Brighton",
     "home": "Tottenham",
     "away": "Brighton",
@@ -1327,8 +1344,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "fulham-vs-arsenal-in-london.html",
-    "venues": 17,
-    "confirmed": 12
+    "venues": 18,
+    "confirmed": 13
   },
   {
     "match": "2026-12-30|Coventry|Brentford",
@@ -3532,6 +3549,23 @@
     "date": "2027-01-01",
     "time": "20:00",
     "competition": "Premier League",
+    "city": "Boston",
+    "page": "leeds-vs-everton-in-boston.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
     "city": "Bristol",
     "page": "leeds-vs-everton-in-bristol.html",
     "venues": 2,
@@ -3842,6 +3876,23 @@
     "page": "leeds-vs-everton-in-toulouse.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Vancouver",
+    "page": "leeds-vs-everton-in-vancouver.html",
+    "venues": 2,
+    "confirmed": 0,
     "noindex": true
   },
   {
@@ -4195,6 +4246,22 @@
     "confirmed": 5
   },
   {
+    "match": "2027-01-02|Arsenal|Ipswich",
+    "home": "Arsenal",
+    "away": "Ipswich",
+    "teams": [
+      "Arsenal",
+      "Ipswich"
+    ],
+    "date": "2027-01-02",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "arsenal-vs-ipswich-in-london.html",
+    "venues": 6,
+    "confirmed": 1
+  },
+  {
     "match": "2027-01-02|Liverpool|Coventry",
     "home": "Liverpool",
     "away": "Coventry",
@@ -4209,22 +4276,6 @@
     "page": "liverpool-vs-coventry-in-barcelona.html",
     "venues": 6,
     "confirmed": 5
-  },
-  {
-    "match": "2027-01-02|Arsenal|Ipswich",
-    "home": "Arsenal",
-    "away": "Ipswich",
-    "teams": [
-      "Arsenal",
-      "Ipswich"
-    ],
-    "date": "2027-01-02",
-    "time": "15:00",
-    "competition": "Premier League",
-    "city": "London",
-    "page": "arsenal-vs-ipswich-in-london.html",
-    "venues": 5,
-    "confirmed": 0
   },
   {
     "match": "2027-01-02|Liverpool|Coventry",
