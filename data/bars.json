@@ -12868,7 +12868,7 @@
   },
   {
     "id": "leeds-shamrock-vancouver",
-    "name": "Shamrock Storehouse",
+    "name": "Leeds United Vancouver (Shamrock Storehouse Denman)",
     "city": "Vancouver",
     "zone": "Canada",
     "address": "1184 Denman St #102, Vancouver, BC V6G 2M9, Canada",
@@ -12885,14 +12885,44 @@
       "leeds"
     ],
     "bestFor": "Leeds United matches",
-    "notes": "Leeds United supporters club in Vancouver. Confirm fixture with the venue.",
-    "notesEs": "Peña del Leeds United en Vancouver. Confirma el partido con el local.",
-    "source": "Match & Bars supporters clubs",
+    "notes": "Leeds United Vancouver, Leeds United supporters club. Meets at Shamrock Storehouse (@shamrockstorehouse). Hull City vs Leeds United on Tue 29 Dec 2026 is at the Stadium location, 837 Beatty St, not on Denman Street.",
+    "notesEs": "Leeds United Vancouver, peña del Leeds United. Se reúne en Shamrock Storehouse (@shamrockstorehouse). El Hull City - Leeds United del martes 29 de diciembre de 2026 se ve en el local Stadium, 837 Beatty St, no en el de Denman Street.",
+    "source": "Instagram @leedsunitedvancouver",
     "isPena": true,
     "team": "Leeds United",
     "community": true,
-    "instagram": "@shamrockstorehouse",
+    "instagram": "@leedsunitedvancouver",
     "confirmedMatches": ["2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham"]
+  },
+  {
+    "id": "leeds-vancouver-shamrock-stadium",
+    "name": "Leeds United Vancouver (Shamrock Storehouse Stadium)",
+    "city": "Vancouver",
+    "zone": "Stadium District",
+    "address": "837 Beatty St, Vancouver, BC V6B 2M6 (Shamrock Storehouse, Stadium location)",
+    "sports": [
+      "football"
+    ],
+    "lat": 49.27731,
+    "lng": -123.11484,
+    "maps": "https://maps.google.com/?q=Shamrock+Storehouse+837+Beatty+St+Vancouver",
+    "instagram": "@leedsunitedvancouver",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "leeds"
+    ],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United Vancouver, Leeds United supporters club. Watch party at the Stadium location of Shamrock Storehouse (@shamrockstorehouse), across from BC Place: Hull City vs Leeds United on Tue 29 Dec 2026, 12:30 PM (Vancouver time).",
+    "notesEs": "Leeds United Vancouver, peña del Leeds United. Quedada en el local Stadium de Shamrock Storehouse (@shamrockstorehouse), frente al BC Place: Hull City - Leeds United el martes 29 de diciembre de 2026 a las 12:30 (hora de Vancouver).",
+    "source": "Instagram @leedsunitedvancouver; shamrockstorehouse.com; OpenStreetMap",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-29|Hull|Leeds"
+    ]
   },
   {
     "id": "madrid-paterna",
