@@ -2745,10 +2745,11 @@
   "notes": "Official meeting point of Leeds United Bay Area. Shared venue with other supporter groups (Chelsea, Barcelona, etc.).",
   "notesEs": "Punto de encuentro oficial de Leeds United Bay Area. Local compartido con otras peñas (Chelsea, Barcelona, etc.).",
   "source": "Match & Bars supporters clubs",
+  "instagram": "@lufcbayarea",
   "isPena": true,
   "team": "Leeds United",
   "community": true,
-  "confirmedMatches": ["2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham"]
+  "confirmedMatches": ["2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham", "2026-12-29|Hull|Leeds"]
 },
   {
   "id": "arsenal-chicago-globe",
@@ -35904,7 +35905,8 @@
     "notesEs": "Pub de Barnsbury con deporte en directo (fútbol y NFL) y música en directo.",
     "source": "Instagram @hemingfordarms; OpenStreetMap",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Fulham|Arsenal", "2027-01-02|Arsenal|Ipswich"]
   },
   {
     "id": "lon-college-arms-whelans",
@@ -40302,6 +40304,27 @@
     "team": "Barcelona",
     "community": false,
     "confirmedMatches": ["2027-01-02|Espanyol|Barcelona"]
+  },
+  {
+    "id": "leeds-boston-faces-brewing",
+    "name": "Leeds United Boston (Faces Brewing Co.)",
+    "city": "Boston",
+    "zone": "Malden Centre, Malden",
+    "address": "Faces Brewing Co., 50 Pleasant St, Malden, MA 02148",
+    "sports": ["football"],
+    "lat": 42.4265326,
+    "lng": -71.0686213,
+    "maps": "https://maps.google.com/?q=Faces+Brewing+Co+50+Pleasant+St+Malden+MA",
+    "instagram": "@lufc_boston",
+    "tags": ["football", "peña", "fan club", "leeds"],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United supporters club in the Boston area, listed by the club. Watch party at Faces Brewing Co. in Malden for Hull City vs Leeds United on Tue 29 Dec 2026, 2:30 PM (Eastern time).",
+    "notesEs": "Peña del Leeds United en la zona de Boston, incluida en la lista del club. Quedada en Faces Brewing Co., en Malden, para el Hull City - Leeds United del martes 29 de diciembre de 2026 a las 14:30 (hora del este).",
+    "source": "Instagram @lufc_boston; leedsunited.com supporters groups; OpenStreetMap",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds"]
   },
   {
     "id": "san-jose-tiki-pete",
