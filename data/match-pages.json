@@ -85,22 +85,6 @@
     "noindex": true
   },
   {
-    "match": "2026-12-29|Hull|Leeds",
-    "home": "Hull",
-    "away": "Leeds",
-    "teams": [
-      "Hull",
-      "Leeds United"
-    ],
-    "date": "2026-12-29",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "London",
-    "page": "hull-vs-leeds-in-london.html",
-    "venues": 12,
-    "confirmed": 12
-  },
-  {
     "match": "2026-12-29|Tottenham|Brighton",
     "home": "Tottenham",
     "away": "Brighton",
@@ -113,6 +97,22 @@
     "competition": "Premier League",
     "city": "London",
     "page": "tottenham-vs-brighton-in-london.html",
+    "venues": 13,
+    "confirmed": 13
+  },
+  {
+    "match": "2026-12-29|Hull|Leeds",
+    "home": "Hull",
+    "away": "Leeds",
+    "teams": [
+      "Hull",
+      "Leeds United"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "hull-vs-leeds-in-london.html",
     "venues": 12,
     "confirmed": 12
   },
@@ -670,8 +670,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "everton-vs-manchester-city-in-london.html",
-    "venues": 14,
-    "confirmed": 12
+    "venues": 15,
+    "confirmed": 13
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
