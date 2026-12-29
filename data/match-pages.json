@@ -149,6 +149,22 @@
     "confirmed": 6
   },
   {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "tottenham-vs-brighton-in-new-york.html",
+    "venues": 5,
+    "confirmed": 4
+  },
+  {
     "match": "2026-12-29|Hull|Leeds",
     "home": "Hull",
     "away": "Leeds",
@@ -195,23 +211,6 @@
     "competition": "Premier League",
     "city": "Los Angeles",
     "page": "tottenham-vs-brighton-in-los-angeles.html",
-    "venues": 4,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Tottenham|Brighton",
-    "home": "Tottenham",
-    "away": "Brighton",
-    "teams": [
-      "Tottenham",
-      "Brighton"
-    ],
-    "date": "2026-12-29",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "New York",
-    "page": "tottenham-vs-brighton-in-new-york.html",
     "venues": 4,
     "confirmed": 3,
     "noindex": true
