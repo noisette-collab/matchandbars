@@ -46654,6 +46654,26 @@
     "community": false
   },
   {
+    "id": "barcelona-cinemateca",
+    "name": "Cinemateca",
+    "city": "Barcelona",
+    "zone": "Eixample",
+    "barrio": "la Dreta de l'Eixample",
+    "address": "Carrer de Pau Claris 120, 08009 Barcelona",
+    "sports": ["football"],
+    "lat": 41.3923555,
+    "lng": 2.1678143,
+    "maps": "https://maps.google.com/?q=Cinemateca+Carrer+de+Pau+Claris+120+Barcelona",
+    "phone": "+34 934 883 130",
+    "tags": ["football", "sports bar"],
+    "bestFor": "La Liga matches",
+    "notes": "Small bar on Carrer de Pau Claris, near Consell de Cent, with two medium-sized screens. Shows La Liga on Movistar.",
+    "notesEs": "Bar pequeño en la calle Pau Claris, cerca de Consell de Cent, con dos pantallas medianas. Pone LaLiga con Movistar.",
+    "source": "Visited by Match & Bars (December 2026); guia.barcelona.cat; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
     "id": "cdmx-wingstop-parques-polanco",
     "name": "Wingstop Parques Polanco",
     "venue": "cdmx-wingstop-parques-polanco",
