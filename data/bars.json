@@ -40304,6 +40304,27 @@
     "confirmedMatches": ["2027-01-02|Espanyol|Barcelona"]
   },
   {
+    "id": "leeds-boston-faces-brewing",
+    "name": "Leeds United Boston (Faces Brewing Co.)",
+    "city": "Boston",
+    "zone": "Malden Centre, Malden",
+    "address": "Faces Brewing Co., 50 Pleasant St, Malden, MA 02148",
+    "sports": ["football"],
+    "lat": 42.4265326,
+    "lng": -71.0686213,
+    "maps": "https://maps.google.com/?q=Faces+Brewing+Co+50+Pleasant+St+Malden+MA",
+    "instagram": "@lufc_boston",
+    "tags": ["football", "peña", "fan club", "leeds"],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United supporters club in the Boston area, listed by the club. Watch party at Faces Brewing Co. in Malden for Hull City vs Leeds United on Tue 29 Dec 2026, 2:30 PM (Eastern time).",
+    "notesEs": "Peña del Leeds United en la zona de Boston, incluida en la lista del club. Quedada en Faces Brewing Co., en Malden, para el Hull City - Leeds United del martes 29 de diciembre de 2026 a las 14:30 (hora del este).",
+    "source": "Instagram @lufc_boston; leedsunited.com supporters groups; OpenStreetMap",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds"]
+  },
+  {
     "id": "san-jose-tiki-pete",
     "name": "Tiki Pete",
     "city": "San Jose",
