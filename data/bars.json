@@ -40336,6 +40336,28 @@
     "confirmedMatches": ["2027-01-02|Espanyol|Barcelona"]
   },
   {
+    "id": "leeds-charlotte-hermanita",
+    "name": "Leeds United Charlotte (Hermanita)",
+    "venue": "charlotte-hermanita",
+    "venueName": "Hermanita",
+    "city": "Charlotte",
+    "zone": "Plaza Midwood",
+    "address": "1705 Central Ave, Charlotte, NC 28205 (Hermanita, inside El Malo Tacos)",
+    "sports": ["football"],
+    "lat": 35.2206035,
+    "lng": -80.8100252,
+    "maps": "https://maps.google.com/?q=Hermanita+El+Malo+Tacos+1705+Central+Ave+Charlotte+NC+28205",
+    "instagram": "@lufc_charlotte",
+    "tags": ["football", "peña", "fan club", "leeds"],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United supporters club in Charlotte, listed by the club. They meet at Hermanita, the bar hidden inside El Malo Tacos in Plaza Midwood: go in through the striped door inside the restaurant.",
+    "notesEs": "Peña del Leeds United en Charlotte, incluida en la lista del club. Se reúnen en Hermanita, el bar escondido dentro de El Malo Tacos, en Plaza Midwood: se entra por la puerta de rayas del restaurante.",
+    "source": "luamericas.com/charlotte; leedsunited.com supporters groups; Instagram @lufc_charlotte; elmalotacos.com; OpenStreetMap",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false
+  },
+  {
     "id": "leeds-boston-faces-brewing",
     "name": "Leeds United Boston (Faces Brewing Co.)",
     "city": "Boston",
