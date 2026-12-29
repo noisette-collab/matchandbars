@@ -80036,5 +80036,29 @@
     "team": "Leeds United",
     "community": false,
     "confirmedMatches": ["2026-12-29|Hull|Leeds"]
+  },
+  {
+    "id": "newcastle-orlando-the-hideaway",
+    "name": "NUFC Orlando (The Hideaway)",
+    "venue": "orlando-the-hideaway",
+    "venueName": "The Hideaway",
+    "city": "Orlando",
+    "zone": "Lake Formosa",
+    "address": "523 Virginia Dr, Orlando, FL 32803",
+    "sports": ["football"],
+    "lat": 28.564143,
+    "lng": -81.370535,
+    "maps": "https://maps.google.com/?q=The+Hideaway+523+Virginia+Dr+Orlando+FL+32803",
+    "phone": "+1 407-898-5892",
+    "instagram": "@nufc_orlando",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Newcastle United matches",
+    "notes": "NUFC Orlando, official Newcastle United supporters club, watches matches at The Hideaway. Newcastle vs Nottingham Forest on Wed 30 Dec 2026, 2:30 PM (Orlando time).",
+    "notesEs": "NUFC Orlando, peña oficial del Newcastle United, ve los partidos en The Hideaway. Newcastle - Nottingham Forest el miércoles 30 de diciembre de 2026 a las 14:30 (hora de Orlando).",
+    "source": "Instagram @nufc_orlando; newcastleunited.com (official supporters clubs); OpenStreetMap",
+    "isPena": true,
+    "team": "Newcastle",
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Newcastle|Nottingham Forest"]
   }
 ]
