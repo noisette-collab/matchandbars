@@ -247,6 +247,13 @@
   },
   {
     "team": "Real Madrid",
+    "city": "Las Vegas",
+    "page": "realmadrid-in-las-vegas.html",
+    "clubs": 2,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
     "city": "Los Angeles",
     "page": "realmadrid-in-los-angeles.html",
     "clubs": 2
@@ -1112,13 +1119,6 @@
     "team": "Real Madrid",
     "city": "Charlotte",
     "page": "realmadrid-in-charlotte.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Real Madrid",
-    "city": "Las Vegas",
-    "page": "realmadrid-in-las-vegas.html",
     "clubs": 1,
     "noindex": true
   },

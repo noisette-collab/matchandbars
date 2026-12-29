@@ -16916,8 +16916,8 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club. Watch parties at General Admission (UnCommons, southwest Las Vegas). Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 12:00 PM kick-off (Las Vegas time). Copa del Rey round of 32: Real Ávila vs Real Madrid on Thu 17 Dec 2026, 12:00 PM (Las Vegas time).",
-    "notesEs": "Peña Madridista of Las Vegas, peña del Real Madrid. Ven los partidos en General Admission (UnCommons, suroeste de Las Vegas). Champions League: Arsenal - Real Madrid el miércoles 9 de diciembre de 2026 a las 12:00 (hora de Las Vegas). Dieciseisavos de la Copa del Rey: Real Ávila - Real Madrid el jueves 17 de diciembre de 2026 a las 12:00 (hora de Las Vegas).",
+    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club founded in 2022. Watch parties at General Admission (UnCommons, southwest Las Vegas) and at Blondies, on the Strip; check Instagram @madridismo_lasvegas for the venue of each match.",
+    "notesEs": "Peña Madridista of Las Vegas, peña del Real Madrid fundada en 2022. Ven los partidos en General Admission (UnCommons, suroeste de Las Vegas) y en Blondies, en el Strip; consulta en Instagram @madridismo_lasvegas el local de cada partido.",
     "source": "Instagram @madridismo_lasvegas",
     "instagram": "@madridismo_lasvegas",
     "isPena": true,
@@ -80395,6 +80395,68 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-30|Aston Villa|Liverpool"
+    ]
+  },
+  {
+    "id": "las-vegas-blondies-sports-bar",
+    "name": "Blondies Sports Bar & Grill",
+    "venue": "las-vegas-blondies-sports-bar",
+    "venueName": "Blondies Sports Bar & Grill",
+    "city": "Las Vegas",
+    "zone": "The Strip (Miracle Mile Shops)",
+    "address": "3663 S Las Vegas Blvd, Suite 183, Las Vegas, NV 89109 (Miracle Mile Shops, Planet Hollywood)",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.110328,
+    "lng": -115.16949,
+    "maps": "https://maps.google.com/?q=Blondies+Sports+Bar+%26+Grill+3663+S+Las+Vegas+Blvd+Las+Vegas",
+    "phone": "+1 702-737-0444",
+    "instagram": "@blondiessportsbar",
+    "web": "https://blondieslasvegas.com",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Football on big screens",
+    "notes": "Sports bar inside the Miracle Mile Shops at Planet Hollywood, on the Strip, with over 60 screens. Opens every day at 7 AM.",
+    "notesEs": "Bar deportivo dentro de las Miracle Mile Shops de Planet Hollywood, en el Strip, con más de 60 pantallas. Abre cada día a las 7:00.",
+    "source": "blondieslasvegas.com; premierleague.com (USA bar finder); Wanderlog (Google Maps pin)",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|Real Madrid|Getafe"
+    ]
+  },
+  {
+    "id": "realmadrid-lasvegas-blondies",
+    "name": "Peña Madridista of Las Vegas (Blondies)",
+    "venue": "las-vegas-blondies-sports-bar",
+    "venueName": "Blondies Sports Bar & Grill",
+    "city": "Las Vegas",
+    "zone": "The Strip (Miracle Mile Shops)",
+    "address": "3663 S Las Vegas Blvd, Suite 183, Las Vegas, NV 89109 (Miracle Mile Shops, Planet Hollywood)",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.110328,
+    "lng": -115.16949,
+    "maps": "https://maps.google.com/?q=Blondies+Sports+Bar+%26+Grill+3663+S+Las+Vegas+Blvd+Las+Vegas",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club founded in 2022. Watch parties at Blondies, on the Strip, and at General Admission (UnCommons, southwest Las Vegas); check Instagram @madridismo_lasvegas for the venue of each match.",
+    "notesEs": "Peña Madridista of Las Vegas, peña del Real Madrid fundada en 2022. Ven los partidos en Blondies, en el Strip, y en General Admission (UnCommons, suroeste de Las Vegas); consulta en Instagram @madridismo_lasvegas el local de cada partido.",
+    "source": "Instagram @madridismo_lasvegas; laliga.com",
+    "instagram": "@madridismo_lasvegas",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|Real Madrid|Getafe"
     ]
   }
 ]
