@@ -10458,7 +10458,7 @@
     "isPena": true,
     "team": "Arsenal",
     "community": true,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-20|Arsenal|Manchester United"]
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-20|Arsenal|Manchester United", "2026-12-30|Fulham|Arsenal"]
   },
   {
     "id": "arsenal-serbia-old-town-gastro-bar-belgrade",
@@ -17494,15 +17494,15 @@
       "british pub"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "MUFC Pensacola, Manchester United supporters group in Pensacola. Watch parties at Sir Richard's Public House (@sirrichardspublichouse), with big screens and drink specials during the match. Arsenal vs Manchester United on Sun 20 Dec 2026, kick-off 10:30 AM (Pensacola time).",
-    "notesEs": "MUFC Pensacola, peña del Manchester United en Pensacola. Ven los partidos en Sir Richard's Public House (@sirrichardspublichouse), con pantallas grandes y ofertas de bebida durante el partido. Arsenal - Manchester United el domingo 20 de diciembre de 2026, inicio a las 10:30 (hora de Pensacola).",
+    "notes": "MUFC Pensacola, Manchester United supporters group in Pensacola. Watch parties at Sir Richard's Public House (@sirrichardspublichouse), with big screens and drink specials during the match. Manchester United vs Sunderland on Wed 30 Dec 2026, kick-off 1:30 PM (Pensacola time).",
+    "notesEs": "MUFC Pensacola, peña del Manchester United en Pensacola. Ven los partidos en Sir Richard's Public House (@sirrichardspublichouse), con pantallas grandes y ofertas de bebida durante el partido. Manchester United - Sunderland el miércoles 30 de diciembre de 2026, inicio a las 13:30 (hora de Pensacola).",
     "source": "Instagram @mufcpensacola",
     "instagram": "@mufcpensacola",
     "isPena": true,
     "team": "Manchester United",
     "community": false,
     "confirmedMatches": [
-      "2026-12-05|Manchester United|Coventry", "2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United"]
+      "2026-12-05|Manchester United|Coventry", "2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United", "2026-12-30|Manchester United|Sunderland"]
   },
   {
     "id": "boca-valencia-saints-scholars",
@@ -19454,7 +19454,7 @@
     "source": "Instagram @thecommonwealthpub",
     "instagram": "@thecommonwealthpub",
     "isPena": false,
-    "confirmedMatches": ["2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal"]
+    "confirmedMatches": ["2026-12-26|Tottenham|Bournemouth", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City", "2026-12-30|Fulham|Arsenal", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Arsenal|Ipswich", "2027-01-02|Liverpool|Coventry", "2027-01-03|Chelsea|Newcastle", "2027-01-03|Manchester City|Tottenham"]
   },
   {
     "id": "liverpool-bend-commonwealth-pub",
@@ -19483,7 +19483,7 @@
     "isPena": true,
     "team": "Liverpool",
     "community": false,
-    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-26|Hull|Liverpool"]
+    "confirmedMatches": ["2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-30|Aston Villa|Liverpool", "2027-01-02|Liverpool|Coventry"]
   },
   {
     "id": "grand-rapids-logans-alley",
@@ -22105,6 +22105,31 @@
     "isPena": true,
     "team": "Tottenham",
     "community": true
+  },
+  {
+    "id": "spurs-new-york-flannerys",
+    "name": "New York Spurs (Flannery's Bar)",
+    "venue": "new-york-flannerys",
+    "venueName": "Flannery's Bar",
+    "city": "New York",
+    "zone": "West Village",
+    "barrio": "West Village",
+    "address": "205 W 14th St, New York, NY 10011",
+    "sports": ["football"],
+    "lat": 40.7388621,
+    "lng": -73.9999234,
+    "maps": "https://maps.google.com/?q=Flannery's+Bar+205+W+14th+St+New+York+NY+10011",
+    "phone": "+1 212-229-2122",
+    "instagram": "@nyspurs",
+    "tags": ["football", "peña", "fan club", "tottenham"],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "New York Spurs, Tottenham Hotspur supporters club listed by the club. They meet at Flannery's Bar, a neighborhood pub on West 14th Street at the corner of 7th Avenue.",
+    "notesEs": "New York Spurs, peña del Tottenham Hotspur incluida en la lista del club. Se reúnen en Flannery's Bar, un pub de barrio en West 14th Street, esquina con la 7.ª Avenida.",
+    "source": "Instagram (@nyspurs, @flannerys_bar); tottenhamhotspur.com supporters clubs; premierleague.com bar finder; OpenStreetMap",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Tottenham|Brighton"]
   },
   {
     "id": "arsenal-pikes-peak-gooners-urban-animal",
@@ -34000,12 +34025,12 @@
       "british pub"
     ],
     "bestFor": "Manchester United matches",
-    "notes": "Full-service British-style bar by Bayou Texar, open since 1966, daily 11 AM to 3 AM. Home of MUFC Pensacola: Arsenal vs Manchester United on Sun 20 Dec 2026, kick-off 10:30 AM (Pensacola time), with drink specials.",
-    "notesEs": "Bar de estilo británico junto al Bayou Texar, abierto desde 1966, todos los días de 11:00 a 3:00. Sede de MUFC Pensacola: Arsenal - Manchester United el domingo 20 de diciembre de 2026, inicio a las 10:30 (hora de Pensacola), con ofertas de bebida.",
+    "notes": "Full-service British-style bar by Bayou Texar, open since 1966, daily 11 AM to 3 AM. Home of MUFC Pensacola: Manchester United vs Sunderland on Wed 30 Dec 2026, kick-off 1:30 PM (Pensacola time), with drink specials.",
+    "notesEs": "Bar de estilo británico junto al Bayou Texar, abierto desde 1966, todos los días de 11:00 a 3:00. Sede de MUFC Pensacola: Manchester United - Sunderland el miércoles 30 de diciembre de 2026, inicio a las 13:30 (hora de Pensacola), con ofertas de bebida.",
     "source": "Instagram @sirrichardspublichouse, @mufcpensacola",
     "isPena": false,
     "confirmedMatches": [
-      "2026-12-20|Arsenal|Manchester United"
+      "2026-12-20|Arsenal|Manchester United", "2026-12-30|Manchester United|Sunderland"
     ]
   },
   {
