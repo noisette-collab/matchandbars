@@ -13494,16 +13494,16 @@
       "supporters"
     ],
     "bestFor": "Leeds United matches",
-    "notes": "Official New York Whites supporters group for Leeds United. Meet every matchday at the Football Factory (downstairs at Legends), opposite the Empire State Building. Instagram/X: @NycLufc. Confirm fixture with the venue.",
-    "notesEs": "Peña oficial New York Whites del Leeds United. Se reúnen todos los días de partido en el Football Factory (planta baja de Legends), frente al Empire State Building. Instagram/X: @NycLufc. Confirma el partido con el local.",
+    "notes": "Official New York Whites supporters group for Leeds United. Meet every matchday at the Football Factory (downstairs at Legends), opposite the Empire State Building. Instagram: @newyorkwhites. X: @NycLufc. Confirm fixture with the venue.",
+    "notesEs": "Peña oficial New York Whites del Leeds United. Se reúnen todos los días de partido en el Football Factory (planta baja de Legends), frente al Empire State Building. Instagram: @newyorkwhites. X: @NycLufc. Confirma el partido con el local.",
     "source": "Official supporters group + Football Factory",
     "web": "https://x.com/NycLufc",
     "club": "leeds",
     "isPena": true,
     "team": "Leeds United",
     "community": true,
-    "instagram": "@NycLufc",
-    "confirmedMatches": ["2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham"]
+    "instagram": "@newyorkwhites",
+    "confirmedMatches": ["2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham", "2026-12-29|Hull|Leeds"]
   },
   {
     "id": "acmilan-club-nyc",
@@ -18954,7 +18954,7 @@
     "isPena": true,
     "team": "Arsenal",
     "community": false,
-    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+    "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-30|Fulham|Arsenal"]
   },
   {
     "id": "arsenal-baghdad-kazino-alkhadra",
@@ -19117,7 +19117,7 @@
     "isPena": true,
     "team": "Minnesota Vikings",
     "community": false,
-    "confirmedMatches": ["2026-12-11|New England Patriots|Minnesota Vikings", "2026-12-27|Minnesota Vikings|Washington Commanders"]
+    "confirmedMatches": ["2026-12-11|New England Patriots|Minnesota Vikings", "2026-12-27|Minnesota Vikings|Washington Commanders", "2027-01-03|New York Jets|Minnesota Vikings"]
   },
   {
     "id": "patriots-tampa-sunset-rodeo",
@@ -20338,15 +20338,15 @@
       "fan club"
     ],
     "bestFor": "Leeds United matches",
-    "notes": "Leeds United Colorado, the Leeds United supporters club in Denver. Watch party at DNVR Bar (Colfax & York) for Liverpool vs Leeds United on Sat 12 Dec 2026, 8:00 AM (Mountain time).",
-    "notesEs": "Leeds United Colorado, la peña del Leeds United en Denver. Quedada en DNVR Bar (Colfax y York) para el Liverpool - Leeds United del sábado 12 de diciembre de 2026 a las 8:00 (hora de montaña).",
+    "notes": "Leeds United Colorado, the Leeds United supporters club in Denver. Watch parties at DNVR Bar (Colfax & York). Next: Hull City vs Leeds United on Tue 29 Dec 2026, 12:30 PM (Denver time); the bar opens at 12:00 PM.",
+    "notesEs": "Leeds United Colorado, la peña del Leeds United en Denver. Ven los partidos en DNVR Bar (Colfax y York). Próximo: Hull City - Leeds United el martes 29 de diciembre de 2026 a las 12:30 (hora de Denver); el bar abre a las 12:00.",
     "source": "Instagram @leedsutdco",
     "instagram": "@leedsutdco",
     "isPena": true,
     "team": "Leeds United",
     "community": false,
     "confirmedMatches": [
-      "2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham"]
+      "2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham", "2026-12-29|Hull|Leeds"]
   },
   {
     "id": "dortmund-buenosaires-locos-x-el-futbol",
@@ -47821,6 +47821,54 @@
     "source": "Instagram @chathamtap; premierleague.com USA bar finder; indianapolismonthly.com; OpenStreetMap",
     "isPena": false,
     "community": false
+  },
+  {
+    "id": "indianapolis-brew-link-brewpub",
+    "name": "Brew Link Brewpub Downtown",
+    "venue": "indianapolis-brew-link-brewpub",
+    "venueName": "Brew Link Brewpub Downtown",
+    "city": "Indianapolis",
+    "zone": "Downtown",
+    "address": "714 N Capitol Ave, Indianapolis, IN 46204",
+    "sports": ["football"],
+    "lat": 39.777234,
+    "lng": -86.161783,
+    "maps": "https://maps.google.com/?q=Brew+Link+Brewpub+714+N+Capitol+Ave+Indianapolis+IN",
+    "web": "https://www.brewlinkbrewing.com/downtownmenu",
+    "phone": "+1 317-653-1884",
+    "instagram": "@brewlinkdowntown",
+    "tags": ["football", "brewpub"],
+    "bestFor": "Manchester United matches",
+    "notes": "Veteran-owned brewpub in downtown Indianapolis with 24 beers on tap and freshly made food. MUFC Indy, the official Manchester United supporters club, meets here.",
+    "notesEs": "Cervecería artesana del centro de Indianápolis, propiedad de veteranos, con 24 cervezas de grifo y comida recién hecha. Aquí se reúne MUFC Indy, la peña oficial del Manchester United.",
+    "source": "visitindy.com; manutd.com; Instagram @mufcindy",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Manchester United|Sunderland"]
+  },
+  {
+    "id": "manutd-mufc-indy",
+    "name": "MUFC Indy (Brew Link Brewpub Downtown)",
+    "venue": "indianapolis-brew-link-brewpub",
+    "venueName": "Brew Link Brewpub Downtown",
+    "city": "Indianapolis",
+    "zone": "Downtown",
+    "address": "714 N Capitol Ave, Indianapolis, IN 46204",
+    "sports": ["football"],
+    "lat": 39.777234,
+    "lng": -86.161783,
+    "maps": "https://maps.google.com/?q=Brew+Link+Brewpub+714+N+Capitol+Ave+Indianapolis+IN",
+    "web": "https://mufcindy.com",
+    "instagram": "@mufcindy",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Manchester United matches",
+    "notes": "MUFC Indy, official Manchester United supporters club in Indianapolis, founded in 2021. They watch the matches at Brew Link Brewpub Downtown.",
+    "notesEs": "MUFC Indy, peña oficial del Manchester United en Indianápolis, fundada en 2021. Ven los partidos en el Brew Link Brewpub Downtown.",
+    "source": "manutd.com; Instagram @mufcindy",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Manchester United|Sunderland"]
   },
   {
     "id": "carmel-buffalouies",
