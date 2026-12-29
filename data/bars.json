@@ -16900,7 +16900,7 @@
   },
   {
     "id": "realmadrid-lasvegas-general-admission",
-    "name": "Peña Madridista of Las Vegas (General Admission)",
+    "name": "General Admission",
     "city": "Las Vegas",
     "zone": "Southwest (UnCommons)",
     "address": "General Admission, 8548 Rozita Lee Ave Ste 105, Las Vegas, NV 89113",
@@ -16912,16 +16912,13 @@
     "maps": "https://maps.google.com/?q=General+Admission+8548+Rozita+Lee+Ave+Las+Vegas",
     "tags": [
       "football",
-      "peña",
-      "fan club"
+      "sports bar"
     ],
-    "bestFor": "Real Madrid matches",
-    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club. Watch parties at General Admission (UnCommons, southwest Las Vegas). Champions League: Arsenal vs Real Madrid on Wed 9 Dec 2026, 12:00 PM kick-off (Las Vegas time). Copa del Rey round of 32: Real Ávila vs Real Madrid on Thu 17 Dec 2026, 12:00 PM (Las Vegas time).",
-    "notesEs": "Peña Madridista of Las Vegas, peña del Real Madrid. Ven los partidos en General Admission (UnCommons, suroeste de Las Vegas). Champions League: Arsenal - Real Madrid el miércoles 9 de diciembre de 2026 a las 12:00 (hora de Las Vegas). Dieciseisavos de la Copa del Rey: Real Ávila - Real Madrid el jueves 17 de diciembre de 2026 a las 12:00 (hora de Las Vegas).",
-    "source": "Instagram @madridismo_lasvegas",
-    "instagram": "@madridismo_lasvegas",
-    "isPena": true,
-    "team": "Real Madrid",
+    "bestFor": "Football on big screens",
+    "notes": "Sports bar with 37 large screens at UnCommons, southwest Las Vegas. Hosted Peña Madridista of Las Vegas watch parties in December 2026.",
+    "notesEs": "Bar deportivo con 37 pantallas grandes en UnCommons, suroeste de Las Vegas. Acogió quedadas de la Peña Madridista of Las Vegas en diciembre de 2026.",
+    "source": "Instagram @madridismo_lasvegas; lasvegasweekly.com",
+    "isPena": false,
     "community": false,
     "confirmedMatches": [
       "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna", "2026-12-17|Real Ávila|Real Madrid"]
@@ -80391,6 +80388,68 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-30|Aston Villa|Liverpool"
+    ]
+  },
+  {
+    "id": "las-vegas-blondies-sports-bar",
+    "name": "Blondies Sports Bar & Grill",
+    "venue": "las-vegas-blondies-sports-bar",
+    "venueName": "Blondies Sports Bar & Grill",
+    "city": "Las Vegas",
+    "zone": "The Strip (Miracle Mile Shops)",
+    "address": "3663 S Las Vegas Blvd, Suite 183, Las Vegas, NV 89109 (Miracle Mile Shops, Planet Hollywood)",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.110328,
+    "lng": -115.16949,
+    "maps": "https://maps.google.com/?q=Blondies+Sports+Bar+%26+Grill+3663+S+Las+Vegas+Blvd+Las+Vegas",
+    "phone": "+1 702-737-0444",
+    "instagram": "@blondiessportsbar",
+    "web": "https://blondieslasvegas.com",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Football on big screens",
+    "notes": "Sports bar inside the Miracle Mile Shops at Planet Hollywood, on the Strip, with over 60 screens. Opens every day at 7 AM.",
+    "notesEs": "Bar deportivo dentro de las Miracle Mile Shops de Planet Hollywood, en el Strip, con más de 60 pantallas. Abre cada día a las 7:00.",
+    "source": "blondieslasvegas.com; premierleague.com (USA bar finder); Wanderlog (Google Maps pin)",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|Real Madrid|Getafe"
+    ]
+  },
+  {
+    "id": "realmadrid-lasvegas-blondies",
+    "name": "Peña Madridista of Las Vegas (Blondies)",
+    "venue": "las-vegas-blondies-sports-bar",
+    "venueName": "Blondies Sports Bar & Grill",
+    "city": "Las Vegas",
+    "zone": "The Strip (Miracle Mile Shops)",
+    "address": "3663 S Las Vegas Blvd, Suite 183, Las Vegas, NV 89109 (Miracle Mile Shops, Planet Hollywood)",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.110328,
+    "lng": -115.16949,
+    "maps": "https://maps.google.com/?q=Blondies+Sports+Bar+%26+Grill+3663+S+Las+Vegas+Blvd+Las+Vegas",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club founded in 2022. Its latest watch party is at Blondies, on the Strip; the venue can change, so check Instagram @madridismo_lasvegas.",
+    "notesEs": "Peña Madridista of Las Vegas, peña del Real Madrid fundada en 2022. Su última quedada anunciada es en Blondies, en el Strip; el local puede cambiar, así que consulta Instagram @madridismo_lasvegas.",
+    "source": "Instagram @madridismo_lasvegas; laliga.com",
+    "instagram": "@madridismo_lasvegas",
+    "isPena": true,
+    "team": "Real Madrid",
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|Real Madrid|Getafe"
     ]
   }
 ]
