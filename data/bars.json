@@ -4134,7 +4134,7 @@
   "notesEs": "Pub irlandés en primera línea de Fañabé (G&T Hospitality) con varias pantallas para los grandes partidos, incluidas las noches de Champions. Ubicación aproximada en la calle París.",
   "source": "Instagram @murphys_tenerife",
   "instagram": "@murphys_tenerife",
-  "confirmedMatches": ["2026-12-08|Aston Villa|PSG", "2026-12-08|Barcelona|Manchester City", "2026-12-08|Manchester United|RB Leipzig"]
+  "confirmedMatches": ["2026-12-08|Aston Villa|PSG", "2026-12-08|Barcelona|Manchester City", "2026-12-08|Manchester United|RB Leipzig", "2026-12-29|Hull|Leeds", "2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City"]
 },
   {
   "id": "city-mallorca",
@@ -21282,12 +21282,12 @@
     "maps": "https://maps.google.com/?q=Kells+Brew+Pub+210+NW+21st+Ave+Portland",
     "tags": ["football", "sports bar", "pub"],
     "bestFor": "Liverpool and Premier League matches",
-    "notes": "Irish brewpub on NW 21st Ave that hosts football match days: Liverpool vs Bournemouth (Carabao Cup quarter-final) on Wed 16 Dec 2026 at 12:00 PM Portland time.",
-    "notesEs": "Cervecería irlandesa de NW 21st Ave que organiza días de partido: Liverpool - Bournemouth (cuartos de la Carabao Cup) el miércoles 16 de diciembre de 2026 a las 12:00, hora de Portland.",
+    "notes": "Irish brewpub on NW 21st Ave that hosts football match days: Aston Villa vs Liverpool (Premier League) on Wed 30 Dec 2026 at 12:15 PM Portland time, with the Rose City Reds.",
+    "notesEs": "Cervecería irlandesa de NW 21st Ave que organiza días de partido: Aston Villa - Liverpool (Premier League) el miércoles 30 de diciembre de 2026 a las 12:15, hora de Portland, con los Rose City Reds.",
     "source": "Instagram flyer (Kells Brewery); OpenStreetMap",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-16|Liverpool|Bournemouth"]
+    "confirmedMatches": ["2026-12-16|Liverpool|Bournemouth", "2026-12-30|Aston Villa|Liverpool"]
   },
   {
     "id": "barca-panama-familia-blaugrana-kappers",
@@ -21489,14 +21489,14 @@
     "maps": "https://maps.google.com/?q=Kells+Brew+Pub+210+NW+21st+Ave+Portland",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Liverpool matches",
-    "notes": "Rose City Reds, Liverpool supporters club in Portland, Oregon. Match days at Kells Brew Pub (Liverpool vs Bournemouth, Carabao Cup quarter-final, on Wed 16 Dec 2026 at 12:00 PM Portland time).",
-    "notesEs": "Rose City Reds, peña del Liverpool en Portland (Oregón). Ven los partidos en Kells Brew Pub (Liverpool - Bournemouth, cuartos de la Carabao Cup, el miércoles 16 de diciembre de 2026 a las 12:00, hora de Portland).",
+    "notes": "Rose City Reds, Liverpool supporters club in Portland, Oregon. Match days at Kells Brew Pub (Aston Villa vs Liverpool, Premier League, on Wed 30 Dec 2026 at 12:15 PM Portland time).",
+    "notesEs": "Rose City Reds, peña del Liverpool en Portland (Oregón). Ven los partidos en Kells Brew Pub (Aston Villa - Liverpool, Premier League, el miércoles 30 de diciembre de 2026 a las 12:15, hora de Portland).",
     "source": "Instagram story (@rosecityreds)",
     "instagram": "@rosecityreds",
     "isPena": true,
     "team": "Liverpool",
     "community": false,
-    "confirmedMatches": ["2026-12-16|Liverpool|Bournemouth"]
+    "confirmedMatches": ["2026-12-16|Liverpool|Bournemouth", "2026-12-30|Aston Villa|Liverpool"]
   },
   {
     "id": "sterling-heights-sidecar-slider-bar",
@@ -21719,7 +21719,55 @@
     ]
   },
   {
+    "id": "astonvilla-cincinnati-lions-rhinehaus",
+    "venue": "cincinnati-rhinehaus",
+    "venueName": "Rhinehaus",
+    "name": "Cincinnati Lions (Rhinehaus OTR)",
+    "city": "Cincinnati",
+    "zone": "Over-the-Rhine",
+    "address": "Rhinehaus, 119 E 12th St, Cincinnati, OH 45202",
+    "sports": ["football"],
+    "lat": 39.10854,
+    "lng": -84.51245,
+    "maps": "https://maps.google.com/?q=Rhinehaus+119+E+12th+St+Cincinnati",
+    "instagram": "@villacincinnati",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Aston Villa matches",
+    "notes": "Cincinnati Lions (Villa Cincinnati), official Aston Villa Lions Club. They meet at Rhinehaus in Over-the-Rhine for every match: Aston Villa vs Liverpool on Wed 30 Dec 2026, 3:15 PM (Cincinnati time).",
+    "notesEs": "Cincinnati Lions (Villa Cincinnati), peña oficial del Aston Villa. Se reúnen en Rhinehaus, en Over-the-Rhine, en todos los partidos: Aston Villa - Liverpool el miércoles 30 de diciembre de 2026 a las 15:15 (hora de Cincinnati).",
+    "source": "avfc.co.uk (Lions Clubs); Instagram @villacincinnati; OpenStreetMap",
+    "isPena": true,
+    "team": "Aston Villa",
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Aston Villa|Liverpool"]
+  },
+  {
+    "id": "lfc-olsc-cincinnati-rhinehaus",
+    "venue": "cincinnati-rhinehaus",
+    "venueName": "Rhinehaus",
+    "name": "OLSC Cincinnati (Rhinehaus OTR)",
+    "city": "Cincinnati",
+    "zone": "Over-the-Rhine",
+    "address": "Rhinehaus, 119 E 12th St, Cincinnati, OH 45202",
+    "sports": ["football"],
+    "lat": 39.10854,
+    "lng": -84.51245,
+    "maps": "https://maps.google.com/?q=Rhinehaus+119+E+12th+St+Cincinnati",
+    "instagram": "@lfc_cincinnati",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Liverpool matches",
+    "notes": "Official Liverpool Supporters Club Cincinnati (LFC Cincinnati). They watch every match at Rhinehaus in Over-the-Rhine; all ages are welcome.",
+    "notesEs": "Peña oficial del Liverpool en Cincinnati (LFC Cincinnati). Ven todos los partidos en Rhinehaus, en Over-the-Rhine; se admite a todas las edades.",
+    "source": "liverpoolfc.com; Instagram @villacincinnati; OpenStreetMap",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Aston Villa|Liverpool"]
+  },
+  {
     "id": "bvb-cincinnati-rhinehaus-otr",
+    "venue": "cincinnati-rhinehaus",
+    "venueName": "Rhinehaus",
     "name": "BVB Cincy (Rhinehaus OTR)",
     "city": "Cincinnati",
     "zone": "Over-the-Rhine",
