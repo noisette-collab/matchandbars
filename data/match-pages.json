@@ -346,6 +346,23 @@
     "date": "2026-12-29",
     "time": "19:30",
     "competition": "Premier League",
+    "city": "Buffalo",
+    "page": "hull-vs-leeds-in-buffalo.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Hull|Leeds",
+    "home": "Hull",
+    "away": "Leeds",
+    "teams": [
+      "Hull",
+      "Leeds United"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
     "city": "Columbus",
     "page": "hull-vs-leeds-in-columbus.html",
     "venues": 2,
@@ -484,6 +501,23 @@
     "competition": "Premier League",
     "city": "Bordeaux",
     "page": "tottenham-vs-brighton-in-bordeaux.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Buffalo",
+    "page": "tottenham-vs-brighton-in-buffalo.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -887,6 +921,23 @@
     "page": "everton-vs-manchester-city-in-bristol.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Buffalo",
+    "page": "everton-vs-manchester-city-in-buffalo.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -1677,6 +1728,23 @@
     "page": "fulham-vs-arsenal-in-boston.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Buffalo",
+    "page": "fulham-vs-arsenal-in-buffalo.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -2636,6 +2704,23 @@
     "date": "2026-12-30",
     "time": "20:15",
     "competition": "Premier League",
+    "city": "Buffalo",
+    "page": "aston-villa-vs-liverpool-in-buffalo.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
     "city": "Cape Town",
     "page": "aston-villa-vs-liverpool-in-cape-town.html",
     "venues": 2,
@@ -2961,6 +3046,23 @@
     "competition": "Premier League",
     "city": "Barcelona",
     "page": "ipswich-vs-chelsea-in-barcelona.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Ipswich|Chelsea",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "teams": [
+      "Ipswich",
+      "Chelsea"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Buffalo",
+    "page": "ipswich-vs-chelsea-in-buffalo.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -3398,6 +3500,23 @@
     "competition": "Premier League",
     "city": "Bristol",
     "page": "leeds-vs-everton-in-bristol.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Buffalo",
+    "page": "leeds-vs-everton-in-buffalo.html",
     "venues": 2,
     "confirmed": 1,
     "noindex": true
