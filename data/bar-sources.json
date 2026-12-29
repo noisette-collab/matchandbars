@@ -1889,5 +1889,13 @@
     "urls": [
       "https://external-service.fanzo.com/venues/249299/fixture/widget-json"
     ]
+  },
+  {
+    "id": "new-york-bar-43-the-soccer-republic",
+    "parser": "daylist",
+    "tz": "America/New_York",
+    "urls": [
+      "https://bar43.com/sports/"
+    ]
   }
 ]
