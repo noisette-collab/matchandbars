@@ -52,6 +52,7 @@ Parsers:
   mybar     My Bar (Barcelona): "Home VS Away", "29 DIC", "20:30" and the venue. Only the next match day.
   blocks    Flaherty's (Barcelona), a public Google Doc: a day heading, "16.oo Premier League" and the
             "Home v Away" lines that share that time.
+  daylist   Bar 43 (New York): "Tuesday, Dec 29", then "3:15 PM", "Home vs Away" and the competition.
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -623,7 +624,25 @@ def parse_blocks(page, today):
     return items
 
 
-PARSERS = {"semana": parse_semana, "mybar": parse_mybar, "blocks": parse_blocks, "wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+def parse_daylist(page, today):
+    """Bar 43: <h3>Tuesday, Dec 29</h3>, then <li><span>3:15 PM</span><span><span>Home <span>vs</span> Away</span>
+    <span>Premier League</span></span></li>. Read from the HTML because the competition follows the teams."""
+    items, current = [], None
+    text = lambda h: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", h))).strip()
+    for head, li in re.findall(r"(?s)<h3[^>]*>(.*?)</h3>|<li[^>]*>(.*?)</li>", page):
+        if head:
+            current = day_heading(text(head), today)
+            continue
+        m = re.match(r"(?s)\s*<span[^>]*>\s*(\d{1,2}):(\d{2}) ([AP])M\s*</span>\s*<span[^>]*>\s*<span[^>]*>"
+                     r"(.*?)<span[^>]*>\s*vs\s*</span>(.*?)</span>", li)
+        if m and current:
+            ko = "%02d:%s" % (int(m.group(1)) % 12 + (12 if m.group(3) == "P" else 0), m.group(2))
+            home, away = text(m.group(4)), text(m.group(5))
+            items.append((current, ko, home, away, "%s %s v %s" % (ko, home, away)))
+    return items
+
+
+PARSERS = {"daylist": parse_daylist, "semana": parse_semana, "mybar": parse_mybar, "blocks": parse_blocks, "wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
