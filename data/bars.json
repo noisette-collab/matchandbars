@@ -35851,6 +35851,10 @@
     "bestFor": "Football",
     "notes": "Irish pub by Ealing Common that shows live football.",
     "notesEs": "Pub irlandés junto a Ealing Common que pone fútbol en directo.",
+    "confirmedMatches": [
+      "2026-12-29|Tottenham|Brighton",
+      "2026-12-29|Everton|Manchester City"
+    ],
     "source": "Instagram @jonos.ealing; OpenStreetMap",
     "isPena": false,
     "community": false
@@ -50673,7 +50677,7 @@
     "lng": -77.023705,
     "maps": "https://maps.google.com/?q=TallBoy+1239+9th+St+NW+Washington+DC",
     "phone": "+1 202-465-4822",
-    "instagram": "@tallboybar",
+    "instagram": "@luscdc",
     "web": "https://www.tallboybar.com",
     "tags": [
       "football",
@@ -50682,12 +50686,13 @@
       "leeds united"
     ],
     "bestFor": "Leeds United matches",
-    "notes": "TallBoy is the Leeds United bar for the DMV area (DC, Maryland and Virginia). Neighborhood bar in Shaw with food and indoor and outdoor seating.",
-    "notesEs": "TallBoy es el bar del Leeds United en la zona DMV (Washington, Maryland y Virginia). Bar de barrio en Shaw, con cocina, interior y terraza.",
-    "source": "Instagram @tallboybar; tallboybar.com; OpenStreetMap",
+    "notes": "TallBoy is the Leeds United bar for the DMV area (DC, Maryland and Virginia) and home of the Leeds United DC supporters club. Premier League: Hull City vs Leeds United on Tue 29 Dec 2026, 2:30 PM, and Leeds United vs Everton on Fri 1 Jan 2027, 3:00 PM (Washington time). Neighborhood bar in Shaw with food and indoor and outdoor seating.",
+    "notesEs": "TallBoy es el bar del Leeds United en la zona DMV (Washington, Maryland y Virginia) y la sede de la peña Leeds United DC. Premier League: Hull City - Leeds United el martes 29 de diciembre de 2026 a las 14:30 y Leeds United - Everton el viernes 1 de enero de 2027 a las 15:00 (hora de Washington). Bar de barrio en Shaw, con cocina, interior y terraza.",
+    "source": "Instagram @luscdc and @tallboybar; tallboybar.com; OpenStreetMap",
     "isPena": true,
     "team": "Leeds United",
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds", "2027-01-01|Leeds|Everton"]
   },
   {
     "id": "warsaw-nines",
