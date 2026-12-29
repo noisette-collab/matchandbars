@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "highlights": [
     {
       "home": "Everton",
@@ -84,6 +84,13 @@
       "date": "2027-01-04",
       "time": "01:20",
       "competition": "NFL"
+    },
+    {
+      "home": "Bayern",
+      "away": "Ajax",
+      "date": "2027-01-05",
+      "time": "17:15",
+      "competition": "Club Friendlies"
     }
   ],
   "competitions": [
@@ -774,6 +781,17 @@
           "away": "Montpellier",
           "date": "2027-01-03",
           "time": "20:05"
+        }
+      ]
+    },
+    {
+      "name": "Club Friendlies",
+      "matches": [
+        {
+          "home": "Bayern",
+          "away": "Ajax",
+          "date": "2027-01-05",
+          "time": "17:15"
         }
       ]
     }
