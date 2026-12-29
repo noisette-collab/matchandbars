@@ -21245,14 +21245,14 @@
     "city": "Los Angeles",
     "zone": "Studio City",
     "address": "The Fox and Hounds, 11100 Ventura Blvd, Studio City, Los Angeles, CA 91604",
-    "sports": ["football"],
+    "sports": ["football", "nfl"],
     "lat": 34.14111,
     "lng": -118.37218,
     "maps": "https://maps.google.com/?q=The+Fox+and+Hounds+11100+Ventura+Blvd+Studio+City",
-    "tags": ["football", "sports bar", "pub"],
-    "bestFor": "Premier League and English cup matches",
-    "notes": "British pub in Studio City, home of Arsenal Los Angeles and Hollywood MCFC (Manchester City), that also shows other English football. Open daily noon-2 AM, and earlier on match days.",
-    "notesEs": "Pub británico de Studio City, sede de Arsenal Los Angeles y de Hollywood MCFC (Manchester City), que también pone otros partidos del fútbol inglés. Abre cada día de 12:00 a 2:00, y antes los días de partido.",
+    "tags": ["football", "nfl", "sports bar", "pub"],
+    "bestFor": "Premier League, English cup matches and NFL games",
+    "notes": "British pub in Studio City, home of Arsenal Los Angeles and Hollywood MCFC (Manchester City), that also shows other English football and the NFL (it hosted a watch party for the three Christmas Day 2026 games). Open daily noon-2 AM, and earlier on match days.",
+    "notesEs": "Pub británico de Studio City, sede de Arsenal Los Angeles y de Hollywood MCFC (Manchester City), que también pone otros partidos del fútbol inglés y la NFL (organizó una watch party con los tres partidos del día de Navidad de 2026). Abre cada día de 12:00 a 2:00, y antes los días de partido.",
     "source": "Instagram @thefoxandhounds; thefoxandhounds.net",
     "phone": "+1 818-763-7837",
     "instagram": "@thefoxandhounds",
@@ -79570,5 +79570,28 @@
     "confirmedMatches": [
       "2026-12-30|Aston Villa|Liverpool"
     ]
+  },
+  {
+    "id": "ottawa-high-fives-sports-pub",
+    "name": "High Fives Sports Pub",
+    "venue": "ottawa-high-fives-sports-pub",
+    "venueName": "High Fives Sports Pub",
+    "city": "Ottawa",
+    "zone": "Bells Corners",
+    "address": "1876 Robertson Rd Unit 1, Ottawa, ON K2H 5B8",
+    "sports": ["football", "ice hockey", "ufc"],
+    "lat": 45.326965,
+    "lng": -75.820521,
+    "maps": "https://maps.google.com/?q=High+Fives+Sports+Pub+1876+Robertson+Rd,+Ottawa,+ON+K2H+5B8",
+    "phone": "+1 613-421-5774",
+    "instagram": "@highfives613",
+    "web": "https://www.highfivessportspub.com",
+    "tags": ["football", "ice hockey", "ufc", "sports bar", "pub"],
+    "bestFor": "Hockey, Premier League mornings and UFC",
+    "notes": "Sports pub in Bells Corners, in the west of Ottawa, with one of the largest selections of big-screen TVs in the area, for hockey, the Premier League, basketball and UFC. Open Mon-Fri 7 AM-midnight and Sat-Sun from 8 AM, with breakfast.",
+    "notesEs": "Pub deportivo en Bells Corners, en el oeste de Ottawa, con una de las mayores selecciones de pantallas grandes de la zona, para ver hockey, la Premier League, baloncesto y la UFC. Abre de lunes a viernes de 7:00 a 0:00 y sábados y domingos desde las 8:00, con desayunos.",
+    "source": "Instagram @highfives613; highfivessportspub.com; bellscornersbia.ca; bestinottawa.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
   }
 ]
