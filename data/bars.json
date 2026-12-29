@@ -2745,10 +2745,11 @@
   "notes": "Official meeting point of Leeds United Bay Area. Shared venue with other supporter groups (Chelsea, Barcelona, etc.).",
   "notesEs": "Punto de encuentro oficial de Leeds United Bay Area. Local compartido con otras peñas (Chelsea, Barcelona, etc.).",
   "source": "Match & Bars supporters clubs",
+  "instagram": "@lufcbayarea",
   "isPena": true,
   "team": "Leeds United",
   "community": true,
-  "confirmedMatches": ["2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham"]
+  "confirmedMatches": ["2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham", "2026-12-29|Hull|Leeds"]
 },
   {
   "id": "arsenal-chicago-globe",
@@ -12867,7 +12868,7 @@
   },
   {
     "id": "leeds-shamrock-vancouver",
-    "name": "Shamrock Storehouse",
+    "name": "Leeds United Vancouver (Shamrock Storehouse Denman)",
     "city": "Vancouver",
     "zone": "Canada",
     "address": "1184 Denman St #102, Vancouver, BC V6G 2M9, Canada",
@@ -12884,14 +12885,44 @@
       "leeds"
     ],
     "bestFor": "Leeds United matches",
-    "notes": "Leeds United supporters club in Vancouver. Confirm fixture with the venue.",
-    "notesEs": "Peña del Leeds United en Vancouver. Confirma el partido con el local.",
-    "source": "Match & Bars supporters clubs",
+    "notes": "Leeds United Vancouver, Leeds United supporters club. Meets at Shamrock Storehouse (@shamrockstorehouse). Hull City vs Leeds United on Tue 29 Dec 2026 is at the Stadium location, 837 Beatty St, not on Denman Street.",
+    "notesEs": "Leeds United Vancouver, peña del Leeds United. Se reúne en Shamrock Storehouse (@shamrockstorehouse). El Hull City - Leeds United del martes 29 de diciembre de 2026 se ve en el local Stadium, 837 Beatty St, no en el de Denman Street.",
+    "source": "Instagram @leedsunitedvancouver",
     "isPena": true,
     "team": "Leeds United",
     "community": true,
-    "instagram": "@shamrockstorehouse",
+    "instagram": "@leedsunitedvancouver",
     "confirmedMatches": ["2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham"]
+  },
+  {
+    "id": "leeds-vancouver-shamrock-stadium",
+    "name": "Leeds United Vancouver (Shamrock Storehouse Stadium)",
+    "city": "Vancouver",
+    "zone": "Stadium District",
+    "address": "837 Beatty St, Vancouver, BC V6B 2M6 (Shamrock Storehouse, Stadium location)",
+    "sports": [
+      "football"
+    ],
+    "lat": 49.27731,
+    "lng": -123.11484,
+    "maps": "https://maps.google.com/?q=Shamrock+Storehouse+837+Beatty+St+Vancouver",
+    "instagram": "@leedsunitedvancouver",
+    "tags": [
+      "football",
+      "peña",
+      "fan club",
+      "leeds"
+    ],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United Vancouver, Leeds United supporters club. Watch party at the Stadium location of Shamrock Storehouse (@shamrockstorehouse), across from BC Place: Hull City vs Leeds United on Tue 29 Dec 2026, 12:30 PM (Vancouver time).",
+    "notesEs": "Leeds United Vancouver, peña del Leeds United. Quedada en el local Stadium de Shamrock Storehouse (@shamrockstorehouse), frente al BC Place: Hull City - Leeds United el martes 29 de diciembre de 2026 a las 12:30 (hora de Vancouver).",
+    "source": "Instagram @leedsunitedvancouver; shamrockstorehouse.com; OpenStreetMap",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-29|Hull|Leeds"
+    ]
   },
   {
     "id": "madrid-paterna",
@@ -16224,6 +16255,52 @@
     "team": "Barcelona",
     "community": false,
     "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
+  },
+  {
+    "id": "guatemala-city-res-y-pez",
+    "name": "Res & Pez",
+    "venue": "guatemala-city-res-y-pez",
+    "venueName": "Res & Pez",
+    "city": "Guatemala City",
+    "zone": "Zona 4",
+    "address": "Vía 4, Zona 4, 01004 Ciudad de Guatemala",
+    "sports": ["football"],
+    "lat": 14.6220568,
+    "lng": -90.5142862,
+    "maps": "https://maps.google.com/?q=Res+y+Pez+Via+4+Zona+4+Ciudad+de+Guatemala",
+    "web": "https://resypez.com/",
+    "instagram": "@resypez_gt",
+    "tags": ["football", "restaurant", "bar"],
+    "bestFor": "Liverpool matches",
+    "notes": "Restaurant and bar in Zona 4, Guatemala City, with grilled meat, seafood and ceviche. OLSC Guatemala, the official Liverpool supporters club, meets here.",
+    "notesEs": "Restaurante y bar en la Zona 4 de Ciudad de Guatemala, con carnes a la parrilla, marisco y ceviche. Aquí se reúne OLSC Guatemala, la peña oficial del Liverpool.",
+    "source": "liverpoolfc.com; Instagram @olscguatemala; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Aston Villa|Liverpool"]
+  },
+  {
+    "id": "liverpool-olsc-guatemala-res-y-pez",
+    "name": "OLSC Guatemala (Res & Pez)",
+    "venue": "guatemala-city-res-y-pez",
+    "venueName": "Res & Pez",
+    "city": "Guatemala City",
+    "zone": "Zona 4",
+    "address": "Vía 4, Zona 4, 01004 Ciudad de Guatemala",
+    "sports": ["football"],
+    "lat": 14.6220568,
+    "lng": -90.5142862,
+    "maps": "https://maps.google.com/?q=Res+y+Pez+Via+4+Zona+4+Ciudad+de+Guatemala",
+    "instagram": "@olscguatemala",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Liverpool matches",
+    "notes": "OLSC Guatemala, official Liverpool supporters club in Guatemala City. Its home is Res & Pez, in Zona 4.",
+    "notesEs": "OLSC Guatemala, peña oficial del Liverpool en Ciudad de Guatemala. Su sede es el Res & Pez, en la Zona 4.",
+    "source": "liverpoolfc.com (official supporters clubs); Instagram @olscguatemala",
+    "isPena": true,
+    "team": "Liverpool",
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Aston Villa|Liverpool"]
   },
   {
     "id": "barca-guatemala-carne-en-vara",
@@ -35904,7 +35981,8 @@
     "notesEs": "Pub de Barnsbury con deporte en directo (fútbol y NFL) y música en directo.",
     "source": "Instagram @hemingfordarms; OpenStreetMap",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Fulham|Arsenal", "2027-01-02|Arsenal|Ipswich"]
   },
   {
     "id": "lon-college-arms-whelans",
@@ -40302,6 +40380,27 @@
     "team": "Barcelona",
     "community": false,
     "confirmedMatches": ["2027-01-02|Espanyol|Barcelona"]
+  },
+  {
+    "id": "leeds-boston-faces-brewing",
+    "name": "Leeds United Boston (Faces Brewing Co.)",
+    "city": "Boston",
+    "zone": "Malden Centre, Malden",
+    "address": "Faces Brewing Co., 50 Pleasant St, Malden, MA 02148",
+    "sports": ["football"],
+    "lat": 42.4265326,
+    "lng": -71.0686213,
+    "maps": "https://maps.google.com/?q=Faces+Brewing+Co+50+Pleasant+St+Malden+MA",
+    "instagram": "@lufc_boston",
+    "tags": ["football", "peña", "fan club", "leeds"],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United supporters club in the Boston area, listed by the club. Watch party at Faces Brewing Co. in Malden for Hull City vs Leeds United on Tue 29 Dec 2026, 2:30 PM (Eastern time).",
+    "notesEs": "Peña del Leeds United en la zona de Boston, incluida en la lista del club. Quedada en Faces Brewing Co., en Malden, para el Hull City - Leeds United del martes 29 de diciembre de 2026 a las 14:30 (hora del este).",
+    "source": "Instagram @lufc_boston; leedsunited.com supporters groups; OpenStreetMap",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds"]
   },
   {
     "id": "san-jose-tiki-pete",
@@ -50166,7 +50265,9 @@
     "confirmedMatches": [
       "2026-12-27|Atlanta Falcons|Tampa Bay Buccaneers",
       "2026-12-27|Kansas City Chiefs|San Francisco 49ers",
-      "2026-12-29|Tottenham|Brighton"
+      "2026-12-29|Tottenham|Brighton",
+      "2027-01-01|Georgia Bulldogs|BYU Cougars",
+      "2027-01-03|Atlanta Falcons|New Orleans Saints"
     ]
   },
   {
@@ -78676,6 +78777,53 @@
     "community": false
   },
   {
+    "id": "lancaster-pennsylvania-rural-city-taproom",
+    "name": "Rural City Taproom",
+    "venue": "lancaster-pennsylvania-rural-city-taproom",
+    "venueName": "Rural City Taproom",
+    "city": "Lancaster (Pennsylvania)",
+    "zone": "Downtown",
+    "address": "25 W King St, Lancaster, PA 17603",
+    "sports": ["football"],
+    "lat": 40.0379708,
+    "lng": -76.3068556,
+    "maps": "https://maps.google.com/?q=Rural+City+Taproom+25+W+King+St+Lancaster+PA+17603",
+    "web": "https://ruralcitybeer.com/",
+    "phone": "+1 717-208-7664",
+    "instagram": "@ruralcitybeer",
+    "tags": ["football", "taproom"],
+    "bestFor": "Manchester United matches",
+    "notes": "Rural City Beer Co. taproom in downtown Lancaster, Pennsylvania. The Lancaster Red Devils, Manchester United supporters club, meet here.",
+    "notesEs": "Bar de la cervecera artesana Rural City Beer Co. en el centro de Lancaster (Pensilvania). Aquí se reúnen los Lancaster Red Devils, peña del Manchester United.",
+    "source": "Instagram @lancasterreddevils; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Manchester United|Sunderland"]
+  },
+  {
+    "id": "manutd-lancaster-red-devils",
+    "name": "Lancaster Red Devils (Rural City Taproom)",
+    "venue": "lancaster-pennsylvania-rural-city-taproom",
+    "venueName": "Rural City Taproom",
+    "city": "Lancaster (Pennsylvania)",
+    "zone": "Downtown",
+    "address": "25 W King St, Lancaster, PA 17603",
+    "sports": ["football"],
+    "lat": 40.0379708,
+    "lng": -76.3068556,
+    "maps": "https://maps.google.com/?q=Rural+City+Taproom+25+W+King+St+Lancaster+PA+17603",
+    "instagram": "@lancasterreddevils",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Manchester United matches",
+    "notes": "Lancaster Red Devils, Manchester United supporters club in Lancaster, Pennsylvania. They watch the matches at Rural City Taproom.",
+    "notesEs": "Lancaster Red Devils, peña del Manchester United en Lancaster (Pensilvania). Ven los partidos en el Rural City Taproom.",
+    "source": "Instagram @lancasterreddevils",
+    "isPena": true,
+    "team": "Manchester United",
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Manchester United|Sunderland"]
+  },
+  {
     "id": "allentown-stahleys-cafe-grillhouse-bar",
     "name": "Stahley's Cafe, Grillhouse & Bar",
     "city": "Allentown",
@@ -79959,5 +80107,29 @@
     "team": "Leeds United",
     "community": false,
     "confirmedMatches": ["2026-12-29|Hull|Leeds"]
+  },
+  {
+    "id": "newcastle-orlando-the-hideaway",
+    "name": "NUFC Orlando (The Hideaway)",
+    "venue": "orlando-the-hideaway",
+    "venueName": "The Hideaway",
+    "city": "Orlando",
+    "zone": "Lake Formosa",
+    "address": "523 Virginia Dr, Orlando, FL 32803",
+    "sports": ["football"],
+    "lat": 28.564143,
+    "lng": -81.370535,
+    "maps": "https://maps.google.com/?q=The+Hideaway+523+Virginia+Dr+Orlando+FL+32803",
+    "phone": "+1 407-898-5892",
+    "instagram": "@nufc_orlando",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Newcastle United matches",
+    "notes": "NUFC Orlando, official Newcastle United supporters club, watches matches at The Hideaway. Newcastle vs Nottingham Forest on Wed 30 Dec 2026, 2:30 PM (Orlando time).",
+    "notesEs": "NUFC Orlando, peña oficial del Newcastle United, ve los partidos en The Hideaway. Newcastle - Nottingham Forest el miércoles 30 de diciembre de 2026 a las 14:30 (hora de Orlando).",
+    "source": "Instagram @nufc_orlando; newcastleunited.com (official supporters clubs); OpenStreetMap",
+    "isPena": true,
+    "team": "Newcastle",
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Newcastle|Nottingham Forest"]
   }
 ]
