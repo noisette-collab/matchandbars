@@ -50452,6 +50452,28 @@
     "confirmedMatches": ["2026-12-29|Tottenham|Brighton"]
   },
   {
+    "id": "acmilan-atlanta-brewhouse-sodo",
+    "name": "AC Milan ATL (Brewhouse Cafe SoDo)",
+    "venue": "atlanta-brewhouse-cafe-sodo",
+    "venueName": "Brewhouse Cafe SoDo",
+    "city": "Atlanta",
+    "zone": "South Downtown",
+    "address": "Brewhouse Cafe SoDo, 91 Broad St SW, Atlanta, GA 30303",
+    "sports": ["football"],
+    "lat": 33.7521217,
+    "lng": -84.3932146,
+    "maps": "https://maps.google.com/?q=Brewhouse+Cafe+91+Broad+St+SW+Atlanta+GA+30303",
+    "instagram": "@ac_milan_atl",
+    "tags": ["football", "ac milan", "peña", "fan club"],
+    "bestFor": "AC Milan matches",
+    "notes": "AC Milan ATL, AC Milan supporters club in Atlanta, founded in 2026. They meet at Brewhouse Cafe SoDo and everyone is welcome.",
+    "notesEs": "AC Milan ATL, peña del AC Milan en Atlanta, fundada en 2026. Se reúnen en Brewhouse Cafe SoDo y todo el mundo es bienvenido.",
+    "source": "Instagram @ac_milan_atl",
+    "isPena": true,
+    "team": "AC Milan",
+    "community": false
+  },
+  {
     "id": "baltimore-maxs-taphouse",
     "name": "Max's Taphouse",
     "venue": "baltimore-maxs-taphouse",
