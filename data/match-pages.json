@@ -472,6 +472,23 @@
     "noindex": true
   },
   {
+    "match": "2026-12-29|Hull|Leeds",
+    "home": "Hull",
+    "away": "Leeds",
+    "teams": [
+      "Hull",
+      "Leeds United"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Vancouver",
+    "page": "hull-vs-leeds-in-vancouver.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
     "match": "2026-12-29|Tottenham|Brighton",
     "home": "Tottenham",
     "away": "Brighton",
@@ -3859,6 +3876,23 @@
     "page": "leeds-vs-everton-in-toulouse.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Vancouver",
+    "page": "leeds-vs-everton-in-vancouver.html",
+    "venues": 2,
+    "confirmed": 0,
     "noindex": true
   },
   {
