@@ -295,6 +295,23 @@
     "date": "2026-12-29",
     "time": "19:30",
     "competition": "Premier League",
+    "city": "Houston",
+    "page": "hull-vs-leeds-in-houston.html",
+    "venues": 3,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Hull|Leeds",
+    "home": "Hull",
+    "away": "Leeds",
+    "teams": [
+      "Hull",
+      "Leeds United"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
     "city": "Los Angeles",
     "page": "hull-vs-leeds-in-los-angeles.html",
     "venues": 3,
@@ -384,23 +401,6 @@
     "page": "hull-vs-leeds-in-concord.html",
     "venues": 2,
     "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Hull|Leeds",
-    "home": "Hull",
-    "away": "Leeds",
-    "teams": [
-      "Hull",
-      "Leeds United"
-    ],
-    "date": "2026-12-29",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "Houston",
-    "page": "hull-vs-leeds-in-houston.html",
-    "venues": 2,
-    "confirmed": 1,
     "noindex": true
   },
   {
@@ -552,6 +552,23 @@
     "competition": "Premier League",
     "city": "Glasgow",
     "page": "tottenham-vs-brighton-in-glasgow.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Houston",
+    "page": "tottenham-vs-brighton-in-houston.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -1057,6 +1074,23 @@
     "page": "everton-vs-manchester-city-in-frankfurt.html",
     "venues": 2,
     "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Houston",
+    "page": "everton-vs-manchester-city-in-houston.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -1982,7 +2016,7 @@
     "city": "Phoenix",
     "page": "fulham-vs-arsenal-in-phoenix.html",
     "venues": 2,
-    "confirmed": 1,
+    "confirmed": 2,
     "noindex": true
   },
   {

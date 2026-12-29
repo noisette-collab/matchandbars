@@ -2950,7 +2950,7 @@
   "isPena": true,
   "team": "Arsenal",
   "community": true,
-  "confirmedMatches": ["2026-12-06|Tottenham|Arsenal", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth"]
+  "confirmedMatches": ["2026-12-06|Tottenham|Arsenal", "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-30|Fulham|Arsenal"]
 },
   {
   "id": "arsenal-pittsburgh-cork-harbour",
@@ -3033,7 +3033,7 @@
   "isPena": true,
   "team": "Brentford",
   "community": true,
-  "confirmedMatches": ["2026-12-12|Fulham|Brentford"]
+  "confirmedMatches": ["2026-12-12|Fulham|Brentford", "2027-01-02|Brentford|Crystal Palace"]
 },
   {
   "id": "brentford-nyc-bees-red-lion",
@@ -3499,7 +3499,7 @@
   "isPena": true,
   "team": "Arsenal",
   "community": true,
-  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-27|Crystal Palace|Arsenal"]
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-27|Crystal Palace|Arsenal", "2026-12-30|Fulham|Arsenal"]
 },
   {
   "id": "arsenal-sacramento-henrys",
@@ -3562,7 +3562,7 @@
   "isPena": true,
   "team": "AS Roma",
   "community": true,
-  "confirmedMatches": ["2026-12-08|Roma|Sporting CP", "2026-12-13|Lazio|Roma", "2026-12-19|Roma|Juventus"]
+  "confirmedMatches": ["2026-12-08|Roma|Sporting CP", "2026-12-13|Lazio|Roma", "2026-12-19|Roma|Juventus", "2027-01-02|AS Roma|Frosinone"]
 },
   {
   "id": "bvb-nashville-fogg",
@@ -11546,7 +11546,7 @@
   "isPena": true,
   "team": "Arsenal",
   "community": true,
-  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-27|Crystal Palace|Arsenal"]
+  "confirmedMatches": ["2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-27|Crystal Palace|Arsenal", "2026-12-30|Fulham|Arsenal"]
 },
   {
   "id": "arsenal-rome",
@@ -16736,7 +16736,7 @@
     "team": "Arsenal",
     "community": false,
     "confirmedMatches": [
-      "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-27|Crystal Palace|Arsenal"]
+      "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Arsenal|Bournemouth", "2026-12-27|Crystal Palace|Arsenal", "2026-12-30|Fulham|Arsenal"]
   },
   {
     "id": "arsenal-tampa-coppertail",
@@ -46690,12 +46690,12 @@
     "maps": "https://maps.google.com/?q=Wingstop+Parques+Polanco+Lago+Alberto+320+Ciudad+de+M%C3%A9xico",
     "tags": ["nfl", "wings"],
     "bestFor": "NFL games",
-    "notes": "Wings restaurant in the Parques Polanco mall. Christmas Day watch party with Buffalo Bills Family Mex: Broncos vs Bills on Fri 25 Dec 2026, meet 3:20 PM, kick-off 3:30 PM (Mexico City time).",
-    "notesEs": "Restaurante de alitas en el centro comercial Parques Polanco. Quedada de Navidad con Buffalo Bills Family Mex: Broncos - Bills el viernes 25 de diciembre de 2026, cita a las 15:20 y kickoff a las 15:30 (hora de Ciudad de México).",
+    "notes": "Wings restaurant in the Parques Polanco mall. Watch parties with Buffalo Bills Family Mex. Next: Dolphins vs Bills on Sun 3 Jan 2027, meet 11:50 AM, kick-off 12:00 PM (Mexico City time).",
+    "notesEs": "Restaurante de alitas en el centro comercial Parques Polanco. Quedadas con Buffalo Bills Family Mex. Próxima: Dolphins - Bills el domingo 3 de enero de 2027, cita a las 11:50 y kickoff a las 12:00 (hora de Ciudad de México).",
     "source": "Instagram @comunidadnflmxesto; funocomercial.com; OpenStreetMap",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-25|Denver Broncos|Buffalo Bills"]
+    "confirmedMatches": ["2026-12-25|Denver Broncos|Buffalo Bills", "2027-01-03|Miami Dolphins|Buffalo Bills"]
   },
   {
     "id": "bills-cdmx-family-mex-wingstop",
@@ -46712,13 +46712,13 @@
     "instagram": "@buffalobills.family.mex",
     "tags": ["nfl", "peña", "fan club"],
     "bestFor": "Buffalo Bills games",
-    "notes": "Buffalo Bills Family Mex, Bills fan club in Mexico City. Christmas watch party at Wingstop Parques Polanco: Broncos vs Bills on Fri 25 Dec 2026, meet 3:20 PM, kick-off 3:30 PM (Mexico City time); come in pyjamas and blankets. Check @buffalobills.family.mex for the venue of the next games.",
-    "notesEs": "Buffalo Bills Family Mex, peña de los Bills en Ciudad de México. Quedada de Navidad en Wingstop Parques Polanco: Broncos - Bills el viernes 25 de diciembre de 2026, cita a las 15:20 y kickoff a las 15:30 (hora de Ciudad de México); ven en pijama y con cobertor. Consulta en @buffalobills.family.mex la sede de los próximos partidos.",
+    "notes": "Buffalo Bills Family Mex, Bills fan club in Mexico City. Next watch party at Wingstop Parques Polanco: Dolphins vs Bills on Sun 3 Jan 2027, meet 11:50 AM, kick-off 12:00 PM (Mexico City time). Check @buffalobills.family.mex for the venue of the next games.",
+    "notesEs": "Buffalo Bills Family Mex, peña de los Bills en Ciudad de México. Próxima quedada en Wingstop Parques Polanco: Dolphins - Bills el domingo 3 de enero de 2027, cita a las 11:50 y kickoff a las 12:00 (hora de Ciudad de México). Consulta en @buffalobills.family.mex la sede de los próximos partidos.",
     "source": "Instagram @comunidadnflmxesto, @buffalobills.family.mex",
     "isPena": true,
     "team": "Buffalo Bills",
     "community": false,
-    "confirmedMatches": ["2026-12-25|Denver Broncos|Buffalo Bills"]
+    "confirmedMatches": ["2026-12-25|Denver Broncos|Buffalo Bills", "2027-01-03|Miami Dolphins|Buffalo Bills"]
   },
   {
     "id": "cdmx-hooters-polanco",
@@ -49476,7 +49476,7 @@
     "source": "Instagram @mcdonoughslounge; visitsavannah.com",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-27|Crystal Palace|Arsenal"]
+    "confirmedMatches": ["2026-12-27|Crystal Palace|Arsenal", "2026-12-30|Fulham|Arsenal"]
   },
   {
     "id": "bradley-beach-darcys-tavern",
@@ -79774,5 +79774,94 @@
     "isPena": false,
     "community": false,
     "confirmedMatches": ["2026-12-27|Baltimore Ravens|Cleveland Browns"]
+  },
+  {
+    "id": "houston-pitch-25",
+    "name": "Pitch 25",
+    "city": "Houston",
+    "zone": "EaDo",
+    "address": "2120 Walker St, Houston, TX 77003",
+    "sports": ["football"],
+    "lat": 29.751692,
+    "lng": -95.354667,
+    "maps": "https://maps.google.com/?q=Pitch+25+2120+Walker+St+Houston",
+    "phone": "+1 713-814-8157",
+    "instagram": "@pitch25htx",
+    "web": "https://pitch25.com/",
+    "tags": ["football", "sports bar"],
+    "bestFor": "Premier League matches",
+    "notes": "Beer garden in EaDo, a short walk from the Houston Dynamo stadium, with an indoor soccer pitch, a patio with fire pits, big screens and nearly 100 beers on tap.",
+    "notesEs": "Cervecería al aire libre en EaDo, a un paseo del estadio del Houston Dynamo, con campo de fútbol cubierto, patio con hogueras, pantallas grandes y casi 100 cervezas de grifo.",
+    "source": "Instagram @pitch25htx; houstoniamag.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds", "2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City"]
+  },
+  {
+    "id": "berwyn-encanto-cantina",
+    "name": "Encanto Cantina & Pizzeria",
+    "city": "Berwyn",
+    "zone": "Cermak Rd",
+    "address": "6825 Cermak Rd, Berwyn, IL 60402",
+    "sports": ["nfl"],
+    "lat": 41.850303,
+    "lng": -87.794345,
+    "maps": "https://maps.google.com/?q=Encanto+Cantina+%26+Pizzeria+6825+Cermak+Rd+Berwyn+IL",
+    "phone": "+1 708-317-5089",
+    "instagram": "@encanto_cantina",
+    "tags": ["nfl", "pizza", "bar"],
+    "bestFor": "Chicago Bears games",
+    "notes": "Cantina and pizzeria in Berwyn, west of Chicago, opened in 2026. Next: Bears vs Lions on Sun 3 Jan 2027, doors 12 PM, kick-off 3:25 PM (Chicago time). Reservations by phone.",
+    "notesEs": "Cantina y pizzería en Berwyn, al oeste de Chicago, abierta en 2026. Próximo: Bears - Lions el domingo 3 de enero de 2027, apertura a las 12:00 y kickoff a las 15:25 (hora de Chicago). Reservas por teléfono.",
+    "source": "Instagram @encanto_cantina; berwyn.net; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2027-01-03|Chicago Bears|Detroit Lions"]
+  },
+  {
+    "id": "minneapolis-the-local",
+    "name": "The Local",
+    "venue": "minneapolis-the-local",
+    "venueName": "The Local",
+    "city": "Minneapolis",
+    "zone": "Downtown West",
+    "address": "931 Nicollet Mall, Minneapolis, MN 55402",
+    "sports": ["football"],
+    "lat": 44.974082,
+    "lng": -93.274395,
+    "maps": "https://maps.google.com/?q=The+Local+931+Nicollet+Mall+Minneapolis",
+    "phone": "+1 612-452-2222",
+    "web": "https://thelocalminneapolis.com/",
+    "tags": ["football", "irish pub"],
+    "bestFor": "Leeds United matches with Leeds United Minnesota",
+    "notes": "Irish pub in downtown Minneapolis, on Nicollet Mall, where Leeds United Minnesota meet to watch Leeds matches.",
+    "notesEs": "Pub irlandés en el centro de Minneapolis, en Nicollet Mall, donde Leeds United Minnesota se reúne para ver los partidos del Leeds.",
+    "source": "Instagram @lufc_minnesota; minneapolis.org; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds"]
+  },
+  {
+    "id": "leeds-minneapolis-the-local",
+    "name": "Leeds United Minnesota (The Local)",
+    "venue": "minneapolis-the-local",
+    "venueName": "The Local",
+    "city": "Minneapolis",
+    "zone": "Downtown West",
+    "address": "931 Nicollet Mall, Minneapolis, MN 55402",
+    "sports": ["football"],
+    "lat": 44.974082,
+    "lng": -93.274395,
+    "maps": "https://maps.google.com/?q=The+Local+931+Nicollet+Mall+Minneapolis",
+    "instagram": "@lufc_minnesota",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Leeds United matches",
+    "notes": "Leeds United Minnesota, Leeds United supporters club. Match day meet-ups at The Local, on Nicollet Mall in downtown Minneapolis.",
+    "notesEs": "Leeds United Minnesota, peña del Leeds United. Quedadas los días de partido en The Local, en Nicollet Mall, en el centro de Minneapolis.",
+    "source": "Instagram @lufc_minnesota",
+    "isPena": true,
+    "team": "Leeds United",
+    "community": false,
+    "confirmedMatches": ["2026-12-29|Hull|Leeds"]
   }
 ]
