@@ -16900,7 +16900,7 @@
   },
   {
     "id": "realmadrid-lasvegas-general-admission",
-    "name": "General Admission",
+    "name": "Peña Madridista of Las Vegas (General Admission)",
     "city": "Las Vegas",
     "zone": "Southwest (UnCommons)",
     "address": "General Admission, 8548 Rozita Lee Ave Ste 105, Las Vegas, NV 89113",
@@ -16912,13 +16912,16 @@
     "maps": "https://maps.google.com/?q=General+Admission+8548+Rozita+Lee+Ave+Las+Vegas",
     "tags": [
       "football",
-      "sports bar"
+      "peña",
+      "fan club"
     ],
-    "bestFor": "Football on big screens",
-    "notes": "Sports bar with 37 large screens at UnCommons, southwest Las Vegas. Hosted Peña Madridista of Las Vegas watch parties in December 2026.",
-    "notesEs": "Bar deportivo con 37 pantallas grandes en UnCommons, suroeste de Las Vegas. Acogió quedadas de la Peña Madridista of Las Vegas en diciembre de 2026.",
-    "source": "Instagram @madridismo_lasvegas; lasvegasweekly.com",
-    "isPena": false,
+    "bestFor": "Real Madrid matches",
+    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club founded in 2022. Watch parties at General Admission (UnCommons, southwest Las Vegas) and at Blondies, on the Strip; check Instagram @madridismo_lasvegas for the venue of each match.",
+    "notesEs": "Peña Madridista of Las Vegas, peña del Real Madrid fundada en 2022. Ven los partidos en General Admission (UnCommons, suroeste de Las Vegas) y en Blondies, en el Strip; consulta en Instagram @madridismo_lasvegas el local de cada partido.",
+    "source": "Instagram @madridismo_lasvegas",
+    "instagram": "@madridismo_lasvegas",
+    "isPena": true,
+    "team": "Real Madrid",
     "community": false,
     "confirmedMatches": [
       "2026-12-09|Arsenal|Real Madrid", "2026-12-13|Real Madrid|Osasuna", "2026-12-17|Real Ávila|Real Madrid"]
@@ -80441,8 +80444,8 @@
       "fan club"
     ],
     "bestFor": "Real Madrid matches",
-    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club founded in 2022. Its latest watch party is at Blondies, on the Strip; the venue can change, so check Instagram @madridismo_lasvegas.",
-    "notesEs": "Peña Madridista of Las Vegas, peña del Real Madrid fundada en 2022. Su última quedada anunciada es en Blondies, en el Strip; el local puede cambiar, así que consulta Instagram @madridismo_lasvegas.",
+    "notes": "Peña Madridista of Las Vegas, Real Madrid supporters club founded in 2022. Watch parties at Blondies, on the Strip, and at General Admission (UnCommons, southwest Las Vegas); check Instagram @madridismo_lasvegas for the venue of each match.",
+    "notesEs": "Peña Madridista of Las Vegas, peña del Real Madrid fundada en 2022. Ven los partidos en Blondies, en el Strip, y en General Admission (UnCommons, suroeste de Las Vegas); consulta en Instagram @madridismo_lasvegas el local de cada partido.",
     "source": "Instagram @madridismo_lasvegas; laliga.com",
     "instagram": "@madridismo_lasvegas",
     "isPena": true,
