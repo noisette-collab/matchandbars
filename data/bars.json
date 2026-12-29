@@ -80176,6 +80176,8 @@
   {
     "id": "charlotte-nc-tavern",
     "name": "NC Tavern",
+    "venue": "charlotte-nc-tavern",
+    "venueName": "NC Tavern",
     "city": "Charlotte",
     "zone": "University City",
     "address": "8225 University City Blvd, Charlotte, NC 28213",
@@ -80192,6 +80194,27 @@
     "isPena": false,
     "community": false,
     "confirmedMatches": ["2026-12-27|Baltimore Ravens|Cleveland Browns"]
+  },
+  {
+    "id": "giants-charlotte-big-blue-carolinas",
+    "name": "Big Blue-Carolinas (NC Tavern)",
+    "venue": "charlotte-nc-tavern",
+    "venueName": "NC Tavern",
+    "city": "Charlotte",
+    "zone": "University City",
+    "address": "8225 University City Blvd, Charlotte, NC 28213 (NC Tavern)",
+    "sports": ["nfl"],
+    "lat": 35.295134,
+    "lng": -80.746476,
+    "maps": "https://maps.google.com/?q=NC+Tavern+8225+University+City+Blvd%2C+Charlotte%2C+NC+28213",
+    "tags": ["nfl", "peña", "fan club"],
+    "bestFor": "New York Giants games",
+    "notes": "Big Blue-Carolinas, New York Giants fans in Charlotte. NC Tavern is their home bar.",
+    "notesEs": "Big Blue-Carolinas, peña de los New York Giants en Charlotte. Su sede es el NC Tavern.",
+    "source": "Instagram @dawgpoundcharlotte (Browns at Giants joint watch party poster, 20 Dec 2026)",
+    "isPena": true,
+    "team": "New York Giants",
+    "community": false
   },
   {
     "id": "houston-pitch-25",
