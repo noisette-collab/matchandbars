@@ -53,6 +53,7 @@ CITY_PAGES = {
     "Istanbul": "istanbul.html", "Oslo": "oslo.html", "Stockholm": "stockholm.html", "Boston": "boston.html", "Copenhagen": "copenhagen.html", "Philadelphia": "philadelphia.html",
     "Benidorm": "benidorm.html", "Athens": "athens.html", "Tilburg": "tilburg.html", "Luxembourg": "luxembourg.html", "Pittsburgh": "pittsburgh.html", "Providence": "providence.html",
     "Galway": "galway.html", "Budapest": "budapest.html", "Cluj-Napoca": "cluj-napoca.html", "Tampere": "tampere.html",
+    "Atlanta": "atlanta.html", "Miami": "miami.html", "Jacksonville": "jacksonville.html", "Orlando": "orlando.html", "Tampa": "tampa.html", "Raleigh": "raleigh.html", "Nashville": "nashville.html", "Greenville": "greenville.html", "Houston": "houston.html", "Honolulu": "honolulu.html", "Anchorage": "anchorage.html",
 }
 # Continent of each city page (header menu and home explorer); every city of CITY_PAGES must be here
 CITY_CONTINENT = {
@@ -60,7 +61,8 @@ CITY_CONTINENT = {
                "Manchester", "Milan", "Zurich", "Bilbao", "Brussels", "Kraków", "Cork", "Cardiff", "Prague", "Ljubljana",
                "Istanbul", "Oslo", "Stockholm", "Copenhagen", "Benidorm", "Athens", "Tilburg",
                "Luxembourg", "Galway", "Budapest", "Cluj-Napoca", "Tampere"],
-    "americas": ["New York", "Charlotte", "Los Angeles", "Mexico City", "Washington", "Boston", "Philadelphia", "Pittsburgh", "Providence"],
+    "americas": ["New York", "Charlotte", "Los Angeles", "Mexico City", "Washington", "Boston", "Philadelphia", "Pittsburgh", "Providence",
+                 "Atlanta", "Miami", "Jacksonville", "Orlando", "Tampa", "Raleigh", "Nashville", "Greenville", "Houston", "Honolulu", "Anchorage"],
     "asia": ["Tokyo"],
 }
 CONTINENT_NAMES = {

@@ -43,7 +43,8 @@
     Istanbul: [41.02, 29.0], Oslo: [59.916, 10.745], Stockholm: [59.326, 18.06], Boston: [42.361, -71.07], Copenhagen: [55.68, 12.571],
     Philadelphia: [39.95, -75.16], Benidorm: [38.5371, -0.1151], Athens: [37.978, 23.735], Tilburg: [51.5571, 5.0902], Luxembourg: [49.6114, 6.133],
     Pittsburgh: [40.4457, -79.985], Providence: [41.8237, -71.4156], Galway: [53.2741, -9.0529], Budapest: [47.5025, 19.056], "Cluj-Napoca": [46.7671, 23.5875],
-    Tampere: [61.4978, 23.765]
+    Tampere: [61.4978, 23.765],
+    Atlanta: [33.79, -84.38], Miami: [25.774, -80.21], Jacksonville: [30.3, -81.62], Orlando: [28.5, -81.41], Tampa: [27.965, -82.47], Raleigh: [35.82, -78.67], Nashville: [36.162, -86.775], Greenville: [34.848, -82.37], Houston: [29.752, -95.4], Honolulu: [21.2925, -157.838], Anchorage: [61.185, -149.865]
   };
   const CITY_ES = {
     "Addis Ababa": "Adís Abeba", Amsterdam: "Ámsterdam", Antwerp: "Amberes", Athens: "Atenas", Avignon: "Aviñón", Basel: "Basilea", Bayonne: "Bayona", Belgrade: "Belgrado", Bergamo: "Bérgamo", Berlin: "Berlín", Bern: "Berna", Bologna: "Bolonia", Bordeaux: "Burdeos", Bruges: "Brujas", Brussels: "Bruselas", Bucharest: "Bucarest", Cairo: "El Cairo", "Cape Town": "Ciudad del Cabo",

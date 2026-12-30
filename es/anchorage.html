@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bares deportivos en Anchorage: dónde ver el partido | Match &amp; Bars</title>
+  <meta name="description" content="Dónde ver la NFL, hockey sobre hielo y fútbol en Anchorage, Alaska: bares deportivos en Downtown, Midtown, Old Seward Highway y Muldoon, con la hora local." />
+  <link rel="canonical" href="https://www.matchandbars.com/es/anchorage" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/anchorage" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/anchorage" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/anchorage" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bares deportivos en Anchorage: dónde ver el partido | Match &amp; Bars" />
+  <meta property="og:description" content="Dónde ver la NFL, hockey sobre hielo y fútbol en Anchorage, Alaska: bares deportivos en Downtown, Midtown, Old Seward Highway y Muldoon, con la hora local." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/anchorage" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <script src="/consent.js" defer></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/es"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continente">
+              <label><input type="radio" name="menu-continent" value="all" checked />Todas (54)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europa (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />América (20)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europa</p>
+              <div class="cont-list">
+                <a href="/es/amsterdam">Ámsterdam</a>
+                <a href="/es/athens">Atenas</a>
+                <a href="/es/barcelona">Barcelona</a>
+                <a href="/es/benidorm">Benidorm</a>
+                <a href="/es/berlin">Berlín</a>
+                <a href="/es/bilbao">Bilbao</a>
+                <a href="/es/brussels">Bruselas</a>
+                <a href="/es/budapest">Budapest</a>
+                <a href="/es/cardiff">Cardiff</a>
+                <a href="/es/cluj-napoca">Cluj-Napoca</a>
+                <a href="/es/copenhagen">Copenhague</a>
+                <a href="/es/cork">Cork</a>
+                <a href="/es/krakow">Cracovia</a>
+                <a href="/es/dublin">Dublín</a>
+                <a href="/es/istanbul">Estambul</a>
+                <a href="/es/stockholm">Estocolmo</a>
+                <a href="/es/galway">Galway</a>
+                <a href="/es/lisbon">Lisboa</a>
+                <a href="/es/ljubljana">Liubliana</a>
+                <a href="/es/liverpool-city">Liverpool</a>
+                <a href="/es/london">Londres</a>
+                <a href="/es/luxembourg">Luxemburgo</a>
+                <a href="/es/madrid">Madrid</a>
+                <a href="/es/manchester">Manchester</a>
+                <a href="/es/milan">Milán</a>
+                <a href="/es/munich">Múnich</a>
+                <a href="/es/oslo">Oslo</a>
+                <a href="/es/paris">París</a>
+                <a href="/es/prague">Praga</a>
+                <a href="/es/rome">Roma</a>
+                <a href="/es/tampere">Tampere</a>
+                <a href="/es/tilburg">Tilburg</a>
+                <a href="/es/zurich">Zúrich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">América</p>
+              <div class="cont-list">
+                <a href="/es/anchorage">Anchorage</a>
+                <a href="/es/atlanta">Atlanta</a>
+                <a href="/es/boston">Boston</a>
+                <a href="/es/charlotte">Charlotte</a>
+                <a href="/es/mexico-city">Ciudad de México</a>
+                <a href="/es/philadelphia">Filadelfia</a>
+                <a href="/es/greenville">Greenville</a>
+                <a href="/es/honolulu">Honolulu</a>
+                <a href="/es/houston">Houston</a>
+                <a href="/es/jacksonville">Jacksonville</a>
+                <a href="/es/los-angeles">Los Ángeles</a>
+                <a href="/es/miami">Miami</a>
+                <a href="/es/nashville">Nashville</a>
+                <a href="/es/new-york">Nueva York</a>
+                <a href="/es/orlando">Orlando</a>
+                <a href="/es/pittsburgh">Pittsburgh</a>
+                <a href="/es/providence">Providence</a>
+                <a href="/es/raleigh">Raleigh</a>
+                <a href="/es/tampa">Tampa</a>
+                <a href="/es/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/es/tokyo">Tokio</a>
+              </div>
+            </div>
+            <p class="city-note">Estas son las ciudades con guía propia: cada una tiene en nuestro mapa al menos 15 locales para ver el fútbol y otros deportes. <a href="/es">Ver todas las ciudades en el mapa</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competición">
+              <label><input type="radio" name="menu-league" value="all" checked />Todos (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Liga argentina (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/es/atletico">Atlético Madrid</a>
+                <a href="/es/barca">Barça</a>
+                <a href="/es/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/es/arsenal">Arsenal</a>
+                <a href="/es/chelsea">Chelsea</a>
+                <a href="/es/everton">Everton</a>
+                <a href="/es/leeds">Leeds United</a>
+                <a href="/es/liverpool">Liverpool</a>
+                <a href="/es/manchester-city">Manchester City</a>
+                <a href="/es/manutd">Manchester United</a>
+                <a href="/es/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/es/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Liga argentina</p>
+              <div class="cont-list">
+                <a href="/es/boca">Boca Juniors</a>
+                <a href="/es/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/es/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/anchorage" hreflang="en" lang="en">EN</a><a href="/es/anchorage" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Bares deportivos en Anchorage</h1><p class="lead">Dónde ver la NFL, hockey sobre hielo, fútbol universitario y fútbol en Alaska</p><p><a class="maps" href="/es?city=Anchorage" style="color:white;border-color:white;">Abrir Anchorage en el mapa</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>En resumen:</strong> Match &amp; Bars recoge 18 locales para ver deporte en directo en Anchorage: 18 bares deportivos y 0 sedes de peñas. En el mapa, todos salen en azul hasta que eliges un partido: entonces las peñas de los dos equipos y los bares que lo han confirmado se ponen en verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).</p>
+    <a class="map-cta" href="/es?city=Anchorage" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Elige un partido y mira quién lo pone en Anchorage</strong><small>Mapa interactivo: elige un partido y los locales confirmados se ponen en verde</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Dónde ver el partido en Anchorage, zona por zona</h2>
+      <p>Alaska va cuatro horas por detrás de Nueva York, así que los domingos de NFL empiezan a las 9 de la mañana y los partidos nocturnos terminan a la hora de cenar. Un partido de la Premier League de los sábados a las 15:00 en Inglaterra suele verse aquí a las 6 de la mañana: pregunta al bar si abre para verlo.</p>
+      <ul>
+        <li><strong>Downtown:</strong> Humpy's y Flattop Pizza &amp; Sports, casi puerta con puerta en West 6th Avenue, The Whale's Tail en 5th, Pioneer Bar en 4th y The Broken Blender en 3rd.</li>
+        <li><strong>Midtown y Spenard:</strong> Buffalo Wild Wings en C Street, Bear Paw en West Tudor Road, Billiard Palace en Northern Lights Boulevard y Pipers, hacia el aeropuerto.</li>
+        <li><strong>Old Seward Highway:</strong> Tres bares deportivos en la misma carretera hacia el sur: Peanut Farm, Eddie's y 907 Alehouse &amp; Grill.</li>
+        <li><strong>South Anchorage:</strong> Seward's Folly en Abbott Road y The Blue Line, junto a O'Malley Road.</li>
+        <li><strong>East Anchorage y Muldoon:</strong> Varsity Sports Grill en Providence Drive, The Blue Fox en East Tudor Road, y JJ's Lounge y 907 Alehouse en Muldoon Road.</li>
+      </ul>
+      <p>El mapa y la lista muestran todos los bares deportivos y peñas que tenemos en la ciudad, los más cercanos primero si compartes tu ubicación. Elige un partido y los locales confirmados se ponen en verde: las peñas de los dos equipos y los bares que lo anuncian. Los que salen en gris aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars en Anchorage</strong> (datos del <time datetime="2026-12-30">30 dic 2026</time>): 18 locales · 0 peñas. <span class="mab-round">Esta semana (<time datetime="2026-12-30">mié 30 dic</time> – <time datetime="2027-01-03">dom 3 ene</time>): 0 locales confirmados en verde para al menos uno de sus 87 partidos por jugar.</span></p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Anchorage">
+    <div class="section-head"><h2>Todos los bares deportivos y peñas de Anchorage</h2><p>18</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="anchorage-buffalo-wild-wings">
+      <div class="mab-head"><h3>Buffalo Wild Wings</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">3400 C Street, Anchorage, AK 99503 · <a class="mab-maplink" href="https://maps.google.com/?q=Buffalo+Wild+Wings+3400+C+Street,+Anchorage,+AK+99503" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-buffalo-wild-wings">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-bear-paw-bar-and-grill">
+      <div class="mab-head"><h3>Bear Paw Bar &amp; Grill</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">190 W Tudor Road, Anchorage, AK 99503 · <a class="mab-maplink" href="https://maps.google.com/?q=Bear+Paw+Bar+%26+Grill+190+W+Tudor+Road,+Anchorage,+AK+99503" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-bear-paw-bar-and-grill">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-peanut-farm">
+      <div class="mab-head"><h3>Peanut Farm</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">5227 Old Seward Highway, Anchorage, AK 99518 · <a class="mab-maplink" href="https://maps.google.com/?q=Peanut+Farm+5227+Old+Seward+Highway,+Anchorage,+AK+99518" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-peanut-farm">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-billiard-palace">
+      <div class="mab-head"><h3>Billiard Palace</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">903 W Northern Lights Boulevard, Suite 100, Anchorage, AK 99503 · <a class="mab-maplink" href="https://maps.google.com/?q=Billiard+Palace+903+W+Northern+Lights+Boulevard,+Suite+100,+Anchorage,+AK+99503" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-billiard-palace">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-varsity-sports-grill">
+      <div class="mab-head"><h3>Varsity Sports Grill</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">3550 Providence Drive, Anchorage, AK 99508 · <a class="mab-maplink" href="https://maps.google.com/?q=Varsity+Sports+Grill+3550+Providence+Drive,+Anchorage,+AK+99508" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-varsity-sports-grill">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-eddies-sports-bar">
+      <div class="mab-head"><h3>Eddie&#x27;s Sports Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">6300 Old Seward Highway, Anchorage, AK 99518 · <a class="mab-maplink" href="https://maps.google.com/?q=Eddie%27s+Sports+Bar+6300+Old+Seward+Highway,+Anchorage,+AK+99518" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-eddies-sports-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-the-blue-fox">
+      <div class="mab-head"><h3>The Blue Fox</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">3461 E Tudor Road, Anchorage, AK 99507 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Blue+Fox+3461+E+Tudor+Road,+Anchorage,+AK+99507" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-the-blue-fox">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-flattop-pizza-and-sports">
+      <div class="mab-head"><h3>Flattop Pizza &amp; Sports</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">600 W 6th Avenue, Anchorage, AK 99501 · <a class="mab-maplink" href="https://maps.google.com/?q=Flattop+Pizza+%26+Sports+600+W+6th+Avenue,+Anchorage,+AK+99501" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-flattop-pizza-and-sports">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-humpys-great-alaskan-alehouse">
+      <div class="mab-head"><h3>Humpy&#x27;s Great Alaskan Alehouse</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">610 W 6th Avenue, Anchorage, AK 99501 · <a class="mab-maplink" href="https://maps.google.com/?q=Humpy%27s+Great+Alaskan+Alehouse+610+W+6th+Avenue,+Anchorage,+AK+99501" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-humpys-great-alaskan-alehouse">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-the-broken-blender">
+      <div class="mab-head"><h3>The Broken Blender</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">535 W 3rd Avenue, Anchorage, AK 99501 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Broken+Blender+535+W+3rd+Avenue,+Anchorage,+AK+99501" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-the-broken-blender">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-pioneer-bar">
+      <div class="mab-head"><h3>Pioneer Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">739 W 4th Avenue, Anchorage, AK 99501 · <a class="mab-maplink" href="https://maps.google.com/?q=Pioneer+Bar+739+W+4th+Avenue,+Anchorage,+AK+99501" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-pioneer-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-the-whales-tail">
+      <div class="mab-head"><h3>The Whale&#x27;s Tail</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">939 W 5th Avenue, Anchorage, AK 99501 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Whale%27s+Tail+939+W+5th+Avenue,+Anchorage,+AK+99501" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-the-whales-tail">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-907-alehouse-and-grill">
+      <div class="mab-head"><h3>907 Alehouse &amp; Grill</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">8001 Old Seward Highway, Anchorage, AK 99518 · <a class="mab-maplink" href="https://maps.google.com/?q=907+Alehouse+%26+Grill+8001+Old+Seward+Highway,+Anchorage,+AK+99518" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-907-alehouse-and-grill">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-pipers-sports-lounge-and-dining">
+      <div class="mab-head"><h3>Pipers Sports Lounge &amp; Dining</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">3450 Aviation Avenue, Anchorage, AK 99502 · <a class="mab-maplink" href="https://maps.google.com/?q=Pipers+Sports+Lounge+%26+Dining+3450+Aviation+Avenue,+Anchorage,+AK+99502" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-pipers-sports-lounge-and-dining">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-sewards-folly-bar-and-grill">
+      <div class="mab-head"><h3>Seward&#x27;s Folly Bar &amp; Grill</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">1811 Abbott Road, Anchorage, AK 99507 · <a class="mab-maplink" href="https://maps.google.com/?q=Seward%27s+Folly+Bar+%26+Grill+1811+Abbott+Road,+Anchorage,+AK+99507" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-sewards-folly-bar-and-grill">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-the-blue-line-pub-and-cafe">
+      <div class="mab-head"><h3>The Blue Line Pub &amp; Cafe</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">11111 O&#x27;Malley Centre Drive, Anchorage, AK 99515 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Blue+Line+Pub+%26+Cafe+11111+O%27Malley+Centre+Drive,+Anchorage,+AK+99515" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-the-blue-line-pub-and-cafe">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-jjs-lounge">
+      <div class="mab-head"><h3>JJ&#x27;s Lounge</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">624 Muldoon Road, Anchorage, AK 99504 · <a class="mab-maplink" href="https://maps.google.com/?q=JJ%27s+Lounge+624+Muldoon+Road,+Anchorage,+AK+99504" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-jjs-lounge">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="anchorage-907-alehouse">
+      <div class="mab-head"><h3>907 Alehouse</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">1148 N Muldoon Road, Anchorage, AK 99504 <span class="mab-approx">(ubicación aproximada)</span> · <a class="mab-maplink" href="https://maps.google.com/?q=907+Alehouse+1148+N+Muldoon+Road,+Anchorage,+AK+99504" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=anchorage-907-alehouse">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bares deportivos en Anchorage", "description": "Match & Bars en Anchorage (datos del 30 dic 2026): 18 locales · 0 peñas. Esta semana (mié 30 dic – dom 3 ene): 0 locales confirmados en verde para al menos uno de sus 87 partidos por jugar.", "numberOfItems": 18, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Buffalo Wild Wings", "address": {"@type": "PostalAddress", "streetAddress": "3400 C Street, Anchorage, AK 99503", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.18905, "longitude": -149.8873}, "hasMap": "https://maps.google.com/?q=Buffalo+Wild+Wings+3400+C+Street,+Anchorage,+AK+99503"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Bear Paw Bar & Grill", "address": {"@type": "PostalAddress", "streetAddress": "190 W Tudor Road, Anchorage, AK 99503", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.18019, "longitude": -149.88519}, "hasMap": "https://maps.google.com/?q=Bear+Paw+Bar+%26+Grill+190+W+Tudor+Road,+Anchorage,+AK+99503"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Peanut Farm", "address": {"@type": "PostalAddress", "streetAddress": "5227 Old Seward Highway, Anchorage, AK 99518", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.1729, "longitude": -149.86739}, "hasMap": "https://maps.google.com/?q=Peanut+Farm+5227+Old+Seward+Highway,+Anchorage,+AK+99518"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Billiard Palace", "address": {"@type": "PostalAddress", "streetAddress": "903 W Northern Lights Boulevard, Suite 100, Anchorage, AK 99503", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.19536, "longitude": -149.90021}, "hasMap": "https://maps.google.com/?q=Billiard+Palace+903+W+Northern+Lights+Boulevard,+Suite+100,+Anchorage,+AK+99503"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Varsity Sports Grill", "address": {"@type": "PostalAddress", "streetAddress": "3550 Providence Drive, Anchorage, AK 99508", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.18859, "longitude": -149.81418}, "hasMap": "https://maps.google.com/?q=Varsity+Sports+Grill+3550+Providence+Drive,+Anchorage,+AK+99508"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Eddie's Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "6300 Old Seward Highway, Anchorage, AK 99518", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.16329, "longitude": -149.86617}, "hasMap": "https://maps.google.com/?q=Eddie%27s+Sports+Bar+6300+Old+Seward+Highway,+Anchorage,+AK+99518"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "The Blue Fox", "address": {"@type": "PostalAddress", "streetAddress": "3461 E Tudor Road, Anchorage, AK 99507", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.18092, "longitude": -149.81603}, "hasMap": "https://maps.google.com/?q=The+Blue+Fox+3461+E+Tudor+Road,+Anchorage,+AK+99507"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Flattop Pizza & Sports", "address": {"@type": "PostalAddress", "streetAddress": "600 W 6th Avenue, Anchorage, AK 99501", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.21638, "longitude": -149.89368}, "hasMap": "https://maps.google.com/?q=Flattop+Pizza+%26+Sports+600+W+6th+Avenue,+Anchorage,+AK+99501"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Humpy's Great Alaskan Alehouse", "address": {"@type": "PostalAddress", "streetAddress": "610 W 6th Avenue, Anchorage, AK 99501", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.21632, "longitude": -149.89413}, "hasMap": "https://maps.google.com/?q=Humpy%27s+Great+Alaskan+Alehouse+610+W+6th+Avenue,+Anchorage,+AK+99501"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "The Broken Blender", "address": {"@type": "PostalAddress", "streetAddress": "535 W 3rd Avenue, Anchorage, AK 99501", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.21962, "longitude": -149.89223}, "hasMap": "https://maps.google.com/?q=The+Broken+Blender+535+W+3rd+Avenue,+Anchorage,+AK+99501"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Pioneer Bar", "address": {"@type": "PostalAddress", "streetAddress": "739 W 4th Avenue, Anchorage, AK 99501", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.21883, "longitude": -149.89708}, "hasMap": "https://maps.google.com/?q=Pioneer+Bar+739+W+4th+Avenue,+Anchorage,+AK+99501"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "The Whale's Tail", "address": {"@type": "PostalAddress", "streetAddress": "939 W 5th Avenue, Anchorage, AK 99501", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.21804, "longitude": -149.90069}, "hasMap": "https://maps.google.com/?q=The+Whale%27s+Tail+939+W+5th+Avenue,+Anchorage,+AK+99501"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "907 Alehouse & Grill", "address": {"@type": "PostalAddress", "streetAddress": "8001 Old Seward Highway, Anchorage, AK 99518", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.14825, "longitude": -149.86421}, "hasMap": "https://maps.google.com/?q=907+Alehouse+%26+Grill+8001+Old+Seward+Highway,+Anchorage,+AK+99518"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "Pipers Sports Lounge & Dining", "address": {"@type": "PostalAddress", "streetAddress": "3450 Aviation Avenue, Anchorage, AK 99502", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.17566, "longitude": -149.94795}, "hasMap": "https://maps.google.com/?q=Pipers+Sports+Lounge+%26+Dining+3450+Aviation+Avenue,+Anchorage,+AK+99502"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Seward's Folly Bar & Grill", "address": {"@type": "PostalAddress", "streetAddress": "1811 Abbott Road, Anchorage, AK 99507", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.14061, "longitude": -149.84657}, "hasMap": "https://maps.google.com/?q=Seward%27s+Folly+Bar+%26+Grill+1811+Abbott+Road,+Anchorage,+AK+99507"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "The Blue Line Pub & Cafe", "address": {"@type": "PostalAddress", "streetAddress": "11111 O'Malley Centre Drive, Anchorage, AK 99515", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.11993, "longitude": -149.85878}, "hasMap": "https://maps.google.com/?q=The+Blue+Line+Pub+%26+Cafe+11111+O%27Malley+Centre+Drive,+Anchorage,+AK+99515"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "JJ's Lounge", "address": {"@type": "PostalAddress", "streetAddress": "624 Muldoon Road, Anchorage, AK 99504", "addressLocality": "Anchorage"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.21639, "longitude": -149.73364}, "hasMap": "https://maps.google.com/?q=JJ%27s+Lounge+624+Muldoon+Road,+Anchorage,+AK+99504"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "907 Alehouse", "address": {"@type": "PostalAddress", "streetAddress": "1148 N Muldoon Road, Anchorage, AK 99504", "addressLocality": "Anchorage"}, "hasMap": "https://maps.google.com/?q=907+Alehouse+1148+N+Muldoon+Road,+Anchorage,+AK+99504"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Bares deportivos de Anchorage: guía rápida</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Barrio</th><th>Deportes / ambiente</th><th>Ideal para</th></tr></thead><tbody><tr><td>Buffalo Wild Wings</td><td>3400 C Street</td><td>NFL, Fútbol</td><td>NFL y fútbol internacional</td></tr><tr><td>Bear Paw Bar &amp; Grill</td><td>190 W Tudor Road</td><td>NFL, Fútbol</td><td>NFL y fútbol internacional</td></tr><tr><td>Peanut Farm</td><td>5227 Old Seward Highway</td><td>NFL, Fútbol</td><td>NFL y fútbol internacional</td></tr><tr><td>Billiard Palace</td><td>903 W Northern Lights Boulevard</td><td>NFL, Fútbol</td><td>NFL y fútbol internacional</td></tr><tr><td>Varsity Sports Grill</td><td>3550 Providence Drive</td><td>NFL, Fútbol</td><td>NFL y fútbol internacional</td></tr><tr><td>Eddie&#x27;s Sports Bar</td><td>6300 Old Seward Highway</td><td>NFL, Fútbol</td><td>NFL y fútbol internacional</td></tr><tr><td>The Blue Fox</td><td>3461 E Tudor Road</td><td>NFL, Fútbol</td><td>NFL y fútbol internacional</td></tr><tr><td>Flattop Pizza &amp; Sports</td><td>600 W 6th Avenue</td><td>NFL, Fútbol</td><td>NFL y fútbol internacional</td></tr><tr><td>Humpy&#x27;s Great Alaskan Alehouse</td><td>610 W 6th Avenue</td><td>NFL, Fútbol</td><td>NFL y fútbol internacional</td></tr><tr><td>The Broken Blender</td><td>535 W 3rd Avenue</td><td>NFL, Fútbol</td><td>NFL y fútbol internacional</td></tr></tbody></table></div>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántos bares deportivos de Anchorage hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 18 locales en Anchorage: 18 bares deportivos y 0 sedes de peñas (0 peñas y supporters clubs en total).</p>
+    <h3>¿Qué significan los colores verde, azul y gris del mapa?</h3>
+    <p>Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match &amp; Bars y las confirmaciones semanales que revisa Match &amp; Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    <h3>¿De dónde salen las direcciones?</h3>
+    <p>De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada».</p>
+    <h3>¿Cómo puede un bar aparecer o confirmar sus partidos?</h3>
+    <p>Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos bares deportivos de Anchorage hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 18 locales en Anchorage: 18 bares deportivos y 0 sedes de peñas (0 peñas y supporters clubs en total)."}}, {"@type": "Question", "name": "¿Qué significan los colores verde, azul y gris del mapa?", "acceptedAnswer": {"@type": "Answer", "text": "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."}}, {"@type": "Question", "name": "¿De dónde salen las direcciones?", "acceptedAnswer": {"@type": "Answer", "text": "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."}}, {"@type": "Question", "name": "¿Cómo puede un bar aparecer o confirmar sus partidos?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="/es/amsterdam">Ámsterdam</a> · <a href="/es/anchorage">Anchorage</a> · <a href="/es/athens">Atenas</a> · <a href="/es/atlanta">Atlanta</a> · <a href="/es/barcelona">Barcelona</a> · <a href="/es/benidorm">Benidorm</a> · <a href="/es/berlin">Berlín</a> · <a href="/es/bilbao">Bilbao</a> · <a href="/es/boston">Boston</a> · <a href="/es/brussels">Bruselas</a> · <a href="/es/budapest">Budapest</a> · <a href="/es/cardiff">Cardiff</a> · <a href="/es/charlotte">Charlotte</a> · <a href="/es/mexico-city">Ciudad de México</a> · <a href="/es/cluj-napoca">Cluj-Napoca</a> · <a href="/es/copenhagen">Copenhague</a> · <a href="/es/cork">Cork</a> · <a href="/es/krakow">Cracovia</a> · <a href="/es/dublin">Dublín</a> · <a href="/es/istanbul">Estambul</a> · <a href="/es/stockholm">Estocolmo</a> · <a href="/es/philadelphia">Filadelfia</a> · <a href="/es/galway">Galway</a> · <a href="/es/greenville">Greenville</a> · <a href="/es/honolulu">Honolulu</a> · <a href="/es/houston">Houston</a> · <a href="/es/jacksonville">Jacksonville</a> · <a href="/es/lisbon">Lisboa</a> · <a href="/es/ljubljana">Liubliana</a> · <a href="/es/liverpool-city">Liverpool</a> · <a href="/es/london">Londres</a> · <a href="/es/los-angeles">Los Ángeles</a> · <a href="/es/luxembourg">Luxemburgo</a> · <a href="/es/madrid">Madrid</a> · <a href="/es/manchester">Manchester</a> · <a href="/es/miami">Miami</a> · <a href="/es/milan">Milán</a> · <a href="/es/munich">Múnich</a> · <a href="/es/nashville">Nashville</a> · <a href="/es/new-york">Nueva York</a> · <a href="/es/orlando">Orlando</a> · <a href="/es/oslo">Oslo</a> · <a href="/es/paris">París</a> · <a href="/es/pittsburgh">Pittsburgh</a> · <a href="/es/prague">Praga</a> · <a href="/es/providence">Providence</a> · <a href="/es/raleigh">Raleigh</a> · <a href="/es/rome">Roma</a> · <a href="/es/tampa">Tampa</a> · <a href="/es/tampere">Tampere</a> · <a href="/es/tilburg">Tilburg</a> · <a href="/es/tokyo">Tokio</a> · <a href="/es/washington">Washington</a> · <a href="/es/zurich">Zúrich</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="/es/barca">FC Barcelona</a> · <a href="/es/atletico">Atlético de Madrid</a> · <a href="/es/realmadrid">Real Madrid</a> · <a href="/es/boca">Boca Juniors</a> · <a href="/es/river">River Plate</a> · <a href="/es/liverpool">Liverpool FC</a> · <a href="/es/manutd">Manchester United</a> · <a href="/es/bayern">Bayern Munich</a> · <a href="/es/arsenal">Arsenal</a> · <a href="/es/everton">Everton</a> · <a href="/es/manchester-city">Manchester City</a> · <a href="/es/chelsea">Chelsea</a> · <a href="/es/tottenham">Tottenham</a> · <a href="/es/leeds">Leeds United</a> · <a href="/es/49ers">San Francisco 49ers</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="/es/realmadrid-in-madrid">Real Madrid en Madrid</a> · <a href="/es/barca-in-barcelona">FC Barcelona en Barcelona</a> · <a href="/es/atletico-in-london">Atlético de Madrid en Londres</a> · <a href="/es/atletico-in-madrid">Atlético de Madrid en Madrid</a> · <a href="/es/atletico-in-paris">Atlético de Madrid en París</a> · <a href="/es/arsenal-in-london">Arsenal en Londres</a> · <a href="/es/everton-in-liverpool">Everton en Liverpool</a> · <a href="/es/liverpool-in-liverpool">Liverpool FC en Liverpool</a> · <a href="/es/barca-in-london">FC Barcelona en Londres</a> · <a href="/es/liverpool-in-new-york">Liverpool FC en Nueva York</a> · <a href="/es/liverpool-in-paris">Liverpool FC en París</a> · <a href="/es/arsenal-in-chicago">Arsenal en Chicago</a></p>
+      <p><strong>Guías:</strong> <a href="/es/fixtures">Partidos de esta semana</a> · <a href="/es/this-week">Los grandes partidos de la semana</a> · <a href="/es/nfl-spain">NFL en España</a> · <a href="/es/nfl-france">NFL en Francia</a> · <a href="/es/nfl-germany">NFL en Alemania</a> · <a href="/es/nfl-italy">NFL en Italia</a> · <a href="/es/laliga-china">LaLiga en China</a> · <a href="/es/india">Fútbol en la India</a></p>
+      <p><a href="/es/legal">Aviso legal, privacidad y cookies</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

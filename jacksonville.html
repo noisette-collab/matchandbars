@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports Bars in Jacksonville: Where to Watch the Match | Match & Bars</title>
+  <meta name="description" content="Where to watch the Jaguars, the NFL and soccer in Jacksonville, Florida: sports bars Downtown, in Riverside, Southside, Arlington and near the beaches." />
+  <link rel="canonical" href="https://www.matchandbars.com/jacksonville" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/jacksonville" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/jacksonville" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/jacksonville" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sports Bars in Jacksonville: Where to Watch the Match | Match &amp; Bars" />
+  <meta property="og:description" content="Where to watch the Jaguars, the NFL and soccer in Jacksonville, Florida: sports bars Downtown, in Riverside, Southside, Arlington and near the beaches." />
+  <meta property="og:url" content="https://www.matchandbars.com/jacksonville" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <script src="/consent.js" defer></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/for-bars">Got a bar?</a>
+        <a href="/">Directory</a>
+        <a href="/fixtures">Fixtures</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Cities ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (54)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (20)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/athens">Athens</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/benidorm">Benidorm</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/budapest">Budapest</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cluj-napoca">Cluj-Napoca</a>
+                <a href="/copenhagen">Copenhagen</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/galway">Galway</a>
+                <a href="/istanbul">Istanbul</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/ljubljana">Ljubljana</a>
+                <a href="/london">London</a>
+                <a href="/luxembourg">Luxembourg</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/oslo">Oslo</a>
+                <a href="/paris">Paris</a>
+                <a href="/prague">Prague</a>
+                <a href="/rome">Rome</a>
+                <a href="/stockholm">Stockholm</a>
+                <a href="/tampere">Tampere</a>
+                <a href="/tilburg">Tilburg</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/anchorage">Anchorage</a>
+                <a href="/atlanta">Atlanta</a>
+                <a href="/boston">Boston</a>
+                <a href="/charlotte">Charlotte</a>
+                <a href="/greenville">Greenville</a>
+                <a href="/honolulu">Honolulu</a>
+                <a href="/houston">Houston</a>
+                <a href="/jacksonville">Jacksonville</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/miami">Miami</a>
+                <a href="/nashville">Nashville</a>
+                <a href="/new-york">New York</a>
+                <a href="/orlando">Orlando</a>
+                <a href="/philadelphia">Philadelphia</a>
+                <a href="/pittsburgh">Pittsburgh</a>
+                <a href="/providence">Providence</a>
+                <a href="/raleigh">Raleigh</a>
+                <a href="/tampa">Tampa</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Your team ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (15)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (8)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Language"><a href="/jacksonville" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/jacksonville" hreflang="es" lang="es">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Sports Bars in Jacksonville</h1><p class="lead">Where to watch the Jaguars, the NFL, college football and Liverpool</p><p><a class="maps" href="/?city=Jacksonville" style="color:white;border-color:white;">Open Jacksonville on the map</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>In short:</strong> Match &amp; Bars lists 33 places to watch live sport in Jacksonville: 32 sports bars and 1 supporters club venue. On the map every venue is blue until you pick a match: then the supporters clubs of both teams and the bars that have confirmed it turn green, and the rest turn grey because they have not confirmed it yet (ask before you go).</p>
+    <a class="map-cta" href="/?city=Jacksonville" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Pick a match and see who&#x27;s showing it in Jacksonville</strong><small>Interactive map: choose a match and confirmed venues turn green</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Where to watch the match in Jacksonville, area by area</h2>
+      <p>Jacksonville covers a huge area on both sides of the St. Johns River, and its sports bars are spread all over it. Choose one on your side of the river, because crossing the city for a match takes time.</p>
+      <ul>
+        <li><strong>Downtown and Springfield:</strong> Bay Street Sports Grill, Pour Taproom on Laura Street, That Bar at the Arena on A. Philip Randolph Boulevard and Strings Sports Brewery on North Main Street.</li>
+        <li><strong>Riverside and Murray Hill:</strong> Hoptinger Bier Garden on Park Street, Kickbacks Gastropub and Dart Bar on King Street, and The Garage on Post Street.</li>
+        <li><strong>Southside and Baymeadows:</strong> Culhane's Irish Pub, Island Wing Company and Fore Score, plus My Place, My Tap Room and WDs Tap Room along Baymeadows Road.</li>
+        <li><strong>Arlington and towards the beaches:</strong> 1st &amp; Goal, Broken Spoke and Scoreboard in Arlington, Twin Peaks on Atlantic Boulevard and Brew and Barrel Tavern on Beach Boulevard.</li>
+        <li><strong>South of the city:</strong> Legacy Ale Works on Old St. Augustine Road is where the official Liverpool supporters club of Jacksonville meets.</li>
+        <li><strong>Westside and Northside:</strong> Overtime Sports Bar and Iguanas to the west, and Oceanway Pub and Xtreme Wings on North Main Street.</li>
+      </ul>
+      <p>The map and the list below show every sports bar and supporters club we have in the city, nearest first when you share your location. Pick a match and the venues confirmed for it turn green: the supporters clubs of both teams and the bars that announced it. The ones in grey have not confirmed it yet, so ask before you go.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in Jacksonville</strong> (data of <time datetime="2026-12-30">30 Dec 2026</time>): 33 venues · 1 supporters clubs. <span class="mab-round">This week (<time datetime="2026-12-30">Wed 30 Dec</time> – <time datetime="2027-01-03">Sun 3 Jan</time>): 1 venue confirmed in green for at least one of its 87 remaining matches.</span></p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Jacksonville">
+    <div class="section-head"><h2>All sports bars and supporters clubs in Jacksonville</h2><p>33</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="jacksonville-front-runners-taphouse">
+      <div class="mab-head"><h3>Front Runners Taphouse</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">3605 Philips Hwy, Jacksonville, FL 32207 · <a class="mab-maplink" href="https://maps.google.com/?q=Front+Runners+Taphouse+3605+Philips+Hwy,+Jacksonville,+FL+32207" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-front-runners-taphouse">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-that-bar-at-the-arena">
+      <div class="mab-head"><h3>That Bar at the Arena</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">234 A Philip Randolph Blvd, Jacksonville, FL 32202 · <a class="mab-maplink" href="https://maps.google.com/?q=That+Bar+at+the+Arena+234+A+Philip+Randolph+Blvd,+Jacksonville,+FL+32202" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-that-bar-at-the-arena">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-bay-street-sports-grill">
+      <div class="mab-head"><h3>Bay Street Sports Grill</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">119 E Bay St, Jacksonville, FL 32202 · <a class="mab-maplink" href="https://maps.google.com/?q=Bay+Street+Sports+Grill+119+E+Bay+St,+Jacksonville,+FL+32202" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-bay-street-sports-grill">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-pour-taproom">
+      <div class="mab-head"><h3>Pour Taproom</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">61 N Laura St, Jacksonville, FL 32202 · <a class="mab-maplink" href="https://maps.google.com/?q=Pour+Taproom+61+N+Laura+St,+Jacksonville,+FL+32202" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-pour-taproom">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-broken-spoke">
+      <div class="mab-head"><h3>Broken Spoke</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1529 University Blvd N, Jacksonville, FL 32211 · <a class="mab-maplink" href="https://maps.google.com/?q=Broken+Spoke+1529+University+Blvd+N,+Jacksonville,+FL+32211" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-broken-spoke">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-1st-goal-sports-bar">
+      <div class="mab-head"><h3>1st &amp; Goal Sports Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1111 Cesery Blvd, Jacksonville, FL 32211 · <a class="mab-maplink" href="https://maps.google.com/?q=1st+%26+Goal+Sports+Bar+1111+Cesery+Blvd,+Jacksonville,+FL+32211" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-1st-goal-sports-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-hoptinger-bier-garden">
+      <div class="mab-head"><h3>Hoptinger Bier Garden</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1037 Park St, Jacksonville, FL 32204 · <a class="mab-maplink" href="https://maps.google.com/?q=Hoptinger+Bier+Garden+1037+Park+St,+Jacksonville,+FL+32204" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-hoptinger-bier-garden">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-strings-sports-brewery">
+      <div class="mab-head"><h3>Strings Sports Brewery</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1850 N Main St, Jacksonville, FL 32206 · <a class="mab-maplink" href="https://maps.google.com/?q=Strings+Sports+Brewery+1850+N+Main+St,+Jacksonville,+FL+32206" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-strings-sports-brewery">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-cowtown-tavern">
+      <div class="mab-head"><h3>Cowtown Tavern</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1610 University Blvd W, Jacksonville, FL 32217 · <a class="mab-maplink" href="https://maps.google.com/?q=Cowtown+Tavern+1610+University+Blvd+W,+Jacksonville,+FL+32217" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-cowtown-tavern">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-dart-bar-games">
+      <div class="mab-head"><h3>Dart Bar &amp; Games</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1261 King St, Jacksonville, FL 32204 · <a class="mab-maplink" href="https://maps.google.com/?q=Dart+Bar+%26+Games+1261+King+St,+Jacksonville,+FL+32204" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-dart-bar-games">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-scoreboard-sports-bar-grill">
+      <div class="mab-head"><h3>Scoreboard Sports Bar &amp; Grill</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">6051 Merrill Rd, Jacksonville, FL 32277 · <a class="mab-maplink" href="https://maps.google.com/?q=Scoreboard+Sports+Bar+%26+Grill+6051+Merrill+Rd,+Jacksonville,+FL+32277" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-scoreboard-sports-bar-grill">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-the-garage">
+      <div class="mab-head"><h3>The Garage</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">2692 Post St, Jacksonville, FL 32204 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Garage+2692+Post+St,+Jacksonville,+FL+32204" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-the-garage">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-kickbacks-gastropub">
+      <div class="mab-head"><h3>Kickbacks Gastropub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">910 King St, Jacksonville, FL 32204 · <a class="mab-maplink" href="https://maps.google.com/?q=Kickbacks+Gastropub+910+King+St,+Jacksonville,+FL+32204" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-kickbacks-gastropub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-island-wing-company-grill-bar">
+      <div class="mab-head"><h3>Island Wing Company Grill &amp; Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">4409 Southside Boulevard, Jacksonville, FL 32216 · <a class="mab-maplink" href="https://maps.google.com/?q=Island+Wing+Company+Grill+%26+Bar+4409+Southside+Boulevard,+Jacksonville,+FL+32216" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-island-wing-company-grill-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-culhanes-irish-pub-restaurant-southside">
+      <div class="mab-head"><h3>Culhane&#x27;s Irish Pub &amp; Restaurant – Southside</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">9720 Deer Lake Court, Jacksonville, FL 32246 · <a class="mab-maplink" href="https://maps.google.com/?q=Culhane%27s+Irish+Pub+%26+Restaurant+%E2%80%93+Southside+9720+Deer+Lake+Court,+Jacksonville,+FL+32246" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-culhanes-irish-pub-restaurant-southside">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-lillians-sports-grill">
+      <div class="mab-head"><h3>Lillian&#x27;s Sports Grill</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">5393 Roosevelt Boulevard, Jacksonville, FL 32210 · <a class="mab-maplink" href="https://maps.google.com/?q=Lillian%27s+Sports+Grill+5393+Roosevelt+Boulevard,+Jacksonville,+FL+32210" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-lillians-sports-grill">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-overtime-sports-bar">
+      <div class="mab-head"><h3>Overtime Sports Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">6337 San Juan Ave, Jacksonville, FL 32210 · <a class="mab-maplink" href="https://maps.google.com/?q=Overtime+Sports+Bar+6337+San+Juan+Ave,+Jacksonville,+FL+32210" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-overtime-sports-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-my-place-bar-grill">
+      <div class="mab-head"><h3>My Place Bar &amp; Grill</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">9550 Baymeadows Rd #29, Jacksonville, FL 32256 · <a class="mab-maplink" href="https://maps.google.com/?q=My+Place+Bar+%26+Grill+9550+Baymeadows+Rd+%2329,+Jacksonville,+FL+32256" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-my-place-bar-grill">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-my-tap-room">
+      <div class="mab-head"><h3>My Tap Room</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">9550 Baymeadows Rd, Jacksonville, FL 32256 · <a class="mab-maplink" href="https://maps.google.com/?q=My+Tap+Room+9550+Baymeadows+Rd,+Jacksonville,+FL+32256" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-my-tap-room">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-fore-score">
+      <div class="mab-head"><h3>Fore Score</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">7570 Gate Pkwy #109, Jacksonville, FL 32256 · <a class="mab-maplink" href="https://maps.google.com/?q=Fore+Score+7570+Gate+Pkwy+%23109,+Jacksonville,+FL+32256" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-fore-score">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-bluesky-bar-grill">
+      <div class="mab-head"><h3>BlueSky Bar &amp; Grill</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1700 Monument Rd Suite 1, Jacksonville, FL 32225 · <a class="mab-maplink" href="https://maps.google.com/?q=BlueSky+Bar+%26+Grill+1700+Monument+Rd+Suite+1,+Jacksonville,+FL+32225" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-bluesky-bar-grill">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-twin-peaks">
+      <div class="mab-head"><h3>Twin Peaks</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">11892 Atlantic Blvd, Jacksonville, FL 32225 · <a class="mab-maplink" href="https://maps.google.com/?q=Twin+Peaks+11892+Atlantic+Blvd,+Jacksonville,+FL+32225" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-twin-peaks">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-wds-tap-room">
+      <div class="mab-head"><h3>WDs Tap Room</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">10915 Baymeadows Rd, Jacksonville, FL 32256 · <a class="mab-maplink" href="https://maps.google.com/?q=WDs+Tap+Room+10915+Baymeadows+Rd,+Jacksonville,+FL+32256" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-wds-tap-room">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-champions-mexican-sports-bar">
+      <div class="mab-head"><h3>Champion&#x27;s Mexican Sports Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">10920 Baymeadows Rd #33, Jacksonville, FL 32256 · <a class="mab-maplink" href="https://maps.google.com/?q=Champion%27s+Mexican+Sports+Bar+10920+Baymeadows+Rd+%2333,+Jacksonville,+FL+32256" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-champions-mexican-sports-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-iguanas-sport-bar-grill">
+      <div class="mab-head"><h3>Iguanas Sport Bar &amp; Grill</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">7451 103rd St Ste 8, Jacksonville, FL 32210 · <a class="mab-maplink" href="https://maps.google.com/?q=Iguanas+Sport+Bar+%26+Grill+7451+103rd+St+Ste+8,+Jacksonville,+FL+32210" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-iguanas-sport-bar-grill">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-xtreme-wings-oceanway">
+      <div class="mab-head"><h3>Xtreme Wings Oceanway</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">11565 N Main St #109, Jacksonville, FL 32218 · <a class="mab-maplink" href="https://maps.google.com/?q=Xtreme+Wings+Oceanway+11565+N+Main+St+%23109,+Jacksonville,+FL+32218" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-xtreme-wings-oceanway">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-rackem-up-sports-bar">
+      <div class="mab-head"><h3>Rack&#x27;em Up Sports Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">4268 Oldfield Crossing Dr, Jacksonville, FL 32223 · <a class="mab-maplink" href="https://maps.google.com/?q=Rack%27em+Up+Sports+Bar+4268+Oldfield+Crossing+Dr,+Jacksonville,+FL+32223" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-rackem-up-sports-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-oceanway-pub">
+      <div class="mab-head"><h3>Oceanway Pub</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">12961 N Main St #206, Jacksonville, FL 32218 · <a class="mab-maplink" href="https://maps.google.com/?q=Oceanway+Pub+12961+N+Main+St+%23206,+Jacksonville,+FL+32218" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-oceanway-pub">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-brew-and-barrel-tavern">
+      <div class="mab-head"><h3>Brew and Barrel Tavern</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">14333 Beach Blvd Ste 41, Jacksonville, FL 32250 · <a class="mab-maplink" href="https://maps.google.com/?q=Brew+and+Barrel+Tavern+14333+Beach+Blvd+Ste+41,+Jacksonville,+FL+32250" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-brew-and-barrel-tavern">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-mr-chubbys-wings">
+      <div class="mab-head"><h3>Mr Chubbys Wings</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">11043 Crystal Springs Road, Jacksonville, FL 32221 · <a class="mab-maplink" href="https://maps.google.com/?q=Mr+Chubbys+Wings+11043+Crystal+Springs+Road,+Jacksonville,+FL+32221" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-mr-chubbys-wings">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-legacy-ale-works">
+      <div class="mab-head"><h3>Legacy Ale Works</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">Legacy Ale Works, 14965 Old St Augustine Rd, Suite 129, Jacksonville, FL 32258 · <a class="mab-maplink" href="https://maps.google.com/?q=Legacy+Ale+Works+14965+Old+St+Augustine+Rd+Jacksonville+FL" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/liverpool">OLSC Jacksonville (Liverpool)</a></p>
+      <p class="mab-note">Veteran-owned craft brewery and kitchen with 27 house beers on tap, home of the OLSC Jacksonville. Premier League: Hull City vs Liverpool on Sat 26 Dec 2026, 12:30 PM (Eastern time).</p>
+      <p class="mab-ig"><a href="https://www.legacyaleworks.com" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/legacyale/" target="_blank" rel="noopener">@legacyale</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-legacy-ale-works">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-xtreme-wings-normandy">
+      <div class="mab-head"><h3>Xtreme Wings Normandy</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">11341 Normandy Blvd #101, Jacksonville, FL 32221 · <a class="mab-maplink" href="https://maps.google.com/?q=Xtreme+Wings+Normandy+11341+Normandy+Blvd+%23101,+Jacksonville,+FL+32221" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-xtreme-wings-normandy">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="jacksonville-dicks-wings-and-grill-mayport">
+      <div class="mab-head"><h3>Dick&#x27;s Wings and Grill Mayport</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">2434 Mayport Road, Jacksonville, FL 32233 · <a class="mab-maplink" href="https://maps.google.com/?q=Dick%27s+Wings+and+Grill+Mayport+2434+Mayport+Road,+Jacksonville,+FL+32233" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">NFL</span><span class="tag">Football</span></div>
+      <p class="mab-claim"><a href="/for-bars?venue=jacksonville-dicks-wings-and-grill-mayport">Run this venue? Confirm your matches →</a></p>
+    </article>
+    </div>
+    <p>Where to watch your team in Jacksonville: <a href="/liverpool-in-jacksonville">Liverpool</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Sports bars in Jacksonville", "description": "Match & Bars in Jacksonville (data of 30 Dec 2026): 33 venues · 1 supporters clubs. This week (Wed 30 Dec – Sun 3 Jan): 1 venue confirmed in green for at least one of its 87 remaining matches.", "numberOfItems": 33, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Front Runners Taphouse", "address": {"@type": "PostalAddress", "streetAddress": "3605 Philips Hwy, Jacksonville, FL 32207", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.289468, "longitude": -81.634896}, "hasMap": "https://maps.google.com/?q=Front+Runners+Taphouse+3605+Philips+Hwy,+Jacksonville,+FL+32207"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "That Bar at the Arena", "address": {"@type": "PostalAddress", "streetAddress": "234 A Philip Randolph Blvd, Jacksonville, FL 32202", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.32523, "longitude": -81.644127}, "hasMap": "https://maps.google.com/?q=That+Bar+at+the+Arena+234+A+Philip+Randolph+Blvd,+Jacksonville,+FL+32202"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Bay Street Sports Grill", "address": {"@type": "PostalAddress", "streetAddress": "119 E Bay St, Jacksonville, FL 32202", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.326002, "longitude": -81.655991}, "hasMap": "https://maps.google.com/?q=Bay+Street+Sports+Grill+119+E+Bay+St,+Jacksonville,+FL+32202"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Pour Taproom", "address": {"@type": "PostalAddress", "streetAddress": "61 N Laura St, Jacksonville, FL 32202", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.32701, "longitude": -81.65926}, "hasMap": "https://maps.google.com/?q=Pour+Taproom+61+N+Laura+St,+Jacksonville,+FL+32202"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Broken Spoke", "address": {"@type": "PostalAddress", "streetAddress": "1529 University Blvd N, Jacksonville, FL 32211", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.336358, "longitude": -81.602544}, "hasMap": "https://maps.google.com/?q=Broken+Spoke+1529+University+Blvd+N,+Jacksonville,+FL+32211"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "1st & Goal Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "1111 Cesery Blvd, Jacksonville, FL 32211", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.33208, "longitude": -81.596931}, "hasMap": "https://maps.google.com/?q=1st+%26+Goal+Sports+Bar+1111+Cesery+Blvd,+Jacksonville,+FL+32211"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Hoptinger Bier Garden", "address": {"@type": "PostalAddress", "streetAddress": "1037 Park St, Jacksonville, FL 32204", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.314419, "longitude": -81.680588}, "hasMap": "https://maps.google.com/?q=Hoptinger+Bier+Garden+1037+Park+St,+Jacksonville,+FL+32204"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Strings Sports Brewery", "address": {"@type": "PostalAddress", "streetAddress": "1850 N Main St, Jacksonville, FL 32206", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.346424, "longitude": -81.653969}, "hasMap": "https://maps.google.com/?q=Strings+Sports+Brewery+1850+N+Main+St,+Jacksonville,+FL+32206"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Cowtown Tavern", "address": {"@type": "PostalAddress", "streetAddress": "1610 University Blvd W, Jacksonville, FL 32217", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.260854, "longitude": -81.643879}, "hasMap": "https://maps.google.com/?q=Cowtown+Tavern+1610+University+Blvd+W,+Jacksonville,+FL+32217"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Dart Bar & Games", "address": {"@type": "PostalAddress", "streetAddress": "1261 King St, Jacksonville, FL 32204", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.311335, "longitude": -81.693992}, "hasMap": "https://maps.google.com/?q=Dart+Bar+%26+Games+1261+King+St,+Jacksonville,+FL+32204"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Scoreboard Sports Bar & Grill", "address": {"@type": "PostalAddress", "streetAddress": "6051 Merrill Rd, Jacksonville, FL 32277", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.351802, "longitude": -81.595778}, "hasMap": "https://maps.google.com/?q=Scoreboard+Sports+Bar+%26+Grill+6051+Merrill+Rd,+Jacksonville,+FL+32277"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "The Garage", "address": {"@type": "PostalAddress", "streetAddress": "2692 Post St, Jacksonville, FL 32204", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.313106, "longitude": -81.695157}, "hasMap": "https://maps.google.com/?q=The+Garage+2692+Post+St,+Jacksonville,+FL+32204"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Kickbacks Gastropub", "address": {"@type": "PostalAddress", "streetAddress": "910 King St, Jacksonville, FL 32204", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.313798, "longitude": -81.696323}, "hasMap": "https://maps.google.com/?q=Kickbacks+Gastropub+910+King+St,+Jacksonville,+FL+32204"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "Island Wing Company Grill & Bar", "address": {"@type": "PostalAddress", "streetAddress": "4409 Southside Boulevard, Jacksonville, FL 32216", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.266516, "longitude": -81.557518}, "hasMap": "https://maps.google.com/?q=Island+Wing+Company+Grill+%26+Bar+4409+Southside+Boulevard,+Jacksonville,+FL+32216"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Culhane's Irish Pub & Restaurant – Southside", "address": {"@type": "PostalAddress", "streetAddress": "9720 Deer Lake Court, Jacksonville, FL 32246", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.264705, "longitude": -81.555543}, "hasMap": "https://maps.google.com/?q=Culhane%27s+Irish+Pub+%26+Restaurant+%E2%80%93+Southside+9720+Deer+Lake+Court,+Jacksonville,+FL+32246"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "Lillian's Sports Grill", "address": {"@type": "PostalAddress", "streetAddress": "5393 Roosevelt Boulevard, Jacksonville, FL 32210", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.250292, "longitude": -81.698177}, "hasMap": "https://maps.google.com/?q=Lillian%27s+Sports+Grill+5393+Roosevelt+Boulevard,+Jacksonville,+FL+32210"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "Overtime Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "6337 San Juan Ave, Jacksonville, FL 32210", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.282109, "longitude": -81.747321}, "hasMap": "https://maps.google.com/?q=Overtime+Sports+Bar+6337+San+Juan+Ave,+Jacksonville,+FL+32210"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "My Place Bar & Grill", "address": {"@type": "PostalAddress", "streetAddress": "9550 Baymeadows Rd #29, Jacksonville, FL 32256", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.219416, "longitude": -81.559971}, "hasMap": "https://maps.google.com/?q=My+Place+Bar+%26+Grill+9550+Baymeadows+Rd+%2329,+Jacksonville,+FL+32256"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "My Tap Room", "address": {"@type": "PostalAddress", "streetAddress": "9550 Baymeadows Rd, Jacksonville, FL 32256", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.219418, "longitude": -81.559812}, "hasMap": "https://maps.google.com/?q=My+Tap+Room+9550+Baymeadows+Rd,+Jacksonville,+FL+32256"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "BarOrPub", "name": "Fore Score", "address": {"@type": "PostalAddress", "streetAddress": "7570 Gate Pkwy #109, Jacksonville, FL 32256", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.242802, "longitude": -81.51995}, "hasMap": "https://maps.google.com/?q=Fore+Score+7570+Gate+Pkwy+%23109,+Jacksonville,+FL+32256"}}, {"@type": "ListItem", "position": 21, "item": {"@type": "BarOrPub", "name": "BlueSky Bar & Grill", "address": {"@type": "PostalAddress", "streetAddress": "1700 Monument Rd Suite 1, Jacksonville, FL 32225", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.352882, "longitude": -81.508395}, "hasMap": "https://maps.google.com/?q=BlueSky+Bar+%26+Grill+1700+Monument+Rd+Suite+1,+Jacksonville,+FL+32225"}}, {"@type": "ListItem", "position": 22, "item": {"@type": "BarOrPub", "name": "Twin Peaks", "address": {"@type": "PostalAddress", "streetAddress": "11892 Atlantic Blvd, Jacksonville, FL 32225", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.319224, "longitude": -81.491423}, "hasMap": "https://maps.google.com/?q=Twin+Peaks+11892+Atlantic+Blvd,+Jacksonville,+FL+32225"}}, {"@type": "ListItem", "position": 23, "item": {"@type": "BarOrPub", "name": "WDs Tap Room", "address": {"@type": "PostalAddress", "streetAddress": "10915 Baymeadows Rd, Jacksonville, FL 32256", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.215913, "longitude": -81.519416}, "hasMap": "https://maps.google.com/?q=WDs+Tap+Room+10915+Baymeadows+Rd,+Jacksonville,+FL+32256"}}, {"@type": "ListItem", "position": 24, "item": {"@type": "BarOrPub", "name": "Champion's Mexican Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "10920 Baymeadows Rd #33, Jacksonville, FL 32256", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.215798, "longitude": -81.519238}, "hasMap": "https://maps.google.com/?q=Champion%27s+Mexican+Sports+Bar+10920+Baymeadows+Rd+%2333,+Jacksonville,+FL+32256"}}, {"@type": "ListItem", "position": 25, "item": {"@type": "BarOrPub", "name": "Iguanas Sport Bar & Grill", "address": {"@type": "PostalAddress", "streetAddress": "7451 103rd St Ste 8, Jacksonville, FL 32210", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.248349, "longitude": -81.770297}, "hasMap": "https://maps.google.com/?q=Iguanas+Sport+Bar+%26+Grill+7451+103rd+St+Ste+8,+Jacksonville,+FL+32210"}}, {"@type": "ListItem", "position": 26, "item": {"@type": "BarOrPub", "name": "Xtreme Wings Oceanway", "address": {"@type": "PostalAddress", "streetAddress": "11565 N Main St #109, Jacksonville, FL 32218", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.446624, "longitude": -81.639441}, "hasMap": "https://maps.google.com/?q=Xtreme+Wings+Oceanway+11565+N+Main+St+%23109,+Jacksonville,+FL+32218"}}, {"@type": "ListItem", "position": 27, "item": {"@type": "BarOrPub", "name": "Rack'em Up Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "4268 Oldfield Crossing Dr, Jacksonville, FL 32223", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.165471, "longitude": -81.603402}, "hasMap": "https://maps.google.com/?q=Rack%27em+Up+Sports+Bar+4268+Oldfield+Crossing+Dr,+Jacksonville,+FL+32223"}}, {"@type": "ListItem", "position": 28, "item": {"@type": "BarOrPub", "name": "Oceanway Pub", "address": {"@type": "PostalAddress", "streetAddress": "12961 N Main St #206, Jacksonville, FL 32218", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.471867, "longitude": -81.631117}, "hasMap": "https://maps.google.com/?q=Oceanway+Pub+12961+N+Main+St+%23206,+Jacksonville,+FL+32218"}}, {"@type": "ListItem", "position": 29, "item": {"@type": "BarOrPub", "name": "Brew and Barrel Tavern", "address": {"@type": "PostalAddress", "streetAddress": "14333 Beach Blvd Ste 41, Jacksonville, FL 32250", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.287974, "longitude": -81.43843}, "hasMap": "https://maps.google.com/?q=Brew+and+Barrel+Tavern+14333+Beach+Blvd+Ste+41,+Jacksonville,+FL+32250"}}, {"@type": "ListItem", "position": 30, "item": {"@type": "BarOrPub", "name": "Mr Chubbys Wings", "address": {"@type": "PostalAddress", "streetAddress": "11043 Crystal Springs Road, Jacksonville, FL 32221", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.305447, "longitude": -81.846334}, "hasMap": "https://maps.google.com/?q=Mr+Chubbys+Wings+11043+Crystal+Springs+Road,+Jacksonville,+FL+32221"}}, {"@type": "ListItem", "position": 31, "item": {"@type": "BarOrPub", "name": "Legacy Ale Works", "address": {"@type": "PostalAddress", "streetAddress": "Legacy Ale Works, 14965 Old St Augustine Rd, Suite 129, Jacksonville, FL 32258", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.143499, "longitude": -81.520297}, "url": "https://www.legacyaleworks.com", "hasMap": "https://maps.google.com/?q=Legacy+Ale+Works+14965+Old+St+Augustine+Rd+Jacksonville+FL", "sameAs": "https://www.instagram.com/legacyale/"}}, {"@type": "ListItem", "position": 32, "item": {"@type": "BarOrPub", "name": "Xtreme Wings Normandy", "address": {"@type": "PostalAddress", "streetAddress": "11341 Normandy Blvd #101, Jacksonville, FL 32221", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.26855, "longitude": -81.850596}, "hasMap": "https://maps.google.com/?q=Xtreme+Wings+Normandy+11341+Normandy+Blvd+%23101,+Jacksonville,+FL+32221"}}, {"@type": "ListItem", "position": 33, "item": {"@type": "BarOrPub", "name": "Dick's Wings and Grill Mayport", "address": {"@type": "PostalAddress", "streetAddress": "2434 Mayport Road, Jacksonville, FL 32233", "addressLocality": "Jacksonville"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.353848, "longitude": -81.4142}, "hasMap": "https://maps.google.com/?q=Dick%27s+Wings+and+Grill+Mayport+2434+Mayport+Road,+Jacksonville,+FL+32233"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Jacksonville sports bars: quick guide</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Neighbourhood</th><th>Sports / atmosphere</th><th>Ideal for</th></tr></thead><tbody><tr><td>Legacy Ale Works</td><td>Legacy Ale Works</td><td>Football · Liverpool fans</td><td>Liverpool matches</td></tr><tr><td>Front Runners Taphouse</td><td>3605 Philips Hwy</td><td>NFL, Football</td><td>NFL and football</td></tr><tr><td>That Bar at the Arena</td><td>234 A Philip Randolph Blvd</td><td>NFL, Football</td><td>NFL and football</td></tr><tr><td>Bay Street Sports Grill</td><td>119 E Bay St</td><td>NFL, Football</td><td>NFL and football</td></tr><tr><td>Pour Taproom</td><td>61 N Laura St</td><td>NFL, Football</td><td>NFL and football</td></tr><tr><td>Broken Spoke</td><td>1529 University Blvd N</td><td>NFL, Football</td><td>NFL and football</td></tr><tr><td>1st &amp; Goal Sports Bar</td><td>1111 Cesery Blvd</td><td>NFL, Football</td><td>NFL and football</td></tr><tr><td>Hoptinger Bier Garden</td><td>1037 Park St</td><td>NFL, Football</td><td>NFL and football</td></tr><tr><td>Strings Sports Brewery</td><td>1850 N Main St</td><td>NFL, Football</td><td>NFL and football</td></tr><tr><td>Cowtown Tavern</td><td>1610 University Blvd W</td><td>NFL, Football</td><td>NFL and football</td></tr></tbody></table></div>
+    <h2>Frequently asked questions</h2>
+    <h3>How many sports bars in Jacksonville are on Match &amp; Bars?</h3>
+    <p>Match &amp; Bars lists 33 venues in Jacksonville: 32 sports bars and 1 supporters club venue (1 supporters club in all; 1 of those venues are also sports bars open to everyone).</p>
+    <h3>Which teams have supporters clubs in Jacksonville?</h3>
+    <p>In Jacksonville there are supporters clubs of Liverpool (1). Each one meets at a bar to watch the matches.</p>
+    <h3>What do the green, blue and grey pins on the map mean?</h3>
+    <p>With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match &amp; Bars and the weekly confirmations checked by Match &amp; Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go.</p>
+    <h3>Where do the addresses come from?</h3>
+    <p>From public sources: the supporters clubs&#x27; own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says &quot;approximate location&quot;.</p>
+    <h3>How can a bar get listed or confirm its matches?</h3>
+    <p>On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to &quot;Run this venue? Confirm your matches&quot;. Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How many sports bars in Jacksonville are on Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars lists 33 venues in Jacksonville: 32 sports bars and 1 supporters club venue (1 supporters club in all; 1 of those venues are also sports bars open to everyone)."}}, {"@type": "Question", "name": "Which teams have supporters clubs in Jacksonville?", "acceptedAnswer": {"@type": "Answer", "text": "In Jacksonville there are supporters clubs of Liverpool (1). Each one meets at a bar to watch the matches."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/anchorage">Anchorage</a> · <a href="/athens">Athens</a> · <a href="/atlanta">Atlanta</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/greenville">Greenville</a> · <a href="/honolulu">Honolulu</a> · <a href="/houston">Houston</a> · <a href="/istanbul">Istanbul</a> · <a href="/jacksonville">Jacksonville</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/miami">Miami</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/nashville">Nashville</a> · <a href="/new-york">New York</a> · <a href="/orlando">Orlando</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/raleigh">Raleigh</a> · <a href="/rome">Rome</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampa">Tampa</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/49ers">San Francisco 49ers</a></p>
+      <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/arsenal-in-chicago">Arsenal in Chicago</a></p>
+      <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>
