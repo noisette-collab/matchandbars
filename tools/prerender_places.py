@@ -97,9 +97,9 @@ CITY_ES = {"London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "
            "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo"}
 SECTION = re.compile(r'(<section class="wrap" id="mab-places" (data-[^>]*)>)(.*?)(</section>)', re.S)
 SPORT_NAMES = {
-    "en": {"football": "Football", "nfl": "NFL", "rugby": "Rugby", "nba": "NBA", "cricket": "Cricket", "tennis": "Tennis",
+    "en": {"football": "Football", "nfl": "NFL", "college football": "College Football", "rugby": "Rugby", "nba": "NBA", "cricket": "Cricket", "tennis": "Tennis",
            "f1": "F1", "boxing": "Boxing", "golf": "Golf", "darts": "Darts", "ice hockey": "Ice hockey"},
-    "es": {"football": "Fútbol", "nfl": "NFL", "rugby": "Rugby", "nba": "NBA", "cricket": "Críquet", "tennis": "Tenis",
+    "es": {"football": "Fútbol", "nfl": "NFL", "college football": "College Football", "rugby": "Rugby", "nba": "NBA", "cricket": "Críquet", "tennis": "Tenis",
            "f1": "F1", "boxing": "Boxeo", "golf": "Golf", "darts": "Dardos", "ice hockey": "Hockey sobre hielo"},
 }
 
