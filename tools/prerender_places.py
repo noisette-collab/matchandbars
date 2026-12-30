@@ -53,7 +53,7 @@ CITY_PAGES = {
     "Istanbul": "istanbul.html", "Oslo": "oslo.html", "Stockholm": "stockholm.html", "Boston": "boston.html", "Copenhagen": "copenhagen.html", "Philadelphia": "philadelphia.html",
     "Benidorm": "benidorm.html", "Athens": "athens.html", "Tilburg": "tilburg.html", "Luxembourg": "luxembourg.html", "Pittsburgh": "pittsburgh.html", "Providence": "providence.html",
     "Galway": "galway.html", "Budapest": "budapest.html", "Cluj-Napoca": "cluj-napoca.html", "Tampere": "tampere.html",
-    "Atlanta": "atlanta.html", "Miami": "miami.html", "Jacksonville": "jacksonville.html", "Orlando": "orlando.html", "Tampa": "tampa.html", "Raleigh": "raleigh.html", "Nashville": "nashville.html", "Greenville": "greenville.html", "Houston": "houston.html", "Honolulu": "honolulu.html", "Anchorage": "anchorage.html",
+    "Atlanta": "atlanta.html", "Miami": "miami.html", "Jacksonville": "jacksonville.html", "Orlando": "orlando.html", "Tampa": "tampa.html", "Raleigh": "raleigh.html", "Nashville": "nashville.html", "Greenville": "greenville.html", "Houston": "houston.html", "Honolulu": "honolulu.html", "Anchorage": "anchorage.html", "Guadalajara (Mexico)": "guadalajara-mexico.html",
 }
 # Continent of each city page (header menu and home explorer); every city of CITY_PAGES must be here
 CITY_CONTINENT = {
@@ -62,7 +62,7 @@ CITY_CONTINENT = {
                "Istanbul", "Oslo", "Stockholm", "Copenhagen", "Benidorm", "Athens", "Tilburg",
                "Luxembourg", "Galway", "Budapest", "Cluj-Napoca", "Tampere"],
     "americas": ["New York", "Charlotte", "Los Angeles", "Mexico City", "Washington", "Boston", "Philadelphia", "Pittsburgh", "Providence",
-                 "Atlanta", "Miami", "Jacksonville", "Orlando", "Tampa", "Raleigh", "Nashville", "Greenville", "Houston", "Honolulu", "Anchorage"],
+                 "Atlanta", "Miami", "Jacksonville", "Orlando", "Tampa", "Raleigh", "Nashville", "Greenville", "Houston", "Honolulu", "Anchorage", "Guadalajara (Mexico)"],
     "asia": ["Tokyo"],
 }
 CONTINENT_NAMES = {
@@ -94,7 +94,7 @@ CITY_MIN_VENUES = 15  # minimum of physical venues for a city to get its own pag
 CITY_ES = {"London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
            "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Düsseldorf": "Düsseldorf",
            "Frankfurt": "Fráncfort", "Milan": "Milán", "Vienna": "Viena", "Florence": "Florencia", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia",
-           "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio",
+           "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Guadalajara (Mexico)": "Guadalajara (México)", "Tokyo": "Tokio",
            "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo"}
 SECTION = re.compile(r'(<section class="wrap" id="mab-places" (data-[^>]*)>)(.*?)(</section>)', re.S)
 SPORT_NAMES = {
