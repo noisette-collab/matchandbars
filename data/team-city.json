@@ -153,6 +153,12 @@
   },
   {
     "team": "Arsenal",
+    "city": "Houston",
+    "page": "arsenal-in-houston.html",
+    "clubs": 2
+  },
+  {
+    "team": "Arsenal",
     "city": "Los Angeles",
     "page": "arsenal-in-los-angeles.html",
     "clubs": 2
@@ -272,6 +278,12 @@
   },
   {
     "team": "Real Madrid",
+    "city": "San Antonio",
+    "page": "realmadrid-in-san-antonio.html",
+    "clubs": 2
+  },
+  {
+    "team": "Real Madrid",
     "city": "San Francisco",
     "page": "realmadrid-in-san-francisco.html",
     "clubs": 2,
@@ -293,6 +305,13 @@
     "team": "Arsenal",
     "city": "Athens",
     "page": "arsenal-in-athens.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "Austin",
+    "page": "arsenal-in-austin.html",
     "clubs": 1,
     "noindex": true
   },
@@ -334,6 +353,13 @@
     "team": "Arsenal",
     "city": "Durham",
     "page": "arsenal-in-durham.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "El Paso",
+    "page": "arsenal-in-el-paso.html",
     "clubs": 1,
     "noindex": true
   },
@@ -439,6 +465,13 @@
     "team": "Arsenal",
     "city": "Rome",
     "page": "arsenal-in-rome.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "San Antonio",
+    "page": "arsenal-in-san-antonio.html",
     "clubs": 1,
     "noindex": true
   },
@@ -556,6 +589,13 @@
   },
   {
     "team": "Barcelona",
+    "city": "Austin",
+    "page": "barca-in-austin.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Barcelona",
     "city": "Bilbao",
     "page": "barca-in-bilbao.html",
     "clubs": 1,
@@ -570,8 +610,29 @@
   },
   {
     "team": "Barcelona",
+    "city": "Dallas",
+    "page": "barca-in-dallas.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Barcelona",
     "city": "Dublin",
     "page": "barca-in-dublin.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Barcelona",
+    "city": "El Paso",
+    "page": "barca-in-el-paso.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Barcelona",
+    "city": "Houston",
+    "page": "barca-in-houston.html",
     "clubs": 1,
     "noindex": true
   },
@@ -696,6 +757,20 @@
   },
   {
     "team": "Chelsea",
+    "city": "El Paso",
+    "page": "chelsea-in-el-paso.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Chelsea",
+    "city": "Houston",
+    "page": "chelsea-in-houston.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Chelsea",
     "city": "Los Angeles",
     "page": "chelsea-in-los-angeles.html",
     "clubs": 1,
@@ -733,6 +808,13 @@
     "team": "Everton",
     "city": "Chicago",
     "page": "everton-in-chicago.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Everton",
+    "city": "Dallas",
+    "page": "everton-in-dallas.html",
     "clubs": 1,
     "noindex": true
   },
@@ -885,6 +967,13 @@
   },
   {
     "team": "Leeds United",
+    "city": "Houston",
+    "page": "leeds-in-houston.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Leeds United",
     "city": "Lisbon",
     "page": "leeds-in-lisbon.html",
     "clubs": 1,
@@ -1020,6 +1109,13 @@
     "team": "Liverpool",
     "city": "Hamburg",
     "page": "liverpool-in-hamburg.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Houston",
+    "page": "liverpool-in-houston.html",
     "clubs": 1,
     "noindex": true
   },
@@ -1326,6 +1422,13 @@
   },
   {
     "team": "Real Madrid",
+    "city": "Austin",
+    "page": "realmadrid-in-austin.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
     "city": "Charlotte",
     "page": "realmadrid-in-charlotte.html",
     "clubs": 1,
@@ -1398,6 +1501,13 @@
     "team": "San Francisco 49ers",
     "city": "Philadelphia",
     "page": "49ers-in-philadelphia.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "San Francisco 49ers",
+    "city": "San Antonio",
+    "page": "49ers-in-san-antonio.html",
     "clubs": 1,
     "noindex": true
   },
