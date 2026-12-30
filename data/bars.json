@@ -125809,6 +125809,26 @@
     "notesEs": "Peña del Espanyol. No aparece en el directorio actual de la federación (FCPE): comprueba que sigue activa antes de ir."
   },
   {
+    "id": "arsenal-birmingham-al-41st-street-pub",
+    "name": "Birmingham Gooners (41st Street Pub)",
+    "city": "Birmingham",
+    "zone": "Alabama",
+    "address": "130 41st St S, Ste 105, Birmingham, AL 35222 (41st Street Pub & Aircraft Sales, Avondale)",
+    "sports": ["football"],
+    "lat": 33.524646,
+    "lng": -86.774716,
+    "maps": "https://maps.google.com/?q=41st+Street+Pub+%26+Aircraft+Sales+130+41st+St+S+Birmingham+AL",
+    "instagram": "@bhmgooners",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Arsenal matches",
+    "notes": "Birmingham Gooners, Arsenal supporters club in Birmingham, Alabama, and a branch of Arsenal America. Their pub is 41st Street Pub, in Avondale. Not every match has a watch party: check their Instagram first.",
+    "notesEs": "Birmingham Gooners, peña del Arsenal en Birmingham (Alabama) y sección de Arsenal America. Su pub es el 41st Street Pub, en Avondale. No todos los partidos tienen quedada: mira antes su Instagram.",
+    "source": "arsenalamerica.com/branches; Instagram @bhmgooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
+  },
+  {
     "id": "rayo-bus-uno-madrid",
     "name": "Peña Rayista Bus Uno (Mesón Moreno)",
     "city": "Madrid",

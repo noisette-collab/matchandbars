@@ -1812,6 +1812,23 @@
     "date": "2026-12-30",
     "time": "19:30",
     "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "fulham-vs-arsenal-in-birmingham.html",
+    "venues": 3,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
     "city": "Bordeaux",
     "page": "fulham-vs-arsenal-in-bordeaux.html",
     "venues": 3,
@@ -2207,23 +2224,6 @@
     "page": "fulham-vs-arsenal-in-belgrade.html",
     "venues": 2,
     "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Fulham|Arsenal",
-    "home": "Fulham",
-    "away": "Arsenal",
-    "teams": [
-      "Fulham",
-      "Arsenal"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "fulham-vs-arsenal-in-birmingham.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
