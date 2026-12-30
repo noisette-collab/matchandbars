@@ -35567,14 +35567,15 @@
       "football",
       "cocktail bar"
     ],
-    "bestFor": "Tottenham matches",
-    "notes": "Tiki-style cocktail bar on Government Street, home of the Baton Rouge Spurs watch parties.",
-    "notesEs": "Bar de cócteles de estilo tiki en Government Street, donde ve los partidos la peña Baton Rouge Spurs.",
-    "source": "Instagram @pelicantomars, @btrspurs; OpenStreetMap",
+    "bestFor": "Tottenham and Manchester City matches",
+    "notes": "Tiki-style cocktail bar on Government Street, home of the Baton Rouge Spurs and Baton Rouge Cityzens watch parties.",
+    "notesEs": "Bar de cócteles de estilo tiki en Government Street, donde ven los partidos las peñas Baton Rouge Spurs y Baton Rouge Cityzens.",
+    "source": "Instagram @pelicantomars, @btrspurs, @brcityzens; OpenStreetMap",
     "isPena": false,
     "community": false,
     "confirmedMatches": [
-      "2026-12-19|Liverpool|Tottenham"
+      "2026-12-19|Liverpool|Tottenham",
+      "2027-01-03|Manchester City|Tottenham"
     ]
   },
   {
@@ -35606,6 +35607,37 @@
     "community": false,
     "confirmedMatches": [
       "2026-12-19|Liverpool|Tottenham"
+    ]
+  },
+  {
+    "id": "mancity-baton-rouge-pelican-to-mars",
+    "name": "Baton Rouge Cityzens (Pelican to Mars)",
+    "venue": "batonrouge-pelican-to-mars",
+    "venueName": "Pelican to Mars",
+    "city": "Baton Rouge",
+    "zone": "Mid City",
+    "address": "2678 Government St, Baton Rouge, LA 70806 (Pelican to Mars)",
+    "sports": [
+      "football"
+    ],
+    "lat": 30.44366,
+    "lng": -91.16056,
+    "maps": "https://maps.google.com/?q=Pelican+to+Mars+2678+Government+St%2C+Baton+Rouge%2C+LA+70806",
+    "instagram": "@brcityzens",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Baton Rouge Cityzens, Manchester City supporters in Baton Rouge. Watch party at Pelican to Mars: Man City vs Tottenham on Sun 3 Jan 2027, 10:30 AM (Central time).",
+    "notesEs": "Baton Rouge Cityzens, peña del Manchester City en Baton Rouge. Watch party en Pelican to Mars: Man City - Tottenham el domingo 3 de enero de 2027 a las 10:30 (hora central).",
+    "source": "Instagram @brcityzens",
+    "isPena": true,
+    "team": "Manchester City",
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|Manchester City|Tottenham"
     ]
   },
   {
