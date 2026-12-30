@@ -758,10 +758,10 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
-    "city": "Liverpool",
-    "page": "everton-vs-manchester-city-in-liverpool.html",
-    "venues": 6,
-    "confirmed": 1,
+    "city": "Bordeaux",
+    "page": "everton-vs-manchester-city-in-bordeaux.html",
+    "venues": 5,
+    "confirmed": 3,
     "noindex": true
   },
   {
@@ -775,10 +775,10 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
-    "city": "Bordeaux",
-    "page": "everton-vs-manchester-city-in-bordeaux.html",
+    "city": "Liverpool",
+    "page": "everton-vs-manchester-city-in-liverpool.html",
     "venues": 5,
-    "confirmed": 3,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -1812,6 +1812,23 @@
     "date": "2026-12-30",
     "time": "19:30",
     "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "fulham-vs-arsenal-in-birmingham.html",
+    "venues": 3,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
     "city": "Bordeaux",
     "page": "fulham-vs-arsenal-in-bordeaux.html",
     "venues": 3,
@@ -2207,23 +2224,6 @@
     "page": "fulham-vs-arsenal-in-belgrade.html",
     "venues": 2,
     "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Fulham|Arsenal",
-    "home": "Fulham",
-    "away": "Arsenal",
-    "teams": [
-      "Fulham",
-      "Arsenal"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "fulham-vs-arsenal-in-birmingham.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
@@ -4684,7 +4684,7 @@
     "competition": "Premier League",
     "city": "Liverpool",
     "page": "leeds-vs-everton-in-liverpool.html",
-    "venues": 8,
+    "venues": 7,
     "confirmed": 3
   },
   {
@@ -5798,10 +5798,10 @@
     "date": "2027-01-02",
     "time": "13:00",
     "competition": "La Liga",
-    "city": "London",
-    "page": "rayo-vallecano-vs-atletico-madrid-in-london.html",
-    "venues": 8,
-    "confirmed": 1
+    "city": "Madrid",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-madrid.html",
+    "venues": 13,
+    "confirmed": 2
   },
   {
     "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
@@ -5814,10 +5814,10 @@
     "date": "2027-01-02",
     "time": "13:00",
     "competition": "La Liga",
-    "city": "Madrid",
-    "page": "rayo-vallecano-vs-atletico-madrid-in-madrid.html",
+    "city": "London",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-london.html",
     "venues": 8,
-    "confirmed": 2
+    "confirmed": 1
   },
   {
     "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
@@ -7809,7 +7809,7 @@
     "competition": "La Liga",
     "city": "Barcelona",
     "page": "espanyol-vs-barcelona-in-barcelona.html",
-    "venues": 16,
+    "venues": 19,
     "confirmed": 6
   },
   {
@@ -8145,6 +8145,40 @@
     "competition": "La Liga",
     "city": "San Francisco",
     "page": "espanyol-vs-barcelona-in-san-francisco.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Espanyol|Barcelona",
+    "home": "Espanyol",
+    "away": "Barcelona",
+    "teams": [
+      "Espanyol",
+      "Barcelona"
+    ],
+    "date": "2027-01-02",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Sant Adrià de Besòs",
+    "page": "espanyol-vs-barcelona-in-sant-adria-de-besos.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Espanyol|Barcelona",
+    "home": "Espanyol",
+    "away": "Barcelona",
+    "teams": [
+      "Espanyol",
+      "Barcelona"
+    ],
+    "date": "2027-01-02",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Sant Joan Despí",
+    "page": "espanyol-vs-barcelona-in-sant-joan-despi.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true

@@ -5292,27 +5292,6 @@
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
   {
-  "id": "everton-winslow",
-  "name": "The Winslow (Goodison)",
-  "city": "Liverpool",
-  "zone": "Europe",
-  "barrio": "Walton",
-  "address": "31 Goodison Rd, Liverpool L4 4EH (The Winslow Hotel)",
-  "sports": ["football"],
-  "lat": 53.4385,
-  "lng": -2.9665,
-  "maps": "https://maps.google.com/?q=The+Winslow+Hotel+31+Goodison+Rd+Liverpool",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Everton matches",
-  "notes": "Classic Everton pub near Goodison Park.",
-  "notesEs": "Pub clásico del Everton junto a Goodison Park.",
-  "source": "Match & Bars supporters clubs",
-  "isPena": true,
-  "team": "Everton",
-  "community": true,
-  "confirmedMatches": ["2026-12-13|Brighton|Everton"]
-},
-  {
   "id": "everton-denbigh",
   "name": "Hans Tours (The Denbigh Castle)",
   "city": "Liverpool",
@@ -6210,24 +6189,26 @@
 },
   {
     "id": "bcn-ovella",
-    "name": "L'Ovella Negra Poblenou",
+    "name": "L'Ovella Negra Marina",
     "city": "Barcelona",
     "zone": "Poblenou",
     "barrio": "Sant Martí",
-    "address": "Carrer de Zamora, 78",
+    "address": "Carrer de Zamora, 78, 08018 Barcelona",
     "sports": [
       "football"
     ],
     "lat": 41.39607,
     "lng": 2.19001,
-    "maps": "https://maps.google.com/?q=L'Ovella+Negra+Poblenou+Carrer+de+Zamora,+78+Barcelona",
+    "maps": "https://maps.google.com/?q=L%27Ovella+Negra+Marina+Carrer+de+Zamora+78+08018+Barcelona",
     "tags": [
       "football"
     ],
     "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides",
-    "web": "http://www.ovellanegra.net"
+    "notes": "Huge 2,000 m² tavern in Poblenou that shows the big football matches on large screens. Tables can be booked, but they are only held until a set time.",
+    "source": "barcelonaurbana.com; barcelonasecreta.com; guia.barcelona.cat",
+    "web": "https://ovellanegra.net",
+    "notesEs": "Taberna enorme de 2.000 m² en el Poblenou que pone los partidos grandes en pantallas gigantes. Se puede reservar mesa, pero solo la guardan hasta una hora límite.",
+    "venueRole": "tv_watch_party"
   },
   {
     "id": "bcn-george",
@@ -6250,10 +6231,12 @@
       "nfl"
     ],
     "bestFor": "football, rugby, nfl",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides",
+    "notes": "Large Irish pub on Plaça Urquinaona with a big HD screen. No bookings on Clásico or Champions League nights.",
+    "source": "barcelonaurbana.com",
     "web": "https://thegeorgepayne.com",
-    "confirmedMatches": ["2026-12-21|Chelsea|Aston Villa", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-26|Indianapolis Colts|Cincinnati Bengals", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-29|Everton|Manchester City", "2027-01-02|Espanyol|Barcelona", "2026-12-29|Tottenham|Brighton", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Crystal Palace|Bournemouth", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Brighton|Manchester United", "2027-01-02|Arsenal|Ipswich", "2027-01-02|Liverpool|Coventry", "2027-01-02|Bournemouth|Aston Villa", "2027-01-03|Chelsea|Newcastle", "2027-01-03|Real Madrid|Getafe", "2027-01-03|Manchester City|Tottenham"]
+    "confirmedMatches": ["2026-12-21|Chelsea|Aston Villa", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-26|Indianapolis Colts|Cincinnati Bengals", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-29|Everton|Manchester City", "2027-01-02|Espanyol|Barcelona", "2026-12-29|Tottenham|Brighton", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Crystal Palace|Bournemouth", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Brighton|Manchester United", "2027-01-02|Arsenal|Ipswich", "2027-01-02|Liverpool|Coventry", "2027-01-02|Bournemouth|Aston Villa", "2027-01-03|Chelsea|Newcastle", "2027-01-03|Real Madrid|Getafe", "2027-01-03|Manchester City|Tottenham"],
+    "notesEs": "Pub irlandés grande en la plaza Urquinaona con pantalla HD gigante. No admite reservas en noches de Clásico ni de Champions.",
+    "venueRole": "tv_watch_party"
   },
   {
     "id": "bcn-braceria-italiana",
@@ -6300,10 +6283,12 @@
       "nfl"
     ],
     "bestFor": "football, nfl",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides",
+    "notes": "Central sports bar next to Plaça de Catalunya with 3 projectors and 9 TVs. Takes bookings.",
+    "source": "barcelonaurbana.com",
     "web": "https://www.belushis.com/barcelona-las-ramblas",
-    "confirmedMatches": ["2026-12-21|Chelsea|Aston Villa", "2026-12-21|Athletic Club|Real Betis", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-22|Inter|Lazio", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Las Vegas Raiders|Tennessee Titans", "2026-12-27|Kansas City Chiefs|San Francisco 49ers", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City", "2027-01-02|Jacksonville Jaguars|Washington Commanders", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Fulham|Arsenal", "2026-12-30|Newcastle|Nottingham Forest", "2026-12-30|Aston Villa|Liverpool", "2026-12-30|Ipswich|Chelsea"]
+    "confirmedMatches": ["2026-12-21|Chelsea|Aston Villa", "2026-12-21|Athletic Club|Real Betis", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-22|Inter|Lazio", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Las Vegas Raiders|Tennessee Titans", "2026-12-27|Kansas City Chiefs|San Francisco 49ers", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City", "2027-01-02|Jacksonville Jaguars|Washington Commanders", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Fulham|Arsenal", "2026-12-30|Newcastle|Nottingham Forest", "2026-12-30|Aston Villa|Liverpool", "2026-12-30|Ipswich|Chelsea"],
+    "notesEs": "Bar deportivo céntrico junto a la plaza de Catalunya, con 3 proyectores y 9 televisores. Admite reservas.",
+    "venueRole": "tv_watch_party"
   },
   {
     "id": "bcn-collins",
@@ -7061,120 +7046,6 @@
     "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
     "source": "Public guides",
     "confirmedMatches": ["2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City", "2026-12-30|Fulham|Arsenal", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Brighton|Manchester United", "2027-01-02|Arsenal|Ipswich", "2027-01-02|Bournemouth|Aston Villa", "2027-01-02|Rayo Vallecano|Atlético Madrid", "2027-01-02|Espanyol|Barcelona", "2027-01-03|Villarreal|Sevilla", "2027-01-03|Real Madrid|Getafe", "2027-01-03|Chelsea|Newcastle", "2027-01-03|Manchester City|Tottenham"]
-  },
-  {
-    "id": "mad-stromboli",
-    "name": "Stromboli Sports Bar",
-    "city": "Madrid",
-    "zone": "Malasaña",
-    "address": "C. del Pez",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.4235,
-    "lng": -3.7055,
-    "maps": "https://maps.google.com/?q=Stromboli+Sports+Bar+C.+del+Pez+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-sports",
-    "name": "Sports Bar Madrid",
-    "city": "Madrid",
-    "zone": "Centro",
-    "address": "C. de la Cruz",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.416,
-    "lng": -3.7025,
-    "maps": "https://maps.google.com/?q=Sports+Bar+Madrid+C.+de+la+Cruz+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-peacock",
-    "name": "The Peacock",
-    "city": "Madrid",
-    "zone": "Chueca",
-    "address": "C. de Barbieri",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.4218,
-    "lng": -3.6985,
-    "maps": "https://maps.google.com/?q=The+Peacock+C.+de+Barbieri+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-redlion",
-    "name": "Red Lion",
-    "city": "Madrid",
-    "zone": "Sol",
-    "address": "C. de Espoz y Mina",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.4158,
-    "lng": -3.7038,
-    "maps": "https://maps.google.com/?q=Red+Lion+C.+de+Espoz+y+Mina+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-wicklow",
-    "name": "Wicklow",
-    "city": "Madrid",
-    "zone": "Tribunal",
-    "address": "C. de Fuencarral",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.4265,
-    "lng": -3.7008,
-    "maps": "https://maps.google.com/?q=Wicklow+C.+de+Fuencarral+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-goal",
-    "name": "Goal Sports Café",
-    "city": "Madrid",
-    "zone": "Arganzuela",
-    "address": "Paseo de las Delicias",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.399,
-    "lng": -3.6935,
-    "maps": "https://maps.google.com/?q=Goal+Sports+Café+Paseo+de+las+Delicias+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
   },
   {
     "id": "ber-kilkenny",
@@ -9409,22 +9280,23 @@
     "id": "bcn-sotavent",
     "name": "Sotavent",
     "city": "Barcelona",
-    "zone": "Barceloneta",
-    "barrio": "Ciutat Vella",
-    "address": "Carrer de l'Almirall Cervera, 6",
+    "zone": "Sarrià",
+    "barrio": "Sarrià",
+    "address": "Carrer Major de Sarrià, 61, 08017 Barcelona",
     "sports": [
       "football"
     ],
-    "lat": 41.3781,
-    "lng": 2.18889,
-    "maps": "https://maps.google.com/?q=Sotavent+Barcelona",
+    "lat": 41.39816,
+    "lng": 2.12239,
+    "maps": "https://maps.google.com/?q=Sotavent+Carrer+Major+de+Sarri%C3%A0+61+08017+Barcelona",
     "tags": [
       "football"
     ],
     "bestFor": "football",
-    "notes": "Named in Barcelona football-bar guides for LaLiga. Confirm the match. No confirmed website yet.",
-    "notesEs": "Aparece en las guías de bares de fútbol de Barcelona para LaLiga. Confirma el partido. Aún no tiene web confirmada.",
-    "source": "Barcelona Urbana"
+    "notes": "Neighbourhood bar in Sarrià with a projector, a big screen and billiards, and a mostly Barça crowd. No bookings on big match nights: first come, first served.",
+    "notesEs": "Bar de barrio en Sarrià con proyector, pantalla grande y billar, y ambiente sobre todo culé. En las noches de partido grande no reserva: se entra por orden de llegada.",
+    "source": "timeout.es; barcelonasecreta.com; barcelonaurbana.com",
+    "venueRole": "tv_watch_party"
   },
   {
     "id": "bcn-taverna",
@@ -9452,20 +9324,22 @@
     "city": "Barcelona",
     "zone": "Les Corts",
     "barrio": "les Corts",
-    "address": "Travessera de les Corts, 203",
+    "address": "Travessera de les Corts, 140, 08028 Barcelona",
     "sports": [
       "football"
     ],
-    "lat": 41.3868,
-    "lng": 2.1224,
-    "maps": "https://maps.google.com/?q=Bar+Estadio+Travessera+de+les+Corts+Barcelona",
+    "lat": 41.38096,
+    "lng": 2.12656,
+    "maps": "https://maps.google.com/?q=Bar+Estadio+Travessera+de+les+Corts+140+08028+Barcelona",
     "tags": [
       "football"
     ],
-    "bestFor": "football",
-    "notes": "Near Camp Nou. Used as a match-day bar. Confirm it is open.",
-    "notesEs": "Cerca del Camp Nou. Se usa como bar para los días de partido. Confirma que está abierto.",
-    "source": "Public guides"
+    "bestFor": "Barcelona home matches",
+    "notes": "Classic pre-match bar about 300 metres from the Spotify Camp Nou, on the Barça side of the city: tapas and beer before the game. In a Barcelona - Espanyol derby it is a home-fans area, not a place for Espanyol supporters.",
+    "notesEs": "Bar clásico de previa a unos 300 metros del Spotify Camp Nou, en zona culé: tapas y cerveza antes del partido. En un Barcelona - Espanyol es zona de afición local, no un sitio para la del Espanyol.",
+    "source": "barcelonasecreta.com; barcelonaurbana.com; OpenStreetMap",
+    "venueRole": "pre_match_stadium",
+    "homeTeam": "Barcelona"
   },
   {
     "id": "bcn-dubliner",
@@ -12163,32 +12037,6 @@
     "lat": 41.42619,
     "lng": 2.18254,
     "maps": "https://maps.google.com/?q=Penya+Barcelonista+Congrés+Barcelona",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false,
-    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
-  },
-  {
-    "id": "barca-9",
-    "name": "Penya Blanc i Blava de Sant Andreu",
-    "city": "Barcelona",
-    "zone": "Carrer Gran de Sant Andreu, 56",
-    "barrio": "Sant Andreu",
-    "address": "Carrer Gran de Sant Andreu, 56",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.4293,
-    "lng": 2.1904,
-    "maps": "https://maps.google.com/?q=Penya+Blanc+i+Blava+de+Sant+Andreu+Barcelona",
     "tags": [
       "football",
       "peña",
@@ -36202,8 +36050,8 @@
       "pub"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Pub on Hornsey Road near the Emirates, popular with Arsenal fans.",
-    "notesEs": "Pub en Hornsey Road cerca del Emirates, con ambiente del Arsenal.",
+    "notes": "Pub on Hornsey Road near the Emirates, popular with Arsenal fans. On match days it is for home fans.",
+    "notesEs": "Pub en Hornsey Road cerca del Emirates, con ambiente del Arsenal. Los días de partido es para la afición local.",
     "source": "Instagram @thetollington",
     "isPena": false,
     "community": false
@@ -36258,8 +36106,8 @@
       "chelsea"
     ],
     "bestFor": "Chelsea matches",
-    "notes": "Pub opposite Stamford Bridge where Chelsea FC was founded in 1905.",
-    "notesEs": "Pub frente a Stamford Bridge donde se fundó el Chelsea FC en 1905.",
+    "notes": "Pub opposite Stamford Bridge where Chelsea FC was founded in 1905. On match days you may be asked for a match ticket or membership card.",
+    "notesEs": "Pub frente a Stamford Bridge donde se fundó el Chelsea FC en 1905. Los días de partido pueden pedirte la entrada o el carné.",
     "source": "Instagram @butchers.hook; OpenStreetMap",
     "isPena": false,
     "community": false
@@ -125660,6 +125508,1080 @@
     "team": "Fulham",
     "community": false,
     "confirmedMatches": ["2027-01-02|Nottingham Forest|Fulham"]
+  },
+  {
+    "id": "bcn-taverna-universitat",
+    "name": "La Taverna de Barcelona",
+    "city": "Barcelona",
+    "zone": "Eixample",
+    "barrio": "l'Eixample",
+    "address": "Ronda de la Universitat, 37, 08007 Barcelona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.38732,
+    "lng": 2.16789,
+    "maps": "https://maps.google.com/?q=La+Taverna+de+Barcelona+Ronda+de+la+Universitat+37+Barcelona",
+    "tags": [
+      "football"
+    ],
+    "bestFor": "football",
+    "notes": "Traditional tavern near Plaça de Catalunya with several screens and a Barça crowd on LaLiga, Copa and Champions League nights. No bookings: first come, first served.",
+    "notesEs": "Taberna tradicional cerca de la plaza de Catalunya, con varias pantallas y ambiente culé en noches de Liga, Copa y Champions. No reserva: se entra por orden de llegada.",
+    "source": "timeout.es; barcelonaurbana.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "venueRole": "tv_watch_party"
+  },
+  {
+    "id": "cornella-casa-pepe",
+    "name": "Bar Restaurante Casa Pepe",
+    "city": "Cornellà de Llobregat",
+    "zone": "Baix Llobregat",
+    "address": "Avinguda del Baix Llobregat, 119, 08940 Cornellà de Llobregat",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.34946,
+    "lng": 2.0779,
+    "maps": "https://maps.google.com/?q=Restaurante+Casa+Pepe+Avinguda+del+Baix+Llobregat+119+Cornell%C3%A0+de+Llobregat",
+    "tags": [
+      "football"
+    ],
+    "bestFor": "Espanyol home matches",
+    "notes": "Espanyol pre-match bar opposite the RCDE Stadium. In the 2025-26 season Cornellà council made the bars on this avenue close two hours before kick-off; check whether that still applies. In a derby against Barcelona it is a home-fans area, not a place for Barça supporters.",
+    "notesEs": "Bar de previa del Espanyol frente al RCDE Stadium. En la temporada 2025-26 el Ayuntamiento de Cornellà obligó a cerrar los bares de esta avenida dos horas antes de los partidos; comprueba si sigue en vigor. En un derbi contra el Barcelona es zona de afición local, no un sitio para la del Barça.",
+    "source": "el1900.com; elllobregat.com; tripadvisor.es; CartoCiudad",
+    "isPena": false,
+    "community": false,
+    "venueRole": "pre_match_stadium",
+    "homeTeam": "Espanyol"
+  },
+  {
+    "id": "espanyol-cornella",
+    "name": "Penya Espanyolista de Cornellà de Llobregat",
+    "city": "Cornellà de Llobregat",
+    "zone": "Baix Llobregat",
+    "address": "Carrer de Sant Lluís, 49, 08940 Cornellà de Llobregat",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.35106,
+    "lng": 2.07537,
+    "maps": "https://maps.google.com/?q=Penya+Espanyolista+de+Cornell%C3%A0+de+Llobregat+Carrer+de+Sant+Llu%C3%ADs%2C+49%2C+08940+Cornell%C3%A0+de+Llobregat",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club with its own premises, a short walk from the RCDE Stadium.",
+    "notesEs": "Peña oficial del Espanyol con local propio, a un paseo del RCDE Stadium.",
+    "source": "fcpe.cat; CartoCiudad",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-sant-adria",
+    "name": "Penya Espanyolista de Sant Adrià de Besòs",
+    "city": "Sant Adrià de Besòs",
+    "zone": "Barcelonès",
+    "address": "Carrer d'Andreu Vidal, 7, 08930 Sant Adrià de Besòs (Ateneu Adrianenc)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.43261,
+    "lng": 2.21477,
+    "maps": "https://maps.google.com/?q=Penya+Espanyolista+de+Sant+Adri%C3%A0+de+Bes%C3%B2s+Carrer+d%27Andreu+Vidal%2C+7%2C+08930+Sant+Adri%C3%A0+de+Bes%C3%B2s+%28Ateneu+Adrianenc%29",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club based at the Ateneu Adrianenc.",
+    "notesEs": "Peña oficial del Espanyol con sede en el Ateneu Adrianenc.",
+    "source": "fcpe.cat; OpenStreetMap",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-sant-boi",
+    "name": "Penya Blanc-Blava de Sant Boi",
+    "city": "Sant Boi de Llobregat",
+    "zone": "Baix Llobregat",
+    "address": "Ronda de Sant Ramon, 109, 08830 Sant Boi de Llobregat",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.34743,
+    "lng": 2.02822,
+    "maps": "https://maps.google.com/?q=Penya+Blanc-Blava+de+Sant+Boi+Ronda+de+Sant+Ramon%2C+109%2C+08830+Sant+Boi+de+Llobregat",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club founded in 1983, with its own bar-restaurant.",
+    "notesEs": "Peña oficial del Espanyol fundada en 1983, con bar-restaurante propio.",
+    "source": "fcpe.cat; OpenStreetMap",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-sant-joan-despi",
+    "name": "Penya Blanc-Blava de Sant Joan Despí",
+    "city": "Sant Joan Despí",
+    "zone": "Baix Llobregat",
+    "address": "Carrer de Samontà, 33, 08970 Sant Joan Despí",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.37471,
+    "lng": 2.06474,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Penya+Blanc-Blava+de+Sant+Joan+Desp%C3%AD+Carrer+de+Samont%C3%A0%2C+33%2C+08970+Sant+Joan+Desp%C3%AD",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club founded in 1983, with its own premises.",
+    "notesEs": "Peña oficial del Espanyol fundada en 1983, con local propio.",
+    "source": "fcpe.cat; sjdespi.cat",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-sant-cugat",
+    "name": "Penya Pericos de Sant Cugat",
+    "city": "Sant Cugat del Vallès",
+    "zone": "Vallès Occidental",
+    "address": "Carrer de Sant Domènec, 34, Sant Cugat del Vallès",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.47368,
+    "lng": 2.08012,
+    "maps": "https://maps.google.com/?q=Penya+Pericos+de+Sant+Cugat+Carrer+de+Sant+Dom%C3%A8nec%2C+34%2C+Sant+Cugat+del+Vall%C3%A8s",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club with premises in the centre of Sant Cugat.",
+    "notesEs": "Peña oficial del Espanyol con local en el centro de Sant Cugat.",
+    "source": "fcpe.cat; CartoCiudad",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-bar-de-mou",
+    "name": "Penya Blanc-i-Blava El Bar de Mou",
+    "city": "Barcelona",
+    "zone": "Arc de Triomf",
+    "barrio": "l'Eixample",
+    "address": "Passeig de Sant Joan, 16, 08010 Barcelona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.39223,
+    "lng": 2.17947,
+    "maps": "https://maps.google.com/?q=Penya+Blanc-i-Blava+El+Bar+de+Mou+Passeig+de+Sant+Joan%2C+16%2C+08010+Barcelona",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club founded in 2009 and based in a bar next to the Arc de Triomf.",
+    "notesEs": "Peña oficial del Espanyol fundada en 2009, con sede en un bar junto al Arc de Triomf.",
+    "source": "fcpe.cat; pbibelbardemou.blogspot.com; OpenStreetMap",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-escullera",
+    "name": "Penya Blanc-Blava L'Escullera",
+    "city": "Barcelona",
+    "zone": "Fort Pienc",
+    "barrio": "l'Eixample",
+    "address": "Carrer de la Diputació, 412, 08013 Barcelona (Nogal)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.39897,
+    "lng": 2.17872,
+    "maps": "https://maps.google.com/?q=Penya+Blanc-Blava+L%27Escullera+Carrer+de+la+Diputaci%C3%B3%2C+412%2C+08013+Barcelona+%28Nogal%29",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club founded in 1991, based at the Nogal restaurant.",
+    "notesEs": "Peña oficial del Espanyol fundada en 1991, con sede en el restaurante Nogal.",
+    "source": "fcpe.cat; OpenStreetMap",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-gracia-guinardo",
+    "name": "Penya Blanc-Blava Vila de Gràcia i Guinardó",
+    "city": "Barcelona",
+    "zone": "Baix Guinardó",
+    "barrio": "Horta-Guinardó",
+    "address": "Carrer de Lepant, 406, 08025 Barcelona (Hotel Ilunion Bel Art)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.41021,
+    "lng": 2.16959,
+    "maps": "https://maps.google.com/?q=Penya+Blanc-Blava+Vila+de+Gr%C3%A0cia+i+Guinard%C3%B3+Carrer+de+Lepant%2C+406%2C+08025+Barcelona+%28Hotel+Ilunion+Bel+Art%29",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club founded in 2002, based at the Hotel Ilunion Bel Art.",
+    "notesEs": "Peña oficial del Espanyol fundada en 2002, con sede en el Hotel Ilunion Bel Art.",
+    "source": "fcpe.cat; OpenStreetMap",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "barca-9",
+    "name": "Penya Blanc i Blava de Sant Andreu",
+    "city": "Barcelona",
+    "zone": "Carrer Gran de Sant Andreu, 56",
+    "barrio": "Sant Andreu",
+    "address": "Carrer Gran de Sant Andreu, 56",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.4293,
+    "lng": 2.1904,
+    "maps": "https://maps.google.com/?q=Penya+Blanc+i+Blava+de+Sant+Andreu+Barcelona",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Espanyol supporters club. It is not in the federation's current directory (FCPE), so check that it is still active before you go.",
+    "source": "fcpe.cat",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false,
+    "notesEs": "Peña del Espanyol. No aparece en el directorio actual de la federación (FCPE): comprueba que sigue activa antes de ir."
+  },
+  {
+    "id": "arsenal-birmingham-al-41st-street-pub",
+    "name": "Birmingham Gooners (41st Street Pub)",
+    "city": "Birmingham",
+    "zone": "Alabama",
+    "address": "130 41st St S, Ste 105, Birmingham, AL 35222 (41st Street Pub & Aircraft Sales, Avondale)",
+    "sports": ["football"],
+    "lat": 33.524646,
+    "lng": -86.774716,
+    "maps": "https://maps.google.com/?q=41st+Street+Pub+%26+Aircraft+Sales+130+41st+St+S+Birmingham+AL",
+    "instagram": "@bhmgooners",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Arsenal matches",
+    "notes": "Birmingham Gooners, Arsenal supporters club in Birmingham, Alabama, and a branch of Arsenal America. Their pub is 41st Street Pub, in Avondale. Not every match has a watch party: check their Instagram first.",
+    "notesEs": "Birmingham Gooners, peña del Arsenal en Birmingham (Alabama) y sección de Arsenal America. Su pub es el 41st Street Pub, en Avondale. No todos los partidos tienen quedada: mira antes su Instagram.",
+    "source": "arsenalamerica.com/branches; Instagram @bhmgooners",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
+  },
+  {
+    "id": "rayo-bus-uno-madrid",
+    "name": "Peña Rayista Bus Uno (Mesón Moreno)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Puente de Vallecas",
+    "address": "Avenida de la Albufera, 141, 28038 Madrid",
+    "sports": ["football"],
+    "lat": 40.3926647,
+    "lng": -3.6578625,
+    "maps": "https://maps.google.com/?q=Mesón+Moreno+Avenida+de+la+Albufera+141+28038+Madrid",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Rayo Vallecano matches",
+    "notes": "Official Rayo Vallecano peña (founded 2013), based at Mesón Moreno, across from the Estadio de Vallecas. Very busy on home matchdays.",
+    "notesEs": "Peña oficial del Rayo Vallecano (fundada en 2013), con sede en el Mesón Moreno, frente al Estadio de Vallecas. Muy lleno los días de partido en casa.",
+    "source": "https://www.rayovallecano.es/penyas",
+    "isPena": true,
+    "team": "Rayo Vallecano",
+    "community": true
+  },
+  {
+    "id": "rayo-pena-2004-madrid",
+    "name": "Peña Rayista 2004 (Bar Castillo de Córdoba)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Puente de Vallecas",
+    "address": "Calle de la Sierra Toledana, 1, 28038 Madrid",
+    "sports": ["football"],
+    "lat": 40.3998269,
+    "lng": -3.6609622,
+    "maps": "https://maps.google.com/?q=Bar+Castillo+de+Córdoba+Calle+de+la+Sierra+Toledana+1+28038+Madrid",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Rayo Vallecano matches",
+    "notes": "Official Rayo Vallecano peña (founded 2004), based at Bar Castillo de Córdoba.",
+    "notesEs": "Peña oficial del Rayo Vallecano (fundada en 2004), con sede en el Bar Castillo de Córdoba.",
+    "source": "https://www.rayovallecano.es/penyas",
+    "isPena": true,
+    "team": "Rayo Vallecano",
+    "community": true
+  },
+  {
+    "id": "rayo-benito-madrid",
+    "name": "Peña Rayista Benito (Restaurante Pastrana)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Puente de Vallecas",
+    "address": "Calle de Malgrat de Mar, 8, 28038 Madrid",
+    "sports": ["football"],
+    "lat": 40.3935367,
+    "lng": -3.6429596,
+    "maps": "https://maps.google.com/?q=Restaurante+Pastrana+Calle+de+Malgrat+de+Mar+8+28038+Madrid",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Rayo Vallecano matches",
+    "notes": "Official Rayo Vallecano peña (founded 1974), based at Restaurante Pastrana, which has a big screen for matches.",
+    "notesEs": "Peña oficial del Rayo Vallecano (fundada en 1974), con sede en el Restaurante Pastrana, que tiene pantalla grande para los partidos.",
+    "source": "https://www.rayovallecano.es/penyas",
+    "isPena": true,
+    "team": "Rayo Vallecano",
+    "community": true
+  },
+  {
+    "id": "rayo-leipzig-madrid",
+    "name": "Peña Rayista Leipzig (La Trinchera)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Puente de Vallecas",
+    "address": "Mercado de Numancia, puesto 34, Calle de Josefa Díaz, 4, 28038 Madrid",
+    "sports": ["football"],
+    "lat": 40.3932492,
+    "lng": -3.6577278,
+    "maps": "https://maps.google.com/?q=La+Trinchera+Mercado+de+Numancia+puesto+34+Calle+de+Josefa+Díaz+4+28038+Madrid",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Rayo Vallecano matches",
+    "notes": "Rayo Vallecano peña founded in May 2026. It meets at La Trinchera, stall 34 of the Numancia market, to watch the matches.",
+    "notesEs": "Peña del Rayo Vallecano fundada en mayo de 2026. Se reúne en La Trinchera, el puesto 34 del Mercado de Numancia, para ver los partidos.",
+    "source": "https://rayistasleipzig.com/",
+    "isPena": true,
+    "team": "Rayo Vallecano",
+    "community": true
+  },
+  {
+    "id": "rayo-rivas-madrid",
+    "name": "Peña Rayista Rivas (Cervecería La Caña)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "address": "Centro Comercial Santa Mónica, Calle del Aloe, 14, 28522 Rivas-Vaciamadrid (Madrid)",
+    "sports": ["football"],
+    "lat": 40.3611068,
+    "lng": -3.5341901,
+    "maps": "https://maps.google.com/?q=Cervecería+La+Caña+Centro+Comercial+Santa+Mónica+Calle+del+Aloe+14+28522+Rivas-Vaciamadrid+(Madrid)",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Rayo Vallecano matches",
+    "notes": "Official Rayo Vallecano peña in Rivas-Vaciamadrid (founded 2015), at Cervecería La Caña in the Santa Mónica shopping centre.",
+    "notesEs": "Peña oficial del Rayo Vallecano en Rivas-Vaciamadrid (fundada en 2015), en la Cervecería La Caña del centro comercial Santa Mónica.",
+    "source": "https://www.rayovallecano.es/penyas",
+    "isPena": true,
+    "team": "Rayo Vallecano",
+    "community": true
+  },
+  {
+    "id": "mad-el-mono-vk",
+    "name": "El Mono VK",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Puente de Vallecas",
+    "address": "Calle del Arroyo del Olivar, 52, 28053 Madrid",
+    "sports": ["football"],
+    "lat": 40.3923504,
+    "lng": -3.6624989,
+    "maps": "https://maps.google.com/?q=El+Mono+VK+Calle+del+Arroyo+del+Olivar+52+28053+Madrid",
+    "tags": ["football", "bar"],
+    "bestFor": "Pre-match",
+    "notes": "Rock and heavy metal bar next to the Estadio de Vallecas, with Rayo supporters' scarves on the walls and full before home matches. A pre-match bar: we have not confirmed that it shows matches on TV.",
+    "notesEs": "Bar de rock y heavy junto al Estadio de Vallecas, con bufandas de las peñas del Rayo en las paredes y lleno antes de los partidos en casa. Es un bar de previa: no hemos confirmado que ponga partidos en la tele.",
+    "source": "https://elmonovk.com/",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mad-castellana-113",
+    "name": "Castellana 113 Lounge & Bar",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Tetuán",
+    "address": "Paseo de la Castellana, 113, 28046 Madrid",
+    "sports": ["football"],
+    "lat": 40.4566379,
+    "lng": -3.6907748,
+    "maps": "https://maps.google.com/?q=Castellana+113+Lounge+&+Bar+Paseo+de+la+Castellana+113+28046+Madrid",
+    "tags": ["football", "bar"],
+    "bestFor": "football",
+    "notes": "Cocktail bar with TV near the Santiago Bernabéu. Closed on Sundays except when there is a match at the stadium: it then opens 3 hours before kick-off.",
+    "notesEs": "Coctelería con televisión cerca del Santiago Bernabéu. Cierra los domingos salvo si hay partido en el estadio: entonces abre 3 horas antes.",
+    "source": "https://www.castellana113bar.com/",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mad-brindis-var",
+    "name": "Brindis VAR (Riyadh Air Metropolitano)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "San Blas - Canillejas",
+    "address": "Avenida de Luis Aragonés, 4 (Puerta 30), 28022 Madrid",
+    "sports": ["football"],
+    "lat": 40.4374366,
+    "lng": -3.5989698,
+    "maps": "https://maps.google.com/?q=Riyadh+Air+Metropolitano+Avenida+de+Luis+Aragonés+4+(Puerta+30)+28022+Madrid",
+    "tags": ["football", "bar"],
+    "bestFor": "Pre-match",
+    "notes": "Bar and restaurant at gate 30 of the Atlético Madrid stadium, for before and after the match. It opens on match and event days.",
+    "notesEs": "Bar y restaurante en la puerta 30 del estadio del Atlético de Madrid, para antes y después del partido. Abre los días de partido y de evento.",
+    "source": "https://grupobrindis.es/brindis-metropolitano",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mad-cruz-21",
+    "name": "Cruz 21 (Riyadh Air Metropolitano)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "San Blas - Canillejas",
+    "address": "Avenida de Luis Aragonés, 4 (Puerta 46, Fondo Sur), 28022 Madrid",
+    "sports": ["football"],
+    "lat": 40.4349,
+    "lng": -3.5998,
+    "maps": "https://maps.google.com/?q=Riyadh+Air+Metropolitano+Avenida+de+Luis+Aragonés+4+(Puerta+46+Fondo+Sur)+28022+Madrid",
+    "tags": ["football", "bar"],
+    "bestFor": "Pre-match",
+    "notes": "Beer bar by Grupo Brindis at gate 46 (south end) of the Atlético Madrid stadium, with a terrace opposite. It opens on match and event days only.",
+    "notesEs": "Cervecería del Grupo Brindis en la puerta 46 (Fondo Sur) del estadio del Atlético de Madrid, con terraza enfrente. Solo abre los días de partido y de evento.",
+    "source": "https://grupobrindis.es/brindis-metropolitano",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-famous-cock",
+    "name": "Famous Cock Tavern",
+    "city": "London",
+    "zone": "Highbury",
+    "barrio": "Highbury",
+    "address": "259 Upper St, London N1 1RU",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.546007,
+    "lng": -0.103526,
+    "maps": "https://maps.google.com/?q=Famous+Cock+Tavern+259+Upper+St%2C+London+N1+1RU",
+    "web": "https://www.crafted-social.co.uk/famous-cock-tavern-islington",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Pub next to Highbury & Islington station with seven screens, popular with Arsenal fans before and after games at the Emirates. On home match days you may be asked for a match ticket or membership card.",
+    "notesEs": "Pub junto a la estación de Highbury & Islington con siete pantallas, muy frecuentado por la afición del Arsenal antes y después de los partidos en el Emirates. Los días de partido en casa pueden pedirte la entrada o el carné.",
+    "source": "CAMRA; hotels.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-the-plimsoll",
+    "name": "The Plimsoll",
+    "city": "London",
+    "zone": "Finsbury Park",
+    "barrio": "Finsbury Park",
+    "address": "52 St Thomas's Rd, London N4 2QQ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.562031,
+    "lng": -0.105136,
+    "maps": "https://maps.google.com/?q=The+Plimsoll+52+St+Thomas%27s+Rd%2C+London+N4+2QQ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Pub known for its burgers, about ten minutes on foot from the Emirates and a pre-match stop for Arsenal fans. Book ahead. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Pub conocido por sus hamburguesas, a unos diez minutos a pie del Emirates y parada de la afición del Arsenal antes del partido. Conviene reservar. No hemos confirmado que ponga partidos en la tele.",
+    "source": "p1travel.com; designmynight.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-frankies-stamford-bridge",
+    "name": "Frankie's Sports Bar & Diner",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "Fulham",
+    "address": "Stamford Bridge, Fulham Rd, London SW6 1HS",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.481292,
+    "lng": -0.189754,
+    "maps": "https://maps.google.com/?q=Frankie%27s+Sports+Bar+%26+Diner+Stamford+Bridge%2C+Fulham+Rd%2C+London+SW6+1HS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Sports bar inside the Stamford Bridge complex with 16 screens. On Chelsea home match days it is used for hospitality packages, so check access before you go.",
+    "notesEs": "Bar deportivo dentro del recinto de Stamford Bridge, con 16 pantallas. Los días de partido del Chelsea en casa se usa para paquetes de hospitality: consulta el acceso antes de ir.",
+    "source": "visitlondon.com; hospitality.chelseafc.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-cock-tavern-fulham",
+    "name": "Cock Tavern",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "Fulham",
+    "address": "360 North End Rd, London SW6 1LY",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.481356,
+    "lng": -0.199519,
+    "maps": "https://maps.google.com/?q=Cock+Tavern+360+North+End+Rd%2C+London+SW6+1LY",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Young's pub with a large beer garden, about nine minutes on foot from Stamford Bridge and used by Chelsea fans before games. On match days it is for home fans, and you may be asked for a match ticket or membership card. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Pub de Young's con un gran jardín, a unos nueve minutos a pie de Stamford Bridge y punto de encuentro de la afición del Chelsea antes del partido. Los días de partido es para la afición local y pueden pedirte la entrada o el carné. No hemos confirmado que ponga partidos en la tele.",
+    "source": "footballgroundguide.com; CAMRA; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-goose-fulham",
+    "name": "The Goose",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "West Kensington",
+    "address": "248 North End Rd, London SW6 1NL",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.485014,
+    "lng": -0.202488,
+    "maps": "https://maps.google.com/?q=The+Goose+248+North+End+Rd%2C+London+SW6+1NL",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Large pub popular with Chelsea fans, with Sky Sports and TNT Sports, about 16 minutes on foot from Stamford Bridge. On match days it is for home fans, and you may be asked for a match ticket or membership card.",
+    "notesEs": "Pub grande muy frecuentado por la afición del Chelsea, con Sky Sports y TNT Sports, a unos 16 minutos a pie de Stamford Bridge. Los días de partido es para la afición local y pueden pedirte la entrada o el carné.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-eight-bells-fulham",
+    "name": "The Eight Bells",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "Fulham",
+    "address": "89 Fulham High St, London SW6 3JS",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.468042,
+    "lng": -0.210088,
+    "maps": "https://maps.google.com/?q=The+Eight+Bells+89+Fulham+High+St%2C+London+SW6+3JS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "Old pub by Putney Bridge station with Sky Sports and TNT Sports. It is the usual meeting point for away fans going to Craven Cottage.",
+    "notesEs": "Pub histórico junto a la estación de Putney Bridge, con Sky Sports y TNT Sports. Es el punto de encuentro habitual de la afición visitante que va a Craven Cottage.",
+    "source": "CAMRA; brentfordfc.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-no8-tottenham",
+    "name": "No.8 Tottenham",
+    "city": "London",
+    "zone": "Tottenham",
+    "address": "724-726 High Rd, London N17 0AG",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.602053,
+    "lng": -0.067461,
+    "maps": "https://maps.google.com/?q=No.8+Tottenham+724-726+High+Rd%2C+London+N17+0AG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Pub two minutes from the Tottenham Hotspur Stadium with sports TV. It only opens on Spurs home match days. On match days it is for home fans, and you may be asked for a match ticket or membership card.",
+    "notesEs": "Pub a dos minutos del Tottenham Hotspur Stadium, con deporte en la tele. Solo abre los días de partido de los Spurs en casa. Los días de partido es para la afición local y pueden pedirte la entrada o el carné.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-bricklayers-arms-tottenham",
+    "name": "The Bricklayers Arms",
+    "city": "London",
+    "zone": "Tottenham",
+    "address": "803 High Rd, London N17 8ER",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.605918,
+    "lng": -0.068396,
+    "maps": "https://maps.google.com/?q=The+Bricklayers+Arms+803+High+Rd%2C+London+N17+8ER",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Spurs pub four minutes from the Tottenham Hotspur Stadium, with sports TV. On match days it is for home fans, and you may be asked for a match ticket or membership card.",
+    "notesEs": "Pub de los Spurs a cuatro minutos del Tottenham Hotspur Stadium, con deporte en la tele. Los días de partido es para la afición local y pueden pedirte la entrada o el carné.",
+    "source": "CAMRA; timeout.com; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-carpenters-arms-stratford",
+    "name": "The Carpenter's Arms",
+    "city": "London",
+    "zone": "Stratford",
+    "barrio": "Stratford",
+    "address": "17 Carpenters Rd, London E15 2JH",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.538214,
+    "lng": -0.006423,
+    "maps": "https://maps.google.com/?q=The+Carpenter%27s+Arms+17+Carpenters+Rd%2C+London+E15+2JH",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "West Ham matches",
+    "notes": "Estate pub with sports TV and a beer garden, about 15 minutes on foot from the London Stadium. It has been the main West Ham pub since the move from Upton Park.",
+    "notesEs": "Pub de barrio con deporte en la tele y jardín, a unos 15 minutos a pie del London Stadium. Es el pub de referencia de la afición del West Ham desde que dejó Upton Park.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-boleyn-tavern",
+    "name": "The Boleyn Tavern",
+    "city": "London",
+    "zone": "East Ham",
+    "barrio": "Upton Park",
+    "address": "1 Barking Rd, London E6 1PW",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.530548,
+    "lng": 0.038098,
+    "maps": "https://maps.google.com/?q=The+Boleyn+Tavern+1+Barking+Rd%2C+London+E6+1PW",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "West Ham matches",
+    "notes": "Restored Victorian pub beside West Ham's old ground at Upton Park, not near the London Stadium. It has a TV with free-to-air channels, so ask which matches it shows.",
+    "notesEs": "Pub victoriano restaurado junto al antiguo campo del West Ham en Upton Park, lejos del London Stadium. Tiene televisión con canales en abierto: pregunta qué partidos pone.",
+    "source": "CAMRA; p1travel.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-tap-east",
+    "name": "Tap East",
+    "city": "London",
+    "zone": "Stratford",
+    "barrio": "Stratford",
+    "address": "7 International Square, London E20 1EE",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.544069,
+    "lng": -0.008862,
+    "maps": "https://maps.google.com/?q=Tap+East+7+International+Square%2C+London+E20+1EE",
+    "web": "https://www.tapeast.co.uk",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "West Ham matches",
+    "notes": "Brewpub in Westfield Stratford City, about 15 minutes on foot from the London Stadium and busy on West Ham match days. It shows major sporting events on TV.",
+    "notesEs": "Cervecería con producción propia en Westfield Stratford City, a unos 15 minutos a pie del London Stadium y muy concurrida cuando juega el West Ham. Pone los grandes eventos deportivos en la tele.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-golden-lion-fulham",
+    "name": "The Golden Lion",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "Fulham",
+    "address": "57 Fulham High St, London SW6 3JJ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.46991,
+    "lng": -0.209969,
+    "maps": "https://maps.google.com/?q=The+Golden+Lion+57+Fulham+High+St%2C+London+SW6+3JJ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "One of the main Fulham match-day pubs, near Putney Bridge station, with plenty of screens (Sky Sports and TNT Sports) and a beer garden with outdoor TVs.",
+    "notesEs": "Uno de los pubs principales de la afición del Fulham los días de partido, cerca de la estación de Putney Bridge, con muchas pantallas (Sky Sports y TNT Sports) y un jardín con teles.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-durell-arms",
+    "name": "The Durell Arms",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "Fulham",
+    "address": "704 Fulham Rd, London SW6 5SB",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.474249,
+    "lng": -0.207271,
+    "maps": "https://maps.google.com/?q=The+Durell+Arms+704+Fulham+Rd%2C+London+SW6+5SB",
+    "web": "https://www.durellarmsfulham.com",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "Fulham Road pub refurbished in 2025, with a large screen, Sky Sports and TNT Sports.",
+    "notesEs": "Pub de Fulham Road reformado en 2025, con pantalla grande, Sky Sports y TNT Sports.",
+    "source": "CAMRA; inapub.co.uk; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-the-crabtree",
+    "name": "The Crabtree",
+    "city": "London",
+    "zone": "Hammersmith",
+    "barrio": "Hammersmith",
+    "address": "Rainville Rd, London W6 9HA",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.482083,
+    "lng": -0.223374,
+    "maps": "https://maps.google.com/?q=The+Crabtree+Rainville+Rd%2C+London+W6+9HA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "Riverside pub with a large garden, about ten minutes on foot from Craven Cottage. It welcomes home and away fans and shows some major events on TV.",
+    "notesEs": "Pub junto al Támesis con un gran jardín, a unos diez minutos a pie de Craven Cottage. Recibe a la afición local y a la visitante, y pone algunos grandes eventos en la tele.",
+    "source": "CAMRA; football.co.uk; brentfordfc.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-clifton-arms",
+    "name": "The Clifton Arms",
+    "city": "London",
+    "zone": "South Norwood",
+    "barrio": "South Norwood",
+    "address": "21 Clifton Rd, London SE25 6NJ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.396493,
+    "lng": -0.086287,
+    "maps": "https://maps.google.com/?q=The+Clifton+Arms+21+Clifton+Rd%2C+London+SE25+6NJ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Crystal Palace matches",
+    "notes": "Crystal Palace pub a couple of minutes from Selhurst Park, full of club memorabilia and with Sky Sports. Home fans only on match days, and close to kick-off it may be limited to season-ticket holders.",
+    "notesEs": "Pub del Crystal Palace a un par de minutos de Selhurst Park, lleno de recuerdos del club y con Sky Sports. Los días de partido solo entra la afición local y, cerca del inicio, puede limitarse a los abonados.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-white-hart-crystal-palace",
+    "name": "The White Hart",
+    "city": "London",
+    "zone": "Crystal Palace",
+    "barrio": "Upper Norwood",
+    "address": "96 Church Rd, London SE19 2EZ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.417197,
+    "lng": -0.081325,
+    "maps": "https://maps.google.com/?q=The+White+Hart+96+Church+Rd%2C+London+SE19+2EZ",
+    "web": "https://www.thewhitehartse19.co.uk",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "notes": "Pub on the Crystal Palace triangle, a long walk from Selhurst Park. It showed England's 2026 World Cup matches; ask whether it is showing club football.",
+    "notesEs": "Pub en el triángulo de Crystal Palace, a un buen paseo de Selhurst Park. Puso los partidos de Inglaterra del Mundial 2026; pregunta si pone partidos de clubes.",
+    "source": "designmynight.com; CAMRA; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-cherry-tree-norwood",
+    "name": "The Cherry Tree",
+    "city": "London",
+    "zone": "South Norwood",
+    "barrio": "South Norwood",
+    "address": "32 Station Rd, London SE25 5AG",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.397314,
+    "lng": -0.075395,
+    "maps": "https://maps.google.com/?q=The+Cherry+Tree+32+Station+Rd%2C+London+SE25+5AG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Crystal Palace matches",
+    "notes": "Pub next to Norwood Junction station with sports TV, popular with Crystal Palace fans. It does not admit away fans on match days.",
+    "notesEs": "Pub junto a la estación de Norwood Junction, con deporte en la tele y muy frecuentado por la afición del Crystal Palace. Los días de partido no admite a la afición visitante.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-the-griffin-brentford",
+    "name": "The Griffin",
+    "city": "London",
+    "zone": "Brentford",
+    "address": "Brook Rd South, London TW8 0NP",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.487059,
+    "lng": -0.302964,
+    "maps": "https://maps.google.com/?q=The+Griffin+Brook+Rd+South%2C+London+TW8+0NP",
+    "web": "https://www.griffinbrentford.co.uk",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Brentford matches",
+    "notes": "Classic Brentford pub on the corner of the old Griffin Park ground, with sports TV. Closed on Mondays.",
+    "notesEs": "Pub clásico del Brentford en la esquina del antiguo campo de Griffin Park, con deporte en la tele. Cierra los lunes.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-one-over-the-ait",
+    "name": "One Over The Ait",
+    "city": "London",
+    "zone": "Brentford",
+    "address": "8 Kew Bridge Rd, London TW8 0FJ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.487936,
+    "lng": -0.288396,
+    "maps": "https://maps.google.com/?q=One+Over+The+Ait+8+Kew+Bridge+Rd%2C+London+TW8+0FJ",
+    "web": "https://www.oneovertheait.co.uk",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Brentford matches",
+    "notes": "Riverside pub by Kew Bridge with sports TV, one of the closest to Brentford's stadium. Pubs in this area usually welcome home and away fans.",
+    "notesEs": "Pub junto al río en Kew Bridge, con deporte en la tele, uno de los más cercanos al estadio del Brentford. Los pubs de esta zona suelen recibir a las dos aficiones.",
+    "source": "CAMRA; tottenhamhotspur.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "manchester-the-trafford",
+    "name": "The Trafford",
+    "city": "Manchester",
+    "zone": "Near Old Trafford",
+    "address": "699 Chester Rd, Stretford, Manchester M16 0GW",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.461133,
+    "lng": -2.287762,
+    "maps": "https://maps.google.com/?q=The+Trafford+699+Chester+Rd%2C+Stretford%2C+Manchester+M16+0GW",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "The closest traditional pub to Old Trafford. It only opens on Manchester United match days and for some events, and it fills up early. We have not confirmed that it shows matches on TV.",
+    "notesEs": "El pub tradicional más cercano a Old Trafford. Solo abre los días de partido del Manchester United y en algunos eventos, y se llena pronto. No hemos confirmado que ponga partidos en la tele.",
+    "source": "footballgroundguide.com; CAMRA; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "manchester-the-tollgate",
+    "name": "The Tollgate",
+    "city": "Manchester",
+    "zone": "Near Old Trafford",
+    "barrio": "Old Trafford",
+    "address": "Seymour Grove, Old Trafford, Manchester M16 0LN",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.462038,
+    "lng": -2.276088,
+    "maps": "https://maps.google.com/?q=The+Tollgate+Seymour+Grove%2C+Old+Trafford%2C+Manchester+M16+0LN",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Pub opposite Trafford Bar tram stop with giant screens inside and out, refurbished in August 2026. Very busy on Manchester United match days, and fans of all teams are welcome.",
+    "notesEs": "Pub frente a la parada de tranvía de Trafford Bar, con pantallas gigantes dentro y fuera, reformado en agosto de 2026. Se llena los días de partido del Manchester United y admite a todas las aficiones.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "manchester-mary-ds",
+    "name": "Mary D's",
+    "city": "Manchester",
+    "zone": "Near Etihad Stadium",
+    "barrio": "Beswick",
+    "address": "13 Grey Mare Lane, Manchester M11 3DQ",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.480904,
+    "lng": -2.197284,
+    "maps": "https://maps.google.com/?q=Mary+D%27s+13+Grey+Mare+Lane%2C+Manchester+M11+3DQ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "The best-known Manchester City pub, seven minutes on foot from the Etihad Stadium, with TVs and DJs on match days. Home fans only: you may be asked for a match ticket at the door.",
+    "notesEs": "El pub más conocido del Manchester City, a siete minutos a pie del Etihad Stadium, con teles y DJ los días de partido. Solo afición local: pueden pedirte la entrada del partido en la puerta.",
+    "source": "mancity.com; themanc.com; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "manchester-the-townley",
+    "name": "The Townley",
+    "city": "Manchester",
+    "zone": "Near Etihad Stadium",
+    "barrio": "Beswick",
+    "address": "31 Albert St, Beswick, Manchester M11 3QW",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.479289,
+    "lng": -2.201806,
+    "maps": "https://maps.google.com/?q=The+Townley+31+Albert+St%2C+Beswick%2C+Manchester+M11+3QW",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Neighbourhood pub full of Manchester City memorabilia, a pre-match stop near the Etihad Stadium. Away colours are discouraged. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Pub de barrio lleno de recuerdos del Manchester City, parada antes del partido cerca del Etihad Stadium. Mejor no llevar colores del equipo visitante. No hemos confirmado que ponga partidos en la tele.",
+    "source": "footballgroundguide.com; CAMRA; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "manchester-the-corner-shop",
+    "name": "The Corner Shop",
+    "city": "Manchester",
+    "zone": "Near Etihad Stadium",
+    "barrio": "Beswick",
+    "address": "Rylance St, Beswick, Manchester M11 3NA",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.479698,
+    "lng": -2.205214,
+    "maps": "https://maps.google.com/?q=The+Corner+Shop+Rylance+St%2C+Beswick%2C+Manchester+M11+3NA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Pub for Manchester City fans before home games at the Etihad Stadium. On match days it is for home fans, and you may be asked for a match ticket or membership card. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Pub de la afición del Manchester City antes de los partidos en el Etihad Stadium. Los días de partido es para la afición local y pueden pedirte la entrada o el carné. No hemos confirmado que ponga partidos en la tele.",
+    "source": "footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "liverpool-bramley-moore",
+    "name": "The Bramley-Moore",
+    "city": "Liverpool",
+    "zone": "Vauxhall",
+    "barrio": "Vauxhall",
+    "address": "32-34 Regent Rd, Liverpool L5 9SR",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.424046,
+    "lng": -2.999968,
+    "maps": "https://maps.google.com/?q=The+Bramley-Moore+32-34+Regent+Rd%2C+Liverpool+L5+9SR",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Everton matches",
+    "notes": "Everton pub on the waterfront, a few minutes on foot from the Hill Dickinson Stadium and packed before home games. On big match days home fans may have priority. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Pub del Everton en la zona portuaria, a pocos minutos a pie del Hill Dickinson Stadium y lleno antes de los partidos en casa. En los partidos grandes puede tener prioridad la afición local. No hemos confirmado que ponga partidos en la tele.",
+    "source": "footballgroundguide.com; liverpoolnoise.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
   },
   {
     "id": "porto-casa-ponte-da-barca",
