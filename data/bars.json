@@ -123241,5 +123241,172 @@
     "source": "Overture Maps; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
+  },
+  {
+    "id": "sevilla-betis-sport-bar",
+    "name": "Betis Sport Bar",
+    "city": "Sevilla",
+    "zone": "Heliópolis - Reina Mercedes",
+    "address": "Av. de Italia, s/n, 41012 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.35128,
+    "lng": -5.98202,
+    "maps": "https://maps.google.com/?q=Betis+Sport+Bar+Av.+de+Italia%2C+s%2Fn%2C+41012+Sevilla",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Betis bar next to the Luis del Sol training ground, a short walk from the Benito Villamarín. Betis play at La Cartuja while their stadium is rebuilt, so ask the bar whether it is showing the match. On derby days this is the Betis side of the city; Sevilla FC fans gather in Nervión.",
+    "notesEs": "Bar bético junto a la Ciudad Deportiva Luis del Sol, a un paseo del Benito Villamarín. El Betis juega en La Cartuja mientras duran las obras de su estadio: pregunta al bar si pone el partido. En los derbis, esta es la zona bética; la afición del Sevilla FC se reúne en Nervión.",
+    "source": "OpenStreetMap; tripadvisor.es; pidemesa.es",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "betis-sevilla-los-bermejales",
+    "name": "Peña Bética Los Bermejales",
+    "city": "Sevilla",
+    "zone": "Heliópolis - Reina Mercedes",
+    "address": "C. Estrasburgo, 1, 41012 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.34773,
+    "lng": -5.97903,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+B%C3%A9tica+Los+Bermejales+C.+Estrasburgo%2C+1%2C+41012+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Official Real Betis supporters club in Los Bermejales, south of the Benito Villamarín. On derby days this is the Betis side of the city; Sevilla FC fans gather in Nervión.",
+    "notesEs": "Peña oficial del Real Betis en Los Bermejales, al sur del Benito Villamarín. En los derbis, esta es la zona bética; la afición del Sevilla FC se reúne en Nervión.",
+    "source": "realbetisbalompie.es; fprealbetisbalompie.com; CartoCiudad",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "sevilla-meson-campeones",
+    "name": "Mesón Campeones",
+    "city": "Sevilla",
+    "zone": "Nervión",
+    "address": "C. José Luis de Casso, 18, 41005 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.38323,
+    "lng": -5.96953,
+    "maps": "https://maps.google.com/?q=Mes%C3%B3n+Campeones+C.+Jos%C3%A9+Luis+de+Casso%2C+18%2C+41005+Sevilla",
+    "web": "https://www.aspanri.org/meson",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Inclusive restaurant run by Aspanri-Down opposite the Ramón Sánchez-Pizjuán, busy before Sevilla FC home matches. Open Thursday evening to Sunday lunchtime; ask whether it is showing the match. On derby days Nervión is the Sevilla FC side of the city; Betis fans gather in Heliópolis and Reina Mercedes.",
+    "notesEs": "Restaurante inclusivo de Aspanri-Down frente al Ramón Sánchez-Pizjuán, muy concurrido antes de los partidos del Sevilla FC en casa. Abre del jueves por la noche al domingo a mediodía; pregunta si pone el partido. En los derbis, Nervión es la zona sevillista; la afición del Betis se reúne en Heliópolis y Reina Mercedes.",
+    "source": "aspanri.org; lavozdelsur.es; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sevilla-premier-sky-bar",
+    "name": "Premier Sevilla Sky Bar",
+    "city": "Sevilla",
+    "zone": "Nervión",
+    "address": "Estadio Ramón Sánchez-Pizjuán, 41005 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.38409,
+    "lng": -5.97063,
+    "maps": "https://maps.google.com/?q=Premier+Sevilla+Sky+Bar+Estadio+Ram%C3%B3n+S%C3%A1nchez-Pizju%C3%A1n%2C+41005+Sevilla",
+    "web": "https://www.premierginrum.com/premier-sevilla-sky-bar/",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Rooftop cocktail bar at the top of the Ramón Sánchez-Pizjuán, opened in 2026 with screens for selected matches. Entrance by lift E of the stadium. On derby days Nervión is the Sevilla FC side of the city; Betis fans gather in Heliópolis and Reina Mercedes.",
+    "notesEs": "Coctelería en la azotea del Ramón Sánchez-Pizjuán, abierta en 2026, con pantallas para una selección de partidos. Acceso por el ascensor E del estadio. En los derbis, Nervión es la zona sevillista; la afición del Betis se reúne en Heliópolis y Reina Mercedes.",
+    "source": "premierginrum.com; sevillafc.es; elpespunte.es",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sevilla-piz-pas-nervion",
+    "name": "Piz&Pas Nervión",
+    "city": "Sevilla",
+    "zone": "Nervión",
+    "address": "C. Manuel Ramón Alarcón, 3, local 1, 41007 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.38812,
+    "lng": -5.96798,
+    "maps": "https://maps.google.com/?q=Piz%26Pas+Nervi%C3%B3n+C.+Manuel+Ram%C3%B3n+Alarc%C3%B3n%2C+3%2C+local+1%2C+41007+Sevilla",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Neighbourhood pizzeria and bar with a big screen for football, a few streets from the Ramón Sánchez-Pizjuán. On derby days Nervión is the Sevilla FC side of the city; Betis fans gather in Heliópolis and Reina Mercedes.",
+    "notesEs": "Bar pizzería de barrio con pantalla grande para el fútbol, a unas calles del Ramón Sánchez-Pizjuán. En los derbis, Nervión es la zona sevillista; la afición del Betis se reúne en Heliópolis y Reina Mercedes.",
+    "source": "kopstadium.com; CartoCiudad",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sevilla-tinta-roja-nervion",
+    "name": "Tinta Roja",
+    "city": "Sevilla",
+    "zone": "Nervión",
+    "address": "C. Marqués de Nervión, 43, 41005 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.38288,
+    "lng": -5.96825,
+    "maps": "https://maps.google.com/?q=Tinta+Roja+C.+Marqu%C3%A9s+de+Nervi%C3%B3n%2C+43%2C+41005+Sevilla",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Bar with TV and terrace close to the Ramón Sánchez-Pizjuán, lively before and after Sevilla FC home matches. On derby days Nervión is the Sevilla FC side of the city; Betis fans gather in Heliópolis and Reina Mercedes.",
+    "notesEs": "Bar con televisión y terraza cerca del Ramón Sánchez-Pizjuán, animado antes y después de los partidos del Sevilla FC en casa. En los derbis, Nervión es la zona sevillista; la afición del Betis se reúne en Heliópolis y Reina Mercedes.",
+    "source": "schlouk-map.com; cierraporfuera.com; CartoCiudad",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-al-relente",
+    "name": "Peña Sevillista Al Relente",
+    "city": "Sevilla",
+    "zone": "Nervión",
+    "address": "C. Aznalcázar, 6, 41005 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.38132,
+    "lng": -5.97272,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+Al+Relente+C.+Aznalc%C3%A1zar%2C+6%2C+41005+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club founded in 1958, with its own bar near the Ramón Sánchez-Pizjuán. On derby days Nervión is the Sevilla FC side of the city; Betis fans gather in Heliópolis and Reina Mercedes.",
+    "notesEs": "Peña oficial del Sevilla FC fundada en 1958, con bar propio cerca del Ramón Sánchez-Pizjuán. En los derbis, Nervión es la zona sevillista; la afición del Betis se reúne en Heliópolis y Reina Mercedes.",
+    "source": "fpsevillistas.com; watchpartyradar.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
   }
 ]

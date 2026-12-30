@@ -203,6 +203,12 @@
     "noindex": true
   },
   {
+    "team": "Barcelona",
+    "city": "Sevilla",
+    "page": "barca-in-sevilla.html",
+    "clubs": 2
+  },
+  {
     "team": "Everton",
     "city": "Barcelona",
     "page": "everton-in-barcelona.html",
@@ -1578,6 +1584,13 @@
     "team": "Real Madrid",
     "city": "Paris",
     "page": "realmadrid-in-paris.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
+    "city": "Sevilla",
+    "page": "realmadrid-in-sevilla.html",
     "clubs": 1,
     "noindex": true
   },
