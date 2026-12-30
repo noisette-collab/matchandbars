@@ -5292,27 +5292,6 @@
   "confirmedMatches": ["2026-12-13|Brighton|Everton"]
 },
   {
-  "id": "everton-winslow",
-  "name": "The Winslow (Goodison)",
-  "city": "Liverpool",
-  "zone": "Europe",
-  "barrio": "Walton",
-  "address": "31 Goodison Rd, Liverpool L4 4EH (The Winslow Hotel)",
-  "sports": ["football"],
-  "lat": 53.4385,
-  "lng": -2.9665,
-  "maps": "https://maps.google.com/?q=The+Winslow+Hotel+31+Goodison+Rd+Liverpool",
-  "tags": ["football", "peña", "fan club"],
-  "bestFor": "Everton matches",
-  "notes": "Classic Everton pub near Goodison Park.",
-  "notesEs": "Pub clásico del Everton junto a Goodison Park.",
-  "source": "Match & Bars supporters clubs",
-  "isPena": true,
-  "team": "Everton",
-  "community": true,
-  "confirmedMatches": ["2026-12-13|Brighton|Everton"]
-},
-  {
   "id": "everton-denbigh",
   "name": "Hans Tours (The Denbigh Castle)",
   "city": "Liverpool",
@@ -36071,8 +36050,8 @@
       "pub"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "Pub on Hornsey Road near the Emirates, popular with Arsenal fans.",
-    "notesEs": "Pub en Hornsey Road cerca del Emirates, con ambiente del Arsenal.",
+    "notes": "Pub on Hornsey Road near the Emirates, popular with Arsenal fans. On match days it is for home fans.",
+    "notesEs": "Pub en Hornsey Road cerca del Emirates, con ambiente del Arsenal. Los días de partido es para la afición local.",
     "source": "Instagram @thetollington",
     "isPena": false,
     "community": false
@@ -36127,8 +36106,8 @@
       "chelsea"
     ],
     "bestFor": "Chelsea matches",
-    "notes": "Pub opposite Stamford Bridge where Chelsea FC was founded in 1905.",
-    "notesEs": "Pub frente a Stamford Bridge donde se fundó el Chelsea FC en 1905.",
+    "notes": "Pub opposite Stamford Bridge where Chelsea FC was founded in 1905. On match days you may be asked for a match ticket or membership card.",
+    "notesEs": "Pub frente a Stamford Bridge donde se fundó el Chelsea FC en 1905. Los días de partido pueden pedirte la entrada o el carné.",
     "source": "Instagram @butchers.hook; OpenStreetMap",
     "isPena": false,
     "community": false
@@ -126000,6 +125979,607 @@
     "notes": "Beer bar by Grupo Brindis at gate 46 (south end) of the Atlético Madrid stadium, with a terrace opposite. It opens on match and event days only.",
     "notesEs": "Cervecería del Grupo Brindis en la puerta 46 (Fondo Sur) del estadio del Atlético de Madrid, con terraza enfrente. Solo abre los días de partido y de evento.",
     "source": "https://grupobrindis.es/brindis-metropolitano",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-famous-cock",
+    "name": "Famous Cock Tavern",
+    "city": "London",
+    "zone": "Highbury",
+    "barrio": "Highbury",
+    "address": "259 Upper St, London N1 1RU",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.546007,
+    "lng": -0.103526,
+    "maps": "https://maps.google.com/?q=Famous+Cock+Tavern+259+Upper+St%2C+London+N1+1RU",
+    "web": "https://www.crafted-social.co.uk/famous-cock-tavern-islington",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Pub next to Highbury & Islington station with seven screens, popular with Arsenal fans before and after games at the Emirates. On home match days you may be asked for a match ticket or membership card.",
+    "notesEs": "Pub junto a la estación de Highbury & Islington con siete pantallas, muy frecuentado por la afición del Arsenal antes y después de los partidos en el Emirates. Los días de partido en casa pueden pedirte la entrada o el carné.",
+    "source": "CAMRA; hotels.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-the-plimsoll",
+    "name": "The Plimsoll",
+    "city": "London",
+    "zone": "Finsbury Park",
+    "barrio": "Finsbury Park",
+    "address": "52 St Thomas's Rd, London N4 2QQ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.562031,
+    "lng": -0.105136,
+    "maps": "https://maps.google.com/?q=The+Plimsoll+52+St+Thomas%27s+Rd%2C+London+N4+2QQ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Pub known for its burgers, about ten minutes on foot from the Emirates and a pre-match stop for Arsenal fans. Book ahead. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Pub conocido por sus hamburguesas, a unos diez minutos a pie del Emirates y parada de la afición del Arsenal antes del partido. Conviene reservar. No hemos confirmado que ponga partidos en la tele.",
+    "source": "p1travel.com; designmynight.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-frankies-stamford-bridge",
+    "name": "Frankie's Sports Bar & Diner",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "Fulham",
+    "address": "Stamford Bridge, Fulham Rd, London SW6 1HS",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.481292,
+    "lng": -0.189754,
+    "maps": "https://maps.google.com/?q=Frankie%27s+Sports+Bar+%26+Diner+Stamford+Bridge%2C+Fulham+Rd%2C+London+SW6+1HS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Sports bar inside the Stamford Bridge complex with 16 screens. On Chelsea home match days it is used for hospitality packages, so check access before you go.",
+    "notesEs": "Bar deportivo dentro del recinto de Stamford Bridge, con 16 pantallas. Los días de partido del Chelsea en casa se usa para paquetes de hospitality: consulta el acceso antes de ir.",
+    "source": "visitlondon.com; hospitality.chelseafc.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-cock-tavern-fulham",
+    "name": "Cock Tavern",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "Fulham",
+    "address": "360 North End Rd, London SW6 1LY",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.481356,
+    "lng": -0.199519,
+    "maps": "https://maps.google.com/?q=Cock+Tavern+360+North+End+Rd%2C+London+SW6+1LY",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Young's pub with a large beer garden, about nine minutes on foot from Stamford Bridge and used by Chelsea fans before games. On match days it is for home fans, and you may be asked for a match ticket or membership card. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Pub de Young's con un gran jardín, a unos nueve minutos a pie de Stamford Bridge y punto de encuentro de la afición del Chelsea antes del partido. Los días de partido es para la afición local y pueden pedirte la entrada o el carné. No hemos confirmado que ponga partidos en la tele.",
+    "source": "footballgroundguide.com; CAMRA; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-goose-fulham",
+    "name": "The Goose",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "West Kensington",
+    "address": "248 North End Rd, London SW6 1NL",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.485014,
+    "lng": -0.202488,
+    "maps": "https://maps.google.com/?q=The+Goose+248+North+End+Rd%2C+London+SW6+1NL",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Chelsea matches",
+    "notes": "Large pub popular with Chelsea fans, with Sky Sports and TNT Sports, about 16 minutes on foot from Stamford Bridge. On match days it is for home fans, and you may be asked for a match ticket or membership card.",
+    "notesEs": "Pub grande muy frecuentado por la afición del Chelsea, con Sky Sports y TNT Sports, a unos 16 minutos a pie de Stamford Bridge. Los días de partido es para la afición local y pueden pedirte la entrada o el carné.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-eight-bells-fulham",
+    "name": "The Eight Bells",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "Fulham",
+    "address": "89 Fulham High St, London SW6 3JS",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.468042,
+    "lng": -0.210088,
+    "maps": "https://maps.google.com/?q=The+Eight+Bells+89+Fulham+High+St%2C+London+SW6+3JS",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "Old pub by Putney Bridge station with Sky Sports and TNT Sports. It is the usual meeting point for away fans going to Craven Cottage.",
+    "notesEs": "Pub histórico junto a la estación de Putney Bridge, con Sky Sports y TNT Sports. Es el punto de encuentro habitual de la afición visitante que va a Craven Cottage.",
+    "source": "CAMRA; brentfordfc.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-no8-tottenham",
+    "name": "No.8 Tottenham",
+    "city": "London",
+    "zone": "Tottenham",
+    "address": "724-726 High Rd, London N17 0AG",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.602053,
+    "lng": -0.067461,
+    "maps": "https://maps.google.com/?q=No.8+Tottenham+724-726+High+Rd%2C+London+N17+0AG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Pub two minutes from the Tottenham Hotspur Stadium with sports TV. It only opens on Spurs home match days. On match days it is for home fans, and you may be asked for a match ticket or membership card.",
+    "notesEs": "Pub a dos minutos del Tottenham Hotspur Stadium, con deporte en la tele. Solo abre los días de partido de los Spurs en casa. Los días de partido es para la afición local y pueden pedirte la entrada o el carné.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-bricklayers-arms-tottenham",
+    "name": "The Bricklayers Arms",
+    "city": "London",
+    "zone": "Tottenham",
+    "address": "803 High Rd, London N17 8ER",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.605918,
+    "lng": -0.068396,
+    "maps": "https://maps.google.com/?q=The+Bricklayers+Arms+803+High+Rd%2C+London+N17+8ER",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Spurs pub four minutes from the Tottenham Hotspur Stadium, with sports TV. On match days it is for home fans, and you may be asked for a match ticket or membership card.",
+    "notesEs": "Pub de los Spurs a cuatro minutos del Tottenham Hotspur Stadium, con deporte en la tele. Los días de partido es para la afición local y pueden pedirte la entrada o el carné.",
+    "source": "CAMRA; timeout.com; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-carpenters-arms-stratford",
+    "name": "The Carpenter's Arms",
+    "city": "London",
+    "zone": "Stratford",
+    "barrio": "Stratford",
+    "address": "17 Carpenters Rd, London E15 2JH",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.538214,
+    "lng": -0.006423,
+    "maps": "https://maps.google.com/?q=The+Carpenter%27s+Arms+17+Carpenters+Rd%2C+London+E15+2JH",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "West Ham matches",
+    "notes": "Estate pub with sports TV and a beer garden, about 15 minutes on foot from the London Stadium. It has been the main West Ham pub since the move from Upton Park.",
+    "notesEs": "Pub de barrio con deporte en la tele y jardín, a unos 15 minutos a pie del London Stadium. Es el pub de referencia de la afición del West Ham desde que dejó Upton Park.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-boleyn-tavern",
+    "name": "The Boleyn Tavern",
+    "city": "London",
+    "zone": "East Ham",
+    "barrio": "Upton Park",
+    "address": "1 Barking Rd, London E6 1PW",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.530548,
+    "lng": 0.038098,
+    "maps": "https://maps.google.com/?q=The+Boleyn+Tavern+1+Barking+Rd%2C+London+E6+1PW",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "West Ham matches",
+    "notes": "Restored Victorian pub beside West Ham's old ground at Upton Park, not near the London Stadium. It has a TV with free-to-air channels, so ask which matches it shows.",
+    "notesEs": "Pub victoriano restaurado junto al antiguo campo del West Ham en Upton Park, lejos del London Stadium. Tiene televisión con canales en abierto: pregunta qué partidos pone.",
+    "source": "CAMRA; p1travel.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-tap-east",
+    "name": "Tap East",
+    "city": "London",
+    "zone": "Stratford",
+    "barrio": "Stratford",
+    "address": "7 International Square, London E20 1EE",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.544069,
+    "lng": -0.008862,
+    "maps": "https://maps.google.com/?q=Tap+East+7+International+Square%2C+London+E20+1EE",
+    "web": "https://www.tapeast.co.uk",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "West Ham matches",
+    "notes": "Brewpub in Westfield Stratford City, about 15 minutes on foot from the London Stadium and busy on West Ham match days. It shows major sporting events on TV.",
+    "notesEs": "Cervecería con producción propia en Westfield Stratford City, a unos 15 minutos a pie del London Stadium y muy concurrida cuando juega el West Ham. Pone los grandes eventos deportivos en la tele.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-golden-lion-fulham",
+    "name": "The Golden Lion",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "Fulham",
+    "address": "57 Fulham High St, London SW6 3JJ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.46991,
+    "lng": -0.209969,
+    "maps": "https://maps.google.com/?q=The+Golden+Lion+57+Fulham+High+St%2C+London+SW6+3JJ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "One of the main Fulham match-day pubs, near Putney Bridge station, with plenty of screens (Sky Sports and TNT Sports) and a beer garden with outdoor TVs.",
+    "notesEs": "Uno de los pubs principales de la afición del Fulham los días de partido, cerca de la estación de Putney Bridge, con muchas pantallas (Sky Sports y TNT Sports) y un jardín con teles.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-durell-arms",
+    "name": "The Durell Arms",
+    "city": "London",
+    "zone": "Fulham",
+    "barrio": "Fulham",
+    "address": "704 Fulham Rd, London SW6 5SB",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.474249,
+    "lng": -0.207271,
+    "maps": "https://maps.google.com/?q=The+Durell+Arms+704+Fulham+Rd%2C+London+SW6+5SB",
+    "web": "https://www.durellarmsfulham.com",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "Fulham Road pub refurbished in 2025, with a large screen, Sky Sports and TNT Sports.",
+    "notesEs": "Pub de Fulham Road reformado en 2025, con pantalla grande, Sky Sports y TNT Sports.",
+    "source": "CAMRA; inapub.co.uk; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-the-crabtree",
+    "name": "The Crabtree",
+    "city": "London",
+    "zone": "Hammersmith",
+    "barrio": "Hammersmith",
+    "address": "Rainville Rd, London W6 9HA",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.482083,
+    "lng": -0.223374,
+    "maps": "https://maps.google.com/?q=The+Crabtree+Rainville+Rd%2C+London+W6+9HA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "Riverside pub with a large garden, about ten minutes on foot from Craven Cottage. It welcomes home and away fans and shows some major events on TV.",
+    "notesEs": "Pub junto al Támesis con un gran jardín, a unos diez minutos a pie de Craven Cottage. Recibe a la afición local y a la visitante, y pone algunos grandes eventos en la tele.",
+    "source": "CAMRA; football.co.uk; brentfordfc.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-clifton-arms",
+    "name": "The Clifton Arms",
+    "city": "London",
+    "zone": "South Norwood",
+    "barrio": "South Norwood",
+    "address": "21 Clifton Rd, London SE25 6NJ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.396493,
+    "lng": -0.086287,
+    "maps": "https://maps.google.com/?q=The+Clifton+Arms+21+Clifton+Rd%2C+London+SE25+6NJ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Crystal Palace matches",
+    "notes": "Crystal Palace pub a couple of minutes from Selhurst Park, full of club memorabilia and with Sky Sports. Home fans only on match days, and close to kick-off it may be limited to season-ticket holders.",
+    "notesEs": "Pub del Crystal Palace a un par de minutos de Selhurst Park, lleno de recuerdos del club y con Sky Sports. Los días de partido solo entra la afición local y, cerca del inicio, puede limitarse a los abonados.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-white-hart-crystal-palace",
+    "name": "The White Hart",
+    "city": "London",
+    "zone": "Crystal Palace",
+    "barrio": "Upper Norwood",
+    "address": "96 Church Rd, London SE19 2EZ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.417197,
+    "lng": -0.081325,
+    "maps": "https://maps.google.com/?q=The+White+Hart+96+Church+Rd%2C+London+SE19+2EZ",
+    "web": "https://www.thewhitehartse19.co.uk",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "football matches",
+    "notes": "Pub on the Crystal Palace triangle, a long walk from Selhurst Park. It showed England's 2026 World Cup matches; ask whether it is showing club football.",
+    "notesEs": "Pub en el triángulo de Crystal Palace, a un buen paseo de Selhurst Park. Puso los partidos de Inglaterra del Mundial 2026; pregunta si pone partidos de clubes.",
+    "source": "designmynight.com; CAMRA; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-cherry-tree-norwood",
+    "name": "The Cherry Tree",
+    "city": "London",
+    "zone": "South Norwood",
+    "barrio": "South Norwood",
+    "address": "32 Station Rd, London SE25 5AG",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.397314,
+    "lng": -0.075395,
+    "maps": "https://maps.google.com/?q=The+Cherry+Tree+32+Station+Rd%2C+London+SE25+5AG",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Crystal Palace matches",
+    "notes": "Pub next to Norwood Junction station with sports TV, popular with Crystal Palace fans. It does not admit away fans on match days.",
+    "notesEs": "Pub junto a la estación de Norwood Junction, con deporte en la tele y muy frecuentado por la afición del Crystal Palace. Los días de partido no admite a la afición visitante.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-the-griffin-brentford",
+    "name": "The Griffin",
+    "city": "London",
+    "zone": "Brentford",
+    "address": "Brook Rd South, London TW8 0NP",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.487059,
+    "lng": -0.302964,
+    "maps": "https://maps.google.com/?q=The+Griffin+Brook+Rd+South%2C+London+TW8+0NP",
+    "web": "https://www.griffinbrentford.co.uk",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Brentford matches",
+    "notes": "Classic Brentford pub on the corner of the old Griffin Park ground, with sports TV. Closed on Mondays.",
+    "notesEs": "Pub clásico del Brentford en la esquina del antiguo campo de Griffin Park, con deporte en la tele. Cierra los lunes.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lon-one-over-the-ait",
+    "name": "One Over The Ait",
+    "city": "London",
+    "zone": "Brentford",
+    "address": "8 Kew Bridge Rd, London TW8 0FJ",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.487936,
+    "lng": -0.288396,
+    "maps": "https://maps.google.com/?q=One+Over+The+Ait+8+Kew+Bridge+Rd%2C+London+TW8+0FJ",
+    "web": "https://www.oneovertheait.co.uk",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Brentford matches",
+    "notes": "Riverside pub by Kew Bridge with sports TV, one of the closest to Brentford's stadium. Pubs in this area usually welcome home and away fans.",
+    "notesEs": "Pub junto al río en Kew Bridge, con deporte en la tele, uno de los más cercanos al estadio del Brentford. Los pubs de esta zona suelen recibir a las dos aficiones.",
+    "source": "CAMRA; tottenhamhotspur.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "manchester-the-trafford",
+    "name": "The Trafford",
+    "city": "Manchester",
+    "zone": "Near Old Trafford",
+    "address": "699 Chester Rd, Stretford, Manchester M16 0GW",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.461133,
+    "lng": -2.287762,
+    "maps": "https://maps.google.com/?q=The+Trafford+699+Chester+Rd%2C+Stretford%2C+Manchester+M16+0GW",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "The closest traditional pub to Old Trafford. It only opens on Manchester United match days and for some events, and it fills up early. We have not confirmed that it shows matches on TV.",
+    "notesEs": "El pub tradicional más cercano a Old Trafford. Solo abre los días de partido del Manchester United y en algunos eventos, y se llena pronto. No hemos confirmado que ponga partidos en la tele.",
+    "source": "footballgroundguide.com; CAMRA; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "manchester-the-tollgate",
+    "name": "The Tollgate",
+    "city": "Manchester",
+    "zone": "Near Old Trafford",
+    "barrio": "Old Trafford",
+    "address": "Seymour Grove, Old Trafford, Manchester M16 0LN",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.462038,
+    "lng": -2.276088,
+    "maps": "https://maps.google.com/?q=The+Tollgate+Seymour+Grove%2C+Old+Trafford%2C+Manchester+M16+0LN",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Manchester United matches",
+    "notes": "Pub opposite Trafford Bar tram stop with giant screens inside and out, refurbished in August 2026. Very busy on Manchester United match days, and fans of all teams are welcome.",
+    "notesEs": "Pub frente a la parada de tranvía de Trafford Bar, con pantallas gigantes dentro y fuera, reformado en agosto de 2026. Se llena los días de partido del Manchester United y admite a todas las aficiones.",
+    "source": "CAMRA; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "manchester-mary-ds",
+    "name": "Mary D's",
+    "city": "Manchester",
+    "zone": "Near Etihad Stadium",
+    "barrio": "Beswick",
+    "address": "13 Grey Mare Lane, Manchester M11 3DQ",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.480904,
+    "lng": -2.197284,
+    "maps": "https://maps.google.com/?q=Mary+D%27s+13+Grey+Mare+Lane%2C+Manchester+M11+3DQ",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "The best-known Manchester City pub, seven minutes on foot from the Etihad Stadium, with TVs and DJs on match days. Home fans only: you may be asked for a match ticket at the door.",
+    "notesEs": "El pub más conocido del Manchester City, a siete minutos a pie del Etihad Stadium, con teles y DJ los días de partido. Solo afición local: pueden pedirte la entrada del partido en la puerta.",
+    "source": "mancity.com; themanc.com; footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "manchester-the-townley",
+    "name": "The Townley",
+    "city": "Manchester",
+    "zone": "Near Etihad Stadium",
+    "barrio": "Beswick",
+    "address": "31 Albert St, Beswick, Manchester M11 3QW",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.479289,
+    "lng": -2.201806,
+    "maps": "https://maps.google.com/?q=The+Townley+31+Albert+St%2C+Beswick%2C+Manchester+M11+3QW",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Neighbourhood pub full of Manchester City memorabilia, a pre-match stop near the Etihad Stadium. Away colours are discouraged. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Pub de barrio lleno de recuerdos del Manchester City, parada antes del partido cerca del Etihad Stadium. Mejor no llevar colores del equipo visitante. No hemos confirmado que ponga partidos en la tele.",
+    "source": "footballgroundguide.com; CAMRA; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "manchester-the-corner-shop",
+    "name": "The Corner Shop",
+    "city": "Manchester",
+    "zone": "Near Etihad Stadium",
+    "barrio": "Beswick",
+    "address": "Rylance St, Beswick, Manchester M11 3NA",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.479698,
+    "lng": -2.205214,
+    "maps": "https://maps.google.com/?q=The+Corner+Shop+Rylance+St%2C+Beswick%2C+Manchester+M11+3NA",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Manchester City matches",
+    "notes": "Pub for Manchester City fans before home games at the Etihad Stadium. On match days it is for home fans, and you may be asked for a match ticket or membership card. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Pub de la afición del Manchester City antes de los partidos en el Etihad Stadium. Los días de partido es para la afición local y pueden pedirte la entrada o el carné. No hemos confirmado que ponga partidos en la tele.",
+    "source": "footballgroundguide.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "liverpool-bramley-moore",
+    "name": "The Bramley-Moore",
+    "city": "Liverpool",
+    "zone": "Vauxhall",
+    "barrio": "Vauxhall",
+    "address": "32-34 Regent Rd, Liverpool L5 9SR",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.424046,
+    "lng": -2.999968,
+    "maps": "https://maps.google.com/?q=The+Bramley-Moore+32-34+Regent+Rd%2C+Liverpool+L5+9SR",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Everton matches",
+    "notes": "Everton pub on the waterfront, a few minutes on foot from the Hill Dickinson Stadium and packed before home games. On big match days home fans may have priority. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Pub del Everton en la zona portuaria, a pocos minutos a pie del Hill Dickinson Stadium y lleno antes de los partidos en casa. En los partidos grandes puede tener prioridad la afición local. No hemos confirmado que ponga partidos en la tele.",
+    "source": "footballgroundguide.com; liverpoolnoise.com; OpenStreetMap",
     "isPena": false,
     "community": false
   }
