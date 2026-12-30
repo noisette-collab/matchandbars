@@ -27758,14 +27758,15 @@
       "cowboys"
     ],
     "bestFor": "Dallas Cowboys games",
-    "notes": "La Banda Vaquera (est. 2016), Dallas Cowboys fan club in Mexico City. Christmas posada and watch party at Rebel Wings in Portal Centro: Rams vs Cowboys on Sun 20 Dec 2026, meet at 2:30 PM, kick-off 3:30 PM (Mexico City time), with prizes.",
-    "notesEs": "La Banda Vaquera (fundada en 2016), peña de los Dallas Cowboys en Ciudad de México. Posada navideña y watch party en Rebel Wings de Portal Centro: Rams - Cowboys el domingo 20 de diciembre de 2026, cita a las 14:30 y kickoff a las 15:30 (hora de Ciudad de México), con premios.",
+    "notes": "La Banda Vaquera (est. 2016), Dallas Cowboys fan club in Mexico City. Three Kings' Day watch party at Rebel Wings in Portal Centro: Cowboys vs Giants on Sun 3 Jan 2027, meet at 11:30 AM, kick-off 12:00 PM (Mexico City time), with rosca de Reyes, raffles, giant screens and a kids' area.",
+    "notesEs": "La Banda Vaquera (fundada en 2016), peña de los Dallas Cowboys en Ciudad de México. Watch party de Día de Reyes en Rebel Wings de Portal Centro: Cowboys - Giants el domingo 3 de enero de 2027, cita a las 11:30 y kickoff a las 12:00 (hora de Ciudad de México), con rosca de Reyes, rifas, pantallas gigantes y área para niños.",
     "source": "Instagram @comunidadnflmxesto (@labandavaquera); OpenStreetMap",
     "isPena": true,
     "team": "Dallas Cowboys",
     "community": false,
     "confirmedMatches": [
-      "2026-12-20|Los Angeles Rams|Dallas Cowboys"
+      "2026-12-20|Los Angeles Rams|Dallas Cowboys",
+      "2027-01-03|Dallas Cowboys|New York Giants"
     ]
   },
   {
@@ -33967,38 +33968,8 @@
     "source": "Instagram @rebelwingsmx, @labandavaquera; OpenStreetMap",
     "isPena": false,
     "confirmedMatches": [
-      "2026-12-20|Los Angeles Rams|Dallas Cowboys"
-    ]
-  },
-  {
-    "id": "cowboys-cdmx-banda-vaquera-rebel-wings",
-    "name": "La Banda Vaquera (Rebel Wings Portal Centro)",
-    "venue": "cdmx-rebel-wings-portal-centro",
-    "venueName": "Rebel Wings Portal Centro",
-    "city": "Mexico City",
-    "zone": "Tránsito",
-    "address": "Rebel Wings Portal Centro, Lorenzo Boturini 258, Col. Tránsito, Cuauhtémoc, 15820 Ciudad de México",
-    "sports": [
-      "nfl"
-    ],
-    "lat": 19.41895,
-    "lng": -99.13062,
-    "maps": "https://maps.google.com/?q=Rebel+Wings+Portal+Centro+Lorenzo+Boturini+258+Ciudad+de+Mexico",
-    "instagram": "@labandavaquera",
-    "tags": [
-      "nfl",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Dallas Cowboys games",
-    "notes": "La Banda Vaquera, Dallas Cowboys fan club in Mexico City (est. 2016). Christmas posada at Rebel Wings Portal Centro: Rams vs Cowboys on Sun 20 Dec 2026, meet at 2:30 PM, kick-off 3:30 PM (Mexico City time), with prizes and raffles.",
-    "notesEs": "La Banda Vaquera, peña de los Dallas Cowboys en Ciudad de México (desde 2016). Gran posada en Rebel Wings Portal Centro: Rams - Cowboys el domingo 20 de diciembre de 2026, cita a las 14:30 y kickoff a las 15:30 (hora de CDMX), con premios y rifas.",
-    "source": "Instagram @labandavaquera",
-    "isPena": true,
-    "team": "Dallas Cowboys",
-    "community": false,
-    "confirmedMatches": [
-      "2026-12-20|Los Angeles Rams|Dallas Cowboys"
+      "2026-12-20|Los Angeles Rams|Dallas Cowboys",
+      "2027-01-03|Dallas Cowboys|New York Giants"
     ]
   },
   {
