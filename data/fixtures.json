@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "highlights": [
     {
       "home": "Everton",
@@ -91,6 +91,13 @@
       "date": "2027-01-05",
       "time": "17:15",
       "competition": "Club Friendlies"
+    },
+    {
+      "home": "Manchester United",
+      "away": "Liverpool",
+      "date": "2027-01-24",
+      "time": "16:30",
+      "competition": "Premier League"
     }
   ],
   "competitions": [
@@ -215,6 +222,12 @@
           "home": "Manchester City",
           "away": "Tottenham",
           "date": "2027-01-03",
+          "time": "16:30"
+        },
+        {
+          "home": "Manchester United",
+          "away": "Liverpool",
+          "date": "2027-01-24",
           "time": "16:30"
         }
       ]
