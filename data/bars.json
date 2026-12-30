@@ -112169,5 +112169,28 @@
     "team": "Aston Villa",
     "community": false,
     "confirmedMatches": ["2026-12-30|Aston Villa|Liverpool"]
+  },
+  {
+    "id": "niners-arizona-united-tacos-la-klera-tolleson",
+    "name": "Arizona United 49ers (Tacos La K'lera)",
+    "venue": "tolleson-tacos-la-klera",
+    "venueName": "Tacos La K'lera",
+    "city": "Tolleson",
+    "zone": "Arizona",
+    "address": "Tacos La K'lera, 3010 S 99th Ave #102, Tolleson, AZ 85353",
+    "sports": ["nfl"],
+    "lat": 33.41977,
+    "lng": -112.27262,
+    "maps": "https://maps.google.com/?q=Tacos+La+K%27lera+3010+S+99th+Ave+Tolleson+AZ+85353",
+    "instagram": "@arizonaunited49",
+    "tags": ["nfl", "peña", "fan club", "49ers"],
+    "bestFor": "49ers games",
+    "notes": "Arizona United, San Francisco 49ers fan club in the Phoenix area. Watch party at Tacos La K'lera in Tolleson: Chiefs vs 49ers on Sun 27 Dec 2026, 2:25 PM (local time), with DJ Tino, touchdown shots and raffles, also for kids.",
+    "notesEs": "Arizona United, peña de los San Francisco 49ers en la zona de Phoenix. Watch party en Tacos La K'lera, en Tolleson: Chiefs - 49ers el domingo 27 de diciembre de 2026 a las 14:25 (hora local), con DJ Tino, chupitos por touchdown y sorteos, también para niños.",
+    "source": "Instagram @arizonaunited49",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Kansas City Chiefs|San Francisco 49ers"]
   }
 ]
