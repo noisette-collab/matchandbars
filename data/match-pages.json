@@ -1372,8 +1372,24 @@
     "competition": "Premier League",
     "city": "London",
     "page": "fulham-vs-arsenal-in-london.html",
-    "venues": 18,
-    "confirmed": 13
+    "venues": 19,
+    "confirmed": 14
+  },
+  {
+    "match": "2026-12-30|Manchester United|Sunderland",
+    "home": "Manchester United",
+    "away": "Sunderland",
+    "teams": [
+      "Manchester United",
+      "Sunderland"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "manchester-united-vs-sunderland-in-london.html",
+    "venues": 12,
+    "confirmed": 12
   },
   {
     "match": "2026-12-30|Coventry|Brentford",
@@ -1408,22 +1424,6 @@
     "confirmed": 11
   },
   {
-    "match": "2026-12-30|Manchester United|Sunderland",
-    "home": "Manchester United",
-    "away": "Sunderland",
-    "teams": [
-      "Manchester United",
-      "Sunderland"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "London",
-    "page": "manchester-united-vs-sunderland-in-london.html",
-    "venues": 11,
-    "confirmed": 11
-  },
-  {
     "match": "2026-12-30|Newcastle|Nottingham Forest",
     "home": "Newcastle",
     "away": "Nottingham Forest",
@@ -1438,6 +1438,22 @@
     "page": "newcastle-vs-nottingham-forest-in-london.html",
     "venues": 11,
     "confirmed": 11
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Paris",
+    "page": "fulham-vs-arsenal-in-paris.html",
+    "venues": 6,
+    "confirmed": 5
   },
   {
     "match": "2026-12-30|Fulham|Arsenal",
@@ -1470,22 +1486,6 @@
     "page": "fulham-vs-arsenal-in-los-angeles.html",
     "venues": 5,
     "confirmed": 3
-  },
-  {
-    "match": "2026-12-30|Fulham|Arsenal",
-    "home": "Fulham",
-    "away": "Arsenal",
-    "teams": [
-      "Fulham",
-      "Arsenal"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "Paris",
-    "page": "fulham-vs-arsenal-in-paris.html",
-    "venues": 5,
-    "confirmed": 4
   },
   {
     "match": "2026-12-30|Manchester United|Sunderland",
@@ -1652,6 +1652,23 @@
     "competition": "Premier League",
     "city": "Los Angeles",
     "page": "manchester-united-vs-sunderland-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Manchester United|Sunderland",
+    "home": "Manchester United",
+    "away": "Sunderland",
+    "teams": [
+      "Manchester United",
+      "Sunderland"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Paris",
+    "page": "manchester-united-vs-sunderland-in-paris.html",
     "venues": 3,
     "confirmed": 3,
     "noindex": true
@@ -2354,23 +2371,6 @@
     "noindex": true
   },
   {
-    "match": "2026-12-30|Manchester United|Sunderland",
-    "home": "Manchester United",
-    "away": "Sunderland",
-    "teams": [
-      "Manchester United",
-      "Sunderland"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "Paris",
-    "page": "manchester-united-vs-sunderland-in-paris.html",
-    "venues": 2,
-    "confirmed": 2,
-    "noindex": true
-  },
-  {
     "match": "2026-12-30|Newcastle|Nottingham Forest",
     "home": "Newcastle",
     "away": "Nottingham Forest",
@@ -2451,8 +2451,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "aston-villa-vs-liverpool-in-london.html",
-    "venues": 15,
-    "confirmed": 12
+    "venues": 16,
+    "confirmed": 13
   },
   {
     "match": "2026-12-30|Ipswich|Chelsea",
@@ -2467,8 +2467,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "ipswich-vs-chelsea-in-london.html",
-    "venues": 12,
-    "confirmed": 12
+    "venues": 13,
+    "confirmed": 13
   },
   {
     "match": "2026-12-30|Aston Villa|Liverpool",
@@ -2532,7 +2532,7 @@
     "city": "Paris",
     "page": "aston-villa-vs-liverpool-in-paris.html",
     "venues": 5,
-    "confirmed": 2
+    "confirmed": 3
   },
   {
     "match": "2026-12-30|Aston Villa|Liverpool",
@@ -3242,6 +3242,23 @@
     "date": "2026-12-30",
     "time": "20:15",
     "competition": "Premier League",
+    "city": "Paris",
+    "page": "ipswich-vs-chelsea-in-paris.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Ipswich|Chelsea",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "teams": [
+      "Ipswich",
+      "Chelsea"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
     "city": "Philadelphia",
     "page": "ipswich-vs-chelsea-in-philadelphia.html",
     "venues": 2,
@@ -3407,6 +3424,23 @@
     "date": "2027-01-01",
     "time": "20:00",
     "competition": "Premier League",
+    "city": "Berlin",
+    "page": "leeds-vs-everton-in-berlin.html",
+    "venues": 3,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
     "city": "Bordeaux",
     "page": "leeds-vs-everton-in-bordeaux.html",
     "venues": 3,
@@ -3545,23 +3579,6 @@
     "competition": "Premier League",
     "city": "Bangkok",
     "page": "leeds-vs-everton-in-bangkok.html",
-    "venues": 2,
-    "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2027-01-01|Leeds|Everton",
-    "home": "Leeds",
-    "away": "Everton",
-    "teams": [
-      "Leeds United",
-      "Everton"
-    ],
-    "date": "2027-01-01",
-    "time": "20:00",
-    "competition": "Premier League",
-    "city": "Berlin",
-    "page": "leeds-vs-everton-in-berlin.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true
@@ -4963,6 +4980,23 @@
     "competition": "Premier League",
     "city": "New York",
     "page": "sunderland-vs-hull-in-new-york.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Saracens|Bath",
+    "home": "Saracens",
+    "away": "Bath",
+    "teams": [
+      "Saracens",
+      "Bath"
+    ],
+    "date": "2027-01-02",
+    "time": "15:05",
+    "competition": "Gallagher Premiership",
+    "city": "London",
+    "page": "saracens-vs-bath-in-london.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true

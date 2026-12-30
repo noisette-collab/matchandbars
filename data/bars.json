@@ -6799,7 +6799,8 @@
     "bestFor": "football, rugby, nfl",
     "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
     "source": "Public guides",
-    "web": "https://www.belushis.com"
+    "web": "https://www.belushis.com",
+    "confirmedMatches": ["2026-12-30|Fulham|Arsenal", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Newcastle|Nottingham Forest", "2026-12-30|Crystal Palace|Bournemouth", "2026-12-30|Coventry|Brentford", "2026-12-30|Aston Villa|Liverpool", "2026-12-30|Ipswich|Chelsea", "2027-01-01|Gloucester|Bristol Bears"]
   },
   {
     "id": "par-bombardier",
@@ -7724,7 +7725,8 @@
     ],
     "bestFor": "football, nfl",
     "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
+    "source": "Public guides",
+    "confirmedMatches": ["2026-12-30|Manchester United|Sunderland", "2026-12-30|Fulham|Arsenal", "2026-12-30|Aston Villa|Liverpool", "2027-01-03|Chicago Bears|Detroit Lions"]
   },
   {
     "id": "ams-coco",
@@ -15745,7 +15747,8 @@
     ],
     "bestFor": "football",
     "notes": "Reliable sports bar. Confirm the fixture with the venue.",
-    "source": "Public guides"
+    "source": "Public guides",
+    "confirmedMatches": ["2026-12-30|Manchester United|Sunderland", "2026-12-30|Fulham|Arsenal", "2026-12-30|Aston Villa|Liverpool", "2026-12-30|Ipswich|Chelsea", "2027-01-02|Jacksonville Jaguars|Washington Commanders", "2027-01-02|Saracens|Bath"]
   },
   {
     "id": "lon-nordic-bar",
@@ -46552,7 +46555,8 @@
     "bestFor": "football matches",
     "source": "Google Maps; Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": ["2027-01-01|Leeds|Everton"]
   },
   {
     "id": "langenselbold-hexenkessel",
