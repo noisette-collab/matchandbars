@@ -43,12 +43,13 @@
     Istanbul: [41.02, 29.0], Oslo: [59.916, 10.745], Stockholm: [59.326, 18.06], Boston: [42.361, -71.07], Copenhagen: [55.68, 12.571],
     Philadelphia: [39.95, -75.16], Benidorm: [38.5371, -0.1151], Athens: [37.978, 23.735], Tilburg: [51.5571, 5.0902], Luxembourg: [49.6114, 6.133],
     Pittsburgh: [40.4457, -79.985], Providence: [41.8237, -71.4156], Galway: [53.2741, -9.0529], Budapest: [47.5025, 19.056], "Cluj-Napoca": [46.7671, 23.5875],
-    Tampere: [61.4978, 23.765]
+    Tampere: [61.4978, 23.765],
+    Atlanta: [33.79, -84.38], Miami: [25.774, -80.21], Jacksonville: [30.3, -81.62], Orlando: [28.5, -81.41], Tampa: [27.965, -82.47], Raleigh: [35.82, -78.67], Nashville: [36.162, -86.775], Greenville: [34.848, -82.37], Houston: [29.752, -95.4], Honolulu: [21.2925, -157.838], Anchorage: [61.185, -149.865], "Guadalajara (Mexico)": [20.6825, -103.365]
   };
   const CITY_ES = {
     "Addis Ababa": "Adís Abeba", Amsterdam: "Ámsterdam", Antwerp: "Amberes", Athens: "Atenas", Avignon: "Aviñón", Basel: "Basilea", Bayonne: "Bayona", Belgrade: "Belgrado", Bergamo: "Bérgamo", Berlin: "Berlín", Bern: "Berna", Bologna: "Bolonia", Bordeaux: "Burdeos", Bruges: "Brujas", Brussels: "Bruselas", Bucharest: "Bucarest", Cairo: "El Cairo", "Cape Town": "Ciudad del Cabo",
     Cologne: "Colonia", Copenhagen: "Copenhague", Corfu: "Corfú", Dublin: "Dublín", Edinburgh: "Edimburgo", Florence: "Florencia", Frankfurt: "Fráncfort", Freiburg: "Friburgo de Brisgovia", Fribourg: "Friburgo", Geneva: "Ginebra", Genoa: "Génova", Ghent: "Gante", Gothenburg: "Gotemburgo",
-    Hamburg: "Hamburgo", Istanbul: "Estambul", Izmir: "Esmirna", Johannesburg: "Johannesburgo", Koblenz: "Coblenza", "Kraków": "Cracovia", Lausanne: "Lausana", Leuven: "Lovaina", "Liège": "Lieja", Lisbon: "Lisboa", Ljubljana: "Liubliana", Luxembourg: "Luxemburgo", London: "Londres", Lucerne: "Lucerna", Marseille: "Marsella", "Mexico City": "Ciudad de México",
+    Hamburg: "Hamburgo", Istanbul: "Estambul", Izmir: "Esmirna", Johannesburg: "Johannesburgo", Koblenz: "Coblenza", "Kraków": "Cracovia", Lausanne: "Lausana", Leuven: "Lovaina", "Liège": "Lieja", Lisbon: "Lisboa", Ljubljana: "Liubliana", Luxembourg: "Luxemburgo", London: "Londres", Lucerne: "Lucerna", Marseille: "Marsella", "Mexico City": "Ciudad de México", "Guadalajara (Mexico)": "Guadalajara (México)",
     Milan: "Milán", Modena: "Módena", Munich: "Múnich", Naples: "Nápoles", "New York": "Nueva York", Nice: "Niza", "Nîmes": "Nimes", Nuremberg: "Núremberg",
     Paris: "París", Perpignan: "Perpiñán", Philadelphia: "Filadelfia", "Plzeň": "Pilsen", Prague: "Praga", Reykjavik: "Reikiavik", Rhodes: "Rodas", Rome: "Roma", Seoul: "Seúl", Singapore: "Singapur", Sofia: "Sofía", "St. Gallen": "San Galo", Stockholm: "Estocolmo", Strasbourg: "Estrasburgo", "The Hague": "La Haya", Thessaloniki: "Salónica",
     Sydney: "Sídney", Tokyo: "Tokio", Tunis: "Túnez", Turin: "Turín", Venice: "Venecia", Vienna: "Viena", Warsaw: "Varsovia", "Wrocław": "Breslavia", Zurich: "Zúrich"
@@ -64,7 +65,7 @@
   let bars = [];
   let venues = [];
   let featured = new Set();   // venues written in the HTML by tools/prerender_places.py (#home-featured)
-  let ctx = {};               // { match: { key, teams, date, competition, label } } or { round } (no match: filter "Confirmed this round")
+  let ctx = {};               // { match: { key, teams, date, competition, label } } or { round } (no match: filter "Confirmed this week")
   let round = null;           // current round from data/fixtures.json (mab.js › roundOf)
   let listType = "all";       // type filter of the list ("round", "confirmed"), kept when the list is mounted again
   let scope = { kind: "all" }; // all | city {city} | near {pos, city?, approx?} | text {q}
@@ -109,7 +110,7 @@
     barca: "Barcelona", madrid: "Real Madrid", realmadrid: "Real Madrid", atletico: "Atlético Madrid",
     liverpool: "Liverpool", arsenal: "Arsenal", manutd: "Manchester United", "manchester-city": "Manchester City",
     mancity: "Manchester City", everton: "Everton", bayern: "Bayern", boca: "Boca Juniors", river: "River Plate",
-    chelsea: "Chelsea", tottenham: "Tottenham", spurs: "Tottenham", leeds: "Leeds United", "49ers": "San Francisco 49ers"
+    chelsea: "Chelsea", tottenham: "Tottenham", spurs: "Tottenham", leeds: "Leeds United", newcastle: "Newcastle", "49ers": "San Francisco 49ers"
   };
   function resolveTeam(raw) {
     if (!raw) return "";
@@ -161,7 +162,7 @@
     list = M.mountList($("home-list"), items, {
       ctx, pageSize: 18, orderBy: "state", featured: scope.kind === "all" ? featured : null,
       search: false, near: false, areas: scope.kind === "city", type: listType, onType: (tp) => { listType = tp; },
-      // c = ctx plus roundOn while "Confirmed this round" is on: the map and the legend follow the list's filter
+      // c = ctx plus roundOn while "Confirmed this week" is on: the map and the legend follow the list's filter
       onChange: (shown, c) => { if (mapApi) mapApi.update(shown, c); if (lg) lg.innerHTML = M.legend(c, true); }
     });
     if (from) list.setFrom(from);
@@ -363,7 +364,7 @@
     const ids = new Set(bars.map((b) => b.id));
     venues = M.groupVenues(bars.concat(ownerBars.filter((b) => !ids.has(b.id))));
   }
-  window.mabAddOwnerBars = (l) => { ownerBars = l || []; if (bars.length) { regroup(); render(false); } };
+  window.mabAddOwnerBars = (l) => { ownerBars = l || []; if (bars.length) { regroup(); M.fillRound(venues, round); render(false); } };
   window.mabRerender = () => { if (bars.length) render(false); };
 
   // ---------- Start ----------
@@ -398,6 +399,7 @@
     }
     round = M.roundOf(fixtures);
     ctx = { round };
+    M.fillRound(venues, round);
     initMatchSelector(fixtures);
     if (!params.get("match")) render(false);
     await initMap();

@@ -1897,5 +1897,969 @@
     "urls": [
       "https://bar43.com/sports/"
     ]
+  },
+  {
+    "id": "par-belushi",
+    "parser": "belushis",
+    "tz": "Europe/Paris",
+    "urls": [
+      "https://belushis.com/paris-gare-du-nord/live-sport/football/",
+      "https://belushis.com/paris-gare-du-nord/live-sport/nfl/",
+      "https://belushis.com/paris-gare-du-nord/live-sport/rugby/"
+    ]
+  },
+  {
+    "id": "lon-belushi's-london-bri",
+    "parser": "belushis",
+    "tz": "Europe/London",
+    "urls": [
+      "https://belushis.com/london-bridge/live-sport/football/",
+      "https://belushis.com/london-bridge/live-sport/nfl/",
+      "https://belushis.com/london-bridge/live-sport/rugby/"
+    ]
+  },
+  {
+    "id": "ber-belushis-mitte",
+    "parser": "belushis",
+    "tz": "Europe/Berlin",
+    "urls": [
+      "https://belushis.com/berlin-mitte/live-sport/football/",
+      "https://belushis.com/berlin-mitte/live-sport/nfl/",
+      "https://belushis.com/berlin-mitte/live-sport/rugby/"
+    ]
+  },
+  {
+    "id": "ams-belushi",
+    "parser": "belushis",
+    "tz": "Europe/Amsterdam",
+    "urls": [
+      "https://belushis.com/amsterdam/live-sport/football/",
+      "https://belushis.com/amsterdam/live-sport/nfl/",
+      "https://belushis.com/amsterdam/live-sport/rugby/"
+    ]
+  },
+  {
+    "id": "dub-river",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/17507/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "florence-finnegans-irish-pub",
+    "parser": "text",
+    "tz": "Europe/Rome",
+    "urls": [
+      "https://www.finneganpub.com/florence-screen-schedule/"
+    ]
+  },
+  {
+    "id": "everton-blarney-berlin",
+    "parser": "flow",
+    "tz": "Europe/Berlin",
+    "urls": [
+      "https://blarney-pub.de/sports/"
+    ]
+  },
+  {
+    "id": "par-frog-r",
+    "parser": "frog",
+    "tz": "Europe/Paris",
+    "urls": [
+      "https://frogpubs.com/whats-on/"
+    ],
+    "venue": "The Frog & Rosbif"
+  },
+  {
+    "id": "par-frog-p",
+    "parser": "frog",
+    "tz": "Europe/Paris",
+    "urls": [
+      "https://frogpubs.com/whats-on/"
+    ],
+    "venue": "The Frog & Princess"
+  },
+  {
+    "id": "everton-frog-rosbif-bordeaux",
+    "parser": "frog",
+    "tz": "Europe/Paris",
+    "urls": [
+      "https://frogpubs.com/whats-on/"
+    ],
+    "venue": "Frog Bordeaux"
+  },
+  {
+    "id": "everton-frog-rosbif-toulouse",
+    "parser": "frog",
+    "tz": "Europe/Paris",
+    "urls": [
+      "https://frogpubs.com/whats-on/"
+    ],
+    "venue": "Frog Toulouse"
+  },
+  {
+    "id": "everton-bangkok-sportsman",
+    "parser": "flow",
+    "tz": "Asia/Bangkok",
+    "urls": [
+      "https://www.sportsbarbangkok.com/"
+    ]
+  },
+  {
+    "id": "fra-francis-sportsbar",
+    "parser": "flow",
+    "tz": "Europe/Berlin",
+    "urls": [
+      "https://francissportsbar.com"
+    ]
+  },
+  {
+    "id": "sitges-tresquarts",
+    "parser": "flowafter",
+    "tz": "Europe/Madrid",
+    "urls": [
+      "https://www.tresquartsbar.com"
+    ]
+  },
+  {
+    "id": "arsenal-seattle-machine-house",
+    "parser": "flowafter",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.machinehousebrewery.com/watch-arsenal-in-south-seattle-at-machine-house/"
+    ]
+  },
+  {
+    "id": "einstein-liverpool",
+    "parser": "flowafter",
+    "tz": "Europe/London",
+    "urls": [
+      "https://www.einsteinbierhaus.co.uk/sports/"
+    ]
+  },
+  {
+    "id": "long-shot-liverpool",
+    "parser": "splitteams",
+    "tz": "Europe/London",
+    "urls": [
+      "https://thelongshot.bar/live-sports"
+    ]
+  },
+  {
+    "id": "gva-mr-pickwick",
+    "parser": "splitteams",
+    "tz": "Europe/Zurich",
+    "urls": [
+      "https://www.mrpickwick.ch/sports/football"
+    ]
+  },
+  {
+    "id": "brn-mccarthys",
+    "parser": "flow",
+    "tz": "Europe/Zurich",
+    "urls": [
+      "https://mccarthysirishpub.ch/bern/sport/"
+    ]
+  },
+  {
+    "id": "milan-rare-sports-bar",
+    "parser": "flowafter",
+    "tz": "Europe/Rome",
+    "urls": [
+      "https://raresportsbar.com/events"
+    ]
+  },
+  {
+    "id": "dubrovnik-caffe-bar-brazil",
+    "parser": "flow",
+    "tz": "Europe/Zagreb",
+    "urls": [
+      "https://brazildvori.com/"
+    ]
+  },
+  {
+    "id": "sofia-luciano-birreria",
+    "parser": "flow",
+    "tz": "Europe/Sofia",
+    "urls": [
+      "https://www.birrerialuciano.com/football"
+    ]
+  },
+  {
+    "id": "stockholm-krukan",
+    "parser": "flow",
+    "tz": "Europe/Stockholm",
+    "urls": [
+      "https://www.krukansportbar.se/sport"
+    ]
+  },
+  {
+    "id": "stockholm-wirstroms-pub",
+    "parser": "ics",
+    "tz": "UTC",
+    "urls": [
+      "https://calendar.google.com/calendar/ical/wirstromspub%40gmail.com/public/basic.ics"
+    ]
+  },
+  {
+    "id": "gothenburg-restaurang-olivedal",
+    "parser": "flow",
+    "tz": "Europe/Stockholm",
+    "urls": [
+      "https://olivedal.se"
+    ]
+  },
+  {
+    "id": "copenhagen-the-globe-irish-pub",
+    "parser": "flowafter",
+    "tz": "Europe/Copenhagen",
+    "urls": [
+      "https://www.the-globe.dk/events/"
+    ]
+  },
+  {
+    "id": "proud-mary-pub-copenhagen",
+    "parser": "flow",
+    "tz": "Europe/Copenhagen",
+    "urls": [
+      "https://proudmarypub.dk/en/copenhagen/sportprogram"
+    ]
+  },
+  {
+    "id": "pool-pub-copenhagen",
+    "parser": "flowafter",
+    "tz": "Europe/Copenhagen",
+    "urls": [
+      "https://poolpub.dk/sport-events"
+    ]
+  },
+  {
+    "id": "aarhus-the-golden-lion",
+    "parser": "flow",
+    "tz": "Europe/Copenhagen",
+    "urls": [
+      "https://www.thegoldenlion.dk/live-sports/"
+    ]
+  },
+  {
+    "id": "fredericia-den-engelske-pub",
+    "parser": "flow",
+    "tz": "Europe/Copenhagen",
+    "urls": [
+      "https://denengelske.dk/live-sport/"
+    ]
+  },
+  {
+    "id": "helsingor-skum-olbar",
+    "parser": "flowafter",
+    "tz": "Europe/Copenhagen",
+    "urls": [
+      "https://skumhelsingor.dk/"
+    ]
+  },
+  {
+    "id": "oslo-pokalen-sportspub-vulkan",
+    "parser": "flowafter",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://pokalenpub.no/vulkan/program/"
+    ]
+  },
+  {
+    "id": "arsenal-oslo-bohemen",
+    "parser": "flow",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://www.bohemen.no/"
+    ]
+  },
+  {
+    "id": "oconnors-irish-pub-oslo",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://oconnors.no/oslo/sportskalender/"
+    ]
+  },
+  {
+    "id": "oslo-scotsman-pub",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://scotsman.no/scotsman-sportskalender/"
+    ]
+  },
+  {
+    "id": "oslo-dr-jekylls-pub",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://jekylls.no/sport-pa-storkjerm/"
+    ]
+  },
+  {
+    "id": "oslo-gronland-boulebar",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://gronlandboule.no/sportskalender/"
+    ]
+  },
+  {
+    "id": "everton-oslo",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://www.resthon.no/opplevelser/aktiviteter/sport-pa-storskjerm/"
+    ],
+    "venue": "The Toucan"
+  },
+  {
+    "id": "oconnors-irish-pub-lillestrom",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://www.resthon.no/opplevelser/aktiviteter/sport-pa-storskjerm/"
+    ],
+    "venue": "OI Lillestrøm"
+  },
+  {
+    "id": "oconnors-irish-pub-jessheim",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://www.resthon.no/opplevelser/aktiviteter/sport-pa-storskjerm/"
+    ],
+    "venue": "OI Jessheim"
+  },
+  {
+    "id": "oconnors-irish-pub-bergen",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://www.resthon.no/opplevelser/aktiviteter/sport-pa-storskjerm/"
+    ],
+    "venue": "OI Bergen"
+  },
+  {
+    "id": "oconnors-irish-pub-stavanger",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://www.resthon.no/opplevelser/aktiviteter/sport-pa-storskjerm/"
+    ],
+    "venue": "OI Stavanger"
+  },
+  {
+    "id": "oconnors-irish-pub-alesund",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://www.resthon.no/opplevelser/aktiviteter/sport-pa-storskjerm/"
+    ],
+    "venue": "OI Ålesund"
+  },
+  {
+    "id": "oconnors-irish-pub-harstad",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://oconnors.no/harstad/sportskalender/"
+    ]
+  },
+  {
+    "id": "alesund-liv-rore-moa",
+    "parser": "thon",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://livrore.no/sportsoversikt/"
+    ]
+  },
+  {
+    "id": "bergen-5071-puben",
+    "parser": "flowafter",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://www.5071puben.no/sport"
+    ]
+  },
+  {
+    "id": "tonsberg-brygga-sportsbar",
+    "parser": "flow",
+    "tz": "Europe/Oslo",
+    "urls": [
+      "https://bryggasportsbar.com/program/"
+    ]
+  },
+  {
+    "id": "helsinki-fat-tonys",
+    "parser": "flow",
+    "tz": "Europe/Helsinki",
+    "urls": [
+      "https://fattonys.fi/en/watch"
+    ]
+  },
+  {
+    "id": "helsinki-draft-sports-bar",
+    "parser": "flow",
+    "tz": "Europe/Helsinki",
+    "urls": [
+      "https://www.draftsportsbar.fi/en/matsit"
+    ]
+  },
+  {
+    "id": "helsinki-john-scotts-arkadia",
+    "parser": "flow",
+    "tz": "Europe/Helsinki",
+    "urls": [
+      "https://johnscotts.se/arkadia/weekly-sports/"
+    ]
+  },
+  {
+    "id": "tampere-john-scotts-ratina",
+    "parser": "flow",
+    "tz": "Europe/Helsinki",
+    "urls": [
+      "https://johnscotts.se/ratina/live-sport/"
+    ]
+  },
+  {
+    "id": "woolshed-helsinki",
+    "parser": "flow",
+    "tz": "Europe/Helsinki",
+    "urls": [
+      "https://woolshed.eu/live-sport/"
+    ]
+  },
+  {
+    "id": "reykjavik-stukan-sports-bar",
+    "parser": "flow",
+    "tz": "Atlantic/Reykjavik",
+    "urls": [
+      "https://stukan.is/en/live-sports/"
+    ]
+  },
+  {
+    "id": "reykjavik-sportbarinn-olver",
+    "parser": "flow",
+    "tz": "Atlantic/Reykjavik",
+    "urls": [
+      "https://sportbarinn.is/leikir"
+    ]
+  },
+  {
+    "id": "paris-prince-palace",
+    "parser": "flowafter",
+    "tz": "Europe/Paris",
+    "urls": [
+      "https://princepalace.fr/matchs-diffuses/"
+    ]
+  },
+  {
+    "id": "minneapolis-the-local",
+    "parser": "flowafter",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://thelocalminneapolis.com/pub-events/"
+    ],
+    "venue": "Downtown Minneapolis"
+  },
+  {
+    "id": "boston-game-on-fenway",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.gameonboston.com/happenings"
+    ],
+    "max_diff_min": 120
+  },
+  {
+    "id": "arsenal-atlanta",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.brewhousecafe.com"
+    ]
+  },
+  {
+    "id": "atlanta-brewhouse-cafe-sodo",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://www.brewhousecafe.com"
+    ]
+  },
+  {
+    "id": "new-york-randolph-beer",
+    "parser": "ics",
+    "tz": "UTC",
+    "urls": [
+      "https://tockify.com/api/feeds/ics/randysports"
+    ]
+  },
+  {
+    "id": "olsc-edinburgh",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/14827/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "lon-porter",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/143966/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "strasbourg-the-queen-elizabeth-english-pub",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/110301/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "paris-oculto",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/116826/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "round-rock-tavern",
+    "parser": "flow",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.roundrocktavern.com/events"
+    ]
+  },
+  {
+    "id": "san-angelo-arc-light-sports-bar",
+    "parser": "flowafter",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://arclightsanangelo.com/events"
+    ]
+  },
+  {
+    "id": "rtm-paddy-murphy-s",
+    "parser": "flow",
+    "tz": "Europe/Amsterdam",
+    "urls": [
+      "https://www.paddymurphys.nl/live-sports"
+    ]
+  },
+  {
+    "id": "ams-coco",
+    "parser": "flow",
+    "tz": "Europe/Amsterdam",
+    "urls": [
+      "https://cocosoutback.com/en/sports/"
+    ]
+  },
+  {
+    "id": "mu-ny-long-acre",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://longacrenyc.com/soccer/"
+    ]
+  },
+  {
+    "id": "lon-mccaffertys-crouch-end",
+    "parser": "flow",
+    "tz": "Europe/London",
+    "urls": [
+      "https://crouchend.mccaffertysbars.com/whats-on-london/"
+    ]
+  },
+  {
+    "id": "lon-white-horse-wembley",
+    "parser": "flow",
+    "tz": "Europe/London",
+    "urls": [
+      "https://www.whitehorsewembley.co.uk/live-sport"
+    ]
+  },
+  {
+    "id": "bournemouth-sharkeys-sports-bar",
+    "parser": "flow",
+    "tz": "Europe/London",
+    "urls": [
+      "https://www.sharkeyssportsbar.co.uk/live-sports"
+    ]
+  },
+  {
+    "id": "prague-waxy-malones-irish-bar",
+    "parser": "text",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://www.waxymalones.cz/live-sports"
+    ]
+  },
+  {
+    "id": "prague-rocky-oreillys-irish-pub",
+    "parser": "text",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://www.rockyoreillys.cz/live-sport"
+    ]
+  },
+  {
+    "id": "athens-sports-bar",
+    "parser": "flow",
+    "tz": "Europe/Athens",
+    "urls": [
+      "https://athenssportsbar.com/event-calendar/"
+    ]
+  },
+  {
+    "id": "prague-the-dutch-pub",
+    "parser": "flow",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://www.dutchpub.cz/cz/"
+    ]
+  },
+  {
+    "id": "new-york-the-addison",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://theaddisonny.com"
+    ]
+  },
+  {
+    "id": "atlanta-black-bear-tavern",
+    "parser": "flowafter",
+    "tz": "America/New_York",
+    "urls": [
+      "https://blackbeartavern.net/-events"
+    ]
+  },
+  {
+    "id": "miami-grails-wynwood",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://grailsmiami.com/events-calendar"
+    ]
+  },
+  {
+    "id": "portland-away-days-brewing",
+    "parser": "flow",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.awaydaysbrewing.com/weekly-schedule-1"
+    ]
+  },
+  {
+    "id": "gva-lady-godiva",
+    "parser": "flow",
+    "tz": "Europe/Zurich",
+    "urls": [
+      "https://www.ladyg.ch/sports.html"
+    ]
+  },
+  {
+    "id": "bologna-empire-pub",
+    "parser": "flowafter",
+    "tz": "Europe/Rome",
+    "urls": [
+      "https://www.empirebologna.it"
+    ]
+  },
+  {
+    "id": "london-pavilion-end",
+    "parser": "flow",
+    "tz": "Europe/London",
+    "urls": [
+      "https://www.pavilionendpub.co.uk/live-sport"
+    ]
+  },
+  {
+    "id": "orlando-the-castle-irish-pub-and-restaurant",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://thecastleirishpub.com/-events"
+    ]
+  },
+  {
+    "id": "prague-mccarthys-irish-pub",
+    "parser": "flow",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://www.mccarthys.cz/live-sports"
+    ]
+  },
+  {
+    "id": "budapest-passport-pub",
+    "parser": "flow",
+    "tz": "Europe/Budapest",
+    "urls": [
+      "https://www.passportpub.hu/sports"
+    ]
+  },
+  {
+    "id": "katy-home-run-dugout",
+    "parser": "flowafter",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.homerundugout.com/watch-parties"
+    ]
+  },
+  {
+    "id": "helsingborg-norrbro-ol-kok",
+    "parser": "flow",
+    "tz": "Europe/Stockholm",
+    "urls": [
+      "https://www.pubnorrbro.se"
+    ]
+  },
+  {
+    "id": "houston-social-beer-garden-htx",
+    "parser": "flow",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.socialbeergardenhtx.com/events"
+    ]
+  },
+  {
+    "id": "ams-sisters",
+    "parser": "flow",
+    "tz": "Europe/Amsterdam",
+    "urls": [
+      "https://www.threesisterspub.nl/nl/"
+    ]
+  },
+  {
+    "id": "bru-the-black-sheep",
+    "parser": "flowafter",
+    "tz": "Europe/Brussels",
+    "urls": [
+      "https://www.theblacksheepbrussels.be"
+    ]
+  },
+  {
+    "id": "frick-werk7",
+    "parser": "flow",
+    "tz": "Europe/Zurich",
+    "urls": [
+      "https://www.werk7.ch/live-sport-events"
+    ]
+  },
+  {
+    "id": "prague-durty-nellys-irish-pub",
+    "parser": "flow",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://durtynellys.cz"
+    ]
+  },
+  {
+    "id": "prague-gabbys-irish-pub",
+    "parser": "flow",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://www.gabbyspub.cz/cz/"
+    ]
+  },
+  {
+    "id": "naples-tavern-on-the-bay",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://tavernonthebay.net"
+    ]
+  },
+  {
+    "id": "odense-kick-off-sportspub",
+    "parser": "flowafter",
+    "tz": "Europe/Copenhagen",
+    "urls": [
+      "https://www.kickoff-sportspub.dk/program/"
+    ]
+  },
+  {
+    "id": "lon-the-volley-bower",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/227654/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "oxford-st-aldates-tavern",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/2901/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "edinburgh-the-fountain",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/259217/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "dublin-mcgowans",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/158080/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "plainville-sliders-grill-bar",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/259707/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "chippenham-old-lane",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/127034/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "cardiff-the-crwys-hotel",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/126934/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "cardiff-the-old-arcade",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/127030/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "brewdog-dublin",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/123389/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "newport-the-llanwern-bull",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/127007/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "coventry-the-vale",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/142751/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "dorchester-sydney-arms",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/126918/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "cardiff-the-city-arms",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/142719/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "limerick-the-glen-tavern",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/20119/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "edinburgh-the-three-sisters",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/154510/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "cork-bru-bar",
+    "parser": "flow",
+    "tz": "Europe/Dublin",
+    "urls": [
+      "https://bruhostel.com/whats-on/"
+    ]
+  },
+  {
+    "id": "dublin-the-bernard-shaw",
+    "parser": "flow",
+    "tz": "Europe/Dublin",
+    "urls": [
+      "https://www.thebernardshaw.com/whats-on"
+    ]
+  },
+  {
+    "id": "budapest-james-joyce-irish-bar",
+    "parser": "flow",
+    "tz": "Europe/Budapest",
+    "urls": [
+      "https://www.jamesjoycebudapest.com"
+    ]
+  },
+  {
+    "id": "ant-the-irish-times-pub",
+    "parser": "blocks",
+    "tz": "Europe/Brussels",
+    "urls": [
+      "https://irish-times-pub.net/whats-on"
+    ]
+  },
+  {
+    "id": "dorchester-junction-hotel",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/4428/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "galway-an-pucan",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/20172/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "dublin-tapped-late-bar-and-kitchen",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/143966/fixture/widget-json"
+    ]
   }
 ]

@@ -28,9 +28,10 @@
     "Charlotte": "charlotte", "Los Angeles": "los-angeles", "Mexico City": "mexico-city", "Tokyo": "tokyo", "Washington": "washington",
     "Istanbul": "istanbul", "Oslo": "oslo", "Stockholm": "stockholm", "Boston": "boston", "Copenhagen": "copenhagen", "Philadelphia": "philadelphia",
     "Benidorm": "benidorm", "Athens": "athens", "Tilburg": "tilburg", "Luxembourg": "luxembourg", "Pittsburgh": "pittsburgh", "Providence": "providence",
-    "Galway": "galway", "Budapest": "budapest", "Cluj-Napoca": "cluj-napoca", "Tampere": "tampere"
+    "Galway": "galway", "Budapest": "budapest", "Cluj-Napoca": "cluj-napoca", "Tampere": "tampere",
+    "Atlanta": "atlanta", "Miami": "miami", "Jacksonville": "jacksonville", "Orlando": "orlando", "Tampa": "tampa", "Raleigh": "raleigh", "Nashville": "nashville", "Greenville": "greenville", "Houston": "houston", "Honolulu": "honolulu", "Anchorage": "anchorage", "Guadalajara (Mexico)": "guadalajara-mexico"
   };
-  const CITY_ES = { "London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia", "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio", "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo" };
+  const CITY_ES = { "Guadalajara (Mexico)": "Guadalajara (México)", "London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia", "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio", "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo" };
   const cityName = (c) => LANG === "es" ? (CITY_ES[c] || c) : c;
 
   const TX = {
@@ -226,7 +227,7 @@
     const list = M.mountList(listEl, venues, Object.assign({ ctx }, listOpts || {}, {
       onChange: (shown, c) => {
         if (mapApi) mapApi.update(shown, c);
-        // City pages: the legend follows the "Confirmed this round" filter
+        // City pages: the legend follows the "Confirmed this week" filter
         const lg = box.querySelector(".mab-legend");
         if (lg && !(c.match && c.match.key)) lg.outerHTML = M.legend(c);
       },
@@ -261,7 +262,9 @@
             const href = tc ? M.link(tc.page) : (M.TEAM_PAGES[t] ? M.link(M.TEAM_PAGES[t]) : "");
             return href ? `<a href="${href}">${esc(t)}</a>` : esc(t);
           }).join(" · ")}</p>` : ""}`;
-      mapAndList(box, venues, { round: M.roundOf(fixtures) }, { pageSize: 18 });
+      const round = M.roundOf(fixtures);
+      M.fillRound(venues, round);
+      mapAndList(box, venues, { round }, { pageSize: 18 });
       addJsonLd(tx("ldCity", city), venues);
     }).catch(() => {});
   }
@@ -288,6 +291,9 @@
         <div id="mab-list"></div>
         ${M.mapCta({ team, match: ctx.match && ctx.match.key }, M.t("ctaTeam", label))}
         ${cities.length ? `<p>${tx("cityGuides")}${cities.map(c => `<a href="${M.link(CITY_PAGES[c])}">${esc(cityName(c))}</a>`).join(" · ")}</p>` : ""}`;
+      // The counter counts the clubs of bars.json only (as its total does), not window.mabExtraClubs
+      const inData = new Set(bars.map(b => b.id));
+      M.fillRound(venues.filter(v => v.records.some(b => inData.has(b.id))), M.roundOf(fixtures), label);
       mapAndList(box, venues, ctx, { pageSize: 24, types: false });
       addJsonLd(label + " " + clubWord(team), venues);
     }).catch(() => {});

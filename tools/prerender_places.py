@@ -37,7 +37,7 @@ TEAM_PAGES = {
     "Boca Juniors": "boca.html", "River Plate": "river.html", "Liverpool": "liverpool.html",
     "Manchester United": "manutd.html", "Bayern": "bayern.html", "Arsenal": "arsenal.html",
     "Everton": "everton.html", "Manchester City": "manchester-city.html",
-    "Chelsea": "chelsea.html", "Tottenham": "tottenham.html", "Leeds United": "leeds.html", "San Francisco 49ers": "49ers.html",
+    "Chelsea": "chelsea.html", "Tottenham": "tottenham.html", "Leeds United": "leeds.html", "Newcastle": "newcastle.html", "San Francisco 49ers": "49ers.html",
 }
 
 # Other bars listed on a team-in-city page (the rest are on the city page)
@@ -53,6 +53,7 @@ CITY_PAGES = {
     "Istanbul": "istanbul.html", "Oslo": "oslo.html", "Stockholm": "stockholm.html", "Boston": "boston.html", "Copenhagen": "copenhagen.html", "Philadelphia": "philadelphia.html",
     "Benidorm": "benidorm.html", "Athens": "athens.html", "Tilburg": "tilburg.html", "Luxembourg": "luxembourg.html", "Pittsburgh": "pittsburgh.html", "Providence": "providence.html",
     "Galway": "galway.html", "Budapest": "budapest.html", "Cluj-Napoca": "cluj-napoca.html", "Tampere": "tampere.html",
+    "Atlanta": "atlanta.html", "Miami": "miami.html", "Jacksonville": "jacksonville.html", "Orlando": "orlando.html", "Tampa": "tampa.html", "Raleigh": "raleigh.html", "Nashville": "nashville.html", "Greenville": "greenville.html", "Houston": "houston.html", "Honolulu": "honolulu.html", "Anchorage": "anchorage.html", "Guadalajara (Mexico)": "guadalajara-mexico.html",
 }
 # Continent of each city page (header menu and home explorer); every city of CITY_PAGES must be here
 CITY_CONTINENT = {
@@ -60,7 +61,8 @@ CITY_CONTINENT = {
                "Manchester", "Milan", "Zurich", "Bilbao", "Brussels", "Kraków", "Cork", "Cardiff", "Prague", "Ljubljana",
                "Istanbul", "Oslo", "Stockholm", "Copenhagen", "Benidorm", "Athens", "Tilburg",
                "Luxembourg", "Galway", "Budapest", "Cluj-Napoca", "Tampere"],
-    "americas": ["New York", "Charlotte", "Los Angeles", "Mexico City", "Washington", "Boston", "Philadelphia", "Pittsburgh", "Providence"],
+    "americas": ["New York", "Charlotte", "Los Angeles", "Mexico City", "Washington", "Boston", "Philadelphia", "Pittsburgh", "Providence",
+                 "Atlanta", "Miami", "Jacksonville", "Orlando", "Tampa", "Raleigh", "Nashville", "Greenville", "Houston", "Honolulu", "Anchorage", "Guadalajara (Mexico)"],
     "asia": ["Tokyo"],
 }
 CONTINENT_NAMES = {
@@ -74,7 +76,8 @@ CONTINENT_NAMES = {
 TEAM_LEAGUE = {
     "laliga": {"Barcelona": "Barça", "Atlético Madrid": "Atlético Madrid", "Real Madrid": "Real Madrid"},
     "premier": {"Arsenal": "Arsenal", "Everton": "Everton", "Liverpool": "Liverpool", "Manchester City": "Manchester City",
-                "Manchester United": "Manchester United", "Chelsea": "Chelsea", "Tottenham": "Tottenham", "Leeds United": "Leeds United"},
+                "Manchester United": "Manchester United", "Chelsea": "Chelsea", "Tottenham": "Tottenham", "Leeds United": "Leeds United",
+                "Newcastle": "Newcastle United"},
     "bundesliga": {"Bayern": "Bayern"},
     "argentina": {"Boca Juniors": "Boca Juniors", "River Plate": "River Plate"},
     "nfl": {"San Francisco 49ers": "San Francisco 49ers"},
@@ -91,13 +94,13 @@ CITY_MIN_VENUES = 15  # minimum of physical venues for a city to get its own pag
 CITY_ES = {"London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
            "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Düsseldorf": "Düsseldorf",
            "Frankfurt": "Fráncfort", "Milan": "Milán", "Vienna": "Viena", "Florence": "Florencia", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia",
-           "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio",
+           "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Guadalajara (Mexico)": "Guadalajara (México)", "Tokyo": "Tokio",
            "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo"}
 SECTION = re.compile(r'(<section class="wrap" id="mab-places" (data-[^>]*)>)(.*?)(</section>)', re.S)
 SPORT_NAMES = {
-    "en": {"football": "Football", "nfl": "NFL", "rugby": "Rugby", "nba": "NBA", "cricket": "Cricket", "tennis": "Tennis",
+    "en": {"football": "Football", "nfl": "NFL", "college football": "College Football", "rugby": "Rugby", "nba": "NBA", "cricket": "Cricket", "tennis": "Tennis",
            "f1": "F1", "boxing": "Boxing", "golf": "Golf", "darts": "Darts", "ice hockey": "Ice hockey"},
-    "es": {"football": "Fútbol", "nfl": "NFL", "rugby": "Rugby", "nba": "NBA", "cricket": "Críquet", "tennis": "Tenis",
+    "es": {"football": "Fútbol", "nfl": "NFL", "college football": "College Football", "rugby": "Rugby", "nba": "NBA", "cricket": "Críquet", "tennis": "Tenis",
            "f1": "F1", "boxing": "Boxeo", "golf": "Golf", "darts": "Dardos", "ice hockey": "Hockey sobre hielo"},
 }
 
@@ -735,7 +738,8 @@ def with_answer(text, sentence, lang, cta=""):
 # ---------- Coverage counter (#mab-stats) ----------
 # Visible, crawlable figures computed from data/bars.json and data/fixtures.json on every run (nothing hardcoded):
 # venues, cities, countries (when tools/countries.py and data/countries.json exist), supporters clubs, and the venues
-# that are green for at least one match of the current round, with the date the figures refer to.
+# that are green for at least one match of this week still to finish, until Sunday (same rule as the "Confirmed this week"
+# filter, mab.js › roundOf), with the date the figures refer to. mab.js › fillRound() refreshes .mab-round on load.
 try:
     from countries import count_countries  # noqa: E402
 except ImportError:
@@ -748,14 +752,14 @@ DAYS = {"en": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "es": ["lun", "
 STATS_TX = {
     "en": {"all": "Match &amp; Bars in figures", "city": "Match &amp; Bars in {city}", "team": "{label} on Match &amp; Bars",
            "data": "data of {date}", "venues": "venues", "cities": "cities", "countries": "countries", "clubs": "supporters clubs",
-           "round": "This round ({range})", "nomatch": "no matches in our calendar yet",
-           "green": "{n} venues confirmed in green for at least one of its {m} matches",
-           "teamOff": "{label} has no match in our calendar"},
+           "round": "This week ({range})", "nomatch": "no matches left in our calendar",
+           "green": "{n} venue{s} confirmed in green for {of}", "ofOne": "its one remaining match", "ofMany": "at least one of its {m} remaining matches",
+           "teamOff": "{label} has no match left in our calendar"},
     "es": {"all": "Match &amp; Bars en cifras", "city": "Match &amp; Bars en {city}", "team": "El {label} en Match &amp; Bars",
            "data": "datos del {date}", "venues": "locales", "cities": "ciudades", "countries": "países", "clubs": "peñas",
-           "round": "Esta jornada ({range})", "nomatch": "aún no hay partidos en nuestro calendario",
-           "green": "{n} locales confirmados en verde para al menos uno de sus {m} partidos",
-           "teamOff": "el {label} no juega ningún partido de nuestro calendario"},
+           "round": "Esta semana ({range})", "nomatch": "no quedan partidos en nuestro calendario",
+           "green": "{n} local{es} confirmado{s} en verde para {of}", "ofOne": "el único partido por jugar", "ofMany": "al menos uno de sus {m} partidos por jugar",
+           "teamOff": "el {label} no tiene partidos por jugar en nuestro calendario"},
 }
 
 
@@ -763,11 +767,13 @@ def madrid_today():
     return datetime.now(ZoneInfo("Europe/Madrid")).date()
 
 
-def current_round(today):
-    """The round in play, as the round confirmations expire (mab.js, admin-confirm.js): weekend Fri–Sun, midweek Mon–Thu."""
-    wd = today.weekday()
-    start = today - timedelta(days=wd - 4 if wd >= 4 else wd)
-    return start, start + timedelta(days=2 if wd >= 4 else 3)
+def match_open(m, now):
+    """True until the match ends (approximate length per sport, same as mab.js › matchOpen); times are in UTC."""
+    comp = m.get("competition") or ""
+    mins = 225 if re.search(r"NFL|College Football", comp) else 165 if "NBA" in comp else 125
+    if not m.get("time"):
+        return m["date"] >= now.date().isoformat()
+    return datetime.fromisoformat(f'{m["date"]}T{m["time"]}:00+00:00') + timedelta(minutes=mins) > now
 
 
 def fmt_n(n, lang):
@@ -782,6 +788,8 @@ def fmt_day(d, lang, month=True, weekday=False):
 
 
 def round_range(start, end, lang):
+    if start == end:
+        return f'<time datetime="{end.isoformat()}">{fmt_day(end, lang, True, True)}</time>'
     same = start.month == end.month
     return (f'<time datetime="{start.isoformat()}">{fmt_day(start, lang, not same, True)}</time> – '
             f'<time datetime="{end.isoformat()}">{fmt_day(end, lang, True, True)}</time>')
@@ -792,13 +800,14 @@ def coverage(records, fixtures, lang, kind="all", city="", label="", team=""):
     from generate_match_pages import ALIASES, all_matches  # lazy: generate_match_pages imports this module
     t = STATS_TX[lang]
     today = madrid_today()
-    start, end = current_round(today)
-    lo, hi = start.isoformat(), end.isoformat()
-    matches = [m for m in all_matches(fixtures) if lo <= m["date"] <= hi]
+    start, end = today, today + timedelta(days=6 - today.weekday())  # until Sunday
+    now = datetime.now(ZoneInfo("UTC"))
+    matches = [m for m in all_matches(fixtures) if m["date"] <= end.isoformat() and match_open(m, now)]
     playing = {ALIASES.get(m[s], m[s]) for m in matches for s in ("home", "away")}
+    keys = {m["key"] for m in matches}
     venues = group_venues(records)
     green = sum(1 for v in venues if any(c["team"] in playing for c in v["clubs"])
-                or any(lo <= k[:10] <= hi for k in v["confirmedMatches"]))
+                or any(k in keys for k in v["confirmedMatches"]))
     n_cities = len({v["city"] for v in venues if v["city"]})
     n_countries = count_countries(records)[0] if count_countries and (ROOT / "data" / "countries.json").exists() else None
     n_clubs = sum(1 for b in records if b.get("isPena"))
@@ -818,13 +827,14 @@ def coverage(records, fixtures, lang, kind="all", city="", label="", team=""):
     elif kind == "team" and team not in playing and not green:
         round_text = t["teamOff"].format(label=esc(label))
     else:
-        round_text = t["green"].format(n=fmt_n(green, lang), m=len(matches))
+        round_text = t["green"].format(n=fmt_n(green, lang), s="" if green == 1 else "s", es="" if green == 1 else "es",
+                                       of=t["ofOne"] if len(matches) == 1 else t["ofMany"].format(m=len(matches)))
     head = t[kind].format(city=esc(city), label=esc(label))
     date_html = f'<time datetime="{today.isoformat()}">{fmt_day(today, lang)} {today.year}</time>'
     block = (f'\n  <section class="wrap" id="mab-stats">'
              f'\n    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5">'
              f'<strong>{head}</strong> ({t["data"].format(date=date_html)}): {" · ".join(items)}.'
-             f' {t["round"].format(range=round_range(start, end, lang))}: {round_text}.</p>'
+             f' <span class="mab-round">{t["round"].format(range=round_range(start, end, lang))}: {round_text}.</span></p>'
              f'\n  </section>')
     plain = html.unescape(re.sub(r"<[^>]+>", "", block)).strip()
     return block, plain
