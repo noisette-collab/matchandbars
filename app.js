@@ -363,7 +363,7 @@
     const ids = new Set(bars.map((b) => b.id));
     venues = M.groupVenues(bars.concat(ownerBars.filter((b) => !ids.has(b.id))));
   }
-  window.mabAddOwnerBars = (l) => { ownerBars = l || []; if (bars.length) { regroup(); render(false); } };
+  window.mabAddOwnerBars = (l) => { ownerBars = l || []; if (bars.length) { regroup(); M.fillRound(venues, round); render(false); } };
   window.mabRerender = () => { if (bars.length) render(false); };
 
   // ---------- Start ----------
@@ -398,6 +398,7 @@
     }
     round = M.roundOf(fixtures);
     ctx = { round };
+    M.fillRound(venues, round);
     initMatchSelector(fixtures);
     if (!params.get("match")) render(false);
     await initMap();

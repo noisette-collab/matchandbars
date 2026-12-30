@@ -37,7 +37,9 @@
       legendGray: "Not confirmed for this match yet: ask before you go",
       legendGreen: "Confirmed: supporters clubs and venues that announced it",
       legendRound: "Confirmed for at least one match this round: zoom out to see nearby areas",
-      roundWhy: "✅ Confirmed this round:", roundAny: "✅ Confirmed by Match & Bars for this round.", roundMore: (n) => `and ${n} more`,
+      roundWhy: "✅ Confirmed this round:", roundAny: "✅ Confirmed by Match & Bars for this round.", roundMore: (n) => `and ${n} more`, roundPlayed: "already played",
+      statsRound: (r) => `This round (${r})`, statsNone: "no matches in our calendar yet", statsOff: (l) => `${l} has no match in our calendar`,
+      statsGreen: (n, m) => `${n} ${n === "1" ? "venue" : "venues"} confirmed in green for ${m === 1 ? "its one match" : `at least one of its ${m} matches`}`,
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
       web: "Website", screens: (n) => n === 1 ? "1 screen" : n + " screens", approx: "approximate location",
       notConfirmed: "⚠️ This venue has not confirmed the match yet. That does not mean it won't show it: check with them before you go.",
@@ -70,7 +72,9 @@
       legendGray: "Sin confirmar para este partido: pregunta antes de ir",
       legendGreen: "Confirmado: peñas y locales que lo anuncian",
       legendRound: "Confirmado para al menos un partido de esta jornada: aleja el mapa para ver zonas cercanas",
-      roundWhy: "✅ Confirmado esta jornada:", roundAny: "✅ Confirmado por Match & Bars para esta jornada.", roundMore: (n) => `y ${n} más`,
+      roundWhy: "✅ Confirmado esta jornada:", roundAny: "✅ Confirmado por Match & Bars para esta jornada.", roundMore: (n) => `y ${n} más`, roundPlayed: "ya jugado",
+      statsRound: (r) => `Esta jornada (${r})`, statsNone: "aún no hay partidos en nuestro calendario", statsOff: (l) => `el ${l} no juega ningún partido de nuestro calendario`,
+      statsGreen: (n, m) => `${n} ${n === "1" ? "local confirmado" : "locales confirmados"} en verde para ${m === 1 ? "su único partido" : `al menos uno de sus ${m} partidos`}`,
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
       web: "Web", screens: (n) => n === 1 ? "1 pantalla" : n + " pantallas", approx: "ubicación aproximada",
       notConfirmed: "⚠️ Este local aún no ha confirmado el partido. No quiere decir que no lo ponga: pregúntale antes de ir.",
@@ -278,23 +282,24 @@
   function madridToday() {
     try { return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid" }).format(new Date()); } catch (e) { return today(); }
   }
-  // { from, to, matches: [{ key, teams, date, time, competition, label }] }: the round's matches from today on
+  // { from, to, matches: [{ key, teams, date, time, competition, label }] }: all the round's matches, already played included
   function roundOf(fixtures) {
     const d = madridToday(), day = new Date(d + "T12:00:00Z");
     const wd = (day.getUTCDay() + 6) % 7; // Monday 0 … Sunday 6
     const start = new Date(day.getTime() - (wd >= 4 ? wd - 4 : wd) * 864e5);
+    const from = start.toISOString().slice(0, 10);
     const to = new Date(start.getTime() + (wd >= 4 ? 2 : 3) * 864e5).toISOString().slice(0, 10);
     const seen = new Set(), matches = [];
     const all = [...((fixtures && fixtures.highlights) || [])];
     ((fixtures && fixtures.competitions) || []).forEach((c) => (c.matches || []).forEach((m) => all.push(Object.assign({ competition: c.name }, m))));
     all.forEach((m) => {
       const key = m.date + "|" + m.home + "|" + m.away;
-      if (!m.date || m.date < d || m.date > to || seen.has(key)) return;
+      if (!m.date || m.date < from || m.date > to || seen.has(key)) return;
       seen.add(key);
       matches.push({ key, teams: [m.home, m.away].map((x) => TEAM_ALIASES[x] || x), date: m.date, time: m.time || "", competition: m.competition || "", label: m.home + " vs " + m.away });
     });
     matches.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
-    return { from: d, to, matches, cache: new Map() };
+    return { from, to, matches, cache: new Map() };
   }
   // Matches of the round a venue is confirmed for (same rule as a picked match); [] when none
   function roundMatches(v, round) {
@@ -304,6 +309,24 @@
   }
   // A round confirmation from /admin-confirm with no match of data/fixtures.json in it still counts as green
   const roundGreen = (v, round) => !!round && (roundMatches(v, round).length > 0 || roundFor(v, null).length > 0);
+  // Coverage counter (#mab-stats): the round sentence written by tools/prerender_places.py › coverage(), counted again
+  // with the current round and the live confirmations, so it always equals the "Confirmed this round" filter
+  function fillRound(venues, round, label) {
+    const el = document.querySelector("#mab-stats .mab-round");
+    if (!el || !round || !venues.length) return;
+    const days = LANG === "es" ? ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"] : ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+    const months = LANG === "es" ? ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+      : ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const day = (iso, month) => {
+      const d = new Date(iso + "T12:00:00Z");
+      return `<time datetime="${iso}">${days[d.getUTCDay()]} ${d.getUTCDate()}${month ? " " + months[d.getUTCMonth()] : ""}</time>`;
+    };
+    const range = day(round.from, round.from.slice(0, 7) !== round.to.slice(0, 7)) + " – " + day(round.to, true);
+    const n = venues.filter((v) => roundGreen(v, round)).length;
+    const num = LANG === "es" && n < 10000 ? String(n) : n.toLocaleString(LANG === "es" ? "es-ES" : "en-GB");
+    const text = !round.matches.length ? t("statsNone") : label && !n ? t("statsOff", esc(label)) : t("statsGreen", num, round.matches.length);
+    el.innerHTML = t("statsRound", range) + ": " + text + ".";
+  }
   function matchWhen(m) {
     const d = new Date(m.date + "T" + (m.time || "12:00") + ":00Z");
     if (isNaN(d)) return m.date;
@@ -311,9 +334,11 @@
     return d.toLocaleString(LANG === "es" ? "es-ES" : "en-GB", o);
   }
   function roundWhy(v, round) {
-    const ms = roundMatches(v, round);
+    const d = madridToday(), all = roundMatches(v, round);
+    // Matches still to come first; the ones already played stay, marked as such
+    const ms = all.filter((m) => m.date >= d).concat(all.filter((m) => m.date < d));
     if (!ms.length) return `<p class="mab-why">${t("roundAny")}</p>`;
-    const shown = ms.slice(0, 4).map((m) => `${esc(m.label)} <span class="mab-when">(${esc(matchWhen(m))})</span>`);
+    const shown = ms.slice(0, 4).map((m) => `${esc(m.label)} <span class="mab-when">(${esc(matchWhen(m))}${m.date < d ? ", " + esc(t("roundPlayed")) : ""})</span>`);
     if (ms.length > 4) shown.push(esc(t("roundMore", ms.length - 4)));
     return `<p class="mab-why">${t("roundWhy")} ${shown.join(" · ")}</p>`;
   }
@@ -671,5 +696,5 @@
     return inner ? items : `<div class="mab-legend">${items}</div>`;
   }
 
-  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, plural, track, link, esc, mapHref, mapCta, norm, km, groupVenues, loadConfirmations, isConfirmed, confirmedBy, roundOf, roundMatches, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
+  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, plural, track, link, esc, mapHref, mapCta, norm, km, groupVenues, loadConfirmations, isConfirmed, confirmedBy, roundOf, roundMatches, fillRound, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
 })();

@@ -735,7 +735,8 @@ def with_answer(text, sentence, lang, cta=""):
 # ---------- Coverage counter (#mab-stats) ----------
 # Visible, crawlable figures computed from data/bars.json and data/fixtures.json on every run (nothing hardcoded):
 # venues, cities, countries (when tools/countries.py and data/countries.json exist), supporters clubs, and the venues
-# that are green for at least one match of the current round, with the date the figures refer to.
+# that are green for at least one match of the current round, matches already played included (same rule as the "Confirmed this round"
+# filter, mab.js › roundOf), with the date the figures refer to. mab.js › fillRound() refreshes .mab-round on load.
 try:
     from countries import count_countries  # noqa: E402
 except ImportError:
@@ -749,12 +750,12 @@ STATS_TX = {
     "en": {"all": "Match &amp; Bars in figures", "city": "Match &amp; Bars in {city}", "team": "{label} on Match &amp; Bars",
            "data": "data of {date}", "venues": "venues", "cities": "cities", "countries": "countries", "clubs": "supporters clubs",
            "round": "This round ({range})", "nomatch": "no matches in our calendar yet",
-           "green": "{n} venues confirmed in green for at least one of its {m} matches",
+           "green": "{n} venue{s} confirmed in green for {of}", "ofOne": "its one match", "ofMany": "at least one of its {m} matches",
            "teamOff": "{label} has no match in our calendar"},
     "es": {"all": "Match &amp; Bars en cifras", "city": "Match &amp; Bars en {city}", "team": "El {label} en Match &amp; Bars",
            "data": "datos del {date}", "venues": "locales", "cities": "ciudades", "countries": "países", "clubs": "peñas",
            "round": "Esta jornada ({range})", "nomatch": "aún no hay partidos en nuestro calendario",
-           "green": "{n} locales confirmados en verde para al menos uno de sus {m} partidos",
+           "green": "{n} local{es} confirmado{s} en verde para {of}", "ofOne": "su único partido", "ofMany": "al menos uno de sus {m} partidos",
            "teamOff": "el {label} no juega ningún partido de nuestro calendario"},
 }
 
@@ -796,9 +797,10 @@ def coverage(records, fixtures, lang, kind="all", city="", label="", team=""):
     lo, hi = start.isoformat(), end.isoformat()
     matches = [m for m in all_matches(fixtures) if lo <= m["date"] <= hi]
     playing = {ALIASES.get(m[s], m[s]) for m in matches for s in ("home", "away")}
+    keys = {m["key"] for m in matches}
     venues = group_venues(records)
     green = sum(1 for v in venues if any(c["team"] in playing for c in v["clubs"])
-                or any(lo <= k[:10] <= hi for k in v["confirmedMatches"]))
+                or any(k in keys for k in v["confirmedMatches"]))
     n_cities = len({v["city"] for v in venues if v["city"]})
     n_countries = count_countries(records)[0] if count_countries and (ROOT / "data" / "countries.json").exists() else None
     n_clubs = sum(1 for b in records if b.get("isPena"))
@@ -818,13 +820,14 @@ def coverage(records, fixtures, lang, kind="all", city="", label="", team=""):
     elif kind == "team" and team not in playing and not green:
         round_text = t["teamOff"].format(label=esc(label))
     else:
-        round_text = t["green"].format(n=fmt_n(green, lang), m=len(matches))
+        round_text = t["green"].format(n=fmt_n(green, lang), s="" if green == 1 else "s", es="" if green == 1 else "es",
+                                       of=t["ofOne"] if len(matches) == 1 else t["ofMany"].format(m=len(matches)))
     head = t[kind].format(city=esc(city), label=esc(label))
     date_html = f'<time datetime="{today.isoformat()}">{fmt_day(today, lang)} {today.year}</time>'
     block = (f'\n  <section class="wrap" id="mab-stats">'
              f'\n    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5">'
              f'<strong>{head}</strong> ({t["data"].format(date=date_html)}): {" · ".join(items)}.'
-             f' {t["round"].format(range=round_range(start, end, lang))}: {round_text}.</p>'
+             f' <span class="mab-round">{t["round"].format(range=round_range(start, end, lang))}: {round_text}.</span></p>'
              f'\n  </section>')
     plain = html.unescape(re.sub(r"<[^>]+>", "", block)).strip()
     return block, plain
