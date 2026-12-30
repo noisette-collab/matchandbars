@@ -226,7 +226,7 @@
     const list = M.mountList(listEl, venues, Object.assign({ ctx }, listOpts || {}, {
       onChange: (shown, c) => {
         if (mapApi) mapApi.update(shown, c);
-        // City pages: the legend follows the "Confirmed this round" filter
+        // City pages: the legend follows the "Confirmed this week" filter
         const lg = box.querySelector(".mab-legend");
         if (lg && !(c.match && c.match.key)) lg.outerHTML = M.legend(c);
       },
