@@ -209,6 +209,12 @@
     "noindex": true
   },
   {
+    "team": "Barcelona",
+    "city": "Sevilla",
+    "page": "barca-in-sevilla.html",
+    "clubs": 2
+  },
+  {
     "team": "Everton",
     "city": "Barcelona",
     "page": "everton-in-barcelona.html",
@@ -1435,6 +1441,13 @@
   },
   {
     "team": "Manchester United",
+    "city": "Seattle",
+    "page": "manutd-in-seattle.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
     "city": "Tallahassee",
     "page": "manutd-in-tallahassee.html",
     "clubs": 1,
@@ -1626,6 +1639,13 @@
     "team": "Real Madrid",
     "city": "Seattle",
     "page": "realmadrid-in-seattle.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
+    "city": "Sevilla",
+    "page": "realmadrid-in-sevilla.html",
     "clubs": 1,
     "noindex": true
   },
