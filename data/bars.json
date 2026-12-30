@@ -6210,24 +6210,26 @@
 },
   {
     "id": "bcn-ovella",
-    "name": "L'Ovella Negra Poblenou",
+    "name": "L'Ovella Negra Marina",
     "city": "Barcelona",
     "zone": "Poblenou",
     "barrio": "Sant Martí",
-    "address": "Carrer de Zamora, 78",
+    "address": "Carrer de Zamora, 78, 08018 Barcelona",
     "sports": [
       "football"
     ],
     "lat": 41.39607,
     "lng": 2.19001,
-    "maps": "https://maps.google.com/?q=L'Ovella+Negra+Poblenou+Carrer+de+Zamora,+78+Barcelona",
+    "maps": "https://maps.google.com/?q=L%27Ovella+Negra+Marina+Carrer+de+Zamora+78+08018+Barcelona",
     "tags": [
       "football"
     ],
     "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides",
-    "web": "http://www.ovellanegra.net"
+    "notes": "Huge 2,000 m² tavern in Poblenou that shows the big football matches on large screens. Tables can be booked, but they are only held until a set time.",
+    "source": "barcelonaurbana.com; barcelonasecreta.com; guia.barcelona.cat",
+    "web": "https://ovellanegra.net",
+    "notesEs": "Taberna enorme de 2.000 m² en el Poblenou que pone los partidos grandes en pantallas gigantes. Se puede reservar mesa, pero solo la guardan hasta una hora límite.",
+    "venueRole": "tv_watch_party"
   },
   {
     "id": "bcn-george",
@@ -6250,10 +6252,12 @@
       "nfl"
     ],
     "bestFor": "football, rugby, nfl",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides",
+    "notes": "Large Irish pub on Plaça Urquinaona with a big HD screen. No bookings on Clásico or Champions League nights.",
+    "source": "barcelonaurbana.com",
     "web": "https://thegeorgepayne.com",
-    "confirmedMatches": ["2026-12-21|Chelsea|Aston Villa", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-26|Indianapolis Colts|Cincinnati Bengals", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-29|Everton|Manchester City", "2027-01-02|Espanyol|Barcelona", "2026-12-29|Tottenham|Brighton", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Crystal Palace|Bournemouth", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Brighton|Manchester United", "2027-01-02|Arsenal|Ipswich", "2027-01-02|Liverpool|Coventry", "2027-01-02|Bournemouth|Aston Villa", "2027-01-03|Chelsea|Newcastle", "2027-01-03|Real Madrid|Getafe", "2027-01-03|Manchester City|Tottenham"]
+    "confirmedMatches": ["2026-12-21|Chelsea|Aston Villa", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-26|Indianapolis Colts|Cincinnati Bengals", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-29|Everton|Manchester City", "2027-01-02|Espanyol|Barcelona", "2026-12-29|Tottenham|Brighton", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Crystal Palace|Bournemouth", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Brighton|Manchester United", "2027-01-02|Arsenal|Ipswich", "2027-01-02|Liverpool|Coventry", "2027-01-02|Bournemouth|Aston Villa", "2027-01-03|Chelsea|Newcastle", "2027-01-03|Real Madrid|Getafe", "2027-01-03|Manchester City|Tottenham"],
+    "notesEs": "Pub irlandés grande en la plaza Urquinaona con pantalla HD gigante. No admite reservas en noches de Clásico ni de Champions.",
+    "venueRole": "tv_watch_party"
   },
   {
     "id": "bcn-braceria-italiana",
@@ -6300,10 +6304,12 @@
       "nfl"
     ],
     "bestFor": "football, nfl",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides",
+    "notes": "Central sports bar next to Plaça de Catalunya with 3 projectors and 9 TVs. Takes bookings.",
+    "source": "barcelonaurbana.com",
     "web": "https://www.belushis.com/barcelona-las-ramblas",
-    "confirmedMatches": ["2026-12-21|Chelsea|Aston Villa", "2026-12-21|Athletic Club|Real Betis", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-22|Inter|Lazio", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Las Vegas Raiders|Tennessee Titans", "2026-12-27|Kansas City Chiefs|San Francisco 49ers", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City", "2027-01-02|Jacksonville Jaguars|Washington Commanders", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Fulham|Arsenal", "2026-12-30|Newcastle|Nottingham Forest", "2026-12-30|Aston Villa|Liverpool", "2026-12-30|Ipswich|Chelsea"]
+    "confirmedMatches": ["2026-12-21|Chelsea|Aston Villa", "2026-12-21|Athletic Club|Real Betis", "2026-12-25|Chicago Bears|Green Bay Packers", "2026-12-25|Denver Broncos|Buffalo Bills", "2026-12-22|Inter|Lazio", "2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Las Vegas Raiders|Tennessee Titans", "2026-12-27|Kansas City Chiefs|San Francisco 49ers", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City", "2027-01-02|Jacksonville Jaguars|Washington Commanders", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Fulham|Arsenal", "2026-12-30|Newcastle|Nottingham Forest", "2026-12-30|Aston Villa|Liverpool", "2026-12-30|Ipswich|Chelsea"],
+    "notesEs": "Bar deportivo céntrico junto a la plaza de Catalunya, con 3 proyectores y 9 televisores. Admite reservas.",
+    "venueRole": "tv_watch_party"
   },
   {
     "id": "bcn-collins",
@@ -9409,22 +9415,23 @@
     "id": "bcn-sotavent",
     "name": "Sotavent",
     "city": "Barcelona",
-    "zone": "Barceloneta",
-    "barrio": "Ciutat Vella",
-    "address": "Carrer de l'Almirall Cervera, 6",
+    "zone": "Sarrià",
+    "barrio": "Sarrià",
+    "address": "Carrer Major de Sarrià, 61, 08017 Barcelona",
     "sports": [
       "football"
     ],
-    "lat": 41.3781,
-    "lng": 2.18889,
-    "maps": "https://maps.google.com/?q=Sotavent+Barcelona",
+    "lat": 41.39816,
+    "lng": 2.12239,
+    "maps": "https://maps.google.com/?q=Sotavent+Carrer+Major+de+Sarri%C3%A0+61+08017+Barcelona",
     "tags": [
       "football"
     ],
     "bestFor": "football",
-    "notes": "Named in Barcelona football-bar guides for LaLiga. Confirm the match. No confirmed website yet.",
-    "notesEs": "Aparece en las guías de bares de fútbol de Barcelona para LaLiga. Confirma el partido. Aún no tiene web confirmada.",
-    "source": "Barcelona Urbana"
+    "notes": "Neighbourhood bar in Sarrià with a projector, a big screen and billiards, and a mostly Barça crowd. No bookings on big match nights: first come, first served.",
+    "notesEs": "Bar de barrio en Sarrià con proyector, pantalla grande y billar, y ambiente sobre todo culé. En las noches de partido grande no reserva: se entra por orden de llegada.",
+    "source": "timeout.es; barcelonasecreta.com; barcelonaurbana.com",
+    "venueRole": "tv_watch_party"
   },
   {
     "id": "bcn-taverna",
@@ -9452,20 +9459,22 @@
     "city": "Barcelona",
     "zone": "Les Corts",
     "barrio": "les Corts",
-    "address": "Travessera de les Corts, 203",
+    "address": "Travessera de les Corts, 140, 08028 Barcelona",
     "sports": [
       "football"
     ],
-    "lat": 41.3868,
-    "lng": 2.1224,
-    "maps": "https://maps.google.com/?q=Bar+Estadio+Travessera+de+les+Corts+Barcelona",
+    "lat": 41.38096,
+    "lng": 2.12656,
+    "maps": "https://maps.google.com/?q=Bar+Estadio+Travessera+de+les+Corts+140+08028+Barcelona",
     "tags": [
       "football"
     ],
-    "bestFor": "football",
-    "notes": "Near Camp Nou. Used as a match-day bar. Confirm it is open.",
-    "notesEs": "Cerca del Camp Nou. Se usa como bar para los días de partido. Confirma que está abierto.",
-    "source": "Public guides"
+    "bestFor": "Barcelona home matches",
+    "notes": "Classic pre-match bar about 300 metres from the Spotify Camp Nou, on the Barça side of the city: tapas and beer before the game. In a Barcelona - Espanyol derby it is a home-fans area, not a place for Espanyol supporters.",
+    "notesEs": "Bar clásico de previa a unos 300 metros del Spotify Camp Nou, en zona culé: tapas y cerveza antes del partido. En un Barcelona - Espanyol es zona de afición local, no un sitio para la del Espanyol.",
+    "source": "barcelonasecreta.com; barcelonaurbana.com; OpenStreetMap",
+    "venueRole": "pre_match_stadium",
+    "homeTeam": "Barcelona"
   },
   {
     "id": "bcn-dubliner",
@@ -12163,32 +12172,6 @@
     "lat": 41.42619,
     "lng": 2.18254,
     "maps": "https://maps.google.com/?q=Penya+Barcelonista+Congrés+Barcelona",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Barcelona matches",
-    "notes": "Official peña / supporters club. Confirm fixture with the venue.",
-    "source": "Match & Bars peñas",
-    "isPena": true,
-    "team": "Barcelona",
-    "community": false,
-    "confirmedMatches": ["2026-12-08|Barcelona|Manchester City", "2026-12-12|Málaga|Barcelona"]
-  },
-  {
-    "id": "barca-9",
-    "name": "Penya Blanc i Blava de Sant Andreu",
-    "city": "Barcelona",
-    "zone": "Carrer Gran de Sant Andreu, 56",
-    "barrio": "Sant Andreu",
-    "address": "Carrer Gran de Sant Andreu, 56",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.4293,
-    "lng": 2.1904,
-    "maps": "https://maps.google.com/?q=Penya+Blanc+i+Blava+de+Sant+Andreu+Barcelona",
     "tags": [
       "football",
       "peña",
@@ -125660,5 +125643,283 @@
     "team": "Fulham",
     "community": false,
     "confirmedMatches": ["2027-01-02|Nottingham Forest|Fulham"]
+  },
+  {
+    "id": "bcn-taverna-universitat",
+    "name": "La Taverna de Barcelona",
+    "city": "Barcelona",
+    "zone": "Eixample",
+    "barrio": "l'Eixample",
+    "address": "Ronda de la Universitat, 37, 08007 Barcelona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.38732,
+    "lng": 2.16789,
+    "maps": "https://maps.google.com/?q=La+Taverna+de+Barcelona+Ronda+de+la+Universitat+37+Barcelona",
+    "tags": [
+      "football"
+    ],
+    "bestFor": "football",
+    "notes": "Traditional tavern near Plaça de Catalunya with several screens and a Barça crowd on LaLiga, Copa and Champions League nights. No bookings: first come, first served.",
+    "notesEs": "Taberna tradicional cerca de la plaza de Catalunya, con varias pantallas y ambiente culé en noches de Liga, Copa y Champions. No reserva: se entra por orden de llegada.",
+    "source": "timeout.es; barcelonaurbana.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "venueRole": "tv_watch_party"
+  },
+  {
+    "id": "cornella-casa-pepe",
+    "name": "Bar Restaurante Casa Pepe",
+    "city": "Cornellà de Llobregat",
+    "zone": "Baix Llobregat",
+    "address": "Avinguda del Baix Llobregat, 119, 08940 Cornellà de Llobregat",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.34946,
+    "lng": 2.0779,
+    "maps": "https://maps.google.com/?q=Restaurante+Casa+Pepe+Avinguda+del+Baix+Llobregat+119+Cornell%C3%A0+de+Llobregat",
+    "tags": [
+      "football"
+    ],
+    "bestFor": "Espanyol home matches",
+    "notes": "Espanyol pre-match bar opposite the RCDE Stadium. In the 2025-26 season Cornellà council made the bars on this avenue close two hours before kick-off; check whether that still applies. In a derby against Barcelona it is a home-fans area, not a place for Barça supporters.",
+    "notesEs": "Bar de previa del Espanyol frente al RCDE Stadium. En la temporada 2025-26 el Ayuntamiento de Cornellà obligó a cerrar los bares de esta avenida dos horas antes de los partidos; comprueba si sigue en vigor. En un derbi contra el Barcelona es zona de afición local, no un sitio para la del Barça.",
+    "source": "el1900.com; elllobregat.com; tripadvisor.es; CartoCiudad",
+    "isPena": false,
+    "community": false,
+    "venueRole": "pre_match_stadium",
+    "homeTeam": "Espanyol"
+  },
+  {
+    "id": "espanyol-cornella",
+    "name": "Penya Espanyolista de Cornellà de Llobregat",
+    "city": "Cornellà de Llobregat",
+    "zone": "Baix Llobregat",
+    "address": "Carrer de Sant Lluís, 49, 08940 Cornellà de Llobregat",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.35106,
+    "lng": 2.07537,
+    "maps": "https://maps.google.com/?q=Penya+Espanyolista+de+Cornell%C3%A0+de+Llobregat+Carrer+de+Sant+Llu%C3%ADs%2C+49%2C+08940+Cornell%C3%A0+de+Llobregat",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club with its own premises, a short walk from the RCDE Stadium.",
+    "notesEs": "Peña oficial del Espanyol con local propio, a un paseo del RCDE Stadium.",
+    "source": "fcpe.cat; CartoCiudad",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-sant-adria",
+    "name": "Penya Espanyolista de Sant Adrià de Besòs",
+    "city": "Sant Adrià de Besòs",
+    "zone": "Barcelonès",
+    "address": "Carrer d'Andreu Vidal, 7, 08930 Sant Adrià de Besòs (Ateneu Adrianenc)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.43261,
+    "lng": 2.21477,
+    "maps": "https://maps.google.com/?q=Penya+Espanyolista+de+Sant+Adri%C3%A0+de+Bes%C3%B2s+Carrer+d%27Andreu+Vidal%2C+7%2C+08930+Sant+Adri%C3%A0+de+Bes%C3%B2s+%28Ateneu+Adrianenc%29",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club based at the Ateneu Adrianenc.",
+    "notesEs": "Peña oficial del Espanyol con sede en el Ateneu Adrianenc.",
+    "source": "fcpe.cat; OpenStreetMap",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-sant-boi",
+    "name": "Penya Blanc-Blava de Sant Boi",
+    "city": "Sant Boi de Llobregat",
+    "zone": "Baix Llobregat",
+    "address": "Ronda de Sant Ramon, 109, 08830 Sant Boi de Llobregat",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.34743,
+    "lng": 2.02822,
+    "maps": "https://maps.google.com/?q=Penya+Blanc-Blava+de+Sant+Boi+Ronda+de+Sant+Ramon%2C+109%2C+08830+Sant+Boi+de+Llobregat",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club founded in 1983, with its own bar-restaurant.",
+    "notesEs": "Peña oficial del Espanyol fundada en 1983, con bar-restaurante propio.",
+    "source": "fcpe.cat; OpenStreetMap",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-sant-joan-despi",
+    "name": "Penya Blanc-Blava de Sant Joan Despí",
+    "city": "Sant Joan Despí",
+    "zone": "Baix Llobregat",
+    "address": "Carrer de Samontà, 33, 08970 Sant Joan Despí",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.37471,
+    "lng": 2.06474,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Penya+Blanc-Blava+de+Sant+Joan+Desp%C3%AD+Carrer+de+Samont%C3%A0%2C+33%2C+08970+Sant+Joan+Desp%C3%AD",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club founded in 1983, with its own premises.",
+    "notesEs": "Peña oficial del Espanyol fundada en 1983, con local propio.",
+    "source": "fcpe.cat; sjdespi.cat",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-sant-cugat",
+    "name": "Penya Pericos de Sant Cugat",
+    "city": "Sant Cugat del Vallès",
+    "zone": "Vallès Occidental",
+    "address": "Carrer de Sant Domènec, 34, Sant Cugat del Vallès",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.47368,
+    "lng": 2.08012,
+    "maps": "https://maps.google.com/?q=Penya+Pericos+de+Sant+Cugat+Carrer+de+Sant+Dom%C3%A8nec%2C+34%2C+Sant+Cugat+del+Vall%C3%A8s",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club with premises in the centre of Sant Cugat.",
+    "notesEs": "Peña oficial del Espanyol con local en el centro de Sant Cugat.",
+    "source": "fcpe.cat; CartoCiudad",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-bar-de-mou",
+    "name": "Penya Blanc-i-Blava El Bar de Mou",
+    "city": "Barcelona",
+    "zone": "Arc de Triomf",
+    "barrio": "l'Eixample",
+    "address": "Passeig de Sant Joan, 16, 08010 Barcelona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.39223,
+    "lng": 2.17947,
+    "maps": "https://maps.google.com/?q=Penya+Blanc-i-Blava+El+Bar+de+Mou+Passeig+de+Sant+Joan%2C+16%2C+08010+Barcelona",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club founded in 2009 and based in a bar next to the Arc de Triomf.",
+    "notesEs": "Peña oficial del Espanyol fundada en 2009, con sede en un bar junto al Arc de Triomf.",
+    "source": "fcpe.cat; pbibelbardemou.blogspot.com; OpenStreetMap",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-escullera",
+    "name": "Penya Blanc-Blava L'Escullera",
+    "city": "Barcelona",
+    "zone": "Fort Pienc",
+    "barrio": "l'Eixample",
+    "address": "Carrer de la Diputació, 412, 08013 Barcelona (Nogal)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.39897,
+    "lng": 2.17872,
+    "maps": "https://maps.google.com/?q=Penya+Blanc-Blava+L%27Escullera+Carrer+de+la+Diputaci%C3%B3%2C+412%2C+08013+Barcelona+%28Nogal%29",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club founded in 1991, based at the Nogal restaurant.",
+    "notesEs": "Peña oficial del Espanyol fundada en 1991, con sede en el restaurante Nogal.",
+    "source": "fcpe.cat; OpenStreetMap",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "espanyol-gracia-guinardo",
+    "name": "Penya Blanc-Blava Vila de Gràcia i Guinardó",
+    "city": "Barcelona",
+    "zone": "Baix Guinardó",
+    "barrio": "Horta-Guinardó",
+    "address": "Carrer de Lepant, 406, 08025 Barcelona (Hotel Ilunion Bel Art)",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.41021,
+    "lng": 2.16959,
+    "maps": "https://maps.google.com/?q=Penya+Blanc-Blava+Vila+de+Gr%C3%A0cia+i+Guinard%C3%B3+Carrer+de+Lepant%2C+406%2C+08025+Barcelona+%28Hotel+Ilunion+Bel+Art%29",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Official Espanyol supporters club founded in 2002, based at the Hotel Ilunion Bel Art.",
+    "notesEs": "Peña oficial del Espanyol fundada en 2002, con sede en el Hotel Ilunion Bel Art.",
+    "source": "fcpe.cat; OpenStreetMap",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false
+  },
+  {
+    "id": "barca-9",
+    "name": "Penya Blanc i Blava de Sant Andreu",
+    "city": "Barcelona",
+    "zone": "Carrer Gran de Sant Andreu, 56",
+    "barrio": "Sant Andreu",
+    "address": "Carrer Gran de Sant Andreu, 56",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.4293,
+    "lng": 2.1904,
+    "maps": "https://maps.google.com/?q=Penya+Blanc+i+Blava+de+Sant+Andreu+Barcelona",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Espanyol matches",
+    "notes": "Espanyol supporters club. It is not in the federation's current directory (FCPE), so check that it is still active before you go.",
+    "source": "fcpe.cat",
+    "isPena": true,
+    "team": "Espanyol",
+    "community": false,
+    "notesEs": "Peña del Espanyol. No aparece en el directorio actual de la federación (FCPE): comprueba que sigue activa antes de ir."
   }
 ]
