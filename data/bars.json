@@ -112053,5 +112053,28 @@
     "isPena": true,
     "team": "Tottenham",
     "community": false
+  },
+  {
+    "id": "arsenal-newmarket-seacoast-gunners-driscolls",
+    "name": "Seacoast Gunners (Driscoll's Pub)",
+    "venue": "newmarket-new-hampshire-driscolls-pub",
+    "venueName": "Driscoll's Pub",
+    "city": "Newmarket (New Hampshire)",
+    "zone": "Newmarket",
+    "address": "156 Main Street, Newmarket, NH 03857",
+    "sports": ["football"],
+    "lat": 43.07802,
+    "lng": -70.93711,
+    "maps": "https://maps.google.com/?q=Driscoll%27s+Pub+156+Main+Street,+Newmarket,+NH+03857",
+    "instagram": "@seacoast_gunners",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Arsenal matches",
+    "notes": "Seacoast Gunners, Arsenal supporters group on the New Hampshire Seacoast. Watch party at Driscoll's Pub (@driscollspub), an Irish American pub in Newmarket: Fulham vs Arsenal on Wed 30 Dec 2026, kick-off 2:30 PM (New Hampshire time), doors open 2:15 PM.",
+    "notesEs": "Seacoast Gunners, peña del Arsenal en la costa de New Hampshire. Quedada en Driscoll's Pub (@driscollspub), un pub irlandés-americano de Newmarket: Fulham - Arsenal el miércoles 30 de diciembre de 2026 a las 14:30 (hora de New Hampshire), puertas a las 14:15.",
+    "source": "Instagram @seacoast_gunners and @driscollspub; OpenStreetMap",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Fulham|Arsenal"]
   }
 ]
