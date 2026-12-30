@@ -37,14 +37,14 @@ MEMORY = ROOT / "i18n" / "es.json"
 HAND = ["index", "barcelona", "london", "new-york", "paris", "madrid", "dublin", "berlin", "rome", "amsterdam",
         "munich", "lisbon", "liverpool-city", "manchester", "milan", "zurich", "bilbao", "brussels", "krakow", "cork", "cardiff", "prague", "ljubljana", "charlotte", "los-angeles", "mexico-city", "tokyo", "washington",
         "istanbul", "oslo", "stockholm", "boston", "copenhagen", "philadelphia", "benidorm", "athens", "tilburg", "luxembourg", "pittsburgh", "providence", "galway", "budapest", "cluj-napoca", "tampere",
-        "atlanta", "miami", "jacksonville", "orlando", "tampa", "raleigh", "nashville", "greenville", "houston", "honolulu", "anchorage",
+        "atlanta", "miami", "jacksonville", "orlando", "tampa", "raleigh", "nashville", "greenville", "houston", "honolulu", "anchorage", "guadalajara-mexico",
         "barca", "realmadrid", "atletico", "boca", "river",
         "liverpool", "manutd", "manchester-city", "bayern", "arsenal", "everton", "chelsea", "tottenham", "leeds", "newcastle", "49ers", "nfl-spain", "nfl-france",
         "nfl-germany", "nfl-italy", "laliga-china", "india", "this-week", "fixtures", "for-bars", "legal"]
 CITY_ES = {"London": "Londres", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
            "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Frankfurt": "Fráncfort", "Milan": "Milán",
            "Vienna": "Viena", "Florence": "Florencia", "Dublin": "Dublín", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia",
-           "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio",
+           "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Guadalajara (Mexico)": "Guadalajara (México)", "Tokyo": "Tokio",
            "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo"}
 
 # Generated blocks: prerender_places.py rewrites them in the page language
