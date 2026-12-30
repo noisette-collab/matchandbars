@@ -7809,7 +7809,7 @@
     "competition": "La Liga",
     "city": "Barcelona",
     "page": "espanyol-vs-barcelona-in-barcelona.html",
-    "venues": 16,
+    "venues": 19,
     "confirmed": 6
   },
   {
@@ -8145,6 +8145,40 @@
     "competition": "La Liga",
     "city": "San Francisco",
     "page": "espanyol-vs-barcelona-in-san-francisco.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Espanyol|Barcelona",
+    "home": "Espanyol",
+    "away": "Barcelona",
+    "teams": [
+      "Espanyol",
+      "Barcelona"
+    ],
+    "date": "2027-01-02",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Sant Adrià de Besòs",
+    "page": "espanyol-vs-barcelona-in-sant-adria-de-besos.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-02|Espanyol|Barcelona",
+    "home": "Espanyol",
+    "away": "Barcelona",
+    "teams": [
+      "Espanyol",
+      "Barcelona"
+    ],
+    "date": "2027-01-02",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Sant Joan Despí",
+    "page": "espanyol-vs-barcelona-in-sant-joan-despi.html",
     "venues": 2,
     "confirmed": 0,
     "noindex": true
