@@ -676,7 +676,8 @@
     "city": "London",
     "page": "everton-vs-manchester-city-in-london.html",
     "venues": 15,
-    "confirmed": 13
+    "confirmed": 13,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -692,7 +693,8 @@
     "city": "Barcelona",
     "page": "everton-vs-manchester-city-in-barcelona.html",
     "venues": 9,
-    "confirmed": 9
+    "confirmed": 9,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -708,7 +710,8 @@
     "city": "Paris",
     "page": "everton-vs-manchester-city-in-paris.html",
     "venues": 9,
-    "confirmed": 5
+    "confirmed": 5,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -724,7 +727,8 @@
     "city": "Liverpool",
     "page": "everton-vs-manchester-city-in-liverpool.html",
     "venues": 6,
-    "confirmed": 1
+    "confirmed": 1,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -740,7 +744,8 @@
     "city": "Bordeaux",
     "page": "everton-vs-manchester-city-in-bordeaux.html",
     "venues": 5,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -756,7 +761,8 @@
     "city": "New York",
     "page": "everton-vs-manchester-city-in-new-york.html",
     "venues": 5,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -772,7 +778,8 @@
     "city": "Toulouse",
     "page": "everton-vs-manchester-city-in-toulouse.html",
     "venues": 5,
-    "confirmed": 4
+    "confirmed": 4,
+    "noindex": true
   },
   {
     "match": "2026-12-29|Everton|Manchester City",
@@ -5721,6 +5728,1463 @@
     "page": "jacksonville-jaguars-vs-washington-commanders-in-philadelphia.html",
     "venues": 2,
     "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Los Angeles Chargers|Kansas City Chiefs",
+    "home": "Los Angeles Chargers",
+    "away": "Kansas City Chiefs",
+    "teams": [
+      "Los Angeles Chargers",
+      "Kansas City Chiefs"
+    ],
+    "date": "2027-01-03",
+    "time": "01:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "los-angeles-chargers-vs-kansas-city-chiefs-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Villarreal|Sevilla",
+    "home": "Villarreal",
+    "away": "Sevilla",
+    "teams": [
+      "Villarreal",
+      "Sevilla"
+    ],
+    "date": "2027-01-03",
+    "time": "13:00",
+    "competition": "La Liga",
+    "city": "Madrid",
+    "page": "villarreal-vs-sevilla-in-madrid.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Chelsea|Newcastle",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "teams": [
+      "Chelsea",
+      "Newcastle"
+    ],
+    "date": "2027-01-03",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "chelsea-vs-newcastle-in-barcelona.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Chelsea|Newcastle",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "teams": [
+      "Chelsea",
+      "Newcastle"
+    ],
+    "date": "2027-01-03",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Las Vegas",
+    "page": "chelsea-vs-newcastle-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Chelsea|Newcastle",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "teams": [
+      "Chelsea",
+      "Newcastle"
+    ],
+    "date": "2027-01-03",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "chelsea-vs-newcastle-in-london.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Chelsea|Newcastle",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "teams": [
+      "Chelsea",
+      "Newcastle"
+    ],
+    "date": "2027-01-03",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Madrid",
+    "page": "chelsea-vs-newcastle-in-madrid.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Real Madrid|Getafe",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "teams": [
+      "Real Madrid",
+      "Getafe"
+    ],
+    "date": "2027-01-03",
+    "time": "15:15",
+    "competition": "La Liga",
+    "city": "Madrid",
+    "page": "real-madrid-vs-getafe-in-madrid.html",
+    "venues": 16,
+    "confirmed": 2
+  },
+  {
+    "match": "2027-01-03|Real Madrid|Getafe",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "teams": [
+      "Real Madrid",
+      "Getafe"
+    ],
+    "date": "2027-01-03",
+    "time": "15:15",
+    "competition": "La Liga",
+    "city": "Barcelona",
+    "page": "real-madrid-vs-getafe-in-barcelona.html",
+    "venues": 6,
+    "confirmed": 3
+  },
+  {
+    "match": "2027-01-03|Real Madrid|Getafe",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "teams": [
+      "Real Madrid",
+      "Getafe"
+    ],
+    "date": "2027-01-03",
+    "time": "15:15",
+    "competition": "La Liga",
+    "city": "Las Vegas",
+    "page": "real-madrid-vs-getafe-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Real Madrid|Getafe",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "teams": [
+      "Real Madrid",
+      "Getafe"
+    ],
+    "date": "2027-01-03",
+    "time": "15:15",
+    "competition": "La Liga",
+    "city": "Los Angeles",
+    "page": "real-madrid-vs-getafe-in-los-angeles.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Real Madrid|Getafe",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "teams": [
+      "Real Madrid",
+      "Getafe"
+    ],
+    "date": "2027-01-03",
+    "time": "15:15",
+    "competition": "La Liga",
+    "city": "New York",
+    "page": "real-madrid-vs-getafe-in-new-york.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Real Madrid|Getafe",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "teams": [
+      "Real Madrid",
+      "Getafe"
+    ],
+    "date": "2027-01-03",
+    "time": "15:15",
+    "competition": "La Liga",
+    "city": "Providence",
+    "page": "real-madrid-vs-getafe-in-providence.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Real Madrid|Getafe",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "teams": [
+      "Real Madrid",
+      "Getafe"
+    ],
+    "date": "2027-01-03",
+    "time": "15:15",
+    "competition": "La Liga",
+    "city": "San Antonio",
+    "page": "real-madrid-vs-getafe-in-san-antonio.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Real Madrid|Getafe",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "teams": [
+      "Real Madrid",
+      "Getafe"
+    ],
+    "date": "2027-01-03",
+    "time": "15:15",
+    "competition": "La Liga",
+    "city": "San Francisco",
+    "page": "real-madrid-vs-getafe-in-san-francisco.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "manchester-city-vs-tottenham-in-new-york.html",
+    "venues": 6,
+    "confirmed": 3
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Los Angeles",
+    "page": "manchester-city-vs-tottenham-in-los-angeles.html",
+    "venues": 5,
+    "confirmed": 3
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Barcelona",
+    "page": "manchester-city-vs-tottenham-in-barcelona.html",
+    "venues": 4,
+    "confirmed": 4,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "manchester-city-vs-tottenham-in-london.html",
+    "venues": 3,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Manchester",
+    "page": "manchester-city-vs-tottenham-in-manchester.html",
+    "venues": 3,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Nashville",
+    "page": "manchester-city-vs-tottenham-in-nashville.html",
+    "venues": 3,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Philadelphia",
+    "page": "manchester-city-vs-tottenham-in-philadelphia.html",
+    "venues": 3,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Bangkok",
+    "page": "manchester-city-vs-tottenham-in-bangkok.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "manchester-city-vs-tottenham-in-birmingham.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Buffalo",
+    "page": "manchester-city-vs-tottenham-in-buffalo.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Concord",
+    "page": "manchester-city-vs-tottenham-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Denver",
+    "page": "manchester-city-vs-tottenham-in-denver.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Huntsville",
+    "page": "manchester-city-vs-tottenham-in-huntsville.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Las Vegas",
+    "page": "manchester-city-vs-tottenham-in-las-vegas.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Madrid",
+    "page": "manchester-city-vs-tottenham-in-madrid.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Mauldin",
+    "page": "manchester-city-vs-tottenham-in-mauldin.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Milwaukee",
+    "page": "manchester-city-vs-tottenham-in-milwaukee.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Portland",
+    "page": "manchester-city-vs-tottenham-in-portland.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Washington",
+    "page": "manchester-city-vs-tottenham-in-washington.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Racing Santander|Athletic Club",
+    "home": "Racing Santander",
+    "away": "Athletic Club",
+    "teams": [
+      "Racing Santander",
+      "Athletic Club"
+    ],
+    "date": "2027-01-03",
+    "time": "17:30",
+    "competition": "La Liga",
+    "city": "Los Angeles",
+    "page": "racing-santander-vs-athletic-club-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Racing Santander|Athletic Club",
+    "home": "Racing Santander",
+    "away": "Athletic Club",
+    "teams": [
+      "Racing Santander",
+      "Athletic Club"
+    ],
+    "date": "2027-01-03",
+    "time": "17:30",
+    "competition": "La Liga",
+    "city": "New York",
+    "page": "racing-santander-vs-athletic-club-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Racing Santander|Athletic Club",
+    "home": "Racing Santander",
+    "away": "Athletic Club",
+    "teams": [
+      "Racing Santander",
+      "Athletic Club"
+    ],
+    "date": "2027-01-03",
+    "time": "17:30",
+    "competition": "La Liga",
+    "city": "Concord",
+    "page": "racing-santander-vs-athletic-club-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Racing Santander|Athletic Club",
+    "home": "Racing Santander",
+    "away": "Athletic Club",
+    "teams": [
+      "Racing Santander",
+      "Athletic Club"
+    ],
+    "date": "2027-01-03",
+    "time": "17:30",
+    "competition": "La Liga",
+    "city": "Madrid",
+    "page": "racing-santander-vs-athletic-club-in-madrid.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Racing Santander|Athletic Club",
+    "home": "Racing Santander",
+    "away": "Athletic Club",
+    "teams": [
+      "Racing Santander",
+      "Athletic Club"
+    ],
+    "date": "2027-01-03",
+    "time": "17:30",
+    "competition": "La Liga",
+    "city": "Philadelphia",
+    "page": "racing-santander-vs-athletic-club-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Tampa Bay Buccaneers|Los Angeles Rams",
+    "home": "Tampa Bay Buccaneers",
+    "away": "Los Angeles Rams",
+    "teams": [
+      "Tampa Bay Buccaneers",
+      "Los Angeles Rams"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "tampa-bay-buccaneers-vs-los-angeles-rams-in-los-angeles.html",
+    "venues": 5,
+    "confirmed": 4
+  },
+  {
+    "match": "2027-01-03|Tennessee Titans|Pittsburgh Steelers",
+    "home": "Tennessee Titans",
+    "away": "Pittsburgh Steelers",
+    "teams": [
+      "Tennessee Titans",
+      "Pittsburgh Steelers"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "tennessee-titans-vs-pittsburgh-steelers-in-los-angeles.html",
+    "venues": 4,
+    "confirmed": 4,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Atlanta Falcons|New Orleans Saints",
+    "home": "Atlanta Falcons",
+    "away": "New Orleans Saints",
+    "teams": [
+      "Atlanta Falcons",
+      "New Orleans Saints"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "atlanta-falcons-vs-new-orleans-saints-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Atlanta Falcons|New Orleans Saints",
+    "home": "Atlanta Falcons",
+    "away": "New Orleans Saints",
+    "teams": [
+      "Atlanta Falcons",
+      "New Orleans Saints"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "atlanta-falcons-vs-new-orleans-saints-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Carolina Panthers|Seattle Seahawks",
+    "home": "Carolina Panthers",
+    "away": "Seattle Seahawks",
+    "teams": [
+      "Carolina Panthers",
+      "Seattle Seahawks"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "carolina-panthers-vs-seattle-seahawks-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Carolina Panthers|Seattle Seahawks",
+    "home": "Carolina Panthers",
+    "away": "Seattle Seahawks",
+    "teams": [
+      "Carolina Panthers",
+      "Seattle Seahawks"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "carolina-panthers-vs-seattle-seahawks-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Cleveland Browns|Indianapolis Colts",
+    "home": "Cleveland Browns",
+    "away": "Indianapolis Colts",
+    "teams": [
+      "Cleveland Browns",
+      "Indianapolis Colts"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "cleveland-browns-vs-indianapolis-colts-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Cleveland Browns|Indianapolis Colts",
+    "home": "Cleveland Browns",
+    "away": "Indianapolis Colts",
+    "teams": [
+      "Cleveland Browns",
+      "Indianapolis Colts"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "cleveland-browns-vs-indianapolis-colts-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Dallas Cowboys|New York Giants",
+    "home": "Dallas Cowboys",
+    "away": "New York Giants",
+    "teams": [
+      "Dallas Cowboys",
+      "New York Giants"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "dallas-cowboys-vs-new-york-giants-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Dallas Cowboys|New York Giants",
+    "home": "Dallas Cowboys",
+    "away": "New York Giants",
+    "teams": [
+      "Dallas Cowboys",
+      "New York Giants"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "dallas-cowboys-vs-new-york-giants-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Miami Dolphins|Buffalo Bills",
+    "home": "Miami Dolphins",
+    "away": "Buffalo Bills",
+    "teams": [
+      "Miami Dolphins",
+      "Buffalo Bills"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "miami-dolphins-vs-buffalo-bills-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Miami Dolphins|Buffalo Bills",
+    "home": "Miami Dolphins",
+    "away": "Buffalo Bills",
+    "teams": [
+      "Miami Dolphins",
+      "Buffalo Bills"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "miami-dolphins-vs-buffalo-bills-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|New York Jets|Minnesota Vikings",
+    "home": "New York Jets",
+    "away": "Minnesota Vikings",
+    "teams": [
+      "New York Jets",
+      "Minnesota Vikings"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "new-york-jets-vs-minnesota-vikings-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|New York Jets|Minnesota Vikings",
+    "home": "New York Jets",
+    "away": "Minnesota Vikings",
+    "teams": [
+      "New York Jets",
+      "Minnesota Vikings"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "new-york-jets-vs-minnesota-vikings-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Tampa Bay Buccaneers|Los Angeles Rams",
+    "home": "Tampa Bay Buccaneers",
+    "away": "Los Angeles Rams",
+    "teams": [
+      "Tampa Bay Buccaneers",
+      "Los Angeles Rams"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "tampa-bay-buccaneers-vs-los-angeles-rams-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Tennessee Titans|Pittsburgh Steelers",
+    "home": "Tennessee Titans",
+    "away": "Pittsburgh Steelers",
+    "teams": [
+      "Tennessee Titans",
+      "Pittsburgh Steelers"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "tennessee-titans-vs-pittsburgh-steelers-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Atlanta Falcons|New Orleans Saints",
+    "home": "Atlanta Falcons",
+    "away": "New Orleans Saints",
+    "teams": [
+      "Atlanta Falcons",
+      "New Orleans Saints"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "atlanta-falcons-vs-new-orleans-saints-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Atlanta Falcons|New Orleans Saints",
+    "home": "Atlanta Falcons",
+    "away": "New Orleans Saints",
+    "teams": [
+      "Atlanta Falcons",
+      "New Orleans Saints"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "atlanta-falcons-vs-new-orleans-saints-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Carolina Panthers|Seattle Seahawks",
+    "home": "Carolina Panthers",
+    "away": "Seattle Seahawks",
+    "teams": [
+      "Carolina Panthers",
+      "Seattle Seahawks"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "carolina-panthers-vs-seattle-seahawks-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Carolina Panthers|Seattle Seahawks",
+    "home": "Carolina Panthers",
+    "away": "Seattle Seahawks",
+    "teams": [
+      "Carolina Panthers",
+      "Seattle Seahawks"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "carolina-panthers-vs-seattle-seahawks-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Cleveland Browns|Indianapolis Colts",
+    "home": "Cleveland Browns",
+    "away": "Indianapolis Colts",
+    "teams": [
+      "Cleveland Browns",
+      "Indianapolis Colts"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "cleveland-browns-vs-indianapolis-colts-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Cleveland Browns|Indianapolis Colts",
+    "home": "Cleveland Browns",
+    "away": "Indianapolis Colts",
+    "teams": [
+      "Cleveland Browns",
+      "Indianapolis Colts"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "cleveland-browns-vs-indianapolis-colts-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Dallas Cowboys|New York Giants",
+    "home": "Dallas Cowboys",
+    "away": "New York Giants",
+    "teams": [
+      "Dallas Cowboys",
+      "New York Giants"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "dallas-cowboys-vs-new-york-giants-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Dallas Cowboys|New York Giants",
+    "home": "Dallas Cowboys",
+    "away": "New York Giants",
+    "teams": [
+      "Dallas Cowboys",
+      "New York Giants"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "dallas-cowboys-vs-new-york-giants-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Miami Dolphins|Buffalo Bills",
+    "home": "Miami Dolphins",
+    "away": "Buffalo Bills",
+    "teams": [
+      "Miami Dolphins",
+      "Buffalo Bills"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "miami-dolphins-vs-buffalo-bills-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Miami Dolphins|Buffalo Bills",
+    "home": "Miami Dolphins",
+    "away": "Buffalo Bills",
+    "teams": [
+      "Miami Dolphins",
+      "Buffalo Bills"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "miami-dolphins-vs-buffalo-bills-in-mexico-city.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Miami Dolphins|Buffalo Bills",
+    "home": "Miami Dolphins",
+    "away": "Buffalo Bills",
+    "teams": [
+      "Miami Dolphins",
+      "Buffalo Bills"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "miami-dolphins-vs-buffalo-bills-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|New York Jets|Minnesota Vikings",
+    "home": "New York Jets",
+    "away": "Minnesota Vikings",
+    "teams": [
+      "New York Jets",
+      "Minnesota Vikings"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "new-york-jets-vs-minnesota-vikings-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|New York Jets|Minnesota Vikings",
+    "home": "New York Jets",
+    "away": "Minnesota Vikings",
+    "teams": [
+      "New York Jets",
+      "Minnesota Vikings"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "new-york-jets-vs-minnesota-vikings-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Tampa Bay Buccaneers|Los Angeles Rams",
+    "home": "Tampa Bay Buccaneers",
+    "away": "Los Angeles Rams",
+    "teams": [
+      "Tampa Bay Buccaneers",
+      "Los Angeles Rams"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "tampa-bay-buccaneers-vs-los-angeles-rams-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Tampa Bay Buccaneers|Los Angeles Rams",
+    "home": "Tampa Bay Buccaneers",
+    "away": "Los Angeles Rams",
+    "teams": [
+      "Tampa Bay Buccaneers",
+      "Los Angeles Rams"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "tampa-bay-buccaneers-vs-los-angeles-rams-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Tennessee Titans|Pittsburgh Steelers",
+    "home": "Tennessee Titans",
+    "away": "Pittsburgh Steelers",
+    "teams": [
+      "Tennessee Titans",
+      "Pittsburgh Steelers"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "tennessee-titans-vs-pittsburgh-steelers-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Tennessee Titans|Pittsburgh Steelers",
+    "home": "Tennessee Titans",
+    "away": "Pittsburgh Steelers",
+    "teams": [
+      "Tennessee Titans",
+      "Pittsburgh Steelers"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "tennessee-titans-vs-pittsburgh-steelers-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Arizona Cardinals|Las Vegas Raiders",
+    "home": "Arizona Cardinals",
+    "away": "Las Vegas Raiders",
+    "teams": [
+      "Arizona Cardinals",
+      "Las Vegas Raiders"
+    ],
+    "date": "2027-01-03",
+    "time": "21:05",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "arizona-cardinals-vs-las-vegas-raiders-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Arizona Cardinals|Las Vegas Raiders",
+    "home": "Arizona Cardinals",
+    "away": "Las Vegas Raiders",
+    "teams": [
+      "Arizona Cardinals",
+      "Las Vegas Raiders"
+    ],
+    "date": "2027-01-03",
+    "time": "21:05",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "arizona-cardinals-vs-las-vegas-raiders-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Arizona Cardinals|Las Vegas Raiders",
+    "home": "Arizona Cardinals",
+    "away": "Las Vegas Raiders",
+    "teams": [
+      "Arizona Cardinals",
+      "Las Vegas Raiders"
+    ],
+    "date": "2027-01-03",
+    "time": "21:05",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "arizona-cardinals-vs-las-vegas-raiders-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Arizona Cardinals|Las Vegas Raiders",
+    "home": "Arizona Cardinals",
+    "away": "Las Vegas Raiders",
+    "teams": [
+      "Arizona Cardinals",
+      "Las Vegas Raiders"
+    ],
+    "date": "2027-01-03",
+    "time": "21:05",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "arizona-cardinals-vs-las-vegas-raiders-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Chicago Bears|Detroit Lions",
+    "home": "Chicago Bears",
+    "away": "Detroit Lions",
+    "teams": [
+      "Chicago Bears",
+      "Detroit Lions"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "chicago-bears-vs-detroit-lions-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Chicago Bears|Detroit Lions",
+    "home": "Chicago Bears",
+    "away": "Detroit Lions",
+    "teams": [
+      "Chicago Bears",
+      "Detroit Lions"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "New York",
+    "page": "chicago-bears-vs-detroit-lions-in-new-york.html",
+    "venues": 3,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|San Francisco 49ers|Philadelphia Eagles",
+    "home": "San Francisco 49ers",
+    "away": "Philadelphia Eagles",
+    "teams": [
+      "San Francisco 49ers",
+      "Philadelphia Eagles"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "san-francisco-49ers-vs-philadelphia-eagles-in-los-angeles.html",
+    "venues": 3,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|San Francisco 49ers|Philadelphia Eagles",
+    "home": "San Francisco 49ers",
+    "away": "Philadelphia Eagles",
+    "teams": [
+      "San Francisco 49ers",
+      "Philadelphia Eagles"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "san-francisco-49ers-vs-philadelphia-eagles-in-philadelphia.html",
+    "venues": 3,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Chicago Bears|Detroit Lions",
+    "home": "Chicago Bears",
+    "away": "Detroit Lions",
+    "teams": [
+      "Chicago Bears",
+      "Detroit Lions"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "chicago-bears-vs-detroit-lions-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Chicago Bears|Detroit Lions",
+    "home": "Chicago Bears",
+    "away": "Detroit Lions",
+    "teams": [
+      "Chicago Bears",
+      "Detroit Lions"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Philadelphia",
+    "page": "chicago-bears-vs-detroit-lions-in-philadelphia.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Chicago Bears|Detroit Lions",
+    "home": "Chicago Bears",
+    "away": "Detroit Lions",
+    "teams": [
+      "Chicago Bears",
+      "Detroit Lions"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "San Antonio",
+    "page": "chicago-bears-vs-detroit-lions-in-san-antonio.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|San Francisco 49ers|Philadelphia Eagles",
+    "home": "San Francisco 49ers",
+    "away": "Philadelphia Eagles",
+    "teams": [
+      "San Francisco 49ers",
+      "Philadelphia Eagles"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Concord",
+    "page": "san-francisco-49ers-vs-philadelphia-eagles-in-concord.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|San Francisco 49ers|Philadelphia Eagles",
+    "home": "San Francisco 49ers",
+    "away": "Philadelphia Eagles",
+    "teams": [
+      "San Francisco 49ers",
+      "Philadelphia Eagles"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Memphis",
+    "page": "san-francisco-49ers-vs-philadelphia-eagles-in-memphis.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|San Francisco 49ers|Philadelphia Eagles",
+    "home": "San Francisco 49ers",
+    "away": "Philadelphia Eagles",
+    "teams": [
+      "San Francisco 49ers",
+      "Philadelphia Eagles"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "san-francisco-49ers-vs-philadelphia-eagles-in-mexico-city.html",
+    "venues": 2,
+    "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|San Francisco 49ers|Philadelphia Eagles",
+    "home": "San Francisco 49ers",
+    "away": "Philadelphia Eagles",
+    "teams": [
+      "San Francisco 49ers",
+      "Philadelphia Eagles"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
+    "city": "Tampa",
+    "page": "san-francisco-49ers-vs-philadelphia-eagles-in-tampa.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   }
 ]
