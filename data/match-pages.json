@@ -1407,7 +1407,8 @@
     "city": "London",
     "page": "fulham-vs-arsenal-in-london.html",
     "venues": 20,
-    "confirmed": 15
+    "confirmed": 15,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Manchester United|Sunderland",
@@ -1423,7 +1424,8 @@
     "city": "London",
     "page": "manchester-united-vs-sunderland-in-london.html",
     "venues": 13,
-    "confirmed": 13
+    "confirmed": 13,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Newcastle|Nottingham Forest",
@@ -1439,7 +1441,8 @@
     "city": "London",
     "page": "newcastle-vs-nottingham-forest-in-london.html",
     "venues": 12,
-    "confirmed": 11
+    "confirmed": 11,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Coventry|Brentford",
@@ -1455,7 +1458,8 @@
     "city": "London",
     "page": "coventry-vs-brentford-in-london.html",
     "venues": 11,
-    "confirmed": 11
+    "confirmed": 11,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Crystal Palace|Bournemouth",
@@ -1471,7 +1475,8 @@
     "city": "London",
     "page": "crystal-palace-vs-bournemouth-in-london.html",
     "venues": 11,
-    "confirmed": 11
+    "confirmed": 11,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Fulham|Arsenal",
@@ -1487,7 +1492,8 @@
     "city": "Paris",
     "page": "fulham-vs-arsenal-in-paris.html",
     "venues": 10,
-    "confirmed": 9
+    "confirmed": 9,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Fulham|Arsenal",
@@ -1503,7 +1509,8 @@
     "city": "Barcelona",
     "page": "fulham-vs-arsenal-in-barcelona.html",
     "venues": 7,
-    "confirmed": 6
+    "confirmed": 6,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Manchester United|Sunderland",
@@ -1519,7 +1526,8 @@
     "city": "Barcelona",
     "page": "manchester-united-vs-sunderland-in-barcelona.html",
     "venues": 7,
-    "confirmed": 6
+    "confirmed": 6,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Fulham|Arsenal",
@@ -1535,7 +1543,8 @@
     "city": "New York",
     "page": "fulham-vs-arsenal-in-new-york.html",
     "venues": 6,
-    "confirmed": 5
+    "confirmed": 5,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Manchester United|Sunderland",
@@ -1551,7 +1560,8 @@
     "city": "New York",
     "page": "manchester-united-vs-sunderland-in-new-york.html",
     "venues": 6,
-    "confirmed": 5
+    "confirmed": 5,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Manchester United|Sunderland",
@@ -1567,7 +1577,8 @@
     "city": "Paris",
     "page": "manchester-united-vs-sunderland-in-paris.html",
     "venues": 6,
-    "confirmed": 6
+    "confirmed": 6,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Fulham|Arsenal",
@@ -1583,7 +1594,8 @@
     "city": "Los Angeles",
     "page": "fulham-vs-arsenal-in-los-angeles.html",
     "venues": 5,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Manchester United|Sunderland",
@@ -1599,7 +1611,8 @@
     "city": "Dublin",
     "page": "manchester-united-vs-sunderland-in-dublin.html",
     "venues": 5,
-    "confirmed": 4
+    "confirmed": 4,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Manchester United|Sunderland",
@@ -1615,7 +1628,8 @@
     "city": "Oslo",
     "page": "manchester-united-vs-sunderland-in-oslo.html",
     "venues": 5,
-    "confirmed": 5
+    "confirmed": 5,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Fulham|Arsenal",
@@ -3280,7 +3294,8 @@
     "city": "London",
     "page": "aston-villa-vs-liverpool-in-london.html",
     "venues": 18,
-    "confirmed": 15
+    "confirmed": 15,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Ipswich|Chelsea",
@@ -3296,7 +3311,8 @@
     "city": "London",
     "page": "ipswich-vs-chelsea-in-london.html",
     "venues": 14,
-    "confirmed": 14
+    "confirmed": 14,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Aston Villa|Liverpool",
@@ -3312,7 +3328,8 @@
     "city": "New York",
     "page": "aston-villa-vs-liverpool-in-new-york.html",
     "venues": 9,
-    "confirmed": 5
+    "confirmed": 5,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Aston Villa|Liverpool",
@@ -3328,7 +3345,8 @@
     "city": "Paris",
     "page": "aston-villa-vs-liverpool-in-paris.html",
     "venues": 9,
-    "confirmed": 7
+    "confirmed": 7,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Aston Villa|Liverpool",
@@ -3344,7 +3362,8 @@
     "city": "Barcelona",
     "page": "aston-villa-vs-liverpool-in-barcelona.html",
     "venues": 8,
-    "confirmed": 6
+    "confirmed": 6,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Aston Villa|Liverpool",
@@ -3360,7 +3379,8 @@
     "city": "Liverpool",
     "page": "aston-villa-vs-liverpool-in-liverpool.html",
     "venues": 8,
-    "confirmed": 3
+    "confirmed": 3,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Aston Villa|Liverpool",
@@ -3376,7 +3396,8 @@
     "city": "Oslo",
     "page": "aston-villa-vs-liverpool-in-oslo.html",
     "venues": 6,
-    "confirmed": 5
+    "confirmed": 5,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Aston Villa|Liverpool",
@@ -3392,7 +3413,8 @@
     "city": "Los Angeles",
     "page": "aston-villa-vs-liverpool-in-los-angeles.html",
     "venues": 5,
-    "confirmed": 5
+    "confirmed": 5,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Ipswich|Chelsea",
@@ -3408,7 +3430,8 @@
     "city": "New York",
     "page": "ipswich-vs-chelsea-in-new-york.html",
     "venues": 5,
-    "confirmed": 5
+    "confirmed": 5,
+    "noindex": true
   },
   {
     "match": "2026-12-30|Aston Villa|Liverpool",
