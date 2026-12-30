@@ -1,0 +1,26 @@
+# Once a day: tells Bing and the other IndexNow search engines which pages changed (tools/indexnow.py).
+# "Run workflow" with "all" sends the whole sitemap.
+name: IndexNow
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Send every page of the sitemap"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/indexnow.py ${{ inputs.all && '--all' || '' }}
