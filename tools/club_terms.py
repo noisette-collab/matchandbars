@@ -4,7 +4,7 @@ Spanish teams keep their own word (peña; penya for FC Barcelona), Argentine tea
 consulado, and every other team uses "supporters club". Keep in sync with places.js › clubWord().
 """
 
-SPANISH = {"Barcelona", "Real Madrid", "Atlético Madrid", "Athletic Club", "Real Betis", "Real Sociedad",
+SPANISH = {"Barcelona", "Real Madrid", "Atlético Madrid", "Athletic Club", "Real Betis", "Real Sociedad", "Rayo Vallecano",
            "Sevilla", "Valencia", "Villarreal"}
 ARGENTINE = {"Boca Juniors", "River Plate"}
 
