@@ -135,6 +135,12 @@
   },
   {
     "team": "Arsenal",
+    "city": "Atlanta",
+    "page": "arsenal-in-atlanta.html",
+    "clubs": 2
+  },
+  {
+    "team": "Arsenal",
     "city": "Belgrade",
     "page": "arsenal-in-belgrade.html",
     "clubs": 2
@@ -326,6 +332,20 @@
   },
   {
     "team": "Arsenal",
+    "city": "Durham",
+    "page": "arsenal-in-durham.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "Fort Lauderdale",
+    "page": "arsenal-in-fort-lauderdale.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
     "city": "Hamburg",
     "page": "arsenal-in-hamburg.html",
     "clubs": 1,
@@ -347,6 +367,13 @@
   },
   {
     "team": "Arsenal",
+    "city": "Memphis",
+    "page": "arsenal-in-memphis.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
     "city": "Mexico City",
     "page": "arsenal-in-mexico-city.html",
     "clubs": 1,
@@ -356,6 +383,20 @@
     "team": "Arsenal",
     "city": "Miami",
     "page": "arsenal-in-miami.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "Nashville",
+    "page": "arsenal-in-nashville.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "New Orleans",
+    "page": "arsenal-in-new-orleans.html",
     "clubs": 1,
     "noindex": true
   },
@@ -389,6 +430,13 @@
   },
   {
     "team": "Arsenal",
+    "city": "Raleigh",
+    "page": "arsenal-in-raleigh.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
     "city": "Rome",
     "page": "arsenal-in-rome.html",
     "clubs": 1,
@@ -398,6 +446,27 @@
     "team": "Arsenal",
     "city": "San Francisco",
     "page": "arsenal-in-san-francisco.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "Savannah",
+    "page": "arsenal-in-savannah.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "St. Petersburg",
+    "page": "arsenal-in-st-petersburg.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Arsenal",
+    "city": "Tampa",
+    "page": "arsenal-in-tampa.html",
     "clubs": 1,
     "noindex": true
   },
@@ -475,6 +544,13 @@
     "team": "Barcelona",
     "city": "Amsterdam",
     "page": "barca-in-amsterdam.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Barcelona",
+    "city": "Atlanta",
+    "page": "barca-in-atlanta.html",
     "clubs": 1,
     "noindex": true
   },
@@ -622,6 +698,13 @@
     "team": "Chelsea",
     "city": "Los Angeles",
     "page": "chelsea-in-los-angeles.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Everton",
+    "city": "Atlanta",
+    "page": "everton-in-atlanta.html",
     "clubs": 1,
     "noindex": true
   },
@@ -795,8 +878,22 @@
   },
   {
     "team": "Leeds United",
+    "city": "Fort Lauderdale",
+    "page": "leeds-in-fort-lauderdale.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Leeds United",
     "city": "Lisbon",
     "page": "leeds-in-lisbon.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Leeds United",
+    "city": "Nashville",
+    "page": "leeds-in-nashville.html",
     "clubs": 1,
     "noindex": true
   },
@@ -809,8 +906,22 @@
   },
   {
     "team": "Leeds United",
+    "city": "Raleigh",
+    "page": "leeds-in-raleigh.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Leeds United",
     "city": "Washington",
     "page": "leeds-in-washington.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Atlanta",
+    "page": "liverpool-in-atlanta.html",
     "clubs": 1,
     "noindex": true
   },
@@ -886,6 +997,13 @@
   },
   {
     "team": "Liverpool",
+    "city": "Fort Lauderdale",
+    "page": "liverpool-in-fort-lauderdale.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
     "city": "Frankfurt",
     "page": "liverpool-in-frankfurt.html",
     "clubs": 1,
@@ -893,8 +1011,22 @@
   },
   {
     "team": "Liverpool",
+    "city": "Greenville",
+    "page": "liverpool-in-greenville.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
     "city": "Hamburg",
     "page": "liverpool-in-hamburg.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Jacksonville",
+    "page": "liverpool-in-jacksonville.html",
     "clubs": 1,
     "noindex": true
   },
@@ -949,6 +1081,13 @@
   },
   {
     "team": "Liverpool",
+    "city": "New Orleans",
+    "page": "liverpool-in-new-orleans.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
     "city": "Oslo",
     "page": "liverpool-in-oslo.html",
     "clubs": 1,
@@ -958,6 +1097,13 @@
     "team": "Liverpool",
     "city": "Providence",
     "page": "liverpool-in-providence.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
+    "city": "Tampa",
+    "page": "liverpool-in-tampa.html",
     "clubs": 1,
     "noindex": true
   },
@@ -1012,6 +1158,13 @@
   },
   {
     "team": "Manchester City",
+    "city": "Nashville",
+    "page": "manchester-city-in-nashville.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester City",
     "city": "New York",
     "page": "manchester-city-in-new-york.html",
     "clubs": 1,
@@ -1047,6 +1200,20 @@
   },
   {
     "team": "Manchester City",
+    "city": "Raleigh",
+    "page": "manchester-city-in-raleigh.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester City",
+    "city": "Tallahassee",
+    "page": "manchester-city-in-tallahassee.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester City",
     "city": "Washington",
     "page": "manchester-city-in-washington.html",
     "clubs": 1,
@@ -1056,6 +1223,13 @@
     "team": "Manchester United",
     "city": "Barcelona",
     "page": "manutd-in-barcelona.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
+    "city": "Birmingham (Alabama)",
+    "page": "manutd-in-birmingham-alabama.html",
     "clubs": 1,
     "noindex": true
   },
@@ -1082,6 +1256,13 @@
   },
   {
     "team": "Manchester United",
+    "city": "Fort Lauderdale",
+    "page": "manutd-in-fort-lauderdale.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
     "city": "Las Vegas",
     "page": "manutd-in-las-vegas.html",
     "clubs": 1,
@@ -1096,8 +1277,36 @@
   },
   {
     "team": "Manchester United",
+    "city": "Orlando",
+    "page": "manutd-in-orlando.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
+    "city": "Pensacola",
+    "page": "manutd-in-pensacola.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
     "city": "Philadelphia",
     "page": "manutd-in-philadelphia.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
+    "city": "Tallahassee",
+    "page": "manutd-in-tallahassee.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester United",
+    "city": "Tampa",
+    "page": "manutd-in-tampa.html",
     "clubs": 1,
     "noindex": true
   },
@@ -1138,8 +1347,22 @@
   },
   {
     "team": "Real Madrid",
+    "city": "Orlando",
+    "page": "realmadrid-in-orlando.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
     "city": "Paris",
     "page": "realmadrid-in-paris.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
+    "city": "Tampa",
+    "page": "realmadrid-in-tampa.html",
     "clubs": 1,
     "noindex": true
   },
@@ -1166,6 +1389,13 @@
   },
   {
     "team": "San Francisco 49ers",
+    "city": "Memphis",
+    "page": "49ers-in-memphis.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "San Francisco 49ers",
     "city": "Philadelphia",
     "page": "49ers-in-philadelphia.html",
     "clubs": 1,
@@ -1173,8 +1403,29 @@
   },
   {
     "team": "San Francisco 49ers",
+    "city": "Tampa",
+    "page": "49ers-in-tampa.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "San Francisco 49ers",
     "city": "Washington",
     "page": "49ers-in-washington.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Tottenham",
+    "city": "Atlanta",
+    "page": "tottenham-in-atlanta.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Tottenham",
+    "city": "Birmingham (Alabama)",
+    "page": "tottenham-in-birmingham-alabama.html",
     "clubs": 1,
     "noindex": true
   },
@@ -1196,6 +1447,13 @@
     "team": "Tottenham",
     "city": "Los Angeles",
     "page": "tottenham-in-los-angeles.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Tottenham",
+    "city": "Nashville",
+    "page": "tottenham-in-nashville.html",
     "clubs": 1,
     "noindex": true
   },
