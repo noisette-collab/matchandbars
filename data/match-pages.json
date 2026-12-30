@@ -656,6 +656,23 @@
     "date": "2026-12-29",
     "time": "19:30",
     "competition": "Premier League",
+    "city": "Oklahoma City",
+    "page": "tottenham-vs-brighton-in-oklahoma-city.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
     "city": "Philadelphia",
     "page": "tottenham-vs-brighton-in-philadelphia.html",
     "venues": 2,
@@ -1268,6 +1285,23 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
+    "city": "Oklahoma City",
+    "page": "everton-vs-manchester-city-in-oklahoma-city.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
     "city": "Oslo",
     "page": "everton-vs-manchester-city-in-oslo.html",
     "venues": 2,
@@ -1392,6 +1426,22 @@
     "confirmed": 12
   },
   {
+    "match": "2026-12-30|Newcastle|Nottingham Forest",
+    "home": "Newcastle",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Newcastle",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "newcastle-vs-nottingham-forest-in-london.html",
+    "venues": 12,
+    "confirmed": 11
+  },
+  {
     "match": "2026-12-30|Coventry|Brentford",
     "home": "Coventry",
     "away": "Brentford",
@@ -1420,22 +1470,6 @@
     "competition": "Premier League",
     "city": "London",
     "page": "crystal-palace-vs-bournemouth-in-london.html",
-    "venues": 11,
-    "confirmed": 11
-  },
-  {
-    "match": "2026-12-30|Newcastle|Nottingham Forest",
-    "home": "Newcastle",
-    "away": "Nottingham Forest",
-    "teams": [
-      "Newcastle",
-      "Nottingham Forest"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "London",
-    "page": "newcastle-vs-nottingham-forest-in-london.html",
     "venues": 11,
     "confirmed": 11
   },
@@ -1564,6 +1598,23 @@
     "competition": "Premier League",
     "city": "New York",
     "page": "coventry-vs-brentford-in-new-york.html",
+    "venues": 4,
+    "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Newcastle|Nottingham Forest",
+    "home": "Newcastle",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Newcastle",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "New York",
+    "page": "newcastle-vs-nottingham-forest-in-new-york.html",
     "venues": 4,
     "confirmed": 3,
     "noindex": true
@@ -1751,23 +1802,6 @@
     "competition": "Premier League",
     "city": "Toulouse",
     "page": "manchester-united-vs-sunderland-in-toulouse.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Newcastle|Nottingham Forest",
-    "home": "Newcastle",
-    "away": "Nottingham Forest",
-    "teams": [
-      "Newcastle",
-      "Nottingham Forest"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "New York",
-    "page": "newcastle-vs-nottingham-forest-in-new-york.html",
     "venues": 3,
     "confirmed": 3,
     "noindex": true
@@ -2108,6 +2142,23 @@
     "competition": "Premier League",
     "city": "New Orleans",
     "page": "fulham-vs-arsenal-in-new-orleans.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Oklahoma City",
+    "page": "fulham-vs-arsenal-in-oklahoma-city.html",
     "venues": 2,
     "confirmed": 1,
     "noindex": true
@@ -2531,10 +2582,112 @@
     "date": "2026-12-30",
     "time": "19:30",
     "competition": "Premier League",
+    "city": "Bristol",
+    "page": "newcastle-vs-nottingham-forest-in-bristol.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Newcastle|Nottingham Forest",
+    "home": "Newcastle",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Newcastle",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Cardiff",
+    "page": "newcastle-vs-nottingham-forest-in-cardiff.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Newcastle|Nottingham Forest",
+    "home": "Newcastle",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Newcastle",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Dallas",
+    "page": "newcastle-vs-nottingham-forest-in-dallas.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Newcastle|Nottingham Forest",
+    "home": "Newcastle",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Newcastle",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Miami",
+    "page": "newcastle-vs-nottingham-forest-in-miami.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Newcastle|Nottingham Forest",
+    "home": "Newcastle",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Newcastle",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Nashville",
+    "page": "newcastle-vs-nottingham-forest-in-nashville.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Newcastle|Nottingham Forest",
+    "home": "Newcastle",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Newcastle",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
     "city": "Orlando",
     "page": "newcastle-vs-nottingham-forest-in-orlando.html",
     "venues": 2,
     "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Newcastle|Nottingham Forest",
+    "home": "Newcastle",
+    "away": "Nottingham Forest",
+    "teams": [
+      "Newcastle",
+      "Nottingham Forest"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Perth",
+    "page": "newcastle-vs-nottingham-forest-in-perth.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -4018,6 +4171,23 @@
     "competition": "Premier League",
     "city": "Nashville",
     "page": "leeds-vs-everton-in-nashville.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Oklahoma City",
+    "page": "leeds-vs-everton-in-oklahoma-city.html",
     "venues": 2,
     "confirmed": 1,
     "noindex": true
@@ -6128,8 +6298,41 @@
     "competition": "Premier League",
     "city": "Barcelona",
     "page": "chelsea-vs-newcastle-in-barcelona.html",
-    "venues": 4,
-    "confirmed": 4,
+    "venues": 5,
+    "confirmed": 4
+  },
+  {
+    "match": "2027-01-03|Chelsea|Newcastle",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "teams": [
+      "Chelsea",
+      "Newcastle"
+    ],
+    "date": "2027-01-03",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "chelsea-vs-newcastle-in-london.html",
+    "venues": 3,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Chelsea|Newcastle",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "teams": [
+      "Chelsea",
+      "Newcastle"
+    ],
+    "date": "2027-01-03",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Chicago",
+    "page": "chelsea-vs-newcastle-in-chicago.html",
+    "venues": 2,
+    "confirmed": 0,
     "noindex": true
   },
   {
@@ -6160,8 +6363,8 @@
     "date": "2027-01-03",
     "time": "14:00",
     "competition": "Premier League",
-    "city": "London",
-    "page": "chelsea-vs-newcastle-in-london.html",
+    "city": "Madrid",
+    "page": "chelsea-vs-newcastle-in-madrid.html",
     "venues": 2,
     "confirmed": 2,
     "noindex": true
@@ -6177,10 +6380,27 @@
     "date": "2027-01-03",
     "time": "14:00",
     "competition": "Premier League",
-    "city": "Madrid",
-    "page": "chelsea-vs-newcastle-in-madrid.html",
+    "city": "New York",
+    "page": "chelsea-vs-newcastle-in-new-york.html",
     "venues": 2,
-    "confirmed": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Chelsea|Newcastle",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "teams": [
+      "Chelsea",
+      "Newcastle"
+    ],
+    "date": "2027-01-03",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "Perth",
+    "page": "chelsea-vs-newcastle-in-perth.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
@@ -6601,6 +6821,23 @@
     "page": "manchester-city-vs-tottenham-in-milwaukee.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
+    "city": "Oklahoma City",
+    "page": "manchester-city-vs-tottenham-in-oklahoma-city.html",
+    "venues": 2,
+    "confirmed": 1,
     "noindex": true
   },
   {
