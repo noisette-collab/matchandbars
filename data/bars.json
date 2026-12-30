@@ -28011,13 +28011,14 @@
       "soccer bar"
     ],
     "bestFor": "Football (soccer) matches",
-    "notes": "Neighborhood soccer bar and café in Silver Lake, open daily from 9 AM (hours vary). Home of the Peña Madridista Inmortales. Seahawks watch party (Citrus Room x Britt's Kitchen, DJ Syade): Eagles vs Seahawks on Sat 19 Dec 2026 from 1:00 PM (Los Angeles time).",
-    "notesEs": "Bar y cafetería de fútbol de barrio en Silver Lake, abierto todos los días desde las 9:00 (el horario varía). Sede de la Peña Madridista Inmortales. Watch party de los Seahawks (Citrus Room x Britt's Kitchen, DJ Syade): Eagles - Seahawks el sábado 19 de diciembre de 2026 desde las 13:00 (hora de Los Ángeles).",
-    "source": "Instagram @silverlakeunited",
+    "notes": "Neighborhood soccer bar and café in Silver Lake, open daily from 9 AM (hours vary). Home of the Peña Madridista Inmortales; the Los Angeles Lions Club (Aston Villa) meets here for Aston Villa vs Liverpool on Wed 30 Dec 2026, 12:15 PM (Los Angeles time). Seahawks watch party (Citrus Room x Britt's Kitchen, DJ Syade): Eagles vs Seahawks on Sat 19 Dec 2026 from 1:00 PM (Los Angeles time).",
+    "notesEs": "Bar y cafetería de fútbol de barrio en Silver Lake, abierto todos los días desde las 9:00 (el horario varía). Sede de la Peña Madridista Inmortales; la peña del Aston Villa (AVFC Los Angeles Lions Club) queda aquí para el Aston Villa - Liverpool del miércoles 30 de diciembre de 2026 a las 12:15 (hora de Los Ángeles). Watch party de los Seahawks (Citrus Room x Britt's Kitchen, DJ Syade): Eagles - Seahawks el sábado 19 de diciembre de 2026 desde las 13:00 (hora de Los Ángeles).",
+    "source": "Instagram @silverlakeunited, @astonvilla_losangeles",
     "isPena": false,
     "confirmedMatches": [
       "2026-12-20|Deportivo|Real Madrid",
-      "2026-12-19|Philadelphia Eagles|Seattle Seahawks"
+      "2026-12-19|Philadelphia Eagles|Seattle Seahawks",
+      "2026-12-30|Aston Villa|Liverpool"
     ]
   },
   {
@@ -47823,7 +47824,7 @@
     "notesEs": "Bar de pinball en East Nashville donde Nashville Spurs ve al Tottenham. Abre de lunes a jueves de 14:00 a 2:00 y de viernes a domingo de 12:00 a 2:00.",
     "source": "Instagram @noquarternash, @nashvillespurs615; OpenStreetMap",
     "isPena": false,
-    "community": false
+    "community": false, "confirmedMatches": ["2027-01-03|Manchester City|Tottenham"]
   },
   {
     "id": "tottenham-nashville-spurs-no-quarter",
@@ -47846,7 +47847,7 @@
     "isPena": true,
     "team": "Tottenham",
     "community": false,
-    "confirmedMatches": ["2026-12-14|Hull|Tottenham"]
+    "confirmedMatches": ["2026-12-14|Hull|Tottenham", "2027-01-03|Manchester City|Tottenham"]
   },
   {
     "id": "fontana-oggis",
@@ -112098,5 +112099,28 @@
     "isPena": false,
     "community": false,
     "confirmedMatches": ["2027-01-24|Manchester United|Liverpool"]
+  },
+  {
+    "id": "astonvilla-la-lions-silver-lake-united",
+    "name": "AVFC Los Angeles Lions Club (Silver Lake United)",
+    "venue": "la-silver-lake-united",
+    "venueName": "Silver Lake United",
+    "city": "Los Angeles",
+    "zone": "Silver Lake",
+    "address": "Silver Lake United, 2630 Hyperion Ave, Los Angeles, CA 90027",
+    "sports": ["football"],
+    "lat": 34.10621,
+    "lng": -118.27223,
+    "maps": "https://maps.google.com/?q=Silver+Lake+United+2630+Hyperion+Ave+Los+Angeles",
+    "instagram": "@astonvilla_losangeles",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Aston Villa matches",
+    "notes": "AVFC Los Angeles Lions Club, Aston Villa supporters club in Los Angeles. Watch party at Silver Lake United: Aston Villa vs Liverpool on Wed 30 Dec 2026, 12:15 PM (Los Angeles time).",
+    "notesEs": "AVFC Los Angeles Lions Club, peña del Aston Villa en Los Ángeles. Quedada en Silver Lake United: Aston Villa - Liverpool el miércoles 30 de diciembre de 2026 a las 12:15 (hora de Los Ángeles).",
+    "source": "Instagram @astonvilla_losangeles",
+    "isPena": true,
+    "team": "Aston Villa",
+    "community": false,
+    "confirmedMatches": ["2026-12-30|Aston Villa|Liverpool"]
   }
 ]
