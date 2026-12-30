@@ -1937,5 +1937,13 @@
       "https://belushis.com/amsterdam/live-sport/nfl/",
       "https://belushis.com/amsterdam/live-sport/rugby/"
     ]
+  },
+  {
+    "id": "dub-river",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/17507/fixture/widget-json"
+    ]
   }
 ]
