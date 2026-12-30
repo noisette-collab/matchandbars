@@ -29,9 +29,9 @@
     "Istanbul": "istanbul", "Oslo": "oslo", "Stockholm": "stockholm", "Boston": "boston", "Copenhagen": "copenhagen", "Philadelphia": "philadelphia",
     "Benidorm": "benidorm", "Athens": "athens", "Tilburg": "tilburg", "Luxembourg": "luxembourg", "Pittsburgh": "pittsburgh", "Providence": "providence",
     "Galway": "galway", "Budapest": "budapest", "Cluj-Napoca": "cluj-napoca", "Tampere": "tampere",
-    "Atlanta": "atlanta", "Miami": "miami", "Jacksonville": "jacksonville", "Orlando": "orlando", "Tampa": "tampa", "Raleigh": "raleigh", "Nashville": "nashville", "Greenville": "greenville", "Houston": "houston", "Honolulu": "honolulu", "Anchorage": "anchorage"
+    "Atlanta": "atlanta", "Miami": "miami", "Jacksonville": "jacksonville", "Orlando": "orlando", "Tampa": "tampa", "Raleigh": "raleigh", "Nashville": "nashville", "Greenville": "greenville", "Houston": "houston", "Honolulu": "honolulu", "Anchorage": "anchorage", "Guadalajara (Mexico)": "guadalajara-mexico"
   };
-  const CITY_ES = { "London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia", "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio", "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo" };
+  const CITY_ES = { "Guadalajara (Mexico)": "Guadalajara (México)", "London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia", "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio", "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo" };
   const cityName = (c) => LANG === "es" ? (CITY_ES[c] || c) : c;
 
   const TX = {

@@ -53,6 +53,15 @@ Parsers:
   blocks    Flaherty's (Barcelona), a public Google Doc: a day heading, "16.oo Premier League" and the
             "Home v Away" lines that share that time.
   daylist   Bar 43 (New York): "Tuesday, Dec 29", then "3:15 PM", "Home vs Away" and the competition.
+  flow / flowafter  Reads the page line by line and keeps the last date and kick-off time it saw, in
+            any of the languages and formats of flow_date() and flow_time(). "flow" is for pages that
+            print the time before the teams ("Wednesday 30 December", "19:30 Fulham – Arsenal"),
+            "flowafter" for those that print it after them ("Fulham vs Arsenal", "20:30"). Pages that
+            list several bars name them after each match, for the "venue" filter (Frog pubs).
+  splitteams  Home and away on their own lines after the time: "30", "DEC", "20:30", "Fulham", "vs",
+            "Arsenal" (Mr Pickwick), "19:30 Fulham", "Arsenal" (Ölver).
+  thon      Sports calendar of the Thon pubs in Norway (O'Connor's, Scotsman...): "Leeds", "21:00",
+            "21:00 FRE 1 JAN", "Everton", and in the group's list the pubs that show it ("venue").
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -94,7 +103,8 @@ ALIASES = {
     "forest": "nottingham forest", "notham forest": "nottingham forest",
     "a club": "athletic club", "r betis": "betis", "a villa": "aston villa", "c palace": "crystal palace",
     "n forest": "nottingham forest", "notts forest": "nottingham forest",
-    "inter mailand": "inter", "lazio rom": "lazio", "internazionale": "inter",
+    "lfc": "liverpool", "om": "marseille", "mancity": "manchester city", "manutd": "manchester united", "villa": "aston villa",
+    "bournem th": "bournemouth", "crystal p": "crystal palace", "inter mailand": "inter", "lazio rom": "lazio", "internazionale": "inter",
     "hsv": "hamburger sv", "gladbach": "borussia monchengladbach", "b monchengladbach": "borussia monchengladbach",
     "b mgladbach": "borussia monchengladbach", "b munchen": "bayern", "bayern munchen": "bayern", "manchester utd": "manchester united",
     "ath bilbao": "athletic club", "athletic bilbao": "athletic club", "bilbao": "athletic club",
@@ -461,8 +471,8 @@ def parse_ics(page, today):
         sm = re.search(r"^SUMMARY[^:\n]*:(.*)$", ev, re.M)
         if not (dm and sm):
             continue
-        title = re.sub(r"[^\w\s&'.:,-]", " ", sm.group(1).replace("\\,", ",")).split(":")[-1]
-        m = re.match(r"^\s*(.+?)\s+(?:v|vs)\.?\s+(.+?)\s*$", title, re.I)
+        title = re.sub(r"[^\w\s&'.:,@-]", " ", sm.group(1).replace("\\,", ",")).split(":")[-1]
+        m = re.match(r"^\s*(.+?)\s+(?:v|vs|-|@)\.?\s+(.+?)[\s-]*$", title, re.I)
         if not m:
             continue
         d = date(int(dm.group(1)[:4]), int(dm.group(1)[4:6]), int(dm.group(1)[6:]))
@@ -642,7 +652,195 @@ def parse_daylist(page, today):
     return items
 
 
-PARSERS = {"daylist": parse_daylist, "semana": parse_semana, "mybar": parse_mybar, "blocks": parse_blocks, "wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+# Month and weekday names by their first letters, in the languages of the pages read by parse_flow.
+FLOW_MONTHS = {
+    "jan": 1, "ene": 1, "gen": 1, "gener": 1, "feb": 2, "fev": 2, "mar": 3, "maj": 5, "mai": 5, "may": 5,
+    "apr": 4, "avr": 4, "abr": 4, "mag": 5, "jun": 6, "juin": 6, "giu": 6, "jul": 7, "juil": 7, "lug": 7,
+    "aug": 8, "aou": 8, "ago": 8, "sep": 9, "set": 9, "oct": 10, "okt": 10, "ott": 10, "nov": 11,
+    "dec": 12, "des": 12, "dez": 12, "dic": 12}
+FLOW_DAYS = {"mon": 0, "tue": 1, "wed": 2, "thu": 3, "fri": 4, "sat": 5, "sun": 6}
+FLOW_MONTH_WORD = (r"(jan(?:uary|uar|uari|vier|v)?|ene(?:ro)?|gen(?:naio|er)?|feb(?:ruary|ruar|ruari|braio|rero|rer)?|"
+                   r"fev(?:rier|r)?|mar(?:ch|s|zo|c)?|marz|apr(?:il|ile)?|avr(?:il)?|abr(?:il)?|may|mai|maj|mag(?:gio)?|"
+                   r"june?|juni|juin|giu(?:gno)?|july?|juli|juil(?:let)?|lug(?:lio)?|aug(?:ust|usti)?|aout|ago(?:sto|st)?|"
+                   r"sept?(?:ember|embre|tember)?|set(?:tembre|embre)?|oct(?:ober|obre)?|okt(?:ober)?|ott(?:obre)?|"
+                   r"nov(?:ember|embre)?|dec(?:ember|embre)?|des(?:ember|embre)?|dez(?:ember)?|dic(?:embre|iembre)?)\b")
+FLOW_SEP = re.compile(r"\s+(?:vs?\.?|x|at|@|gegn|[-–—])\s+", re.I)
+
+
+def plain(s):
+    """Lower case without accents, keeping the punctuation (dates and times need it)."""
+    return unicodedata.normalize("NFKD", re.sub("[–—]", "-", s)).encode("ascii", "ignore").decode().lower()
+
+
+def flow_date(line, today):
+    """(date, matched text) of the first date in the line, or (None, ""). Day before month in numeric
+    dates, which need a final dot, a year or the whole line, so that "20.30" is not one."""
+    low = plain(line)
+    m = re.search(r"\b(20\d\d)-(\d\d)-(\d\d)\b", low)
+    if m:
+        return safe_date(int(m.group(1)), int(m.group(2)), int(m.group(3))), m.group(0)
+    m = re.search(r"\b(\d{1,2})[./](\d{1,2})[./](20\d\d)\b", low)
+    if m:
+        return safe_date(int(m.group(3)), int(m.group(2)), int(m.group(1))), m.group(0)
+    m = re.search(r"\b(\d{1,2})\.\s?(\d{1,2})\.(?!\d)", low) or re.match(r"^(\d{1,2})/(\d{1,2})$", low)
+    if m and 1 <= int(m.group(2)) <= 12:
+        return guess_year(int(m.group(2)), int(m.group(1)), today), m.group(0)
+    m = re.search(r"\b(\d{1,2})(?:st|nd|rd|th|\.)?\s+(?:de\s+|of\s+)?" + FLOW_MONTH_WORD, low)
+    if m:
+        day, mon = int(m.group(1)), m.group(2)
+    else:
+        m = re.search(r"\b" + FLOW_MONTH_WORD + r"\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b(?![:.]\d)", low)
+        if not m:
+            return None, ""
+        day, mon = int(m.group(2)), m.group(1)
+    month = FLOW_MONTHS.get(mon[:4]) or FLOW_MONTHS[mon[:3]]
+    return guess_year(month, day, today), m.group(0)
+
+
+def safe_date(y, m, d):
+    try:
+        return date(y, m, d)
+    except ValueError:
+        return None
+
+
+def flow_time(line):
+    """(HH:MM, matched text) of the first time in the line: 20:30, 20.30, 20h30, 13:30:00, 7.30pm, 7 PM."""
+    low = plain(line)
+    m = re.search(r"\b(\d{1,2})(?:[:.](\d{2}))?(?::\d{2})?\s?([ap])\.?m\b", low)
+    if m and 1 <= int(m.group(1)) <= 12 and int(m.group(2) or 0) < 60:
+        return "%02d:%02d" % (int(m.group(1)) % 12 + (12 if m.group(3) == "p" else 0), int(m.group(2) or 0)), m.group(0)
+    m = re.search(r"(?<![\d.:/])(\d{1,2})[:.h](\d{2})(?::\d{2})?h?(?![\d.:/]\d|\d)", low)
+    if m and int(m.group(1)) < 24 and int(m.group(2)) < 60:
+        return "%02d:%s" % (int(m.group(1)), m.group(2)), m.group(0)
+    return None, ""
+
+
+FLOW_COMPETITION = re.compile(r"\s+(?:english premier league|premier league|premier liga|la ?liga|serie a|ligue 1|"
+                              r"1\.? bundesliga|bundesliga|champions league|fa cup|nfl|nba)\b.*$", re.I)
+
+
+def flow_teams(text):
+    """(home, away, sure) if the line looks like a match, without the competition around it. It is not
+    sure when the only separator is a hyphen without spaces ("Fulham-Arsenal", but also "Pool-Pub")."""
+    text = re.sub(r"[^\w\s&'’.:/@()·•|–—-]", " ", text)
+    text = re.sub(r"\([^)]*\)", " ", text)
+    for part in re.split(r"\s*[·•|]\s*|\s+/\s+", text):
+        p = part.strip(" -–—,.")
+        if len(p) > 110:
+            continue
+        m = FLOW_SEP.split(p, 1)
+        sure = len(m) == 2
+        if not sure:   # "Fulham–Arsenal", "Man.Utd.-Sunderland"
+            m = re.split(r"[–-]", p)
+        if len(m) == 2 and all(re.search(r"[^\W\d]{2}", x) for x in m):
+            away = re.split(r"\s+[-–—]\s+|: ", m[1])[0].strip()
+            return m[0].split(": ")[-1].strip(), FLOW_COMPETITION.sub("", away), sure
+    return None
+
+
+def flow_lines(page, today):
+    """Lines of the page as (date, time, teams, line). A date split in "30", "DEC" or "Dec", "31" lines is joined."""
+    lines, out, i = page_lines(page), [], 0
+    while i < len(lines):
+        line = lines[i]
+        if re.match(r"^\d{1,2}\.?$", line) and i + 1 < len(lines) and re.match(r"^%s\.?$" % FLOW_MONTH_WORD, plain(lines[i + 1])):
+            line = line + " " + lines[i + 1]
+            i += 1
+        elif re.match(r"^%s$" % FLOW_MONTH_WORD, plain(line)) and i + 1 < len(lines) and re.match(r"^\d{1,2}$", lines[i + 1]):
+            line = lines[i + 1] + " " + line               # Round Rock Tavern: "Dec", "31"
+            i += 1
+        i += 1
+        d, used = flow_date(line, today)
+        rest = plain(line).replace(used, " ", 1) if used else line
+        t, tused = flow_time(rest)
+        if tused:
+            rest = plain(rest).replace(tused, " ", 1)
+        w = re.match(r"^\W*(mon|tues?|wed(?:nes)?|thu(?:rs)?|fri|sat(?:ur)?|sun)d?a?y?\b", rest.lower())
+        if not d and w and (t or len(line) < 14):          # only the weekday: the next one from today
+            d = today + timedelta(days=(FLOW_DAYS[w.group(1)[:3]] - today.weekday()) % 7)
+        elif not d and re.match(r"^(today|i dag|idag|tanaan)\b", plain(line)) and len(line) < 40:
+            d = today
+        if w:
+            rest = rest[w.end():]
+        out.append((d, t, flow_teams(rest), line))
+    return out
+
+
+def parse_flow(page, today):
+    """Time before the teams. "2nd January @ 12.30am (Sunday morning)" (The Sportsman, Bangkok) is the
+    night after that date."""
+    items, current, ko = [], None, None
+    for d, t, teams, line in flow_lines(page, today):
+        if d:
+            current, ko = d, None
+        if t:
+            ko = t
+            if current and d and re.search(r"\d\s?am \([a-z]+ morning\)", line.lower()):
+                current = d + timedelta(days=1)
+        if teams and current and ko:
+            items.append((current, ko, teams[0], teams[1], line))
+    return items
+
+
+def parse_flowafter(page, today):
+    """Teams before the time. The date may come before the teams or between them and the time."""
+    items, current, pending = [], None, None
+    for d, t, teams, line in flow_lines(page, today):
+        if d:
+            current = d
+        if teams and (teams[2] or not pending or not pending[0][2]):
+            pending = [teams, line]
+        elif pending:
+            pending[1] += " | " + line
+        if t and pending and current:
+            items.append((current, t, pending[0][0], pending[0][1], pending[1]))
+            pending = None
+    return items
+
+
+def parse_frog(page, today):
+    """Frog pubs: like flowafter, with the pubs that show the match between the teams and the date.
+    "The Frog & Rosbif, Bordeaux" is renamed so that the Paris pub's name is not part of it."""
+    page = re.sub(r"Frog (?:&amp;|&) Rosbif, (\w+)", r"Frog \1", page)
+    return parse_flowafter(re.sub(r"(?<=\w) - (?=(?:The )?Frog\b)", " / ", page, flags=re.I), today)
+
+
+def parse_splitteams(page, today):
+    lines, items, current, i = flow_lines(page, today), [], None, 0
+    for i, (d, t, teams, line) in enumerate(lines):
+        current = d or current
+        if not (t and current) or teams:
+            continue
+        rest = re.sub(r"^\d{1,2}[:.]\d{2}\s*", "", line)
+        after = [x[3] for x in lines[i + 1:i + 4]]
+        if i >= 2 and after and lines[i - 1][3].strip("- ").lower() == "vs":   # The Long Shot: "Leeds", "-vs-", "20:00", "Everton"
+            items.append((current, t, lines[i - 2][3], after[0], "%s v %s" % (lines[i - 2][3], after[0])))
+            continue
+        if d and rest:                                     # Ölver: "20:15 Mið 30. des", "Home gegn Away"
+            continue
+        if rest and after:                                 # Ölver: "19:30 Fulham", "Arsenal"
+            home, away = rest, after[0]
+        elif len(after) == 3 and after[1].lower().strip(".") in ("vs", "v"):
+            home, away = after[0], after[2]
+        else:
+            continue
+        items.append((current, t, home, away, "%s v %s" % (home, away)))
+    return items
+
+
+def parse_thon(page, today):
+    lines, items = page_lines(page), []
+    when = [i for i, l in enumerate(lines) if re.match(r"^\d\d:\d\d [A-ZÆØÅ]{3} \d{1,2} [A-Z]{3}$", l)]
+    for n, i in enumerate(when):
+        d = flow_date(lines[i][6:], today)[0]
+        if d and 2 <= i < len(lines) - 1:
+            shown = lines[i + 2:when[n + 1] - 3 if n + 1 < len(when) else i + 20]
+            items.append((d, lines[i][:5], lines[i - 2], lines[i + 1], " | ".join([lines[i - 2], lines[i + 1]] + shown)))
+    return items
+
+
+PARSERS = {"flow": parse_flow, "flowafter": parse_flowafter, "frog": parse_frog, "splitteams": parse_splitteams, "thon": parse_thon, "daylist": parse_daylist, "semana": parse_semana, "mybar": parse_mybar, "blocks": parse_blocks, "wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 

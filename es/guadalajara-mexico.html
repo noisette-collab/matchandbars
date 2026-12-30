@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bares deportivos en Guadalajara (México): dónde ver el partido | Match &amp; Bars</title>
+  <meta name="description" content="Dónde ver fútbol y la NFL en Guadalajara, Jalisco: bares deportivos y pubs en la Americana, Chapultepec, Providencia, Santa Tere y el poniente." />
+  <link rel="canonical" href="https://www.matchandbars.com/es/guadalajara-mexico" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/guadalajara-mexico" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/guadalajara-mexico" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/guadalajara-mexico" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bares deportivos en Guadalajara (México): dónde ver el partido | Match &amp; Bars" />
+  <meta property="og:description" content="Dónde ver fútbol y la NFL en Guadalajara, Jalisco: bares deportivos y pubs en la Americana, Chapultepec, Providencia, Santa Tere y el poniente." />
+  <meta property="og:url" content="https://www.matchandbars.com/es/guadalajara-mexico" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <script src="/consent.js" defer></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/es"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/es/for-bars">¿Tienes un bar?</a>
+        <a href="/es">Directorio</a>
+        <a href="/es/fixtures">Partidos</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Ciudades ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continente">
+              <label><input type="radio" name="menu-continent" value="all" checked />Todas (55)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europa (33)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />América (21)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (1)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europa</p>
+              <div class="cont-list">
+                <a href="/es/amsterdam">Ámsterdam</a>
+                <a href="/es/athens">Atenas</a>
+                <a href="/es/barcelona">Barcelona</a>
+                <a href="/es/benidorm">Benidorm</a>
+                <a href="/es/berlin">Berlín</a>
+                <a href="/es/bilbao">Bilbao</a>
+                <a href="/es/brussels">Bruselas</a>
+                <a href="/es/budapest">Budapest</a>
+                <a href="/es/cardiff">Cardiff</a>
+                <a href="/es/cluj-napoca">Cluj-Napoca</a>
+                <a href="/es/copenhagen">Copenhague</a>
+                <a href="/es/cork">Cork</a>
+                <a href="/es/krakow">Cracovia</a>
+                <a href="/es/dublin">Dublín</a>
+                <a href="/es/istanbul">Estambul</a>
+                <a href="/es/stockholm">Estocolmo</a>
+                <a href="/es/galway">Galway</a>
+                <a href="/es/lisbon">Lisboa</a>
+                <a href="/es/ljubljana">Liubliana</a>
+                <a href="/es/liverpool-city">Liverpool</a>
+                <a href="/es/london">Londres</a>
+                <a href="/es/luxembourg">Luxemburgo</a>
+                <a href="/es/madrid">Madrid</a>
+                <a href="/es/manchester">Manchester</a>
+                <a href="/es/milan">Milán</a>
+                <a href="/es/munich">Múnich</a>
+                <a href="/es/oslo">Oslo</a>
+                <a href="/es/paris">París</a>
+                <a href="/es/prague">Praga</a>
+                <a href="/es/rome">Roma</a>
+                <a href="/es/tampere">Tampere</a>
+                <a href="/es/tilburg">Tilburg</a>
+                <a href="/es/zurich">Zúrich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">América</p>
+              <div class="cont-list">
+                <a href="/es/anchorage">Anchorage</a>
+                <a href="/es/atlanta">Atlanta</a>
+                <a href="/es/boston">Boston</a>
+                <a href="/es/charlotte">Charlotte</a>
+                <a href="/es/mexico-city">Ciudad de México</a>
+                <a href="/es/philadelphia">Filadelfia</a>
+                <a href="/es/greenville">Greenville</a>
+                <a href="/es/guadalajara-mexico">Guadalajara (México)</a>
+                <a href="/es/honolulu">Honolulu</a>
+                <a href="/es/houston">Houston</a>
+                <a href="/es/jacksonville">Jacksonville</a>
+                <a href="/es/los-angeles">Los Ángeles</a>
+                <a href="/es/miami">Miami</a>
+                <a href="/es/nashville">Nashville</a>
+                <a href="/es/new-york">Nueva York</a>
+                <a href="/es/orlando">Orlando</a>
+                <a href="/es/pittsburgh">Pittsburgh</a>
+                <a href="/es/providence">Providence</a>
+                <a href="/es/raleigh">Raleigh</a>
+                <a href="/es/tampa">Tampa</a>
+                <a href="/es/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/es/tokyo">Tokio</a>
+              </div>
+            </div>
+            <p class="city-note">Estas son las ciudades con guía propia: cada una tiene en nuestro mapa al menos 15 locales para ver el fútbol y otros deportes. <a href="/es">Ver todas las ciudades en el mapa</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Tu equipo ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competición">
+              <label><input type="radio" name="menu-league" value="all" checked />Todos (16)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (3)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (9)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (1)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Liga argentina (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/es/atletico">Atlético Madrid</a>
+                <a href="/es/barca">Barça</a>
+                <a href="/es/realmadrid">Real Madrid</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/es/arsenal">Arsenal</a>
+                <a href="/es/chelsea">Chelsea</a>
+                <a href="/es/everton">Everton</a>
+                <a href="/es/leeds">Leeds United</a>
+                <a href="/es/liverpool">Liverpool</a>
+                <a href="/es/manchester-city">Manchester City</a>
+                <a href="/es/manutd">Manchester United</a>
+                <a href="/es/newcastle">Newcastle United</a>
+                <a href="/es/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/es/bayern">Bayern</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Liga argentina</p>
+              <div class="cont-list">
+                <a href="/es/boca">Boca Juniors</a>
+                <a href="/es/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/es/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Idioma"><a href="/guadalajara-mexico" hreflang="en" lang="en">EN</a><a href="/es/guadalajara-mexico" hreflang="es" lang="es" class="active" aria-current="true">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Bares deportivos en Guadalajara (México)</h1><p class="lead">Dónde ver fútbol y la NFL</p><p><a class="maps" href="/es?city=Guadalajara%20(Mexico)" style="color:white;border-color:white;">Abrir Guadalajara en el mapa</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>En resumen:</strong> Match &amp; Bars recoge 23 locales para ver deporte en directo en Guadalajara (México): 22 bares deportivos y 1 sede de peñas. En el mapa, todos salen en azul hasta que eliges un partido: entonces las peñas de los dos equipos y los bares que lo han confirmado se ponen en verde, y el resto en gris porque aún no lo ha confirmado (pregunta antes de ir).</p>
+    <a class="map-cta" href="/es?city=Guadalajara%20%28Mexico%29" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Elige un partido y mira quién lo pone en Guadalajara (México)</strong><small>Mapa interactivo: elige un partido y los locales confirmados se ponen en verde</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Dónde ver el partido en Guadalajara, zona por zona</h2>
+      <p>En Guadalajara, Jalisco, muchos de los bares de esta página están muy cerca unos de otros en la colonia Americana, así que si uno está lleno, el siguiente queda a un paseo corto. Providencia, al noroeste, es la otra zona con más ambiente, y en el mapa hay más locales en la vecina Zapopan.</p>
+      <ul>
+        <li><strong>Americana y Chapultepec:</strong> York Pub, El Grillo y Sky Wings están en la avenida Chapultepec Sur, y Gallo Cervecero, El Rey Gallo y Futpool, a pocas cuadras.</li>
+        <li><strong>Alrededor del Expiatorio:</strong> Skygamers Sport Bar, en la avenida Vallarta, es la sede de Niner Empire Jalisco, los aficionados de los 49ers en la ciudad. Wingman está en la calle Escorza y Señor Stone, más adelante en Vallarta.</li>
+        <li><strong>Providencia y Country Club:</strong> Twin Peaks, en la avenida López Mateos Norte, Mestizo, La Pesca, Mil Amores, Proyecto Cantina y, más al norte, La Vitola.</li>
+        <li><strong>Poniente:</strong> California Wings and Beer tiene dos locales, en la avenida Guadalupe y en la avenida Manuel Acuña, y La Quebrada está en la avenida México.</li>
+        <li><strong>Centro y oriente:</strong> Taberna de Mou, en Santa Tere; Morelia's Bar, en Mexicaltzingo; Mascusia República, en San Juan de Dios; Papa Cabaña, en Independencia, y Beats Urban Eatery, al oriente.</li>
+      </ul>
+      <p>El mapa y la lista muestran todos los bares deportivos y peñas que tenemos en la ciudad, los más cercanos primero si compartes tu ubicación. Elige un partido y los locales confirmados se ponen en verde: las peñas de los dos equipos y los bares que lo anuncian. Los que salen en gris aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars en Guadalajara (México)</strong> (datos del <time datetime="2026-12-31">31 dic 2026</time>): 23 locales · 1 peñas. <span class="mab-round">Esta semana (<time datetime="2026-12-31">jue 31 dic</time> – <time datetime="2027-01-03">dom 3 ene</time>): 1 local confirmado en verde para al menos uno de sus 80 partidos por jugar.</span></p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Guadalajara (Mexico)">
+    <div class="section-head"><h2>Todos los bares deportivos y peñas de Guadalajara (México)</h2><p>23</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="guadalajara-sky-wings">
+      <div class="mab-head"><h3>Sky Wings</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Chapultepec Sur 78, Col. Americana, 44160 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Sky+Wings+Av.+Chapultepec+Sur+78%2C+Col.+Americana%2C+44160+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-sky-wings">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-futpool">
+      <div class="mab-head"><h3>Futpool</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Miguel Hidalgo y Costilla 1158, Col. Americana, 44600 Guadalajara, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Futpool+Av.+Miguel+Hidalgo+y+Costilla+1158%2C+Col.+Americana%2C+44600+Guadalajara" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-futpool">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-gallo-cervecero-sportsbar">
+      <div class="mab-head"><h3>Gallo Cervecero Sportsbar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. Progreso 79, Col. Americana, 44600 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Gallo+Cervecero+Sportsbar+C.+Progreso+79%2C+Col.+Americana%2C+44600+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-gallo-cervecero-sportsbar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-york-pub">
+      <div class="mab-head"><h3>York Pub</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Chapultepec Sur 179, Col. Americana, 44150 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=York+Pub+Av.+Chapultepec+Sur+179%2C+Col.+Americana%2C+44150+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-york-pub">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-el-grillo">
+      <div class="mab-head"><h3>El Grillo</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Chapultepec Sur 219, Col. Americana, 44150 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=El+Grillo+Av.+Chapultepec+Sur+219%2C+Col.+Americana%2C+44150+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-el-grillo">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-el-rey-gallo">
+      <div class="mab-head"><h3>El Rey Gallo</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. de la Paz 1978-D, Col. Americana, 44150 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=El+Rey+Gallo+Av.+de+la+Paz+1978-D%2C+Col.+Americana%2C+44150+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://www.instagram.com/elreygallogdl/" target="_blank" rel="noopener">@elreygallogdl</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-el-rey-gallo">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-taberna-de-mou">
+      <div class="mab-head"><h3>Taberna de Mou</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. Pedro Antonio Buzeta 471, Santa Tere, 44600 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Taberna+de+Mou+C.+Pedro+Antonio+Buzeta+471%2C+Santa+Tere%2C+44600+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-taberna-de-mou">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-senor-stone">
+      <div class="mab-head"><h3>Señor Stone</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Ignacio L. Vallarta 1068, Col. Americana, 44200 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Se%C3%B1or+Stone+Av.+Ignacio+L.+Vallarta+1068%2C+Col.+Americana%2C+44200+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-senor-stone">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-wingman-expiatorio">
+      <div class="mab-head"><h3>Wingman Expiatorio</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. Escorza 79, Col. Americana, 44200 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Wingman+Expiatorio+C.+Escorza+79%2C+Col.+Americana%2C+44200+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-wingman-expiatorio">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-la-quebrada">
+      <div class="mab-head"><h3>La Quebrada</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. México 2742-A, Circunvalación Vallarta, 44690 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=La+Quebrada+Av.+M%C3%A9xico+2742-A%2C+Circunvalaci%C3%B3n+Vallarta%2C+44690+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://www.instagram.com/laquebrada.mx/" target="_blank" rel="noopener">@laquebrada.mx</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-la-quebrada">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-twin-peaks">
+      <div class="mab-head"><h3>Twin Peaks</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Adolfo López Mateos Norte 95, Providencia, Guadalajara, 44648 Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Twin+Peaks+Av.+Adolfo+L%C3%B3pez+Mateos+Norte+95%2C+Providencia%2C+Guadalajara%2C+44648+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-twin-peaks">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-morelias-bar">
+      <div class="mab-head"><h3>Morelia&#x27;s Bar</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Epigmenio González 1132, Mexicaltzingo, 44180 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Morelia%27s+Bar+Epigmenio+Gonz%C3%A1lez+1132%2C+Mexicaltzingo%2C+44180+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-morelias-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-proyecto-cantina">
+      <div class="mab-head"><h3>Proyecto Cantina</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Circunvalación Providencia, Mar Mediterráneo 1083, Country Club, 44610 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Proyecto+Cantina+Circunvalaci%C3%B3n+Providencia%2C+Mar+Mediterr%C3%A1neo+1083%2C+Country+Club%2C+44610+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-proyecto-cantina">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-la-pesca-gdl">
+      <div class="mab-head"><h3>La Pesca GDL</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Terranova 1204, Providencia, 44670 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=La+Pesca+GDL+Av.+Terranova+1204%2C+Providencia%2C+44670+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-ig"><a href="https://www.instagram.com/lapesca.mx/" target="_blank" rel="noopener">@lapesca.mx</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-la-pesca-gdl">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-mil-amores-salon-cantina">
+      <div class="mab-head"><h3>Mil Amores Salón Cantina</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Pablo Neruda 2828, Providencia, 44630 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Mil+Amores+Sal%C3%B3n+Cantina+Av.+Pablo+Neruda+2828%2C+Providencia%2C+44630+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-mil-amores-salon-cantina">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-california-wings-and-beer-l-acuna-3184">
+      <div class="mab-head"><h3>California Wings and Beer</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Manuel Acuña 3184, Monraz, 44670 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=California+Wings+and+Beer+Av.+Manuel+Acu%C3%B1a+3184%2C+Monraz%2C+44670+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-california-wings-and-beer-l-acuna-3184">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-mestizo-gdl">
+      <div class="mab-head"><h3>Mestizo GDL</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. Ottawa 1581, Providencia, Guadalajara, 44630 Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Mestizo+GDL+C.+Ottawa+1581%2C+Providencia%2C+Guadalajara%2C+44630+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-mestizo-gdl">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-la-vitola">
+      <div class="mab-head"><h3>La Vitola</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Manuel Ávila Camacho 2396, Jardines del Country, 44210 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=La+Vitola+Av.+Manuel+%C3%81vila+Camacho+2396%2C+Jardines+del+Country%2C+44210+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-la-vitola">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-california-wings-and-beer">
+      <div class="mab-head"><h3>California Wings and Beer</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. Guadalupe 1130, local 3, Jardín de San Ignacio, 45050 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=California+Wings+and+Beer+Av.+Guadalupe+1130%2C+local+3%2C+Jard%C3%ADn+de+San+Ignacio%2C+45050+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span><span class="tag">NFL</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-california-wings-and-beer">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-mascusia-republica">
+      <div class="mab-head"><h3>Mascusia República</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">Av. República 711, San Juan de Dios, 44360 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Mascusia+Rep%C3%BAblica+Av.+Rep%C3%BAblica+711%2C+San+Juan+de+Dios%2C+44360+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-mascusia-republica">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-papa-cabana-circunvalacion">
+      <div class="mab-head"><h3>Papa Cabaña Circunvalación</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. Samuel Ramos 1406, Independencia, 44240 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Papa+Caba%C3%B1a+Circunvalaci%C3%B3n+C.+Samuel+Ramos+1406%2C+Independencia%2C+44240+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-papa-cabana-circunvalacion">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-beats-urban-eatery">
+      <div class="mab-head"><h3>Beats Urban Eatery</h3><span class="mab-badge st-blue">🔵 Bar deportivo</span></div>
+      <p class="meta">C. José María Narváez 1029, tercer piso, Blanco y Cuéllar, 44730 Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Beats+Urban+Eatery+C.+Jos%C3%A9+Mar%C3%ADa+Narv%C3%A1ez+1029%2C+tercer+piso%2C+Blanco+y+Cu%C3%A9llar%2C+44730+Guadalajara%2C+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="tag">Fútbol</span></div>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-beats-urban-eatery">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="guadalajara-skygamers-sport-bar">
+      <div class="mab-head"><h3>Skygamers Sport Bar</h3><span class="mab-badge st-blue">🔵 Peña oficial</span></div>
+      <p class="meta">Av. Ignacio L. Vallarta 874, between Camarena and Escorza, Guadalajara, Jalisco, Mexico · <a class="mab-maplink" href="https://maps.google.com/?q=Skygamers+Sport+Bar+Av.+Vallarta+874+Guadalajara+Jalisco" target="_blank" rel="noopener">📍 Mapa</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Bar deportivo</span><span class="tag">NFL</span><span class="tag">Fútbol</span></div>
+      <p class="mab-clubs">🛡️ Peñas que se reúnen aquí: <a href="/es/49ers">Niner Empire Jalisco (San Francisco 49ers)</a></p>
+      <p class="mab-note">Niner Empire Jalisco, club de aficionados de los San Francisco 49ers en Guadalajara. Ven los partidos en Skygamers Sport Bar (S Sport Bar): Chiefs - 49ers, semana 16, el domingo 27 de diciembre de 2026 a las 15:25 (hora de Guadalajara). Ubicación entre Camarena y Escorza.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/niner_empire_jalisco/" target="_blank" rel="noopener">@niner_empire_jalisco</a></p>
+      <p class="mab-claim"><a href="/es/for-bars?venue=guadalajara-skygamers-sport-bar">¿Gestionas este local? Confirma tus partidos →</a></p>
+    </article>
+    </div>
+    <p>Dónde ver a tu equipo en Guadalajara (México): <a href="/es/49ers-in-guadalajara-mexico">San Francisco 49ers</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bares deportivos en Guadalajara (México)", "description": "Match & Bars en Guadalajara (México) (datos del 31 dic 2026): 23 locales · 1 peñas. Esta semana (jue 31 dic – dom 3 ene): 1 local confirmado en verde para al menos uno de sus 80 partidos por jugar.", "numberOfItems": 23, "inLanguage": "es", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Sky Wings", "address": {"@type": "PostalAddress", "streetAddress": "Av. Chapultepec Sur 78, Col. Americana, 44160 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.6749, "longitude": -103.36883}, "hasMap": "https://maps.google.com/?q=Sky+Wings+Av.+Chapultepec+Sur+78%2C+Col.+Americana%2C+44160+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Futpool", "address": {"@type": "PostalAddress", "streetAddress": "Av. Miguel Hidalgo y Costilla 1158, Col. Americana, 44600 Guadalajara, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.67703, "longitude": -103.36526}, "hasMap": "https://maps.google.com/?q=Futpool+Av.+Miguel+Hidalgo+y+Costilla+1158%2C+Col.+Americana%2C+44600+Guadalajara"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "Gallo Cervecero Sportsbar", "address": {"@type": "PostalAddress", "streetAddress": "C. Progreso 79, Col. Americana, 44600 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.67497, "longitude": -103.36726}, "hasMap": "https://maps.google.com/?q=Gallo+Cervecero+Sportsbar+C.+Progreso+79%2C+Col.+Americana%2C+44600+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "York Pub", "address": {"@type": "PostalAddress", "streetAddress": "Av. Chapultepec Sur 179, Col. Americana, 44150 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.67336, "longitude": -103.36842}, "hasMap": "https://maps.google.com/?q=York+Pub+Av.+Chapultepec+Sur+179%2C+Col.+Americana%2C+44150+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "El Grillo", "address": {"@type": "PostalAddress", "streetAddress": "Av. Chapultepec Sur 219, Col. Americana, 44150 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.67259, "longitude": -103.36838}, "hasMap": "https://maps.google.com/?q=El+Grillo+Av.+Chapultepec+Sur+219%2C+Col.+Americana%2C+44150+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "El Rey Gallo", "address": {"@type": "PostalAddress", "streetAddress": "Av. de la Paz 1978-D, Col. Americana, 44150 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.67242, "longitude": -103.36789}, "hasMap": "https://maps.google.com/?q=El+Rey+Gallo+Av.+de+la+Paz+1978-D%2C+Col.+Americana%2C+44150+Guadalajara%2C+Jalisco", "sameAs": "https://www.instagram.com/elreygallogdl/"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Taberna de Mou", "address": {"@type": "PostalAddress", "streetAddress": "C. Pedro Antonio Buzeta 471, Santa Tere, 44600 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.68461, "longitude": -103.36954}, "hasMap": "https://maps.google.com/?q=Taberna+de+Mou+C.+Pedro+Antonio+Buzeta+471%2C+Santa+Tere%2C+44600+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Señor Stone", "address": {"@type": "PostalAddress", "streetAddress": "Av. Ignacio L. Vallarta 1068, Col. Americana, 44200 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.67494, "longitude": -103.35986}, "hasMap": "https://maps.google.com/?q=Se%C3%B1or+Stone+Av.+Ignacio+L.+Vallarta+1068%2C+Col.+Americana%2C+44200+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Wingman Expiatorio", "address": {"@type": "PostalAddress", "streetAddress": "C. Escorza 79, Col. Americana, 44200 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.6752, "longitude": -103.3585}, "hasMap": "https://maps.google.com/?q=Wingman+Expiatorio+C.+Escorza+79%2C+Col.+Americana%2C+44200+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "La Quebrada", "address": {"@type": "PostalAddress", "streetAddress": "Av. México 2742-A, Circunvalación Vallarta, 44690 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.67979, "longitude": -103.38549}, "hasMap": "https://maps.google.com/?q=La+Quebrada+Av.+M%C3%A9xico+2742-A%2C+Circunvalaci%C3%B3n+Vallarta%2C+44690+Guadalajara%2C+Jalisco", "sameAs": "https://www.instagram.com/laquebrada.mx/"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "Twin Peaks", "address": {"@type": "PostalAddress", "streetAddress": "Av. Adolfo López Mateos Norte 95, Providencia, Guadalajara, 44648 Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.69419, "longitude": -103.37518}, "hasMap": "https://maps.google.com/?q=Twin+Peaks+Av.+Adolfo+L%C3%B3pez+Mateos+Norte+95%2C+Providencia%2C+Guadalajara%2C+44648+Jalisco"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Morelia's Bar", "address": {"@type": "PostalAddress", "streetAddress": "Epigmenio González 1132, Mexicaltzingo, 44180 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.66738, "longitude": -103.35232}, "hasMap": "https://maps.google.com/?q=Morelia%27s+Bar+Epigmenio+Gonz%C3%A1lez+1132%2C+Mexicaltzingo%2C+44180+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Proyecto Cantina", "address": {"@type": "PostalAddress", "streetAddress": "Circunvalación Providencia, Mar Mediterráneo 1083, Country Club, 44610 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.6975, "longitude": -103.37162}, "hasMap": "https://maps.google.com/?q=Proyecto+Cantina+Circunvalaci%C3%B3n+Providencia%2C+Mar+Mediterr%C3%A1neo+1083%2C+Country+Club%2C+44610+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "La Pesca GDL", "address": {"@type": "PostalAddress", "streetAddress": "Av. Terranova 1204, Providencia, 44670 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.69495, "longitude": -103.38613}, "hasMap": "https://maps.google.com/?q=La+Pesca+GDL+Av.+Terranova+1204%2C+Providencia%2C+44670+Guadalajara%2C+Jalisco", "sameAs": "https://www.instagram.com/lapesca.mx/"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Mil Amores Salón Cantina", "address": {"@type": "PostalAddress", "streetAddress": "Av. Pablo Neruda 2828, Providencia, 44630 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.69805, "longitude": -103.38369}, "hasMap": "https://maps.google.com/?q=Mil+Amores+Sal%C3%B3n+Cantina+Av.+Pablo+Neruda+2828%2C+Providencia%2C+44630+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "California Wings and Beer", "address": {"@type": "PostalAddress", "streetAddress": "Av. Manuel Acuña 3184, Monraz, 44670 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.68489, "longitude": -103.39538}, "hasMap": "https://maps.google.com/?q=California+Wings+and+Beer+Av.+Manuel+Acu%C3%B1a+3184%2C+Monraz%2C+44670+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "Mestizo GDL", "address": {"@type": "PostalAddress", "streetAddress": "C. Ottawa 1581, Providencia, Guadalajara, 44630 Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.70231, "longitude": -103.37865}, "hasMap": "https://maps.google.com/?q=Mestizo+GDL+C.+Ottawa+1581%2C+Providencia%2C+Guadalajara%2C+44630+Jalisco"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "La Vitola", "address": {"@type": "PostalAddress", "streetAddress": "Av. Manuel Ávila Camacho 2396, Jardines del Country, 44210 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.70925, "longitude": -103.37005}, "hasMap": "https://maps.google.com/?q=La+Vitola+Av.+Manuel+%C3%81vila+Camacho+2396%2C+Jardines+del+Country%2C+44210+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "California Wings and Beer", "address": {"@type": "PostalAddress", "streetAddress": "Av. Guadalupe 1130, local 3, Jardín de San Ignacio, 45050 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.66654, "longitude": -103.40173}, "hasMap": "https://maps.google.com/?q=California+Wings+and+Beer+Av.+Guadalupe+1130%2C+local+3%2C+Jard%C3%ADn+de+San+Ignacio%2C+45050+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "BarOrPub", "name": "Mascusia República", "address": {"@type": "PostalAddress", "streetAddress": "Av. República 711, San Juan de Dios, 44360 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.67794, "longitude": -103.32789}, "hasMap": "https://maps.google.com/?q=Mascusia+Rep%C3%BAblica+Av.+Rep%C3%BAblica+711%2C+San+Juan+de+Dios%2C+44360+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 21, "item": {"@type": "BarOrPub", "name": "Papa Cabaña Circunvalación", "address": {"@type": "PostalAddress", "streetAddress": "C. Samuel Ramos 1406, Independencia, 44240 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.69909, "longitude": -103.33369}, "hasMap": "https://maps.google.com/?q=Papa+Caba%C3%B1a+Circunvalaci%C3%B3n+C.+Samuel+Ramos+1406%2C+Independencia%2C+44240+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 22, "item": {"@type": "BarOrPub", "name": "Beats Urban Eatery", "address": {"@type": "PostalAddress", "streetAddress": "C. José María Narváez 1029, tercer piso, Blanco y Cuéllar, 44730 Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.67884, "longitude": -103.29964}, "hasMap": "https://maps.google.com/?q=Beats+Urban+Eatery+C.+Jos%C3%A9+Mar%C3%ADa+Narv%C3%A1ez+1029%2C+tercer+piso%2C+Blanco+y+Cu%C3%A9llar%2C+44730+Guadalajara%2C+Jalisco"}}, {"@type": "ListItem", "position": 23, "item": {"@type": "BarOrPub", "name": "Skygamers Sport Bar", "address": {"@type": "PostalAddress", "streetAddress": "Av. Ignacio L. Vallarta 874, between Camarena and Escorza, Guadalajara, Jalisco, Mexico", "addressLocality": "Guadalajara (Mexico)"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.6747, "longitude": -103.358}, "hasMap": "https://maps.google.com/?q=Skygamers+Sport+Bar+Av.+Vallarta+874+Guadalajara+Jalisco", "sameAs": "https://www.instagram.com/niner_empire_jalisco/"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Bares deportivos de Guadalajara (México): guía rápida</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Barrio</th><th>Deportes / ambiente</th><th>Ideal para</th></tr></thead><tbody><tr><td>Skygamers Sport Bar</td><td>Av. Ignacio L. Vallarta 874</td><td>NFL, Fútbol · aficionados de los San Francisco 49ers</td><td>Partidos de los San Francisco 49ers</td></tr><tr><td>Sky Wings</td><td>Av. Chapultepec Sur 78</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Gallo Cervecero Sportsbar</td><td>C. Progreso 79</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Taberna de Mou</td><td>C. Pedro Antonio Buzeta 471</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Wingman Expiatorio</td><td>C. Escorza 79</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Twin Peaks</td><td>Av. Adolfo López Mateos Norte 95</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>California Wings and Beer</td><td>Av. Manuel Acuña 3184</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>California Wings and Beer</td><td>Av. Guadalupe 1130</td><td>Fútbol, NFL</td><td>NFL y fútbol internacional</td></tr><tr><td>Futpool</td><td>Av. Miguel Hidalgo y Costilla 1158</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr><tr><td>York Pub</td><td>Av. Chapultepec Sur 179</td><td>Fútbol</td><td>Fútbol con ambiente de bar</td></tr></tbody></table></div>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuántos bares deportivos de Guadalajara (México) hay en Match &amp; Bars?</h3>
+    <p>Match &amp; Bars recoge 23 locales en Guadalajara (México): 22 bares deportivos y 1 sede de peñas (1 peña o supporters club en total; 1 de esas sedes son también bares deportivos abiertos a todo el mundo).</p>
+    <h3>¿Qué equipos tienen peña en Guadalajara (México)?</h3>
+    <p>En Guadalajara (México) hay peñas y supporters clubs de San Francisco 49ers (1). Cada una se reúne en un bar para ver los partidos.</p>
+    <h3>¿Qué barrios de Guadalajara (México) tienen más bares deportivos?</h3>
+    <p>Los barrios con más locales en Match &amp; Bars son Americana (9) y Providencia (4).</p>
+    <h3>¿Qué significan los colores verde, azul y gris del mapa?</h3>
+    <p>Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match &amp; Bars y las confirmaciones semanales que revisa Match &amp; Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir.</p>
+    <h3>¿De dónde salen las direcciones?</h3>
+    <p>De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada».</p>
+    <h3>¿Cómo puede un bar aparecer o confirmar sus partidos?</h3>
+    <p>Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos bares deportivos de Guadalajara (México) hay en Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars recoge 23 locales en Guadalajara (México): 22 bares deportivos y 1 sede de peñas (1 peña o supporters club en total; 1 de esas sedes son también bares deportivos abiertos a todo el mundo)."}}, {"@type": "Question", "name": "¿Qué equipos tienen peña en Guadalajara (México)?", "acceptedAnswer": {"@type": "Answer", "text": "En Guadalajara (México) hay peñas y supporters clubs de San Francisco 49ers (1). Cada una se reúne en un bar para ver los partidos."}}, {"@type": "Question", "name": "¿Qué barrios de Guadalajara (México) tienen más bares deportivos?", "acceptedAnswer": {"@type": "Answer", "text": "Los barrios con más locales en Match & Bars son Americana (9) y Providencia (4)."}}, {"@type": "Question", "name": "¿Qué significan los colores verde, azul y gris del mapa?", "acceptedAnswer": {"@type": "Answer", "text": "Sin un partido elegido, todos los locales salen en azul. Al elegir un partido, los locales confirmados para ese partido se ponen en verde: las peñas de los dos equipos (siempre, aunque no lo anuncien), los bares que lo anuncian en su web o sus redes, los que lo confirman en Match & Bars y las confirmaciones semanales que revisa Match & Bars. El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."}}, {"@type": "Question", "name": "¿De dónde salen las direcciones?", "acceptedAnswer": {"@type": "Answer", "text": "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros. El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."}}, {"@type": "Question", "name": "¿Cómo puede un bar aparecer o confirmar sus partidos?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones. Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos. Para corregir o retirar un local, escribe a hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Bares deportivos por ciudad:</strong> <a href="/es/amsterdam">Ámsterdam</a> · <a href="/es/anchorage">Anchorage</a> · <a href="/es/athens">Atenas</a> · <a href="/es/atlanta">Atlanta</a> · <a href="/es/barcelona">Barcelona</a> · <a href="/es/benidorm">Benidorm</a> · <a href="/es/berlin">Berlín</a> · <a href="/es/bilbao">Bilbao</a> · <a href="/es/boston">Boston</a> · <a href="/es/brussels">Bruselas</a> · <a href="/es/budapest">Budapest</a> · <a href="/es/cardiff">Cardiff</a> · <a href="/es/charlotte">Charlotte</a> · <a href="/es/mexico-city">Ciudad de México</a> · <a href="/es/cluj-napoca">Cluj-Napoca</a> · <a href="/es/copenhagen">Copenhague</a> · <a href="/es/cork">Cork</a> · <a href="/es/krakow">Cracovia</a> · <a href="/es/dublin">Dublín</a> · <a href="/es/istanbul">Estambul</a> · <a href="/es/stockholm">Estocolmo</a> · <a href="/es/philadelphia">Filadelfia</a> · <a href="/es/galway">Galway</a> · <a href="/es/greenville">Greenville</a> · <a href="/es/guadalajara-mexico">Guadalajara (México)</a> · <a href="/es/honolulu">Honolulu</a> · <a href="/es/houston">Houston</a> · <a href="/es/jacksonville">Jacksonville</a> · <a href="/es/lisbon">Lisboa</a> · <a href="/es/ljubljana">Liubliana</a> · <a href="/es/liverpool-city">Liverpool</a> · <a href="/es/london">Londres</a> · <a href="/es/los-angeles">Los Ángeles</a> · <a href="/es/luxembourg">Luxemburgo</a> · <a href="/es/madrid">Madrid</a> · <a href="/es/manchester">Manchester</a> · <a href="/es/miami">Miami</a> · <a href="/es/milan">Milán</a> · <a href="/es/munich">Múnich</a> · <a href="/es/nashville">Nashville</a> · <a href="/es/new-york">Nueva York</a> · <a href="/es/orlando">Orlando</a> · <a href="/es/oslo">Oslo</a> · <a href="/es/paris">París</a> · <a href="/es/pittsburgh">Pittsburgh</a> · <a href="/es/prague">Praga</a> · <a href="/es/providence">Providence</a> · <a href="/es/raleigh">Raleigh</a> · <a href="/es/rome">Roma</a> · <a href="/es/tampa">Tampa</a> · <a href="/es/tampere">Tampere</a> · <a href="/es/tilburg">Tilburg</a> · <a href="/es/tokyo">Tokio</a> · <a href="/es/washington">Washington</a> · <a href="/es/zurich">Zúrich</a></p>
+      <p><strong>Peñas por equipo:</strong> <a href="/es/barca">FC Barcelona</a> · <a href="/es/atletico">Atlético de Madrid</a> · <a href="/es/realmadrid">Real Madrid</a> · <a href="/es/boca">Boca Juniors</a> · <a href="/es/river">River Plate</a> · <a href="/es/liverpool">Liverpool FC</a> · <a href="/es/manutd">Manchester United</a> · <a href="/es/bayern">Bayern Munich</a> · <a href="/es/arsenal">Arsenal</a> · <a href="/es/everton">Everton</a> · <a href="/es/manchester-city">Manchester City</a> · <a href="/es/chelsea">Chelsea</a> · <a href="/es/tottenham">Tottenham</a> · <a href="/es/leeds">Leeds United</a> · <a href="/es/newcastle">Newcastle United</a> · <a href="/es/49ers">San Francisco 49ers</a></p>
+      <p><strong>Dónde ver a tu equipo:</strong> <a href="/es/realmadrid-in-madrid">Real Madrid en Madrid</a> · <a href="/es/barca-in-barcelona">FC Barcelona en Barcelona</a> · <a href="/es/atletico-in-london">Atlético de Madrid en Londres</a> · <a href="/es/atletico-in-madrid">Atlético de Madrid en Madrid</a> · <a href="/es/atletico-in-paris">Atlético de Madrid en París</a> · <a href="/es/arsenal-in-london">Arsenal en Londres</a> · <a href="/es/everton-in-liverpool">Everton en Liverpool</a> · <a href="/es/liverpool-in-liverpool">Liverpool FC en Liverpool</a> · <a href="/es/barca-in-london">FC Barcelona en Londres</a> · <a href="/es/liverpool-in-new-york">Liverpool FC en Nueva York</a> · <a href="/es/liverpool-in-paris">Liverpool FC en París</a> · <a href="/es/arsenal-in-chicago">Arsenal en Chicago</a></p>
+      <p><strong>Guías:</strong> <a href="/es/fixtures">Partidos de esta semana</a> · <a href="/es/this-week">Los grandes partidos de la semana</a> · <a href="/es/nfl-spain">NFL en España</a> · <a href="/es/nfl-france">NFL en Francia</a> · <a href="/es/nfl-germany">NFL en Alemania</a> · <a href="/es/nfl-italy">NFL en Italia</a> · <a href="/es/laliga-china">LaLiga en China</a> · <a href="/es/india">Fútbol en la India</a></p>
+      <p><a href="/es/legal">Aviso legal, privacidad y cookies</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match &amp; Bars. Todos los derechos reservados. · Proyecto creado en 2026 · Hecho en Barcelona</span><span>Creado en Barcelona en 2026 para ayudar a encontrar el mejor sitio donde ver tu partido y disfrutar del deporte en buena compañía.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>

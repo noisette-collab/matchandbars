@@ -1,11 +1,14 @@
-# Every morning: reads the TV schedules that bars publish on their websites (data/bar-sources.json),
-# confirms in data/bars.json the matches that are in data/fixtures.json, runs the pipeline (every day, so the
+# Twice a day: reads the TV schedules that bars publish on their websites (data/bar-sources.json),
+# confirms in data/bars.json the matches that are in data/fixtures.json, runs the pipeline (every time, so the
 # dated coverage counter stays current) and publishes (push to main → Vercel). It only adds confirmations; see tools/bar_schedules.py.
 name: Bar schedules
 
 on:
   schedule:
-    - cron: "30 6 * * *"   # 07:30 in Madrid in winter, 08:30 in summer
+    # Two passes: GitHub starts scheduled jobs late (7 to 11 hours, December 2026), so the first one is
+    # set just after midnight UTC to be done before the midday matches.
+    - cron: "17 0 * * *"
+    - cron: "30 6 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -40,7 +43,7 @@ jobs:
 
       - name: Pipeline and publish
         run: |
-          # Runs every day, also without new confirmations: the coverage counter (#mab-stats, llms.txt) carries
+          # Runs every time, also without new confirmations: the coverage counter (#mab-stats, llms.txt) carries
           # the date and the current round, and the big-match pages of the next days are created and retired.
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             echo "Dry run: nothing published."
