@@ -112,7 +112,8 @@
     "Barcelona": "barca", "Atlético Madrid": "atletico", "Real Madrid": "realmadrid", "Boca Juniors": "boca",
     "River Plate": "river", "Liverpool": "liverpool", "Manchester United": "manutd", "Bayern": "bayern",
     "Arsenal": "arsenal", "Everton": "everton", "Manchester City": "manchester-city",
-    "Chelsea": "chelsea", "Tottenham": "tottenham", "Leeds United": "leeds", "San Francisco 49ers": "49ers"
+    "Chelsea": "chelsea", "Tottenham": "tottenham", "Leeds United": "leeds", "San Francisco 49ers": "49ers",
+    "Newcastle": "newcastle"
   };
 
   function esc(s) {
