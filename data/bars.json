@@ -37912,14 +37912,14 @@
   },
   {
     "id": "dnb-east-honolulu-1450-ala-moana-boulevard",
-    "name": "Dave & Buster's East Honolulu",
-    "city": "East Honolulu",
+    "name": "Dave & Buster's Honolulu",
+    "city": "Honolulu",
     "zone": "Ala Moana",
-    "address": "1450 Ala Moana Boulevard, East Honolulu, HI 96814",
+    "address": "1450 Ala Moana Boulevard, Honolulu, HI 96814",
     "sports": ["nfl", "nba", "ufc"],
     "lat": 21.29215,
     "lng": -157.84593,
-    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1450+Ala+Moana+Boulevard,+East+Honolulu,+HI+96814",
+    "maps": "https://maps.google.com/?q=Dave+%26+Buster's+1450+Ala+Moana+Boulevard,+Honolulu,+HI+96814",
     "web": "https://www.daveandbusters.com/us/en/watch",
     "tags": ["nfl", "nba", "ufc", "sports bar"],
     "bestFor": "NFL, college football, NBA and UFC",
@@ -103014,6 +103014,2747 @@
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-pitch-sports-bar",
+    "name": "Pitch Sports Bar",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "685 Auahi Street, Suite 216/217, Honolulu, HI 96813",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.29769,
+    "lng": -157.86045,
+    "maps": "https://maps.google.com/?q=Pitch+Sports+Bar+685+Auahi+Street,+Suite+216%2F217,+Honolulu,+HI+96813",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-tjs-sports-bar-and-grill",
+    "name": "TJ's Sports Bar & Grill",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "600 Kapiolani Boulevard, Honolulu, HI 96813",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.30322,
+    "lng": -157.855,
+    "maps": "https://maps.google.com/?q=TJ%27s+Sports+Bar+%26+Grill+600+Kapiolani+Boulevard,+Honolulu,+HI+96813",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-champs-sports-bar",
+    "name": "Champs Sports Bar",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "3457 Waialae Avenue, Honolulu, HI 96816",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.2839,
+    "lng": -157.80201,
+    "maps": "https://maps.google.com/?q=Champs+Sports+Bar+3457+Waialae+Avenue,+Honolulu,+HI+96816",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-rb-sports-bar-and-grill",
+    "name": "RB Sports Bar & Grill",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "1019 University Avenue, Suite 1A, Honolulu, HI 96826",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.29245,
+    "lng": -157.82138,
+    "maps": "https://maps.google.com/?q=RB+Sports+Bar+%26+Grill+1019+University+Avenue,+Suite+1A,+Honolulu,+HI+96826",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-skybox-taphouse",
+    "name": "Skybox Taphouse",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "2330 Kalakaua Avenue, Honolulu, HI 96815",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.27804,
+    "lng": -157.82696,
+    "maps": "https://maps.google.com/?q=Skybox+Taphouse+2330+Kalakaua+Avenue,+Honolulu,+HI+96815",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-rivals-sports-lounge",
+    "name": "Rivals Sports Lounge",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "2211 Kuhio Avenue, Unit 206, Honolulu, HI 96815",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.28086,
+    "lng": -157.82834,
+    "maps": "https://maps.google.com/?q=Rivals+Sports+Lounge+2211+Kuhio+Avenue,+Unit+206,+Honolulu,+HI+96815",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-yard-house",
+    "name": "Yard House",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "226 Lewers Street, Honolulu, HI 96815",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.27896,
+    "lng": -157.83138,
+    "maps": "https://maps.google.com/?q=Yard+House+226+Lewers+Street,+Honolulu,+HI+96815",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-tropics-ale-house",
+    "name": "Tropics Ale House",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "1778 Ala Moana Boulevard, Honolulu, HI 96815",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.28539,
+    "lng": -157.83808,
+    "maps": "https://maps.google.com/?q=Tropics+Ale+House+1778+Ala+Moana+Boulevard,+Honolulu,+HI+96815",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-giovanni-pastrami",
+    "name": "Giovanni Pastrami",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "227 Lewers Street, Honolulu, HI 96815",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.2791,
+    "lng": -157.83072,
+    "maps": "https://maps.google.com/?q=Giovanni+Pastrami+227+Lewers+Street,+Honolulu,+HI+96815",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-hard-rock-cafe-honolulu",
+    "name": "Hard Rock Cafe Honolulu",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "280 Beach Walk, Honolulu, HI 96815",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.28092,
+    "lng": -157.8308,
+    "maps": "https://maps.google.com/?q=Hard+Rock+Cafe+Honolulu+280+Beach+Walk,+Honolulu,+HI+96815",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-lulus-waikiki",
+    "name": "LuLu's Waikiki",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "2586 Kalakaua Avenue, Honolulu, HI 96815",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.27179,
+    "lng": -157.82267,
+    "maps": "https://maps.google.com/?q=LuLu%27s+Waikiki+2586+Kalakaua+Avenue,+Honolulu,+HI+96815",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-j-dolans",
+    "name": "J. Dolan's",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "1147 Bethel Street, Honolulu, HI 96813",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 21.31103,
+    "lng": -157.86056,
+    "maps": "https://maps.google.com/?q=J.+Dolan%27s+1147+Bethel+Street,+Honolulu,+HI+96813",
+    "tags": [
+      "football",
+      "nfl",
+      "irish pub"
+    ],
+    "bestFor": "football and NFL",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-murphys-bar-and-grill",
+    "name": "Murphy's Bar & Grill",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "2 Merchant Street, Honolulu, HI 96813",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 21.31017,
+    "lng": -157.86352,
+    "maps": "https://maps.google.com/?q=Murphy%27s+Bar+%26+Grill+2+Merchant+Street,+Honolulu,+HI+96813",
+    "tags": [
+      "football",
+      "nfl",
+      "irish pub"
+    ],
+    "bestFor": "football and NFL",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-kelley-oneils",
+    "name": "Kelley O'Neil's",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "311 Lewers Street, Honolulu, HI 96815",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 21.28028,
+    "lng": -157.82944,
+    "maps": "https://maps.google.com/?q=Kelley+O%27Neil%27s+311+Lewers+Street,+Honolulu,+HI+96815",
+    "tags": [
+      "football",
+      "nfl",
+      "irish pub"
+    ],
+    "bestFor": "football and NFL",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-anyplace-cocktail-lounge",
+    "name": "Anyplace Cocktail Lounge",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "2065 S King Street, Suite 101, Honolulu, HI 96826",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.29454,
+    "lng": -157.82945,
+    "maps": "https://maps.google.com/?q=Anyplace+Cocktail+Lounge+2065+S+King+Street,+Suite+101,+Honolulu,+HI+96826",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-bar-elixrs",
+    "name": "Bar Elixrs",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "1153 Bethel Street, Honolulu, HI 96813",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.31111,
+    "lng": -157.86049,
+    "maps": "https://maps.google.com/?q=Bar+Elixrs+1153+Bethel+Street,+Honolulu,+HI+96813",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-hush-bar-and-grill",
+    "name": "Hush Bar & Grill",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "747 Queen Street, Honolulu, HI 96813",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.29996,
+    "lng": -157.85642,
+    "maps": "https://maps.google.com/?q=Hush+Bar+%26+Grill+747+Queen+Street,+Honolulu,+HI+96813",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-home-bar-and-grill",
+    "name": "Home Bar & Grill",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "1683 Kalakaua Avenue, Honolulu, HI 96826",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.29232,
+    "lng": -157.83664,
+    "maps": "https://maps.google.com/?q=Home+Bar+%26+Grill+1683+Kalakaua+Avenue,+Honolulu,+HI+96826",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-underdogs-sports-bar-and-grill",
+    "name": "Underdogs Sports Bar & Grill",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "508 Waiakamilo Road, Honolulu, HI 96817",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.32319,
+    "lng": -157.87713,
+    "maps": "https://maps.google.com/?q=Underdogs+Sports+Bar+%26+Grill+508+Waiakamilo+Road,+Honolulu,+HI+96817",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-2012-sports-bar-and-cafe",
+    "name": "2012 Sports Bar & Cafe",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "2012 S Beretania Street, Honolulu, HI 96826",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.29658,
+    "lng": -157.82926,
+    "maps": "https://maps.google.com/?q=2012+Sports+Bar+%26+Cafe+2012+S+Beretania+Street,+Honolulu,+HI+96826",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-on-stage-drinks-and-grinds",
+    "name": "On Stage Drinks & Grinds",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "802 Kapahulu Avenue, Honolulu, HI 96816",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.28197,
+    "lng": -157.81421,
+    "maps": "https://maps.google.com/?q=On+Stage+Drinks+%26+Grinds+802+Kapahulu+Avenue,+Honolulu,+HI+96816",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-hawaiian-brians",
+    "name": "Hawaiian Brian's",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "1680 Kapiolani Boulevard, Honolulu, HI 96814",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.29147,
+    "lng": -157.83816,
+    "maps": "https://maps.google.com/?q=Hawaiian+Brian%27s+1680+Kapiolani+Boulevard,+Honolulu,+HI+96814",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-side-street-inn",
+    "name": "Side Street Inn",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "614 Kapahulu Avenue, Honolulu, HI 96815",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.27883,
+    "lng": -157.81417,
+    "maps": "https://maps.google.com/?q=Side+Street+Inn+614+Kapahulu+Avenue,+Honolulu,+HI+96815",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-lucky-strike",
+    "name": "Lucky Strike",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "1450 Ala Moana Boulevard, Honolulu, HI 96814",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.29037,
+    "lng": -157.84375,
+    "maps": "https://maps.google.com/?q=Lucky+Strike+1450+Ala+Moana+Boulevard,+Honolulu,+HI+96814",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honolulu-8-fat-fat-8-bar",
+    "name": "8 Fat Fat 8 Bar",
+    "city": "Honolulu",
+    "zone": "Honolulu",
+    "address": "1327 S Beretania Street, Honolulu, HI 96814",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.30041,
+    "lng": -157.8406,
+    "maps": "https://maps.google.com/?q=8+Fat+Fat+8+Bar+1327+S+Beretania+Street,+Honolulu,+HI+96814",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "aiea-chez-sports-bar-and-grill",
+    "name": "Chez Sports Bar & Grill",
+    "city": "Aiea",
+    "zone": "Aiea",
+    "address": "98-150 Kaonohi Street, Unit C226, Aiea, HI 96701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.38447,
+    "lng": -157.94561,
+    "maps": "https://maps.google.com/?q=Chez+Sports+Bar+%26+Grill+98-150+Kaonohi+Street,+Unit+C226,+Aiea,+HI+96701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "aiea-aiea-bowl",
+    "name": "Aiea Bowl",
+    "city": "Aiea",
+    "zone": "Aiea",
+    "address": "99-115 Aiea Heights Drive, Aiea, HI 96701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.37907,
+    "lng": -157.92958,
+    "maps": "https://maps.google.com/?q=Aiea+Bowl+99-115+Aiea+Heights+Drive,+Aiea,+HI+96701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "aiea-dixie-grill",
+    "name": "Dixie Grill",
+    "city": "Aiea",
+    "zone": "Aiea",
+    "address": "99-016 Kamehameha Highway, Aiea, HI 96701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.37821,
+    "lng": -157.93525,
+    "maps": "https://maps.google.com/?q=Dixie+Grill+99-016+Kamehameha+Highway,+Aiea,+HI+96701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "aiea-whiskey-dix-saloon",
+    "name": "Whiskey Dix Saloon",
+    "city": "Aiea",
+    "zone": "Aiea",
+    "address": "99-016 Kamehameha Highway, Aiea, HI 96701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.37823,
+    "lng": -157.93524,
+    "maps": "https://maps.google.com/?q=Whiskey+Dix+Saloon+99-016+Kamehameha+Highway,+Aiea,+HI+96701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "pearl-city-leeward-bowl",
+    "name": "Leeward Bowl",
+    "city": "Pearl City",
+    "zone": "Pearl City",
+    "address": "850 Kamehameha Highway, Pearl City, HI 96782",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.39428,
+    "lng": -157.96767,
+    "maps": "https://maps.google.com/?q=Leeward+Bowl+850+Kamehameha+Highway,+Pearl+City,+HI+96782",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "aiea-beer-lab",
+    "name": "Beer Lab",
+    "city": "Aiea",
+    "zone": "Aiea",
+    "address": "98-1005 Moanalua Road, Aiea, HI 96701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.38516,
+    "lng": -157.94116,
+    "maps": "https://maps.google.com/?q=Beer+Lab+98-1005+Moanalua+Road,+Aiea,+HI+96701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kailua-the-shack",
+    "name": "The Shack",
+    "city": "Kailua",
+    "zone": "Kailua",
+    "address": "1051 Keolu Drive, Kailua, HI 96734",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.3781,
+    "lng": -157.7284,
+    "maps": "https://maps.google.com/?q=The+Shack+1051+Keolu+Drive,+Kailua,+HI+96734",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kailua-kailua-town-pub-and-grill",
+    "name": "Kailua Town Pub & Grill",
+    "city": "Kailua",
+    "zone": "Kailua",
+    "address": "26 Hoolai Street, Suite 1100, Kailua, HI 96734",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.3947,
+    "lng": -157.74437,
+    "maps": "https://maps.google.com/?q=Kailua+Town+Pub+%26+Grill+26+Hoolai+Street,+Suite+1100,+Kailua,+HI+96734",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kailua-maui-brewing-company",
+    "name": "Maui Brewing Company",
+    "city": "Kailua",
+    "zone": "Kailua",
+    "address": "573 Kailua Road, Kailua, HI 96734",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.39359,
+    "lng": -157.74108,
+    "maps": "https://maps.google.com/?q=Maui+Brewing+Company+573+Kailua+Road,+Kailua,+HI+96734",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mililani-the-shack-mililani",
+    "name": "The Shack Mililani",
+    "city": "Mililani",
+    "zone": "Mililani",
+    "address": "95-221 Kipapa Drive, Mililani, HI 96789",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.45723,
+    "lng": -158.01545,
+    "maps": "https://maps.google.com/?q=The+Shack+Mililani+95-221+Kipapa+Drive,+Mililani,+HI+96789",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "pearl-city-buffalo-wild-wings",
+    "name": "Buffalo Wild Wings",
+    "city": "Pearl City",
+    "zone": "Pearl City",
+    "address": "1000 Kamehameha Highway, Pearl City, HI 96782",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.39619,
+    "lng": -157.976,
+    "maps": "https://maps.google.com/?q=Buffalo+Wild+Wings+1000+Kamehameha+Highway,+Pearl+City,+HI+96782",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "ewa-beach-buffalo-wild-wings",
+    "name": "Buffalo Wild Wings",
+    "city": "Ewa Beach",
+    "zone": "Ewa Beach",
+    "address": "91-1061 Keaunui Drive, Ewa Beach, HI 96706",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.32812,
+    "lng": -158.02053,
+    "maps": "https://maps.google.com/?q=Buffalo+Wild+Wings+91-1061+Keaunui+Drive,+Ewa+Beach,+HI+96706",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kaneohe-buffalo-wild-wings",
+    "name": "Buffalo Wild Wings",
+    "city": "Kaneohe",
+    "zone": "Kaneohe",
+    "address": "46-056 Kamehameha Highway, Kaneohe, HI 96744",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.41975,
+    "lng": -157.80528,
+    "maps": "https://maps.google.com/?q=Buffalo+Wild+Wings+46-056+Kamehameha+Highway,+Kaneohe,+HI+96744",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hilo-cronies-bar-and-grill",
+    "name": "Cronies Bar & Grill",
+    "city": "Hilo",
+    "zone": "Hilo",
+    "address": "11 Waianuenue Avenue, Hilo, HI 96720",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.7264,
+    "lng": -155.08685,
+    "maps": "https://maps.google.com/?q=Cronies+Bar+%26+Grill+11+Waianuenue+Avenue,+Hilo,+HI+96720",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hilo-hale-inu-sports-bar",
+    "name": "Hale Inu Sports Bar",
+    "city": "Hilo",
+    "zone": "Hilo",
+    "address": "399 Hualani Street, Suite 17A, Hilo, HI 96720",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.71406,
+    "lng": -155.06874,
+    "maps": "https://maps.google.com/?q=Hale+Inu+Sports+Bar+399+Hualani+Street,+Suite+17A,+Hilo,+HI+96720",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "hilo-coquis-hideaway-restaurant-and-sports-bar",
+    "name": "Coqui's Hideaway Restaurant & Sports Bar",
+    "city": "Hilo",
+    "zone": "Hilo",
+    "address": "1550 Kamehameha Avenue, Hilo, HI 96720",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.72249,
+    "lng": -155.06667,
+    "maps": "https://maps.google.com/?q=Coqui%27s+Hideaway+Restaurant+%26+Sports+Bar+1550+Kamehameha+Avenue,+Hilo,+HI+96720",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hilo-layover-lounge",
+    "name": "Layover Lounge",
+    "city": "Hilo",
+    "zone": "Hilo",
+    "address": "88 Kanoelehua Avenue, Hilo, HI 96720",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.72159,
+    "lng": -155.06454,
+    "maps": "https://maps.google.com/?q=Layover+Lounge+88+Kanoelehua+Avenue,+Hilo,+HI+96720",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "hilo-ola-brew",
+    "name": "Ola Brew",
+    "city": "Hilo",
+    "zone": "Hilo",
+    "address": "1177 Kilauea Avenue, Hilo, HI 96720",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.71161,
+    "lng": -155.07672,
+    "maps": "https://maps.google.com/?q=Ola+Brew+1177+Kilauea+Avenue,+Hilo,+HI+96720",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kailua-kona-mad-marlin-sports-bar",
+    "name": "Mad Marlin Sports Bar",
+    "city": "Kailua-Kona",
+    "zone": "Kailua-Kona",
+    "address": "74-5484 Kaiwi Street, Kailua-Kona, HI 96740",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.64526,
+    "lng": -156.00117,
+    "maps": "https://maps.google.com/?q=Mad+Marlin+Sports+Bar+74-5484+Kaiwi+Street,+Kailua-Kona,+HI+96740",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kailua-kona-lavernes-sports-bar",
+    "name": "Laverne's Sports Bar",
+    "city": "Kailua-Kona",
+    "zone": "Kailua-Kona",
+    "address": "75-5819 Alii Drive, Kailua-Kona, HI 96740",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.63251,
+    "lng": -155.9891,
+    "maps": "https://maps.google.com/?q=Laverne%27s+Sports+Bar+75-5819+Alii+Drive,+Kailua-Kona,+HI+96740",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kailua-kona-oceans-sports-bar-and-grill",
+    "name": "Oceans Sports Bar & Grill",
+    "city": "Kailua-Kona",
+    "zone": "Kailua-Kona",
+    "address": "75-5811 Alii Drive, Kailua-Kona, HI 96740",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.63431,
+    "lng": -155.98977,
+    "maps": "https://maps.google.com/?q=Oceans+Sports+Bar+%26+Grill+75-5811+Alii+Drive,+Kailua-Kona,+HI+96740",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kailua-kona-quinns-almost-by-the-sea",
+    "name": "Quinn's Almost by the Sea",
+    "city": "Kailua-Kona",
+    "zone": "Kailua-Kona",
+    "address": "75-5655 Palani Road, Kailua-Kona, HI 96740",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.64108,
+    "lng": -155.99663,
+    "maps": "https://maps.google.com/?q=Quinn%27s+Almost+by+the+Sea+75-5655+Palani+Road,+Kailua-Kona,+HI+96740",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kailua-kona-dolphin-spit-saloon",
+    "name": "Dolphin Spit Saloon",
+    "city": "Kailua-Kona",
+    "zone": "Kailua-Kona",
+    "address": "75-5629 Kuakini Highway, Kailua-Kona, HI 96740",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.64273,
+    "lng": -155.99657,
+    "maps": "https://maps.google.com/?q=Dolphin+Spit+Saloon+75-5629+Kuakini+Highway,+Kailua-Kona,+HI+96740",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kealakekua-korner-pocket-sports-bar-and-grill",
+    "name": "Korner Pocket Sports Bar & Grill",
+    "city": "Kealakekua",
+    "zone": "Kealakekua",
+    "address": "81-970 Halekii Street, Kealakekua, HI 96750",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.51846,
+    "lng": -155.92231,
+    "maps": "https://maps.google.com/?q=Korner+Pocket+Sports+Bar+%26+Grill+81-970+Halekii+Street,+Kealakekua,+HI+96750",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "honokaa-hamakua-sports-bar",
+    "name": "Hamakua Sports Bar",
+    "city": "Honokaa",
+    "zone": "Honokaa",
+    "address": "45-3490 Mamane Street, Suite G, Honokaa, HI 96727",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.07831,
+    "lng": -155.46584,
+    "maps": "https://maps.google.com/?q=Hamakua+Sports+Bar+45-3490+Mamane+Street,+Suite+G,+Honokaa,+HI+96727",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "waikoloa-banjys-paradise-bar-and-grill",
+    "name": "Banjy's Paradise Bar & Grill",
+    "city": "Waikoloa",
+    "zone": "Waikoloa",
+    "address": "68-1792 Melia Street, Waikoloa, HI 96738",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 19.92818,
+    "lng": -155.79438,
+    "maps": "https://maps.google.com/?q=Banjy%27s+Paradise+Bar+%26+Grill+68-1792+Melia+Street,+Waikoloa,+HI+96738",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kihei-diamonds-bar-and-grill",
+    "name": "Diamonds Bar & Grill",
+    "city": "Kihei",
+    "zone": "Kihei",
+    "address": "1279 S Kihei Road, Suite 314, Kihei, HI 96753",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.75008,
+    "lng": -156.45553,
+    "maps": "https://maps.google.com/?q=Diamonds+Bar+%26+Grill+1279+S+Kihei+Road,+Suite+314,+Kihei,+HI+96753",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kihei-moose-mcgillycuddys",
+    "name": "Moose McGillycuddy's",
+    "city": "Kihei",
+    "zone": "Kihei",
+    "address": "2511 S Kihei Road, Kihei, HI 96753",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.71702,
+    "lng": -156.44604,
+    "maps": "https://maps.google.com/?q=Moose+McGillycuddy%27s+2511+S+Kihei+Road,+Kihei,+HI+96753",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kihei-hauis-lifes-a-beach",
+    "name": "Haui's Life's A Beach",
+    "city": "Kihei",
+    "zone": "Kihei",
+    "address": "1913 S Kihei Road, Kihei, HI 96753",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.73209,
+    "lng": -156.45204,
+    "maps": "https://maps.google.com/?q=Haui%27s+Life%27s+A+Beach+1913+S+Kihei+Road,+Kihei,+HI+96753",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kihei-kahales-mauis-local-dive-bar",
+    "name": "Kahale's Maui's Local Dive Bar",
+    "city": "Kihei",
+    "zone": "Kihei",
+    "address": "36 Keala Place, Kihei, HI 96753",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.73257,
+    "lng": -156.45134,
+    "maps": "https://maps.google.com/?q=Kahale%27s+Maui%27s+Local+Dive+Bar+36+Keala+Place,+Kihei,+HI+96753",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kihei-the-pint-and-cork",
+    "name": "The Pint & Cork",
+    "city": "Kihei",
+    "zone": "Kihei",
+    "address": "3750 Wailea Alanui Drive, Kihei, HI 96753",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.68667,
+    "lng": -156.44058,
+    "maps": "https://maps.google.com/?q=The+Pint+%26+Cork+3750+Wailea+Alanui+Drive,+Kihei,+HI+96753",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kihei-gilligans-bar-and-grill",
+    "name": "Gilligan's Bar & Grill",
+    "city": "Kihei",
+    "zone": "Kihei",
+    "address": "470 Lipoa Parkway, Kihei, HI 96753",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.74793,
+    "lng": -156.44465,
+    "maps": "https://maps.google.com/?q=Gilligan%27s+Bar+%26+Grill+470+Lipoa+Parkway,+Kihei,+HI+96753",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kahului-kahului-ale-house",
+    "name": "Kahului Ale House",
+    "city": "Kahului",
+    "zone": "Kahului",
+    "address": "355 E Kamehameha Avenue, Kahului, HI 96732",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.89052,
+    "lng": -156.46251,
+    "maps": "https://maps.google.com/?q=Kahului+Ale+House+355+E+Kamehameha+Avenue,+Kahului,+HI+96732",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kahului-kohos-grill-and-bar",
+    "name": "Koho's Grill & Bar",
+    "city": "Kahului",
+    "zone": "Kahului",
+    "address": "275 W Kaahumanu Avenue, Kahului, HI 96732",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.88866,
+    "lng": -156.4772,
+    "maps": "https://maps.google.com/?q=Koho%27s+Grill+%26+Bar+275+W+Kaahumanu+Avenue,+Kahului,+HI+96732",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kahului-hang-loose-lounge",
+    "name": "Hang Loose Lounge",
+    "city": "Kahului",
+    "zone": "Kahului",
+    "address": "333 Dairy Road, Suite 105, Kahului, HI 96732",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.88358,
+    "lng": -156.45471,
+    "maps": "https://maps.google.com/?q=Hang+Loose+Lounge+333+Dairy+Road,+Suite+105,+Kahului,+HI+96732",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lahaina-happy-fish",
+    "name": "Happy Fish",
+    "city": "Lahaina",
+    "zone": "Lahaina",
+    "address": "2580 Kekaa Drive, Unit C1/C2, Lahaina, HI 96761",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.92618,
+    "lng": -156.69049,
+    "maps": "https://maps.google.com/?q=Happy+Fish+2580+Kekaa+Drive,+Unit+C1%2FC2,+Lahaina,+HI+96761",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lahaina-dollies-pub-and-cafe",
+    "name": "Dollie's Pub & Café",
+    "city": "Lahaina",
+    "zone": "Lahaina",
+    "address": "4310 Lower Honoapiilani Road, Lahaina, HI 96761",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.97058,
+    "lng": -156.67816,
+    "maps": "https://maps.google.com/?q=Dollie%27s+Pub+%26+Caf%C3%A9+4310+Lower+Honoapiilani+Road,+Lahaina,+HI+96761",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lahaina-coco-deck-kitchen-bar",
+    "name": "Coco Deck Kitchen + Bar",
+    "city": "Lahaina",
+    "zone": "Lahaina",
+    "address": "1312 Front Street, Lahaina, HI 96761",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.88767,
+    "lng": -156.6847,
+    "maps": "https://maps.google.com/?q=Coco+Deck+Kitchen+%2B+Bar+1312+Front+Street,+Lahaina,+HI+96761",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "makawao-makawao-public-house",
+    "name": "Makawao Public House",
+    "city": "Makawao",
+    "zone": "Makawao",
+    "address": "3612 Baldwin Avenue, Makawao, HI 96768",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 20.85544,
+    "lng": -156.31159,
+    "maps": "https://maps.google.com/?q=Makawao+Public+House+3612+Baldwin+Avenue,+Makawao,+HI+96768",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lihue-robs-good-times-grill",
+    "name": "Rob's Good Times Grill",
+    "city": "Lihue",
+    "zone": "Lihue",
+    "address": "4303 Rice Street, Lihue, HI 96766",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.97257,
+    "lng": -159.36592,
+    "maps": "https://maps.google.com/?q=Rob%27s+Good+Times+Grill+4303+Rice+Street,+Lihue,+HI+96766",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lihue-the-naughty-rooster-irish-pub",
+    "name": "The Naughty Rooster Irish Pub",
+    "city": "Lihue",
+    "zone": "Lihue",
+    "address": "3416 Rice Street, Unit 306, Lihue, HI 96766",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 21.96153,
+    "lng": -159.35329,
+    "maps": "https://maps.google.com/?q=The+Naughty+Rooster+Irish+Pub+3416+Rice+Street,+Unit+306,+Lihue,+HI+96766",
+    "tags": [
+      "football",
+      "nfl",
+      "irish pub"
+    ],
+    "bestFor": "football and NFL",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lihue-nawiliwili-bar-and-lounge",
+    "name": "Nawiliwili Bar & Lounge",
+    "city": "Lihue",
+    "zone": "Lihue",
+    "address": "3490 Paena Loop, Lihue, HI 96766",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.96125,
+    "lng": -159.35255,
+    "maps": "https://maps.google.com/?q=Nawiliwili+Bar+%26+Lounge+3490+Paena+Loop,+Lihue,+HI+96766",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lihue-troys",
+    "name": "Troy's",
+    "city": "Lihue",
+    "zone": "Lihue",
+    "address": "3-3100 Kuhio Highway, Lihue, HI 96766",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 21.97752,
+    "lng": -159.36852,
+    "maps": "https://maps.google.com/?q=Troy%27s+3-3100+Kuhio+Highway,+Lihue,+HI+96766",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-buffalo-wild-wings",
+    "name": "Buffalo Wild Wings",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "3400 C Street, Anchorage, AK 99503",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.18905,
+    "lng": -149.8873,
+    "maps": "https://maps.google.com/?q=Buffalo+Wild+Wings+3400+C+Street,+Anchorage,+AK+99503",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-907-alehouse-and-grill",
+    "name": "907 Alehouse & Grill",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "8001 Old Seward Highway, Anchorage, AK 99518",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.14825,
+    "lng": -149.86421,
+    "maps": "https://maps.google.com/?q=907+Alehouse+%26+Grill+8001+Old+Seward+Highway,+Anchorage,+AK+99518",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-peanut-farm",
+    "name": "Peanut Farm",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "5227 Old Seward Highway, Anchorage, AK 99518",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.1729,
+    "lng": -149.86739,
+    "maps": "https://maps.google.com/?q=Peanut+Farm+5227+Old+Seward+Highway,+Anchorage,+AK+99518",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-pipers-sports-lounge-and-dining",
+    "name": "Pipers Sports Lounge & Dining",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "3450 Aviation Avenue, Anchorage, AK 99502",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.17566,
+    "lng": -149.94795,
+    "maps": "https://maps.google.com/?q=Pipers+Sports+Lounge+%26+Dining+3450+Aviation+Avenue,+Anchorage,+AK+99502",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-varsity-sports-grill",
+    "name": "Varsity Sports Grill",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "3550 Providence Drive, Anchorage, AK 99508",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.18859,
+    "lng": -149.81418,
+    "maps": "https://maps.google.com/?q=Varsity+Sports+Grill+3550+Providence+Drive,+Anchorage,+AK+99508",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-eddies-sports-bar",
+    "name": "Eddie's Sports Bar",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "6300 Old Seward Highway, Anchorage, AK 99518",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.16329,
+    "lng": -149.86617,
+    "maps": "https://maps.google.com/?q=Eddie%27s+Sports+Bar+6300+Old+Seward+Highway,+Anchorage,+AK+99518",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-the-blue-line-pub-and-cafe",
+    "name": "The Blue Line Pub & Cafe",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "11111 O'Malley Centre Drive, Anchorage, AK 99515",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.11993,
+    "lng": -149.85878,
+    "maps": "https://maps.google.com/?q=The+Blue+Line+Pub+%26+Cafe+11111+O%27Malley+Centre+Drive,+Anchorage,+AK+99515",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-907-alehouse",
+    "name": "907 Alehouse",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "1148 N Muldoon Road, Anchorage, AK 99504",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.23113,
+    "lng": -149.74247,
+    "maps": "https://maps.google.com/?q=907+Alehouse+1148+N+Muldoon+Road,+Anchorage,+AK+99504",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "anchorage-billiard-palace",
+    "name": "Billiard Palace",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "903 W Northern Lights Boulevard, Suite 100, Anchorage, AK 99503",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.19536,
+    "lng": -149.90021,
+    "maps": "https://maps.google.com/?q=Billiard+Palace+903+W+Northern+Lights+Boulevard,+Suite+100,+Anchorage,+AK+99503",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-jjs-lounge",
+    "name": "JJ's Lounge",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "624 Muldoon Road, Anchorage, AK 99504",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.21639,
+    "lng": -149.73364,
+    "maps": "https://maps.google.com/?q=JJ%27s+Lounge+624+Muldoon+Road,+Anchorage,+AK+99504",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-flattop-pizza-and-sports",
+    "name": "Flattop Pizza & Sports",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "600 W 6th Avenue, Anchorage, AK 99501",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.21638,
+    "lng": -149.89368,
+    "maps": "https://maps.google.com/?q=Flattop+Pizza+%26+Sports+600+W+6th+Avenue,+Anchorage,+AK+99501",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-the-whales-tail",
+    "name": "The Whale's Tail",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "939 W 5th Avenue, Anchorage, AK 99501",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.21804,
+    "lng": -149.90069,
+    "maps": "https://maps.google.com/?q=The+Whale%27s+Tail+939+W+5th+Avenue,+Anchorage,+AK+99501",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-the-broken-blender",
+    "name": "The Broken Blender",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "535 W 3rd Avenue, Anchorage, AK 99501",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.21962,
+    "lng": -149.89223,
+    "maps": "https://maps.google.com/?q=The+Broken+Blender+535+W+3rd+Avenue,+Anchorage,+AK+99501",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-pioneer-bar",
+    "name": "Pioneer Bar",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "739 W 4th Avenue, Anchorage, AK 99501",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.21883,
+    "lng": -149.89708,
+    "maps": "https://maps.google.com/?q=Pioneer+Bar+739+W+4th+Avenue,+Anchorage,+AK+99501",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-sewards-folly-bar-and-grill",
+    "name": "Seward's Folly Bar & Grill",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "1811 Abbott Road, Anchorage, AK 99507",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.14061,
+    "lng": -149.84657,
+    "maps": "https://maps.google.com/?q=Seward%27s+Folly+Bar+%26+Grill+1811+Abbott+Road,+Anchorage,+AK+99507",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-bear-paw-bar-and-grill",
+    "name": "Bear Paw Bar & Grill",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "190 W Tudor Road, Anchorage, AK 99503",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.18019,
+    "lng": -149.88519,
+    "maps": "https://maps.google.com/?q=Bear+Paw+Bar+%26+Grill+190+W+Tudor+Road,+Anchorage,+AK+99503",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "anchorage-humpys-great-alaskan-alehouse",
+    "name": "Humpy's Great Alaskan Alehouse",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "610 W 6th Avenue, Anchorage, AK 99501",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.21632,
+    "lng": -149.89413,
+    "maps": "https://maps.google.com/?q=Humpy%27s+Great+Alaskan+Alehouse+610+W+6th+Avenue,+Anchorage,+AK+99501",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fairbanks-oasis-restaurant-and-lounge",
+    "name": "Oasis Restaurant & Lounge",
+    "city": "Fairbanks",
+    "zone": "Fairbanks",
+    "address": "734 University Avenue, Fairbanks, AK 99709",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 64.84774,
+    "lng": -147.81355,
+    "maps": "https://maps.google.com/?q=Oasis+Restaurant+%26+Lounge+734+University+Avenue,+Fairbanks,+AK+99709",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fairbanks-ivory-jacks",
+    "name": "Ivory Jacks",
+    "city": "Fairbanks",
+    "zone": "Fairbanks",
+    "address": "2581 Goldstream Road, Fairbanks, AK 99709",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 64.91324,
+    "lng": -147.90577,
+    "maps": "https://maps.google.com/?q=Ivory+Jacks+2581+Goldstream+Road,+Fairbanks,+AK+99709",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "juneau-mcgivneys-sports-bar-and-grill",
+    "name": "McGivney's Sports Bar & Grill",
+    "city": "Juneau",
+    "zone": "Juneau",
+    "address": "51 Egan Drive, Juneau, AK 99801",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 58.29974,
+    "lng": -134.4102,
+    "maps": "https://maps.google.com/?q=McGivney%27s+Sports+Bar+%26+Grill+51+Egan+Drive,+Juneau,+AK+99801",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "juneau-mcgivneys-sports-bar-and-grill-9105-mendenhall-mall",
+    "name": "McGivney's Sports Bar & Grill",
+    "city": "Juneau",
+    "zone": "Juneau",
+    "address": "9105 Mendenhall Mall Road, Juneau, AK 99801",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 58.37149,
+    "lng": -134.58964,
+    "maps": "https://maps.google.com/?q=McGivney%27s+Sports+Bar+%26+Grill+9105+Mendenhall+Mall+Road,+Juneau,+AK+99801",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "juneau-squirez-bar",
+    "name": "Squirez Bar",
+    "city": "Juneau",
+    "zone": "Juneau",
+    "address": "11806 Glacier Highway, Suite 1J, Juneau, AK 99801",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 58.38755,
+    "lng": -134.64838,
+    "maps": "https://maps.google.com/?q=Squirez+Bar+11806+Glacier+Highway,+Suite+1J,+Juneau,+AK+99801",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "juneau-imperial-billiard-and-bar",
+    "name": "Imperial Billiard & Bar",
+    "city": "Juneau",
+    "zone": "Juneau",
+    "address": "241 Front Street, Juneau, AK 99801",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 58.30046,
+    "lng": -134.40608,
+    "maps": "https://maps.google.com/?q=Imperial+Billiard+%26+Bar+241+Front+Street,+Juneau,+AK+99801",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kenai-back-door-sports-bar",
+    "name": "Back Door Sports Bar",
+    "city": "Kenai",
+    "zone": "Kenai",
+    "address": "47 Spur View Drive, Kenai, AK 99611",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 60.55588,
+    "lng": -151.24409,
+    "maps": "https://maps.google.com/?q=Back+Door+Sports+Bar+47+Spur+View+Drive,+Kenai,+AK+99611",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "kenai-white-moose",
+    "name": "White Moose",
+    "city": "Kenai",
+    "zone": "Kenai",
+    "address": "815 Frontage Road, Kenai, AK 99611",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 60.55426,
+    "lng": -151.25636,
+    "maps": "https://maps.google.com/?q=White+Moose+815+Frontage+Road,+Kenai,+AK+99611",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "soldotna-buckets-sports-grill",
+    "name": "Buckets Sports Grill",
+    "city": "Soldotna",
+    "zone": "Soldotna",
+    "address": "43960 Sterling Highway, Soldotna, AK 99669",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 60.48752,
+    "lng": -151.05685,
+    "maps": "https://maps.google.com/?q=Buckets+Sports+Grill+43960+Sterling+Highway,+Soldotna,+AK+99669",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "soldotna-duck-inn",
+    "name": "Duck Inn",
+    "city": "Soldotna",
+    "zone": "Soldotna",
+    "address": "43187 Kalifornsky Beach Road, Soldotna, AK 99669",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 60.49477,
+    "lng": -151.1601,
+    "maps": "https://maps.google.com/?q=Duck+Inn+43187+Kalifornsky+Beach+Road,+Soldotna,+AK+99669",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "soldotna-the-catch-restaurant-and-bar",
+    "name": "The Catch Restaurant & Bar",
+    "city": "Soldotna",
+    "zone": "Soldotna",
+    "address": "44715 Sterling Highway, Soldotna, AK 99669",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 60.48281,
+    "lng": -151.07018,
+    "maps": "https://maps.google.com/?q=The+Catch+Restaurant+%26+Bar+44715+Sterling+Highway,+Soldotna,+AK+99669",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "wasilla-the-grill",
+    "name": "The Grill",
+    "city": "Wasilla",
+    "zone": "Wasilla",
+    "address": "2900 E Parks Highway, Wasilla, AK 99654",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.57085,
+    "lng": -149.37671,
+    "maps": "https://maps.google.com/?q=The+Grill+2900+E+Parks+Highway,+Wasilla,+AK+99654",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "wasilla-tailgaters-sports-bar-and-grill",
+    "name": "Tailgaters Sports Bar & Grill",
+    "city": "Wasilla",
+    "zone": "Wasilla",
+    "address": "161 W Parks Highway, Wasilla, AK 99654",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.58188,
+    "lng": -149.45292,
+    "maps": "https://maps.google.com/?q=Tailgaters+Sports+Bar+%26+Grill+161+W+Parks+Highway,+Wasilla,+AK+99654",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "wasilla-locals-pub-and-pizzeria",
+    "name": "Locals Pub & Pizzeria",
+    "city": "Wasilla",
+    "zone": "Wasilla",
+    "address": "3100 E Parks Highway, Wasilla, AK 99654",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.57076,
+    "lng": -149.37369,
+    "maps": "https://maps.google.com/?q=Locals+Pub+%26+Pizzeria+3100+E+Parks+Highway,+Wasilla,+AK+99654",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "palmer-palmer-alehouse",
+    "name": "Palmer Alehouse",
+    "city": "Palmer",
+    "zone": "Palmer",
+    "address": "320 E Dahlia Avenue, Palmer, AK 99645",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.59997,
+    "lng": -149.11001,
+    "maps": "https://maps.google.com/?q=Palmer+Alehouse+320+E+Dahlia+Avenue,+Palmer,+AK+99645",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "palmer-the-palmer-bar-and-grill",
+    "name": "The Palmer Bar and Grill",
+    "city": "Palmer",
+    "zone": "Palmer",
+    "address": "828 S Colony Way, Palmer, AK 99645",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.59887,
+    "lng": -149.11534,
+    "maps": "https://maps.google.com/?q=The+Palmer+Bar+and+Grill+828+S+Colony+Way,+Palmer,+AK+99645",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "palmer-fishhook-bar-and-grill",
+    "name": "Fishhook Bar & Grill",
+    "city": "Palmer",
+    "zone": "Palmer",
+    "address": "9291 N Palmer-Fishhook Road, Palmer, AK 99645",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.68892,
+    "lng": -149.24143,
+    "maps": "https://maps.google.com/?q=Fishhook+Bar+%26+Grill+9291+N+Palmer-Fishhook+Road,+Palmer,+AK+99645",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "girdwood-aurora-bar-and-grill",
+    "name": "Aurora Bar & Grill",
+    "city": "Girdwood",
+    "zone": "Girdwood",
+    "address": "1000 Arlberg Avenue, Girdwood, AK 99587",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 60.97027,
+    "lng": -149.09866,
+    "maps": "https://maps.google.com/?q=Aurora+Bar+%26+Grill+1000+Arlberg+Avenue,+Girdwood,+AK+99587",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "ketchikan-fat-stans-sports-bar-and-pizzeria",
+    "name": "Fat Stan's Sports Bar & Pizzeria",
+    "city": "Ketchikan",
+    "zone": "Ketchikan",
+    "address": "330 Spruce Mill Way, Ketchikan, AK 99901",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 55.33986,
+    "lng": -131.64465,
+    "maps": "https://maps.google.com/?q=Fat+Stan%27s+Sports+Bar+%26+Pizzeria+330+Spruce+Mill+Way,+Ketchikan,+AK+99901",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "ketchikan-my-office",
+    "name": "My Office",
+    "city": "Ketchikan",
+    "zone": "Ketchikan",
+    "address": "2050 Sea Level Drive, Ketchikan, AK 99901",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 55.34854,
+    "lng": -131.67108,
+    "maps": "https://maps.google.com/?q=My+Office+2050+Sea+Level+Drive,+Ketchikan,+AK+99901",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "ketchikan-asylum",
+    "name": "Asylum",
+    "city": "Ketchikan",
+    "zone": "Ketchikan",
+    "address": "522 Water Street, Ketchikan, AK 99901",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 55.3436,
+    "lng": -131.65062,
+    "maps": "https://maps.google.com/?q=Asylum+522+Water+Street,+Ketchikan,+AK+99901",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sitka-ernies-old-time-saloon",
+    "name": "Ernie's Old Time Saloon",
+    "city": "Sitka",
+    "zone": "Sitka",
+    "address": "130 Lincoln Street, Sitka, AK 99835",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 57.04949,
+    "lng": -135.33721,
+    "maps": "https://maps.google.com/?q=Ernie%27s+Old+Time+Saloon+130+Lincoln+Street,+Sitka,+AK+99835",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sitka-bayview-pub",
+    "name": "Bayview Pub",
+    "city": "Sitka",
+    "zone": "Sitka",
+    "address": "407 Lincoln Street, Sitka, AK 99835",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 57.05129,
+    "lng": -135.33222,
+    "maps": "https://maps.google.com/?q=Bayview+Pub+407+Lincoln+Street,+Sitka,+AK+99835",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "unalaska-harbor-view-bar-and-grill",
+    "name": "Harbor View Bar & Grill",
+    "city": "Unalaska",
+    "zone": "Unalaska",
+    "address": "188 Gilman Way, Unalaska, AK 99692",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 53.87841,
+    "lng": -166.55492,
+    "maps": "https://maps.google.com/?q=Harbor+View+Bar+%26+Grill+188+Gilman+Way,+Unalaska,+AK+99692",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fairbanks-tonys-sports-bar",
+    "name": "Tony's Sports Bar",
+    "city": "Fairbanks",
+    "zone": "Fairbanks",
+    "address": "537 Gaffney Road, Fairbanks, AK 99701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 64.83688,
+    "lng": -147.7176,
+    "maps": "https://maps.google.com/?q=Tony%27s+Sports+Bar+537+Gaffney+Road,+Fairbanks,+AK+99701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fairbanks-club-soda",
+    "name": "Club Soda",
+    "city": "Fairbanks",
+    "zone": "Fairbanks",
+    "address": "1855 Van Horn Road, Fairbanks, AK 99701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 64.81288,
+    "lng": -147.75273,
+    "maps": "https://maps.google.com/?q=Club+Soda+1855+Van+Horn+Road,+Fairbanks,+AK+99701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fairbanks-the-banks-alehouse",
+    "name": "The Banks Alehouse",
+    "city": "Fairbanks",
+    "zone": "Fairbanks",
+    "address": "1243 Old Steese Highway, Fairbanks, AK 99701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 64.85446,
+    "lng": -147.68461,
+    "maps": "https://maps.google.com/?q=The+Banks+Alehouse+1243+Old+Steese+Highway,+Fairbanks,+AK+99701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fairbanks-friar-tucks-hoagie-house",
+    "name": "Friar Tuck's Hoagie House",
+    "city": "Fairbanks",
+    "zone": "Fairbanks",
+    "address": "427 Merhar Avenue, Fairbanks, AK 99701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 64.85811,
+    "lng": -147.70143,
+    "maps": "https://maps.google.com/?q=Friar+Tuck%27s+Hoagie+House+427+Merhar+Avenue,+Fairbanks,+AK+99701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fairbanks-red-fox-bar-and-grill",
+    "name": "Red Fox Bar & Grill",
+    "city": "Fairbanks",
+    "zone": "Fairbanks",
+    "address": "398 Old Chena Pump Road, Fairbanks, AK 99709",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 64.84839,
+    "lng": -147.86681,
+    "maps": "https://maps.google.com/?q=Red+Fox+Bar+%26+Grill+398+Old+Chena+Pump+Road,+Fairbanks,+AK+99709",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fairbanks-lavelles-taphouse",
+    "name": "Lavelle's Taphouse",
+    "city": "Fairbanks",
+    "zone": "Fairbanks",
+    "address": "412 2nd Avenue, Fairbanks, AK 99701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 64.84378,
+    "lng": -147.71603,
+    "maps": "https://maps.google.com/?q=Lavelle%27s+Taphouse+412+2nd+Avenue,+Fairbanks,+AK+99701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fairbanks-the-international-hotel-and-bar",
+    "name": "The International Hotel & Bar",
+    "city": "Fairbanks",
+    "zone": "Fairbanks",
+    "address": "122 N Turner Street, Fairbanks, AK 99701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 64.84531,
+    "lng": -147.72334,
+    "maps": "https://maps.google.com/?q=The+International+Hotel+%26+Bar+122+N+Turner+Street,+Fairbanks,+AK+99701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fairbanks-brewsters-northgate",
+    "name": "Brewster's Northgate",
+    "city": "Fairbanks",
+    "zone": "Fairbanks",
+    "address": "354 Old Steese Highway, Fairbanks, AK 99701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 64.84861,
+    "lng": -147.70413,
+    "maps": "https://maps.google.com/?q=Brewster%27s+Northgate+354+Old+Steese+Highway,+Fairbanks,+AK+99701",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "wasilla-roadside-inn",
+    "name": "Roadside Inn",
+    "city": "Wasilla",
+    "zone": "Wasilla",
+    "address": "810 S Dandelion Circle, Wasilla, AK 99654",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.5814,
+    "lng": -149.4394,
+    "maps": "https://maps.google.com/?q=Roadside+Inn+810+S+Dandelion+Circle,+Wasilla,+AK+99654",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false,
+    "approx": true
+  },
+  {
+    "id": "anchorage-the-blue-fox",
+    "name": "The Blue Fox",
+    "city": "Anchorage",
+    "zone": "Anchorage",
+    "address": "3461 E Tudor Road, Anchorage, AK 99507",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 61.18092,
+    "lng": -149.81603,
+    "maps": "https://maps.google.com/?q=The+Blue+Fox+3461+E+Tudor+Road,+Anchorage,+AK+99507",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
   },
