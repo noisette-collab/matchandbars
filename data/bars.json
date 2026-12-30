@@ -13793,7 +13793,7 @@
       "peña"
     ],
     "confirmedMatches": [
-      "2026-12-02|Liverpool|Sunderland", "2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-16|Liverpool|Bournemouth"]
+      "2026-12-02|Liverpool|Sunderland", "2026-12-09|Liverpool|Porto", "2026-12-12|Liverpool|Leeds", "2026-12-16|Liverpool|Bournemouth", "2026-12-30|Aston Villa|Liverpool"]
   },
   {
     "id": "mu-ny-smithfield",
@@ -19854,13 +19854,13 @@
       "wall-to-wall tvs"
     ],
     "bestFor": "NFL Sundays, Thursday and Monday Night Football",
-    "notes": "South Beach sports bar and cocktail lounge with wall-to-wall TVs: NFL Sundays on every screen, Thursday and Monday Night Football, college football on Saturdays. Also home of the Liverpool supporters club in Miami. Carabao Cup quarter-final Liverpool vs Bournemouth on Wed 16 Dec 2026, 3:00 PM ET.",
-    "notesEs": "Bar deportivo y coctelería en South Beach con teles por todas partes: domingos de NFL en todas las pantallas, Thursday y Monday Night Football y fútbol universitario los sábados. También es la sede de la peña del Liverpool en Miami. Cuartos de la Carabao Cup: Liverpool - Bournemouth el miércoles 16 de diciembre de 2026 a las 15:00 (hora del este).",
+    "notes": "South Beach sports bar and cocktail lounge with wall-to-wall TVs: NFL Sundays on every screen, Thursday and Monday Night Football, college football on Saturdays. Also home of the Liverpool supporters club in Miami.",
+    "notesEs": "Bar deportivo y coctelería en South Beach con teles por todas partes: domingos de NFL en todas las pantallas, Thursday y Monday Night Football y fútbol universitario los sábados. También es la sede de la peña del Liverpool en Miami.",
     "source": "mickeyburkes.com; Instagram @mickeyburkesmiami",
     "web": "https://mickeyburkes.com",
     "instagram": "@mickeyburkesmiami",
     "isPena": false,
-    "confirmedMatches": ["2026-12-16|Liverpool|Bournemouth"]
+    "confirmedMatches": ["2026-12-16|Liverpool|Bournemouth", "2026-12-30|Aston Villa|Liverpool"]
   },
   {
     "id": "london-boxpark-shoreditch",
@@ -20965,7 +20965,8 @@
     "bestFor": "Tottenham Hotspur matches",
     "notes": "Upstate South Carolina Spurs, official Tottenham Hotspur supporters club for the Upstate (Greenville area). They watch the matches at BridgeWay Brewing Company.",
     "notesEs": "Upstate South Carolina Spurs, peña oficial del Tottenham Hotspur en el Upstate de Carolina del Sur (zona de Greenville). Ven los partidos en BridgeWay Brewing Company.",
-    "source": "Instagram flyer (Official Spurs Supporters' Club, Upstate South Carolina Spurs)",
+    "source": "Instagram @upstatescspurs (Official Spurs Supporters' Club, Upstate South Carolina Spurs)",
+    "instagram": "@upstatescspurs",
     "isPena": true,
     "team": "Tottenham",
     "community": false,
@@ -112196,5 +112197,28 @@
     "team": "Aston Villa",
     "community": false,
     "confirmedMatches": ["2026-12-30|Aston Villa|Liverpool"]
+  },
+  {
+    "id": "niners-arizona-united-tacos-la-klera-tolleson",
+    "name": "Arizona United 49ers (Tacos La K'lera)",
+    "venue": "tolleson-tacos-la-klera",
+    "venueName": "Tacos La K'lera",
+    "city": "Tolleson",
+    "zone": "Arizona",
+    "address": "Tacos La K'lera, 3010 S 99th Ave #102, Tolleson, AZ 85353",
+    "sports": ["nfl"],
+    "lat": 33.41977,
+    "lng": -112.27262,
+    "maps": "https://maps.google.com/?q=Tacos+La+K%27lera+3010+S+99th+Ave+Tolleson+AZ+85353",
+    "instagram": "@arizonaunited49",
+    "tags": ["nfl", "peña", "fan club", "49ers"],
+    "bestFor": "49ers games",
+    "notes": "Arizona United, San Francisco 49ers fan club in the Phoenix area. Watch party at Tacos La K'lera in Tolleson: Chiefs vs 49ers on Sun 27 Dec 2026, 2:25 PM (local time), with DJ Tino, touchdown shots and raffles, also for kids.",
+    "notesEs": "Arizona United, peña de los San Francisco 49ers en la zona de Phoenix. Watch party en Tacos La K'lera, en Tolleson: Chiefs - 49ers el domingo 27 de diciembre de 2026 a las 14:25 (hora local), con DJ Tino, chupitos por touchdown y sorteos, también para niños.",
+    "source": "Instagram @arizonaunited49",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": ["2026-12-27|Kansas City Chiefs|San Francisco 49ers"]
   }
 ]
