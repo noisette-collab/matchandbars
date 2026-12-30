@@ -1586,6 +1586,23 @@
     "confirmed": 5
   },
   {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Houston",
+    "page": "fulham-vs-arsenal-in-houston.html",
+    "venues": 4,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
     "match": "2026-12-30|Coventry|Brentford",
     "home": "Coventry",
     "away": "Brentford",
@@ -1651,23 +1668,6 @@
     "page": "fulham-vs-arsenal-in-chicago.html",
     "venues": 3,
     "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Fulham|Arsenal",
-    "home": "Fulham",
-    "away": "Arsenal",
-    "teams": [
-      "Fulham",
-      "Arsenal"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "Houston",
-    "page": "fulham-vs-arsenal-in-houston.html",
-    "venues": 3,
-    "confirmed": 2,
     "noindex": true
   },
   {

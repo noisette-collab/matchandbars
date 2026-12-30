@@ -112076,5 +112076,29 @@
     "team": "Arsenal",
     "community": false,
     "confirmedMatches": ["2026-12-30|Fulham|Arsenal"]
+  },
+  {
+    "id": "fulham-houston-lankfords-bellaire",
+    "name": "Houston Fulham Supporters (Lankford's Bellaire)",
+    "venue": "houston-lankfords-bellaire",
+    "venueName": "Lankford's Bellaire",
+    "city": "Houston",
+    "zone": "Bellaire",
+    "address": "5208 Bissonnet St, Bellaire, TX 77401",
+    "sports": ["football"],
+    "lat": 29.70639,
+    "lng": -95.47051,
+    "maps": "https://maps.google.com/?q=Lankford%27s+Bellaire+5208+Bissonnet+St,+Bellaire,+TX+77401",
+    "web": "https://bellaire.lankfordsburgers.com",
+    "instagram": "@houston_fulham_supporters",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Fulham matches",
+    "notes": "Houston Fulham Supporters meet at Lankford's Bellaire (@lankfordsbellaire), a burger restaurant with a full bar. No watch party for Fulham vs Arsenal on Wed 30 Dec 2026. Next: Nottingham Forest vs Fulham on Sat 2 Jan 2027, 9:00 AM (Houston time).",
+    "notesEs": "Houston Fulham Supporters, peña del Fulham en Houston, se reúne en Lankford's Bellaire (@lankfordsbellaire), una hamburguesería con bar. Para el Fulham - Arsenal del miércoles 30 de diciembre de 2026 no hay quedada. Próximo: Nottingham Forest - Fulham el sábado 2 de enero de 2027 a las 9:00 (hora de Houston).",
+    "source": "Instagram @houston_fulham_supporters and @lankfordsbellaire",
+    "isPena": true,
+    "team": "Fulham",
+    "community": false,
+    "confirmedMatches": ["2027-01-02|Nottingham Forest|Fulham"]
   }
 ]
