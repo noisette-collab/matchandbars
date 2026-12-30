@@ -735,7 +735,7 @@ def with_answer(text, sentence, lang, cta=""):
 # ---------- Coverage counter (#mab-stats) ----------
 # Visible, crawlable figures computed from data/bars.json and data/fixtures.json on every run (nothing hardcoded):
 # venues, cities, countries (when tools/countries.py and data/countries.json exist), supporters clubs, and the venues
-# that are green for at least one match of the current round from today on (same rule as the "Confirmed this round"
+# that are green for at least one match of the current round, matches already played included (same rule as the "Confirmed this round"
 # filter, mab.js › roundOf), with the date the figures refer to. mab.js › fillRound() refreshes .mab-round on load.
 try:
     from countries import count_countries  # noqa: E402
@@ -749,14 +749,14 @@ DAYS = {"en": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "es": ["lun", "
 STATS_TX = {
     "en": {"all": "Match &amp; Bars in figures", "city": "Match &amp; Bars in {city}", "team": "{label} on Match &amp; Bars",
            "data": "data of {date}", "venues": "venues", "cities": "cities", "countries": "countries", "clubs": "supporters clubs",
-           "round": "This round ({range})", "nomatch": "no matches left in our calendar",
-           "green": "{n} venue{s} confirmed in green for {of}", "ofOne": "its one remaining match", "ofMany": "at least one of its {m} remaining matches",
-           "teamOff": "{label} has no match left in our calendar"},
+           "round": "This round ({range})", "nomatch": "no matches in our calendar yet",
+           "green": "{n} venue{s} confirmed in green for {of}", "ofOne": "its one match", "ofMany": "at least one of its {m} matches",
+           "teamOff": "{label} has no match in our calendar"},
     "es": {"all": "Match &amp; Bars en cifras", "city": "Match &amp; Bars en {city}", "team": "El {label} en Match &amp; Bars",
            "data": "datos del {date}", "venues": "locales", "cities": "ciudades", "countries": "países", "clubs": "peñas",
-           "round": "Esta jornada ({range})", "nomatch": "no quedan partidos en nuestro calendario",
-           "green": "{n} local{es} confirmado{s} en verde para {of}", "ofOne": "el único partido pendiente", "ofMany": "al menos uno de sus {m} partidos pendientes",
-           "teamOff": "el {label} no tiene partidos pendientes en nuestro calendario"},
+           "round": "Esta jornada ({range})", "nomatch": "aún no hay partidos en nuestro calendario",
+           "green": "{n} local{es} confirmado{s} en verde para {of}", "ofOne": "su único partido", "ofMany": "al menos uno de sus {m} partidos",
+           "teamOff": "el {label} no juega ningún partido de nuestro calendario"},
 }
 
 
@@ -783,8 +783,6 @@ def fmt_day(d, lang, month=True, weekday=False):
 
 
 def round_range(start, end, lang):
-    if start == end:
-        return f'<time datetime="{end.isoformat()}">{fmt_day(end, lang, True, True)}</time>'
     same = start.month == end.month
     return (f'<time datetime="{start.isoformat()}">{fmt_day(start, lang, not same, True)}</time> – '
             f'<time datetime="{end.isoformat()}">{fmt_day(end, lang, True, True)}</time>')
@@ -795,7 +793,7 @@ def coverage(records, fixtures, lang, kind="all", city="", label="", team=""):
     from generate_match_pages import ALIASES, all_matches  # lazy: generate_match_pages imports this module
     t = STATS_TX[lang]
     today = madrid_today()
-    start, end = today, current_round(today)[1]  # matches already played do not count
+    start, end = current_round(today)
     lo, hi = start.isoformat(), end.isoformat()
     matches = [m for m in all_matches(fixtures) if lo <= m["date"] <= hi]
     playing = {ALIASES.get(m[s], m[s]) for m in matches for s in ("home", "away")}
