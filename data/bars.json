@@ -7438,7 +7438,8 @@
     "tags": [
       "football",
       "rugby",
-      "nfl"
+      "nfl",
+      "tv_watch_party"
     ],
     "bestFor": "football, rugby, nfl",
     "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
@@ -42896,8 +42897,10 @@
     "lat": 45.463928,
     "lng": 9.160548,
     "maps": "https://maps.google.com/?q=Bootleg+Pub+Via+Coluccio+Salutati+2%2C+20144+Milano",
-    "tags": ["football", "sports bar"],
+    "tags": ["football", "sports bar", "tv_watch_party"],
     "bestFor": "football matches",
+    "notes": "Inter pub: in Serie A it only shows Inter matches, according to its owner in Il Giorno. Check with them for any other match.",
+    "notesEs": "Pub interista: de la Serie A solo pone los partidos del Inter, según contó su dueño a Il Giorno. Para cualquier otro partido, pregúntales antes.",
     "source": "OpenStreetMap; Watch Party Radar",
     "isPena": false,
     "community": false
@@ -43515,8 +43518,10 @@
     "lng": 9.117243,
     "maps": "https://maps.google.com/?q=Tenconi+Old+Pub+Via+Federico+Tesio+15%2C+20151+Milano",
     "web": "https://oldtenconipub.it",
-    "tags": ["football", "rugby", "f1", "sports bar"],
+    "tags": ["football", "rugby", "f1", "sports bar", "pre_match_stadium", "tv_watch_party"],
     "bestFor": "football, rugby, F1",
+    "notes": "Pub by the trotting track, a short walk from San Siro stadium and a popular pre-match stop for AC Milan fans.",
+    "notesEs": "Pub junto al hipódromo de trote, a un paseo del estadio de San Siro y parada habitual de la afición del AC Milan antes de los partidos.",
     "source": "OpenStreetMap; Watch Party Radar",
     "isPena": false,
     "community": false
@@ -43616,8 +43621,10 @@
     "lat": 45.074132,
     "lng": 7.675799,
     "maps": "https://maps.google.com/?q=Macgillycuddy%27s+Via+Bligny+0%2C+10122+Torino",
-    "tags": ["football", "sports bar"],
+    "tags": ["football", "sports bar", "tv_watch_party"],
     "bestFor": "football matches",
+    "notes": "Irish pub with screens for matches and a large terrace in summer.",
+    "notesEs": "Pub irlandés con pantallas para los partidos y una terraza grande en verano.",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
@@ -43704,8 +43711,10 @@
     "lat": 45.076369,
     "lng": 7.680695,
     "maps": "https://maps.google.com/?q=The+Shamrock+Inn+Piazza+Emanuele+Filiberto+11%2FI%2C+10122+Torino",
-    "tags": ["football", "sports bar"],
+    "tags": ["football", "sports bar", "tv_watch_party"],
     "bestFor": "football matches",
+    "notes": "Historic Irish pub that shows live sport. It moved from Corso Vittorio Emanuele II to the Quadrilatero in 2025.",
+    "notesEs": "Pub irlandés histórico que pone deporte en directo. En 2025 se mudó de Corso Vittorio Emanuele II al Quadrilatero.",
     "source": "Google Maps; Match & Bars",
     "isPena": false,
     "community": false
@@ -43808,8 +43817,10 @@
     "lng": 7.68595,
     "maps": "https://maps.google.com/?q=Six+Nations+Murphy%27s+Pub+Corso+Vittorio+Emanuele+II+28%2C+10123+Torino",
     "web": "https://www.sixnationspub.it",
-    "tags": ["football", "rugby", "sports bar"],
+    "tags": ["football", "rugby", "sports bar", "tv_watch_party"],
     "bestFor": "football, rugby",
+    "notes": "Pub showing football and rugby on large screens.",
+    "notesEs": "Pub con fútbol y rugby en pantallas grandes.",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
@@ -43879,7 +43890,7 @@
     "lat": 41.903209,
     "lng": 12.476439,
     "maps": "https://maps.google.com/?q=The+Highlander+Pub+Vicolo+di+San+Biagio+9%2C+00186+Roma",
-    "tags": ["football", "rugby", "nfl", "nba", "f1", "sports bar"],
+    "tags": ["football", "rugby", "nfl", "nba", "f1", "sports bar", "tv_watch_party"],
     "bestFor": "football, rugby, NFL, NBA, F1",
     "source": "Google Maps; Watch Party Radar",
     "isPena": false,
@@ -43969,7 +43980,7 @@
     "lng": 12.501069,
     "maps": "https://maps.google.com/?q=Bandana+Republic+Via+Alessandria+44%2C+00198+Roma",
     "web": "https://www.bandanarepublic.it",
-    "tags": ["football", "rugby", "sports bar"],
+    "tags": ["football", "rugby", "sports bar", "tv_watch_party"],
     "bestFor": "football, rugby",
     "source": "OpenStreetMap; Watch Party Radar",
     "isPena": false,
@@ -43982,13 +43993,15 @@
     "zone": "Trastevere",
     "barrio": "Trastevere",
     "address": "Via della Lungaretta 81, 00153 Roma",
-    "sports": ["rugby"],
+    "sports": ["football", "rugby"],
     "lat": 41.88961,
     "lng": 12.471707,
     "maps": "https://maps.google.com/?q=Baccanale+Trastevere+Via+della+Lungaretta+81%2C+00153+Roma",
     "web": "https://www.baccanaletrastevere.com",
-    "tags": ["rugby", "sports bar"],
-    "bestFor": "rugby",
+    "tags": ["football", "rugby", "sports bar", "tv_watch_party"],
+    "bestFor": "football, rugby",
+    "notes": "Trastevere pub that shows Serie A matches, with screens around the room.",
+    "notesEs": "Pub del Trastevere que pone partidos de la Serie A, con pantallas por toda la sala.",
     "source": "OpenStreetMap; Watch Party Radar",
     "isPena": false,
     "community": false
@@ -44056,8 +44069,10 @@
     "lat": 40.850748,
     "lng": 14.231755,
     "maps": "https://maps.google.com/?q=Sinclair+Scottish+Pub+Via+Guido+Menzinger+9%2F11%2C+80129+Napoli",
-    "tags": ["football", "sports bar"],
+    "tags": ["football", "sports bar", "tv_watch_party"],
     "bestFor": "football matches",
+    "notes": "Scottish pub with many screens and a projector, known for showing Napoli matches.",
+    "notesEs": "Pub escocés con muchas pantallas y proyector, conocido por poner los partidos del Nápoles.",
     "source": "Google Maps; Watch Party Radar",
     "isPena": false,
     "community": false
@@ -44091,8 +44106,10 @@
     "lat": 40.822303,
     "lng": 14.179694,
     "maps": "https://maps.google.com/?q=Clutch+Sport+Bar+Viale+Giochi+del+Mediterraneo+20%2F24%2C+80125+Napoli",
-    "tags": ["football", "sports bar"],
+    "tags": ["football", "sports bar", "tv_watch_party"],
     "bestFor": "football matches",
+    "notes": "Sports bar showing football, Formula 1 and the NFL.",
+    "notesEs": "Bar deportivo con fútbol, Fórmula 1 y NFL.",
     "source": "Google Maps; Watch Party Radar",
     "isPena": false,
     "community": false
@@ -44143,8 +44160,10 @@
     "lng": 14.230368,
     "maps": "https://maps.google.com/?q=Bierkeller+Via+Enrico+Alvino+118%2C+80127+Napoli",
     "web": "https://www.biergarten-bierkeller.it/home-bierkeller/",
-    "tags": ["football", "sports bar"],
+    "tags": ["football", "sports bar", "tv_watch_party"],
     "bestFor": "football matches",
+    "notes": "Bavarian-style pub in Vomero where fans watch Napoli and other matches on large screens.",
+    "notesEs": "Pub de estilo bávaro en el Vomero donde se ven los partidos del Nápoles y otros en pantallas grandes.",
     "source": "OpenStreetMap; Watch Party Radar",
     "isPena": false,
     "community": false
@@ -44194,8 +44213,10 @@
     "lng": 14.230286,
     "maps": "https://maps.google.com/?q=The+Penny+Black+Pub+Via+Enrico+Alvino+134%2FB%2C+80129+Napoli",
     "web": "https://thepennyblackpub.it",
-    "tags": ["football", "sports bar"],
+    "tags": ["football", "sports bar", "tv_watch_party"],
     "bestFor": "football matches",
+    "notes": "Vomero pub, open since 2000, that shows football on a big screen.",
+    "notesEs": "Pub del Vomero, abierto desde el año 2000, que pone fútbol en pantalla grande.",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
@@ -125316,6 +125337,138 @@
     "isPena": false,
     "community": false,
     "confirmedMatches": ["2026-12-30|Manchester United|Sunderland"]
+  },
+  {
+    "id": "milan-all-beer",
+    "name": "All Beer",
+    "city": "Milan",
+    "zone": "Quartiere Harar",
+    "barrio": "Quartiere Harar",
+    "address": "Via Alfonso Capecelatro 75, 20148 Milano",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.4735826,
+    "lng": 9.1262369,
+    "maps": "https://maps.google.com/?q=All+Beer+Via+Alfonso+Capecelatro+75%2C+20148+Milano",
+    "tags": [
+      "football",
+      "sports bar",
+      "pre_match_stadium",
+      "tv_watch_party"
+    ],
+    "bestFor": "football matches",
+    "notes": "Craft beer pub near San Siro stadium. It shows football and fills up with fans before, during and after matches. Closed on Mondays.",
+    "notesEs": "Pub de cerveza artesanal cerca del estadio de San Siro. Pone fútbol y se llena de aficionados antes, durante y después de los partidos. Cierra los lunes.",
+    "source": "birreriemilano.it; sluurpy.it; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "acmilan-club-gorla-milan",
+    "name": "Milan Club Gorla",
+    "city": "Milan",
+    "zone": "Gorla",
+    "barrio": "Gorla",
+    "address": "Via Giulio Bechi 2, 20126 Milano",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.50706,
+    "lng": 9.2223894,
+    "maps": "https://maps.google.com/?q=Milan+Club+Gorla+Via+Giulio+Bechi+2%2C+20126+Milano",
+    "web": "https://www.milanclubgorla.it/",
+    "instagram": "@gorlamilanclub",
+    "tags": [
+      "football",
+      "ac milan",
+      "peña",
+      "fan club",
+      "tv_watch_party"
+    ],
+    "bestFor": "AC Milan matches",
+    "notes": "AC Milan supporters club in the Gorla district, founded in 2025 and affiliated to the AIMC. Members watch every AC Milan match on a big screen at the clubhouse. If you are not a member, write to them before going.",
+    "notesEs": "Peña del AC Milan en el barrio de Gorla, fundada en 2025 y afiliada a la AIMC. Los socios ven todos los partidos del AC Milan en pantalla grande en su sede. Si no eres socio, escríbeles antes de ir.",
+    "source": "milanclubgorla.it; OpenStreetMap",
+    "isPena": true,
+    "team": "AC Milan",
+    "community": false
+  },
+  {
+    "id": "milan-baretto-1957",
+    "name": "Baretto 1957",
+    "city": "Milan",
+    "zone": "San Siro",
+    "barrio": "San Siro",
+    "address": "Piazzale Angelo Moratti, 20151 Milano",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.479485,
+    "lng": 9.1245915,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Baretto+1957+Piazzale+Angelo+Moratti%2C+20151+Milano",
+    "tags": [
+      "football",
+      "bar",
+      "pre_match_stadium"
+    ],
+    "bestFor": "pre-match drinks at San Siro",
+    "notes": "Bar with outdoor seating right outside San Siro stadium (Gate 1), a pre-match meeting point for both Inter and AC Milan fans. It gets very crowded before kick-off, and on derby days both sets of fans share the area. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Bar con terraza justo delante del estadio de San Siro (puerta 1), punto de encuentro de aficionados del Inter y del AC Milan antes de los partidos. Se llena mucho en la previa y en los derbis coinciden las dos aficiones. No hemos confirmado que ponga partidos en la tele.",
+    "source": "Match & Bars; Tripadvisor; liberoguide.com",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "milan-doppio-malto-san-siro",
+    "name": "Doppio Malto Stadio San Siro",
+    "city": "Milan",
+    "zone": "San Siro",
+    "barrio": "San Siro",
+    "address": "Piazzale Angelo Moratti, Gate 15, 20151 Milano",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.476854,
+    "lng": 9.1238802,
+    "maps": "https://maps.google.com/?q=Doppio+Malto+Stadio+San+Siro+Piazzale+Angelo+Moratti%2C+20151+Milano",
+    "web": "https://www.doppiomalto.com/it/ristoranti/milano-stadio-san-siro",
+    "tags": [
+      "football",
+      "sports bar",
+      "tv_watch_party"
+    ],
+    "bestFor": "football matches",
+    "notes": "Brewpub inside San Siro stadium (Gate 15), with big screens and a terrace overlooking the pitch. It does not open to the public on days with events at the stadium, so it is an option for away matches.",
+    "notesEs": "Cervecería dentro del estadio de San Siro (puerta 15), con pantallas grandes y terraza con vistas al césped. No abre al público los días con eventos en el estadio, así que es una opción para los partidos de fuera.",
+    "source": "Match & Bars; birreriemilano.it; Google Maps; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bergamo-il-baretto-1907",
+    "name": "Il Baretto 1907",
+    "city": "Bergamo",
+    "zone": "Stadio",
+    "address": "Viale Giulio Cesare 15, 24124 Bergamo",
+    "sports": [
+      "football"
+    ],
+    "lat": 45.7080741,
+    "lng": 9.681134,
+    "maps": "https://maps.google.com/?q=Il+Baretto+Viale+Giulio+Cesare+15%2C+24124+Bergamo",
+    "tags": [
+      "football",
+      "bar",
+      "pre_match_stadium"
+    ],
+    "bestFor": "pre-match drinks before Atalanta games",
+    "notes": "Bar next to the Atalanta stadium (New Balance Arena), full of club memorabilia. The ultras meet here before home games, so avoid taking photos. We have not confirmed that it shows matches on TV.",
+    "notesEs": "Bar junto al estadio del Atalanta (New Balance Arena), lleno de recuerdos del club. Los ultras se reúnen aquí antes de los partidos en casa, así que mejor no hacer fotos. No hemos confirmado que ponga partidos en la tele.",
+    "source": "Match & Bars; destinationcalcio.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
   },
   {
     "id": "sevilla-betis-sport-bar",
