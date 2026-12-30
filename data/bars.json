@@ -7069,120 +7069,6 @@
     "confirmedMatches": ["2026-12-29|Tottenham|Brighton", "2026-12-29|Everton|Manchester City", "2026-12-30|Fulham|Arsenal", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Brighton|Manchester United", "2027-01-02|Arsenal|Ipswich", "2027-01-02|Bournemouth|Aston Villa", "2027-01-02|Rayo Vallecano|Atlético Madrid", "2027-01-02|Espanyol|Barcelona", "2027-01-03|Villarreal|Sevilla", "2027-01-03|Real Madrid|Getafe", "2027-01-03|Chelsea|Newcastle", "2027-01-03|Manchester City|Tottenham"]
   },
   {
-    "id": "mad-stromboli",
-    "name": "Stromboli Sports Bar",
-    "city": "Madrid",
-    "zone": "Malasaña",
-    "address": "C. del Pez",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.4235,
-    "lng": -3.7055,
-    "maps": "https://maps.google.com/?q=Stromboli+Sports+Bar+C.+del+Pez+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-sports",
-    "name": "Sports Bar Madrid",
-    "city": "Madrid",
-    "zone": "Centro",
-    "address": "C. de la Cruz",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.416,
-    "lng": -3.7025,
-    "maps": "https://maps.google.com/?q=Sports+Bar+Madrid+C.+de+la+Cruz+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-peacock",
-    "name": "The Peacock",
-    "city": "Madrid",
-    "zone": "Chueca",
-    "address": "C. de Barbieri",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.4218,
-    "lng": -3.6985,
-    "maps": "https://maps.google.com/?q=The+Peacock+C.+de+Barbieri+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-redlion",
-    "name": "Red Lion",
-    "city": "Madrid",
-    "zone": "Sol",
-    "address": "C. de Espoz y Mina",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.4158,
-    "lng": -3.7038,
-    "maps": "https://maps.google.com/?q=Red+Lion+C.+de+Espoz+y+Mina+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-wicklow",
-    "name": "Wicklow",
-    "city": "Madrid",
-    "zone": "Tribunal",
-    "address": "C. de Fuencarral",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.4265,
-    "lng": -3.7008,
-    "maps": "https://maps.google.com/?q=Wicklow+C.+de+Fuencarral+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
-    "id": "mad-goal",
-    "name": "Goal Sports Café",
-    "city": "Madrid",
-    "zone": "Arganzuela",
-    "address": "Paseo de las Delicias",
-    "sports": [
-      "football"
-    ],
-    "lat": 40.399,
-    "lng": -3.6935,
-    "maps": "https://maps.google.com/?q=Goal+Sports+Café+Paseo+de+las+Delicias+Madrid",
-    "tags": [
-      "football"
-    ],
-    "bestFor": "football",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides"
-  },
-  {
     "id": "ber-kilkenny",
     "name": "Kilkenny Irish Pub",
     "venue": "berlin-kilkenny-irish-pub",
@@ -125940,6 +125826,181 @@
     "source": "arsenalamerica.com/branches; Instagram @bhmgooners",
     "isPena": true,
     "team": "Arsenal",
+    "community": false
+  },
+  {
+    "id": "rayo-bus-uno-madrid",
+    "name": "Peña Rayista Bus Uno (Mesón Moreno)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Puente de Vallecas",
+    "address": "Avenida de la Albufera, 141, 28038 Madrid",
+    "sports": ["football"],
+    "lat": 40.3926647,
+    "lng": -3.6578625,
+    "maps": "https://maps.google.com/?q=Mesón+Moreno+Avenida+de+la+Albufera+141+28038+Madrid",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Rayo Vallecano matches",
+    "notes": "Official Rayo Vallecano peña (founded 2013), based at Mesón Moreno, across from the Estadio de Vallecas. Very busy on home matchdays.",
+    "notesEs": "Peña oficial del Rayo Vallecano (fundada en 2013), con sede en el Mesón Moreno, frente al Estadio de Vallecas. Muy lleno los días de partido en casa.",
+    "source": "https://www.rayovallecano.es/penyas",
+    "isPena": true,
+    "team": "Rayo Vallecano",
+    "community": true
+  },
+  {
+    "id": "rayo-pena-2004-madrid",
+    "name": "Peña Rayista 2004 (Bar Castillo de Córdoba)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Puente de Vallecas",
+    "address": "Calle de la Sierra Toledana, 1, 28038 Madrid",
+    "sports": ["football"],
+    "lat": 40.3998269,
+    "lng": -3.6609622,
+    "maps": "https://maps.google.com/?q=Bar+Castillo+de+Córdoba+Calle+de+la+Sierra+Toledana+1+28038+Madrid",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Rayo Vallecano matches",
+    "notes": "Official Rayo Vallecano peña (founded 2004), based at Bar Castillo de Córdoba.",
+    "notesEs": "Peña oficial del Rayo Vallecano (fundada en 2004), con sede en el Bar Castillo de Córdoba.",
+    "source": "https://www.rayovallecano.es/penyas",
+    "isPena": true,
+    "team": "Rayo Vallecano",
+    "community": true
+  },
+  {
+    "id": "rayo-benito-madrid",
+    "name": "Peña Rayista Benito (Restaurante Pastrana)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Puente de Vallecas",
+    "address": "Calle de Malgrat de Mar, 8, 28038 Madrid",
+    "sports": ["football"],
+    "lat": 40.3935367,
+    "lng": -3.6429596,
+    "maps": "https://maps.google.com/?q=Restaurante+Pastrana+Calle+de+Malgrat+de+Mar+8+28038+Madrid",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Rayo Vallecano matches",
+    "notes": "Official Rayo Vallecano peña (founded 1974), based at Restaurante Pastrana, which has a big screen for matches.",
+    "notesEs": "Peña oficial del Rayo Vallecano (fundada en 1974), con sede en el Restaurante Pastrana, que tiene pantalla grande para los partidos.",
+    "source": "https://www.rayovallecano.es/penyas",
+    "isPena": true,
+    "team": "Rayo Vallecano",
+    "community": true
+  },
+  {
+    "id": "rayo-leipzig-madrid",
+    "name": "Peña Rayista Leipzig (La Trinchera)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Puente de Vallecas",
+    "address": "Mercado de Numancia, puesto 34, Calle de Josefa Díaz, 4, 28038 Madrid",
+    "sports": ["football"],
+    "lat": 40.3932492,
+    "lng": -3.6577278,
+    "maps": "https://maps.google.com/?q=La+Trinchera+Mercado+de+Numancia+puesto+34+Calle+de+Josefa+Díaz+4+28038+Madrid",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Rayo Vallecano matches",
+    "notes": "Rayo Vallecano peña founded in May 2026. It meets at La Trinchera, stall 34 of the Numancia market, to watch the matches.",
+    "notesEs": "Peña del Rayo Vallecano fundada en mayo de 2026. Se reúne en La Trinchera, el puesto 34 del Mercado de Numancia, para ver los partidos.",
+    "source": "https://rayistasleipzig.com/",
+    "isPena": true,
+    "team": "Rayo Vallecano",
+    "community": true
+  },
+  {
+    "id": "rayo-rivas-madrid",
+    "name": "Peña Rayista Rivas (Cervecería La Caña)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "address": "Centro Comercial Santa Mónica, Calle del Aloe, 14, 28522 Rivas-Vaciamadrid (Madrid)",
+    "sports": ["football"],
+    "lat": 40.3611068,
+    "lng": -3.5341901,
+    "maps": "https://maps.google.com/?q=Cervecería+La+Caña+Centro+Comercial+Santa+Mónica+Calle+del+Aloe+14+28522+Rivas-Vaciamadrid+(Madrid)",
+    "tags": ["football", "peña", "fan club"],
+    "bestFor": "Rayo Vallecano matches",
+    "notes": "Official Rayo Vallecano peña in Rivas-Vaciamadrid (founded 2015), at Cervecería La Caña in the Santa Mónica shopping centre.",
+    "notesEs": "Peña oficial del Rayo Vallecano en Rivas-Vaciamadrid (fundada en 2015), en la Cervecería La Caña del centro comercial Santa Mónica.",
+    "source": "https://www.rayovallecano.es/penyas",
+    "isPena": true,
+    "team": "Rayo Vallecano",
+    "community": true
+  },
+  {
+    "id": "mad-el-mono-vk",
+    "name": "El Mono VK",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Puente de Vallecas",
+    "address": "Calle del Arroyo del Olivar, 52, 28053 Madrid",
+    "sports": ["football"],
+    "lat": 40.3923504,
+    "lng": -3.6624989,
+    "maps": "https://maps.google.com/?q=El+Mono+VK+Calle+del+Arroyo+del+Olivar+52+28053+Madrid",
+    "tags": ["football", "bar"],
+    "bestFor": "Pre-match",
+    "notes": "Rock and heavy metal bar next to the Estadio de Vallecas, with Rayo supporters' scarves on the walls and full before home matches. A pre-match bar: we have not confirmed that it shows matches on TV.",
+    "notesEs": "Bar de rock y heavy junto al Estadio de Vallecas, con bufandas de las peñas del Rayo en las paredes y lleno antes de los partidos en casa. Es un bar de previa: no hemos confirmado que ponga partidos en la tele.",
+    "source": "https://elmonovk.com/",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mad-castellana-113",
+    "name": "Castellana 113 Lounge & Bar",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "Tetuán",
+    "address": "Paseo de la Castellana, 113, 28046 Madrid",
+    "sports": ["football"],
+    "lat": 40.4566379,
+    "lng": -3.6907748,
+    "maps": "https://maps.google.com/?q=Castellana+113+Lounge+&+Bar+Paseo+de+la+Castellana+113+28046+Madrid",
+    "tags": ["football", "bar"],
+    "bestFor": "football",
+    "notes": "Cocktail bar with TV near the Santiago Bernabéu. Closed on Sundays except when there is a match at the stadium: it then opens 3 hours before kick-off.",
+    "notesEs": "Coctelería con televisión cerca del Santiago Bernabéu. Cierra los domingos salvo si hay partido en el estadio: entonces abre 3 horas antes.",
+    "source": "https://www.castellana113bar.com/",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mad-brindis-var",
+    "name": "Brindis VAR (Riyadh Air Metropolitano)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "San Blas - Canillejas",
+    "address": "Avenida de Luis Aragonés, 4 (Puerta 30), 28022 Madrid",
+    "sports": ["football"],
+    "lat": 40.4374366,
+    "lng": -3.5989698,
+    "maps": "https://maps.google.com/?q=Riyadh+Air+Metropolitano+Avenida+de+Luis+Aragonés+4+(Puerta+30)+28022+Madrid",
+    "tags": ["football", "bar"],
+    "bestFor": "Pre-match",
+    "notes": "Bar and restaurant at gate 30 of the Atlético Madrid stadium, for before and after the match. It opens on match and event days.",
+    "notesEs": "Bar y restaurante en la puerta 30 del estadio del Atlético de Madrid, para antes y después del partido. Abre los días de partido y de evento.",
+    "source": "https://grupobrindis.es/brindis-metropolitano",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mad-cruz-21",
+    "name": "Cruz 21 (Riyadh Air Metropolitano)",
+    "city": "Madrid",
+    "zone": "Europe",
+    "barrio": "San Blas - Canillejas",
+    "address": "Avenida de Luis Aragonés, 4 (Puerta 46, Fondo Sur), 28022 Madrid",
+    "sports": ["football"],
+    "lat": 40.4349,
+    "lng": -3.5998,
+    "maps": "https://maps.google.com/?q=Riyadh+Air+Metropolitano+Avenida+de+Luis+Aragonés+4+(Puerta+46+Fondo+Sur)+28022+Madrid",
+    "tags": ["football", "bar"],
+    "bestFor": "Pre-match",
+    "notes": "Beer bar by Grupo Brindis at gate 46 (south end) of the Atlético Madrid stadium, with a terrace opposite. It opens on match and event days only.",
+    "notesEs": "Cervecería del Grupo Brindis en la puerta 46 (Fondo Sur) del estadio del Atlético de Madrid, con terraza enfrente. Solo abre los días de partido y de evento.",
+    "source": "https://grupobrindis.es/brindis-metropolitano",
+    "isPena": false,
     "community": false
   }
 ]

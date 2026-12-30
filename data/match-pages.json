@@ -1812,6 +1812,23 @@
     "date": "2026-12-30",
     "time": "19:30",
     "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "fulham-vs-arsenal-in-birmingham.html",
+    "venues": 3,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
     "city": "Bordeaux",
     "page": "fulham-vs-arsenal-in-bordeaux.html",
     "venues": 3,
@@ -2207,23 +2224,6 @@
     "page": "fulham-vs-arsenal-in-belgrade.html",
     "venues": 2,
     "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Fulham|Arsenal",
-    "home": "Fulham",
-    "away": "Arsenal",
-    "teams": [
-      "Fulham",
-      "Arsenal"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "fulham-vs-arsenal-in-birmingham.html",
-    "venues": 2,
-    "confirmed": 2,
     "noindex": true
   },
   {
@@ -5798,10 +5798,10 @@
     "date": "2027-01-02",
     "time": "13:00",
     "competition": "La Liga",
-    "city": "London",
-    "page": "rayo-vallecano-vs-atletico-madrid-in-london.html",
-    "venues": 8,
-    "confirmed": 1
+    "city": "Madrid",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-madrid.html",
+    "venues": 13,
+    "confirmed": 2
   },
   {
     "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
@@ -5814,10 +5814,10 @@
     "date": "2027-01-02",
     "time": "13:00",
     "competition": "La Liga",
-    "city": "Madrid",
-    "page": "rayo-vallecano-vs-atletico-madrid-in-madrid.html",
+    "city": "London",
+    "page": "rayo-vallecano-vs-atletico-madrid-in-london.html",
     "venues": 8,
-    "confirmed": 2
+    "confirmed": 1
   },
   {
     "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
