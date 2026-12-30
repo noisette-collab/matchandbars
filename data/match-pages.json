@@ -197,23 +197,6 @@
     "date": "2026-12-29",
     "time": "19:30",
     "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "tottenham-vs-brighton-in-birmingham.html",
-    "venues": 4,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Tottenham|Brighton",
-    "home": "Tottenham",
-    "away": "Brighton",
-    "teams": [
-      "Tottenham",
-      "Brighton"
-    ],
-    "date": "2026-12-29",
-    "time": "19:30",
-    "competition": "Premier League",
     "city": "Los Angeles",
     "page": "tottenham-vs-brighton-in-los-angeles.html",
     "venues": 4,
@@ -235,23 +218,6 @@
     "page": "tottenham-vs-brighton-in-paris.html",
     "venues": 4,
     "confirmed": 4,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Hull|Leeds",
-    "home": "Hull",
-    "away": "Leeds",
-    "teams": [
-      "Hull",
-      "Leeds United"
-    ],
-    "date": "2026-12-29",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "hull-vs-leeds-in-birmingham.html",
-    "venues": 3,
-    "confirmed": 3,
     "noindex": true
   },
   {
@@ -354,6 +320,23 @@
     "page": "tottenham-vs-brighton-in-toulouse.html",
     "venues": 3,
     "confirmed": 3,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Hull|Leeds",
+    "home": "Hull",
+    "away": "Leeds",
+    "teams": [
+      "Hull",
+      "Leeds United"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "hull-vs-leeds-in-birmingham.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -505,6 +488,40 @@
     "competition": "Premier League",
     "city": "Atlanta",
     "page": "tottenham-vs-brighton-in-atlanta.html",
+    "venues": 2,
+    "confirmed": 1,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "tottenham-vs-brighton-in-birmingham.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Tottenham|Brighton",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "teams": [
+      "Tottenham",
+      "Brighton"
+    ],
+    "date": "2026-12-29",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Birmingham (Alabama)",
+    "page": "tottenham-vs-brighton-in-birmingham-alabama.html",
     "venues": 2,
     "confirmed": 1,
     "noindex": true
@@ -860,23 +877,6 @@
     "date": "2026-12-29",
     "time": "20:15",
     "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "everton-vs-manchester-city-in-birmingham.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-29|Everton|Manchester City",
-    "home": "Everton",
-    "away": "Manchester City",
-    "teams": [
-      "Everton",
-      "Manchester City"
-    ],
-    "date": "2026-12-29",
-    "time": "20:15",
-    "competition": "Premier League",
     "city": "Glasgow",
     "page": "everton-vs-manchester-city-in-glasgow.html",
     "venues": 3,
@@ -949,6 +949,23 @@
     "page": "everton-vs-manchester-city-in-berlin.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-29|Everton|Manchester City",
+    "home": "Everton",
+    "away": "Manchester City",
+    "teams": [
+      "Everton",
+      "Manchester City"
+    ],
+    "date": "2026-12-29",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "everton-vs-manchester-city-in-birmingham.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -1548,23 +1565,6 @@
     "date": "2026-12-30",
     "time": "19:30",
     "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "fulham-vs-arsenal-in-birmingham.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Fulham|Arsenal",
-    "home": "Fulham",
-    "away": "Arsenal",
-    "teams": [
-      "Fulham",
-      "Arsenal"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
     "city": "Chicago",
     "page": "fulham-vs-arsenal-in-chicago.html",
     "venues": 3,
@@ -1637,23 +1637,6 @@
     "page": "coventry-vs-brentford-in-new-york.html",
     "venues": 3,
     "confirmed": 2,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Manchester United|Sunderland",
-    "home": "Manchester United",
-    "away": "Sunderland",
-    "teams": [
-      "Manchester United",
-      "Sunderland"
-    ],
-    "date": "2026-12-30",
-    "time": "19:30",
-    "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "manchester-united-vs-sunderland-in-birmingham.html",
-    "venues": 3,
-    "confirmed": 3,
     "noindex": true
   },
   {
@@ -1756,6 +1739,23 @@
     "page": "fulham-vs-arsenal-in-belgrade.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Fulham|Arsenal",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "teams": [
+      "Fulham",
+      "Arsenal"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "fulham-vs-arsenal-in-birmingham.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -2262,6 +2262,23 @@
     "date": "2026-12-30",
     "time": "19:30",
     "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "manchester-united-vs-sunderland-in-birmingham.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Manchester United|Sunderland",
+    "home": "Manchester United",
+    "away": "Sunderland",
+    "teams": [
+      "Manchester United",
+      "Sunderland"
+    ],
+    "date": "2026-12-30",
+    "time": "19:30",
+    "competition": "Premier League",
     "city": "Bordeaux",
     "page": "manchester-united-vs-sunderland-in-bordeaux.html",
     "venues": 2,
@@ -2613,23 +2630,6 @@
     "date": "2026-12-30",
     "time": "20:15",
     "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "aston-villa-vs-liverpool-in-birmingham.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Aston Villa|Liverpool",
-    "home": "Aston Villa",
-    "away": "Liverpool",
-    "teams": [
-      "Aston Villa",
-      "Liverpool"
-    ],
-    "date": "2026-12-30",
-    "time": "20:15",
-    "competition": "Premier League",
     "city": "Columbus",
     "page": "aston-villa-vs-liverpool-in-columbus.html",
     "venues": 3,
@@ -2668,23 +2668,6 @@
     "page": "aston-villa-vs-liverpool-in-washington.html",
     "venues": 3,
     "confirmed": 0,
-    "noindex": true
-  },
-  {
-    "match": "2026-12-30|Ipswich|Chelsea",
-    "home": "Ipswich",
-    "away": "Chelsea",
-    "teams": [
-      "Ipswich",
-      "Chelsea"
-    ],
-    "date": "2026-12-30",
-    "time": "20:15",
-    "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "ipswich-vs-chelsea-in-birmingham.html",
-    "venues": 3,
-    "confirmed": 3,
     "noindex": true
   },
   {
@@ -2753,6 +2736,23 @@
     "page": "aston-villa-vs-liverpool-in-berlin.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Aston Villa|Liverpool",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "teams": [
+      "Aston Villa",
+      "Liverpool"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "aston-villa-vs-liverpool-in-birmingham.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -3140,6 +3140,23 @@
     "date": "2026-12-30",
     "time": "20:15",
     "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "ipswich-vs-chelsea-in-birmingham.html",
+    "venues": 2,
+    "confirmed": 2,
+    "noindex": true
+  },
+  {
+    "match": "2026-12-30|Ipswich|Chelsea",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "teams": [
+      "Ipswich",
+      "Chelsea"
+    ],
+    "date": "2026-12-30",
+    "time": "20:15",
+    "competition": "Premier League",
     "city": "Buffalo",
     "page": "ipswich-vs-chelsea-in-buffalo.html",
     "venues": 2,
@@ -3390,23 +3407,6 @@
     "date": "2027-01-01",
     "time": "20:00",
     "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "leeds-vs-everton-in-birmingham.html",
-    "venues": 3,
-    "confirmed": 3,
-    "noindex": true
-  },
-  {
-    "match": "2027-01-01|Leeds|Everton",
-    "home": "Leeds",
-    "away": "Everton",
-    "teams": [
-      "Leeds United",
-      "Everton"
-    ],
-    "date": "2027-01-01",
-    "time": "20:00",
-    "competition": "Premier League",
     "city": "Bordeaux",
     "page": "leeds-vs-everton-in-bordeaux.html",
     "venues": 3,
@@ -3564,6 +3564,23 @@
     "page": "leeds-vs-everton-in-berlin.html",
     "venues": 2,
     "confirmed": 0,
+    "noindex": true
+  },
+  {
+    "match": "2027-01-01|Leeds|Everton",
+    "home": "Leeds",
+    "away": "Everton",
+    "teams": [
+      "Leeds United",
+      "Everton"
+    ],
+    "date": "2027-01-01",
+    "time": "20:00",
+    "competition": "Premier League",
+    "city": "Birmingham",
+    "page": "leeds-vs-everton-in-birmingham.html",
+    "venues": 2,
+    "confirmed": 2,
     "noindex": true
   },
   {
@@ -3985,7 +4002,7 @@
     "competition": "Premier League",
     "city": "Birmingham",
     "page": "brighton-vs-manchester-united-in-birmingham.html",
-    "venues": 3,
+    "venues": 2,
     "confirmed": 2,
     "noindex": true
   },
@@ -6111,8 +6128,8 @@
     "date": "2027-01-03",
     "time": "16:30",
     "competition": "Premier League",
-    "city": "Birmingham",
-    "page": "manchester-city-vs-tottenham-in-birmingham.html",
+    "city": "Birmingham (Alabama)",
+    "page": "manchester-city-vs-tottenham-in-birmingham-alabama.html",
     "venues": 2,
     "confirmed": 1,
     "noindex": true
