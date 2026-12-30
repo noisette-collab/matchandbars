@@ -12,6 +12,7 @@
 //                           the rest are hidden by the filter. The card and the pin popup list those matches.
 //   Team pages use the team's next match as the selected match. The card still says whether a venue is a
 //   supporters club or a sports bar (v.kind), but that never changes the colour.
+// - Purple areas (data/fan-zones.json): where the home fans meet before the match; not venues, no state.
 // - Filter bar (type, sport, neighbourhood, search) with live counts, ordering and "show the remaining N".
 // - Map with marker clusters (Leaflet.markercluster when loaded).
 // Language comes from <html lang> ("es" on /es/ pages).
@@ -46,6 +47,9 @@
       why: { club: "✅ Supporters club of a team in this match: they meet here when their team plays.", round: "✅ Confirmed by Match & Bars for this round (from the venue's Instagram or a message).",
         venue: "✅ Confirmed by the venue on Match & Bars.", announced: "✅ Announced by the venue or the club on its website or social media." },
       directions: "🧭 Directions", call: "📞 Call",
+      zoneBadge: "📣 Pre-match area", zoneKey: "Where home fans meet before the match",
+      zoneTeams: (l) => `${l} fans, on home match days.`,
+      zoneNote: "It is a street area, not a venue that shows the match. Supporting the visitors? Follow your club's advice.",
       noGreen: (m) => `No venue here has confirmed ${m} yet. The grey ones are possible: ask before you go. Run a bar that is showing it?`,
       noGreenCta: "Confirm it in 1 minute →",
       nextMatch: (m, d) => `Colours for the next match: <strong>${m}</strong> (${d}). Green = confirmed, grey = not confirmed yet.`,
@@ -81,6 +85,9 @@
       why: { club: "✅ Peña de uno de los equipos: se reúne aquí cuando juega su equipo.", round: "✅ Confirmado por Match & Bars para esta jornada (desde el Instagram del local o un mensaje).",
         venue: "✅ Confirmado por el propio local en Match & Bars.", announced: "✅ Anunciado por el local o la peña en su web o redes." },
       directions: "🧭 Cómo llegar", call: "📞 Llamar",
+      zoneBadge: "📣 Zona de previa", zoneKey: "Dónde se reúne la afición local antes del partido",
+      zoneTeams: (l) => `Afición: ${l}, los días de partido en casa.`,
+      zoneNote: "Es una zona en la calle, no un local que ponga el partido. ¿Vas con el equipo visitante? Sigue las indicaciones de tu club.",
       noGreen: (m) => `Aquí aún ningún local ha confirmado el ${m}. Los grises son posibles: pregunta antes de ir. ¿Tienes un bar que lo pone?`,
       noGreenCta: "Confírmalo en 1 minuto →",
       nextMatch: (m, d) => `Colores para el próximo partido: <strong>${m}</strong> (${d}). Verde = confirmado, gris = sin confirmar todavía.`,
@@ -612,6 +619,67 @@
     return L.tileLayer(OSM_TILES, { attribution: OSM_ATTR, maxZoom: 19 }).addTo(map);
   }
 
+  // ---------- Pre-match areas (data/fan-zones.json): where the home fans meet around the stadium ----------
+  // Purple circle + 📣, apart from the venues: never in the list, the counters, the clusters or the green/blue/grey rule.
+  // No match selected: every area; a match selected: only the home team's one, and none on a neutral ground.
+  const ZONE_COLOR = "#8e44ad", ZONE_MIN_ZOOM = 11;
+  const NEUTRAL = /supercopa|supercoppa|intercontinental|friendl/i;
+  let zonesPromise = null;
+  function loadZones() {
+    if (!zonesPromise) zonesPromise = fetch("/data/fan-zones.json").then((r) => r.ok ? r.json() : []).catch(() => []);
+    return zonesPromise;
+  }
+  function zonesFor(zones, ctx) {
+    const m = ctx && ctx.match;
+    if (!m || !m.key) return zones;
+    if (NEUTRAL.test(m.competition || "")) return [];
+    const home = m.key.split("|")[1] || "";
+    return zones.filter((z) => z.teams.includes(TEAM_ALIASES[home] || home));
+  }
+  function zonePopup(z) {
+    const es = LANG === "es";
+    return `<div class="mab-pop"><div><strong>${esc(es ? z.nameEs : z.name)}</strong> <span class="mab-badge st-zone">${t("zoneBadge")}</span></div>`
+      + `<p>${esc(t("zoneTeams", z.teams.join(" / ")))}</p><p>${esc(es ? z.notesEs : z.notes)}</p><p class="mab-pop-addr">${esc(t("zoneNote"))}</p>`
+      + `<p class="mab-actions"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=${z.lat},${z.lng}" target="_blank" rel="noopener" data-act="directions">${t("directions")}</a></p></div>`;
+  }
+  // Adds the areas to a map from zoom 11 (city level), with a key on the map only while one is in view
+  function zoneLayer(map) {
+    const layer = L.layerGroup();
+    const key = L.control({ position: "bottomleft" });
+    key.onAdd = () => {
+      const d = L.DomUtil.create("div", "mab-zone-key");
+      d.innerHTML = `<span class="mab-dot" style="background:${ZONE_COLOR}"></span> ${esc(t("zoneKey"))}`;
+      return d;
+    };
+    let shown = [], last = null, sig = null;
+    function sync() {
+      if (!map._loaded) return;
+      const on = map.getZoom() >= ZONE_MIN_ZOOM, b = on && map.getBounds();
+      if (on !== map.hasLayer(layer)) on ? layer.addTo(map) : map.removeLayer(layer);
+      const inView = on && shown.some((z) => b.contains([z.lat, z.lng]));
+      if (inView && !key._map) key.addTo(map); else if (!inView && key._map) key.remove();
+    }
+    map.on("moveend", sync);
+    return (ctx) => {
+      last = ctx;
+      loadZones().then((zones) => {
+        if (last !== ctx) return;
+        shown = zonesFor(zones, ctx);
+        const now = shown.map((z) => z.id).join();
+        if (now !== sig) {
+          sig = now;
+          layer.clearLayers();
+          shown.forEach((z) => {
+            const pop = () => zonePopup(z);
+            layer.addLayer(L.circle([z.lat, z.lng], { radius: z.radius, color: ZONE_COLOR, weight: 2, dashArray: "6 5", fillColor: ZONE_COLOR, fillOpacity: 0.18 }).bindPopup(pop, { maxWidth: 280 }));
+            layer.addLayer(L.marker([z.lat, z.lng], { icon: L.divIcon({ className: "mab-zone-pin", html: "📣", iconSize: [30, 30] }), zIndexOffset: -500, title: LANG === "es" ? z.nameEs : z.name }).bindPopup(pop, { maxWidth: 280 }));
+          });
+        }
+        sync();
+      });
+    };
+  }
+
   // Draws the venues; returns { map, update(venues, ctx), you(lat, lng) }
   function drawMap(el, venues, ctx, opts) {
     if (typeof L === "undefined" || !el) return null;
@@ -622,9 +690,11 @@
       ? L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 45, spiderfyOnMaxZoom: true })
       : L.layerGroup();
     layer.addTo(map);
+    const drawZones = zoneLayer(map);
     let fitted = false, drawn = "";
     const opened = new Set(); // select_venue is a key event: once per venue and page view, however many times its pin is opened
     function update(list, c) {
+      drawZones(c);
       const pts = list.filter((v) => v.lat != null);
       // The list redraws on every map move: keep the markers (and an open popup, whose auto-pan moves the map)
       // when neither the venues nor their colours changed
