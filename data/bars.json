@@ -11998,6 +11998,7 @@
   "notes": "Part of Arsenal Spain Supporters Group. Meets at Michael Collins Born, in El Born.",
   "notesEs": "Parte de Arsenal Spain Supporters Group. Se reúnen en Michael Collins Born, en El Born.",
   "source": "Match & Bars supporters clubs",
+  "web": "https://arsenalspain.es/en/where-to-watch/",
   "isPena": true,
   "team": "Arsenal",
   "community": true,
@@ -17505,16 +17506,46 @@
       "2026-12-05|Manchester United|Coventry", "2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United", "2026-12-30|Manchester United|Sunderland"]
   },
   {
+    "id": "arsenal-valencia-saints-scholars",
+    "name": "Arsenal Valencia",
+    "venue": "valencia-saints-and-scholars",
+    "venueName": "Saints & Scholars",
+    "city": "Valencia",
+    "zone": "Spain",
+    "address": "Carrer de Ramon Llull, 43, Algirós, Valencia (Saints & Scholars)",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.47795,
+    "lng": -0.34651,
+    "maps": "https://maps.google.com/?q=Saints+and+Scholars+Carrer+de+Ramon+Llull+43+Valencia",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Part of Arsenal Spain Supporters Group. Meets at Saints & Scholars, on Carrer de Ramon Llull.",
+    "notesEs": "Parte de Arsenal Spain Supporters Group. Se reúnen en Saints & Scholars, en la calle Ramón Llull.",
+    "source": "Arsenal Spain (arsenalspain.es)",
+    "web": "https://arsenalspain.es/en/where-to-watch/",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true
+  },
+  {
     "id": "boca-valencia-saints-scholars",
     "name": "Bosteros en Valencia (Saints and Scholars)",
+    "venue": "valencia-saints-and-scholars",
+    "venueName": "Saints & Scholars",
     "city": "Valencia",
     "zone": "Algirós",
     "address": "Carrer de Ramon Llull, 43, Algirós, Valencia (Saints and Scholars)",
     "sports": [
       "football"
     ],
-    "lat": 39.4771,
-    "lng": -0.3465,
+    "lat": 39.47795,
+    "lng": -0.34651,
     "maps": "https://maps.google.com/?q=Saints+and+Scholars+Carrer+de+Ramon+Llull+43+Valencia",
     "tags": [
       "football",
@@ -17522,8 +17553,8 @@
       "fan club"
     ],
     "bestFor": "Boca Juniors matches",
-    "notes": "Bosteros en Valencia, Boca Juniors supporters group. Pin at street level (Carrer de Ramon Llull).",
-    "notesEs": "Bosteros en Valencia, peña de Boca Juniors. Ubicación a pie de calle (Carrer de Ramon Llull).",
+    "notes": "Bosteros en Valencia, Boca Juniors supporters group.",
+    "notesEs": "Bosteros en Valencia, peña de Boca Juniors.",
     "source": "Instagram @bosterosenvalencia",
     "instagram": "@bosterosenvalencia",
     "isPena": true,
@@ -80457,6 +80488,72 @@
     "community": false,
     "confirmedMatches": [
       "2027-01-03|Real Madrid|Getafe"
+    ]
+  },
+  {
+    "id": "long-beach-gallaghers-pub",
+    "name": "Gallagher's Pub & Grill",
+    "venue": "long-beach-gallaghers-pub",
+    "venueName": "Gallagher's Pub & Grill",
+    "city": "Long Beach",
+    "zone": "California",
+    "address": "Gallagher's Pub & Grill, 2751 E Broadway, Long Beach, CA 90803",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.765653,
+    "lng": -118.159351,
+    "maps": "https://maps.google.com/?q=Gallagher%27s+Pub+%26+Grill+2751+E+Broadway+Long+Beach+CA+90803",
+    "web": "https://gallagherslongbeach.com",
+    "phone": "+1 562-856-8000",
+    "instagram": "@gallagherspub_lb",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar",
+      "pub"
+    ],
+    "bestFor": "49ers games",
+    "notes": "Neighbourhood pub and grill on East Broadway that shows American football, basketball, baseball and hockey. Home of the So Cal Niner Empire (49ers) watch parties and also a meeting point for Liverpool fans.",
+    "notesEs": "Pub y grill de barrio en East Broadway donde ponen fútbol americano, baloncesto, béisbol y hockey. Acoge las watch parties de la So Cal Niner Empire (49ers) y también es punto de encuentro de aficionados del Liverpool.",
+    "source": "visitlongbeach.com; Instagram @theninerempire; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|San Francisco 49ers|Philadelphia Eagles"
+    ]
+  },
+  {
+    "id": "niners-so-cal-niner-empire-long-beach-gallaghers",
+    "name": "So Cal Niner Empire (Gallagher's Pub & Grill)",
+    "venue": "long-beach-gallaghers-pub",
+    "venueName": "Gallagher's Pub & Grill",
+    "city": "Long Beach",
+    "zone": "California",
+    "address": "Gallagher's Pub & Grill, 2751 E Broadway, Long Beach, CA 90803",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 33.765653,
+    "lng": -118.159351,
+    "maps": "https://maps.google.com/?q=Gallagher%27s+Pub+%26+Grill+2751+E+Broadway+Long+Beach+CA+90803",
+    "instagram": "@theninerempire",
+    "tags": [
+      "nfl",
+      "peña",
+      "fan club",
+      "49ers"
+    ],
+    "bestFor": "49ers games",
+    "notes": "So Cal Niner Empire, San Francisco 49ers fan club in Long Beach. New Year's watch party at Gallagher's: 49ers vs Eagles on Sun 3 Jan 2027, kick-off 1:25 PM (local time), with a 50/50 raffle and prizes. Priority seating is first come, first served, so arrive early.",
+    "notesEs": "So Cal Niner Empire, peña de los San Francisco 49ers en Long Beach. Watch party de Año Nuevo en Gallagher's: 49ers - Eagles el domingo 3 de enero de 2027 a las 13:25 (hora local), con sorteo 50/50 y premios. Los asientos preferentes son por orden de llegada: conviene ir pronto.",
+    "source": "Instagram @theninerempire (So Cal Niner Empire flyer); ninerempire.com chapters list",
+    "isPena": true,
+    "team": "San Francisco 49ers",
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|San Francisco 49ers|Philadelphia Eagles"
     ]
   }
 ]
