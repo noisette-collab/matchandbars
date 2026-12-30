@@ -6516,33 +6516,6 @@
     "source": "Public guides"
   },
   {
-    "id": "lon-walkabout",
-    "name": "Walkabout Temple",
-    "city": "London",
-    "zone": "Temple",
-    "barrio": "Covent Garden",
-    "address": "11 Temple Place",
-    "sports": [
-      "football",
-      "rugby",
-      "cricket",
-      "nfl"
-    ],
-    "lat": 51.5114,
-    "lng": -0.1139,
-    "maps": "https://maps.google.com/?q=Walkabout+Temple+11+Temple+Place+London",
-    "tags": [
-      "football",
-      "rugby",
-      "cricket",
-      "nfl"
-    ],
-    "bestFor": "football, rugby, cricket, nfl",
-    "notes": "Listed in public sports-bar guides. Confirm the fixture with the venue.",
-    "source": "Public guides",
-    "web": "https://www.walkaboutbars.co.uk"
-  },
-  {
     "id": "lon-draft",
     "name": "Draft House Tower Bridge",
     "city": "London",
@@ -34153,36 +34126,6 @@
     ]
   },
   {
-    "id": "london-kerb-sports-bar",
-    "name": "KERB Sports Bar",
-    "venue": "london-kerb-sports-bar",
-    "venueName": "KERB Sports Bar",
-    "city": "London",
-    "zone": "Europe",
-    "barrio": "Spitalfields",
-    "address": "KERB Sports Bar, Old Spitalfields Market, 4 Horner Square, London E1 6EW",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.5196,
-    "lng": -0.07536,
-    "maps": "https://maps.google.com/?q=KERB+Sports+Bar+Old+Spitalfields+Market+London",
-    "instagram": "@kerbsportsbar",
-    "web": "https://kerbsportsbar.com/",
-    "tags": [
-      "football",
-      "sports bar",
-      "karaoke",
-      "pool",
-      "darts"
-    ],
-    "bestFor": "Football matches",
-    "notes": "Sports bar in Old Spitalfields Market run by KERB, with burgers by Banjax, private rooms, karaoke, pool and darts.",
-    "notesEs": "Bar deportivo en Old Spitalfields Market, de KERB, con hamburguesas de Banjax, salas privadas, karaoke, billar y dardos.",
-    "source": "Instagram @kerbsportsbar; OpenStreetMap",
-    "isPena": false
-  },
-  {
     "id": "vancouver-sapperton-district-taphouse",
     "name": "Sapperton District Taphouse",
     "venue": "vancouver-sapperton-district-taphouse",
@@ -37303,23 +37246,6 @@
     "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
     "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk",
     "confirmedMatches": ["2026-12-26|Aston Villa|Leeds", "2026-12-26|Hull|Liverpool", "2026-12-26|Newcastle|Manchester City", "2026-12-27|Coventry|Chelsea", "2026-12-27|Manchester United|Nottingham Forest", "2026-12-27|Crystal Palace|Arsenal", "2026-12-29|Everton|Manchester City", "2026-12-29|Hull|Leeds", "2026-12-29|Tottenham|Brighton", "2026-12-30|Coventry|Brentford", "2026-12-30|Crystal Palace|Bournemouth", "2026-12-30|Fulham|Arsenal", "2026-12-30|Manchester United|Sunderland", "2026-12-30|Newcastle|Nottingham Forest", "2026-12-30|Ipswich|Chelsea", "2026-12-30|Aston Villa|Liverpool", "2027-01-01|Leeds|Everton", "2027-01-02|Brighton|Manchester United"]
-  },
-  {
-    "id": "oneills-london-earl-s-court",
-    "name": "O'Neill's Earl's Court",
-    "city": "London",
-    "zone": "Earl's Court",
-    "address": "326 Old Brompton Road, London, SW5 9BQ",
-    "sports": ["football", "rugby"],
-    "lat": 51.48958,
-    "lng": -0.19043,
-    "maps": "https://maps.google.com/?q=O'Neill's+326+Old+Brompton+Road,+London,+SW5+9BQ",
-    "web": "https://www.oneills.co.uk/sport",
-    "tags": ["football", "rugby", "irish pub"],
-    "bestFor": "football, rugby",
-    "notes": "O'Neill's Irish pub (Mitchells & Butlers chain) showing live football and rugby. Each pub publishes its own fixtures on oneills.co.uk.",
-    "notesEs": "Pub irlandés de la cadena O'Neill's (Mitchells & Butlers) con fútbol y rugby en directo. Cada pub publica su programación en oneills.co.uk.",
-    "source": "OpenStreetMap (O'Neill's, Q7071905); oneills.co.uk"
   },
   {
     "id": "oneills-london-benhilton",
