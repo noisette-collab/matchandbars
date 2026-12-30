@@ -24,8 +24,8 @@
       badgeConfirmed: "🟢 Confirmed", badgePena: "🔵 Official club", badgeBar: "⚪ Sports bar", badgeBarBlue: "🔵 Sports bar", badgePenaGrey: "⚪ Official club",
       tagBar: "🍺 Sports bar", clubsMeet: "Supporters clubs that meet here:",
       all: "All", onlyGreen: "🟢 Only green", roundGreen: "🟢 Confirmed this week",
-      sports: { football: "⚽ Football", nfl: "🏈 NFL", rugby: "🏉 Rugby", nba: "🏀 NBA" },
-      sportName: { football: "Football", nfl: "NFL", rugby: "Rugby", nba: "NBA", cricket: "Cricket", tennis: "Tennis", f1: "F1", boxing: "Boxing", golf: "Golf", darts: "Darts", "ice hockey": "Ice hockey" },
+      sports: { football: "⚽ Football", nfl: "🏈 NFL", "college football": "🏈 College Football", rugby: "🏉 Rugby", nba: "🏀 NBA" },
+      sportName: { football: "Football", nfl: "NFL", "college football": "College Football", rugby: "Rugby", nba: "NBA", cricket: "Cricket", tennis: "Tennis", f1: "F1", boxing: "Boxing", golf: "Golf", darts: "Darts", "ice hockey": "Ice hockey" },
       anyArea: "All neighbourhoods", searchPh: "Search by name or street…",
       count: (n) => n === 1 ? "1 venue" : n + " venues",
       more: (n) => n === 1 ? "See the 1 remaining venue" : "See the " + n + " remaining venues",
@@ -59,8 +59,8 @@
       badgeConfirmed: "🟢 Confirmado", badgePena: "🔵 Peña oficial", badgeBar: "⚪ Bar deportivo", badgeBarBlue: "🔵 Bar deportivo", badgePenaGrey: "⚪ Peña oficial",
       tagBar: "🍺 Bar deportivo", clubsMeet: "Peñas que se reúnen aquí:",
       all: "Todos", onlyGreen: "🟢 Solo verdes", roundGreen: "🟢 Confirmados esta semana",
-      sports: { football: "⚽ Fútbol", nfl: "🏈 NFL", rugby: "🏉 Rugby", nba: "🏀 NBA" },
-      sportName: { football: "Fútbol", nfl: "NFL", rugby: "Rugby", nba: "NBA", cricket: "Críquet", tennis: "Tenis", f1: "F1", boxing: "Boxeo", golf: "Golf", darts: "Dardos", "ice hockey": "Hockey sobre hielo" },
+      sports: { football: "⚽ Fútbol", nfl: "🏈 NFL", "college football": "🏈 College Football", rugby: "🏉 Rugby", nba: "🏀 NBA" },
+      sportName: { football: "Fútbol", nfl: "NFL", "college football": "College Football", rugby: "Rugby", nba: "NBA", cricket: "Críquet", tennis: "Tenis", f1: "F1", boxing: "Boxeo", golf: "Golf", darts: "Dardos", "ice hockey": "Hockey sobre hielo" },
       anyArea: "Todos los barrios", searchPh: "Busca por nombre o calle…",
       count: (n) => n === 1 ? "1 local" : n + " locales",
       more: (n) => n === 1 ? "Ver el local restante" : "Ver los " + n + " locales restantes",
@@ -462,7 +462,7 @@
     // opts.type: the type filter to start with (the home keeps it when the list is mounted again); opts.onType(type) on a change
     const st = { type: opts.type || "all", sport: "", area: "", q: "", limit: pageSize, from: null, view: null };
     let ctx = opts.ctx || {};
-    const sportsPresent = ["football", "nfl", "rugby", "nba"].filter((s) => venues.some((v) => v.sports.has(s)));
+    const sportsPresent = ["football", "nfl", "college football", "rugby", "nba"].filter((s) => venues.some((v) => v.sports.has(s)));
     const areas = [...new Set(venues.map((v) => v.barrio).filter(Boolean))].sort((a, b) => a.localeCompare(b));
     const uid = "mabl" + Math.random().toString(36).slice(2, 7);
 
