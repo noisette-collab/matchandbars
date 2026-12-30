@@ -2445,5 +2445,421 @@
     "urls": [
       "https://arclightsanangelo.com/events"
     ]
+  },
+  {
+    "id": "rtm-paddy-murphy-s",
+    "parser": "flow",
+    "tz": "Europe/Amsterdam",
+    "urls": [
+      "https://www.paddymurphys.nl/live-sports"
+    ]
+  },
+  {
+    "id": "ams-coco",
+    "parser": "flow",
+    "tz": "Europe/Amsterdam",
+    "urls": [
+      "https://cocosoutback.com/en/sports/"
+    ]
+  },
+  {
+    "id": "mu-ny-long-acre",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://longacrenyc.com/soccer/"
+    ]
+  },
+  {
+    "id": "lon-mccaffertys-crouch-end",
+    "parser": "flow",
+    "tz": "Europe/London",
+    "urls": [
+      "https://crouchend.mccaffertysbars.com/whats-on-london/"
+    ]
+  },
+  {
+    "id": "lon-white-horse-wembley",
+    "parser": "flow",
+    "tz": "Europe/London",
+    "urls": [
+      "https://www.whitehorsewembley.co.uk/live-sport"
+    ]
+  },
+  {
+    "id": "bournemouth-sharkeys-sports-bar",
+    "parser": "flow",
+    "tz": "Europe/London",
+    "urls": [
+      "https://www.sharkeyssportsbar.co.uk/live-sports"
+    ]
+  },
+  {
+    "id": "prague-waxy-malones-irish-bar",
+    "parser": "text",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://www.waxymalones.cz/live-sports"
+    ]
+  },
+  {
+    "id": "prague-rocky-oreillys-irish-pub",
+    "parser": "text",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://www.rockyoreillys.cz/live-sport"
+    ]
+  },
+  {
+    "id": "athens-sports-bar",
+    "parser": "flow",
+    "tz": "Europe/Athens",
+    "urls": [
+      "https://athenssportsbar.com/event-calendar/"
+    ]
+  },
+  {
+    "id": "prague-the-dutch-pub",
+    "parser": "flow",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://www.dutchpub.cz/cz/"
+    ]
+  },
+  {
+    "id": "new-york-the-addison",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://theaddisonny.com"
+    ]
+  },
+  {
+    "id": "atlanta-black-bear-tavern",
+    "parser": "flowafter",
+    "tz": "America/New_York",
+    "urls": [
+      "https://blackbeartavern.net/-events"
+    ]
+  },
+  {
+    "id": "miami-grails-wynwood",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://grailsmiami.com/events-calendar"
+    ]
+  },
+  {
+    "id": "portland-away-days-brewing",
+    "parser": "flow",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://www.awaydaysbrewing.com/weekly-schedule-1"
+    ]
+  },
+  {
+    "id": "gva-lady-godiva",
+    "parser": "flow",
+    "tz": "Europe/Zurich",
+    "urls": [
+      "https://www.ladyg.ch/sports.html"
+    ]
+  },
+  {
+    "id": "bologna-empire-pub",
+    "parser": "flowafter",
+    "tz": "Europe/Rome",
+    "urls": [
+      "https://www.empirebologna.it"
+    ]
+  },
+  {
+    "id": "london-pavilion-end",
+    "parser": "flow",
+    "tz": "Europe/London",
+    "urls": [
+      "https://www.pavilionendpub.co.uk/live-sport"
+    ]
+  },
+  {
+    "id": "orlando-the-castle-irish-pub-and-restaurant",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://thecastleirishpub.com/-events"
+    ]
+  },
+  {
+    "id": "prague-mccarthys-irish-pub",
+    "parser": "flow",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://www.mccarthys.cz/live-sports"
+    ]
+  },
+  {
+    "id": "budapest-passport-pub",
+    "parser": "flow",
+    "tz": "Europe/Budapest",
+    "urls": [
+      "https://www.passportpub.hu/sports"
+    ]
+  },
+  {
+    "id": "katy-home-run-dugout",
+    "parser": "flowafter",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.homerundugout.com/watch-parties"
+    ]
+  },
+  {
+    "id": "helsingborg-norrbro-ol-kok",
+    "parser": "flow",
+    "tz": "Europe/Stockholm",
+    "urls": [
+      "https://www.pubnorrbro.se"
+    ]
+  },
+  {
+    "id": "houston-social-beer-garden-htx",
+    "parser": "flow",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.socialbeergardenhtx.com/events"
+    ]
+  },
+  {
+    "id": "ams-sisters",
+    "parser": "flow",
+    "tz": "Europe/Amsterdam",
+    "urls": [
+      "https://www.threesisterspub.nl/nl/"
+    ]
+  },
+  {
+    "id": "bru-the-black-sheep",
+    "parser": "flowafter",
+    "tz": "Europe/Brussels",
+    "urls": [
+      "https://www.theblacksheepbrussels.be"
+    ]
+  },
+  {
+    "id": "frick-werk7",
+    "parser": "flow",
+    "tz": "Europe/Zurich",
+    "urls": [
+      "https://www.werk7.ch/live-sport-events"
+    ]
+  },
+  {
+    "id": "prague-durty-nellys-irish-pub",
+    "parser": "flow",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://durtynellys.cz"
+    ]
+  },
+  {
+    "id": "prague-gabbys-irish-pub",
+    "parser": "flow",
+    "tz": "Europe/Prague",
+    "urls": [
+      "https://www.gabbyspub.cz/cz/"
+    ]
+  },
+  {
+    "id": "naples-tavern-on-the-bay",
+    "parser": "flow",
+    "tz": "America/New_York",
+    "urls": [
+      "https://tavernonthebay.net"
+    ]
+  },
+  {
+    "id": "odense-kick-off-sportspub",
+    "parser": "flowafter",
+    "tz": "Europe/Copenhagen",
+    "urls": [
+      "https://www.kickoff-sportspub.dk/program/"
+    ]
+  },
+  {
+    "id": "lon-the-volley-bower",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/227654/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "oxford-st-aldates-tavern",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/2901/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "edinburgh-the-fountain",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/259217/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "dublin-mcgowans",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/158080/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "plainville-sliders-grill-bar",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/259707/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "chippenham-old-lane",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/127034/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "cardiff-the-crwys-hotel",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/126934/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "cardiff-the-old-arcade",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/127030/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "brewdog-dublin",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/123389/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "newport-the-llanwern-bull",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/127007/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "coventry-the-vale",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/142751/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "dorchester-sydney-arms",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/126918/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "cardiff-the-city-arms",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/142719/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "limerick-the-glen-tavern",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/20119/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "edinburgh-the-three-sisters",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/154510/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "cork-bru-bar",
+    "parser": "flow",
+    "tz": "Europe/Dublin",
+    "urls": [
+      "https://bruhostel.com/whats-on/"
+    ]
+  },
+  {
+    "id": "dublin-the-bernard-shaw",
+    "parser": "flow",
+    "tz": "Europe/Dublin",
+    "urls": [
+      "https://www.thebernardshaw.com/whats-on"
+    ]
+  },
+  {
+    "id": "budapest-james-joyce-irish-bar",
+    "parser": "flow",
+    "tz": "Europe/Budapest",
+    "urls": [
+      "https://www.jamesjoycebudapest.com"
+    ]
+  },
+  {
+    "id": "ant-the-irish-times-pub",
+    "parser": "blocks",
+    "tz": "Europe/Brussels",
+    "urls": [
+      "https://irish-times-pub.net/whats-on"
+    ]
+  },
+  {
+    "id": "dorchester-junction-hotel",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/4428/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "galway-an-pucan",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/20172/fixture/widget-json"
+    ]
+  },
+  {
+    "id": "dublin-tapped-late-bar-and-kitchen",
+    "parser": "fanzo",
+    "tz": "UTC",
+    "urls": [
+      "https://external-service.fanzo.com/venues/143966/fixture/widget-json"
+    ]
   }
 ]
