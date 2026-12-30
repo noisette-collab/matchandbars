@@ -7,8 +7,8 @@
 //                                   it in for-bars (Supabase match_confirmations) or has a valid round confirmation
 //                                   (Supabase venue_confirmations, set from /admin-confirm, expires on its own)
 //                           grey  = active venue with no confirmation recorded for that match (not "closed")
-//     no match selected + filter "Confirmed this round" (ctx.round from roundOf(), ctx.roundOn while the filter is on)
-//                        -> green = confirmed for at least one match of the current round (same rule, match by match);
+//     no match selected + filter "Confirmed this week" (ctx.round from roundOf(), ctx.roundOn while the filter is on)
+//                        -> green = confirmed for at least one match of this week still to finish (same rule, match by match);
 //                           the rest are hidden by the filter. The card and the pin popup list those matches.
 //   Team pages use the team's next match as the selected match. The card still says whether a venue is a
 //   supporters club or a sports bar (v.kind), but that never changes the colour.
@@ -23,7 +23,7 @@
       confirmed: "Confirmed", pena: "Official club", bar: "Sports bar",
       badgeConfirmed: "🟢 Confirmed", badgePena: "🔵 Official club", badgeBar: "⚪ Sports bar", badgeBarBlue: "🔵 Sports bar", badgePenaGrey: "⚪ Official club",
       tagBar: "🍺 Sports bar", clubsMeet: "Supporters clubs that meet here:",
-      all: "All", onlyGreen: "🟢 Only green", roundGreen: "🟢 Confirmed this round",
+      all: "All", onlyGreen: "🟢 Only green", roundGreen: "🟢 Confirmed this week",
       sports: { football: "⚽ Football", nfl: "🏈 NFL", rugby: "🏉 Rugby", nba: "🏀 NBA" },
       sportName: { football: "Football", nfl: "NFL", rugby: "Rugby", nba: "NBA", cricket: "Cricket", tennis: "Tennis", f1: "F1", boxing: "Boxing", golf: "Golf", darts: "Darts", "ice hockey": "Ice hockey" },
       anyArea: "All neighbourhoods", searchPh: "Search by name or street…",
@@ -36,10 +36,10 @@
       legendBlue: "All venues: pick a match to see who is showing it",
       legendGray: "Not confirmed for this match yet: ask before you go",
       legendGreen: "Confirmed: supporters clubs and venues that announced it",
-      legendRound: "Confirmed for at least one match this round: zoom out to see nearby areas",
-      roundWhy: "✅ Confirmed this round:", roundAny: "✅ Confirmed by Match & Bars for this round.", roundMore: (n) => `and ${n} more`, roundPlayed: "already played",
-      statsRound: (r) => `This round (${r})`, statsNone: "no matches in our calendar yet", statsOff: (l) => `${l} has no match in our calendar`,
-      statsGreen: (n, m) => `${n} ${n === "1" ? "venue" : "venues"} confirmed in green for ${m === 1 ? "its one match" : `at least one of its ${m} matches`}`,
+      legendRound: "Confirmed for at least one match this week: zoom out to see nearby areas",
+      roundWhy: "✅ Confirmed this week:", roundAny: "✅ Confirmed by Match & Bars for this week.", roundMore: (n) => `and ${n} more`,
+      statsRound: (r) => `This week (${r})`, statsNone: "no matches left in our calendar", statsOff: (l) => `${l} has no match left in our calendar`,
+      statsGreen: (n, m) => `${n} ${n === "1" ? "venue" : "venues"} confirmed in green for ${m === 1 ? "its one remaining match" : `at least one of its ${m} remaining matches`}`,
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
       web: "Website", screens: (n) => n === 1 ? "1 screen" : n + " screens", approx: "approximate location",
       notConfirmed: "⚠️ This venue has not confirmed the match yet. That does not mean it won't show it: check with them before you go.",
@@ -58,7 +58,7 @@
       confirmed: "Confirmado", pena: "Peña oficial", bar: "Bar deportivo",
       badgeConfirmed: "🟢 Confirmado", badgePena: "🔵 Peña oficial", badgeBar: "⚪ Bar deportivo", badgeBarBlue: "🔵 Bar deportivo", badgePenaGrey: "⚪ Peña oficial",
       tagBar: "🍺 Bar deportivo", clubsMeet: "Peñas que se reúnen aquí:",
-      all: "Todos", onlyGreen: "🟢 Solo verdes", roundGreen: "🟢 Confirmados esta jornada",
+      all: "Todos", onlyGreen: "🟢 Solo verdes", roundGreen: "🟢 Confirmados esta semana",
       sports: { football: "⚽ Fútbol", nfl: "🏈 NFL", rugby: "🏉 Rugby", nba: "🏀 NBA" },
       sportName: { football: "Fútbol", nfl: "NFL", rugby: "Rugby", nba: "NBA", cricket: "Críquet", tennis: "Tenis", f1: "F1", boxing: "Boxeo", golf: "Golf", darts: "Dardos", "ice hockey": "Hockey sobre hielo" },
       anyArea: "Todos los barrios", searchPh: "Busca por nombre o calle…",
@@ -71,10 +71,10 @@
       legendBlue: "Todos los locales: elige un partido para ver quién lo pone",
       legendGray: "Sin confirmar para este partido: pregunta antes de ir",
       legendGreen: "Confirmado: peñas y locales que lo anuncian",
-      legendRound: "Confirmado para al menos un partido de esta jornada: aleja el mapa para ver zonas cercanas",
-      roundWhy: "✅ Confirmado esta jornada:", roundAny: "✅ Confirmado por Match & Bars para esta jornada.", roundMore: (n) => `y ${n} más`, roundPlayed: "ya jugado",
-      statsRound: (r) => `Esta jornada (${r})`, statsNone: "aún no hay partidos en nuestro calendario", statsOff: (l) => `el ${l} no juega ningún partido de nuestro calendario`,
-      statsGreen: (n, m) => `${n} ${n === "1" ? "local confirmado" : "locales confirmados"} en verde para ${m === 1 ? "su único partido" : `al menos uno de sus ${m} partidos`}`,
+      legendRound: "Confirmado para al menos un partido de esta semana: aleja el mapa para ver zonas cercanas",
+      roundWhy: "✅ Confirmado esta semana:", roundAny: "✅ Confirmado por Match & Bars para esta semana.", roundMore: (n) => `y ${n} más`,
+      statsRound: (r) => `Esta semana (${r})`, statsNone: "no quedan partidos en nuestro calendario", statsOff: (l) => `el ${l} no tiene partidos por jugar en nuestro calendario`,
+      statsGreen: (n, m) => `${n} ${n === "1" ? "local confirmado" : "locales confirmados"} en verde para ${m === 1 ? "el único partido por jugar" : `al menos uno de sus ${m} partidos por jugar`}`,
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
       web: "Web", screens: (n) => n === 1 ? "1 pantalla" : n + " pantallas", approx: "ubicación aproximada",
       notConfirmed: "⚠️ Este local aún no ha confirmado el partido. No quiere decir que no lo ponga: pregúntale antes de ir.",
@@ -267,7 +267,7 @@
   }
   const isConfirmed = (v, ctx) => !!confirmedBy(v, ctx);
 
-  // ---------- Current round (no match selected) ----------
+  // ---------- This week (no match selected): matches still to play or being played, until Sunday, Madrid time ----------
   // Same round as the coverage counter and the round confirmations: weekend Fri–Sun or midweek Mon–Thu, Madrid time.
   // Team names of data/fixtures.json -> "team" of bars.json (same table as tools/generate_match_pages.py › ALIASES)
   const TEAM_ALIASES = {
@@ -282,24 +282,27 @@
   function madridToday() {
     try { return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid" }).format(new Date()); } catch (e) { return today(); }
   }
-  // { from, to, matches: [{ key, teams, date, time, competition, label }] }: all the round's matches, already played included
+  // { from, to, matches: [{ key, teams, date, time, competition, label }] }: this week's matches from now to Sunday; finished ones drop out
+  // Approximate length per sport (same as tools/prerender_places.py › match_open); times are in UTC
+  function matchOpen(m) {
+    const c = m.competition || "", mins = /NFL|College Football/.test(c) ? 225 : /NBA/.test(c) ? 165 : 125;
+    return m.time ? new Date(m.date + "T" + m.time + ":00Z").getTime() + mins * 6e4 > Date.now() : m.date >= today();
+  }
   function roundOf(fixtures) {
     const d = madridToday(), day = new Date(d + "T12:00:00Z");
     const wd = (day.getUTCDay() + 6) % 7; // Monday 0 … Sunday 6
-    const start = new Date(day.getTime() - (wd >= 4 ? wd - 4 : wd) * 864e5);
-    const from = start.toISOString().slice(0, 10);
-    const to = new Date(start.getTime() + (wd >= 4 ? 2 : 3) * 864e5).toISOString().slice(0, 10);
+    const to = new Date(day.getTime() + (6 - wd) * 864e5).toISOString().slice(0, 10);
     const seen = new Set(), matches = [];
     const all = [...((fixtures && fixtures.highlights) || [])];
     ((fixtures && fixtures.competitions) || []).forEach((c) => (c.matches || []).forEach((m) => all.push(Object.assign({ competition: c.name }, m))));
     all.forEach((m) => {
       const key = m.date + "|" + m.home + "|" + m.away;
-      if (!m.date || m.date < from || m.date > to || seen.has(key)) return;
+      if (!m.date || !matchOpen(m) || m.date > to || seen.has(key)) return;
       seen.add(key);
       matches.push({ key, teams: [m.home, m.away].map((x) => TEAM_ALIASES[x] || x), date: m.date, time: m.time || "", competition: m.competition || "", label: m.home + " vs " + m.away });
     });
     matches.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
-    return { from, to, matches, cache: new Map() };
+    return { from: d, to, matches, cache: new Map() };
   }
   // Matches of the round a venue is confirmed for (same rule as a picked match); [] when none
   function roundMatches(v, round) {
@@ -307,10 +310,10 @@
     if (!round.cache.has(v.key)) round.cache.set(v.key, round.matches.filter((m) => confirmedBy(v, { match: m })));
     return round.cache.get(v.key);
   }
-  // A round confirmation from /admin-confirm with no match of data/fixtures.json in it still counts as green
-  const roundGreen = (v, round) => !!round && (roundMatches(v, round).length > 0 || roundFor(v, null).length > 0);
+  // A round confirmation from /admin-confirm for no match in particular still counts as green
+  const roundGreen = (v, round) => !!round && (roundMatches(v, round).length > 0 || roundFor(v, null).some((r) => !r.match_key));
   // Coverage counter (#mab-stats): the round sentence written by tools/prerender_places.py › coverage(), counted again
-  // with the current round and the live confirmations, so it always equals the "Confirmed this round" filter
+  // with the matches left and the live confirmations, so it always equals the "Confirmed this week" filter
   function fillRound(venues, round, label) {
     const el = document.querySelector("#mab-stats .mab-round");
     if (!el || !round || !venues.length) return;
@@ -321,7 +324,7 @@
       const d = new Date(iso + "T12:00:00Z");
       return `<time datetime="${iso}">${days[d.getUTCDay()]} ${d.getUTCDate()}${month ? " " + months[d.getUTCMonth()] : ""}</time>`;
     };
-    const range = day(round.from, round.from.slice(0, 7) !== round.to.slice(0, 7)) + " – " + day(round.to, true);
+    const range = round.from === round.to ? day(round.to, true) : day(round.from, round.from.slice(0, 7) !== round.to.slice(0, 7)) + " – " + day(round.to, true);
     const n = venues.filter((v) => roundGreen(v, round)).length;
     const num = LANG === "es" && n < 10000 ? String(n) : n.toLocaleString(LANG === "es" ? "es-ES" : "en-GB");
     const text = !round.matches.length ? t("statsNone") : label && !n ? t("statsOff", esc(label)) : t("statsGreen", num, round.matches.length);
@@ -334,17 +337,15 @@
     return d.toLocaleString(LANG === "es" ? "es-ES" : "en-GB", o);
   }
   function roundWhy(v, round) {
-    const d = madridToday(), all = roundMatches(v, round);
-    // Matches still to come first; the ones already played stay, marked as such
-    const ms = all.filter((m) => m.date >= d).concat(all.filter((m) => m.date < d));
+    const ms = roundMatches(v, round);
     if (!ms.length) return `<p class="mab-why">${t("roundAny")}</p>`;
-    const shown = ms.slice(0, 4).map((m) => `${esc(m.label)} <span class="mab-when">(${esc(matchWhen(m))}${m.date < d ? ", " + esc(t("roundPlayed")) : ""})</span>`);
+    const shown = ms.slice(0, 4).map((m) => `${esc(m.label)} <span class="mab-when">(${esc(matchWhen(m))})</span>`);
     if (ms.length > 4) shown.push(esc(t("roundMore", ms.length - 4)));
     return `<p class="mab-why">${t("roundWhy")} ${shown.join(" · ")}</p>`;
   }
 
   function state(v, ctx) {
-    // No match selected, filter "Confirmed this round" on: green for the venues confirmed for one of its matches
+    // No match selected, filter "Confirmed this week" on: green for the venues confirmed for one of its matches
     if (!(ctx && ctx.match && ctx.match.key) && ctx && ctx.roundOn) return roundGreen(v, ctx.round) ? "green" : "blue";
     // No match selected (home, city pages, team pages with no upcoming match): every venue blue, no green
     if (!(ctx && ctx.match && ctx.match.key)) return "blue";
@@ -495,7 +496,7 @@
     function chips() {
       const base = venues.filter((v) => matchesBase(v));
       // Colours already say club / bar / confirmed: the only type filter is "Only green" once a match is selected,
-      // and "Confirmed this round" with no match selected (when the page gives the round and it has matches)
+      // and "Confirmed this week" with no match selected (when the page gives the round and it has matches)
       const types = ctx.match && ctx.match.key ? [["all", t("all")], ["confirmed", t("onlyGreen")]]
         : ctx.round && ctx.round.matches.length ? [["all", t("all")], ["round", t("roundGreen")]] : [];
       const tbox = $('[data-f="type"]');
@@ -517,7 +518,7 @@
     function draw() {
       const hasMatch = !!(ctx.match && ctx.match.key);
       if (hasMatch ? st.type === "round" : st.type !== "round" || !ctx.round) st.type = "all";
-      // With "Confirmed this round" on, the cards, the pins and the legend use the round's green
+      // With "Confirmed this week" on, the cards, the pins and the legend use the round's green
       const c = st.type === "round" ? Object.assign({}, ctx, { roundOn: true }) : ctx;
       // A match with no green venue here: say so, keep the nearest grey options and invite the bars to confirm
       const ng = $(`#${uid}-nogreen`), m = ctx.match;

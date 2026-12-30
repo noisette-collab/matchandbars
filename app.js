@@ -64,7 +64,7 @@
   let bars = [];
   let venues = [];
   let featured = new Set();   // venues written in the HTML by tools/prerender_places.py (#home-featured)
-  let ctx = {};               // { match: { key, teams, date, competition, label } } or { round } (no match: filter "Confirmed this round")
+  let ctx = {};               // { match: { key, teams, date, competition, label } } or { round } (no match: filter "Confirmed this week")
   let round = null;           // current round from data/fixtures.json (mab.js › roundOf)
   let listType = "all";       // type filter of the list ("round", "confirmed"), kept when the list is mounted again
   let scope = { kind: "all" }; // all | city {city} | near {pos, city?, approx?} | text {q}
@@ -161,7 +161,7 @@
     list = M.mountList($("home-list"), items, {
       ctx, pageSize: 18, orderBy: "state", featured: scope.kind === "all" ? featured : null,
       search: false, near: false, areas: scope.kind === "city", type: listType, onType: (tp) => { listType = tp; },
-      // c = ctx plus roundOn while "Confirmed this round" is on: the map and the legend follow the list's filter
+      // c = ctx plus roundOn while "Confirmed this week" is on: the map and the legend follow the list's filter
       onChange: (shown, c) => { if (mapApi) mapApi.update(shown, c); if (lg) lg.innerHTML = M.legend(c, true); }
     });
     if (from) list.setFrom(from);
