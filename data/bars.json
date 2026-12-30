@@ -20490,6 +20490,36 @@
       "2026-12-12|Liverpool|Leeds", "2026-12-19|Leeds|Fulham", "2026-12-29|Hull|Leeds"]
   },
   {
+    "id": "fulham-denver-dnvr-bar",
+    "name": "Colorado Fulham supporters (DNVR Bar)",
+    "venue": "denver-dnvr-bar",
+    "venueName": "DNVR Bar",
+    "city": "Denver",
+    "zone": "Colorado",
+    "address": "2239 E Colfax Ave, Denver, CO 80206 (DNVR Bar, Colfax & York)",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.74019,
+    "lng": -104.95995,
+    "maps": "https://maps.google.com/?q=DNVR+Bar+2239+E+Colfax+Ave+Denver",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Fulham matches",
+    "notes": "Fulham supporters in Colorado, who meet at DNVR Bar. Watch party: Fulham vs Arsenal on Wed 30 Dec 2026, 12:30 PM (Denver time), with match sound; doors open at 12:00 PM.",
+    "notesEs": "Aficionados del Fulham en Colorado, que se reúnen en DNVR Bar. Watch party: Fulham - Arsenal el miércoles 30 de diciembre de 2026 a las 12:30 (hora de Denver), con el sonido del partido; el bar abre a las 12:00.",
+    "source": "Instagram @dnvrbar",
+    "isPena": true,
+    "team": "Fulham",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-30|Fulham|Arsenal"
+    ]
+  },
+  {
     "id": "dortmund-buenosaires-locos-x-el-futbol",
     "name": "Dortmund Argentina (Locos x el Fútbol)",
     "city": "Buenos Aires",
