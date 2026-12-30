@@ -18609,6 +18609,34 @@
     "confirmedMatches": ["2026-12-13|San Francisco 49ers|Los Angeles Rams", "2026-12-18|Los Angeles Chargers|San Francisco 49ers", "2026-12-27|Kansas City Chiefs|San Francisco 49ers"]
   },
   {
+    "id": "burbank-fujiya",
+    "name": "Fujiya",
+    "venue": "burbank-fujiya",
+    "venueName": "Fujiya",
+    "city": "Los Angeles",
+    "zone": "Burbank",
+    "address": "208 E Palm Ave, Burbank, CA 91502",
+    "sports": [
+      "nfl"
+    ],
+    "lat": 34.182432,
+    "lng": -118.310478,
+    "maps": "https://maps.google.com/?q=Fujiya+208+E+Palm+Ave+Burbank",
+    "phone": "+1 818-848-0688",
+    "instagram": "@fujiya_burbank",
+    "tags": [
+      "nfl",
+      "japanese restaurant",
+      "izakaya"
+    ],
+    "bestFor": "NFL games",
+    "notes": "Japanese sushi bar and izakaya in Burbank. Rams fan group World Tour Rams (@worldtourrams) held its Christmas Day 2026 watch party here (Rams vs Seahawks).",
+    "notesEs": "Sushi bar e izakaya japonés en Burbank. El grupo de aficionados World Tour Rams (@worldtourrams) hizo aquí su watch party del día de Navidad de 2026 (Rams - Seahawks).",
+    "source": "Instagram @worldtourrams, @fujiya_burbank; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
     "id": "royal-ramily-la-the-liberties",
     "name": "Royal Ramily (The Liberties)",
     "city": "Los Angeles",
