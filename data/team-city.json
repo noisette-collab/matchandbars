@@ -164,6 +164,12 @@
     "clubs": 2
   },
   {
+    "team": "Arsenal",
+    "city": "Seattle",
+    "page": "arsenal-in-seattle.html",
+    "clubs": 2
+  },
+  {
     "team": "Atlético Madrid",
     "city": "Düsseldorf",
     "page": "atletico-in-dusseldorf.html",
@@ -932,6 +938,13 @@
   },
   {
     "team": "Everton",
+    "city": "Seattle",
+    "page": "everton-in-seattle.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Everton",
     "city": "Washington",
     "page": "everton-in-washington.html",
     "clubs": 1,
@@ -1198,6 +1211,13 @@
   },
   {
     "team": "Liverpool",
+    "city": "Seattle",
+    "page": "liverpool-in-seattle.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
     "city": "Tampa",
     "page": "liverpool-in-tampa.html",
     "clubs": 1,
@@ -1214,6 +1234,13 @@
     "team": "Liverpool",
     "city": "Toronto",
     "page": "liverpool-in-toronto.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester City",
+    "city": "Baton Rouge",
+    "page": "manchester-city-in-baton-rouge.html",
     "clubs": 1,
     "noindex": true
   },
@@ -1298,6 +1325,13 @@
     "team": "Manchester City",
     "city": "Raleigh",
     "page": "manchester-city-in-raleigh.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Manchester City",
+    "city": "Seattle",
+    "page": "manchester-city-in-seattle.html",
     "clubs": 1,
     "noindex": true
   },
@@ -1583,6 +1617,13 @@
   },
   {
     "team": "Real Madrid",
+    "city": "Seattle",
+    "page": "realmadrid-in-seattle.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Madrid",
     "city": "Tampa",
     "page": "realmadrid-in-tampa.html",
     "clubs": 1,
@@ -1669,6 +1710,13 @@
     "team": "Tottenham",
     "city": "Atlanta",
     "page": "tottenham-in-atlanta.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Tottenham",
+    "city": "Baton Rouge",
+    "page": "tottenham-in-baton-rouge.html",
     "clubs": 1,
     "noindex": true
   },
