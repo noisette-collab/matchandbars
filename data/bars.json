@@ -11447,6 +11447,8 @@
   {
   "id": "arsenal-austin",
   "name": "Austin Gooners",
+  "venue": "austin-tavern",
+  "venueName": "The Tavern",
   "city": "Austin",
   "zone": "USA",
   "address": "922 W 12th St, Austin, TX 78703 (The Tavern)",
@@ -16789,6 +16791,8 @@
   {
     "id": "realmadrid-sanantonio-ojoslocos",
     "name": "Peña Madridista San Antonio (Ojos Locos Sports Cantina)",
+    "venue": "san-antonio-ojos-locos-sports-cantina",
+    "venueName": "Ojos Locos Sports Cantina",
     "city": "San Antonio",
     "zone": "Northwest Side",
     "address": "Ojos Locos Sports Cantina, 5809 NW Loop 410, San Antonio, TX 78238",
@@ -80555,5 +80559,5387 @@
     "confirmedMatches": [
       "2027-01-03|San Francisco 49ers|Philadelphia Eagles"
     ]
+  },
+  {
+    "id": "houston-little-woodrows-eado",
+    "name": "Little Woodrow's EaDo",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "801 St Emanuel St, Houston, TX 77003",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.75268,
+    "lng": -95.35428,
+    "maps": "https://maps.google.com/?q=Little+Woodrow%27s+EaDo+801+St+Emanuel+St%2C+Houston%2C+TX+77003",
+    "web": "https://littlewoodrows.com/locations/",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "littlewoodrows.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-toms-watch-bar",
+    "name": "Tom's Watch Bar",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "1204 Caroline St #161, Houston, TX 77002",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.75385,
+    "lng": -95.36361,
+    "maps": "https://maps.google.com/?q=Tom%27s+Watch+Bar+1204+Caroline+St+%23161%2C+Houston%2C+TX+77002",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-biggios",
+    "name": "Biggio's",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "1777 Walker St, Houston, TX 77010",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.7539,
+    "lng": -95.35782,
+    "maps": "https://maps.google.com/?q=Biggio%27s+1777+Walker+St%2C+Houston%2C+TX+77010",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-pour-behavior",
+    "name": "Pour Behavior",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "2211 Travis St, Houston, TX 77002",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.74839,
+    "lng": -95.37293,
+    "maps": "https://maps.google.com/?q=Pour+Behavior+2211+Travis+St%2C+Houston%2C+TX+77002",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-little-woodrows-midtown",
+    "name": "Little Woodrow's Midtown",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "2306 Brazos St, Houston, TX 77006",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.74981,
+    "lng": -95.37701,
+    "maps": "https://maps.google.com/?q=Little+Woodrow%27s+Midtown+2306+Brazos+St%2C+Houston%2C+TX+77006",
+    "web": "https://littlewoodrows.com/locations/",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "littlewoodrows.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-on-the-kirb",
+    "name": "On The Kirb",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "2521 Bagby St, Houston, TX 77006",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.74892,
+    "lng": -95.37882,
+    "maps": "https://maps.google.com/?q=On+The+Kirb+2521+Bagby+St%2C+Houston%2C+TX+77006",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-texas-tailgate",
+    "name": "Texas Tailgate",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "2401 Texas Ave, Houston, TX 77003",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.75278,
+    "lng": -95.35039,
+    "maps": "https://maps.google.com/?q=Texas+Tailgate+2401+Texas+Ave%2C+Houston%2C+TX+77003",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-dog-house-tavern",
+    "name": "The Dog House Tavern",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "2517 Bagby St, Houston, TX 77006",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.74894,
+    "lng": -95.3788,
+    "maps": "https://maps.google.com/?q=The+Dog+House+Tavern+2517+Bagby+St%2C+Houston%2C+TX+77006",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-social-beer-garden-htx",
+    "name": "Social Beer Garden HTX",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "3101 San Jacinto St, Houston, TX 77004",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.74111,
+    "lng": -95.37483,
+    "maps": "https://maps.google.com/?q=Social+Beer+Garden+HTX+3101+San+Jacinto+St%2C+Houston%2C+TX+77004",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-sams-boat-galleria",
+    "name": "Sam's Boat Galleria",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "5720 Richmond Ave, Houston, TX 77057",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.73158,
+    "lng": -95.47959,
+    "maps": "https://maps.google.com/?q=Sam%27s+Boat+Galleria+5720+Richmond+Ave%2C+Houston%2C+TX+77057",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-rons-pub",
+    "name": "Ron's Pub",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "1826 Fountain View Dr, Houston, TX 77057",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.74879,
+    "lng": -95.48607,
+    "maps": "https://maps.google.com/?q=Ron%27s+Pub+1826+Fountain+View+Dr%2C+Houston%2C+TX+77057",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-ducky-mcshweeneys-pub",
+    "name": "Ducky McShweeney's Pub",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "2025 Post Oak Blvd Ste B, Houston, TX 77056",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.74516,
+    "lng": -95.46101,
+    "maps": "https://maps.google.com/?q=Ducky+McShweeney%27s+Pub+2025+Post+Oak+Blvd+Ste+B%2C+Houston%2C+TX+77056",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-als-sports-bar",
+    "name": "Al's Sports Bar",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "16203 Westheimer Rd #102, Houston, TX 77082",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.71984,
+    "lng": -95.67143,
+    "maps": "https://maps.google.com/?q=Al%27s+Sports+Bar+16203+Westheimer+Rd+%23102%2C+Houston%2C+TX+77082",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-jakes-sports-bar",
+    "name": "Jake's Sports Bar",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "2944 Chimney Rock Rd, Houston, TX 77056",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.73491,
+    "lng": -95.47659,
+    "maps": "https://maps.google.com/?q=Jake%27s+Sports+Bar+2944+Chimney+Rock+Rd%2C+Houston%2C+TX+77056",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-prospect-park",
+    "name": "Prospect Park",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "3100 Fountain View Dr, Houston, TX 77057",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.733,
+    "lng": -95.4843,
+    "maps": "https://maps.google.com/?q=Prospect+Park+3100+Fountain+View+Dr%2C+Houston%2C+TX+77057",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-on-the-rox",
+    "name": "On the Rox",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "10535 Jones Rd Ste 300, Houston, TX 77065",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.90455,
+    "lng": -95.58465,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=On+the+Rox+10535+Jones+Rd+Ste+300%2C+Houston%2C+TX+77065",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "spring-stadium-bar-grill",
+    "name": "Stadium Bar & Grill",
+    "city": "Spring",
+    "zone": "Spring",
+    "address": "1428 Spring Cypress Rd, Spring, TX 77373",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.07582,
+    "lng": -95.43372,
+    "maps": "https://maps.google.com/?q=Stadium+Bar+%26+Grill+1428+Spring+Cypress+Rd%2C+Spring%2C+TX+77373",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "spring-walk-ons",
+    "name": "Walk-On's",
+    "city": "Spring",
+    "zone": "Spring",
+    "address": "21930 Kuykendahl Rd, Spring, TX 77389",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.08781,
+    "lng": -95.52775,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Walk-On%27s+21930+Kuykendahl+Rd%2C+Spring%2C+TX+77389",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "pasadena-texas-tricity-beer-garden",
+    "name": "TriCity Beer Garden",
+    "city": "Pasadena (Texas)",
+    "zone": "Pasadena",
+    "address": "7337 Spencer Hwy, Pasadena, TX 77505",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.66367,
+    "lng": -95.12615,
+    "maps": "https://maps.google.com/?q=TriCity+Beer+Garden+7337+Spencer+Hwy%2C+Pasadena%2C+TX+77505",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "pasadena-texas-turn-around-club",
+    "name": "Turn Around Club",
+    "city": "Pasadena (Texas)",
+    "zone": "Pasadena",
+    "address": "5830 Spencer Hwy, Pasadena, TX 77505",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.66565,
+    "lng": -95.15249,
+    "maps": "https://maps.google.com/?q=Turn+Around+Club+5830+Spencer+Hwy%2C+Pasadena%2C+TX+77505",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "pasadena-texas-da-stadium",
+    "name": "Da Stadium",
+    "city": "Pasadena (Texas)",
+    "zone": "Pasadena",
+    "address": "5231 Burke Rd #800, Pasadena, TX 77504",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.63301,
+    "lng": -95.18099,
+    "maps": "https://maps.google.com/?q=Da+Stadium+5231+Burke+Rd+%23800%2C+Pasadena%2C+TX+77504",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houston-2-a-days-sports-bar",
+    "name": "2-A-Days Sports Bar",
+    "city": "Houston",
+    "zone": "Houston",
+    "address": "10555 Pearland Pkwy Ste G, Houston, TX 77089",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.59699,
+    "lng": -95.26609,
+    "maps": "https://maps.google.com/?q=2-A-Days+Sports+Bar+10555+Pearland+Pkwy+Ste+G%2C+Houston%2C+TX+77089",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "la-porte-man-kind-sports-bar",
+    "name": "Man Kind Sports Bar",
+    "city": "La Porte",
+    "zone": "La Porte",
+    "address": "11001 W Fairmont Pkwy, La Porte, TX 77571",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.652,
+    "lng": -95.06038,
+    "maps": "https://maps.google.com/?q=Man+Kind+Sports+Bar+11001+W+Fairmont+Pkwy%2C+La+Porte%2C+TX+77571",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "katy-home-run-dugout",
+    "name": "Home Run Dugout",
+    "city": "Katy",
+    "zone": "Katy",
+    "address": "1220 Grand W Blvd, Katy, TX 77449",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.78893,
+    "lng": -95.76839,
+    "maps": "https://maps.google.com/?q=Home+Run+Dugout+1220+Grand+W+Blvd%2C+Katy%2C+TX+77449",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "katy-walk-ons",
+    "name": "Walk-On's",
+    "city": "Katy",
+    "zone": "Katy",
+    "address": "23213 Grand Cir Blvd, Katy, TX 77449",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.78751,
+    "lng": -95.7723,
+    "maps": "https://maps.google.com/?q=Walk-On%27s+23213+Grand+Cir+Blvd%2C+Katy%2C+TX+77449",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "katy-spectators-bar-grill",
+    "name": "Spectators Bar & Grill",
+    "city": "Katy",
+    "zone": "Katy",
+    "address": "25140 Kingsland Blvd Ste 1000, Katy, TX 77494",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.77192,
+    "lng": -95.8064,
+    "maps": "https://maps.google.com/?q=Spectators+Bar+%26+Grill+25140+Kingsland+Blvd+Ste+1000%2C+Katy%2C+TX+77494",
+    "web": "https://spectatorsbargrill.com/",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "spectatorsbargrill.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "katy-stars-sports-bar-grill",
+    "name": "Stars Sports Bar & Grill",
+    "city": "Katy",
+    "zone": "Katy",
+    "address": "414 W Grand Pkwy S #190, Katy, TX 77494",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.75368,
+    "lng": -95.77644,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Stars+Sports+Bar+%26+Grill+414+W+Grand+Pkwy+S+%23190%2C+Katy%2C+TX+77494",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "katy-wellhead-sports-bar",
+    "name": "The Wellhead Sports Bar",
+    "city": "Katy",
+    "zone": "Katy",
+    "address": "1315 W Grand Pkwy S Ste 101, Katy, TX 77494",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.74914,
+    "lng": -95.77463,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=The+Wellhead+Sports+Bar+1315+W+Grand+Pkwy+S+Ste+101%2C+Katy%2C+TX+77494",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sugar-land-spectators-lake-pointe",
+    "name": "Spectators Lake Pointe",
+    "city": "Sugar Land",
+    "zone": "Sugar Land",
+    "address": "1525 Lake Pointe Pkwy Ste 100, Sugar Land, TX 77478",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.60257,
+    "lng": -95.62108,
+    "maps": "https://maps.google.com/?q=Spectators+Lake+Pointe+1525+Lake+Pointe+Pkwy+Ste+100%2C+Sugar+Land%2C+TX+77478",
+    "web": "https://spectatorsbargrill.com/",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "spectatorsbargrill.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sugar-land-little-woodrows",
+    "name": "Little Woodrow's",
+    "city": "Sugar Land",
+    "zone": "Sugar Land",
+    "address": "16535 Southwest Fwy Ste 2608, Sugar Land, TX 77479",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.59181,
+    "lng": -95.62564,
+    "maps": "https://maps.google.com/?q=Little+Woodrow%27s+16535+Southwest+Fwy+Ste+2608%2C+Sugar+Land%2C+TX+77479",
+    "web": "https://littlewoodrows.com/locations/",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "littlewoodrows.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "sugar-land-spectators-riverstone",
+    "name": "Spectators Riverstone",
+    "city": "Sugar Land",
+    "zone": "Sugar Land",
+    "address": "18702 University Blvd, Sugar Land, TX 77479",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.54819,
+    "lng": -95.58851,
+    "maps": "https://maps.google.com/?q=Spectators+Riverstone+18702+University+Blvd%2C+Sugar+Land%2C+TX+77479",
+    "web": "https://spectatorsbargrill.com/",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "spectatorsbargrill.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "spring-community-fieldhouse",
+    "name": "Community Fieldhouse",
+    "city": "Spring",
+    "zone": "Spring",
+    "address": "2007 Riley Fuzzel Rd, Spring, TX 77386",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.09685,
+    "lng": -95.40251,
+    "maps": "https://maps.google.com/?q=Community+Fieldhouse+2007+Riley+Fuzzel+Rd%2C+Spring%2C+TX+77386",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "the-woodlands-ronny-gs",
+    "name": "Ronny G's",
+    "city": "The Woodlands",
+    "zone": "The Woodlands",
+    "address": "1027 Sawdust Rd Ste 400, The Woodlands, TX 77380",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.12655,
+    "lng": -95.45753,
+    "maps": "https://maps.google.com/?q=Ronny+G%27s+1027+Sawdust+Rd+Ste+400%2C+The+Woodlands%2C+TX+77380",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "spring-wolfies",
+    "name": "Wolfies",
+    "city": "Spring",
+    "zone": "Spring",
+    "address": "25550 I-45, Spring, TX 77386",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.13241,
+    "lng": -95.44376,
+    "maps": "https://maps.google.com/?q=Wolfies+25550+I-45%2C+Spring%2C+TX+77386",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "the-woodlands-on-the-kirb",
+    "name": "On The Kirb",
+    "city": "The Woodlands",
+    "zone": "The Woodlands",
+    "address": "6777 Woodlands Pkwy, The Woodlands, TX 77382",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.18116,
+    "lng": -95.53777,
+    "maps": "https://maps.google.com/?q=On+The+Kirb+6777+Woodlands+Pkwy%2C+The+Woodlands%2C+TX+77382",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "spring-flying-pug-sports-bar",
+    "name": "Flying Pug Sports Bar",
+    "city": "Spring",
+    "zone": "Spring",
+    "address": "592 Sawdust Rd, Spring, TX 77380",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.12676,
+    "lng": -95.45108,
+    "maps": "https://maps.google.com/?q=Flying+Pug+Sports+Bar+592+Sawdust+Rd%2C+Spring%2C+TX+77380",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "spring-sawyer-park-icehouse",
+    "name": "Sawyer Park Icehouse",
+    "city": "Spring",
+    "zone": "Spring",
+    "address": "314 Pruitt Rd, Spring, TX 77380",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.11953,
+    "lng": -95.44524,
+    "maps": "https://maps.google.com/?q=Sawyer+Park+Icehouse+314+Pruitt+Rd%2C+Spring%2C+TX+77380",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "pearland-bogies-pub-and-grill",
+    "name": "Bogies Pub and Grill",
+    "city": "Pearland",
+    "zone": "Pearland",
+    "address": "9330 W Broadway St Ste E500, Pearland, TX 77584",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.55843,
+    "lng": -95.3644,
+    "maps": "https://maps.google.com/?q=Bogies+Pub+and+Grill+9330+W+Broadway+St+Ste+E500%2C+Pearland%2C+TX+77584",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "pearland-hometown-sports-bar-grill",
+    "name": "Hometown Sports Bar & Grill",
+    "city": "Pearland",
+    "zone": "Pearland",
+    "address": "1853 Pearland Pkwy #135, Pearland, TX 77581",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.576,
+    "lng": -95.26465,
+    "maps": "https://maps.google.com/?q=Hometown+Sports+Bar+%26+Grill+1853+Pearland+Pkwy+%23135%2C+Pearland%2C+TX+77581",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "league-city-legends-sports-grill",
+    "name": "Legends Sports Grill",
+    "city": "League City",
+    "zone": "League City",
+    "address": "6011 W Main St Ste B106, League City, TX 77573",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.489,
+    "lng": -95.15814,
+    "maps": "https://maps.google.com/?q=Legends+Sports+Grill+6011+W+Main+St+Ste+B106%2C+League+City%2C+TX+77573",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dallas-dudleys-sports-grill",
+    "name": "Dudley's Sports Grill",
+    "city": "Dallas",
+    "zone": "Dallas",
+    "address": "2927 N Henderson Ave, Dallas, TX 75206",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.82105,
+    "lng": -96.78524,
+    "maps": "https://maps.google.com/?q=Dudley%27s+Sports+Grill+2927+N+Henderson+Ave%2C+Dallas%2C+TX+75206",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dallas-frankies-downtown",
+    "name": "Frankie's Downtown",
+    "city": "Dallas",
+    "zone": "Dallas",
+    "address": "1303 Main St, Dallas, TX 75202",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.78033,
+    "lng": -96.8009,
+    "maps": "https://maps.google.com/?q=Frankie%27s+Downtown+1303+Main+St%2C+Dallas%2C+TX+75202",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dallas-daps-bar",
+    "name": "Daps Bar",
+    "city": "Dallas",
+    "zone": "Dallas",
+    "address": "2010 Commerce St, Dallas, TX 75201",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.78097,
+    "lng": -96.79373,
+    "maps": "https://maps.google.com/?q=Daps+Bar+2010+Commerce+St%2C+Dallas%2C+TX+75201",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dallas-charlies-tavern-kitchen",
+    "name": "Charlie's Tavern & Kitchen",
+    "city": "Dallas",
+    "zone": "Dallas",
+    "address": "10677 E NW Hwy Ste 400, Dallas, TX 75238",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.86354,
+    "lng": -96.70099,
+    "maps": "https://maps.google.com/?q=Charlie%27s+Tavern+%26+Kitchen+10677+E+NW+Hwy+Ste+400%2C+Dallas%2C+TX+75238",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dallas-good-times-sports-bar",
+    "name": "Good Times Sports Bar",
+    "city": "Dallas",
+    "zone": "Dallas",
+    "address": "1636 W Mockingbird Ln, Dallas, TX 75235",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.82217,
+    "lng": -96.85804,
+    "maps": "https://maps.google.com/?q=Good+Times+Sports+Bar+1636+W+Mockingbird+Ln%2C+Dallas%2C+TX+75235",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dallas-barra-libre",
+    "name": "Barra Libre",
+    "city": "Dallas",
+    "zone": "Dallas",
+    "address": "2627 Jefferson Blvd #307, Dallas, TX 75211",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.74812,
+    "lng": -96.86162,
+    "maps": "https://maps.google.com/?q=Barra+Libre+2627+Jefferson+Blvd+%23307%2C+Dallas%2C+TX+75211",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dallas-harwood-tavern",
+    "name": "Harwood Tavern",
+    "city": "Dallas",
+    "zone": "Dallas",
+    "address": "333 S Harwood St, Dallas, TX 75201",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.77999,
+    "lng": -96.7938,
+    "maps": "https://maps.google.com/?q=Harwood+Tavern+333+S+Harwood+St%2C+Dallas%2C+TX+75201",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dallas-hero-by-hg",
+    "name": "Hero by HG",
+    "city": "Dallas",
+    "zone": "Dallas",
+    "address": "3090 Nowitzki Way, Dallas, TX 75219",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.78916,
+    "lng": -96.80953,
+    "maps": "https://maps.google.com/?q=Hero+by+HG+3090+Nowitzki+Way%2C+Dallas%2C+TX+75219",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "addison-sidecar-social-addison",
+    "name": "Sidecar Social Addison",
+    "city": "Addison",
+    "zone": "Addison",
+    "address": "5100 Belt Line Rd, Addison, TX 75254",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.95396,
+    "lng": -96.82167,
+    "maps": "https://maps.google.com/?q=Sidecar+Social+Addison+5100+Belt+Line+Rd%2C+Addison%2C+TX+75254",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dallas-backyard",
+    "name": "Backyard",
+    "city": "Dallas",
+    "zone": "Dallas",
+    "address": "505 N Good Latimer Expy, Dallas, TX 75204",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.7856,
+    "lng": -96.78942,
+    "maps": "https://maps.google.com/?q=Backyard+505+N+Good+Latimer+Expy%2C+Dallas%2C+TX+75204",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "irving-twin-peaks",
+    "name": "Twin Peaks",
+    "city": "Irving",
+    "zone": "Irving",
+    "address": "1500 Market Pl Blvd, Irving, TX 75063",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.91866,
+    "lng": -96.96583,
+    "maps": "https://maps.google.com/?q=Twin+Peaks+1500+Market+Pl+Blvd%2C+Irving%2C+TX+75063",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "irving-spirit-grille",
+    "name": "The Spirit Grille",
+    "city": "Irving",
+    "zone": "Irving",
+    "address": "4030 N MacArthur Blvd #112, Irving, TX 75038",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.86085,
+    "lng": -96.9597,
+    "maps": "https://maps.google.com/?q=The+Spirit+Grille+4030+N+MacArthur+Blvd+%23112%2C+Irving%2C+TX+75038",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "irving-bru-sports-bar-grill",
+    "name": "BRU Sports Bar & Grill",
+    "city": "Irving",
+    "zone": "Irving",
+    "address": "8350 N MacArthur Blvd #120, Irving, TX 75063",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.92215,
+    "lng": -96.95739,
+    "maps": "https://maps.google.com/?q=BRU+Sports+Bar+%26+Grill+8350+N+MacArthur+Blvd+%23120%2C+Irving%2C+TX+75063",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "irving-hangout-restaurant-sports-club",
+    "name": "Hangout Restaurant & Sports Club",
+    "city": "Irving",
+    "zone": "Irving",
+    "address": "3554 W Airport Fwy, Irving, TX 75062",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.8366,
+    "lng": -96.99994,
+    "maps": "https://maps.google.com/?q=Hangout+Restaurant+%26+Sports+Club+3554+W+Airport+Fwy%2C+Irving%2C+TX+75062",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "irving-yard-house",
+    "name": "Yard House",
+    "city": "Irving",
+    "zone": "Irving",
+    "address": "320 W Las Colinas Blvd, Irving, TX 75039",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.8738,
+    "lng": -96.9437,
+    "maps": "https://maps.google.com/?q=Yard+House+320+W+Las+Colinas+Blvd%2C+Irving%2C+TX+75039",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "irving-chop-sports-las-colinas",
+    "name": "Chop Sports Las Colinas",
+    "city": "Irving",
+    "zone": "Irving",
+    "address": "5910 N MacArthur Blvd #157, Irving, TX 75039",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.89209,
+    "lng": -96.96108,
+    "maps": "https://maps.google.com/?q=Chop+Sports+Las+Colinas+5910+N+MacArthur+Blvd+%23157%2C+Irving%2C+TX+75039",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fort-worth-last-drop",
+    "name": "The Last Drop",
+    "city": "Fort Worth",
+    "zone": "Fort Worth",
+    "address": "2929 Race St, Fort Worth, TX 76111",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.77318,
+    "lng": -97.30496,
+    "maps": "https://maps.google.com/?q=The+Last+Drop+2929+Race+St%2C+Fort+Worth%2C+TX+76111",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "arlington-scooters-sports-bar-grill",
+    "name": "Scooters Sports Bar & Grill",
+    "city": "Arlington",
+    "zone": "Arlington",
+    "address": "4750 Little Rd, Arlington, TX 76017",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.6709,
+    "lng": -97.20237,
+    "maps": "https://maps.google.com/?q=Scooters+Sports+Bar+%26+Grill+4750+Little+Rd%2C+Arlington%2C+TX+76017",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "arlington-sports-social",
+    "name": "Sports & Social",
+    "city": "Arlington",
+    "zone": "Arlington",
+    "address": "1650 E Randol Mill Rd Ste 120, Arlington, TX 76011",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.75019,
+    "lng": -97.08636,
+    "maps": "https://maps.google.com/?q=Sports+%26+Social+1650+E+Randol+Mill+Rd+Ste+120%2C+Arlington%2C+TX+76011",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "arlington-charlies-tavern",
+    "name": "Charlie's Tavern",
+    "city": "Arlington",
+    "zone": "Arlington",
+    "address": "1308 S Cooper St, Arlington, TX 76013",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.72372,
+    "lng": -97.11472,
+    "maps": "https://maps.google.com/?q=Charlie%27s+Tavern+1308+S+Cooper+St%2C+Arlington%2C+TX+76013",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "arlington-black-sheep-sports-bar",
+    "name": "Black Sheep Sports Bar",
+    "city": "Arlington",
+    "zone": "Arlington",
+    "address": "601 E Main St, Arlington, TX 76010",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.73642,
+    "lng": -97.10158,
+    "maps": "https://maps.google.com/?q=Black+Sheep+Sports+Bar+601+E+Main+St%2C+Arlington%2C+TX+76010",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fort-worth-rexs-bar-grill",
+    "name": "Rex's Bar & Grill",
+    "city": "Fort Worth",
+    "zone": "Fort Worth",
+    "address": "1501 S University Dr, Fort Worth, TX 76107",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.73071,
+    "lng": -97.36122,
+    "maps": "https://maps.google.com/?q=Rex%27s+Bar+%26+Grill+1501+S+University+Dr%2C+Fort+Worth%2C+TX+76107",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "arlington-tight-ends",
+    "name": "Tight Ends",
+    "city": "Arlington",
+    "zone": "Arlington",
+    "address": "1350 E Copeland Rd, Arlington, TX 76011",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.75906,
+    "lng": -97.09026,
+    "maps": "https://maps.google.com/?q=Tight+Ends+1350+E+Copeland+Rd%2C+Arlington%2C+TX+76011",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "arlington-no-frills-grill-sports-bar",
+    "name": "No Frills Grill & Sports Bar",
+    "city": "Arlington",
+    "zone": "Arlington",
+    "address": "4914 Little Rd, Arlington, TX 76017",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.66938,
+    "lng": -97.2036,
+    "maps": "https://maps.google.com/?q=No+Frills+Grill+%26+Sports+Bar+4914+Little+Rd%2C+Arlington%2C+TX+76017",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "arlington-texas-live",
+    "name": "Texas Live!",
+    "city": "Arlington",
+    "zone": "Arlington",
+    "address": "1650 E Randol Mill Rd, Arlington, TX 76011",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.75019,
+    "lng": -97.08636,
+    "maps": "https://maps.google.com/?q=Texas+Live%21+1650+E+Randol+Mill+Rd%2C+Arlington%2C+TX+76011",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Entertainment complex next to the Arlington stadiums, with the big-screen Live! Arena in the middle.",
+    "notesEs": "Complejo de ocio junto a los estadios de Arlington, con la pantalla gigante de Live! Arena en el centro.",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "grapevine-boomerjacks-grill",
+    "name": "BoomerJack's Grill",
+    "city": "Grapevine",
+    "zone": "Grapevine",
+    "address": "201 W State Hwy 114, Grapevine, TX 76051",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.9219,
+    "lng": -97.07841,
+    "maps": "https://maps.google.com/?q=BoomerJack%27s+Grill+201+W+State+Hwy+114%2C+Grapevine%2C+TX+76051",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "frisco-texas-sidecar-social",
+    "name": "Sidecar Social",
+    "city": "Frisco (Texas)",
+    "zone": "Frisco",
+    "address": "6770 Winning Dr, Frisco, TX 75034",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.10753,
+    "lng": -96.82691,
+    "maps": "https://maps.google.com/?q=Sidecar+Social+6770+Winning+Dr%2C+Frisco%2C+TX+75034",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "frisco-texas-mvps-bar-grill",
+    "name": "MVPs Bar & Grill",
+    "city": "Frisco (Texas)",
+    "zone": "Frisco",
+    "address": "12255 E University Dr Ste 300, Frisco, TX 75035",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.21873,
+    "lng": -96.78139,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=MVPs+Bar+%26+Grill+12255+E+University+Dr+Ste+300%2C+Frisco%2C+TX+75035",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "frisco-texas-little-woodrows",
+    "name": "Little Woodrow's",
+    "city": "Frisco (Texas)",
+    "zone": "Frisco",
+    "address": "8320 State Hwy 121, Frisco, TX 75034",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.09465,
+    "lng": -96.81278,
+    "maps": "https://maps.google.com/?q=Little+Woodrow%27s+8320+State+Hwy+121%2C+Frisco%2C+TX+75034",
+    "web": "https://littlewoodrows.com/locations/",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "littlewoodrows.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mckinney-chop-sports",
+    "name": "Chop Sports",
+    "city": "McKinney",
+    "zone": "McKinney",
+    "address": "7560 State Hwy 121, McKinney, TX 75070",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.13503,
+    "lng": -96.70986,
+    "maps": "https://maps.google.com/?q=Chop+Sports+7560+State+Hwy+121%2C+McKinney%2C+TX+75070",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "plano-dirty-birds-sports-bar-grill",
+    "name": "Dirty Birds Sports Bar & Grill",
+    "city": "Plano",
+    "zone": "Plano",
+    "address": "4021 Preston Rd Ste 618, Plano, TX 75093",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.05091,
+    "lng": -96.79455,
+    "maps": "https://maps.google.com/?q=Dirty+Birds+Sports+Bar+%26+Grill+4021+Preston+Rd+Ste+618%2C+Plano%2C+TX+75093",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "frisco-texas-wild-pitch-sports-bar-grill",
+    "name": "Wild Pitch Sports Bar & Grill",
+    "city": "Frisco (Texas)",
+    "zone": "Frisco",
+    "address": "2390 Parkwood Blvd, Frisco, TX 75034",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.09868,
+    "lng": -96.81672,
+    "maps": "https://maps.google.com/?q=Wild+Pitch+Sports+Bar+%26+Grill+2390+Parkwood+Blvd%2C+Frisco%2C+TX+75034",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "fairview-goats-arena-sports-bar",
+    "name": "G.O.A.T.'s Arena Sports Bar",
+    "city": "Fairview",
+    "zone": "Fairview",
+    "address": "235 Town Pl, Fairview, TX 75069",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.13212,
+    "lng": -96.65067,
+    "maps": "https://maps.google.com/?q=G.O.A.T.%27s+Arena+Sports+Bar+235+Town+Pl%2C+Fairview%2C+TX+75069",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "plano-tight-ends",
+    "name": "Tight Ends",
+    "city": "Plano",
+    "zone": "Plano",
+    "address": "5584 State Hwy 121, Plano, TX 75024",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.09263,
+    "lng": -96.81301,
+    "maps": "https://maps.google.com/?q=Tight+Ends+5584+State+Hwy+121%2C+Plano%2C+TX+75024",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lewisville-quake-sports-bar",
+    "name": "Quake Sports Bar",
+    "city": "Lewisville",
+    "zone": "Lewisville",
+    "address": "4400 State Hwy 121 Ste 160, Lewisville, TX 75056",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.01933,
+    "lng": -96.93509,
+    "maps": "https://maps.google.com/?q=Quake+Sports+Bar+4400+State+Hwy+121+Ste+160%2C+Lewisville%2C+TX+75056",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lewisville-4thirteen-kitchen-and-sports-lounge",
+    "name": "4Thirteen Kitchen and Sports Lounge",
+    "city": "Lewisville",
+    "zone": "Lewisville",
+    "address": "755 State Hwy 121 Byp, Lewisville, TX 75067",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.04263,
+    "lng": -96.98219,
+    "maps": "https://maps.google.com/?q=4Thirteen+Kitchen+and+Sports+Lounge+755+State+Hwy+121+Byp%2C+Lewisville%2C+TX+75067",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "northlake-argyle-open",
+    "name": "The Argyle Open",
+    "city": "Northlake",
+    "zone": "Northlake",
+    "address": "1242 FM 407 #400, Northlake, TX 76226",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.10104,
+    "lng": -97.23315,
+    "maps": "https://maps.google.com/?q=The+Argyle+Open+1242+FM+407+%23400%2C+Northlake%2C+TX+76226",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lewisville-barra-libre",
+    "name": "Barra Libre",
+    "city": "Lewisville",
+    "zone": "Lewisville",
+    "address": "2501 S Stemmons Fwy, Lewisville, TX 75067",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.00284,
+    "lng": -96.96558,
+    "maps": "https://maps.google.com/?q=Barra+Libre+2501+S+Stemmons+Fwy%2C+Lewisville%2C+TX+75067",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lewisville-rack-tap-sports-bar-grill",
+    "name": "Rack & Tap Sports Bar & Grill",
+    "city": "Lewisville",
+    "zone": "Lewisville",
+    "address": "101 E Southwest Pkwy Ste 120, Lewisville, TX 75067",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.01921,
+    "lng": -96.9928,
+    "maps": "https://maps.google.com/?q=Rack+%26+Tap+Sports+Bar+%26+Grill+101+E+Southwest+Pkwy+Ste+120%2C+Lewisville%2C+TX+75067",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "denton-crossbar-soccer-beer",
+    "name": "Crossbar Soccer + Beer",
+    "city": "Denton",
+    "zone": "Denton",
+    "address": "2686 Old Alton Rd, Denton, TX 76210",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 33.1303,
+    "lng": -97.10263,
+    "maps": "https://maps.google.com/?q=Crossbar+Soccer+%2B+Beer+2686+Old+Alton+Rd%2C+Denton%2C+TX+76210",
+    "tags": [
+      "football",
+      "nfl",
+      "sports bar"
+    ],
+    "bestFor": "Football and NFL",
+    "notes": "Sports bar with soccer at its heart, on Old Alton Road in Denton.",
+    "notesEs": "Bar deportivo con el fútbol como protagonista, en Old Alton Road, en Denton.",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "denton-rts-bar",
+    "name": "RT's Bar",
+    "city": "Denton",
+    "zone": "Denton",
+    "address": "1100 Dallas Dr #124, Denton, TX 76205",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.19826,
+    "lng": -97.12314,
+    "maps": "https://maps.google.com/?q=RT%27s+Bar+1100+Dallas+Dr+%23124%2C+Denton%2C+TX+76205",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "denton-game-changers-sports-arcade-grill",
+    "name": "Game Changers Sports & Arcade Grill",
+    "city": "Denton",
+    "zone": "Denton",
+    "address": "122 W Mulberry St Ste 100, Denton, TX 76201",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.21355,
+    "lng": -97.13278,
+    "maps": "https://maps.google.com/?q=Game+Changers+Sports+%26+Arcade+Grill+122+W+Mulberry+St+Ste+100%2C+Denton%2C+TX+76201",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "austin-bbgs",
+    "name": "BBG's",
+    "city": "Austin",
+    "zone": "Austin",
+    "address": "214 E 6th St, Austin, TX 78701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.26768,
+    "lng": -97.74123,
+    "maps": "https://maps.google.com/?q=BBG%27s+214+E+6th+St%2C+Austin%2C+TX+78701",
+    "web": "https://bbgsaustin.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar on 6th Street, in Austin's entertainment district.",
+    "notesEs": "Bar deportivo en la 6th Street, en la zona de ocio de Austin.",
+    "source": "bbgsaustin.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "austin-woodys-bar",
+    "name": "Woody's Bar",
+    "city": "Austin",
+    "zone": "Austin",
+    "address": "715 W 6th St, Austin, TX 78701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.26996,
+    "lng": -97.74974,
+    "maps": "https://maps.google.com/?q=Woody%27s+Bar+715+W+6th+St%2C+Austin%2C+TX+78701",
+    "web": "https://woodys.bar",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Big screens for game day on West 6th, with Chicago Bears games and March Madness. Open weekdays from 2 PM and weekends from 11 AM.",
+    "notesEs": "Pantallas grandes para los días de partido en West 6th, con los Chicago Bears y el March Madness. Abre a las 14:00 entre semana y a las 11:00 el fin de semana.",
+    "source": "woodys.bar; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "austin-lavaca-street-bar",
+    "name": "Lavaca Street Bar",
+    "city": "Austin",
+    "zone": "Austin",
+    "address": "405 Lavaca St, Austin, TX 78701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.26695,
+    "lng": -97.74578,
+    "maps": "https://maps.google.com/?q=Lavaca+Street+Bar+405+Lavaca+St%2C+Austin%2C+TX+78701",
+    "web": "https://lavacastreetbar.com/",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Downtown bar showing the NFL, college sports, MLB, NBA and NHL. It also has bars on South Lamar and in the Domain.",
+    "notesEs": "Bar del centro que pone NFL, deporte universitario, MLB, NBA y NHL. Tiene otros locales en South Lamar y en el Domain.",
+    "source": "lavacastreetbar.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "austin-ex-files-sports-bar",
+    "name": "Ex Files Sports Bar",
+    "city": "Austin",
+    "zone": "Austin",
+    "address": "2032 S Lamar Blvd, Austin, TX 78704",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.24887,
+    "lng": -97.76875,
+    "maps": "https://maps.google.com/?q=Ex+Files+Sports+Bar+2032+S+Lamar+Blvd%2C+Austin%2C+TX+78704",
+    "web": "https://exxfiles.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "exxfiles.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "austin-sports-club",
+    "name": "Austin Sports Club",
+    "city": "Austin",
+    "zone": "Austin",
+    "address": "205 E 3rd St, Austin, TX 78701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.26479,
+    "lng": -97.74243,
+    "maps": "https://maps.google.com/?q=Austin+Sports+Club+205+E+3rd+St%2C+Austin%2C+TX+78701",
+    "web": "https://loboshospitality.com/Austin-Sports-Club.asp",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "austin-tavern",
+    "name": "The Tavern",
+    "venue": "austin-tavern",
+    "venueName": "The Tavern",
+    "city": "Austin",
+    "zone": "Austin",
+    "address": "922 W 12th St, Austin, TX 78703",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.27708,
+    "lng": -97.75112,
+    "maps": "https://maps.google.com/?q=The+Tavern+922+W+12th+St%2C+Austin%2C+TX+78703",
+    "web": "https://tavernaustin.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar with more than 30 screens, home of the Austin Gooners (Arsenal).",
+    "notesEs": "Bar deportivo con más de 30 pantallas, sede de los Austin Gooners (Arsenal).",
+    "source": "tavernaustin.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "austin-little-woodrows-west-6th",
+    "name": "Little Woodrow's West 6th",
+    "city": "Austin",
+    "zone": "Austin",
+    "address": "520 W 6th St, Austin, TX 78701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.26945,
+    "lng": -97.7476,
+    "maps": "https://maps.google.com/?q=Little+Woodrow%27s+West+6th+520+W+6th+St%2C+Austin%2C+TX+78701",
+    "web": "https://littlewoodrows.com/locations/west-6th",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "littlewoodrows.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "austin-mister-tramps-sports-pub",
+    "name": "Mister Tramps Sports Pub",
+    "city": "Austin",
+    "zone": "Austin",
+    "address": "8565 Research Blvd, Austin, TX 78758",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 30.36145,
+    "lng": -97.7167,
+    "maps": "https://maps.google.com/?q=Mister+Tramps+Sports+Pub+8565+Research+Blvd%2C+Austin%2C+TX+78758",
+    "web": "https://mistertramps.org",
+    "tags": [
+      "football",
+      "nfl",
+      "sports bar"
+    ],
+    "bestFor": "Football and NFL",
+    "notes": "Sports pub that shows European football, with a Tottenham following, and hosts Philadelphia Eagles watch parties. Open daily from 11 AM to 2 AM.",
+    "notesEs": "Pub deportivo que pone fútbol europeo, con ambiente del Tottenham, y watch parties de los Philadelphia Eagles. Abre todos los días de 11:00 a 2:00.",
+    "source": "mistertramps.org; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "georgetown-texas-thirsty-longhorn",
+    "name": "The Thirsty Longhorn",
+    "city": "Georgetown (Texas)",
+    "zone": "Georgetown",
+    "address": "305 E Morrow St, Georgetown, TX 78626",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.6466,
+    "lng": -97.67514,
+    "maps": "https://maps.google.com/?q=The+Thirsty+Longhorn+305+E+Morrow+St%2C+Georgetown%2C+TX+78626",
+    "web": "https://thirstylonghorn.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar with NFL Sunday Ticket. 21+ after 9 PM.",
+    "notesEs": "Bar deportivo con NFL Sunday Ticket. Solo mayores de 21 años a partir de las 21:00.",
+    "source": "thirstylonghorn.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "round-rock-anchor-bar",
+    "name": "Anchor Bar",
+    "city": "Round Rock",
+    "zone": "Round Rock",
+    "address": "2702 Parker Dr Ste B, Round Rock, TX 78681",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.48308,
+    "lng": -97.68123,
+    "maps": "https://maps.google.com/?q=Anchor+Bar+2702+Parker+Dr+Ste+B%2C+Round+Rock%2C+TX+78681",
+    "web": "https://anchorbar.com/locations/round-rock-tx",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar and wings restaurant with football watch parties.",
+    "notesEs": "Bar deportivo y restaurante de alitas con watch parties de fútbol americano.",
+    "source": "anchorbar.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "round-rock-twin-peaks",
+    "name": "Twin Peaks",
+    "city": "Round Rock",
+    "zone": "Round Rock",
+    "address": "100 Louis Henna Blvd, Round Rock, TX 78664",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.48103,
+    "lng": -97.67252,
+    "maps": "https://maps.google.com/?q=Twin+Peaks+100+Louis+Henna+Blvd%2C+Round+Rock%2C+TX+78664",
+    "web": "https://twinpeaksrestaurant.com/locations/round-rock-tx",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "twinpeaksrestaurant.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "round-rock-tavern",
+    "name": "Round Rock Tavern",
+    "city": "Round Rock",
+    "zone": "Round Rock",
+    "address": "113 W Main St, Round Rock, TX 78664",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.50842,
+    "lng": -97.67912,
+    "maps": "https://maps.google.com/?q=Round+Rock+Tavern+113+W+Main+St%2C+Round+Rock%2C+TX+78664",
+    "web": "https://roundrocktavern.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "georgetown-texas-district-six",
+    "name": "District Six",
+    "city": "Georgetown (Texas)",
+    "zone": "Georgetown",
+    "address": "105 W 9th St, Georgetown, TX 78626",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.63579,
+    "lng": -97.67712,
+    "maps": "https://maps.google.com/?q=District+Six+105+W+9th+St%2C+Georgetown%2C+TX+78626",
+    "web": "https://districtsixgeorgetown.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "21 TVs with any sport you ask for, Austin FC included. Closed on Mondays and Tuesdays.",
+    "notesEs": "21 pantallas con el deporte que pidas, también el Austin FC. Cierra lunes y martes.",
+    "source": "districtsixgeorgetown.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "round-rock-rock-sports-bar",
+    "name": "The Rock Sports Bar",
+    "city": "Round Rock",
+    "zone": "Round Rock",
+    "address": "205 N Mays St, Round Rock, TX 78664",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.50977,
+    "lng": -97.67919,
+    "maps": "https://maps.google.com/?q=The+Rock+Sports+Bar+205+N+Mays+St%2C+Round+Rock%2C+TX+78664",
+    "web": "https://rocksportsbar.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar with NFL Sunday Ticket, MLB Extra Innings, NBA League Pass and ESPN+.",
+    "notesEs": "Bar deportivo con NFL Sunday Ticket, MLB Extra Innings, NBA League Pass y ESPN+.",
+    "source": "rocksportsbar.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "round-rock-rowdy-cowboy",
+    "name": "Rowdy Cowboy",
+    "city": "Round Rock",
+    "zone": "Round Rock",
+    "address": "2401 S I-35 Frontage Rd, Round Rock, TX 78664",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.53507,
+    "lng": -97.69124,
+    "maps": "https://maps.google.com/?q=Rowdy+Cowboy+2401+S+I-35+Frontage+Rd%2C+Round+Rock%2C+TX+78664",
+    "web": "https://rowdycowboy.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "rowdycowboy.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "round-rock-brass-tap",
+    "name": "The Brass Tap",
+    "city": "Round Rock",
+    "zone": "Round Rock",
+    "address": "204 E Main St, Round Rock, TX 78664",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.50895,
+    "lng": -97.67768,
+    "maps": "https://maps.google.com/?q=The+Brass+Tap+204+E+Main+St%2C+Round+Rock%2C+TX+78664",
+    "web": "https://brasstapbeerbar.com/roundrock",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "brasstapbeerbar.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "san-antonio-slackers-sports-bar",
+    "name": "Slackers Sports Bar",
+    "city": "San Antonio",
+    "zone": "San Antonio",
+    "address": "126 W Rector Dr, San Antonio, TX 78216",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.51686,
+    "lng": -98.49459,
+    "maps": "https://maps.google.com/?q=Slackers+Sports+Bar+126+W+Rector+Dr%2C+San+Antonio%2C+TX+78216",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "san-antonio-one-more-a-sports-patio",
+    "name": "One More (A Sports Patio)",
+    "city": "San Antonio",
+    "zone": "San Antonio",
+    "address": "114 Brooklyn Ave, San Antonio, TX 78202",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.42944,
+    "lng": -98.48041,
+    "maps": "https://maps.google.com/?q=One+More+%28A+Sports+Patio%29+114+Brooklyn+Ave%2C+San+Antonio%2C+TX+78202",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "san-antonio-little-woodrows-stone-oak",
+    "name": "Little Woodrow's Stone Oak",
+    "city": "San Antonio",
+    "zone": "San Antonio",
+    "address": "606 W Afton Oaks Blvd, San Antonio, TX 78232",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.60897,
+    "lng": -98.48543,
+    "maps": "https://maps.google.com/?q=Little+Woodrow%27s+Stone+Oak+606+W+Afton+Oaks+Blvd%2C+San+Antonio%2C+TX+78232",
+    "web": "https://littlewoodrows.com/locations/stone-oak",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "littlewoodrows.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "san-antonio-river-north-icehouse",
+    "name": "River North Icehouse",
+    "city": "San Antonio",
+    "zone": "San Antonio",
+    "address": "317 W Jones Ave, San Antonio, TX 78215",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.4376,
+    "lng": -98.48297,
+    "maps": "https://maps.google.com/?q=River+North+Icehouse+317+W+Jones+Ave%2C+San+Antonio%2C+TX+78215",
+    "web": "https://rivernorthicehouse.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "rivernorthicehouse.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "san-antonio-twin-peaks",
+    "name": "Twin Peaks",
+    "city": "San Antonio",
+    "zone": "San Antonio",
+    "address": "702 NW Loop 410, San Antonio, TX 78216",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.51979,
+    "lng": -98.50373,
+    "maps": "https://maps.google.com/?q=Twin+Peaks+702+NW+Loop+410%2C+San+Antonio%2C+TX+78216",
+    "web": "https://twinpeaksrestaurant.com/locations/san-antonio-park-north-tx",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "twinpeaksrestaurant.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "san-antonio-ojos-locos-sports-cantina",
+    "name": "Ojos Locos Sports Cantina",
+    "venue": "san-antonio-ojos-locos-sports-cantina",
+    "venueName": "Ojos Locos Sports Cantina",
+    "city": "San Antonio",
+    "zone": "San Antonio",
+    "address": "5809 NW Loop 410, San Antonio, TX 78238",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 29.48057,
+    "lng": -98.60623,
+    "maps": "https://maps.google.com/?q=Ojos+Locos+Sports+Cantina+5809+NW+Loop+410%2C+San+Antonio%2C+TX+78238",
+    "web": "https://ojoslocos.com/locations/san-antonio",
+    "tags": [
+      "football",
+      "nfl",
+      "sports bar"
+    ],
+    "bestFor": "Football and NFL",
+    "notes": "Sports cantina on NW Loop 410, where Peña Madridista San Antonio watches Real Madrid.",
+    "notesEs": "Cantina deportiva en NW Loop 410, donde la Peña Madridista San Antonio ve al Real Madrid.",
+    "source": "ojoslocos.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "san-antonio-walk-ons",
+    "name": "Walk-On's",
+    "city": "San Antonio",
+    "zone": "San Antonio",
+    "address": "1400 Pantheon Way, San Antonio, TX 78232",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.59671,
+    "lng": -98.47253,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Walk-On%27s+1400+Pantheon+Way%2C+San+Antonio%2C+TX+78232",
+    "web": "https://locate.walk-ons.com/tx/sanantonio/restaurants-13.html",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "locate.walk-ons.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "el-paso-shortys-sports-bar-grill",
+    "name": "Shorty's Sports Bar & Grill",
+    "city": "El Paso",
+    "zone": "El Paso",
+    "address": "9100 Viscount Blvd, El Paso, TX 79925",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.77368,
+    "lng": -106.36935,
+    "maps": "https://maps.google.com/?q=Shorty%27s+Sports+Bar+%26+Grill+9100+Viscount+Blvd%2C+El+Paso%2C+TX+79925",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "el-paso-legends-sports-bar",
+    "name": "The Legends Sports Bar",
+    "city": "El Paso",
+    "zone": "El Paso",
+    "address": "5622 E Paisano Dr, El Paso, TX 79925",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.77931,
+    "lng": -106.42114,
+    "maps": "https://maps.google.com/?q=The+Legends+Sports+Bar+5622+E+Paisano+Dr%2C+El+Paso%2C+TX+79925",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "el-paso-ojos-locos-sports-cantina",
+    "name": "Ojos Locos Sports Cantina",
+    "city": "El Paso",
+    "zone": "El Paso",
+    "address": "1204 Airway Blvd, El Paso, TX 79925",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.78236,
+    "lng": -106.39402,
+    "maps": "https://maps.google.com/?q=Ojos+Locos+Sports+Cantina+1204+Airway+Blvd%2C+El+Paso%2C+TX+79925",
+    "web": "https://ojoslocos.com/locations/el-paso",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "ojoslocos.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "el-paso-tanyas-gridiron",
+    "name": "Tanya's Gridiron",
+    "city": "El Paso",
+    "zone": "El Paso",
+    "address": "4620 Dyer St, El Paso, TX 79930",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.81758,
+    "lng": -106.44459,
+    "maps": "https://maps.google.com/?q=Tanya%27s+Gridiron+4620+Dyer+St%2C+El+Paso%2C+TX+79930",
+    "web": "https://tanyasgridiron.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "el-paso-twin-peaks",
+    "name": "Twin Peaks",
+    "city": "El Paso",
+    "zone": "El Paso",
+    "address": "8889 Gateway Blvd W, El Paso, TX 79925",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.76977,
+    "lng": -106.37261,
+    "maps": "https://maps.google.com/?q=Twin+Peaks+8889+Gateway+Blvd+W%2C+El+Paso%2C+TX+79925",
+    "web": "https://twinpeaksrestaurant.com/locations/the-fountains-tx",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "twinpeaksrestaurant.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "el-paso-border-city-ale-house",
+    "name": "Border City Ale House",
+    "city": "El Paso",
+    "zone": "El Paso",
+    "address": "1506 Lee Trevino Dr Ste Ste G, El Paso, TX 79936",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.75237,
+    "lng": -106.31869,
+    "maps": "https://maps.google.com/?q=Border+City+Ale+House+1506+Lee+Trevino+Dr+Ste+Ste+G%2C+El+Paso%2C+TX+79936",
+    "web": "https://bordercityalehouse.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar with NFL Sunday Ticket, NBA League Pass, MLB Extra Innings, NHL Center Ice, boxing and UFC.",
+    "notesEs": "Bar deportivo con NFL Sunday Ticket, NBA League Pass, MLB Extra Innings, NHL Center Ice, boxeo y UFC.",
+    "source": "bordercityalehouse.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "el-paso-brew-sports-pub-west",
+    "name": "Brew Sports Pub West",
+    "city": "El Paso",
+    "zone": "El Paso",
+    "address": "8041 N Mesa St, El Paso, TX 79932",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.84082,
+    "lng": -106.57829,
+    "maps": "https://maps.google.com/?q=Brew+Sports+Pub+West+8041+N+Mesa+St%2C+El+Paso%2C+TX+79932",
+    "web": "https://brewsportspub.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "brewsportspub.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "el-paso-union-drafthouse",
+    "name": "Union Drafthouse",
+    "city": "El Paso",
+    "zone": "El Paso",
+    "address": "12040 Tierra Este Rd Ste 101, El Paso, TX 79938",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.77454,
+    "lng": -106.25124,
+    "maps": "https://maps.google.com/?q=Union+Drafthouse+12040+Tierra+Este+Rd+Ste+101%2C+El+Paso%2C+TX+79938",
+    "web": "https://uniondraft.house",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "uniondraft.house; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "corpus-christi-luckys-sports-bar",
+    "name": "Lucky's Sports Bar",
+    "city": "Corpus Christi",
+    "zone": "Corpus Christi",
+    "address": "3833 Saratoga Blvd, Corpus Christi, TX 78415",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 27.70173,
+    "lng": -97.41661,
+    "maps": "https://maps.google.com/?q=Lucky%27s+Sports+Bar+3833+Saratoga+Blvd%2C+Corpus+Christi%2C+TX+78415",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "corpus-christi-hardknocks-sports-grill",
+    "name": "HardKnocks Sports Grill",
+    "city": "Corpus Christi",
+    "zone": "Corpus Christi",
+    "address": "15401 S Padre Island Dr Ste 119, Corpus Christi, TX 78418",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 27.59889,
+    "lng": -97.22332,
+    "maps": "https://maps.google.com/?q=HardKnocks+Sports+Grill+15401+S+Padre+Island+Dr+Ste+119%2C+Corpus+Christi%2C+TX+78418",
+    "web": "https://hardknockssportsbar.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports grill with 83 HD screens, open daily from 11 AM to 11 PM.",
+    "notesEs": "Sports grill con 83 pantallas HD, abierto todos los días de 11:00 a 23:00.",
+    "source": "hardknockssportsbar.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "corpus-christi-eddies-tavern",
+    "name": "Eddie's Tavern",
+    "city": "Corpus Christi",
+    "zone": "Corpus Christi",
+    "address": "1305 Airline Rd, Corpus Christi, TX 78412",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 27.70811,
+    "lng": -97.36269,
+    "maps": "https://maps.google.com/?q=Eddie%27s+Tavern+1305+Airline+Rd%2C+Corpus+Christi%2C+TX+78412",
+    "web": "https://eddiestavernsocialclub.com/corpus-christi",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "eddiestavernsocialclub.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "corpus-christi-legends-sports-grill",
+    "name": "Legends Sports Grill",
+    "city": "Corpus Christi",
+    "zone": "Corpus Christi",
+    "address": "9502 S Padre Island Dr, Corpus Christi, TX 78418",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 27.67594,
+    "lng": -97.29908,
+    "maps": "https://maps.google.com/?q=Legends+Sports+Grill+9502+S+Padre+Island+Dr%2C+Corpus+Christi%2C+TX+78418",
+    "web": "https://sites.google.com/view/legendscctx",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports grill with 19 TVs, on South Padre Island Drive.",
+    "notesEs": "Sports grill con 19 pantallas, en South Padre Island Drive.",
+    "source": "sites.google.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "corpus-christi-twin-peaks",
+    "name": "Twin Peaks",
+    "city": "Corpus Christi",
+    "zone": "Corpus Christi",
+    "address": "5425 S Padre Island Dr, Corpus Christi, TX 78411",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 27.70906,
+    "lng": -97.37364,
+    "maps": "https://maps.google.com/?q=Twin+Peaks+5425+S+Padre+Island+Dr%2C+Corpus+Christi%2C+TX+78411",
+    "web": "https://twinpeaksrestaurant.com/locations/corpus-christi-tx",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "twinpeaksrestaurant.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "corpus-christi-1st-and-10-sports-bar",
+    "name": "1st and 10 Sports Bar",
+    "city": "Corpus Christi",
+    "zone": "Corpus Christi",
+    "address": "3403 S Padre Island Dr Ste 202, Corpus Christi, TX 78415",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 27.72653,
+    "lng": -97.40947,
+    "maps": "https://maps.google.com/?q=1st+and+10+Sports+Bar+3403+S+Padre+Island+Dr+Ste+202%2C+Corpus+Christi%2C+TX+78415",
+    "web": "https://1stand10sportsbar0203.s4shops.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "1stand10sportsbar0203.s4shops.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mcallen-eddys-tavern-social",
+    "name": "Eddy's Tavern & Social",
+    "city": "McAllen",
+    "zone": "McAllen",
+    "address": "400 W Nolana Ave Ste Ste G, McAllen, TX 78504",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 26.23915,
+    "lng": -98.21895,
+    "maps": "https://maps.google.com/?q=Eddy%27s+Tavern+%26+Social+400+W+Nolana+Ave+Ste+Ste+G%2C+McAllen%2C+TX+78504",
+    "web": "https://eddiestavernsocialclub.com/mcallen",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "eddiestavernsocialclub.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "mcallen-twin-peaks",
+    "name": "Twin Peaks",
+    "city": "McAllen",
+    "zone": "McAllen",
+    "address": "901 W Expy 83, McAllen, TX 78503",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 26.18875,
+    "lng": -98.23025,
+    "maps": "https://maps.google.com/?q=Twin+Peaks+901+W+Expy+83%2C+McAllen%2C+TX+78503",
+    "web": "https://twinpeaksrestaurant.com/locations/mcallen",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "twinpeaksrestaurant.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lubbock-twin-peaks",
+    "name": "Twin Peaks",
+    "city": "Lubbock",
+    "zone": "Lubbock",
+    "address": "6012 Marsha Sharp Fwy W, Lubbock, TX 79407",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.54727,
+    "lng": -101.95025,
+    "maps": "https://maps.google.com/?q=Twin+Peaks+6012+Marsha+Sharp+Fwy+W%2C+Lubbock%2C+TX+79407",
+    "web": "https://twinpeaksrestaurant.com/locations/lubbock",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "twinpeaksrestaurant.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lubbock-pub-55-sports-grill",
+    "name": "Pub 55 Sports Grill",
+    "city": "Lubbock",
+    "zone": "Lubbock",
+    "address": "3135 34th St, Lubbock, TX 79410",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.56321,
+    "lng": -101.88204,
+    "maps": "https://maps.google.com/?q=Pub+55+Sports+Grill+3135+34th+St%2C+Lubbock%2C+TX+79410",
+    "web": "https://pub55lubbock.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lubbock-king-louies-sports-lounge",
+    "name": "King Louie's Sports Lounge",
+    "city": "Lubbock",
+    "zone": "Lubbock",
+    "address": "7604 Milwaukee Ave Ste 1400, Lubbock, TX 79424",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.52562,
+    "lng": -101.9571,
+    "maps": "https://maps.google.com/?q=King+Louie%27s+Sports+Lounge+7604+Milwaukee+Ave+Ste+1400%2C+Lubbock%2C+TX+79424",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "amarillo-hummers-sports-cafe",
+    "name": "Hummers Sports Cafe",
+    "city": "Amarillo",
+    "zone": "Amarillo",
+    "address": "2600 Paramount Blvd Ste B2, Amarillo, TX 79109",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.18577,
+    "lng": -101.87346,
+    "maps": "https://maps.google.com/?q=Hummers+Sports+Cafe+2600+Paramount+Blvd+Ste+B2%2C+Amarillo%2C+TX+79109",
+    "web": "https://hummerssportscafe.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "hummerssportscafe.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "amarillo-texas-firehouse-sports-bar",
+    "name": "Texas Firehouse Sports Bar",
+    "city": "Amarillo",
+    "zone": "Amarillo",
+    "address": "3333 Coulter St Ste D1, Amarillo, TX 79106",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.17812,
+    "lng": -101.92022,
+    "maps": "https://maps.google.com/?q=Texas+Firehouse+Sports+Bar+3333+Coulter+St+Ste+D1%2C+Amarillo%2C+TX+79106",
+    "web": "https://txfirehouse.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "txfirehouse.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "amarillo-mulligans-sports-pub",
+    "name": "Mulligans Sports Pub",
+    "city": "Amarillo",
+    "zone": "Amarillo",
+    "address": "2511 Paramount Blvd Ste B1, Amarillo, TX 79109",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.1878,
+    "lng": -101.87316,
+    "maps": "https://maps.google.com/?q=Mulligans+Sports+Pub+2511+Paramount+Blvd+Ste+B1%2C+Amarillo%2C+TX+79109",
+    "web": "https://mulligansamarillo.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports pub with NFL Sunday Ticket, MLB, college football and live UFC pay-per-view.",
+    "notesEs": "Pub deportivo con NFL Sunday Ticket, MLB, fútbol universitario y UFC en directo.",
+    "source": "mulligansamarillo.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "amarillo-twin-peaks",
+    "name": "Twin Peaks",
+    "city": "Amarillo",
+    "zone": "Amarillo",
+    "address": "2401 S Soncy Rd, Amarillo, TX 79121",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.18613,
+    "lng": -101.93743,
+    "maps": "https://maps.google.com/?q=Twin+Peaks+2401+S+Soncy+Rd%2C+Amarillo%2C+TX+79121",
+    "web": "https://twinpeaksrestaurant.com/locations/amarillo",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "twinpeaksrestaurant.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "amarillo-9th-inning-sports-bar",
+    "name": "The 9th Inning Sports Bar",
+    "city": "Amarillo",
+    "zone": "Amarillo",
+    "address": "3130 S Soncy Rd #100, Amarillo, TX 79124",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.17944,
+    "lng": -101.93822,
+    "maps": "https://maps.google.com/?q=The+9th+Inning+Sports+Bar+3130+S+Soncy+Rd+%23100%2C+Amarillo%2C+TX+79124",
+    "web": "https://9thinningsportsbar.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar for Texas Rangers, Dallas Cowboys and Dallas Mavericks fans, with most out-of-market games.",
+    "notesEs": "Bar deportivo de seguidores de los Texas Rangers, los Dallas Cowboys y los Dallas Mavericks, con casi todos los partidos de otras zonas.",
+    "source": "9thinningsportsbar.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "waco-salty-dog-sports-bar",
+    "name": "Salty Dog Sports Bar",
+    "city": "Waco",
+    "zone": "Waco",
+    "address": "2004 N Valley Mills Dr, Waco, TX 76710",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.53257,
+    "lng": -97.20297,
+    "maps": "https://maps.google.com/?q=Salty+Dog+Sports+Bar+2004+N+Valley+Mills+Dr%2C+Waco%2C+TX+76710",
+    "web": "https://saltydogwaco.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar with more than 40 TVs, inside Ridgewood Village.",
+    "notesEs": "Bar deportivo con más de 40 pantallas, en Ridgewood Village.",
+    "source": "saltydogwaco.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "waco-tradinghouse-sports-bar",
+    "name": "Tradinghouse Sports Bar",
+    "city": "Waco",
+    "zone": "Waco",
+    "address": "4553 Lake Felton Pkwy, Waco, TX 76705",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.58586,
+    "lng": -96.91728,
+    "maps": "https://maps.google.com/?q=Tradinghouse+Sports+Bar+4553+Lake+Felton+Pkwy%2C+Waco%2C+TX+76705",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "waco-bubbas-33",
+    "name": "Bubba's 33",
+    "city": "Waco",
+    "zone": "Waco",
+    "address": "2601 S Jack Kultgen Expy, Waco, TX 76706",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.52685,
+    "lng": -97.13345,
+    "maps": "https://maps.google.com/?q=Bubba%27s+33+2601+S+Jack+Kultgen+Expy%2C+Waco%2C+TX+76706",
+    "web": "https://bubbas33.com/locations/texas/waco",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "bubbas33.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "waco-dog-house",
+    "name": "Dog House",
+    "city": "Waco",
+    "zone": "Waco",
+    "address": "2524 W Waco Dr, Waco, TX 76710",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.54275,
+    "lng": -97.1534,
+    "maps": "https://maps.google.com/?q=Dog+House+2524+W+Waco+Dr%2C+Waco%2C+TX+76710",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "college-station-walk-ons",
+    "name": "Walk-On's",
+    "city": "College Station",
+    "zone": "College Station",
+    "address": "4320 State Hwy 6 S, College Station, TX 77845",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.5634,
+    "lng": -96.26351,
+    "maps": "https://maps.google.com/?q=Walk-On%27s+4320+State+Hwy+6+S%2C+College+Station%2C+TX+77845",
+    "web": "https://locate.walk-ons.com/tx/collegestation/restaurants-38.html",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "locate.walk-ons.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "college-station-four-downs-sports-bar",
+    "name": "Four Downs Sports Bar",
+    "city": "College Station",
+    "zone": "College Station",
+    "address": "700 University Dr E #101, College Station, TX 77840",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.6331,
+    "lng": -96.32902,
+    "maps": "https://maps.google.com/?q=Four+Downs+Sports+Bar+700+University+Dr+E+%23101%2C+College+Station%2C+TX+77840",
+    "web": "https://fourdownsbcs.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "fourdownsbcs.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "killeen-bradwins-sports-bar",
+    "name": "Bradwins Sports Bar",
+    "city": "Killeen",
+    "zone": "Killeen",
+    "address": "1607 E Veterans Memorial Blvd, Killeen, TX 76541",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.11096,
+    "lng": -97.71841,
+    "maps": "https://maps.google.com/?q=Bradwins+Sports+Bar+1607+E+Veterans+Memorial+Blvd%2C+Killeen%2C+TX+76541",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "edmond-skinny-slims",
+    "name": "Skinny Slim's",
+    "city": "Edmond",
+    "zone": "Edmond",
+    "address": "128 E 5th St, Edmond, OK 73034",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.6498,
+    "lng": -97.47962,
+    "maps": "https://maps.google.com/?q=Skinny+Slim%27s+128+E+5th+St%2C+Edmond%2C+OK+73034",
+    "web": "https://www.facebook.com/Skinny-Slims-Edmond-735602169801385",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "edmond-majors",
+    "name": "Majors",
+    "city": "Edmond",
+    "zone": "Edmond",
+    "address": "86 E 15th St, Edmond, OK 73013",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.63824,
+    "lng": -97.47955,
+    "maps": "https://maps.google.com/?q=Majors+86+E+15th+St%2C+Edmond%2C+OK+73013",
+    "web": "https://www.facebook.com/MajorsBarEdmond",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "edmond-frosted-mug",
+    "name": "The Frosted Mug",
+    "city": "Edmond",
+    "zone": "Edmond",
+    "address": "1333 N Santa Fe Ave Ste 107, Edmond, OK 73003",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.66841,
+    "lng": -97.51413,
+    "maps": "https://maps.google.com/?q=The+Frosted+Mug+1333+N+Santa+Fe+Ave+Ste+107%2C+Edmond%2C+OK+73003",
+    "web": "https://frostedmugedmond.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "frostedmugedmond.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "edmond-pub-w",
+    "name": "Pub W",
+    "city": "Edmond",
+    "zone": "Edmond",
+    "address": "2452 E 2nd St, Edmond, OK 73034",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.65266,
+    "lng": -97.44882,
+    "maps": "https://maps.google.com/?q=Pub+W+2452+E+2nd+St%2C+Edmond%2C+OK+73034",
+    "web": "https://pubdub.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "pubdub.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "oklahoma-city-klutch-okc",
+    "name": "Klutch OKC",
+    "city": "Oklahoma City",
+    "zone": "Oklahoma City",
+    "address": "814 W Sheridan Ave Ste C, Oklahoma City, OK 73106",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.46645,
+    "lng": -97.52605,
+    "maps": "https://maps.google.com/?q=Klutch+OKC+814+W+Sheridan+Ave+Ste+C%2C+Oklahoma+City%2C+OK+73106",
+    "web": "https://klutchokc.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "klutchokc.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "edmond-wolftrap",
+    "name": "Wolftrap",
+    "city": "Edmond",
+    "zone": "Edmond",
+    "address": "1109 S Broadway, Edmond, OK 73034",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.64199,
+    "lng": -97.48309,
+    "maps": "https://maps.google.com/?q=Wolftrap+1109+S+Broadway%2C+Edmond%2C+OK+73034",
+    "web": "https://wolftrapok.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "wolftrapok.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "edmond-garage-burgers-beer",
+    "name": "The Garage Burgers & Beer",
+    "city": "Edmond",
+    "zone": "Edmond",
+    "address": "601 S Bryant Ave, Edmond, OK 73034",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.6482,
+    "lng": -97.46049,
+    "maps": "https://maps.google.com/?q=The+Garage+Burgers+%26+Beer+601+S+Bryant+Ave%2C+Edmond%2C+OK+73034",
+    "web": "https://eatatthegarage.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "eatatthegarage.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "edmond-eddies",
+    "name": "Eddie's",
+    "city": "Edmond",
+    "zone": "Edmond",
+    "address": "2828 E 2nd St, Edmond, OK 73034",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.65262,
+    "lng": -97.44397,
+    "maps": "https://maps.google.com/?q=Eddie%27s+2828+E+2nd+St%2C+Edmond%2C+OK+73034",
+    "web": "https://eddiesdining.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "eddiesdining.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "tulsa-double-o-sports-bar",
+    "name": "Double O Sports Bar",
+    "city": "Tulsa",
+    "zone": "Tulsa",
+    "address": "1926 E Pine St, Tulsa, OK 74110",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.17702,
+    "lng": -95.96465,
+    "maps": "https://maps.google.com/?q=Double+O+Sports+Bar+1926+E+Pine+St%2C+Tulsa%2C+OK+74110",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "broken-arrow-main-street-tavern",
+    "name": "Main Street Tavern",
+    "city": "Broken Arrow",
+    "zone": "Broken Arrow",
+    "address": "200 S Main St, Broken Arrow, OK 74012",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.05131,
+    "lng": -95.79089,
+    "maps": "https://maps.google.com/?q=Main+Street+Tavern+200+S+Main+St%2C+Broken+Arrow%2C+OK+74012",
+    "web": "https://scarpa-rc.com/main-street-tavern",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "broken-arrow-baby-ruths-sports-bar",
+    "name": "Baby Ruth's Sports Bar",
+    "city": "Broken Arrow",
+    "zone": "Broken Arrow",
+    "address": "1601 S Main St, Broken Arrow, OK 74012",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.03881,
+    "lng": -95.79076,
+    "maps": "https://maps.google.com/?q=Baby+Ruth%27s+Sports+Bar+1601+S+Main+St%2C+Broken+Arrow%2C+OK+74012",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "broken-arrow-c-j-moloneys",
+    "name": "C J Moloney's",
+    "city": "Broken Arrow",
+    "zone": "Broken Arrow",
+    "address": "1849 S Aspen Ave, Broken Arrow, OK 74012",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.03272,
+    "lng": -95.81524,
+    "maps": "https://maps.google.com/?q=C+J+Moloney%27s+1849+S+Aspen+Ave%2C+Broken+Arrow%2C+OK+74012",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "tulsa-cave-bar-grill",
+    "name": "Cave Bar & Grill",
+    "city": "Tulsa",
+    "zone": "Tulsa",
+    "address": "7891 E 108th St #22, Tulsa, OK 74133",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.00716,
+    "lng": -95.92432,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Cave+Bar+%26+Grill+7891+E+108th+St+%2322%2C+Tulsa%2C+OK+74133",
+    "web": "https://cavebargrilltulsa.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "cavebargrilltulsa.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "tulsa-pucks-sports-bar-and-grill",
+    "name": "Puck's Sports Bar and Grill",
+    "city": "Tulsa",
+    "zone": "Tulsa",
+    "address": "4143 S Yale Ave, Tulsa, OK 74135",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.10245,
+    "lng": -95.92223,
+    "maps": "https://maps.google.com/?q=Puck%27s+Sports+Bar+and+Grill+4143+S+Yale+Ave%2C+Tulsa%2C+OK+74135",
+    "web": "https://westreeticecenter.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar upstairs at the WeStreet Ice Center, with watch parties for Tulsa Oilers away games and the OKC Thunder.",
+    "notesEs": "Bar deportivo en la planta de arriba del WeStreet Ice Center, con watch parties de los Tulsa Oilers fuera de casa y de los OKC Thunder.",
+    "source": "westreeticecenter.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "broken-arrow-rooskis-sports-bar",
+    "name": "Rooski's Sports Bar",
+    "city": "Broken Arrow",
+    "zone": "Broken Arrow",
+    "address": "804 S 9th St, Broken Arrow, OK 74012",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.04512,
+    "lng": -95.77962,
+    "maps": "https://maps.google.com/?q=Rooski%27s+Sports+Bar+804+S+9th+St%2C+Broken+Arrow%2C+OK+74012",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "tulsa-cerveceria-28",
+    "name": "Cerveceria 28",
+    "city": "Tulsa",
+    "zone": "Tulsa",
+    "address": "12777 E 41st St, Tulsa, OK 74146",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.10457,
+    "lng": -95.83476,
+    "maps": "https://maps.google.com/?q=Cerveceria+28+12777+E+41st+St%2C+Tulsa%2C+OK+74146",
+    "web": "https://cerveceria28.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "stillwater-finnegans-fighting-goat",
+    "name": "Finnegan's Fighting Goat",
+    "city": "Stillwater",
+    "zone": "Stillwater",
+    "address": "704 S Main St, Stillwater, OK 74074",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.11446,
+    "lng": -97.05865,
+    "maps": "https://maps.google.com/?q=Finnegan%27s+Fighting+Goat+704+S+Main+St%2C+Stillwater%2C+OK+74074",
+    "web": "https://finnegansfightinggoat.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "finnegansfightinggoat.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "stillwater-louies-grill-bar",
+    "name": "Louie's Grill & Bar",
+    "city": "Stillwater",
+    "zone": "Stillwater",
+    "address": "720 S Main St, Stillwater, OK 74074",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.1143,
+    "lng": -97.05865,
+    "maps": "https://maps.google.com/?q=Louie%27s+Grill+%26+Bar+720+S+Main+St%2C+Stillwater%2C+OK+74074",
+    "web": "https://louiesgrillandbar.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "louiesgrillandbar.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "stillwater-georges-stables",
+    "name": "George's Stables",
+    "city": "Stillwater",
+    "zone": "Stillwater",
+    "address": "502 W Elm Ave, Stillwater, OK 74074",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.12222,
+    "lng": -97.06402,
+    "maps": "https://maps.google.com/?q=George%27s+Stables+502+W+Elm+Ave%2C+Stillwater%2C+OK+74074",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lawton-mikes-sports-grille",
+    "name": "Mike's Sports Grille",
+    "city": "Lawton",
+    "zone": "Lawton",
+    "address": "517 E Gore Blvd, Lawton, OK 73501",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 34.60877,
+    "lng": -98.38204,
+    "maps": "https://maps.google.com/?q=Mike%27s+Sports+Grille+517+E+Gore+Blvd%2C+Lawton%2C+OK+73501",
+    "web": "https://mikessportsgrille.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lawton-cheles-club",
+    "name": "Chele's Club",
+    "city": "Lawton",
+    "zone": "Lawton",
+    "address": "609 SW Sheridan Rd, Lawton, OK 73505",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 34.60255,
+    "lng": -98.42241,
+    "maps": "https://maps.google.com/?q=Chele%27s+Club+609+SW+Sheridan+Rd%2C+Lawton%2C+OK+73505",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lawton-babalous-sports-bar",
+    "name": "Babalous Sports Bar",
+    "city": "Lawton",
+    "zone": "Lawton",
+    "address": "2548 NW Fort Sill Blvd, Lawton, OK 73507",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 34.63525,
+    "lng": -98.40477,
+    "maps": "https://maps.google.com/?q=Babalous+Sports+Bar+2548+NW+Fort+Sill+Blvd%2C+Lawton%2C+OK+73507",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "oklahoma-city-boot",
+    "name": "The Boot",
+    "city": "Oklahoma City",
+    "zone": "Oklahoma City",
+    "address": "110 S May Ave, Oklahoma City, OK 73107",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.46508,
+    "lng": -97.56552,
+    "maps": "https://maps.google.com/?q=The+Boot+110+S+May+Ave%2C+Oklahoma+City%2C+OK+73107",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "oklahoma-city-skinny-slims",
+    "name": "Skinny Slim's",
+    "city": "Oklahoma City",
+    "zone": "Oklahoma City",
+    "address": "201 E Main St, Oklahoma City, OK 73104",
+    "sports": [
+      "football",
+      "nfl"
+    ],
+    "lat": 35.4676,
+    "lng": -97.50901,
+    "maps": "https://maps.google.com/?q=Skinny+Slim%27s+201+E+Main+St%2C+Oklahoma+City%2C+OK+73104",
+    "web": "https://www.facebook.com/SkinnySlimsOkc",
+    "tags": [
+      "football",
+      "nfl",
+      "sports bar"
+    ],
+    "bestFor": "Football and NFL",
+    "notes": "Bricktown pub listed in the Premier League's official US bar finder. Arsenal, Everton, Manchester United and Tottenham supporters meet here.",
+    "notesEs": "Pub de Bricktown incluido en el buscador oficial de bares de la Premier League en EE. UU. Aquí se reúnen seguidores de Arsenal, Everton, Manchester United y Tottenham.",
+    "source": "premierleague.com/usa-bar-finder; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "oklahoma-city-revolutions-by-heyday",
+    "name": "Revolutions by HeyDay",
+    "city": "Oklahoma City",
+    "zone": "Oklahoma City",
+    "address": "200 S Oklahoma Ave, Oklahoma City, OK 73104",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.46422,
+    "lng": -97.51063,
+    "maps": "https://maps.google.com/?q=Revolutions+by+HeyDay+200+S+Oklahoma+Ave%2C+Oklahoma+City%2C+OK+73104",
+    "web": "https://heydayfun.com/revolutionsokc",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "oklahoma-city-goat-sports-bar",
+    "name": "The GOAT Sports Bar",
+    "city": "Oklahoma City",
+    "zone": "Oklahoma City",
+    "address": "208 E Sheridan Ave, Oklahoma City, OK 73104",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.46641,
+    "lng": -97.50893,
+    "maps": "https://maps.google.com/?q=The+GOAT+Sports+Bar+208+E+Sheridan+Ave%2C+Oklahoma+City%2C+OK+73104",
+    "web": "https://thegoatokc.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Bricktown sports bar showing the NFL, college football, NBA, MLB, soccer, NHL, UFC and Formula 1.",
+    "notesEs": "Bar deportivo de Bricktown con NFL, fútbol universitario, NBA, MLB, fútbol, NHL, UFC y Fórmula 1.",
+    "source": "thegoatokc.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "oklahoma-city-bricktown-brewery",
+    "name": "Bricktown Brewery",
+    "city": "Oklahoma City",
+    "zone": "Oklahoma City",
+    "address": "1 N Oklahoma Ave, Oklahoma City, OK 73104",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.46653,
+    "lng": -97.51072,
+    "maps": "https://maps.google.com/?q=Bricktown+Brewery+1+N+Oklahoma+Ave%2C+Oklahoma+City%2C+OK+73104",
+    "web": "https://bricktownbrewery.com/location/downtown-okc",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "bricktownbrewery.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "oklahoma-city-lumpys-sports-grill-south",
+    "name": "Lumpy's Sports Grill South",
+    "city": "Oklahoma City",
+    "zone": "Oklahoma City",
+    "address": "10601 S Western Ave, Oklahoma City, OK 73170",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.36209,
+    "lng": -97.53008,
+    "maps": "https://maps.google.com/?q=Lumpy%27s+Sports+Grill+South+10601+S+Western+Ave%2C+Oklahoma+City%2C+OK+73170",
+    "web": "https://lumpyssportsgrill.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports grill with NFL Sunday Ticket, college football and basketball.",
+    "notesEs": "Sports grill con NFL Sunday Ticket, fútbol universitario y baloncesto.",
+    "source": "lumpyssportsgrill.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "oklahoma-city-lokal",
+    "name": "The Lokal",
+    "city": "Oklahoma City",
+    "zone": "Oklahoma City",
+    "address": "12501 S Western Ave Ste B, Oklahoma City, OK 73170",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.3433,
+    "lng": -97.53001,
+    "maps": "https://maps.google.com/?q=The+Lokal+12501+S+Western+Ave+Ste+B%2C+Oklahoma+City%2C+OK+73170",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "norman-mooneys-at-hollywood-corners",
+    "name": "Mooney's at Hollywood Corners",
+    "city": "Norman",
+    "zone": "Norman",
+    "address": "4712 N Porter Ave, Norman, OK 73071",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.26936,
+    "lng": -97.4414,
+    "maps": "https://maps.google.com/?q=Mooney%27s+at+Hollywood+Corners+4712+N+Porter+Ave%2C+Norman%2C+OK+73071",
+    "web": "https://www.facebook.com/profile.php?id=100095087795622",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "moore-louies-grill-bar",
+    "name": "Louie's Grill & Bar",
+    "city": "Moore",
+    "zone": "Moore",
+    "address": "1601 S I-35 Service Rd, Moore, OK 73160",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.32403,
+    "lng": -97.49053,
+    "maps": "https://maps.google.com/?q=Louie%27s+Grill+%26+Bar+1601+S+I-35+Service+Rd%2C+Moore%2C+OK+73160",
+    "web": "https://louiesgrillandbar.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "louiesgrillandbar.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "enid-locker-room",
+    "name": "The Locker Room",
+    "city": "Enid",
+    "zone": "Enid",
+    "address": "417 N Grand Ave, Enid, OK 73701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.40076,
+    "lng": -97.87821,
+    "maps": "https://maps.google.com/?q=The+Locker+Room+417+N+Grand+Ave%2C+Enid%2C+OK+73701",
+    "web": "https://www.facebook.com/share/Z4pLovS1FiK9z6dt",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bartlesville-westside-pub",
+    "name": "Westside Pub",
+    "city": "Bartlesville",
+    "zone": "Bartlesville",
+    "address": "1840 SW Frank Phillips Blvd, Bartlesville, OK 74003",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.75193,
+    "lng": -95.99949,
+    "maps": "https://maps.google.com/?q=Westside+Pub+1840+SW+Frank+Phillips+Blvd%2C+Bartlesville%2C+OK+74003",
+    "web": "https://www.facebook.com/profile.php?id=61555057327325",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bartlesville-solo-club",
+    "name": "Solo Club",
+    "city": "Bartlesville",
+    "zone": "Bartlesville",
+    "address": "408 E 2nd St, Bartlesville, OK 74003",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 36.7515,
+    "lng": -95.97291,
+    "maps": "https://maps.google.com/?q=Solo+Club+408+E+2nd+St%2C+Bartlesville%2C+OK+74003",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "beaumont-little-woodrows",
+    "name": "Little Woodrow's",
+    "city": "Beaumont",
+    "zone": "Beaumont",
+    "address": "6210 Phelan Blvd, Beaumont, TX 77706",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.07908,
+    "lng": -94.16678,
+    "maps": "https://maps.google.com/?q=Little+Woodrow%27s+6210+Phelan+Blvd%2C+Beaumont%2C+TX+77706",
+    "web": "https://littlewoodrows.com/locations/beaumont",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "littlewoodrows.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "beaumont-eddies-tavern",
+    "name": "Eddie's Tavern",
+    "city": "Beaumont",
+    "zone": "Beaumont",
+    "address": "6410 Phelan Blvd Ste B, Beaumont, TX 77706",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.07845,
+    "lng": -94.16863,
+    "maps": "https://maps.google.com/?q=Eddie%27s+Tavern+6410+Phelan+Blvd+Ste+B%2C+Beaumont%2C+TX+77706",
+    "web": "https://eddiestavernsocialclub.com/beaumont",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "eddiestavernsocialclub.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "beaumont-dorothys-bar-grill",
+    "name": "Dorothy's Bar & Grill",
+    "city": "Beaumont",
+    "zone": "Beaumont",
+    "address": "4637 Rolfe Christopher Dr, Beaumont, TX 77705",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.04114,
+    "lng": -94.07289,
+    "maps": "https://maps.google.com/?q=Dorothy%27s+Bar+%26+Grill+4637+Rolfe+Christopher+Dr%2C+Beaumont%2C+TX+77705",
+    "web": "https://dorothysbarandgrill.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "dorothysbarandgrill.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "longview-rack-and-roll",
+    "name": "Rack and Roll",
+    "city": "Longview",
+    "zone": "Longview",
+    "address": "217 W Tyler St, Longview, TX 75601",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.49589,
+    "lng": -94.74202,
+    "maps": "https://maps.google.com/?q=Rack+and+Roll+217+W+Tyler+St%2C+Longview%2C+TX+75601",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "tyler-sky-bar-grill",
+    "name": "Sky Bar & Grill",
+    "city": "Tyler",
+    "zone": "Tyler",
+    "address": "1721 S Broadway Ave Ste D, Tyler, TX 75701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.33079,
+    "lng": -95.30071,
+    "maps": "https://maps.google.com/?q=Sky+Bar+%26+Grill+1721+S+Broadway+Ave+Ste+D%2C+Tyler%2C+TX+75701",
+    "web": "https://skybartyler.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar open every day of the year, with the NFL, college football, the NBA and the Dallas Stars.",
+    "notesEs": "Bar deportivo abierto todos los días del año, con NFL, fútbol universitario, NBA y los Dallas Stars.",
+    "source": "skybartyler.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "tyler-republic-icehouse",
+    "name": "Republic Icehouse",
+    "city": "Tyler",
+    "zone": "Tyler",
+    "address": "3807 University Blvd, Tyler, TX 75701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.31194,
+    "lng": -95.25278,
+    "maps": "https://maps.google.com/?q=Republic+Icehouse+3807+University+Blvd%2C+Tyler%2C+TX+75701",
+    "web": "https://republicicehouse.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "republicicehouse.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "tyler-bubbas-33",
+    "name": "Bubba's 33",
+    "city": "Tyler",
+    "zone": "Tyler",
+    "address": "4504 S Broadway Ave, Tyler, TX 75703",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.30081,
+    "lng": -95.3006,
+    "maps": "https://maps.google.com/?q=Bubba%27s+33+4504+S+Broadway+Ave%2C+Tyler%2C+TX+75703",
+    "web": "https://bubbas33.com/locations/texas/tyler",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "bubbas33.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "abilene-monas-sports-bar",
+    "name": "Mona's Sports Bar",
+    "city": "Abilene",
+    "zone": "Abilene",
+    "address": "2442 S 7th St, Abilene, TX 79605",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.4437,
+    "lng": -99.75168,
+    "maps": "https://maps.google.com/?q=Mona%27s+Sports+Bar+2442+S+7th+St%2C+Abilene%2C+TX+79605",
+    "instagram": "@monas_sports_bar",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "abilene-breakers-sports-bar",
+    "name": "Breakers Sports Bar",
+    "city": "Abilene",
+    "zone": "Abilene",
+    "address": "1874 S Clack St, Abilene, TX 79605",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.42696,
+    "lng": -99.78719,
+    "maps": "https://maps.google.com/?q=Breakers+Sports+Bar+1874+S+Clack+St%2C+Abilene%2C+TX+79605",
+    "web": "https://breakerssportsbarabilene.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "breakerssportsbarabilene.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "abilene-mc-sports-bar-and-taqueria",
+    "name": "Mc Sports Bar and Taqueria",
+    "city": "Abilene",
+    "zone": "Abilene",
+    "address": "4025 N 1st St, Abilene, TX 79603",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.45235,
+    "lng": -99.77183,
+    "maps": "https://maps.google.com/?q=Mc+Sports+Bar+and+Taqueria+4025+N+1st+St%2C+Abilene%2C+TX+79603",
+    "web": "https://www.facebook.com/mc.bar.9",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "abilene-mulligans-sports-bar",
+    "name": "Mulligans Sports Bar",
+    "city": "Abilene",
+    "zone": "Abilene",
+    "address": "1166 Ben Richey Dr, Abilene, TX 79602",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.39484,
+    "lng": -99.73692,
+    "maps": "https://maps.google.com/?q=Mulligans+Sports+Bar+1166+Ben+Richey+Dr%2C+Abilene%2C+TX+79602",
+    "web": "https://mulliganabilene.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "mulliganabilene.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "abilene-winchester-pub-and-grill",
+    "name": "Winchester Pub and Grill",
+    "city": "Abilene",
+    "zone": "Abilene",
+    "address": "3362 Rebecca Ln, Abilene, TX 79606",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.39474,
+    "lng": -99.76604,
+    "maps": "https://maps.google.com/?q=Winchester+Pub+and+Grill+3362+Rebecca+Ln%2C+Abilene%2C+TX+79606",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "san-angelo-shenanigans-sports-bar",
+    "name": "Shenanigans Sports Bar",
+    "city": "San Angelo",
+    "zone": "San Angelo",
+    "address": "3250 Sherwood Way, San Angelo, TX 76901",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.44526,
+    "lng": -100.48008,
+    "maps": "https://maps.google.com/?q=Shenanigans+Sports+Bar+3250+Sherwood+Way%2C+San+Angelo%2C+TX+76901",
+    "web": "https://shenaniganssportsbar.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "san-angelo-ranch-125",
+    "name": "Ranch 125",
+    "city": "San Angelo",
+    "zone": "San Angelo",
+    "address": "125 E Concho Ave, San Angelo, TX 76903",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.46069,
+    "lng": -100.43312,
+    "maps": "https://maps.google.com/?q=Ranch+125+125+E+Concho+Ave%2C+San+Angelo%2C+TX+76903",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "san-angelo-arc-light-sports-bar",
+    "name": "Arc Light Sports Bar",
+    "city": "San Angelo",
+    "zone": "San Angelo",
+    "address": "441 Rio Concho Dr, San Angelo, TX 76903",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.46296,
+    "lng": -100.4273,
+    "maps": "https://maps.google.com/?q=Arc+Light+Sports+Bar+441+Rio+Concho+Dr%2C+San+Angelo%2C+TX+76903",
+    "web": "https://arclightsanangelo.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar inside the Clarion Hotel, with Monday Night Football.",
+    "notesEs": "Bar deportivo dentro del hotel Clarion, con el Monday Night Football.",
+    "source": "arclightsanangelo.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "wichita-falls-rack-house-wf",
+    "name": "Rack House WF",
+    "city": "Wichita Falls",
+    "zone": "Wichita Falls",
+    "address": "814 Indiana Ave, Wichita Falls, TX 76301",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.91237,
+    "lng": -98.49082,
+    "maps": "https://maps.google.com/?q=Rack+House+WF+814+Indiana+Ave%2C+Wichita+Falls%2C+TX+76301",
+    "web": "https://rackhousewf.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "rackhousewf.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "wichita-falls-depot-lounge",
+    "name": "The Depot Lounge",
+    "city": "Wichita Falls",
+    "zone": "Wichita Falls",
+    "address": "809 Ohio Ave, Wichita Falls, TX 76301",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.91314,
+    "lng": -98.4896,
+    "maps": "https://maps.google.com/?q=The+Depot+Lounge+809+Ohio+Ave%2C+Wichita+Falls%2C+TX+76301",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "wichita-falls-firefly-grill",
+    "name": "Firefly Grill",
+    "city": "Wichita Falls",
+    "zone": "Wichita Falls",
+    "address": "2927 Southwest Pkwy, Wichita Falls, TX 76308",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.85774,
+    "lng": -98.54054,
+    "maps": "https://maps.google.com/?q=Firefly+Grill+2927+Southwest+Pkwy%2C+Wichita+Falls%2C+TX+76308",
+    "web": "https://fireflywf.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "wichita-falls-woodys",
+    "name": "Woody's",
+    "city": "Wichita Falls",
+    "zone": "Wichita Falls",
+    "address": "2610 Sheppard Access Rd, Wichita Falls, TX 76306",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.94653,
+    "lng": -98.5138,
+    "maps": "https://maps.google.com/?q=Woody%27s+2610+Sheppard+Access+Rd%2C+Wichita+Falls%2C+TX+76306",
+    "web": "https://www.facebook.com/WoodysWF",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "odessa-cowboy-sports-bar-grill",
+    "name": "Cowboy Sports Bar & Grill",
+    "city": "Odessa",
+    "zone": "Odessa",
+    "address": "1905 US-385, Odessa, TX 79766",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.79356,
+    "lng": -102.36744,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Cowboy+Sports+Bar+%26+Grill+1905+US-385%2C+Odessa%2C+TX+79766",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "midland-champs-sports-bar",
+    "name": "Champs Sports Bar",
+    "city": "Midland",
+    "zone": "Midland",
+    "address": "4610 N Garfield St, Midland, TX 79705",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.03936,
+    "lng": -102.1133,
+    "maps": "https://maps.google.com/?q=Champs+Sports+Bar+4610+N+Garfield+St%2C+Midland%2C+TX+79705",
+    "web": "https://champsbarmidland.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "midland-rudys-sports-bar",
+    "name": "Rudy's Sports Bar",
+    "city": "Midland",
+    "zone": "Midland",
+    "address": "409 E Scharbauer Dr, Midland, TX 79705",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.02068,
+    "lng": -102.07431,
+    "maps": "https://maps.google.com/?q=Rudy%27s+Sports+Bar+409+E+Scharbauer+Dr%2C+Midland%2C+TX+79705",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "midland-woodys-hideaway",
+    "name": "Woody's Hideaway",
+    "city": "Midland",
+    "zone": "Midland",
+    "address": "5701 Starboard Dr #5, Midland, TX 79706",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.96085,
+    "lng": -102.14639,
+    "maps": "https://maps.google.com/?q=Woody%27s+Hideaway+5701+Starboard+Dr+%235%2C+Midland%2C+TX+79706",
+    "web": "https://woodyshideaway.com/locations/midland",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "woodyshideaway.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "odessa-twin-peaks",
+    "name": "Twin Peaks",
+    "city": "Odessa",
+    "zone": "Odessa",
+    "address": "5001 E 42nd St, Odessa, TX 79762",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.8937,
+    "lng": -102.3332,
+    "maps": "https://maps.google.com/?q=Twin+Peaks+5001+E+42nd+St%2C+Odessa%2C+TX+79762",
+    "web": "https://twinpeaksrestaurant.com/locations/odessa-tx",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "twinpeaksrestaurant.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "midland-little-woodrows",
+    "name": "Little Woodrow's",
+    "city": "Midland",
+    "zone": "Midland",
+    "address": "3415 N Loop 250 W, Midland, TX 79707",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 32.01384,
+    "lng": -102.15929,
+    "maps": "https://maps.google.com/?q=Little+Woodrow%27s+3415+N+Loop+250+W%2C+Midland%2C+TX+79707",
+    "web": "https://littlewoodrows.com/locations/midland",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "littlewoodrows.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "midland-triple-threat-sports-bar",
+    "name": "Triple Threat Sports Bar",
+    "city": "Midland",
+    "zone": "Midland",
+    "address": "12 Meta Dr, Midland, TX 79701",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 31.99462,
+    "lng": -102.10095,
+    "maps": "https://maps.google.com/?q=Triple+Threat+Sports+Bar+12+Meta+Dr%2C+Midland%2C+TX+79701",
+    "web": "https://triplethreatsportsbar.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "triplethreatsportsbar.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "laredo-ojos-locos",
+    "name": "Ojos Locos",
+    "city": "Laredo",
+    "zone": "Laredo",
+    "address": "5300 San Dario Ave, Laredo, TX 78041",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 27.54789,
+    "lng": -99.50321,
+    "maps": "https://maps.google.com/?q=Ojos+Locos+5300+San+Dario+Ave%2C+Laredo%2C+TX+78041",
+    "web": "https://ojoslocos.com/locations/laredo",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "ojoslocos.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "conroe-spectators-bar-grill",
+    "name": "Spectators Bar & Grill",
+    "city": "Conroe",
+    "zone": "Conroe",
+    "address": "1259 Grand Central Pkwy, Conroe, TX 77304",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.26729,
+    "lng": -95.46451,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Spectators+Bar+%26+Grill+1259+Grand+Central+Pkwy%2C+Conroe%2C+TX+77304",
+    "web": "https://spectatorsbargrill.com/locations/conroe",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "spectatorsbargrill.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "conroe-lucy-blues",
+    "name": "Lucy Blues",
+    "city": "Conroe",
+    "zone": "Conroe",
+    "address": "711 Madeley St, Conroe, TX 77301",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.3135,
+    "lng": -95.46338,
+    "maps": "https://maps.google.com/?q=Lucy+Blues+711+Madeley+St%2C+Conroe%2C+TX+77301",
+    "instagram": "@lucybluesconroe",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galveston-bar-43",
+    "name": "Bar 43",
+    "city": "Galveston",
+    "zone": "Galveston",
+    "address": "4302 Ave S, Galveston, TX 77550",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.28094,
+    "lng": -94.81055,
+    "maps": "https://maps.google.com/?q=Bar+43+4302+Ave+S%2C+Galveston%2C+TX+77550",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galveston-playground-burger-bar",
+    "name": "Playground Burger Bar",
+    "city": "Galveston",
+    "zone": "Galveston",
+    "address": "2325 The Strand, Galveston, TX 77550",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.30702,
+    "lng": -94.79467,
+    "maps": "https://maps.google.com/?q=Playground+Burger+Bar+2325+The+Strand%2C+Galveston%2C+TX+77550",
+    "web": "https://playgroundgalveston.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "playgroundgalveston.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galveston-spot",
+    "name": "The Spot",
+    "city": "Galveston",
+    "zone": "Galveston",
+    "address": "3204 Seawall Blvd, Galveston, TX 77550",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.28356,
+    "lng": -94.79779,
+    "maps": "https://maps.google.com/?q=The+Spot+3204+Seawall+Blvd%2C+Galveston%2C+TX+77550",
+    "web": "https://thespotrestaurants.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "thespotrestaurants.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "galveston-southbound-bar",
+    "name": "Southbound Bar",
+    "city": "Galveston",
+    "zone": "Galveston",
+    "address": "4301 Ave S, Galveston, TX 77550",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.28084,
+    "lng": -94.81049,
+    "maps": "https://maps.google.com/?q=Southbound+Bar+4301+Ave+S%2C+Galveston%2C+TX+77550",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "brownsville-lucky-barrel",
+    "name": "The Lucky Barrel",
+    "city": "Brownsville",
+    "zone": "Brownsville",
+    "address": "2100 FM802 Ste 18, Brownsville, TX 78526",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 25.951,
+    "lng": -97.48573,
+    "maps": "https://maps.google.com/?q=The+Lucky+Barrel+2100+FM802+Ste+18%2C+Brownsville%2C+TX+78526",
+    "web": "https://theluckybarrel.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "brownsville-ojos-locos",
+    "name": "Ojos Locos",
+    "city": "Brownsville",
+    "zone": "Brownsville",
+    "address": "3100 N Expressway 83, Brownsville, TX 78526",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 25.96687,
+    "lng": -97.51181,
+    "approx": true,
+    "maps": "https://maps.google.com/?q=Ojos+Locos+3100+N+Expressway+83%2C+Brownsville%2C+TX+78526",
+    "web": "https://ojoslocos.com/locations/brownsville",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "ojoslocos.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "brownsville-brewskies-pub-eatery",
+    "name": "Brewskies Pub & Eatery",
+    "city": "Brownsville",
+    "zone": "Brownsville",
+    "address": "3230 Pablo Kisel Blvd Ste E106, Brownsville, TX 78526",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 25.96441,
+    "lng": -97.50487,
+    "maps": "https://maps.google.com/?q=Brewskies+Pub+%26+Eatery+3230+Pablo+Kisel+Blvd+Ste+E106%2C+Brownsville%2C+TX+78526",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "new-braunfels-roo-pub",
+    "name": "The Roo Pub",
+    "city": "New Braunfels",
+    "zone": "New Braunfels",
+    "address": "2055 Central Plaza #102, New Braunfels, TX 78130",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.71894,
+    "lng": -98.07191,
+    "maps": "https://maps.google.com/?q=The+Roo+Pub+2055+Central+Plaza+%23102%2C+New+Braunfels%2C+TX+78130",
+    "web": "https://roopub.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "roopub.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "new-braunfels-courthouse",
+    "name": "The CourtHouse",
+    "city": "New Braunfels",
+    "zone": "New Braunfels",
+    "address": "350 Dragoon Xing, New Braunfels, TX 78130",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.71934,
+    "lng": -98.07825,
+    "maps": "https://maps.google.com/?q=The+CourtHouse+350+Dragoon+Xing%2C+New+Braunfels%2C+TX+78130",
+    "web": "https://thecourthouse.net",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar, restaurant and racquet club with more than 25 TVs, a big outdoor screen and pickleball and padel courts.",
+    "notesEs": "Bar deportivo, restaurante y club de raqueta con más de 25 pantallas, pantalla gigante exterior y pistas de pickleball y pádel.",
+    "source": "thecourthouse.net; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "new-braunfels-downtown-social",
+    "name": "Downtown Social",
+    "city": "New Braunfels",
+    "zone": "New Braunfels",
+    "address": "386 W San Antonio St, New Braunfels, TX 78130",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.70034,
+    "lng": -98.12709,
+    "maps": "https://maps.google.com/?q=Downtown+Social+386+W+San+Antonio+St%2C+New+Braunfels%2C+TX+78130",
+    "web": "https://downtownsocialnb.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "downtownsocialnb.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "new-braunfels-freddy-cs",
+    "name": "Freddy C's",
+    "city": "New Braunfels",
+    "zone": "New Braunfels",
+    "address": "2031 Central Plaza #101, New Braunfels, TX 78130",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.71874,
+    "lng": -98.07213,
+    "maps": "https://maps.google.com/?q=Freddy+C%27s+2031+Central+Plaza+%23101%2C+New+Braunfels%2C+TX+78130",
+    "web": "https://freddycnbtx.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "freddycnbtx.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "new-braunfels-hideaway",
+    "name": "The Hideaway",
+    "city": "New Braunfels",
+    "zone": "New Braunfels",
+    "address": "262 Jahn St, New Braunfels, TX 78130",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.69703,
+    "lng": -98.1193,
+    "maps": "https://maps.google.com/?q=The+Hideaway+262+Jahn+St%2C+New+Braunfels%2C+TX+78130",
+    "web": "https://downtownnewbraunfels.com/business/the-hideaway",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "downtownnewbraunfels.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "san-marcos-zelicks-icehouse",
+    "name": "Zelicks Icehouse",
+    "city": "San Marcos",
+    "zone": "San Marcos",
+    "address": "336 W Hopkins St, San Marcos, TX 78666",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.88273,
+    "lng": -97.94445,
+    "maps": "https://maps.google.com/?q=Zelicks+Icehouse+336+W+Hopkins+St%2C+San+Marcos%2C+TX+78666",
+    "web": "https://zelickssmtx.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "zelickssmtx.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "slidell-griecos-bayou-sports-bar",
+    "name": "Grieco's Bayou Sports Bar",
+    "city": "Slidell",
+    "zone": "Slidell",
+    "address": "1428 Gause Blvd, Slidell, LA 70458",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.28485,
+    "lng": -89.7606,
+    "maps": "https://maps.google.com/?q=Grieco%27s+Bayou+Sports+Bar+1428+Gause+Blvd%2C+Slidell%2C+LA+70458",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "slidell-kappys",
+    "name": "Kappy's",
+    "city": "Slidell",
+    "zone": "Slidell",
+    "address": "1901 Old Spanish Trail, Slidell, LA 70458",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.25181,
+    "lng": -89.76767,
+    "maps": "https://maps.google.com/?q=Kappy%27s+1901+Old+Spanish+Trail%2C+Slidell%2C+LA+70458",
+    "web": "https://ilovekappys.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "ilovekappys.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "slidell-spectators-sports-bar",
+    "name": "Spectators Sports Bar",
+    "city": "Slidell",
+    "zone": "Slidell",
+    "address": "1541 Gause Blvd, Slidell, LA 70458",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.2846,
+    "lng": -89.75595,
+    "maps": "https://maps.google.com/?q=Spectators+Sports+Bar+1541+Gause+Blvd%2C+Slidell%2C+LA+70458",
+    "web": "https://slidellsportsbar.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Sports bar with 24 TVs, open daily from 11 AM to 10 PM.",
+    "notesEs": "Bar deportivo con 24 pantallas, abierto todos los días de 11:00 a 22:00.",
+    "source": "slidellsportsbar.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "slidell-tipseys-hole-in-the-wall",
+    "name": "Tipsey's Hole in the Wall",
+    "city": "Slidell",
+    "zone": "Slidell",
+    "address": "39311 US Hwy 190 E, Slidell, LA 70461",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.26817,
+    "lng": -89.74548,
+    "maps": "https://maps.google.com/?q=Tipsey%27s+Hole+in+the+Wall+39311+US+Hwy+190+E%2C+Slidell%2C+LA+70461",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "slidell-front-street-sports-bar",
+    "name": "Front Street Sports Bar",
+    "city": "Slidell",
+    "zone": "Slidell",
+    "address": "2038 Front St, Slidell, LA 70458",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.27588,
+    "lng": -89.78364,
+    "maps": "https://maps.google.com/?q=Front+Street+Sports+Bar+2038+Front+St%2C+Slidell%2C+LA+70458",
+    "web": "https://frontstreetsportsbarandpub.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "notes": "Olde Towne Slidell sports bar for New Orleans Saints and LSU games, with NFL Sunday Ticket.",
+    "notesEs": "Bar deportivo de Olde Towne Slidell para ver a los New Orleans Saints y a LSU, con NFL Sunday Ticket.",
+    "source": "frontstreetsportsbarandpub.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "covington-louisiana-walk-ons",
+    "name": "Walk-On's",
+    "city": "Covington (Louisiana)",
+    "zone": "Covington",
+    "address": "69796 Stirling Blvd, Covington, LA 70433",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.44089,
+    "lng": -90.13373,
+    "maps": "https://maps.google.com/?q=Walk-On%27s+69796+Stirling+Blvd%2C+Covington%2C+LA+70433",
+    "web": "https://locate.walk-ons.com/la/covington/restaurants-15.html",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "locate.walk-ons.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houma-pour-house",
+    "name": "The Pour House",
+    "city": "Houma",
+    "zone": "Houma",
+    "address": "541 Corporate Dr, Houma, LA 70360",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.60735,
+    "lng": -90.75469,
+    "maps": "https://maps.google.com/?q=The+Pour+House+541+Corporate+Dr%2C+Houma%2C+LA+70360",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houma-bunker",
+    "name": "The Bunker",
+    "city": "Houma",
+    "zone": "Houma",
+    "address": "7812 W Main St, Houma, LA 70360",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.59696,
+    "lng": -90.72389,
+    "maps": "https://maps.google.com/?q=The+Bunker+7812+W+Main+St%2C+Houma%2C+LA+70360",
+    "web": "https://thebunkerofhouma.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "thebunkerofhouma.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "houma-roundup",
+    "name": "The Roundup",
+    "city": "Houma",
+    "zone": "Houma",
+    "address": "7726 W Main St, Houma, LA 70360",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 29.59685,
+    "lng": -90.72482,
+    "maps": "https://maps.google.com/?q=The+Roundup+7726+W+Main+St%2C+Houma%2C+LA+70360",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "gonzales-romeys-sports-bar",
+    "name": "Romey's Sports Bar",
+    "city": "Gonzales",
+    "zone": "Gonzales",
+    "address": "332 S Burnside Ave, Gonzales, LA 70737",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 30.23071,
+    "lng": -90.92061,
+    "maps": "https://maps.google.com/?q=Romey%27s+Sports+Bar+332+S+Burnside+Ave%2C+Gonzales%2C+LA+70737",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "pine-bluff-legends-restaurant",
+    "name": "Legends Restaurant",
+    "city": "Pine Bluff",
+    "zone": "Pine Bluff",
+    "address": "1 Saracen Resort Dr, Pine Bluff, AR 71601",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 34.20879,
+    "lng": -91.96035,
+    "maps": "https://maps.google.com/?q=Legends+Restaurant+1+Saracen+Resort+Dr%2C+Pine+Bluff%2C+AR+71601",
+    "web": "https://saracenresort.com/dining/legends-restaurant",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "saracenresort.com; OpenStreetMap; Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "texarkana-hopkins-icehouse",
+    "name": "Hopkins Icehouse",
+    "city": "Texarkana",
+    "zone": "Texarkana",
+    "address": "301 E 3rd St, Texarkana, AR 71854",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.42341,
+    "lng": -94.04136,
+    "maps": "https://maps.google.com/?q=Hopkins+Icehouse+301+E+3rd+St%2C+Texarkana%2C+AR+71854",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "texarkana-fat-jacks-oyster-and-sports-bar",
+    "name": "Fat Jacks Oyster and Sports Bar",
+    "city": "Texarkana",
+    "zone": "Texarkana",
+    "address": "3324 N State Line Ave, Texarkana, AR 71854",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 33.45449,
+    "lng": -94.04304,
+    "maps": "https://maps.google.com/?q=Fat+Jacks+Oyster+and+Sports+Bar+3324+N+State+Line+Ave%2C+Texarkana%2C+AR+71854",
+    "web": "https://fatjackstxk.com",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "fatjackstxk.com; US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "russellville-arkansas-backwoods-hangout",
+    "name": "Backwoods Hangout",
+    "city": "Russellville (Arkansas)",
+    "zone": "Russellville",
+    "address": "115 E Harrell Dr, Russellville, AR 72802",
+    "sports": [
+      "nfl",
+      "football"
+    ],
+    "lat": 35.30247,
+    "lng": -93.13484,
+    "maps": "https://maps.google.com/?q=Backwoods+Hangout+115+E+Harrell+Dr%2C+Russellville%2C+AR+72802",
+    "tags": [
+      "nfl",
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "NFL and football",
+    "source": "US Census Bureau (address); Match & Bars",
+    "isPena": false,
+    "community": false
   }
 ]
