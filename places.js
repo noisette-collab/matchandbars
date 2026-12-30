@@ -261,7 +261,9 @@
             const href = tc ? M.link(tc.page) : (M.TEAM_PAGES[t] ? M.link(M.TEAM_PAGES[t]) : "");
             return href ? `<a href="${href}">${esc(t)}</a>` : esc(t);
           }).join(" · ")}</p>` : ""}`;
-      mapAndList(box, venues, { round: M.roundOf(fixtures) }, { pageSize: 18 });
+      const round = M.roundOf(fixtures);
+      M.fillRound(venues, round);
+      mapAndList(box, venues, { round }, { pageSize: 18 });
       addJsonLd(tx("ldCity", city), venues);
     }).catch(() => {});
   }
@@ -288,6 +290,9 @@
         <div id="mab-list"></div>
         ${M.mapCta({ team, match: ctx.match && ctx.match.key }, M.t("ctaTeam", label))}
         ${cities.length ? `<p>${tx("cityGuides")}${cities.map(c => `<a href="${M.link(CITY_PAGES[c])}">${esc(cityName(c))}</a>`).join(" · ")}</p>` : ""}`;
+      // The counter counts the clubs of bars.json only (as its total does), not window.mabExtraClubs
+      const inData = new Set(bars.map(b => b.id));
+      M.fillRound(venues.filter(v => v.records.some(b => inData.has(b.id))), M.roundOf(fixtures), label);
       mapAndList(box, venues, ctx, { pageSize: 24, types: false });
       addJsonLd(label + " " + clubWord(team), venues);
     }).catch(() => {});

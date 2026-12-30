@@ -38,6 +38,8 @@
       legendGreen: "Confirmed: supporters clubs and venues that announced it",
       legendRound: "Confirmed for at least one match this round: zoom out to see nearby areas",
       roundWhy: "✅ Confirmed this round:", roundAny: "✅ Confirmed by Match & Bars for this round.", roundMore: (n) => `and ${n} more`,
+      statsRound: (r) => `This round (${r})`, statsNone: "no matches left in our calendar", statsOff: (l) => `${l} has no match left in our calendar`,
+      statsGreen: (n, m) => `${n} ${n === "1" ? "venue" : "venues"} confirmed in green for ${m === 1 ? "its one remaining match" : `at least one of its ${m} remaining matches`}`,
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
       web: "Website", screens: (n) => n === 1 ? "1 screen" : n + " screens", approx: "approximate location",
       notConfirmed: "⚠️ This venue has not confirmed the match yet. That does not mean it won't show it: check with them before you go.",
@@ -71,6 +73,8 @@
       legendGreen: "Confirmado: peñas y locales que lo anuncian",
       legendRound: "Confirmado para al menos un partido de esta jornada: aleja el mapa para ver zonas cercanas",
       roundWhy: "✅ Confirmado esta jornada:", roundAny: "✅ Confirmado por Match & Bars para esta jornada.", roundMore: (n) => `y ${n} más`,
+      statsRound: (r) => `Esta jornada (${r})`, statsNone: "no quedan partidos en nuestro calendario", statsOff: (l) => `el ${l} no tiene partidos pendientes en nuestro calendario`,
+      statsGreen: (n, m) => `${n} ${n === "1" ? "local confirmado" : "locales confirmados"} en verde para ${m === 1 ? "el único partido pendiente" : `al menos uno de sus ${m} partidos pendientes`}`,
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
       web: "Web", screens: (n) => n === 1 ? "1 pantalla" : n + " pantallas", approx: "ubicación aproximada",
       notConfirmed: "⚠️ Este local aún no ha confirmado el partido. No quiere decir que no lo ponga: pregúntale antes de ir.",
@@ -304,6 +308,25 @@
   }
   // A round confirmation from /admin-confirm with no match of data/fixtures.json in it still counts as green
   const roundGreen = (v, round) => !!round && (roundMatches(v, round).length > 0 || roundFor(v, null).length > 0);
+  // Coverage counter (#mab-stats): the round sentence written by tools/prerender_places.py › coverage(), counted again
+  // with today's matches and the live confirmations, so it always equals the "Confirmed this round" filter
+  function fillRound(venues, round, label) {
+    const el = document.querySelector("#mab-stats .mab-round");
+    if (!el || !round || !venues.length) return;
+    const days = LANG === "es" ? ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"] : ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+    const months = LANG === "es" ? ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+      : ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const day = (iso, month) => {
+      const d = new Date(iso + "T12:00:00Z");
+      return `<time datetime="${iso}">${days[d.getUTCDay()]} ${d.getUTCDate()}${month ? " " + months[d.getUTCMonth()] : ""}</time>`;
+    };
+    const range = round.from === round.to ? day(round.to, true)
+      : day(round.from, round.from.slice(0, 7) !== round.to.slice(0, 7)) + " – " + day(round.to, true);
+    const n = venues.filter((v) => roundGreen(v, round)).length;
+    const num = LANG === "es" && n < 10000 ? String(n) : n.toLocaleString(LANG === "es" ? "es-ES" : "en-GB");
+    const text = !round.matches.length ? t("statsNone") : label && !n ? t("statsOff", esc(label)) : t("statsGreen", num, round.matches.length);
+    el.innerHTML = t("statsRound", range) + ": " + text + ".";
+  }
   function matchWhen(m) {
     const d = new Date(m.date + "T" + (m.time || "12:00") + ":00Z");
     if (isNaN(d)) return m.date;
@@ -671,5 +694,5 @@
     return inner ? items : `<div class="mab-legend">${items}</div>`;
   }
 
-  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, plural, track, link, esc, mapHref, mapCta, norm, km, groupVenues, loadConfirmations, isConfirmed, confirmedBy, roundOf, roundMatches, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
+  window.MAB = { LANG, SUPA_URL, SUPA_KEY, t, plural, track, link, esc, mapHref, mapCta, norm, km, groupVenues, loadConfirmations, isConfirmed, confirmedBy, roundOf, roundMatches, fillRound, state, card, order, mountList, drawMap, loadCluster, legend, iconFor, TEAM_PAGES, igHandle, igUrl, mapsUrl, hasCoords };
 })();
