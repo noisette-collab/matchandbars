@@ -126,7 +126,7 @@
   }
 
   // Word for a team's fan clubs; keep in sync with tools/club_terms.py
-  const SPANISH_TEAMS = ["Barcelona", "Real Madrid", "Atlético Madrid", "Athletic Club", "Real Betis", "Real Sociedad", "Sevilla", "Valencia", "Villarreal", "Espanyol"];
+  const SPANISH_TEAMS = ["Barcelona", "Real Madrid", "Atlético Madrid", "Athletic Club", "Real Betis", "Real Sociedad", "Rayo Vallecano", "Sevilla", "Valencia", "Villarreal", "Espanyol"];
   const ARGENTINE_TEAMS = ["Boca Juniors", "River Plate"];
   function clubWord(team, plural = true) {
     if (team === "Barcelona" || team === "Espanyol") return plural ? "penyes" : "penya";
