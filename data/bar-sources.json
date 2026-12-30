@@ -1897,5 +1897,45 @@
     "urls": [
       "https://bar43.com/sports/"
     ]
+  },
+  {
+    "id": "par-belushi",
+    "parser": "belushis",
+    "tz": "Europe/Paris",
+    "urls": [
+      "https://belushis.com/paris-gare-du-nord/live-sport/football/",
+      "https://belushis.com/paris-gare-du-nord/live-sport/nfl/",
+      "https://belushis.com/paris-gare-du-nord/live-sport/rugby/"
+    ]
+  },
+  {
+    "id": "lon-belushi's-london-bri",
+    "parser": "belushis",
+    "tz": "Europe/London",
+    "urls": [
+      "https://belushis.com/london-bridge/live-sport/football/",
+      "https://belushis.com/london-bridge/live-sport/nfl/",
+      "https://belushis.com/london-bridge/live-sport/rugby/"
+    ]
+  },
+  {
+    "id": "ber-belushis-mitte",
+    "parser": "belushis",
+    "tz": "Europe/Berlin",
+    "urls": [
+      "https://belushis.com/berlin-mitte/live-sport/football/",
+      "https://belushis.com/berlin-mitte/live-sport/nfl/",
+      "https://belushis.com/berlin-mitte/live-sport/rugby/"
+    ]
+  },
+  {
+    "id": "ams-belushi",
+    "parser": "belushis",
+    "tz": "Europe/Amsterdam",
+    "urls": [
+      "https://belushis.com/amsterdam/live-sport/football/",
+      "https://belushis.com/amsterdam/live-sport/nfl/",
+      "https://belushis.com/amsterdam/live-sport/rugby/"
+    ]
   }
 ]
