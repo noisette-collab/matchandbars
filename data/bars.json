@@ -11998,6 +11998,7 @@
   "notes": "Part of Arsenal Spain Supporters Group. Meets at Michael Collins Born, in El Born.",
   "notesEs": "Parte de Arsenal Spain Supporters Group. Se reúnen en Michael Collins Born, en El Born.",
   "source": "Match & Bars supporters clubs",
+  "web": "https://arsenalspain.es/en/where-to-watch/",
   "isPena": true,
   "team": "Arsenal",
   "community": true,
@@ -17505,16 +17506,46 @@
       "2026-12-05|Manchester United|Coventry", "2026-12-08|Manchester United|RB Leipzig", "2026-12-13|Crystal Palace|Manchester United", "2026-12-20|Arsenal|Manchester United", "2026-12-30|Manchester United|Sunderland"]
   },
   {
+    "id": "arsenal-valencia-saints-scholars",
+    "name": "Arsenal Valencia",
+    "venue": "valencia-saints-and-scholars",
+    "venueName": "Saints & Scholars",
+    "city": "Valencia",
+    "zone": "Spain",
+    "address": "Carrer de Ramon Llull, 43, Algirós, Valencia (Saints & Scholars)",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.47795,
+    "lng": -0.34651,
+    "maps": "https://maps.google.com/?q=Saints+and+Scholars+Carrer+de+Ramon+Llull+43+Valencia",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Part of Arsenal Spain Supporters Group. Meets at Saints & Scholars, on Carrer de Ramon Llull.",
+    "notesEs": "Parte de Arsenal Spain Supporters Group. Se reúnen en Saints & Scholars, en la calle Ramón Llull.",
+    "source": "Arsenal Spain (arsenalspain.es)",
+    "web": "https://arsenalspain.es/en/where-to-watch/",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": true
+  },
+  {
     "id": "boca-valencia-saints-scholars",
     "name": "Bosteros en Valencia (Saints and Scholars)",
+    "venue": "valencia-saints-and-scholars",
+    "venueName": "Saints & Scholars",
     "city": "Valencia",
     "zone": "Algirós",
     "address": "Carrer de Ramon Llull, 43, Algirós, Valencia (Saints and Scholars)",
     "sports": [
       "football"
     ],
-    "lat": 39.4771,
-    "lng": -0.3465,
+    "lat": 39.47795,
+    "lng": -0.34651,
     "maps": "https://maps.google.com/?q=Saints+and+Scholars+Carrer+de+Ramon+Llull+43+Valencia",
     "tags": [
       "football",
@@ -17522,8 +17553,8 @@
       "fan club"
     ],
     "bestFor": "Boca Juniors matches",
-    "notes": "Bosteros en Valencia, Boca Juniors supporters group. Pin at street level (Carrer de Ramon Llull).",
-    "notesEs": "Bosteros en Valencia, peña de Boca Juniors. Ubicación a pie de calle (Carrer de Ramon Llull).",
+    "notes": "Bosteros en Valencia, Boca Juniors supporters group.",
+    "notesEs": "Bosteros en Valencia, peña de Boca Juniors.",
     "source": "Instagram @bosterosenvalencia",
     "instagram": "@bosterosenvalencia",
     "isPena": true,
