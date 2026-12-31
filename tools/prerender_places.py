@@ -38,7 +38,7 @@ TEAM_PAGES = {
     "Manchester United": "manutd.html", "Bayern": "bayern.html", "Arsenal": "arsenal.html",
     "Everton": "everton.html", "Manchester City": "manchester-city.html",
     "Chelsea": "chelsea.html", "Tottenham": "tottenham.html", "Leeds United": "leeds.html", "Newcastle": "newcastle.html", "Benfica": "benfica.html",
-    "Porto": "fc-porto.html", "Sporting CP": "sporting-cp.html", "San Francisco 49ers": "49ers.html",
+    "Porto": "fc-porto.html", "San Francisco 49ers": "49ers.html",
 }
 
 # Other bars listed on a team-in-city page (the rest are on the city page)
@@ -80,7 +80,7 @@ TEAM_LEAGUE = {
                 "Manchester United": "Manchester United", "Chelsea": "Chelsea", "Tottenham": "Tottenham", "Leeds United": "Leeds United",
                 "Newcastle": "Newcastle United"},
     "bundesliga": {"Bayern": "Bayern"},
-    "portugal": {"Benfica": "Benfica", "Porto": "FC Porto", "Sporting CP": "Sporting CP"},
+    "portugal": {"Benfica": "Benfica", "Porto": "FC Porto"},
     "argentina": {"Boca Juniors": "Boca Juniors", "River Plate": "River Plate"},
     "nfl": {"San Francisco 49ers": "San Francisco 49ers"},
 }
