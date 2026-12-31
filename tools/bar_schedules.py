@@ -107,7 +107,7 @@ ALIASES = {
     "bournem th": "bournemouth", "crystal p": "crystal palace", "inter mailand": "inter", "lazio rom": "lazio", "internazionale": "inter",
     "hsv": "hamburger sv", "gladbach": "borussia monchengladbach", "b monchengladbach": "borussia monchengladbach",
     "b mgladbach": "borussia monchengladbach", "b munchen": "bayern", "bayern munchen": "bayern", "manchester utd": "manchester united",
-    "ath bilbao": "athletic club", "athletic bilbao": "athletic club", "bilbao": "athletic club",
+    "cologne": "koln", "fc cologne": "koln", "ath bilbao": "athletic club", "athletic bilbao": "athletic club", "bilbao": "athletic club",
 }
 # Words that never identify a team on their own.
 STOP = {"fc", "cf", "afc", "sc", "ac", "cd", "rc", "ud", "sd", "club", "de", "the", "real", "city",
