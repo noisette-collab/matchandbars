@@ -18244,6 +18244,32 @@
     ]
   },
   {
+    "id": "greenville-fireforge-crafted-beer",
+    "name": "Fireforge Crafted Beer",
+    "city": "Greenville",
+    "zone": "South Carolina",
+    "address": "311 E Washington St, Greenville, SC 29601",
+    "sports": [
+      "football"
+    ],
+    "lat": 34.850189,
+    "lng": -82.395824,
+    "maps": "https://maps.google.com/?q=Fireforge+Crafted+Beer+311+E+Washington+St,+Greenville,+SC+29601",
+    "instagram": "@fireforgebeer",
+    "web": "https://www.fireforge.beer",
+    "tags": [
+      "football",
+      "brewery",
+      "beer garden"
+    ],
+    "bestFor": "Football",
+    "notes": "Small-batch craft brewery with a kitchen and biergarten in downtown Greenville. It has screens for sports and has hosted World Cup watch parties. Closed on Mondays.",
+    "notesEs": "Cervecería artesana con cocina y terraza en el centro de Greenville. Tiene pantallas para ver deporte y ha organizado encuentros para ver el Mundial. Cierra los lunes.",
+    "source": "Instagram @fireforgebeer; Instagram @gvlfanatix; fireforge.beer; gvltoday.6amcity.com; overlookmaps.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
     "id": "gvl-yee-haw",
     "name": "Yee-Haw Brewing Co. (Greenville)",
     "city": "Greenville",
