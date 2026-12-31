@@ -8,10 +8,12 @@ from today to DAYS_AHEAD days ahead get a page.
 
 For every big match there is one page per city with at least MIN_VENUES relevant venues:
 bars that announced the match plus supporters clubs (peñas) of either team. All limits count physical bars
-(venue_key), not records: a bar and the clubs that meet there are one. A page is indexable
-(and listed in sitemap.xml) with at least MIN_INDEX_VENUES relevant venues and while the match has
-not been played; otherwise it gets <meta name="robots" content="noindex, follow">. Pages are
-deleted KEEP_DAYS days after the match.
+(venue_key), not records: a bar and the clubs that meet there are one. The pages are for people who are
+already on the site or come from a post: all of them carry <meta name="robots" content="noindex, follow">
+and stay out of sitemap.xml, because they last a few days and Google never showed any (Search Console,
+Dec 2026). In data/match-pages.json "noindex" marks the played ones, which get no internal links. Pages are
+deleted KEEP_DAYS days after the match; api/match-gone.js then sends their old links to the city
+(rewrite in vercel.json, destinations in data/city-links.json, written here).
 
 Writes {home}-vs-{away}-in-{city}.html, data/match-pages.json (used by places.js and
 prerender_places.py for internal links) and the sitemap entries. Run it from the repo root after
@@ -35,8 +37,7 @@ from club_terms import club_word  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 DAYS_AHEAD = 4
 KEEP_DAYS = 7
-MIN_VENUES = 2
-MIN_INDEX_VENUES = 5  # with 3, 85 match pages filled the sitemap and Google had not crawled or shown any (Search Console, Dec 2026)
+MIN_VENUES = 5  # with 2 there were 672 pages at once, 629 of them with fewer than 5 venues; the map with the match chosen does the same job
 MIN_CONFIRMED_BIG = 2
 MAX_OTHERS = 12
 # Shown in the fixtures and on the map only: about 150 Dave & Buster's list these games, which would create a page per city
@@ -84,25 +85,14 @@ CITY_PAGES = {
     "Atlanta": "atlanta.html", "Miami": "miami.html", "Jacksonville": "jacksonville.html", "Orlando": "orlando.html", "Tampa": "tampa.html", "Raleigh": "raleigh.html", "Nashville": "nashville.html", "Greenville": "greenville.html", "Houston": "houston.html", "Honolulu": "honolulu.html", "Anchorage": "anchorage.html", "Guadalajara (Mexico)": "guadalajara-mexico.html",
 }
 
-def redirect_gone(slug, city):
-    """A deleted match page may still be linked from Instagram or Facebook: 301 it to its city.
-    Cities without a page go to the home, the canonical URL, with the city in the fragment (app.js reads it; Google ignores it).
-    With city=None (the page is being written again) the redirect is removed."""
-    vf = ROOT / "vercel.json"
-    conf = json.loads(vf.read_text(encoding="utf-8"))
-    redirects = conf.setdefault("redirects", [])
-    if city is None:
-        # the page exists again: drop its redirect, which would otherwise hide it
-        kept = [r for r in redirects if r["source"] != f"/{slug}"]
-        if len(kept) != len(redirects):
-            conf["redirects"] = kept
-            vf.write_text(json.dumps(conf, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-        return
-    if any(r["source"] == f"/{slug}" for r in redirects):
-        return
-    page = CITY_PAGES.get(city)
-    redirects.append({"source": f"/{slug}", "destination": f"/{page[:-5]}" if page else "/#city=" + quote(city), "permanent": True})
-    vf.write_text(json.dumps(conf, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+def write_city_links(bars):
+    """{slug of the city: its page, or the home with the city in the fragment} for api/match-gone.js: the links of deleted
+    match pages (Instagram, Facebook) go there. app.js reads the fragment; Google ignores it."""
+    links = {}
+    for city in sorted({b["city"] for b in bars}):
+        page = CITY_PAGES.get(city)
+        links[slugify(city)] = f"/{page[:-5]}" if page else "/#city=" + quote(city)
+    (ROOT / "data" / "city-links.json").write_text(json.dumps(links, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 
 TEMPLATE = """<!DOCTYPE html>
@@ -223,7 +213,7 @@ def section(title, items, city_page):
             f'\n    <div class="grid">' + "".join(venue_card(v, "en") for v in group_venues(items)) + "\n    </div>")
 
 
-def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played, indexable):
+def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played):
     home, away, comp = m["home"], m["away"], m.get("competition", "")
     h, a = norm(home), norm(away)
     slug = f"{slugify(home)}-vs-{slugify(away)}-in-{slugify(city)}"
@@ -279,7 +269,7 @@ def build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played,
     out = TEMPLATE.format(
         title=esc(title), desc=esc(desc), slug=slug,
         header=re.sub(r'<div class="langs"[^>]*>.*?</div>', f'<div class="langs" aria-label="Language"><a href="/{slug}" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es" hreflang="es" lang="es">ES</a></div>', HEADER, flags=re.S),
-        robots="" if indexable else '\n  <meta name="robots" content="noindex, follow" />',
+        robots='\n  <meta name="robots" content="noindex, follow" />',
         event_ld=json.dumps(event, ensure_ascii=False).replace("</", "<\\/"),
         competition=esc(comp), when=esc(local_when(m, city)), home=esc(home), away=esc(away), city=esc(city),
         lead=esc(lead), intro=" ".join(parts), played=played_html, key=esc(m["key"]), body=body)
@@ -323,40 +313,33 @@ def main():
             others = sorted([b for b in bars if b["city"] == city and b["id"] not in used
                              and b.get("venue", b["id"]) not in used_venues],
                             key=lambda b: (not b.get("featured"), bool(b.get("isPena"))))
-            indexable = venues >= MIN_INDEX_VENUES and not played
-            slug, out, venues = build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played, indexable)
+            slug, out, venues = build(m, city, confirmed, home_clubs, away_clubs, others, team_city, played)
             if slug in pages:  # same pairing twice in the window: keep the first one
                 continue
             (ROOT / f"{slug}.html").write_text(out, encoding="utf-8")
-            redirect_gone(slug, None)
             entry = {"match": m["key"], "home": m["home"], "away": m["away"], "teams": [h, a], "date": m["date"],
                      "time": m.get("time", ""), "competition": m.get("competition", ""), "city": city,
                      "page": f"{slug}.html", "venues": venues, "confirmed": len({venue_key(b) for b in confirmed})}
-            if not indexable:
+            if played:
                 entry["noindex"] = True
             pages[slug] = entry
-            print(f"{slug}.html ({venues} venues, {entry['confirmed']} announced){'' if indexable else ' noindex'}")
+            print(f"{slug}.html ({venues} venues, {entry['confirmed']} announced){' played' if played else ''}")
 
     for p in previous:
         slug = p["page"][:-5]
         if slug not in pages and (ROOT / p["page"]).exists():
             (ROOT / p["page"]).unlink()
-            redirect_gone(slug, p["city"])
-            print(f"deleted {p['page']} (301 to its city)")
+            print(f"deleted {p['page']}")
     result = sorted(pages.values(), key=lambda p: (p["date"], p["time"], -p["venues"]))
     mp_file.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-    keep = {f"https://www.matchandbars.com/{p['page'][:-5]}" for p in result if not p.get("noindex")}
-    for p in previous + result:
+    for p in previous + result:  # the ones listed before December 2026
         loc = f"https://www.matchandbars.com/{p['page'][:-5]}"
-        if loc not in keep:
-            sitemap = re.sub(r"  <url>\n    <loc>" + re.escape(loc) + r"</loc>\n.*?</url>\n", "", sitemap, flags=re.S)
-    for loc in sorted(keep):
-        if f"<loc>{loc}</loc>" not in sitemap:
-            sitemap = sitemap.replace("</urlset>", f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{today.isoformat()}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.7</priority>\n  </url>\n</urlset>")
+        sitemap = re.sub(r"  <url>\n    <loc>" + re.escape(loc) + r"</loc>\n.*?</url>\n", "", sitemap, flags=re.S)
     (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
-    print(f"{len(result)} pages, {len(keep)} indexable")
+    write_city_links(bars)
+    print(f"{len(result)} pages")
 
 
 if __name__ == "__main__":
