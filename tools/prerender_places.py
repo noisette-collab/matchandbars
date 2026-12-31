@@ -187,6 +187,12 @@ def km(a, b, c, d):
     return 2 * 6371 * math.asin(math.sqrt(x))
 
 
+def is_closed(b, day):
+    """True when the venue has announced it closes that day ("closed" in bars.json, same as mab.js › closedFor)."""
+    c = b.get("closed")
+    return bool(c) and c["from"] <= day <= c["to"]
+
+
 def announced_team(v, match_pages, team):
     """True when the venue has announced a match of the team that has a big-match page."""
     keys = {x["match"] for x in match_pages if team in x.get("teams", [])}
@@ -702,7 +708,7 @@ def answer_team_city(team, label, city, clubs, others, lang):
 def answer_match(entry, bars):
     """Big-match pages (English only): the same venues generate_match_pages.py counts for the page."""
     city, key, teams = entry["city"], entry["match"], entry["teams"]
-    recs = [b for b in bars if b.get("city") == city
+    recs = [b for b in bars if b.get("city") == city and not is_closed(b, entry["date"])
             and (key in (b.get("confirmedMatches") or []) or (b.get("isPena") and b.get("team") in teams))]
     venues = group_venues(recs)
     is_club = lambda v: any(c["team"] in teams for c in v["clubs"])
@@ -808,10 +814,14 @@ def coverage(records, fixtures, lang, kind="all", city="", label="", team=""):
     now = datetime.now(ZoneInfo("UTC"))
     matches = [m for m in all_matches(fixtures) if m["date"] <= end.isoformat() and match_open(m, now)]
     playing = {ALIASES.get(m[s], m[s]) for m in matches for s in ("home", "away")}
-    keys = {m["key"] for m in matches}
     venues = group_venues(records)
-    green = sum(1 for v in venues if any(c["team"] in playing for c in v["clubs"])
-                or any(k in keys for k in v["confirmedMatches"]))
+    closed = {}
+    for b in records:
+        if b.get("closed"):
+            closed.setdefault(b.get("venue") or b["id"], b)
+    green = sum(1 for v in venues if any(
+        (m["key"] in v["confirmedMatches"] or any(c["team"] in (ALIASES.get(m["home"], m["home"]), ALIASES.get(m["away"], m["away"])) for c in v["clubs"]))
+        and not is_closed(closed.get(v["key"], {}), m["date"]) for m in matches))
     n_cities = len({v["city"] for v in venues if v["city"]})
     n_countries = count_countries(records)[0] if count_countries and (ROOT / "data" / "countries.json").exists() else None
     n_clubs = sum(1 for b in records if b.get("isPena"))

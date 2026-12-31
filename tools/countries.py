@@ -70,9 +70,10 @@ def count_countries(records):
 def green_for_match(records, key):
     """Records green on the map for a match: bars that announce it and supporters clubs of either team."""
     from generate_match_pages import ALIASES  # same names as the map (normalizeTeamName() in app.js)
-    _, home, away = key.split("|")
+    from prerender_places import is_closed
+    day, home, away = key.split("|")
     teams = {ALIASES.get(home, home), ALIASES.get(away, away)}
-    return [r for r in records if key in (r.get("confirmedMatches") or []) or (r.get("isPena") and r.get("team") in teams)]
+    return [r for r in records if not is_closed(r, day) and (key in (r.get("confirmedMatches") or []) or (r.get("isPena") and r.get("team") in teams))]
 
 
 def reverse(lat, lng):

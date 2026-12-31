@@ -43,6 +43,7 @@
       statsGreen: (n, m) => `${n} ${n === "1" ? "venue" : "venues"} confirmed in green for ${m === 1 ? "its one remaining match" : `at least one of its ${m} remaining matches`}`,
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
       web: "Website", screens: (n) => n === 1 ? "1 screen" : n + " screens", approx: "approximate location",
+      closedDay: "🚫 This venue is closed on the day of this match.",
       notConfirmed: "⚠️ This venue has not confirmed the match yet. That does not mean it won't show it: check with them before you go.",
       why: { club: "✅ Supporters club of a team in this match: they meet here when their team plays.", round: "✅ Confirmed by Match & Bars for this round (from the venue's Instagram or a message).",
         venue: "✅ Confirmed by the venue on Match & Bars.", announced: "✅ Announced by the venue or the club on its website or social media." },
@@ -81,6 +82,7 @@
       statsGreen: (n, m) => `${n} ${n === "1" ? "local confirmado" : "locales confirmados"} en verde para ${m === 1 ? "el único partido por jugar" : `al menos uno de sus ${m} partidos por jugar`}`,
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
       web: "Web", screens: (n) => n === 1 ? "1 pantalla" : n + " pantallas", approx: "ubicación aproximada",
+      closedDay: "🚫 Este local está cerrado el día de este partido.",
       notConfirmed: "⚠️ Este local aún no ha confirmado el partido. No quiere decir que no lo ponga: pregúntale antes de ir.",
       why: { club: "✅ Peña de uno de los equipos: se reúne aquí cuando juega su equipo.", round: "✅ Confirmado por Match & Bars para esta jornada (desde el Instagram del local o un mensaje).",
         venue: "✅ Confirmado por el propio local en Match & Bars.", announced: "✅ Anunciado por el local o la peña en su web o redes." },
@@ -257,6 +259,9 @@
     )));
   }
 
+  // Announced closure ("closed": { from, to } in bars.json, both days included): never green for a match on those days
+  const closedFor = (v, m) => !!(m && m.date) && v.records.some((b) => b.closed && m.date >= b.closed.from && m.date <= b.closed.to);
+
   // Why a venue is green for the selected match (first reason wins), or "" when it is not confirmed.
   //   club     = supporters club of either team: always green when its team plays, announced or not
   //   round    = confirmed by Match & Bars for this round (venue_confirmations, from the venue's Instagram or a message)
@@ -266,6 +271,7 @@
   function confirmedBy(v, ctx) {
     const m = ctx && ctx.match;
     if (!m || !m.key) return "";
+    if (closedFor(v, m)) return "";
     if (v.records.some((b) => b.isPena && b.team && (m.teams || []).includes(b.team))) return "club";
     if (roundFor(v, m).length) return "round";
     if (v.records.some((b) => matchConf.has(m.key) && matchConf.get(m.key).has(b.id))) return "venue";
@@ -413,7 +419,7 @@
   function trust(v, st, ctx) {
     if (st === "green" && !(ctx && ctx.match && ctx.match.key)) return ctx && ctx.roundOn ? roundWhy(v, ctx.round) : "";
     if (st === "green") { const why = confirmedBy(v, ctx); return why ? `<p class="mab-why">${t("why")[why]}</p>` : ""; }
-    if (st === "grey") return `<p class="mab-pending">${t("notConfirmed")}</p>`;
+    if (st === "grey") return `<p class="mab-pending">${t(closedFor(v, ctx && ctx.match) ? "closedDay" : "notConfirmed")}</p>`;
     return "";
   }
 
