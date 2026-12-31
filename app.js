@@ -110,7 +110,7 @@
     barca: "Barcelona", madrid: "Real Madrid", realmadrid: "Real Madrid", atletico: "Atlético Madrid",
     liverpool: "Liverpool", arsenal: "Arsenal", manutd: "Manchester United", "manchester-city": "Manchester City",
     mancity: "Manchester City", everton: "Everton", bayern: "Bayern", boca: "Boca Juniors", river: "River Plate",
-    chelsea: "Chelsea", tottenham: "Tottenham", spurs: "Tottenham", leeds: "Leeds United", newcastle: "Newcastle", benfica: "Benfica", "fc-porto": "Porto", "sporting-cp": "Sporting CP", "49ers": "San Francisco 49ers"
+    chelsea: "Chelsea", tottenham: "Tottenham", spurs: "Tottenham", leeds: "Leeds United", newcastle: "Newcastle", benfica: "Benfica", "fc-porto": "Porto", "sporting-cp": "Sporting CP", "borussia-dortmund": "Borussia Dortmund", "49ers": "San Francisco 49ers"
   };
   function resolveTeam(raw) {
     if (!raw) return "";
