@@ -126954,5 +126954,34 @@
     "isPena": false,
     "venueRole": "pre_match_stadium",
     "homeTeam": "Sporting CP"
+  },
+  {
+    "id": "islip-harp-and-hound",
+    "name": "The Harp & Hound",
+    "city": "Islip",
+    "zone": "Long Island",
+    "address": "528 Main St, Islip, NY 11751",
+    "sports": [
+      "college football"
+    ],
+    "lat": 40.72911,
+    "lng": -73.21338,
+    "maps": "https://maps.google.com/?q=The+Harp+%26+Hound+528+Main+St+Islip+NY+11751",
+    "phone": "+1 631-446-4854",
+    "web": "https://www.theharpandhoundny.com/",
+    "instagram": "@theharpandhoundny",
+    "tags": [
+      "college football",
+      "irish pub",
+      "bar"
+    ],
+    "bestFor": "college football",
+    "notes": "Irish pub and restaurant on Main Street in Islip, Long Island. Shows Notre Dame vs Iowa with sound on Fri 1 Jan 2027, 12 PM kick-off (New York time).",
+    "notesEs": "Pub irlandés y restaurante en Main Street, en Islip (Long Island). Pone el Notre Dame - Iowa con sonido el viernes 1 de enero de 2027, a las 12:00 (hora de Nueva York).",
+    "source": "Instagram @theharpandhoundny; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": [
+      "2027-01-01|Notre Dame Fighting Irish|Iowa Hawkeyes"
+    ]
   }
 ]
