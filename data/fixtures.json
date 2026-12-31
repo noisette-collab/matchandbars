@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "highlights": [
     {
       "home": "Everton",
@@ -416,6 +416,65 @@
     {
       "name": "Copa del Rey",
       "matches": []
+    },
+    {
+      "name": "Liga Portugal",
+      "matches": [
+        {
+          "home": "Sporting CP",
+          "away": "Santa Clara",
+          "date": "2027-01-02",
+          "time": "20:30"
+        },
+        {
+          "home": "Arouca",
+          "away": "Benfica",
+          "date": "2027-01-10",
+          "time": "18:00"
+        },
+        {
+          "home": "Braga",
+          "away": "Porto",
+          "date": "2027-01-10",
+          "time": "20:30"
+        },
+        {
+          "home": "Alverca",
+          "away": "Porto",
+          "date": "2027-01-15",
+          "time": "20:15"
+        },
+        {
+          "home": "Sporting CP",
+          "away": "Estrela da Amadora",
+          "date": "2027-01-16",
+          "time": "20:30"
+        },
+        {
+          "home": "Académico Viseu",
+          "away": "Benfica",
+          "date": "2027-01-17",
+          "time": "18:00"
+        },
+        {
+          "home": "Porto",
+          "away": "Rio Ave",
+          "date": "2027-01-23",
+          "time": "20:30"
+        },
+        {
+          "home": "Vitória SC",
+          "away": "Sporting CP",
+          "date": "2027-01-24",
+          "time": "18:00"
+        },
+        {
+          "home": "Benfica",
+          "away": "Casa Pia",
+          "date": "2027-01-25",
+          "time": "20:15"
+        }
+      ]
     },
     {
       "name": "Taça da Liga",

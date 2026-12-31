@@ -623,7 +623,7 @@
   // Purple circle + 📣, apart from the venues: never in the list, the counters, the clusters or the green/blue/grey rule.
   // No match selected: every area; a match selected: only the home team's one, and none on a neutral ground.
   const ZONE_COLOR = "#8e44ad", ZONE_MIN_ZOOM = 11;
-  const NEUTRAL = /supercopa|supercoppa|intercontinental|friendl/i;
+  const NEUTRAL = /supercopa|supercoppa|taça da liga|intercontinental|friendl/i;
   let zonesPromise = null;
   function loadZones() {
     if (!zonesPromise) zonesPromise = fetch("/data/fan-zones.json").then((r) => r.ok ? r.json() : []).catch(() => []);
