@@ -32,6 +32,7 @@ SECTIONS = [
     ("Premier League", "Premier League", "pl-header"),
     ("Carabao Cup", "Carabao Cup", "pl-header"),
     ("FA Cup", "FA Cup", "pl-header"),
+    ("Scottish Premiership", "Scottish Premiership", "pl-header"),
     ("La Liga", "La Liga", "laliga-header"),
     ("Copa del Rey", "Copa del Rey", "laliga-header"),
     ("Supercopa de España", "Supercopa de España", "laliga-header"),
