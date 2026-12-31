@@ -2861,5 +2861,101 @@
     "urls": [
       "https://external-service.fanzo.com/venues/143966/fixture/widget-json"
     ]
+  },
+  {
+    "id": "cdmx-hooters-polanco",
+    "parser": "parrilla",
+    "tz": "America/Mexico_City",
+    "urls": [
+      "https://hooters.com.mx/deportes/calendario"
+    ]
+  },
+  {
+    "id": "cdmx-hooters-la-diana",
+    "parser": "parrilla",
+    "tz": "America/Mexico_City",
+    "urls": [
+      "https://hooters.com.mx/deportes/calendario"
+    ]
+  },
+  {
+    "id": "cdmx-hooters-oasis",
+    "parser": "parrilla",
+    "tz": "America/Mexico_City",
+    "urls": [
+      "https://hooters.com.mx/deportes/calendario"
+    ]
+  },
+  {
+    "id": "cdmx-hooters-parque-delta",
+    "parser": "parrilla",
+    "tz": "America/Mexico_City",
+    "urls": [
+      "https://hooters.com.mx/deportes/calendario"
+    ]
+  },
+  {
+    "id": "cdmx-hooters-san-angel",
+    "parser": "parrilla",
+    "tz": "America/Mexico_City",
+    "urls": [
+      "https://hooters.com.mx/deportes/calendario"
+    ]
+  },
+  {
+    "id": "cdmx-hooters-centro-santa-fe",
+    "parser": "parrilla",
+    "tz": "America/Mexico_City",
+    "urls": [
+      "https://hooters.com.mx/deportes/calendario"
+    ]
+  },
+  {
+    "id": "cdmx-hooters-buenavista",
+    "parser": "parrilla",
+    "tz": "America/Mexico_City",
+    "urls": [
+      "https://hooters.com.mx/deportes/calendario"
+    ]
+  },
+  {
+    "id": "cdmx-hooters-acoxpa",
+    "parser": "parrilla",
+    "tz": "America/Mexico_City",
+    "urls": [
+      "https://hooters.com.mx/deportes/calendario"
+    ]
+  },
+  {
+    "id": "cdmx-hooters-plaza-central",
+    "parser": "parrilla",
+    "tz": "America/Mexico_City",
+    "urls": [
+      "https://hooters.com.mx/deportes/calendario"
+    ]
+  },
+  {
+    "id": "cdmx-hooters-vallejo",
+    "parser": "parrilla",
+    "tz": "America/Mexico_City",
+    "urls": [
+      "https://hooters.com.mx/deportes/calendario"
+    ]
+  },
+  {
+    "id": "cdmx-hooters-universidad",
+    "parser": "parrilla",
+    "tz": "America/Mexico_City",
+    "urls": [
+      "https://hooters.com.mx/deportes/calendario"
+    ]
+  },
+  {
+    "id": "lon-one-over-the-ait",
+    "parser": "flow",
+    "tz": "Europe/London",
+    "urls": [
+      "https://www.oneovertheait.co.uk/live-sport"
+    ]
   }
 ]
