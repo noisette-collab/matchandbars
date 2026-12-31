@@ -54,7 +54,7 @@ CITY_PAGES = {
     "Istanbul": "istanbul.html", "Oslo": "oslo.html", "Stockholm": "stockholm.html", "Boston": "boston.html", "Copenhagen": "copenhagen.html", "Philadelphia": "philadelphia.html",
     "Benidorm": "benidorm.html", "Athens": "athens.html", "Tilburg": "tilburg.html", "Luxembourg": "luxembourg.html", "Pittsburgh": "pittsburgh.html", "Providence": "providence.html",
     "Galway": "galway.html", "Budapest": "budapest.html", "Cluj-Napoca": "cluj-napoca.html", "Tampere": "tampere.html",
-    "Atlanta": "atlanta.html", "Miami": "miami.html", "Jacksonville": "jacksonville.html", "Orlando": "orlando.html", "Tampa": "tampa.html", "Raleigh": "raleigh.html", "Nashville": "nashville.html", "Greenville": "greenville.html", "Houston": "houston.html", "Honolulu": "honolulu.html", "Anchorage": "anchorage.html", "Guadalajara (Mexico)": "guadalajara-mexico.html", "Sevilla": "seville.html",
+    "Atlanta": "atlanta.html", "Miami": "miami.html", "Jacksonville": "jacksonville.html", "Orlando": "orlando.html", "Tampa": "tampa.html", "Raleigh": "raleigh.html", "Nashville": "nashville.html", "Greenville": "greenville.html", "Houston": "houston.html", "Dallas": "dallas.html", "Honolulu": "honolulu.html", "Anchorage": "anchorage.html", "Guadalajara (Mexico)": "guadalajara-mexico.html", "Sevilla": "seville.html",
 }
 # Continent of each city page (header menu and home explorer); every city of CITY_PAGES must be here
 CITY_CONTINENT = {
@@ -63,7 +63,7 @@ CITY_CONTINENT = {
                "Istanbul", "Oslo", "Stockholm", "Copenhagen", "Benidorm", "Athens", "Tilburg",
                "Luxembourg", "Galway", "Budapest", "Cluj-Napoca", "Tampere", "Sevilla"],
     "americas": ["New York", "Charlotte", "Los Angeles", "Mexico City", "Washington", "Boston", "Philadelphia", "Pittsburgh", "Providence",
-                 "Atlanta", "Miami", "Jacksonville", "Orlando", "Tampa", "Raleigh", "Nashville", "Greenville", "Houston", "Honolulu", "Anchorage", "Guadalajara (Mexico)"],
+                 "Atlanta", "Miami", "Jacksonville", "Orlando", "Tampa", "Raleigh", "Nashville", "Greenville", "Houston", "Dallas", "Honolulu", "Anchorage", "Guadalajara (Mexico)"],
     "asia": ["Tokyo"],
 }
 CONTINENT_NAMES = {
