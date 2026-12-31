@@ -130,7 +130,8 @@ TX = {
         "footGuides": "Guides", "otherFans": "Other fans in {city}: ",
         "approx": "approximate location",
         "zones": "Where home fans meet before the match in {city}",
-        "zonesIntro": "On home match days, local fans gather near the stadium before kick-off. These pre-match areas are marked in purple 📣 on the map. They are street areas, not venues that show the match; if you support the visitors, follow your club's advice.",
+        "zonesIntro": "On home match days, local fans gather near the stadium before kick-off. These pre-match areas are marked in purple 📣 on the map. They are meeting areas, not venues that show the match; if you support the visitors, follow your club's advice.",
+        "zonesRivals": "⚠️ Home fans only: {city} has several teams. If you support a rival, please stay away from the other team's area on match days.",
         "zoneNear": "On our map, less than 1 km away:", "zoneDirections": "🧭 Directions",
     },
     "es": {
@@ -154,7 +155,8 @@ TX = {
         "footGuides": "Guías", "otherFans": "Otras aficiones en {city}: ",
         "approx": "ubicación aproximada",
         "zones": "Dónde se reúne la afición local antes del partido en {city}",
-        "zonesIntro": "Los días de partido en casa, la afición local se reúne cerca del estadio antes de empezar. En el mapa, estas zonas de previa salen en lila 📣. Son zonas en la calle, no locales que pongan el partido; si vas con el equipo visitante, sigue las indicaciones de tu club.",
+        "zonesIntro": "Los días de partido en casa, la afición local se reúne cerca del estadio antes de empezar. En el mapa, estas zonas de previa salen en lila 📣. Son zonas de encuentro, no locales que pongan el partido; si vas con el equipo visitante, sigue las indicaciones de tu club.",
+        "zonesRivals": "⚠️ Solo para la afición local: en {city} hay varios equipos. Si eres de una afición rival, abstente de ir a la zona del otro equipo los días de partido.",
         "zoneNear": "En nuestro mapa, a menos de 1 km:", "zoneDirections": "🧭 Cómo llegar",
     },
 }
@@ -640,7 +642,8 @@ def with_zones(text, zones, venues, city, lang):
         return text
     es = lang == "es"
     block = (f'\n  <section class="wrap" id="mab-zones">\n    <h2>{esc(tx(lang, "zones", city=city_name(city, lang)))}</h2>'
-             f'\n    <p>{esc(tx(lang, "zonesIntro"))}</p>')
+             f'\n    <p>{esc(tx(lang, "zonesIntro"))}</p>'
+             + (f'\n    <p><strong>{esc(tx(lang, "zonesRivals", city=city_name(city, lang)))}</strong></p>' if any(z.get("rivals") for z in zones) else ""))
     for z in zones:
         near = zone_venues(z, venues)
         block += (f'\n    <h3>{esc(" / ".join({"Barcelona": "FC Barcelona", "Sevilla": "Sevilla FC", "Valencia": "Valencia CF"}.get(t, t) for t in z["teams"]))}: {esc(z["nameEs"] if es else z["name"])}</h3>'

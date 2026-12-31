@@ -70,7 +70,7 @@ Notas actuales: la nav de `index.html` (con menú "Your team" e i18n `data-i18n`
 | `fixtures.js` | Lógica de partidos (`CONFIRMED_MATCHES`, filtros por liga/equipo) |
 | `fixtures.html` | Página de partidos (script inline propio); su lista estática la genera `tools/generate_fixtures_page.py` desde `data/fixtures.json` |
 | `data/bars.json` | Fuente principal de locales (`id`, `city`, `lat`, `lng`, `sports`, `isPena`, `team`, `community`…) |
-| `data/fan-zones.json` | Zonas de previa (`teams` con los nombres de `bars.json`, `lat`/`lng`, `radius` en metros, `notes`/`notesEs`, `source` = página pública que lo dice). Solo zonas con fuente; si un equipo cambia de estadio (el Betis juega en La Cartuja durante las obras del Villamarín), moverla |
+| `data/fan-zones.json` | Zonas de previa (`teams` con los nombres de `bars.json`, `lat`/`lng`, `radius` en metros, `notes`/`notesEs`, `source` = página pública que lo dice, `rivals: true` si en la ciudad conviven varios equipos: la ficha del mapa y la página de ciudad piden a la afición rival que no vaya). Las de la NFL (una por estadio, los 32 equipos) llevan como `city` la página donde salen, aunque el estadio esté fuera (MetLife → `New York`); la Super Bowl y los partidos fuera de EE. UU. no tienen zona del equipo de casa (`NEUTRAL` mira el nombre de la competición). Solo zonas con fuente; si un equipo cambia de estadio (el Betis juega en La Cartuja durante las obras del Villamarín), moverla |
 | `penyas.json` | Peñas por equipo (usadas por las páginas de equipo y el selector) |
 | `data/match-pages.json` | Páginas de partido grande vigentes (las genera `tools/generate_match_pages.py`) |
 | `data/fixtures.json` | Partidos destacados y competiciones del selector (`fixtures.json` en raíz es copia) |

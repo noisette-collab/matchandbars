@@ -50,7 +50,8 @@
       directions: "🧭 Directions", call: "📞 Call",
       zoneBadge: "📣 Pre-match area", zoneKey: "Where home fans meet before the match",
       zoneTeams: (l) => `${l} fans, on home match days.`,
-      zoneNote: "It is a street area, not a venue that shows the match. Supporting the visitors? Follow your club's advice.",
+      zoneRivals: "⚠️ Home fans only: this city has several teams. If you support a rival, please stay away from this area on match days.",
+      zoneNote: "It is a meeting area, not a venue that shows the match. Supporting the visitors? Follow your club's advice.",
       noGreen: (m) => `No venue here has confirmed ${m} yet. The grey ones are possible: ask before you go. Run a bar that is showing it?`,
       noGreenCta: "Confirm it in 1 minute →",
       nextMatch: (m, d) => `Colours for the next match: <strong>${m}</strong> (${d}). Green = confirmed, grey = not confirmed yet.`,
@@ -89,7 +90,8 @@
       directions: "🧭 Cómo llegar", call: "📞 Llamar",
       zoneBadge: "📣 Zona de previa", zoneKey: "Dónde se reúne la afición local antes del partido",
       zoneTeams: (l) => `Afición: ${l}, los días de partido en casa.`,
-      zoneNote: "Es una zona en la calle, no un local que ponga el partido. ¿Vas con el equipo visitante? Sigue las indicaciones de tu club.",
+      zoneRivals: "⚠️ Solo para la afición local: en esta ciudad hay varios equipos. Si eres de una afición rival, abstente de ir a esta zona los días de partido.",
+      zoneNote: "Es una zona de encuentro, no un local que ponga el partido. ¿Vas con el equipo visitante? Sigue las indicaciones de tu club.",
       noGreen: (m) => `Aquí aún ningún local ha confirmado el ${m}. Los grises son posibles: pregunta antes de ir. ¿Tienes un bar que lo pone?`,
       noGreenCta: "Confírmalo en 1 minuto →",
       nextMatch: (m, d) => `Colores para el próximo partido: <strong>${m}</strong> (${d}). Verde = confirmado, gris = sin confirmar todavía.`,
@@ -629,7 +631,7 @@
   // Purple circle + 📣, apart from the venues: never in the list, the counters, the clusters or the green/blue/grey rule.
   // No match selected: every area; a match selected: only the home team's one, and none on a neutral ground.
   const ZONE_COLOR = "#8e44ad", ZONE_MIN_ZOOM = 11;
-  const NEUTRAL = /supercopa|supercoppa|taça da liga|intercontinental|friendl/i;
+  const NEUTRAL = /supercopa|supercoppa|taça da liga|intercontinental|friendl|super bowl/i;
   let zonesPromise = null;
   function loadZones() {
     if (!zonesPromise) zonesPromise = fetch("/data/fan-zones.json").then((r) => r.ok ? r.json() : []).catch(() => []);
@@ -645,7 +647,7 @@
   function zonePopup(z) {
     const es = LANG === "es";
     return `<div class="mab-pop"><div><strong>${esc(es ? z.nameEs : z.name)}</strong> <span class="mab-badge st-zone">${t("zoneBadge")}</span></div>`
-      + `<p>${esc(t("zoneTeams", z.teams.join(" / ")))}</p><p>${esc(es ? z.notesEs : z.notes)}</p><p class="mab-pop-addr">${esc(t("zoneNote"))}</p>`
+      + `<p>${esc(t("zoneTeams", z.teams.join(" / ")))}</p><p>${esc(es ? z.notesEs : z.notes)}</p>${z.rivals ? `<p><strong>${esc(t("zoneRivals"))}</strong></p>` : ""}<p class="mab-pop-addr">${esc(t("zoneNote"))}</p>`
       + `<p class="mab-actions"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=${z.lat},${z.lng}" target="_blank" rel="noopener" data-act="directions">${t("directions")}</a></p></div>`;
   }
   // Adds the areas to a map from zoom 11 (city level), with a key on the map only while one is in view
