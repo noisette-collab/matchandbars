@@ -78532,6 +78532,70 @@
     "confirmedMatches": ["2026-12-30|Manchester United|Sunderland"]
   },
   {
+    "id": "lancaster-pennsylvania-tellus360",
+    "name": "Tellus360",
+    "venue": "lancaster-pennsylvania-tellus360",
+    "venueName": "Tellus360",
+    "city": "Lancaster (Pennsylvania)",
+    "zone": "Downtown",
+    "address": "24 E King St, Lancaster, PA 17602",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.0379771,
+    "lng": -76.3045224,
+    "maps": "https://maps.google.com/?q=Tellus360+24+E+King+St,+Lancaster,+PA+17602",
+    "web": "https://www.tellus360.com/",
+    "phone": "+1 717-393-1660",
+    "instagram": "@tellus360",
+    "tags": [
+      "football",
+      "irish pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Irish pub and music venue in downtown Lancaster, Pennsylvania, home of the Red Rose Gooners, Arsenal supporters club. Closed for its annual break from 1 to 7 January 2027.",
+    "notesEs": "Pub irlandés y sala de conciertos en el centro de Lancaster (Pensilvania), sede de los Red Rose Gooners, peña del Arsenal. Cierra por su descanso anual del 1 al 7 de enero de 2027.",
+    "source": "Instagram @red_rose_gooners; tellus360.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "closed": {
+      "from": "2027-01-01",
+      "to": "2027-01-07"
+    }
+  },
+  {
+    "id": "arsenal-lancaster-red-rose-gooners",
+    "name": "Red Rose Gooners (Tellus360)",
+    "venue": "lancaster-pennsylvania-tellus360",
+    "venueName": "Tellus360",
+    "city": "Lancaster (Pennsylvania)",
+    "zone": "Downtown",
+    "address": "24 E King St, Lancaster, PA 17602",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.0379771,
+    "lng": -76.3045224,
+    "maps": "https://maps.google.com/?q=Tellus360+24+E+King+St,+Lancaster,+PA+17602",
+    "instagram": "@red_rose_gooners",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Red Rose Gooners, Arsenal supporters club in Lancaster, Pennsylvania, a chapter of the Arsenal Philadelphia supporters club. They watch the matches at Tellus360, closed from 1 to 7 January 2027; they are back on Fri 8 January for the FA Cup.",
+    "notesEs": "Red Rose Gooners, peña del Arsenal en Lancaster (Pensilvania), sección de la peña de Filadelfia. Ven los partidos en el Tellus360, cerrado del 1 al 7 de enero de 2027; vuelven el viernes 8 de enero con la FA Cup.",
+    "source": "Instagram @red_rose_gooners; arsenal.com (supporters clubs, North America)",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "closed": {
+      "from": "2027-01-01",
+      "to": "2027-01-07"
+    }
+  },
+  {
     "id": "allentown-stahleys-cafe-grillhouse-bar",
     "name": "Stahley's Cafe, Grillhouse & Bar",
     "city": "Allentown",

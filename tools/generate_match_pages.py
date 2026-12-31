@@ -31,7 +31,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from generate_team_city import CITY_TZ, TEAMS, slugify, team_page_file, venue_key  # noqa: E402
-from prerender_places import esc, group_venues, json_ld, venue_card  # noqa: E402
+from prerender_places import esc, group_venues, is_closed, json_ld, venue_card  # noqa: E402
 from club_terms import club_word  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -293,18 +293,19 @@ def main():
         d = date.fromisoformat(m["date"])
         if d < today - timedelta(days=KEEP_DAYS) or d > today + timedelta(days=DAYS_AHEAD):
             continue
-        confirmed_all = [b for b in bars if m["key"] in (b.get("confirmedMatches") or [])]
+        open_bars = [b for b in bars if not is_closed(b, m["date"])]
+        confirmed_all = [b for b in open_bars if m["key"] in (b.get("confirmedMatches") or [])]
         if not is_big(m, len({venue_key(b) for b in confirmed_all})):
             continue
         h, a = norm(m["home"]), norm(m["away"])
         played = kickoff(m) + timedelta(hours=3) < datetime.now(timezone.utc)
         cities = sorted({b["city"] for b in confirmed_all}
-                        | {b["city"] for b in bars if b.get("isPena") and b.get("team") in (h, a)})
+                        | {b["city"] for b in open_bars if b.get("isPena") and b.get("team") in (h, a)})
         for city in cities:
             confirmed = sorted([b for b in confirmed_all if b["city"] == city], key=lambda b: not b.get("featured"))
             ids = {b["id"] for b in confirmed}
-            home_clubs = [b for b in bars if b["city"] == city and b.get("isPena") and b.get("team") == h and b["id"] not in ids]
-            away_clubs = [b for b in bars if b["city"] == city and b.get("isPena") and b.get("team") == a and b["id"] not in ids]
+            home_clubs = [b for b in open_bars if b["city"] == city and b.get("isPena") and b.get("team") == h and b["id"] not in ids]
+            away_clubs = [b for b in open_bars if b["city"] == city and b.get("isPena") and b.get("team") == a and b["id"] not in ids]
             venues = len({venue_key(b) for b in confirmed + home_clubs + away_clubs})
             if venues < MIN_VENUES:
                 continue
