@@ -49082,9 +49082,8 @@
     "zone": "Edenvale",
     "address": "Cnr Elm & Sycamore Dr, Dowerglen, Edenvale 1610",
     "sports": ["football"],
-    "lat": -26.14694,
-    "lng": 28.13917,
-    "approx": true,
+    "lat": -26.14403,
+    "lng": 28.13773,
     "maps": "https://maps.google.com/?q=Grand+Slam+Sports+Diner+Cnr+Elm+and+Sycamore+Dr%2C+Dowerglen%2C+Edenvale+1610",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -49115,9 +49114,8 @@
     "zone": "Brixton",
     "address": "104 High St, Brixton, Johannesburg 2019",
     "sports": ["football"],
-    "lat": -26.19339,
-    "lng": 27.99658,
-    "approx": true,
+    "lat": -26.19515,
+    "lng": 28.00102,
     "maps": "https://maps.google.com/?q=Laduma+Sports+Bar+and+Lounge+104+High+St%2C+Brixton%2C+Johannesburg+2019",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -49209,9 +49207,8 @@
     "zone": "Victoria Island",
     "address": "23A Tony Anegbode St, Victoria Island, Lagos, Nigeria",
     "sports": ["football"],
-    "lat": 6.42756,
-    "lng": 3.43392,
-    "approx": true,
+    "lat": 6.42742,
+    "lng": 3.43385,
     "maps": "https://maps.google.com/?q=The+Long+Bar+Lagos+23A+Tony+Anegbode+St%2C+Victoria+Island%2C+Lagos%2C+Nigeria",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -49228,45 +49225,9 @@
     "zone": "Ikeja GRA",
     "address": "15a Oduduwa Way, Ikeja GRA, Lagos, Nigeria",
     "sports": ["football"],
-    "lat": 6.57247,
-    "lng": 3.3554,
-    "approx": true,
+    "lat": 6.57348,
+    "lng": 3.3585,
     "maps": "https://maps.google.com/?q=Westend+Sports+Bar+15a+Oduduwa+Way%2C+Ikeja+GRA%2C+Lagos%2C+Nigeria",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "lagos-lions-den-sports-bar-nigeria",
-    "name": "Lions Den Sports Bar",
-    "city": "Lagos",
-    "zone": "Yaba",
-    "address": "1 Tejuosho Rd, Yaba, Lagos, Nigeria",
-    "sports": ["football"],
-    "lat": 6.50806,
-    "lng": 3.36978,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Lions+Den+Sports+Bar+1+Tejuosho+Rd%2C+Yaba%2C+Lagos%2C+Nigeria",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "lagos-ynot2-nigeria",
-    "name": "Ynot2 Lagos",
-    "city": "Lagos",
-    "zone": "Victoria Island",
-    "address": "231 Muri Okunola St, Victoria Island, Lagos, Nigeria",
-    "sports": ["football"],
-    "lat": 6.43782,
-    "lng": 3.42508,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Ynot2+Lagos+231+Muri+Okunola+St%2C+Victoria+Island%2C+Lagos%2C+Nigeria",
-    "web": "https://ynot2lagos.com",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
     "source": "Google Maps; OpenStreetMap",
@@ -49280,9 +49241,8 @@
     "zone": "Accra Sports Stadium",
     "address": "Shop 40, Accra Sports Stadium, Accra",
     "sports": ["football"],
-    "lat": 5.55152,
-    "lng": -0.19234,
-    "approx": true,
+    "lat": 5.55051,
+    "lng": -0.19273,
     "maps": "https://maps.google.com/?q=%C3%89galit%C3%A9+Sports+Bar+and+Restaurant+Shop+40%2C+Accra+Sports+Stadium%2C+Accra",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -49327,60 +49287,6 @@
     "community": false
   },
   {
-    "id": "cairo-seven-sports-lounge",
-    "name": "SEVEN Sports Lounge",
-    "city": "Cairo",
-    "zone": "El Nozha",
-    "address": "69 Abd El-Hameed Badawi St, El Nozha, Cairo 11757",
-    "sports": ["football"],
-    "lat": 30.11107,
-    "lng": 31.36678,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=SEVEN+Sports+Lounge+69+Abd+El-Hameed+Badawi+St%2C+El+Nozha%2C+Cairo+11757",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "cairo-live-sports-bar",
-    "name": "Live Sports Bar",
-    "city": "Cairo",
-    "zone": "Cairo Airport",
-    "address": "Terminal 3, Cairo International Airport, Cairo",
-    "sports": ["football"],
-    "lat": 30.11115,
-    "lng": 31.39687,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Live+Sports+Bar+Terminal+3%2C+Cairo+International+Airport%2C+Cairo",
-    "web": "https://www.live-sports-bar.com",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "cairo-scores-sport-bar",
-    "name": "Scores Sport Bar and Restaurant",
-    "city": "Cairo",
-    "zone": "Maadi",
-    "address": "Maadi, Cairo 4211204",
-    "sports": ["football"],
-    "lat": 29.96081,
-    "lng": 31.24783,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Scores+Sport+Bar+and+Restaurant+Maadi%2C+Cairo+4211204",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "notes": "Sports bar and grill in Maadi with matches, pool and table football.",
-    "notesEs": "Bar deportivo y parrilla en Maadi con partidos, billar y futbolín.",
-    "source": "wanderlog.com; Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "cairo-harrys-pub",
     "name": "Harry's Pub",
     "city": "Cairo",
@@ -49395,110 +49301,6 @@
     "notes": "English-style pub in the Cairo Marriott with football and karaoke.",
     "notesEs": "Pub de estilo inglés en el Cairo Marriott, con fútbol y karaoke.",
     "source": "cairo360.com; Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "kigali-kigali-sport-bar",
-    "name": "Kigali Sport Bar",
-    "city": "Kigali",
-    "zone": "Kimihurura",
-    "address": "KG 651 St, Kigali",
-    "sports": ["football"],
-    "lat": -1.94665,
-    "lng": 30.08325,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Kigali+Sport+Bar+KG+651+St%2C+Kigali",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "kigali-skysports-lounge",
-    "name": "The SkySports Lounge",
-    "city": "Kigali",
-    "zone": "Gasabo",
-    "address": "KG 218 St, Kigali",
-    "sports": ["football"],
-    "lat": -1.96101,
-    "lng": 30.10852,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=The+SkySports+Lounge+KG+218+St%2C+Kigali",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "kigali-tokoss-sports-lounge",
-    "name": "Tokoss Sports Lounge & Restaurant",
-    "city": "Kigali",
-    "zone": "Kicukiro",
-    "address": "87 KK 31 Ave, Kigali",
-    "sports": ["football"],
-    "lat": -1.96412,
-    "lng": 30.07288,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Tokoss+Sports+Lounge+and+Restaurant+87+KK+31+Ave%2C+Kigali",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "kampala-kickoff-sports-bar",
-    "name": "Kickoff Sports Bar and Grill",
-    "city": "Kampala",
-    "zone": "Kyebando",
-    "address": "Kyebando-Kisalosalo Rd, Kampala",
-    "sports": ["football"],
-    "lat": 0.35342,
-    "lng": 32.58538,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Kickoff+Sports+Bar+and+Grill+Kyebando-Kisalosalo+Rd%2C+Kampala",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "kampala-arena-one",
-    "name": "Arena One Sports Bar & Grill",
-    "city": "Kampala",
-    "zone": "Industrial Area",
-    "address": "5th Street, next to Design Hub, Kampala",
-    "sports": ["football"],
-    "lat": 0.31692,
-    "lng": 32.61265,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Arena+One+Sports+Bar+and+Grill+5th+Street%2C+next+to+Design+Hub%2C+Kampala",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "kampala-the-dugout",
-    "name": "The Dugout Sports Bar",
-    "city": "Kampala",
-    "zone": "Bugolobi",
-    "address": "Plot 28, Luthuli Rise, Bugolobi, Kampala",
-    "sports": ["football"],
-    "lat": 0.31478,
-    "lng": 32.62363,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=The+Dugout+Sports+Bar+Plot+28%2C+Luthuli+Rise%2C+Bugolobi%2C+Kampala",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "notes": "Sports bar opened in 2026, focused on the major football competitions, with interactive games.",
-    "notesEs": "Bar deportivo abierto en 2026, centrado en las grandes competiciones de fútbol y con juegos interactivos.",
-    "source": "pulse.ug; Google Maps; OpenStreetMap",
     "isPena": false,
     "community": false
   },
@@ -49537,23 +49339,6 @@
     "community": false
   },
   {
-    "id": "dar-es-salaam-gentlemen-sports-lounge",
-    "name": "Gentlemen Sports Lounge",
-    "city": "Dar es Salaam",
-    "zone": "Sinza",
-    "address": "Shekilango Rd, Dar es Salaam",
-    "sports": ["football"],
-    "lat": -6.78808,
-    "lng": 39.22251,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Gentlemen+Sports+Lounge+Shekilango+Rd%2C+Dar+es+Salaam",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "dar-es-salaam-g7-garden-sports-lounge",
     "name": "G7 Garden and Sports Lounge",
     "city": "Dar es Salaam",
@@ -49562,23 +49347,6 @@
     "lat": -6.83879,
     "lng": 39.12542,
     "maps": "https://maps.google.com/?q=G7+Garden+and+Sports+Lounge+546G%2BF5M%2C+Dar+es+Salaam",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "dar-es-salaam-lagacy-sports-bar-kigamboni",
-    "name": "Lagacy Sports Bar & Grill",
-    "city": "Dar es Salaam",
-    "zone": "Kigamboni",
-    "address": "Plot 552, Gezaulole Block 15, Kigamboni, Dar es Salaam",
-    "sports": ["football"],
-    "lat": -6.86696,
-    "lng": 39.39534,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Lagacy+Sports+Bar+and+Grill+Plot+552%2C+Gezaulole+Block+15%2C+Kigamboni%2C+Dar+es+Salaam",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
     "source": "Google Maps; OpenStreetMap",
@@ -49597,25 +49365,6 @@
     "tags": ["football", "sports bar"],
     "bestFor": "football",
     "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "casablanca-pepere-sportsbar",
-    "name": "Pépère Sportsbar",
-    "city": "Casablanca",
-    "zone": "Gauthier",
-    "address": "38 Rue Franche Comté, Casablanca 20250",
-    "sports": ["football"],
-    "lat": 33.58809,
-    "lng": -7.63142,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=P%C3%A9p%C3%A8re+Sportsbar+38+Rue+Franche+Comt%C3%A9%2C+Casablanca+20250",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "notes": "Football-themed restaurant with eight large screens for the Champions League and other competitions.",
-    "notesEs": "Restaurante de temática futbolera con ocho pantallas grandes para la Champions y otras competiciones.",
-    "source": "h24info.ma; Google Maps; OpenStreetMap",
     "isPena": false,
     "community": false
   },
@@ -49820,56 +49569,6 @@
     "community": false
   },
   {
-    "id": "lusaka-terminal-2-sports-bar",
-    "name": "Terminal 2 Sports Bar",
-    "city": "Lusaka",
-    "zone": "Lusaka Airport",
-    "address": "Kenneth Kaunda International Airport, next to Gate 4, Lusaka",
-    "sports": ["football"],
-    "lat": -15.3302,
-    "lng": 28.4532,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Terminal+2+Sports+Bar+Kenneth+Kaunda+International+Airport%2C+next+to+Gate+4%2C+Lusaka",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "lusaka-ss13-sports-cafe",
-    "name": "SS 13 Sports Cafe & Lounge",
-    "city": "Lusaka",
-    "address": "Twin Palms Rd, Lusaka",
-    "sports": ["football"],
-    "lat": -15.42769,
-    "lng": 28.35618,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=SS+13+Sports+Cafe+and+Lounge+Twin+Palms+Rd%2C+Lusaka",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "windhoek-jokers-sportbar",
-    "name": "Joker's Sportbar",
-    "city": "Windhoek",
-    "zone": "Southern Industrial Area",
-    "address": "Stokes Street, Windhoek",
-    "sports": ["football"],
-    "lat": -22.58276,
-    "lng": 17.08595,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Joker%27s+Sportbar+Stokes+Street%2C+Windhoek",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "windhoek-offside-sports-bar",
     "name": "Offside Sports Bar",
     "city": "Windhoek",
@@ -49879,22 +49578,6 @@
     "lat": -22.57628,
     "lng": 17.0787,
     "maps": "https://maps.google.com/?q=Offside+Sports+Bar+6058+Rudolf+Hertzog+Street%2C+Windhoek",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "windhoek-obs-sport-bar",
-    "name": "Obs Sport Bar",
-    "city": "Windhoek",
-    "address": "Andimba Toivo ya Toivo Street, Windhoek",
-    "sports": ["football"],
-    "lat": -22.59077,
-    "lng": 17.09158,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Obs+Sport+Bar+Andimba+Toivo+ya+Toivo+Street%2C+Windhoek",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
     "source": "Google Maps; OpenStreetMap",
@@ -49958,23 +49641,6 @@
     "lat": -17.92929,
     "lng": 31.13639,
     "maps": "https://maps.google.com/?q=Big+8+Sports+Bar+and+Nite+Club+34CP%2B7HJ%2C+Harare",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "Google Maps; OpenStreetMap",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "luanda-fusion-sport-bar",
-    "name": "Fusion Sport Bar",
-    "city": "Luanda",
-    "zone": "Patriota",
-    "address": "Shopping Kibabo, Jardim do Patriota, Luanda",
-    "sports": ["football"],
-    "lat": -8.94371,
-    "lng": 13.1899,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Fusion+Sport+Bar+Shopping+Kibabo%2C+Jardim+do+Patriota%2C+Luanda",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
     "source": "Google Maps; OpenStreetMap",
@@ -51781,9 +51447,8 @@
     "zone": "Grunwald",
     "address": "Bułgarska 17, 60-320 Poznań, Poland",
     "sports": ["football"],
-    "lat": 52.39767,
-    "lng": 16.85688,
-    "approx": true,
+    "lat": 52.39713,
+    "lng": 16.85878,
     "maps": "https://maps.google.com/?q=12+Sports+Bar+%26+Restaurant+Bu%C5%82garska+17%2C+60-320+Pozna%C5%84",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -51943,7 +51608,6 @@
     "sports": ["football"],
     "lat": 51.14119,
     "lng": 16.94381,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Browar+Stu+Most%C3%B3w+%E2%80%93+Sport+Bar+al.+%C5%9Al%C4%85ska+1%2C+54-118+Wroc%C5%82aw",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -52552,28 +52216,6 @@
     "community": false
   },
   {
-    "id": "barnstaple-rising-sun",
-    "name": "Rising Sun",
-    "city": "Barnstaple",
-    "zone": "Barnstaple",
-    "address": "29 Newport Road, Barnstaple EX32 9BQ",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.071294,
-    "lng": -4.046559,
-    "maps": "https://maps.google.com/?q=Rising+Sun+29+Newport+Road%2C+Barnstaple+EX32+9BQ",
-    "tags": [
-      "football",
-      "pub"
-    ],
-    "bestFor": "football matches",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
     "id": "barrow-in-furness-tally-ho-hotel",
     "name": "Tally Ho Hotel",
     "city": "Barrow-in-Furness",
@@ -52604,8 +52246,8 @@
     "sports": [
       "football"
     ],
-    "lat": 51.56395,
-    "lng": 0.44535,
+    "lat": 51.56392,
+    "lng": 0.44545,
     "maps": "https://maps.google.com/?q=Castle+Mayne+The+Knares%2C+Basildon+SS16+5RZ",
     "tags": [
       "football",
@@ -52614,8 +52256,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "basildon-plough-and-tractor",
@@ -52711,8 +52352,8 @@
     "sports": [
       "football"
     ],
-    "lat": 53.364398,
-    "lng": -3.016184,
+    "lat": 53.36446,
+    "lng": -3.0165,
     "maps": "https://maps.google.com/?q=Kings+Arms+Kings+Lane%2C+Birkenhead+CH63+8NR",
     "web": "https://www.flaminggrillpubs.co.uk/pubs/merseyside/kings-arms",
     "tags": [
@@ -52722,8 +52363,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "exhall-old-black-bank",
@@ -53333,28 +52973,6 @@
     "community": false
   },
   {
-    "id": "derby-the-friary",
-    "name": "The Friary",
-    "city": "Derby",
-    "zone": "Derby",
-    "address": "Friar Gate, Derby DE1 1FG",
-    "sports": [
-      "football"
-    ],
-    "lat": 52.923194,
-    "lng": -1.483765,
-    "maps": "https://maps.google.com/?q=The+Friary+Friar+Gate%2C+Derby+DE1+1FG",
-    "tags": [
-      "football",
-      "pub"
-    ],
-    "bestFor": "football matches",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
     "id": "didcot-broadways",
     "name": "Broadways",
     "city": "Didcot",
@@ -53483,29 +53101,6 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
-  },
-  {
-    "id": "chandlers-ford-monks-brook",
-    "name": "Monks Brook",
-    "city": "Chandler's Ford",
-    "zone": "Chandler's Ford",
-    "address": "19 Hursley Road, Chandler's Ford SO53 2FS",
-    "sports": [
-      "football"
-    ],
-    "lat": 50.987105,
-    "lng": -1.385873,
-    "maps": "https://maps.google.com/?q=Monks+Brook+19+Hursley+Road%2C+Chandler%27s+Ford+SO53+2FS",
-    "web": "https://www.cornerstonepubs.co.uk/pubs/hampshire/monks-brook",
-    "tags": [
-      "football",
-      "pub"
-    ],
-    "bestFor": "football matches",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
   },
   {
     "id": "chandlers-ford-halfway-inn",
@@ -53798,8 +53393,8 @@
     "sports": [
       "football"
     ],
-    "lat": 50.819437,
-    "lng": -0.138023,
+    "lat": 50.81949,
+    "lng": -0.1385,
     "maps": "https://maps.google.com/?q=Pier+Nine+9+Grand+Junction+Road%2C+Brighton+BN1+1PN",
     "tags": [
       "football",
@@ -53808,8 +53403,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "sheffield-extra-time-sports-bar-and-grill",
@@ -53951,8 +53545,8 @@
     "sports": [
       "football"
     ],
-    "lat": 53.777861,
-    "lng": -1.572178,
+    "lat": 53.77702,
+    "lng": -1.57176,
     "maps": "https://maps.google.com/?q=Billy%27s+Sports+Bar+Elland+Road+Stadium%2C+Leeds+LS11+0ES",
     "tags": [
       "football",
@@ -53961,8 +53555,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "london-pavilion-end",
@@ -54537,8 +54130,8 @@
     "sports": [
       "football"
     ],
-    "lat": 51.478636,
-    "lng": -3.173273,
+    "lat": 51.47876,
+    "lng": -3.17279,
     "maps": "https://maps.google.com/?q=Rileys+Sports+Bar+Cardiff+Mary+Ann+Street%2C+Cardiff+CF10+2EN",
     "tags": [
       "football",
@@ -54547,8 +54140,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "cardiff-ludo-sports-bar-and-live-lounge",
@@ -54603,8 +54195,8 @@
     "sports": [
       "football"
     ],
-    "lat": 51.620823,
-    "lng": -3.941795,
+    "lat": 51.62099,
+    "lng": -3.94197,
     "maps": "https://maps.google.com/?q=Rileys+Sports+Bar+Swansea+30-34+Castle+Street%2C+Swansea+SA1+1HZ",
     "tags": [
       "football",
@@ -54613,8 +54205,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "newport-potters-pub",
@@ -54824,29 +54415,6 @@
     "community": false
   },
   {
-    "id": "yates-cardiff",
-    "name": "Yates Cardiff",
-    "city": "Cardiff",
-    "zone": "City Centre",
-    "barrio": "City Centre",
-    "address": "Greyfriars Road, Cardiff CF10 3AD",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.483254,
-    "lng": -3.175923,
-    "maps": "https://maps.google.com/?q=Yates+Cardiff+Greyfriars+Road%2C+Cardiff+CF10+3AD",
-    "tags": [
-      "football",
-      "pub"
-    ],
-    "bestFor": "football matches",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
     "id": "slug-and-lettuce-cardiff-central",
     "name": "Slug & Lettuce Cardiff Central",
     "city": "Cardiff",
@@ -55036,8 +54604,8 @@
     "sports": [
       "football"
     ],
-    "lat": 54.575844,
-    "lng": -5.982699,
+    "lat": 54.57579,
+    "lng": -5.98241,
     "maps": "https://maps.google.com/?q=The+Whitefort+Bar+71+Andersonstown+Road%2C+Belfast+BT11+9AH",
     "web": "https://thewhitefort.co.uk",
     "tags": [
@@ -55047,8 +54615,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "belfast-the-doyen",
@@ -55081,8 +54648,8 @@
     "sports": [
       "football"
     ],
-    "lat": 54.598227,
-    "lng": -5.931677,
+    "lat": 54.59859,
+    "lng": -5.93153,
     "maps": "https://maps.google.com/?q=Fountain+Lane+16-20+Fountain+Street%2C+Belfast+BT1+5ED",
     "tags": [
       "football",
@@ -55091,8 +54658,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "belfast-the-garrick-bar",
@@ -56007,8 +55573,8 @@
     "sports": [
       "football"
     ],
-    "lat": 53.390436,
-    "lng": -6.200521,
+    "lat": 53.39708,
+    "lng": -6.23013,
     "maps": "https://maps.google.com/?q=Astropark+Oscar+Traynor+Road%2C+Coolock%2C+Dublin%2C+D17+Y998",
     "tags": [
       "football",
@@ -56018,7 +55584,6 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false,
-    "approx": true,
     "barrio": "Dublin 17"
   },
   {
@@ -56783,8 +56348,8 @@
     "sports": [
       "football"
     ],
-    "lat": 51.885097,
-    "lng": -8.466799,
+    "lat": 51.88498,
+    "lng": -8.46722,
     "maps": "https://maps.google.com/?q=The+Corner+Flag+10+Curragh+Road%2C+Turners+Cross%2C+Cork%2C+T12+WK19",
     "tags": [
       "football",
@@ -56793,8 +56358,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "cork-reardens",
@@ -56931,30 +56495,6 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
-  },
-  {
-    "id": "cork-the-anglers",
-    "name": "The Anglers",
-    "city": "Cork",
-    "zone": "Carrigrohane",
-    "barrio": "Carrigrohane",
-    "address": "Leemount Terrace, Carrigrohane, Cork, T12 N290",
-    "sports": [
-      "football"
-    ],
-    "lat": 51.897501,
-    "lng": -8.574017,
-    "maps": "https://maps.google.com/?q=The+Anglers+Leemount+Terrace%2C+Carrigrohane%2C+Cork%2C+T12+N290",
-    "web": "https://theanglers.ie",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football matches",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
   },
   {
     "id": "cork-the-blackrock-inn",
@@ -57296,28 +56836,6 @@
     "community": false
   },
   {
-    "id": "galway-blakes-corner-bar",
-    "name": "Blake's Corner Bar",
-    "city": "Galway",
-    "zone": "Galway",
-    "address": "25 Eglinton Street, Galway, H91 VY1F",
-    "sports": [
-      "football"
-    ],
-    "lat": 53.274442,
-    "lng": -9.052101,
-    "maps": "https://maps.google.com/?q=Blake%27s+Corner+Bar+25+Eglinton+Street%2C+Galway%2C+H91+VY1F",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football matches",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
     "id": "galway-mcginns-hop-house",
     "name": "McGinn's Hop House",
     "city": "Galway",
@@ -57368,8 +56886,8 @@
     "sports": [
       "football"
     ],
-    "lat": 53.26401,
-    "lng": -8.926576,
+    "lat": 53.26897,
+    "lng": -8.92903,
     "maps": "https://maps.google.com/?q=McDonagh%27s+Thatch+Main+Street%2C+Oranmore",
     "tags": [
       "football",
@@ -57378,8 +56896,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "galway-the-cellar",
@@ -57704,28 +57221,6 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
-  },
-  {
-    "id": "dromcollogher-timmy-martins-bar",
-    "name": "Timmy Martin's Bar",
-    "city": "Dromcollogher",
-    "zone": "Dromcollogher",
-    "address": "The Square, Dromcollogher, P56 PX21",
-    "sports": [
-      "football"
-    ],
-    "lat": 52.339667,
-    "lng": -8.909027,
-    "maps": "https://maps.google.com/?q=Timmy+Martin%27s+Bar+The+Square%2C+Dromcollogher%2C+P56+PX21",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football matches",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
   },
   {
     "id": "limerick-charlie-malones",
@@ -58083,8 +57578,8 @@
     "sports": [
       "football"
     ],
-    "lat": 52.653475,
-    "lng": -7.248167,
+    "lat": 52.6549,
+    "lng": -7.24675,
     "maps": "https://maps.google.com/?q=O%27Gormans+Kilkenny+House+41+John+Street+Lower%2C+Kilkenny%2C+R95+XW14",
     "tags": [
       "football",
@@ -58093,8 +57588,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "athlone-the-bounty",
@@ -58245,28 +57739,6 @@
     "community": false
   },
   {
-    "id": "sligo-maeves-bar",
-    "name": "Maeve's Bar",
-    "city": "Sligo",
-    "zone": "Sligo",
-    "address": "Queen Maeve's Square, Sligo, F91 TPP8",
-    "sports": [
-      "football"
-    ],
-    "lat": 54.27185,
-    "lng": -8.472854,
-    "maps": "https://maps.google.com/?q=Maeve%27s+Bar+Queen+Maeve%27s+Square%2C+Sligo%2C+F91+TPP8",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football matches",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
     "id": "sligo-the-railway-bar",
     "name": "The Railway Bar",
     "city": "Sligo",
@@ -58318,8 +57790,8 @@
     "sports": [
       "football"
     ],
-    "lat": 53.946619,
-    "lng": -8.093281,
+    "lat": 53.94695,
+    "lng": -8.09205,
     "maps": "https://maps.google.com/?q=Gracie%27s+Bar+Carrick-on-Shannon+2+Main+Street%2C+Townparks%2C+Carrick-on-Shannon%2C+N41+V9D5",
     "web": "https://graciesbars.com",
     "tags": [
@@ -58329,8 +57801,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "naas-33-south-main",
@@ -58362,8 +57833,8 @@
     "sports": [
       "football"
     ],
-    "lat": 53.219519,
-    "lng": -6.661386,
+    "lat": 53.21947,
+    "lng": -6.66115,
     "maps": "https://maps.google.com/?q=Haydens+Bar+9+Poplar+Square%2C+Naas%2C+W91+XC94",
     "tags": [
       "football",
@@ -58372,8 +57843,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "drogheda-market-bar",
@@ -58533,8 +58003,8 @@
     "sports": [
       "football"
     ],
-    "lat": 53.272571,
-    "lng": -9.053029,
+    "lat": 53.27241,
+    "lng": -9.0532,
     "maps": "https://maps.google.com/?q=Taaffes+Bar+Shop+Street%2C+Galway%2C+H91+WF20",
     "tags": [
       "football",
@@ -58543,8 +58013,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "galway-taylors-bar",
@@ -58578,8 +58047,8 @@
     "sports": [
       "football"
     ],
-    "lat": 51.898288,
-    "lng": -8.481662,
+    "lat": 51.89818,
+    "lng": -8.48107,
     "maps": "https://maps.google.com/?q=The+Mardyke+Bar+Sheares+Street%2C+Cork%2C+T12+CX7A",
     "tags": [
       "football",
@@ -58588,8 +58057,7 @@
     "bestFor": "football matches",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "cork-the-rock-bar",
@@ -59183,9 +58651,8 @@
     "city": "Laško",
     "address": "Poženelova ulica 22, 3270 Laško, Slovenia",
     "sports": ["football"],
-    "lat": 46.16381,
-    "lng": 15.23066,
-    "approx": true,
+    "lat": 46.16481,
+    "lng": 15.23049,
     "maps": "https://maps.google.com/?q=Play+Off+Po%C5%BEenelova+ulica+22%2C+3270+La%C5%A1ko",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -61037,27 +60504,6 @@
     "community": false
   },
   {
-    "id": "szeged-fur-seals-sports-bar",
-    "name": "Fur Seals Sports Bar",
-    "city": "Szeged",
-    "address": "Klauzál tér 12, 6721 Szeged, Hungary",
-    "sports": [
-      "football"
-    ],
-    "lat": 46.25222,
-    "lng": 20.14773,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Fur+Seals+Sports+Bar+Klauz%C3%A1l+t%C3%A9r+12%2C+6721+Szeged",
-    "tags": [
-      "football",
-      "sports bar"
-    ],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "szeged-barka-szeged",
     "name": "Bárka Szeged",
     "city": "Szeged",
@@ -61098,27 +60544,6 @@
     "notes": "Bar with TVs, darts and table football.",
     "notesEs": "Bar con televisores, dardos y futbolín.",
     "source": "szegedtourism.hu; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "debrecen-zafir-dama-titka",
-    "name": "Zafir Dáma Titka",
-    "city": "Debrecen",
-    "address": "Hal köz, 4025 Debrecen, Hungary",
-    "sports": [
-      "football"
-    ],
-    "lat": 47.5295,
-    "lng": 21.62302,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Zafir+D%C3%A1ma+Titka+Hal+k%C3%B6z%2C+4025+Debrecen",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
   },
@@ -61180,29 +60605,6 @@
     ],
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "veszprem-nyarkert",
-    "name": "Nyárkert",
-    "city": "Veszprém",
-    "address": "Színházkert, 8200 Veszprém, Hungary",
-    "sports": [
-      "football"
-    ],
-    "lat": 47.09198,
-    "lng": 17.90686,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Ny%C3%A1rkert+Sz%C3%ADnh%C3%A1zkert%2C+8200+Veszpr%C3%A9m",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football",
-    "notes": "Open-air summer garden in the theatre park.",
-    "notesEs": "Terraza de verano al aire libre en el parque del teatro.",
-    "source": "veszpreminfo.hu; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
   },
@@ -61598,9 +61000,8 @@
     "sports": [
       "football"
     ],
-    "lat": 46.77154,
-    "lng": 23.58766,
-    "approx": true,
+    "lat": 46.7714,
+    "lng": 23.58776,
     "maps": "https://maps.google.com/?q=O%27Peter%27s+Irish+Pub+%26+Grill+Strada+Vasile+Goldi%C8%99+4%2C+400112+Cluj-Napoca",
     "tags": [
       "football",
@@ -62281,30 +61682,6 @@
     "community": false
   },
   {
-    "id": "rhodes-thea-ninety-sports-bar-cafe",
-    "name": "Thea Ninety Sports Bar & Cafe",
-    "city": "Rhodes",
-    "zone": "Rhodes Town",
-    "address": "Voreiou Ipeirou 17, 851 00 Rhodes, Greece",
-    "sports": [
-      "football"
-    ],
-    "lat": 36.44619,
-    "lng": 28.21375,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Thea+Ninety+Sports+Bar+%26+Cafe+Voreiou+Ipeirou+17%2C+851+00+Rhodes",
-    "tags": [
-      "football",
-      "sports bar"
-    ],
-    "bestFor": "football",
-    "notes": "Sports bar with twelve big screens. Shows the main European leagues, the Champions League, Formula 1 and the NBA.",
-    "notesEs": "Bar deportivo con doce pantallas grandes. Pone las principales ligas europeas, la Champions League, la Fórmula 1 y la NBA.",
-    "source": "thea90.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "athens-the-wee-dram-scottish-pub",
     "name": "The Wee Dram Scottish Pub",
     "city": "Athens",
@@ -62338,7 +61715,6 @@
     ],
     "lat": 37.96733,
     "lng": 23.70098,
-    "approx": true,
     "maps": "https://maps.google.com/?q=Sports+Cafe+Primera+Patriarchou+Grigoriou+E+29%2C+Athens",
     "tags": [
       "football",
@@ -62390,28 +61766,6 @@
     ],
     "bestFor": "football",
     "source": "thisisathens.org; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "athens-the-duke-sports-bar",
-    "name": "The Duke Sports Bar",
-    "city": "Athens",
-    "zone": "Ampelokipoi",
-    "address": "Leoforos Alexandras 173, Athens, Greece",
-    "sports": [
-      "football"
-    ],
-    "lat": 37.98719,
-    "lng": 23.75414,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=The+Duke+Sports+Bar+Leoforos+Alexandras+173%2C+Athens",
-    "tags": [
-      "football",
-      "sports bar"
-    ],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
   },
@@ -62468,9 +61822,8 @@
     "sports": [
       "football"
     ],
-    "lat": 37.94463,
-    "lng": 23.68831,
-    "approx": true,
+    "lat": 37.94394,
+    "lng": 23.68946,
     "maps": "https://maps.google.com/?q=Darts+Club+Sports+Cafe+Agisilaou+9%2C+176+74+Kallithea",
     "tags": [
       "football",
@@ -62723,30 +62076,6 @@
     "community": false
   },
   {
-    "id": "rhodes-sebastians-sport-bar-grill-house",
-    "name": "Sebastian's Sport Bar & Grill House",
-    "city": "Rhodes",
-    "zone": "Ialysos",
-    "address": "Leoforos Irakleidon 101, 851 01 Rhodes, Greece",
-    "sports": [
-      "football"
-    ],
-    "lat": 36.4175,
-    "lng": 28.17436,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Sebastian%27s+Sport+Bar+%26+Grill+House+Leoforos+Irakleidon+101%2C+851+01+Rhodes",
-    "tags": [
-      "football",
-      "sports bar"
-    ],
-    "bestFor": "football",
-    "notes": "Bar and grill with numerous screens showing football.",
-    "notesEs": "Bar y parrilla con numerosas pantallas de fútbol.",
-    "source": "wanderlog.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "corfu-klepsydra-sports-bar-cafe",
     "name": "Klepsydra Sports Bar & Cafe",
     "city": "Corfu",
@@ -62791,52 +62120,6 @@
     "community": false
   },
   {
-    "id": "zakynthos-barcode-sports-bar",
-    "name": "Barcode Sports Bar",
-    "city": "Zakynthos",
-    "zone": "Laganas",
-    "address": "Laganas, 290 92 Zakynthos, Greece",
-    "sports": [
-      "football"
-    ],
-    "lat": 37.72695,
-    "lng": 20.86594,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Barcode+Sports+Bar+Laganas%2C+290+92+Zakynthos",
-    "tags": [
-      "football",
-      "sports bar"
-    ],
-    "bestFor": "football",
-    "notes": "Bar and restaurant with live sport on TV.",
-    "notesEs": "Bar restaurante con deporte en directo en televisión.",
-    "source": "wanderlog.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "zakynthos-must-2-sports-bar",
-    "name": "Must 2 Sports Bar",
-    "city": "Zakynthos",
-    "zone": "Laganas",
-    "address": "Laganas, 290 92 Zakynthos, Greece",
-    "sports": [
-      "football"
-    ],
-    "lat": 37.72695,
-    "lng": 20.86594,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Must+2+Sports+Bar+Laganas%2C+290+92+Zakynthos",
-    "tags": [
-      "football",
-      "sports bar"
-    ],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "zakynthos-two-brothers-bar",
     "name": "Two Brothers Bar",
     "city": "Zakynthos",
@@ -62851,52 +62134,6 @@
     "tags": [
       "football",
       "bar"
-    ],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "skiathos-christakis-sports-bar-taverna",
-    "name": "Christakis Sports Bar & Taverna",
-    "city": "Skiathos",
-    "zone": "Troulos",
-    "address": "Troulos, 370 02 Skiathos, Greece",
-    "sports": [
-      "football"
-    ],
-    "lat": 39.14215,
-    "lng": 23.42378,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Christakis+Sports+Bar+%26+Taverna+Troulos%2C+370+02+Skiathos",
-    "tags": [
-      "football",
-      "sports bar"
-    ],
-    "bestFor": "football",
-    "notes": "Sports bar and taverna with live matches on Sky Sports.",
-    "notesEs": "Bar deportivo y taberna con partidos en directo en Sky Sports.",
-    "source": "wanderlog.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "skiathos-cheers-sports-music-bar",
-    "name": "CHEERS Sports & Music Bar",
-    "city": "Skiathos",
-    "zone": "Skiathos Town",
-    "address": "Riga Ferrerou, 370 02 Skiathos, Greece",
-    "sports": [
-      "football"
-    ],
-    "lat": 39.16369,
-    "lng": 23.48743,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=CHEERS+Sports+%26+Music+Bar+Riga+Ferrerou%2C+370+02+Skiathos",
-    "tags": [
-      "football",
-      "sports bar"
     ],
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
@@ -62975,9 +62212,8 @@
     "sports": [
       "football"
     ],
-    "lat": 39.79282,
-    "lng": 19.70173,
-    "approx": true,
+    "lat": 39.79166,
+    "lng": 19.70137,
     "maps": "https://maps.google.com/?q=Cocktails+%26+Dreams+Sidari%2C+490+81+Corfu",
     "tags": [
       "football",
@@ -63049,9 +62285,8 @@
     "zone": "Beyoğlu",
     "address": "Bekar Sokak 21, 34435 Beyoğlu, Istanbul, Turkey",
     "sports": ["football", "rugby"],
-    "lat": 41.03614,
-    "lng": 28.98221,
-    "approx": true,
+    "lat": 41.03643,
+    "lng": 28.98202,
     "maps": "https://maps.google.com/?q=U2+Istanbul+Irish+Pub+Bekar+Sokak+21%2C+34435+Beyo%C4%9Flu%2C+Istanbul",
     "web": "https://u2istanbulirishpub.com",
     "tags": ["football", "rugby", "bar"],
@@ -63059,42 +62294,6 @@
     "notes": "Small Irish pub near Taksim that shows football and rugby. It is run by Celtic fans and welcomes supporters of every club.",
     "notesEs": "Pub irlandés pequeño cerca de Taksim que pone fútbol y rugby. Lo llevan aficionados del Celtic y reciben a seguidores de cualquier equipo.",
     "source": "footballgroundguide.com; theculturetrip.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-dab-pub-pera",
-    "name": "Dab Pub Pera",
-    "city": "Istanbul",
-    "zone": "Beyoğlu",
-    "address": "Meşrutiyet Caddesi 39, 34490 Beyoğlu, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 41.03364,
-    "lng": 28.97589,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Dab+Pub+Pera+Me%C5%9Frutiyet+Caddesi+39%2C+34490+Beyo%C4%9Flu%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-edinburgh-beyoglu",
-    "name": "Edinburgh Beyoğlu",
-    "city": "Istanbul",
-    "zone": "Beyoğlu",
-    "address": "Duduodalar Sokak 17D, 34126 Beyoğlu, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 41.03495,
-    "lng": 28.97875,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Edinburgh+Beyo%C4%9Flu+Duduodalar+Sokak+17D%2C+34126+Beyo%C4%9Flu%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Pub in Beyoğlu that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Pub de Beyoğlu que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
   },
@@ -63127,25 +62326,6 @@
     "tags": ["football", "bar"],
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-karakoy-irish-pub",
-    "name": "Karaköy Irish Pub",
-    "city": "Istanbul",
-    "zone": "Karaköy",
-    "address": "Karaköy, 34425 Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 41.02343,
-    "lng": 28.97721,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Karak%C3%B6y+Irish+Pub+Karak%C3%B6y%2C+34425+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Pub in Karaköy that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Pub de Karaköy que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
   },
@@ -63223,9 +62403,8 @@
     "zone": "Sultanahmet",
     "address": "Akbıyık Caddesi 14, 34122 Sultanahmet, Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 41.00528,
-    "lng": 28.9799,
-    "approx": true,
+    "lat": 41.00622,
+    "lng": 28.98092,
     "maps": "https://maps.google.com/?q=The+Irish+Corner+Pub+Akb%C4%B1y%C4%B1k+Caddesi+14%2C+34122+Sultanahmet%2C+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -63242,9 +62421,8 @@
     "zone": "Sultanahmet",
     "address": "Akbıyık Caddesi 34, 34093 Sultanahmet, Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 41.0058,
-    "lng": 28.9805,
-    "approx": true,
+    "lat": 41.00591,
+    "lng": 28.98049,
     "maps": "https://maps.google.com/?q=The+London+Bar+Akb%C4%B1y%C4%B1k+Caddesi+34%2C+34093+Sultanahmet%2C+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -63259,9 +62437,8 @@
     "zone": "Beşiktaş",
     "address": "Barbaros Bulvarı 25C, 34353 Beşiktaş, Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 41.05039,
-    "lng": 29.00856,
-    "approx": true,
+    "lat": 41.04466,
+    "lng": 29.00701,
     "maps": "https://maps.google.com/?q=Beer+Port+Be%C5%9Fikta%C5%9F+Barbaros+Bulvar%C4%B1+25C%2C+34353+Be%C5%9Fikta%C5%9F%2C+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -63276,9 +62453,8 @@
     "zone": "Beşiktaş",
     "address": "Şehit Asım Caddesi 42, 34353 Beşiktaş, Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 41.04395,
-    "lng": 29.00438,
-    "approx": true,
+    "lat": 41.04442,
+    "lng": 29.00461,
     "maps": "https://maps.google.com/?q=Maltica+Gastro+Pub+%C5%9Eehit+As%C4%B1m+Caddesi+42%2C+34353+Be%C5%9Fikta%C5%9F%2C+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -63313,9 +62489,8 @@
     "zone": "Beyoğlu",
     "address": "Sadri Alışık Sokak 24/A, 34443 Beyoğlu, Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 41.03403,
-    "lng": 28.98118,
-    "approx": true,
+    "lat": 41.0341,
+    "lng": 28.98105,
     "maps": "https://maps.google.com/?q=Milena+Pub+%26+Bistro+Sadri+Al%C4%B1%C5%9F%C4%B1k+Sokak+24%2FA%2C+34443+Beyo%C4%9Flu%2C+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -63368,9 +62543,8 @@
     "zone": "Yeşilköy",
     "address": "Yeşilköy Sahil Yolu Caddesi 4C, 34149 Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 40.95933,
-    "lng": 28.83586,
-    "approx": true,
+    "lat": 40.96069,
+    "lng": 28.83974,
     "maps": "https://maps.google.com/?q=Awen+Ye%C5%9Filk%C3%B6y+Sahil+Yolu+Caddesi+4C%2C+34149+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -63400,51 +62574,14 @@
     "community": false
   },
   {
-    "id": "istanbul-rumeli-pub",
-    "name": "Rumeli Pub",
-    "city": "Istanbul",
-    "zone": "Kurtuluş",
-    "address": "Kurtuluş Caddesi 37, 34375 Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 41.05035,
-    "lng": 28.98253,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Rumeli+Pub+Kurtulu%C5%9F+Caddesi+37%2C+34375+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Pub in Kurtuluş that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Pub de Kurtuluş que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-pubstation",
-    "name": "Pubstation",
-    "city": "Istanbul",
-    "zone": "Kadıköy",
-    "address": "Sakız Sokak 17, 34714 Kadıköy, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 40.98915,
-    "lng": 29.02687,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Pubstation+Sak%C4%B1z+Sokak+17%2C+34714+Kad%C4%B1k%C3%B6y%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "istanbul-belfast-irish-pub-teras",
     "name": "Belfast Irish Pub Teras",
     "city": "Istanbul",
     "zone": "Kadıköy",
     "address": "Ressam Şeref Akdik Sokak 19B, 34710 Kadıköy, Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 40.98544,
-    "lng": 29.02589,
-    "approx": true,
+    "lat": 40.98535,
+    "lng": 29.02622,
     "maps": "https://maps.google.com/?q=Belfast+Irish+Pub+Teras+Ressam+%C5%9Eeref+Akdik+Sokak+19B%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -63475,9 +62612,8 @@
     "zone": "Kadıköy",
     "address": "Osmancık Sokak 9/A, 34714 Kadıköy, Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 40.98988,
-    "lng": 29.02783,
-    "approx": true,
+    "lat": 40.9901,
+    "lng": 29.02777,
     "maps": "https://maps.google.com/?q=Defne+Kad%C4%B1k%C3%B6y+Osmanc%C4%B1k+Sokak+9%2FA%2C+34714+Kad%C4%B1k%C3%B6y%2C+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -63500,25 +62636,6 @@
     "notes": "Beer pub on Dumlupınar Street, set up for watching matches in a group. Listed by S Sport Plus as a viewing spot.",
     "notesEs": "Cervecería de la calle Dumlupınar, preparada para ver partidos en grupo. S Sport Plus la incluye entre los locales que ponen sus partidos.",
     "source": "clubinistanbul.com; ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-izlek-bar",
-    "name": "İzlek Bar",
-    "city": "Istanbul",
-    "zone": "Kadıköy",
-    "address": "Güneşlibahçe Sokak 56A, 34710 Kadıköy, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 40.98978,
-    "lng": 29.0247,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=%C4%B0zlek+Bar+G%C3%BCne%C5%9Flibah%C3%A7e+Sokak+56A%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Bar in Kadıköy that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Bar de Kadıköy que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
   },
@@ -63595,25 +62712,6 @@
     "community": false
   },
   {
-    "id": "istanbul-draft-pub",
-    "name": "Draft Pub",
-    "city": "Istanbul",
-    "zone": "Kadıköy",
-    "address": "Güneşlibahçe Sokak 48, 34710 Kadıköy, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 40.98978,
-    "lng": 29.0247,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Draft+Pub+G%C3%BCne%C5%9Flibah%C3%A7e+Sokak+48%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Pub in Kadıköy that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Pub de Kadıköy que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "istanbul-dorock-xl",
     "name": "Dorock XL",
     "city": "Istanbul",
@@ -63639,9 +62737,8 @@
     "zone": "Fenerbahçe",
     "address": "Lalezar Sokak 9, 34726 Fenerbahçe, Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 40.9746,
-    "lng": 29.04775,
-    "approx": true,
+    "lat": 40.97434,
+    "lng": 29.04703,
     "maps": "https://maps.google.com/?q=Public+Town+Brunder+Lalezar+Sokak+9%2C+34726+Fenerbah%C3%A7e%2C+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -63658,9 +62755,8 @@
     "zone": "Caddebostan",
     "address": "Haldun Taner Sokak 11, 34728 Caddebostan, Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 40.96745,
-    "lng": 29.06519,
-    "approx": true,
+    "lat": 40.96753,
+    "lng": 29.06495,
     "maps": "https://maps.google.com/?q=The+Irish+Pub+CKM+Haldun+Taner+Sokak+11%2C+34728+Caddebostan%2C+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -63711,33 +62807,13 @@
     "zone": "Kadıköy",
     "address": "Dumlupınar Sokak 3, 34710 Kadıköy, Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 40.98889,
-    "lng": 29.02452,
-    "approx": true,
+    "lat": 40.98877,
+    "lng": 29.02458,
     "maps": "https://maps.google.com/?q=Gaff+Pub+Dumlup%C4%B1nar+Sokak+3%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
     "notes": "Pub in Kadıköy that S Sport Plus lists as a viewing spot for its matches.",
     "notesEs": "Pub de Kadıköy que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-ilk-vapur",
-    "name": "İlk Vapur",
-    "city": "Istanbul",
-    "zone": "Kadıköy",
-    "address": "Güneşlibahçe Sokak 54A, 34710 Kadıköy, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 40.98978,
-    "lng": 29.0247,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=%C4%B0lk+Vapur+G%C3%BCne%C5%9Flibah%C3%A7e+Sokak+54A%2C+34710+Kad%C4%B1k%C3%B6y%2C+Istanbul",
-    "tags": ["football", "cafe"],
-    "bestFor": "football",
-    "notes": "Café in Kadıköy that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Café de Kadıköy que S Sport Plus incluye entre los locales que ponen sus partidos.",
     "source": "ssportplus.com; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
@@ -63778,23 +62854,6 @@
     "community": false
   },
   {
-    "id": "istanbul-north-shield-bahcesehir",
-    "name": "The North Shield Bahçeşehir",
-    "city": "Istanbul",
-    "zone": "Bahçeşehir",
-    "address": "Doğa Park, Ispartakule, 34488 Bahçeşehir, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 41.06658,
-    "lng": 28.69247,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=The+North+Shield+Bah%C3%A7e%C5%9Fehir+Do%C4%9Fa+Park%2C+Ispartakule%2C+34488+Bah%C3%A7e%C5%9Fehir%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "source": "thenorthshield.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "istanbul-north-shield-beykent",
     "name": "The North Shield Beykent",
     "city": "Istanbul",
@@ -63827,23 +62886,6 @@
     "community": false
   },
   {
-    "id": "istanbul-north-shield-kiyi",
-    "name": "The North Shield Kıyı İstanbul",
-    "city": "Istanbul",
-    "zone": "Büyükçekmece",
-    "address": "Avrupa Caddesi 47/20, 34536 Büyükçekmece, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 41.00126,
-    "lng": 28.61845,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=The+North+Shield+K%C4%B1y%C4%B1+%C4%B0stanbul+Avrupa+Caddesi+47%2F20%2C+34536+B%C3%BCy%C3%BCk%C3%A7ekmece%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "source": "thenorthshield.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "istanbul-north-shield-kurtkoy",
     "name": "The North Shield Kurtköy",
     "city": "Istanbul",
@@ -63867,9 +62909,8 @@
     "zone": "Tuzla",
     "address": "Balıkçılar Sokak 20/70, Tuzla Marina, 34940 Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 40.81723,
-    "lng": 29.31605,
-    "approx": true,
+    "lat": 40.81418,
+    "lng": 29.31786,
     "maps": "https://maps.google.com/?q=The+North+Shield+Tuzla+Bal%C4%B1k%C3%A7%C4%B1lar+Sokak+20%2F70%2C+Tuzla+Marina%2C+34940+Istanbul",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -63894,32 +62935,14 @@
     "community": false
   },
   {
-    "id": "istanbul-north-shield-yakuplu",
-    "name": "The North Shield Yakuplu",
-    "city": "Istanbul",
-    "zone": "Beylikdüzü",
-    "address": "West İstanbul Marina, Yakuplu, 34524 Beylikdüzü, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 40.96222,
-    "lng": 28.66002,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=The+North+Shield+Yakuplu+West+%C4%B0stanbul+Marina%2C+Yakuplu%2C+34524+Beylikd%C3%BCz%C3%BC%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "source": "thenorthshield.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "istanbul-social-lounge",
     "name": "Social Lounge",
     "city": "Istanbul",
     "zone": "Ataşehir",
     "address": "Begonya Sokak 7J, 34746 Ataşehir, Istanbul, Turkey",
     "sports": ["football"],
-    "lat": 40.99948,
-    "lng": 29.10432,
-    "approx": true,
+    "lat": 41.00113,
+    "lng": 29.10076,
     "maps": "https://maps.google.com/?q=Social+Lounge+Begonya+Sokak+7J%2C+34746+Ata%C5%9Fehir%2C+Istanbul",
     "web": "https://www.sociallounge.com.tr/en/",
     "tags": ["football", "bar"],
@@ -63944,120 +62967,6 @@
     "bestFor": "football",
     "notes": "Café in Ataşehir that S Sport Plus lists as a viewing spot for its matches.",
     "notesEs": "Café de Ataşehir que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-cifa-kafe",
-    "name": "Cifa Kafe",
-    "city": "Istanbul",
-    "zone": "Ataşehir",
-    "address": "Cennet Sokak 3, 34640 Ataşehir, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 40.97729,
-    "lng": 29.13852,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Cifa+Kafe+Cennet+Sokak+3%2C+34640+Ata%C5%9Fehir%2C+Istanbul",
-    "tags": ["football", "cafe"],
-    "bestFor": "football",
-    "notes": "Café in Ataşehir that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Café de Ataşehir que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-public-town-beylikduzu",
-    "name": "Public Town Beylikdüzü",
-    "city": "Istanbul",
-    "zone": "Beylikdüzü",
-    "address": "Ege Sokak 1/1H, 34520 Beylikdüzü, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 41.0154,
-    "lng": 28.63845,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Public+Town+Beylikd%C3%BCz%C3%BC+Ege+Sokak+1%2F1H%2C+34520+Beylikd%C3%BCz%C3%BC%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Pub in Beylikdüzü that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Pub de Beylikdüzü que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-z-cafe-bistro",
-    "name": "Z Cafe Bistro",
-    "city": "Istanbul",
-    "zone": "Beylikdüzü",
-    "address": "Zafer Caddesi 4B, 34520 Beylikdüzü, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 41.00302,
-    "lng": 28.65512,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Z+Cafe+Bistro+Zafer+Caddesi+4B%2C+34520+Beylikd%C3%BCz%C3%BC%2C+Istanbul",
-    "tags": ["football", "cafe"],
-    "bestFor": "football",
-    "notes": "Café in Beylikdüzü that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Café de Beylikdüzü que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-bir-patroon-cafe",
-    "name": "Bir Patroon Cafe",
-    "city": "Istanbul",
-    "zone": "Maltepe",
-    "address": "Turgut Özal Bulvarı 189, 34844 Maltepe, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 40.92672,
-    "lng": 29.12287,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Bir+Patroon+Cafe+Turgut+%C3%96zal+Bulvar%C4%B1+189%2C+34844+Maltepe%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Bar in Maltepe that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Bar de Maltepe que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-irish-pub-alibeykoy",
-    "name": "Irish Pub Alibeyköy",
-    "city": "Istanbul",
-    "zone": "Sultangazi",
-    "address": "1410. Sokak 11, 34260 Sultangazi, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 41.09576,
-    "lng": 28.89133,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Irish+Pub+Alibeyk%C3%B6y+1410.+Sokak+11%2C+34260+Sultangazi%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Pub in Sultangazi that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Pub de Sultangazi que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "istanbul-alila-garden",
-    "name": "Alila Garden",
-    "city": "Istanbul",
-    "zone": "Yeşilköy",
-    "address": "Atatürk Caddesi 27, 34149 Yeşilköy, Istanbul, Turkey",
-    "sports": ["football"],
-    "lat": 40.98616,
-    "lng": 28.8286,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Alila+Garden+Atat%C3%BCrk+Caddesi+27%2C+34149+Ye%C5%9Filk%C3%B6y%2C+Istanbul",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Bar in Yeşilköy that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Bar de Yeşilköy que S Sport Plus incluye entre los locales que ponen sus partidos.",
     "source": "ssportplus.com; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
@@ -64095,26 +63004,6 @@
     "community": false
   },
   {
-    "id": "ankara-dubh-linn-cayyolu",
-    "name": "Dubh Linn Çayyolu",
-    "city": "Ankara",
-    "zone": "Çayyolu",
-    "address": "2467. Cadde 1, 06810 Ankara, Turkey",
-    "sports": ["football"],
-    "lat": 39.90201,
-    "lng": 32.69333,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Dubh+Linn+%C3%87ayyolu+2467.+Cadde+1%2C+06810+Ankara",
-    "web": "https://dubhlinn.com.tr",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Pub in Çayyolu that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Pub de Çayyolu que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "ankara-dubh-linn-kuzu",
     "name": "Dubh Linn Kuzu",
     "city": "Ankara",
@@ -64129,25 +63018,6 @@
     "bestFor": "football",
     "notes": "Pub in Oran that S Sport Plus lists as a viewing spot for its matches.",
     "notesEs": "Pub de Oran que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "ankara-belfast",
-    "name": "Belfast",
-    "city": "Ankara",
-    "zone": "Çankaya",
-    "address": "2118. Cadde 4B, 06530 Ankara, Turkey",
-    "sports": ["football"],
-    "lat": 39.90931,
-    "lng": 32.76381,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Belfast+2118.+Cadde+4B%2C+06530+Ankara",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Pub in Çankaya that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Pub de Çankaya que S Sport Plus incluye entre los locales que ponen sus partidos.",
     "source": "ssportplus.com; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
@@ -64211,9 +63081,8 @@
     "zone": "Kaleiçi",
     "address": "Hesapçı Sokak 53, 07100 Antalya, Turkey",
     "sports": ["football"],
-    "lat": 36.88303,
-    "lng": 30.70605,
-    "approx": true,
+    "lat": 36.88209,
+    "lng": 30.70523,
     "maps": "https://maps.google.com/?q=The+Irishman+Pub+Hesap%C3%A7%C4%B1+Sokak+53%2C+07100+Antalya",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -64232,23 +63101,6 @@
     "lng": 30.70407,
     "maps": "https://maps.google.com/?q=Paradise+Restaurant+%26+Sports+Bar+%C4%B0maret+Sokak+14A%2C+07100+Antalya",
     "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "antalya-leprechaun-irish-pub",
-    "name": "The Leprechaun Irish Pub",
-    "city": "Antalya",
-    "zone": "Meltem",
-    "address": "Meltem Bulvarı 7/B, 07030 Antalya, Turkey",
-    "sports": ["football"],
-    "lat": 36.89269,
-    "lng": 30.67026,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=The+Leprechaun+Irish+Pub+Meltem+Bulvar%C4%B1+7%2FB%2C+07030+Antalya",
-    "tags": ["football", "bar"],
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
@@ -64277,27 +63129,9 @@
     "zone": "Lara",
     "address": "Fener Caddesi 50, 07230 Antalya, Turkey",
     "sports": ["football"],
-    "lat": 36.86024,
-    "lng": 30.76389,
-    "approx": true,
+    "lat": 36.85608,
+    "lng": 30.7634,
     "maps": "https://maps.google.com/?q=Khoffner+Brewery+Pub+Lara+Fener+Caddesi+50%2C+07230+Antalya",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "side-leprechaun-irish-pub",
-    "name": "Leprechaun Irish Pub",
-    "city": "Side",
-    "zone": "Ilıca",
-    "address": "Cumhuriyet Bulvarı 14/3, 07330 Manavgat, Antalya, Turkey",
-    "sports": ["football"],
-    "lat": 36.82262,
-    "lng": 31.37014,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Leprechaun+Irish+Pub+Cumhuriyet+Bulvar%C4%B1+14%2F3%2C+07330+Manavgat%2C+Antalya",
     "tags": ["football", "bar"],
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
@@ -64330,32 +63164,12 @@
     "zone": "Mezitli",
     "address": "Barbaros Hayrettin Paşa Caddesi 9D, 33200 Mersin, Turkey",
     "sports": ["football"],
-    "lat": 36.74533,
-    "lng": 34.52844,
-    "approx": true,
+    "lat": 36.73895,
+    "lng": 34.52893,
     "maps": "https://maps.google.com/?q=BirArada+Pub+%26+Lounge+Barbaros+Hayrettin+Pa%C5%9Fa+Caddesi+9D%2C+33200+Mersin",
     "tags": ["football", "bar"],
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "mersin-lounge-sports",
-    "name": "Lounge Sports",
-    "city": "Mersin",
-    "zone": "Yenişehir",
-    "address": "1910. Sokak 9, 33140 Mersin, Turkey",
-    "sports": ["football"],
-    "lat": 36.78324,
-    "lng": 34.58932,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Lounge+Sports+1910.+Sokak+9%2C+33140+Mersin",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "notes": "Bar in Yenişehir that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Bar de Yenişehir que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
   },
@@ -64372,44 +63186,6 @@
     "tags": ["football", "bar"],
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "mersin-altin-portakal",
-    "name": "Altın Portakal Nimet",
-    "city": "Mersin",
-    "zone": "Yenişehir",
-    "address": "Üniversite Caddesi 8A, 33150 Mersin, Turkey",
-    "sports": ["football"],
-    "lat": 36.78394,
-    "lng": 34.52793,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Alt%C4%B1n+Portakal+Nimet+%C3%9Cniversite+Caddesi+8A%2C+33150+Mersin",
-    "tags": ["football", "cafe"],
-    "bestFor": "football",
-    "notes": "Café in Yenişehir that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Café de Yenişehir que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "mersin-breeze-irish-pub",
-    "name": "Breeze Irish Pub",
-    "city": "Mersin",
-    "zone": "Mezitli",
-    "address": "34301. Sokak 4A, 33200 Mersin, Turkey",
-    "sports": ["football"],
-    "lat": 36.74255,
-    "lng": 34.54193,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Breeze+Irish+Pub+34301.+Sokak+4A%2C+33200+Mersin",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Pub in Mezitli that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Pub de Mezitli que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
   },
@@ -64435,9 +63211,8 @@
     "city": "Erdemli",
     "address": "Binali Yıldırım Caddesi 5A, 33730 Erdemli, Mersin, Turkey",
     "sports": ["football"],
-    "lat": 36.60251,
-    "lng": 34.31502,
-    "approx": true,
+    "lat": 36.60248,
+    "lng": 34.31439,
     "maps": "https://maps.google.com/?q=Zagor+Pub+Binali+Y%C4%B1ld%C4%B1r%C4%B1m+Caddesi+5A%2C+33730+Erdemli%2C+Mersin",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -64472,33 +63247,13 @@
     "zone": "Tepebaşı",
     "address": "Vural Sokak 33, 26130 Eskişehir, Turkey",
     "sports": ["football"],
-    "lat": 39.7796,
-    "lng": 30.51456,
-    "approx": true,
+    "lat": 39.77923,
+    "lng": 30.51506,
     "maps": "https://maps.google.com/?q=Sosyal+Restoran+Pub+Vural+Sokak+33%2C+26130+Eski%C5%9Fehir",
     "tags": ["football", "bar"],
     "bestFor": "football",
     "notes": "Pub in Tepebaşı that S Sport Plus lists as a viewing spot for its matches.",
     "notesEs": "Pub de Tepebaşı que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "eskisehir-varuna-gezgin",
-    "name": "Varuna Gezgin",
-    "city": "Eskişehir",
-    "zone": "Tepebaşı",
-    "address": "770. Sokak 4, 26130 Eskişehir, Turkey",
-    "sports": ["football"],
-    "lat": 39.7841,
-    "lng": 30.49972,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Varuna+Gezgin+770.+Sokak+4%2C+26130+Eski%C5%9Fehir",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "notes": "Bar in Tepebaşı that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Bar de Tepebaşı que S Sport Plus incluye entre los locales que ponen sus partidos.",
     "source": "ssportplus.com; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
@@ -64513,23 +63268,6 @@
     "lat": 39.78065,
     "lng": 30.51309,
     "maps": "https://maps.google.com/?q=Dublin+Cafe+%26+Irish+Pub+Silo%C3%B6n%C3%BC+Sokak+5%2C+26130+Eski%C5%9Fehir",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "eskisehir-murphys-irish-pub",
-    "name": "Murphy's Irish Pub",
-    "city": "Eskişehir",
-    "zone": "Tepebaşı",
-    "address": "738. Sokak 7/B, 26130 Eskişehir, Turkey",
-    "sports": ["football"],
-    "lat": 39.78374,
-    "lng": 30.49711,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Murphy%27s+Irish+Pub+738.+Sokak+7%2FB%2C+26130+Eski%C5%9Fehir",
     "tags": ["football", "bar"],
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
@@ -64575,9 +63313,8 @@
     "zone": "Seyhan",
     "address": "64002. Sokak 13, 01130 Adana, Turkey",
     "sports": ["football"],
-    "lat": 37.00042,
-    "lng": 35.31992,
-    "approx": true,
+    "lat": 36.99786,
+    "lng": 35.32025,
     "maps": "https://maps.google.com/?q=Paddy%27s+Irish+Pub+64002.+Sokak+13%2C+01130+Adana",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -64608,9 +63345,8 @@
     "zone": "Ortahisar",
     "address": "Ahmet Selim Teymur Sokak 1, 61050 Trabzon, Turkey",
     "sports": ["football"],
-    "lat": 41.00576,
-    "lng": 39.72951,
-    "approx": true,
+    "lat": 41.0056,
+    "lng": 39.7295,
     "maps": "https://maps.google.com/?q=Barikat+Cafe+Bar+Ahmet+Selim+Teymur+Sokak+1%2C+61050+Trabzon",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -64625,9 +63361,8 @@
     "zone": "Ortahisar",
     "address": "Devlet Sahil Yolu Caddesi 339, 61040 Trabzon, Turkey",
     "sports": ["football"],
-    "lat": 41.004,
-    "lng": 39.69673,
-    "approx": true,
+    "lat": 41.00211,
+    "lng": 39.69244,
     "maps": "https://maps.google.com/?q=Chef+Edward%27s+Devlet+Sahil+Yolu+Caddesi+339%2C+61040+Trabzon",
     "web": "https://www.chefedwards.net",
     "tags": ["football", "bar"],
@@ -64643,9 +63378,8 @@
     "zone": "Nilüfer",
     "address": "Atatürk Caddesi 108A, 16240 Bursa, Turkey",
     "sports": ["football"],
-    "lat": 40.22465,
-    "lng": 28.84837,
-    "approx": true,
+    "lat": 40.22494,
+    "lng": 28.84795,
     "maps": "https://maps.google.com/?q=Ada+Kahvesi+Atat%C3%BCrk+Caddesi+108A%2C+16240+Bursa",
     "tags": ["football", "cafe"],
     "bestFor": "football",
@@ -64662,33 +63396,13 @@
     "zone": "Başiskele",
     "address": "Kavakçılık Sokak 31D, 41140 Başiskele, Kocaeli, Turkey",
     "sports": ["football"],
-    "lat": 40.75924,
-    "lng": 29.96852,
-    "approx": true,
+    "lat": 40.75553,
+    "lng": 29.97752,
     "maps": "https://maps.google.com/?q=Loco+Lounge+Kavak%C3%A7%C4%B1l%C4%B1k+Sokak+31D%2C+41140+Ba%C5%9Fiskele%2C+Kocaeli",
     "tags": ["football", "cafe"],
     "bestFor": "football",
     "notes": "Café in Başiskele that S Sport Plus lists as a viewing spot for its matches.",
     "notesEs": "Café de Başiskele que S Sport Plus incluye entre los locales que ponen sus partidos.",
-    "source": "ssportplus.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "izmit-aristocrate-cafe",
-    "name": "Aristocrate Cafe",
-    "city": "Izmit",
-    "zone": "Yahyakaptan",
-    "address": "Salkım Söğüt Caddesi 13, 41050 Izmit, Kocaeli, Turkey",
-    "sports": ["football"],
-    "lat": 40.76965,
-    "lng": 29.97889,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Aristocrate+Cafe+Salk%C4%B1m+S%C3%B6%C4%9F%C3%BCt+Caddesi+13%2C+41050+Izmit%2C+Kocaeli",
-    "tags": ["football", "cafe"],
-    "bestFor": "football",
-    "notes": "Café in Yahyakaptan that S Sport Plus lists as a viewing spot for its matches.",
-    "notesEs": "Café de Yahyakaptan que S Sport Plus incluye entre los locales que ponen sus partidos.",
     "source": "ssportplus.com; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
@@ -64787,23 +63501,6 @@
     "community": false
   },
   {
-    "id": "split-viking-sports-bar",
-    "name": "Viking Sports Bar Split",
-    "city": "Split",
-    "zone": "Bačvice",
-    "address": "Uvala Bačvice, 21000 Split, Croatia",
-    "sports": ["football"],
-    "lat": 43.50193,
-    "lng": 16.44597,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Viking+Sports+Bar+Split+Uvala+Ba%C4%8Dvice%2C+21000+Split",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "vikingbar.net; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "split-var-soba",
     "name": "VAR Soba",
     "city": "Split",
@@ -64840,9 +63537,8 @@
     "zone": "Lapad",
     "address": "Ulica Josipa Jelačića 17, 20000 Dubrovnik, Croatia",
     "sports": ["football"],
-    "lat": 42.65079,
-    "lng": 18.08935,
-    "approx": true,
+    "lat": 42.64819,
+    "lng": 18.09308,
     "maps": "https://maps.google.com/?q=Viking+Sports+Bar+Dubrovnik+Ulica+Josipa+Jela%C4%8Di%C4%87a+17%2C+20000+Dubrovnik",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -64910,9 +63606,8 @@
     "city": "Trogir",
     "address": "Put Cumbrijana 14, 21220 Trogir, Croatia",
     "sports": ["football"],
-    "lat": 43.51314,
-    "lng": 16.24842,
-    "approx": true,
+    "lat": 43.51342,
+    "lng": 16.24918,
     "maps": "https://maps.google.com/?q=Viking+Sports+Bar+Trogir+Put+Cumbrijana+14%2C+21220+Trogir",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -64926,9 +63621,8 @@
     "city": "Hvar",
     "address": "Ulica dr. Mate Miličića 7, 21450 Hvar, Croatia",
     "sports": ["football"],
-    "lat": 43.17295,
-    "lng": 16.44321,
-    "approx": true,
+    "lat": 43.17253,
+    "lng": 16.44313,
     "maps": "https://maps.google.com/?q=Viking+Sports+Bar+Hvar+Ulica+dr.+Mate+Mili%C4%8Di%C4%87a+7%2C+21450+Hvar",
     "web": "https://viking-diving.com",
     "tags": ["football", "sports bar"],
@@ -64946,22 +63640,6 @@
     "lat": 43.37805,
     "lng": 16.62929,
     "maps": "https://maps.google.com/?q=Viking+Sports+Bar+Bra%C4%8D+Put+Rota+23%2C+21410+Postira",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "vikingbar.net; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "novalja-viking-sports-bar",
-    "name": "Viking Sports Bar Pag",
-    "city": "Novalja",
-    "address": "Ulica braće Radić 26, 53291 Novalja, Croatia",
-    "sports": ["football"],
-    "lat": 44.55611,
-    "lng": 14.88447,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Viking+Sports+Bar+Pag+Ulica+bra%C4%87e+Radi%C4%87+26%2C+53291+Novalja",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
     "source": "vikingbar.net; OpenStreetMap; Match & Bars",
@@ -65022,9 +63700,8 @@
     "city": "Zadar",
     "address": "Ulica Marka Cara 4, 23000 Zadar, Croatia",
     "sports": ["football"],
-    "lat": 44.13045,
-    "lng": 15.22077,
-    "approx": true,
+    "lat": 44.13078,
+    "lng": 15.22072,
     "maps": "https://maps.google.com/?q=%C5%A0pigeta+Sport+Bar+Ulica+Marka+Cara+4%2C+23000+Zadar",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -65056,9 +63733,8 @@
     "zone": "Centre",
     "address": "6th September Street 4, 1000 Sofia, Bulgaria",
     "sports": ["football"],
-    "lat": 42.69111,
-    "lng": 23.32712,
-    "approx": true,
+    "lat": 42.69359,
+    "lng": 23.3293,
     "maps": "https://maps.google.com/?q=The+GOAT+Sports+Bar+6th+September+Street+4%2C+1000+Sofia",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -65073,29 +63749,10 @@
     "zone": "Centre",
     "address": "Aksakov Street 11A, 1000 Sofia, Bulgaria",
     "sports": ["football"],
-    "lat": 42.69398,
-    "lng": 23.3296,
-    "approx": true,
+    "lat": 42.69359,
+    "lng": 23.33085,
     "maps": "https://maps.google.com/?q=The+Academy+Center+Aksakov+Street+11A%2C+1000+Sofia",
     "tags": ["football", "bar"],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "sofia-mvp-sport-bar",
-    "name": "MVP Sport Bar",
-    "city": "Sofia",
-    "zone": "Centre",
-    "address": "Alabin Street 35, 1000 Sofia, Bulgaria",
-    "sports": ["football"],
-    "lat": 42.69497,
-    "lng": 23.3177,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=MVP+Sport+Bar+Alabin+Street+35%2C+1000+Sofia",
-    "web": "https://mvp-sportbar.bg",
-    "tags": ["football", "sports bar"],
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
@@ -65126,9 +63783,8 @@
     "zone": "Centre",
     "address": "Alabin Street 29, 1000 Sofia, Bulgaria",
     "sports": ["football"],
-    "lat": 42.69485,
-    "lng": 23.32154,
-    "approx": true,
+    "lat": 42.69495,
+    "lng": 23.32117,
     "maps": "https://maps.google.com/?q=McCarthy%27s+Irish+Pub+Alabin+Street+29%2C+1000+Sofia",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -65211,9 +63867,8 @@
     "city": "Varna",
     "address": "Preslav Street 44, 9000 Varna, Bulgaria",
     "sports": ["football"],
-    "lat": 43.20123,
-    "lng": 27.91564,
-    "approx": true,
+    "lat": 43.2033,
+    "lng": 27.91347,
     "maps": "https://maps.google.com/?q=efbet+Sports+Bar+Preslav+Street+44%2C+9000+Varna",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -65253,23 +63908,6 @@
     "notes": "Sports bar of the betting company INBET.",
     "notesEs": "Bar deportivo de la casa de apuestas INBET.",
     "source": "inbetcasino.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "burgas-cameo",
-    "name": "Cameo",
-    "city": "Burgas",
-    "zone": "Slaveykov",
-    "address": "Trakia Boulevard 125, 8000 Burgas, Bulgaria",
-    "sports": ["football"],
-    "lat": 42.52216,
-    "lng": 27.45633,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Cameo+Trakia+Boulevard+125%2C+8000+Burgas",
-    "tags": ["football", "bar"],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
   },
@@ -65325,30 +63963,13 @@
     "community": false
   },
   {
-    "id": "sunny-beach-the-sport-pub",
-    "name": "The Sport Pub",
-    "city": "Sunny Beach",
-    "address": "Hotel Pomorie, 8240 Sunny Beach, Bulgaria",
-    "sports": ["football"],
-    "lat": 42.68617,
-    "lng": 27.71072,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=The+Sport+Pub+Hotel+Pomorie%2C+8240+Sunny+Beach",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "pazardzhik-inbet",
     "name": "INBET Pazardzhik",
     "city": "Pazardzhik",
     "address": "Vazrazhdane Square 1, 4400 Pazardzhik, Bulgaria",
     "sports": ["football"],
-    "lat": 42.18843,
-    "lng": 24.33184,
-    "approx": true,
+    "lat": 42.18949,
+    "lng": 24.33293,
     "maps": "https://maps.google.com/?q=INBET+Pazardzhik+Vazrazhdane+Square+1%2C+4400+Pazardzhik",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -65364,64 +63985,9 @@
     "city": "Velingrad",
     "address": "Han Asparuh Street 48, 4600 Velingrad, Bulgaria",
     "sports": ["football"],
-    "lat": 42.0276,
-    "lng": 23.99383,
-    "approx": true,
+    "lat": 42.02858,
+    "lng": 23.98929,
     "maps": "https://maps.google.com/?q=INBET+Velingrad+Han+Asparuh+Street+48%2C+4600+Velingrad",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "notes": "Sports bar of the betting company INBET.",
-    "notesEs": "Bar deportivo de la casa de apuestas INBET.",
-    "source": "inbetcasino.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "petrich-inbet",
-    "name": "INBET Petrich",
-    "city": "Petrich",
-    "address": "Tsar Boris III Street 21, 2850 Petrich, Bulgaria",
-    "sports": ["football"],
-    "lat": 41.40274,
-    "lng": 23.20835,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=INBET+Petrich+Tsar+Boris+III+Street+21%2C+2850+Petrich",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "notes": "Sports bar of the betting company INBET.",
-    "notesEs": "Bar deportivo de la casa de apuestas INBET.",
-    "source": "inbetcasino.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "targovishte-inbet",
-    "name": "INBET Targovishte",
-    "city": "Targovishte",
-    "address": "Hristo Botev Street 46, 7700 Targovishte, Bulgaria",
-    "sports": ["football"],
-    "lat": 43.24735,
-    "lng": 26.57302,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=INBET+Targovishte+Hristo+Botev+Street+46%2C+7700+Targovishte",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "notes": "Sports bar of the betting company INBET.",
-    "notesEs": "Bar deportivo de la casa de apuestas INBET.",
-    "source": "inbetcasino.com; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "pleven-inbet",
-    "name": "INBET Pleven",
-    "city": "Pleven",
-    "address": "Svoboda Square 17, 5800 Pleven, Bulgaria",
-    "sports": ["football"],
-    "lat": 43.40902,
-    "lng": 24.61801,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=INBET+Pleven+Svoboda+Square+17%2C+5800+Pleven",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
     "notes": "Sports bar of the betting company INBET.",
@@ -66554,9 +65120,8 @@
     "barrio": "Johanneshov",
     "address": "Olaus Magnus väg 13, 121 37 Johanneshov, Sweden",
     "sports": ["football"],
-    "lat": 59.29674,
-    "lng": 18.09435,
-    "approx": true,
+    "lat": 59.29845,
+    "lng": 18.08759,
     "maps": "https://maps.google.com/?q=Willis+Pub+Olaus+Magnus+v%C3%A4g+13%2C+121+37+Johanneshov",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -66858,23 +65423,6 @@
     "community": false
   },
   {
-    "id": "alingsas-stures-bowling-sportbar",
-    "name": "Stures Bowling & Sportbar",
-    "city": "Alingsås",
-    "address": "Sveagatan 8, 441 32 Alingsås, Sweden",
-    "sports": ["football"],
-    "lat": 57.92556,
-    "lng": 12.52654,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Stures+Bowling+%26+Sportbar+Sveagatan+8%2C+441+32+Alings%C3%A5s",
-    "web": "https://www.stures.se",
-    "tags": ["football", "sports bar"],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "malmo-olkafeet",
     "name": "Ölkaféet",
     "city": "Malmö",
@@ -67106,9 +65654,8 @@
     "city": "Ängelholm",
     "address": "Storgatan 6, 262 22 Ängelholm, Sweden",
     "sports": ["football"],
-    "lat": 56.2441,
-    "lng": 12.8627,
-    "approx": true,
+    "lat": 56.24118,
+    "lng": 12.86198,
     "maps": "https://maps.google.com/?q=Pitcher%27s+%C3%84ngelholm+Storgatan+6%2C+262+22+%C3%84ngelholm",
     "web": "https://www.pitchers.se/restauranger/angelholm",
     "tags": ["football", "bar"],
@@ -67123,9 +65670,8 @@
     "city": "Höganäs",
     "address": "Storgatan 65B, 263 31 Höganäs, Sweden",
     "sports": ["football"],
-    "lat": 56.19847,
-    "lng": 12.56115,
-    "approx": true,
+    "lat": 56.19965,
+    "lng": 12.55992,
     "maps": "https://maps.google.com/?q=Lyran+Sportbar+Storgatan+65B%2C+263+31+H%C3%B6gan%C3%A4s",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -67139,9 +65685,8 @@
     "city": "Trelleborg",
     "address": "Klörupsvägen 48, 231 56 Trelleborg, Sweden",
     "sports": ["football"],
-    "lat": 55.38979,
-    "lng": 13.15612,
-    "approx": true,
+    "lat": 55.38656,
+    "lng": 13.15604,
     "maps": "https://maps.google.com/?q=S%C3%B6dans+Sportbar+Kl%C3%B6rupsv%C3%A4gen+48%2C+231+56+Trelleborg",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -67314,9 +65859,8 @@
     "city": "Eskilstuna",
     "address": "Kriebsensgatan 5, 632 20 Eskilstuna, Sweden",
     "sports": ["football"],
-    "lat": 59.36967,
-    "lng": 16.50931,
-    "approx": true,
+    "lat": 59.37193,
+    "lng": 16.51215,
     "maps": "https://maps.google.com/?q=Pitcher%27s+Eskilstuna+Kriebsensgatan+5%2C+632+20+Eskilstuna",
     "web": "https://pitchers.se/restauranger/eskilstuna/sportpub",
     "tags": ["football", "bar"],
@@ -67331,9 +65875,8 @@
     "city": "Eskilstuna",
     "address": "Kungsgatan 11, 632 19 Eskilstuna, Sweden",
     "sports": ["football"],
-    "lat": 59.37257,
-    "lng": 16.50729,
-    "approx": true,
+    "lat": 59.3699,
+    "lng": 16.51526,
     "maps": "https://maps.google.com/?q=Western+Grillhouse+%26+Burgers+Kungsgatan+11%2C+632+19+Eskilstuna",
     "tags": ["football", "bar"],
     "bestFor": "football",
@@ -67474,9 +66017,8 @@
     "city": "Hallstahammar",
     "address": "Hammartorget 26, 734 30 Hallstahammar, Sweden",
     "sports": ["football"],
-    "lat": 59.61382,
-    "lng": 16.22868,
-    "approx": true,
+    "lat": 59.61312,
+    "lng": 16.22984,
     "maps": "https://maps.google.com/?q=Hallsta+Restaurang+%26+Sportbar+Hammartorget+26%2C+734+30+Hallstahammar",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -67522,9 +66064,8 @@
     "city": "Nyköping",
     "address": "Sankt Annegatan, 611 33 Nyköping, Sweden",
     "sports": ["football"],
-    "lat": 58.75664,
-    "lng": 17.0105,
-    "approx": true,
+    "lat": 58.75437,
+    "lng": 17.01352,
     "maps": "https://maps.google.com/?q=Pub+McEwans+Sankt+Annegatan%2C+611+33+Nyk%C3%B6ping",
     "web": "https://pubmcewans.se/",
     "tags": ["football", "bar"],
@@ -67790,9 +66331,8 @@
     "city": "Jönköping",
     "address": "Barnarpsgatan 3, 553 15 Jönköping, Sweden",
     "sports": ["football"],
-    "lat": 57.78254,
-    "lng": 14.16317,
-    "approx": true,
+    "lat": 57.78306,
+    "lng": 14.16367,
     "maps": "https://maps.google.com/?q=Kappa+Bar+J%C3%B6nk%C3%B6ping+Barnarpsgatan+3%2C+553+15+J%C3%B6nk%C3%B6ping",
     "web": "https://kappabar.se/jonkoping/",
     "tags": ["football", "bar"],
@@ -68266,22 +66806,6 @@
     "maps": "https://maps.google.com/?q=Stalden+Horsens+R%C3%A6dersgade+3%2C+8700+Horsens",
     "web": "https://stalden.dk",
     "tags": ["football", "bar"],
-    "bestFor": "football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "horsens-cashpoint-sportsbar",
-    "name": "Cashpoint Sportsbar",
-    "city": "Horsens",
-    "address": "Graven 15, 8700 Horsens, Denmark",
-    "sports": ["football"],
-    "lat": 55.86249,
-    "lng": 9.84801,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Cashpoint+Sportsbar+Graven+15%2C+8700+Horsens",
-    "tags": ["football", "sports bar"],
     "bestFor": "football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
@@ -69641,9 +68165,8 @@
     "city": "Stavanger",
     "address": "Skagenkaien 14A, 4006 Stavanger, Norway",
     "sports": ["football"],
-    "lat": 58.9709,
-    "lng": 5.73073,
-    "approx": true,
+    "lat": 58.97095,
+    "lng": 5.73105,
     "maps": "https://maps.google.com/?q=Stavanger+Sports+Cafe+Skagenkaien+14A%2C+4006+Stavanger",
     "tags": ["football", "sports bar"],
     "bestFor": "football",
@@ -70208,9 +68731,8 @@
     "zone": "Bragernes",
     "address": "Bragernes Torg 9, 3017 Drammen, Norway",
     "sports": ["football"],
-    "lat": 59.74376,
-    "lng": 10.20442,
-    "approx": true,
+    "lat": 59.7442,
+    "lng": 10.20529,
     "maps": "https://maps.google.com/?q=Goggen+Sportpub+Bragernes+Torg+9%2C+3017+Drammen",
     "web": "https://www.goggensportpub.no",
     "tags": ["football", "sports bar"],
@@ -71612,9 +70134,8 @@
     "city": "Tampere",
     "address": "Otavalankatu 11, 33100 Tampere, Finland",
     "sports": ["football", "ice hockey"],
-    "lat": 61.49635,
-    "lng": 23.76866,
-    "approx": true,
+    "lat": 61.49684,
+    "lng": 23.77168,
     "maps": "https://maps.google.com/?q=Players+House+Otavalankatu+11%2C+33100+Tampere",
     "web": "https://www.playershouse.fi/",
     "tags": ["football", "ice hockey", "bar"],
@@ -76104,9 +74625,8 @@
     "zone": "Boston",
     "address": "Terminal A, Boston Logan Airport, Boston, MA 02128",
     "sports": ["nfl", "football"],
-    "lat": 42.36459,
-    "lng": -71.02164,
-    "approx": true,
+    "lat": 42.36178,
+    "lng": -71.02515,
     "maps": "https://maps.google.com/?q=Boston+Bruins+Bar+Terminal+A,+Boston+Logan+Airport,+Boston,+MA+02128",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
@@ -76267,9 +74787,8 @@
     "zone": "Worcester",
     "address": "7 Muskeego Street, Worcester, MA 01604",
     "sports": ["nfl", "football"],
-    "lat": 42.26727,
-    "lng": -71.7814,
-    "approx": true,
+    "lat": 42.26771,
+    "lng": -71.78169,
     "maps": "https://maps.google.com/?q=4th+%26+1+Sports+Club+7+Muskeego+Street,+Worcester,+MA+01604",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
@@ -77057,9 +75576,8 @@
     "zone": "Pittsburgh",
     "address": "3344 Clairton Boulevard, Pittsburgh, PA 15227",
     "sports": ["nfl", "football"],
-    "lat": 40.366,
-    "lng": -79.9846,
-    "approx": true,
+    "lat": 40.37447,
+    "lng": -79.98297,
     "maps": "https://maps.google.com/?q=Champions+Sports+Bar+%26+Grill+3344+Clairton+Boulevard,+Pittsburgh,+PA+15227",
     "web": "https://championssportbarandgrill.com",
     "tags": ["nfl", "football", "sports bar"],
@@ -77140,9 +75658,8 @@
     "zone": "Pittsburgh",
     "address": "480 Home Drive, Pittsburgh, PA 15275",
     "sports": ["nfl", "football"],
-    "lat": 40.45376,
-    "lng": -80.16633,
-    "approx": true,
+    "lat": 40.45112,
+    "lng": -80.18321,
     "maps": "https://maps.google.com/?q=Buffalo+Wild+Wings+480+Home+Drive,+Pittsburgh,+PA+15275",
     "web": "https://www.buffalowildwings.com/locations/us/pa/pittsburgh/480-home-drive/sports-bar-10/",
     "tags": ["nfl", "football", "sports bar"],
@@ -77291,9 +75808,8 @@
     "zone": "Allison Park",
     "address": "3008 William Flinn Highway, Allison Park, PA 15101",
     "sports": ["nfl", "football"],
-    "lat": 40.60437,
-    "lng": -79.94712,
-    "approx": true,
+    "lat": 40.54655,
+    "lng": -79.96115,
     "maps": "https://maps.google.com/?q=Nox%27s+on+8+3008+William+Flinn+Highway,+Allison+Park,+PA+15101",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
@@ -77531,23 +76047,6 @@
     "community": false
   },
   {
-    "id": "bridgeport-mangoz-sports-bar",
-    "name": "Mangoz Sports Bar",
-    "city": "Bridgeport",
-    "zone": "Bridgeport",
-    "address": "2162 Barnum Avenue, Bridgeport, CT 06615",
-    "sports": ["nfl", "football"],
-    "lat": 41.19597,
-    "lng": -73.13948,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Mangoz+Sports+Bar+2162+Barnum+Avenue,+Bridgeport,+CT+06615",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "bridgeport-medusa-sport-bar",
     "name": "Medusa Sport Bar",
     "city": "Bridgeport",
@@ -77658,23 +76157,6 @@
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "bloomfield-connecticut-jxc-lounge",
-    "name": "JXC Lounge",
-    "city": "Bloomfield (Connecticut)",
-    "zone": "Bloomfield",
-    "address": "48 Wintonbury Mall, Bloomfield, CT 06002",
-    "sports": ["nfl", "football"],
-    "lat": 41.83284,
-    "lng": -72.73273,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=JXC+Lounge+48+Wintonbury+Mall,+Bloomfield,+CT+06002",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "Match & Bars",
     "isPena": false,
     "community": false
   },
@@ -81783,23 +80265,6 @@
     "confirmedMatches": ["2026-12-30|Manchester United|Sunderland", "2026-12-30|Fulham|Arsenal", "2026-12-30|Aston Villa|Liverpool", "2026-12-30|Ipswich|Chelsea", "2027-01-02|Arsenal|Ipswich", "2027-01-02|Liverpool|Coventry", "2027-01-02|Bournemouth|Aston Villa", "2027-01-03|Manchester City|Tottenham"]
   },
   {
-    "id": "boca-raton-the-irishmen-pub-boca-raton",
-    "name": "The Irishmen Pub Boca Raton",
-    "city": "Boca Raton",
-    "zone": "Boca Raton",
-    "address": "1745 NW Boca Raton Boulevard, Boca Raton, FL 33432",
-    "sports": ["football", "nfl"],
-    "lat": 26.405505,
-    "lng": -80.08235,
-    "maps": "https://maps.google.com/?q=The+Irishmen+Pub+Boca+Raton+1745+NW+Boca+Raton+Boulevard,+Boca+Raton,+FL+33432",
-    "tags": ["football", "nfl", "pub"],
-    "bestFor": "football matches",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
     "id": "hapeville-daves-sports-bar-and-grill",
     "name": "Dave's Sports Bar and Grill",
     "city": "Hapeville",
@@ -82275,16 +80740,15 @@
     "zone": "Hoover",
     "address": "5249 Peridot Place, Hoover, AL 35244",
     "sports": ["nfl", "football"],
-    "lat": 33.353692,
-    "lng": -86.84839,
+    "lat": 33.35304,
+    "lng": -86.84941,
     "maps": "https://maps.google.com/?q=Walk-On%27s+Sports+Bistreaux+5249+Peridot+Place,+Hoover,+AL+35244",
     "web": "https://locate.walk-ons.com/al/hoover/restaurants-431.html",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "montgomery-walk-ons-sports-bistreaux",
@@ -83447,15 +81911,14 @@
     "zone": "Jackson",
     "address": "5100 Interstate 55 North Frontage Road, Jackson, MS 39211",
     "sports": ["nfl", "football"],
-    "lat": 32.362374,
-    "lng": -90.143095,
+    "lat": 32.36839,
+    "lng": -90.1476,
     "maps": "https://maps.google.com/?q=4th+and+Goal+Sports+Cafe+5100+Interstate+55+North+Frontage+Road,+Jackson,+MS+39211",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "jackson-the-magic-spot-sports-bar-grill",
@@ -84232,15 +82695,14 @@
     "zone": "Fort Lauderdale",
     "address": "229 S Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33316",
     "sports": ["nfl", "football"],
-    "lat": 26.100487,
-    "lng": -80.130912,
+    "lat": 26.11986,
+    "lng": -80.10489,
     "maps": "https://maps.google.com/?q=Blondies+Sports+Bar+229+S+Fort+Lauderdale+Beach+Blvd,+Fort+Lauderdale,+FL+33316",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "fort-lauderdale-ds-sports-bar",
@@ -84316,15 +82778,14 @@
     "zone": "Fort Lauderdale",
     "address": "995 Marina Mile Blvd, Fort Lauderdale, FL 33315",
     "sports": ["nfl", "football"],
-    "lat": 26.10277,
-    "lng": -80.144614,
+    "lat": 26.09309,
+    "lng": -80.15597,
     "maps": "https://maps.google.com/?q=Slackers+Bar+%26+Grill+995+Marina+Mile+Blvd,+Fort+Lauderdale,+FL+33315",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "fort-lauderdale-marina-84-sports-bar-grill",
@@ -85741,16 +84202,15 @@
     "zone": "Sanford",
     "address": "430 Towne Center Cir, Sanford, FL 32771",
     "sports": ["nfl", "football"],
-    "lat": 28.79934,
-    "lng": -81.339286,
+    "lat": 28.79915,
+    "lng": -81.34201,
     "maps": "https://maps.google.com/?q=Decision+Tactical+Bar+%26+Grill+430+Towne+Center+Cir,+Sanford,+FL+32771",
     "web": "https://decisiontactical.com",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "sanford-the-park-dive",
@@ -86041,15 +84501,14 @@
     "zone": "Kissimmee",
     "address": "6000 W Osceola Pkwy, Kissimmee, FL 34746",
     "sports": ["nfl", "football"],
-    "lat": 28.339271,
-    "lng": -81.480931,
+    "lat": 28.34299,
+    "lng": -81.52592,
     "maps": "https://maps.google.com/?q=Wreckers+Sports+Bar+6000+W+Osceola+Pkwy,+Kissimmee,+FL+34746",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "tampa-riveters",
@@ -86125,16 +84584,15 @@
     "zone": "Tampa",
     "address": "1140 Gramercy Ln, Tampa, FL 33607",
     "sports": ["nfl", "football"],
-    "lat": 27.957004,
-    "lng": -82.505639,
+    "lat": 27.95352,
+    "lng": -82.50264,
     "maps": "https://maps.google.com/?q=Walk-On%27s+1140+Gramercy+Ln,+Tampa,+FL+33607",
     "web": "https://locate.walk-ons.com/fl/tampa/restaurants-441.html",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "tampa-corner-bar-soho",
@@ -86527,15 +84985,14 @@
     "zone": "St. Petersburg",
     "address": "120 Main St N, St. Petersburg, FL 33716",
     "sports": ["nfl", "football"],
-    "lat": 27.902544,
-    "lng": -82.731265,
+    "lat": 27.89283,
+    "lng": -82.66062,
     "maps": "https://maps.google.com/?q=Back+Bar+120+Main+St+N,+St.+Petersburg,+FL+33716",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "st-petersburg-localz-sports-bar-grill",
@@ -86775,15 +85232,14 @@
     "zone": "Largo",
     "address": "11100 66th St N, Largo, FL 33773",
     "sports": ["nfl", "football"],
-    "lat": 27.873282,
-    "lng": -82.728852,
+    "lat": 27.87408,
+    "lng": -82.73041,
     "maps": "https://maps.google.com/?q=Rudy%27s+Sports+Bar+11100+66th+St+N,+Largo,+FL+33773",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "largo-schooners-sports-bar-grille",
@@ -86809,16 +85265,15 @@
     "zone": "Largo",
     "address": "3665 E Bay Dr, Largo, FL 33771",
     "sports": ["nfl", "football"],
-    "lat": 27.916366,
-    "lng": -82.745989,
+    "lat": 27.91512,
+    "lng": -82.74895,
     "maps": "https://maps.google.com/?q=Eddies+Bar+%26+Grill+3665+E+Bay+Dr,+Largo,+FL+33771",
     "web": "https://eddiesbarandgrill.com",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "palm-harbor-diesel-garage-grill-bar",
@@ -86927,15 +85382,14 @@
     "zone": "Safety Harbor",
     "address": "2455 McMullen Booth Rd, Safety Harbor, FL 34695",
     "sports": ["nfl", "football"],
-    "lat": 27.991654,
-    "lng": -82.695056,
+    "lat": 28.01077,
+    "lng": -82.71029,
     "maps": "https://maps.google.com/?q=Norton%27s+Eastside+Sports+Bar+2455+McMullen+Booth+Rd,+Safety+Harbor,+FL+34695",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "dunedin-clear-sky-draught-haus",
@@ -86993,16 +85447,15 @@
     "zone": "Wesley Chapel",
     "address": "27415 CR 54, Wesley Chapel, FL 33544",
     "sports": ["nfl", "football"],
-    "lat": 28.236598,
-    "lng": -82.348795,
+    "lat": 28.23883,
+    "lng": -82.36252,
     "maps": "https://maps.google.com/?q=Joe+Whiskey%27s+Sports+Bar+27415+CR+54,+Wesley+Chapel,+FL+33544",
     "web": "https://www.joewhiskeyswesleychapel.com",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "wesley-chapel-top-shelf-sports-lounge",
@@ -87095,15 +85548,14 @@
     "zone": "Wesley Chapel",
     "address": "26951 Halter Loop, Wesley Chapel, FL 33544",
     "sports": ["nfl", "football"],
-    "lat": 28.2198,
-    "lng": -82.365254,
+    "lat": 28.23505,
+    "lng": -82.37118,
     "maps": "https://maps.google.com/?q=Tampa+Joe%27s+26951+Halter+Loop,+Wesley+Chapel,+FL+33544",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "wesley-chapel-treble-makers-sports-bar",
@@ -87584,16 +86036,15 @@
     "zone": "Jacksonville Beach",
     "address": "111 Beach Blvd, Jacksonville Beach, FL 32250",
     "sports": ["nfl", "football"],
-    "lat": 30.293318,
-    "lng": -81.39505,
+    "lat": 30.28884,
+    "lng": -81.39002,
     "maps": "https://maps.google.com/?q=Sneakers+Sports+Grille+111+Beach+Blvd,+Jacksonville+Beach,+FL+32250",
     "web": "https://sneakerssportsgrille.com",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "jacksonville-beach-brix",
@@ -88169,23 +86620,6 @@
     "community": false
   },
   {
-    "id": "sarasota-twin-peaks",
-    "name": "Twin Peaks",
-    "city": "Sarasota",
-    "zone": "Sarasota",
-    "address": "3060 Fruitville Commons Blvd, Sarasota, FL 34240",
-    "sports": ["nfl", "football"],
-    "lat": 27.344495,
-    "lng": -82.33617,
-    "maps": "https://maps.google.com/?q=Twin+Peaks+3060+Fruitville+Commons+Blvd,+Sarasota,+FL+34240",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "US Census Bureau (address); Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
     "id": "sarasota-the-fat-rabbit-pub",
     "name": "The Fat Rabbit Pub",
     "city": "Sarasota",
@@ -88209,15 +86643,14 @@
     "zone": "Sarasota",
     "address": "115 University Town Center Dr, Sarasota, FL 34243",
     "sports": ["nfl", "football"],
-    "lat": 27.389075,
-    "lng": -82.509685,
+    "lat": 27.38811,
+    "lng": -82.45413,
     "maps": "https://maps.google.com/?q=Yard+House+115+University+Town+Center+Dr,+Sarasota,+FL+34243",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "sarasota-geckos-grill-pub",
@@ -88309,15 +86742,14 @@
     "zone": "Venice",
     "address": "889 US-41 Bypass S, Venice, FL 34285",
     "sports": ["nfl", "football"],
-    "lat": 27.082986,
-    "lng": -82.425822,
+    "lat": 27.09046,
+    "lng": -82.43042,
     "maps": "https://maps.google.com/?q=Outlook+Sports+Bar+889+US-41+Bypass+S,+Venice,+FL+34285",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "venice-bogeys-sports-pub",
@@ -88571,15 +87003,14 @@
     "zone": "Bradenton",
     "address": "1305 108th St E, Bradenton, FL 34212",
     "sports": ["nfl", "football"],
-    "lat": 27.499385,
-    "lng": -82.402214,
+    "lat": 27.48672,
+    "lng": -82.43454,
     "maps": "https://maps.google.com/?q=Ed%27s+Tavern+64+1305+108th+St+E,+Bradenton,+FL+34212",
     "tags": ["nfl", "football", "pub"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "bradenton-scullers-draft-house",
@@ -88620,15 +87051,14 @@
     "zone": "Fort Myers",
     "address": "4451 Veronica S Shoemaker Blvd, Fort Myers, FL 33916",
     "sports": ["nfl", "football"],
-    "lat": 26.572657,
-    "lng": -81.871749,
+    "lat": 26.59832,
+    "lng": -81.84045,
     "maps": "https://maps.google.com/?q=Sidelines+Sports+Bar+%26+Grill+4451+Veronica+S+Shoemaker+Blvd,+Fort+Myers,+FL+33916",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "fort-myers-chips-sports-pub",
@@ -89081,16 +87511,15 @@
     "zone": "Estero",
     "address": "22810 Via Villagio, Estero, FL 33928",
     "sports": ["nfl", "football"],
-    "lat": 26.403974,
-    "lng": -81.809484,
+    "lat": 26.41174,
+    "lng": -81.81124,
     "maps": "https://maps.google.com/?q=Miller%27s+Ale+House+22810+Via+Villagio,+Estero,+FL+33928",
     "web": "https://millersalehouse.com/locations/estero-coconut-point/",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "naples-sonnys-pizzeria-sports-bar",
@@ -89415,15 +87844,14 @@
     "zone": "Daytona Beach",
     "address": "1571 Outlet Blvd, Daytona Beach, FL 32117",
     "sports": ["nfl", "football"],
-    "lat": 29.228549,
-    "lng": -81.030378,
+    "lat": 29.22034,
+    "lng": -81.0955,
     "maps": "https://maps.google.com/?q=Twin+Peaks+1571+Outlet+Blvd,+Daytona+Beach,+FL+32117",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "ormond-beach-seadrift-sports-bar-grill",
@@ -90040,16 +88468,15 @@
     "zone": "West Melbourne",
     "address": "695 Palm Bay Rd NE, West Melbourne, FL 32904",
     "sports": ["nfl", "football"],
-    "lat": 28.035385,
-    "lng": -80.653959,
+    "lat": 28.03594,
+    "lng": -80.65332,
     "maps": "https://maps.google.com/?q=Hooters+695+Palm+Bay+Rd+NE,+West+Melbourne,+FL+32904",
     "web": "https://www.hooters.com/locations/1185-west-melbourne",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "palm-bay-dog-house-bar",
@@ -90176,16 +88603,15 @@
     "zone": "Melbourne",
     "address": "5480 Lake Andrew Dr, Melbourne, FL 32940",
     "sports": ["nfl", "football"],
-    "lat": 28.259513,
-    "lng": -80.73385,
+    "lat": 28.2648,
+    "lng": -80.7338,
     "maps": "https://maps.google.com/?q=Ford%27s+Garage+5480+Lake+Andrew+Dr,+Melbourne,+FL+32940",
     "web": "https://fordsgarageusa.com/locations/viera/",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "cocoa-time-out-plus",
@@ -90316,23 +88742,6 @@
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
     "community": false
-  },
-  {
-    "id": "titusville-pintos-lounge",
-    "name": "Pintos Lounge",
-    "city": "Titusville",
-    "zone": "Titusville",
-    "address": "7555 US-1, Titusville, FL 32780",
-    "sports": ["nfl", "football"],
-    "lat": 28.601353,
-    "lng": -80.810311,
-    "maps": "https://maps.google.com/?q=Pintos+Lounge+7555+US-1,+Titusville,+FL+32780",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "US Census Bureau (address); Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
   },
   {
     "id": "lakeland-twin-peaks",
@@ -90541,15 +88950,14 @@
     "zone": "Winter Haven",
     "address": "5535 Cypress Gardens Blvd, Winter Haven, FL 33884",
     "sports": ["football", "nfl"],
-    "lat": 27.984734,
-    "lng": -81.660879,
+    "lat": 27.99736,
+    "lng": -81.68953,
     "maps": "https://maps.google.com/?q=Paddy+Wagon+Irish+Pub+5535+Cypress+Gardens+Blvd,+Winter+Haven,+FL+33884",
     "tags": ["football", "nfl", "pub"],
     "bestFor": "football matches",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "winter-haven-dukes-brewhouse",
@@ -91199,16 +89607,15 @@
     "zone": "Gainesville",
     "address": "4860 Steve Spurrier Way, Gainesville, FL 32608",
     "sports": ["nfl", "football"],
-    "lat": 29.620206,
-    "lng": -82.384583,
+    "lat": 29.62441,
+    "lng": -82.39524,
     "maps": "https://maps.google.com/?q=Spurrier%27s+Gridiron+Grille+4860+Steve+Spurrier+Way,+Gainesville,+FL+32608",
     "web": "https://spurriers.com",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "gainesville-the-comeback-sports-bar-grill",
@@ -91369,16 +89776,15 @@
     "zone": "Port St. Lucie",
     "address": "1775 St Lucie West Blvd, Port St. Lucie, FL 34986",
     "sports": ["nfl", "football"],
-    "lat": 27.311988,
-    "lng": -80.402747,
+    "lat": 27.31239,
+    "lng": -80.4057,
     "maps": "https://maps.google.com/?q=Miller%27s+Ale+House+1775+St+Lucie+West+Blvd,+Port+St.+Lucie,+FL+34986",
     "web": "https://millersalehouse.com/locations/port-st-lucie-west/",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "port-st-lucie-duffys-sports-grill",
@@ -91387,15 +89793,14 @@
     "zone": "Port St. Lucie",
     "address": "1608 NW Courtyard Cir, Port St. Lucie, FL 34986",
     "sports": ["nfl", "football"],
-    "lat": 27.271016,
-    "lng": -80.326032,
+    "lat": 27.31522,
+    "lng": -80.40932,
     "maps": "https://maps.google.com/?q=Duffy%27s+Sports+Grill+1608+NW+Courtyard+Cir,+Port+St.+Lucie,+FL+34986",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "port-st-lucie-duffys-sports-grill-3001-sw-port-st-lucie-blvd",
@@ -91421,15 +89826,14 @@
     "zone": "Port St. Lucie",
     "address": "10350 SW Don R. Led Duke Dr, Port St. Lucie, FL 34987",
     "sports": ["nfl", "football"],
-    "lat": 27.271016,
-    "lng": -80.326032,
+    "lat": 27.26323,
+    "lng": -80.42988,
     "maps": "https://maps.google.com/?q=Recovery+Sports+Grill+10350+SW+Don+R.+Led+Duke+Dr,+Port+St.+Lucie,+FL+34987",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "port-st-lucie-tail-gators-brews-grill",
@@ -92052,15 +90456,14 @@
     "zone": "Tallahassee",
     "address": "619 Woodward Ave, Tallahassee, FL 32304",
     "sports": ["nfl", "football"],
-    "lat": 30.451669,
-    "lng": -84.298081,
+    "lat": 30.43682,
+    "lng": -84.29709,
     "maps": "https://maps.google.com/?q=Bowden%27s+619+Woodward+Ave,+Tallahassee,+FL+32304",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "tallahassee-capital-district-social",
@@ -92469,15 +90872,14 @@
     "zone": "Destin",
     "address": "385 Harbor Blvd, Destin, FL 32541",
     "sports": ["nfl", "football"],
-    "lat": 30.409467,
-    "lng": -86.485725,
+    "lat": 30.39376,
+    "lng": -86.50293,
     "maps": "https://maps.google.com/?q=CJ%27s+Harbor+Hangout+385+Harbor+Blvd,+Destin,+FL+32541",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "destin-tailfins-waterfront-grill",
@@ -92668,16 +91070,15 @@
     "zone": "Panama City Beach",
     "address": "2903 Thomas Dr, Panama City Beach, FL 32408",
     "sports": ["nfl", "football"],
-    "lat": 30.156645,
-    "lng": -85.752296,
+    "lat": 30.1543,
+    "lng": -85.7502,
     "maps": "https://maps.google.com/?q=Christo%27s+Sports+Bar+%26+Grill+2903+Thomas+Dr,+Panama+City+Beach,+FL+32408",
     "web": "https://christossportsbar.com",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "panama-city-the-break-room",
@@ -93317,16 +91718,15 @@
     "zone": "Kennesaw",
     "address": "3940 Cherokee St NW, Kennesaw, GA 30144",
     "sports": ["nfl", "football"],
-    "lat": 34.04837,
-    "lng": -84.599009,
+    "lat": 34.04919,
+    "lng": -84.59642,
     "maps": "https://maps.google.com/?q=Mazzy%27s+3940+Cherokee+St+NW,+Kennesaw,+GA+30144",
     "web": "https://mazzys.com",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "marietta-mazzys",
@@ -93731,16 +92131,15 @@
     "zone": "Jonesboro",
     "address": "7955 Tara Blvd, Jonesboro, GA 30236",
     "sports": ["nfl", "football"],
-    "lat": 33.537685,
-    "lng": -84.357768,
+    "lat": 33.53641,
+    "lng": -84.36552,
     "maps": "https://maps.google.com/?q=Sugar+Bush+Bar+%26+Grill+7955+Tara+Blvd,+Jonesboro,+GA+30236",
     "web": "https://sugarbushjonesboro.com",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "jonesboro-jr-crickets",
@@ -93789,23 +92188,6 @@
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
-  },
-  {
-    "id": "stockbridge-downtown-social",
-    "name": "Downtown Social",
-    "city": "Stockbridge",
-    "zone": "Stockbridge",
-    "address": "112 Martin Luther King Sr Heritage Trail, Stockbridge, GA 30281",
-    "sports": ["nfl", "football"],
-    "lat": 33.539616,
-    "lng": -84.231073,
-    "maps": "https://maps.google.com/?q=Downtown+Social+112+Martin+Luther+King+Sr+Heritage+Trail,+Stockbridge,+GA+30281",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "US Census Bureau (address); Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
   },
   {
     "id": "stockbridge-charlies-sports-bar",
@@ -94524,15 +92906,14 @@
     "zone": "Macon",
     "address": "477 Martin Luther King Jr Blvd, Macon, GA 31201",
     "sports": ["nfl", "football"],
-    "lat": 32.833144,
-    "lng": -83.627395,
+    "lat": 32.83401,
+    "lng": -83.62677,
     "maps": "https://maps.google.com/?q=Hoops+Bar+%26+Lounge+477+Martin+Luther+King+Jr+Blvd,+Macon,+GA+31201",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "macon-brass-rack",
@@ -94871,15 +93252,14 @@
     "zone": "Hoover",
     "address": "5844 Elsie Rd, Hoover, AL 35244",
     "sports": ["nfl", "football"],
-    "lat": 33.348937,
-    "lng": -86.832354,
+    "lat": 33.33993,
+    "lng": -86.85184,
     "maps": "https://maps.google.com/?q=Tap+Ins+Golf+Lounge+5844+Elsie+Rd,+Hoover,+AL+35244",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "meadowbrook-on-tap-sports-cafe-inverness",
@@ -94888,15 +93268,14 @@
     "zone": "Meadowbrook",
     "address": "810 Inverness Corners, Meadowbrook, AL 35242",
     "sports": ["nfl", "football"],
-    "lat": 33.428217,
-    "lng": -86.631076,
+    "lat": 33.41661,
+    "lng": -86.6952,
     "maps": "https://maps.google.com/?q=On+Tap+Sports+Cafe+Inverness+810+Inverness+Corners,+Meadowbrook,+AL+35242",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "madison-parlays",
@@ -94921,15 +93300,14 @@
     "zone": "Huntsville",
     "address": "2309 Memorial Pkwy SW, Huntsville, AL 35801",
     "sports": ["nfl", "football"],
-    "lat": 34.737403,
-    "lng": -86.587593,
+    "lat": 34.71542,
+    "lng": -86.59059,
     "maps": "https://maps.google.com/?q=Baumhower%27s+Victory+Grille+2309+Memorial+Pkwy+SW,+Huntsville,+AL+35801",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "madison-jonathans-grille",
@@ -95093,23 +93471,6 @@
     "community": false
   },
   {
-    "id": "mobile-the-sticky-rooster",
-    "name": "The Sticky Rooster",
-    "city": "Mobile",
-    "zone": "Mobile",
-    "address": "5335 US-90, Mobile, AL 36619",
-    "sports": ["nfl", "football"],
-    "lat": 30.689673,
-    "lng": -88.050602,
-    "maps": "https://maps.google.com/?q=The+Sticky+Rooster+5335+US-90,+Mobile,+AL+36619",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "US Census Bureau (address); Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
     "id": "mobile-heroes-west-mobile",
     "name": "Heroes West Mobile",
     "city": "Mobile",
@@ -95132,16 +93493,15 @@
     "zone": "Mobile",
     "address": "3206 Joe Treadwell Dr, Mobile, AL 36606",
     "sports": ["nfl", "football"],
-    "lat": 30.682979,
-    "lng": -88.119782,
+    "lat": 30.67464,
+    "lng": -88.12116,
     "maps": "https://maps.google.com/?q=Baumhower%27s+Victory+Grille+3206+Joe+Treadwell+Dr,+Mobile,+AL+36606",
     "web": "https://www.baumhowers.com",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "mobile-the-ice-box-bar",
@@ -95216,15 +93576,14 @@
     "zone": "Fairhope",
     "address": "210 Eastern Shore Shopping Center, Fairhope, AL 36532",
     "sports": ["nfl", "football"],
-    "lat": 30.526785,
-    "lng": -87.906452,
+    "lat": 30.52249,
+    "lng": -87.88488,
     "maps": "https://maps.google.com/?q=Tammy%27s+Sports+Bar+%26+Grill+210+Eastern+Shore+Shopping+Center,+Fairhope,+AL+36532",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "foley-the-gulf-bowl",
@@ -95233,15 +93592,14 @@
     "zone": "Foley",
     "address": "2881 S Juniper St, Foley, AL 36535",
     "sports": ["nfl", "football"],
-    "lat": 30.409224,
-    "lng": -87.687595,
+    "lat": 30.37302,
+    "lng": -87.67373,
     "maps": "https://maps.google.com/?q=The+Gulf+Bowl+2881+S+Juniper+St,+Foley,+AL+36535",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "foley-3rd-base-sports-bar",
@@ -95400,15 +93758,14 @@
     "zone": "Montgomery",
     "address": "537 Eastern Blvd, Montgomery, AL 36117",
     "sports": ["nfl", "football"],
-    "lat": 32.41715,
-    "lng": -86.222324,
+    "lat": 32.39868,
+    "lng": -86.21301,
     "maps": "https://maps.google.com/?q=Players+Sports+Bar+537+Eastern+Blvd,+Montgomery,+AL+36117",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "montgomery-wingers-sport-bar-grill",
@@ -95492,23 +93849,6 @@
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
     "community": false
-  },
-  {
-    "id": "montgomery-8-ball-billiards",
-    "name": "8 Ball Billiards",
-    "city": "Montgomery",
-    "zone": "Montgomery",
-    "address": "163 Eastern Blvd, Montgomery, AL 36117",
-    "sports": ["nfl", "football"],
-    "lat": 32.363829,
-    "lng": -86.056284,
-    "maps": "https://maps.google.com/?q=8+Ball+Billiards+163+Eastern+Blvd,+Montgomery,+AL+36117",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "US Census Bureau (address); Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
   },
   {
     "id": "tuscaloosa-twelve25-sports-bar",
@@ -95775,15 +94115,14 @@
     "zone": "Opelika",
     "address": "1911 Century Blvd, Opelika, AL 36801",
     "sports": ["nfl", "football"],
-    "lat": 32.630463,
-    "lng": -85.401097,
+    "lat": 32.63036,
+    "lng": -85.40456,
     "maps": "https://maps.google.com/?q=Social+Sports+Bar+and+Grill+1911+Century+Blvd,+Opelika,+AL+36801",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "nashville-betmgm-sports-lounge",
@@ -95912,15 +94251,14 @@
     "zone": "Murfreesboro",
     "address": "5525 Franklin Rd, Murfreesboro, TN 37128",
     "sports": ["nfl", "football"],
-    "lat": 35.843227,
-    "lng": -86.490534,
+    "lat": 35.84266,
+    "lng": -86.49072,
     "maps": "https://maps.google.com/?q=Mr.+Brews+Taphouse+5525+Franklin+Rd,+Murfreesboro,+TN+37128",
     "tags": ["nfl", "football", "pub"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "murfreesboro-happys-sports-lounge",
@@ -96012,15 +94350,14 @@
     "zone": "Franklin",
     "address": "4031 Aspen Grove Dr Ste 162, Franklin, TN 37067",
     "sports": ["nfl", "football"],
-    "lat": 35.954677,
-    "lng": -86.81332,
+    "lat": 35.93844,
+    "lng": -86.82644,
     "maps": "https://maps.google.com/?q=Neighbors+of+Franklin+4031+Aspen+Grove+Dr+Ste+162,+Franklin,+TN+37067",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "franklin-dolans-bar-grill",
@@ -96258,15 +94595,14 @@
     "zone": "Knoxville",
     "address": "404 Williams St, Knoxville, TN 37917",
     "sports": ["nfl", "football"],
-    "lat": 35.971519,
-    "lng": -83.921356,
+    "lat": 35.97114,
+    "lng": -83.92139,
     "maps": "https://maps.google.com/?q=Local+Smokey+404+Williams+St,+Knoxville,+TN+37917",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "knoxville-whiskey-alley-sports-tavern",
@@ -96308,16 +94644,15 @@
     "zone": "Knoxville",
     "address": "36 Market Square, Knoxville, TN 37902",
     "sports": ["nfl", "football"],
-    "lat": 35.964418,
-    "lng": -83.918665,
+    "lat": 35.96595,
+    "lng": -83.91964,
     "maps": "https://maps.google.com/?q=Tommy+Trent%27s+Sports+Saloon+36+Market+Square,+Knoxville,+TN+37902",
     "web": "https://scruffycity.com/tommy-trents-sports-saloon/",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "knoxville-tennessee-taphouse",
@@ -96822,15 +95157,14 @@
     "zone": "North Charleston",
     "address": "4950 Centre Pointe Dr #166, North Charleston, SC 29418",
     "sports": ["nfl", "football"],
-    "lat": 32.881609,
-    "lng": -79.975134,
+    "lat": 32.86866,
+    "lng": -80.02068,
     "maps": "https://maps.google.com/?q=Sportsbook+Cheesesteaks+%26+Wings+4950+Centre+Pointe+Dr+%23166,+North+Charleston,+SC+29418",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "charleston-red-palm-tavern",
@@ -97367,15 +95701,14 @@
     "zone": "Fort Mill",
     "address": "414 US-21 Bypass, Fort Mill, SC 29715",
     "sports": ["nfl", "football"],
-    "lat": 35.001918,
-    "lng": -80.951405,
+    "lat": 34.99676,
+    "lng": -80.96671,
     "maps": "https://maps.google.com/?q=Mulligan%27s+Sports+Bar+and+Grille+414+US-21+Bypass,+Fort+Mill,+SC+29715",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "fort-mill-carolina-ale-house",
@@ -97417,15 +95750,14 @@
     "zone": "Rock Hill",
     "address": "2260 Cross Pointe Dr Ste 101, Rock Hill, SC 29730",
     "sports": ["nfl", "football"],
-    "lat": 34.919408,
-    "lng": -81.025507,
+    "lat": 34.93851,
+    "lng": -80.96595,
     "maps": "https://maps.google.com/?q=Hartland%27s+Bar+2260+Cross+Pointe+Dr+Ste+101,+Rock+Hill,+SC+29730",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "fort-mill-brews-tavern",
@@ -97570,16 +95902,15 @@
     "zone": "Cary",
     "address": "301 Fenton Gateway Dr, Cary, NC 27511",
     "sports": ["nfl", "football"],
-    "lat": 35.785097,
-    "lng": -78.770436,
+    "lat": 35.78006,
+    "lng": -78.75732,
     "maps": "https://maps.google.com/?q=Sports+%26+Social+301+Fenton+Gateway+Dr,+Cary,+NC+27511",
     "web": "https://sportsandsocial.com/cary/",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "raleigh-halftime-sports-lounge",
@@ -99616,15 +97947,14 @@
     "zone": "Charlottesville",
     "address": "341 Towncenter Ln Ste 400, Charlottesville, VA 22911",
     "sports": ["nfl", "football"],
-    "lat": 38.127244,
-    "lng": -78.444924,
+    "lat": 38.1257,
+    "lng": -78.44481,
     "maps": "https://maps.google.com/?q=The+Fox+Den+Sports+Bar+341+Towncenter+Ln+Ste+400,+Charlottesville,+VA+22911",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "charlottesville-timberwood-grill",
@@ -99816,15 +98146,14 @@
     "zone": "Fredericksburg",
     "address": "10760 Patriot Hwy, Fredericksburg, VA 22408",
     "sports": ["nfl", "football"],
-    "lat": 38.263067,
-    "lng": -77.444173,
+    "lat": 38.25535,
+    "lng": -77.50105,
     "maps": "https://maps.google.com/?q=Hard+Times+Cafe+10760+Patriot+Hwy,+Fredericksburg,+VA+22408",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "fredericksburg-happy-endings",
@@ -100259,15 +98588,14 @@
     "zone": "Barboursville",
     "address": "6349 US-60 #7, Barboursville, WV 25504",
     "sports": ["nfl", "football"],
-    "lat": 38.408803,
-    "lng": -82.294371,
+    "lat": 38.41403,
+    "lng": -82.30328,
     "maps": "https://maps.google.com/?q=Stats+Sports+Bar+6349+US-60+%237,+Barboursville,+WV+25504",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "barboursville-olde-library-tavern",
@@ -100310,15 +98638,14 @@
     "zone": "Barboursville",
     "address": "6310 US-60, Barboursville, WV 25504",
     "sports": ["nfl", "football"],
-    "lat": 38.408803,
-    "lng": -82.294371,
+    "lat": 38.41446,
+    "lng": -82.30491,
     "maps": "https://maps.google.com/?q=Rocas+Sports+Bar+%26+Grill+6310+US-60,+Barboursville,+WV+25504",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "huntington-willies-the-paddock",
@@ -100343,15 +98670,14 @@
     "zone": "Barboursville",
     "address": "3425 US-60, Barboursville, WV 25504",
     "sports": ["nfl", "football"],
-    "lat": 38.408803,
-    "lng": -82.294371,
+    "lat": 38.41779,
+    "lng": -82.25718,
     "maps": "https://maps.google.com/?q=Uncle+Bill%27s+3425+US-60,+Barboursville,+WV+25504",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "hurricane-billy-sundays-sports-grill",
@@ -100360,15 +98686,14 @@
     "zone": "Hurricane",
     "address": "100 Clubhouse Ln, Hurricane, WV 25526",
     "sports": ["nfl", "football"],
-    "lat": 38.443246,
-    "lng": -81.991192,
+    "lat": 38.46197,
+    "lng": -81.93364,
     "maps": "https://maps.google.com/?q=Billy+Sunday%27s+Sports+Grill+100+Clubhouse+Ln,+Hurricane,+WV+25526",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "hurricane-fireside-grille",
@@ -100425,15 +98750,14 @@
     "zone": "Hurricane",
     "address": "17 Putnam Village Dr, Hurricane, WV 25526",
     "sports": ["nfl", "football"],
-    "lat": 38.412753,
-    "lng": -82.000909,
+    "lat": 38.45682,
+    "lng": -81.92742,
     "maps": "https://maps.google.com/?q=Hanks+Golf+Entertainment+17+Putnam+Village+Dr,+Hurricane,+WV+25526",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "hurricane-fairways-prime",
@@ -100540,32 +98864,14 @@
     "zone": "Wheeling",
     "address": "100 Kensington Dr, Wheeling, WV 26003",
     "sports": ["nfl", "football"],
-    "lat": 40.07903,
-    "lng": -80.693501,
+    "lat": 40.09133,
+    "lng": -80.68182,
     "maps": "https://maps.google.com/?q=Stratford+Springs+%2F+The+West+Sports+Bar+100+Kensington+Dr,+Wheeling,+WV+26003",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
-    "id": "weirton-basils-sports-bar-grill",
-    "name": "Basil's Sports Bar & Grill",
-    "city": "Weirton",
-    "zone": "Weirton",
-    "address": "27 Marshaling Yard Dr, Weirton, WV 26062",
-    "sports": ["nfl", "football"],
-    "lat": 40.412702,
-    "lng": -80.564485,
-    "maps": "https://maps.google.com/?q=Basil%27s+Sports+Bar+%26+Grill+27+Marshaling+Yard+Dr,+Weirton,+WV+26062",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "US Census Bureau (address); Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "weirton-kenny-bs-bar-and-grill",
@@ -100979,15 +99285,14 @@
     "zone": "Bridgeport",
     "address": "312 Railroad St, Bridgeport, WV 26330",
     "sports": ["nfl", "football"],
-    "lat": 39.287349,
-    "lng": -80.247683,
+    "lat": 39.28382,
+    "lng": -80.25674,
     "maps": "https://maps.google.com/?q=Main+Street+Station+312+Railroad+St,+Bridgeport,+WV+26330",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "bridgeport-the-social-tap",
@@ -100996,15 +99301,14 @@
     "zone": "Bridgeport",
     "address": "2036 Anmoore Rd, Bridgeport, WV 26330",
     "sports": ["nfl", "football"],
-    "lat": 39.267555,
-    "lng": -80.279967,
+    "lat": 39.27294,
+    "lng": -80.26733,
     "maps": "https://maps.google.com/?q=The+Social+Tap+2036+Anmoore+Rd,+Bridgeport,+WV+26330",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "bridgeport-brickside-bar-grille",
@@ -101516,23 +99820,6 @@
     "community": false
   },
   {
-    "id": "bowling-green-spillway-bar-and-grill",
-    "name": "Spillway Bar and Grill",
-    "city": "Bowling Green",
-    "zone": "Bowling Green",
-    "address": "2195 River St, Bowling Green, KY 42101",
-    "sports": ["nfl", "football"],
-    "lat": 37.000908,
-    "lng": -86.433347,
-    "maps": "https://maps.google.com/?q=Spillway+Bar+and+Grill+2195+River+St,+Bowling+Green,+KY+42101",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "US Census Bureau (address); Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
     "id": "bowling-green-231-bar-grill",
     "name": "231 Bar & Grill",
     "city": "Bowling Green",
@@ -101671,15 +99958,14 @@
     "zone": "Owensboro",
     "address": "3030 Highland Pointe Dr, Owensboro, KY 42303",
     "sports": ["nfl", "football"],
-    "lat": 37.775099,
-    "lng": -87.106803,
+    "lat": 37.75535,
+    "lng": -87.06886,
     "maps": "https://maps.google.com/?q=Mister+B%27s+3030+Highland+Pointe+Dr,+Owensboro,+KY+42303",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "henderson-on-deck-bar-and-grill",
@@ -101721,15 +100007,14 @@
     "zone": "Henderson",
     "address": "213 KY-2084, Henderson, KY 42420",
     "sports": ["nfl", "football"],
-    "lat": 37.82834,
-    "lng": -87.567415,
+    "lat": 37.82346,
+    "lng": -87.56883,
     "maps": "https://maps.google.com/?q=Algonquins+Bar+and+Grill+213+KY-2084,+Henderson,+KY+42420",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "paducah-kcs-bar-and-grill",
@@ -101853,15 +100138,14 @@
     "zone": "Elizabethtown",
     "address": "135 The Loop, Elizabethtown, KY 42701",
     "sports": ["nfl", "football"],
-    "lat": 37.701487,
-    "lng": -85.871148,
+    "lat": 37.71586,
+    "lng": -85.83036,
     "maps": "https://maps.google.com/?q=Boombozz+Craft+Pizza+%26+Taphouse+135+The+Loop,+Elizabethtown,+KY+42701",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "elizabethtown-docs-pour-house",
@@ -101903,15 +100187,14 @@
     "zone": "Elizabethtown",
     "address": "151 The Loop, Elizabethtown, KY 42701",
     "sports": ["nfl", "football"],
-    "lat": 37.701487,
-    "lng": -85.871148,
+    "lat": 37.71653,
+    "lng": -85.83046,
     "maps": "https://maps.google.com/?q=Drake%27s+151+The+Loop,+Elizabethtown,+KY+42701",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "elizabethtown-duffs-famous-wings",
@@ -102279,16 +100562,15 @@
     "zone": "Oak Grove",
     "address": "777 Winners Way, Oak Grove, KY 42262",
     "sports": ["nfl", "football"],
-    "lat": 36.6652,
-    "lng": -87.4426,
+    "lat": 36.65863,
+    "lng": -87.43967,
     "maps": "https://maps.google.com/?q=Sports+Bar+%28Oak+Grove+Gaming%29+777+Winners+Way,+Oak+Grove,+KY+42262",
     "web": "https://www.oakgrovegaming.com/entertainment/sports-bar/",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "hopkinsville-the-money-pit-bar",
@@ -102321,23 +100603,6 @@
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
     "community": false
-  },
-  {
-    "id": "jackson-capitol-grill",
-    "name": "Capitol Grill",
-    "city": "Jackson",
-    "zone": "Jackson",
-    "address": "5050 I-55 North Frontage Rd, Jackson, MS 39211",
-    "sports": ["nfl", "football"],
-    "lat": 32.362374,
-    "lng": -90.143095,
-    "maps": "https://maps.google.com/?q=Capitol+Grill+5050+I-55+North+Frontage+Rd,+Jackson,+MS+39211",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "US Census Bureau (address); Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
   },
   {
     "id": "ridgeland-pub",
@@ -102444,15 +100709,14 @@
     "zone": "Brandon",
     "address": "2643 Spillway Rd, Brandon, MS 39047",
     "sports": ["nfl", "football"],
-    "lat": 32.376651,
-    "lng": -90.010023,
+    "lat": 32.37954,
+    "lng": -89.97651,
     "maps": "https://maps.google.com/?q=Backwater+Grill+2643+Spillway+Rd,+Brandon,+MS+39047",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "brandon-the-gallows-bar",
@@ -102721,15 +100985,14 @@
     "zone": "Olive Branch",
     "address": "4788 Bethel Rd #106, Olive Branch, MS 38654",
     "sports": ["nfl", "football"],
-    "lat": 34.924763,
-    "lng": -89.794829,
+    "lat": 34.9298,
+    "lng": -89.7944,
     "maps": "https://maps.google.com/?q=JR%27s+Bar+%26+Grill+4788+Bethel+Rd+%23106,+Olive+Branch,+MS+38654",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "southaven-pars-and-pints",
@@ -102738,15 +101001,14 @@
     "zone": "Southaven",
     "address": "2842 May Blvd Ste 105, Southaven, MS 38672",
     "sports": ["nfl", "football"],
-    "lat": 34.946869,
-    "lng": -89.936689,
+    "lat": 34.9543,
+    "lng": -89.93961,
     "maps": "https://maps.google.com/?q=Pars+and+Pints+2842+May+Blvd+Ste+105,+Southaven,+MS+38672",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "olive-branch-mugshots-grill-bar",
@@ -102821,15 +101083,14 @@
     "zone": "Oxford",
     "address": "1400 Merchants Dr, Oxford, MS 38655",
     "sports": ["nfl", "football"],
-    "lat": 34.366785,
-    "lng": -89.519763,
+    "lat": 34.36325,
+    "lng": -89.56563,
     "maps": "https://maps.google.com/?q=Mugshots+Grill+%26+Bar+1400+Merchants+Dr,+Oxford,+MS+38655",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "oxford-the-velvet-ditch",
@@ -102969,16 +101230,15 @@
     "zone": "Starkville",
     "address": "410 Dr Martin Luther King Jr Dr E, Starkville, MS 39759",
     "sports": ["nfl", "football"],
-    "lat": 33.465861,
-    "lng": -88.806368,
+    "lat": 33.46555,
+    "lng": -88.80851,
     "maps": "https://maps.google.com/?q=Dave%27s+Dark+Horse+Tavern+410+Dr+Martin+Luther+King+Jr+Dr+E,+Starkville,+MS+39759",
     "web": "https://www.davesdarkhorse.com",
     "tags": ["nfl", "football", "pub"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "columbus-michaels-sports-bar",
@@ -103192,23 +101452,6 @@
     "community": false
   },
   {
-    "id": "laurel-the-grill",
-    "name": "The Grill",
-    "city": "Laurel",
-    "zone": "Laurel",
-    "address": "328 Emmy Dr, Laurel, MS 39440",
-    "sports": ["nfl", "football"],
-    "lat": 31.689554,
-    "lng": -89.126204,
-    "maps": "https://maps.google.com/?q=The+Grill+328+Emmy+Dr,+Laurel,+MS+39440",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "US Census Bureau (address); Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
     "id": "greenville-spectators-pub-patio",
     "name": "Spectators Pub & Patio",
     "city": "Greenville (Mississippi)",
@@ -103296,16 +101539,15 @@
     "zone": "Natchez",
     "address": "7 Roth Hill Rd, Natchez, MS 39120",
     "sports": ["nfl", "football"],
-    "lat": 31.560849,
-    "lng": -91.400408,
+    "lat": 31.56563,
+    "lng": -91.40516,
     "maps": "https://maps.google.com/?q=Playmakers+Sportsbook+Bar+%26+Grill+7+Roth+Hill+Rd,+Natchez,+MS+39120",
     "web": "https://www.magnoliabluffscasino.com/dine",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "new-orleans-sneaky-petes",
@@ -103646,15 +101888,14 @@
     "zone": "Baton Rouge",
     "address": "1717 River Park Blvd Ste 105, Baton Rouge, LA 70802",
     "sports": ["nfl", "football"],
-    "lat": 30.43134,
-    "lng": -91.178937,
+    "lat": 30.4597,
+    "lng": -91.19142,
     "maps": "https://maps.google.com/?q=DraftKings+Sportsbook+1717+River+Park+Blvd+Ste+105,+Baton+Rouge,+LA+70802",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "baton-rouge-the-station-sports-bar-and-grill",
@@ -103777,15 +102018,14 @@
     "zone": "Westlake",
     "address": "3890 US-90, Westlake, LA 70669",
     "sports": ["nfl", "football"],
-    "lat": 30.236821,
-    "lng": -93.249599,
+    "lat": 30.23672,
+    "lng": -93.30693,
     "maps": "https://maps.google.com/?q=787+Sports+Bar+3890+US-90,+Westlake,+LA+70669",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "lake-charles-draftkings-sports-bar",
@@ -103794,15 +102034,14 @@
     "zone": "Lake Charles",
     "address": "2550 Golden Nugget Blvd, Lake Charles, LA 70601",
     "sports": ["nfl", "football"],
-    "lat": 30.232872,
-    "lng": -93.214111,
+    "lat": 30.20459,
+    "lng": -93.26387,
     "maps": "https://maps.google.com/?q=DraftKings+Sports+Bar+2550+Golden+Nugget+Blvd,+Lake+Charles,+LA+70601",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "lake-charles-the-goat-sports-bar",
@@ -103909,16 +102148,15 @@
     "zone": "Bossier City",
     "address": "777 Margaritaville Way, Bossier City, LA 71111",
     "sports": ["nfl", "football"],
-    "lat": 32.517597,
-    "lng": -93.731518,
+    "lat": 32.52105,
+    "lng": -93.74355,
     "maps": "https://maps.google.com/?q=ESPN+BET+Sportsbook+777+Margaritaville+Way,+Bossier+City,+LA+71111",
     "web": "https://www.pennentertainment.com/margaritaville-bossier-city/casino/sportsbook",
     "tags": ["nfl", "football", "sports bar"],
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "bossier-city-tnt-sports-bar",
@@ -104611,23 +102849,6 @@
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
     "community": false
-  },
-  {
-    "id": "jonesboro-luna-sports-grill",
-    "name": "LUNA Sports Grill",
-    "city": "Jonesboro (Arkansas)",
-    "zone": "Jonesboro",
-    "address": "225 Red Wolf Blvd, Jonesboro, AR 72405",
-    "sports": ["nfl", "football"],
-    "lat": 35.844441,
-    "lng": -90.642674,
-    "maps": "https://maps.google.com/?q=LUNA+Sports+Grill+225+Red+Wolf+Blvd,+Jonesboro,+AR+72405",
-    "tags": ["nfl", "football", "sports bar"],
-    "bestFor": "NFL and football",
-    "source": "US Census Bureau (address); Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
   },
   {
     "id": "jonesboro-the-office-bar-and-grill",
@@ -105602,8 +103823,8 @@
       "nfl",
       "football"
     ],
-    "lat": 19.71406,
-    "lng": -155.06874,
+    "lat": 19.71441,
+    "lng": -155.07402,
     "maps": "https://maps.google.com/?q=Hale+Inu+Sports+Bar+399+Hualani+Street,+Suite+17A,+Hilo,+HI+96720",
     "tags": [
       "nfl",
@@ -105613,8 +103834,7 @@
     "bestFor": "NFL and football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "hilo-coquis-hideaway-restaurant-and-sports-bar",
@@ -106450,8 +104670,8 @@
       "nfl",
       "football"
     ],
-    "lat": 61.23113,
-    "lng": -149.74247,
+    "lat": 61.22899,
+    "lng": -149.74136,
     "maps": "https://maps.google.com/?q=907+Alehouse+1148+N+Muldoon+Road,+Anchorage,+AK+99504",
     "tags": [
       "nfl",
@@ -106461,8 +104681,7 @@
     "bestFor": "NFL and football",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "anchorage-billiard-palace",
@@ -106920,8 +105139,8 @@
       "nfl",
       "football"
     ],
-    "lat": 60.48281,
-    "lng": -151.07018,
+    "lat": 60.47811,
+    "lng": -151.07786,
     "maps": "https://maps.google.com/?q=The+Catch+Restaurant+%26+Bar+44715+Sterling+Highway,+Soldotna,+AK+99669",
     "tags": [
       "nfl",
@@ -106931,8 +105150,7 @@
     "bestFor": "NFL and football",
     "source": "OpenStreetMap; Match & Bars",
     "isPena": false,
-    "community": false,
-    "approx": true
+    "community": false
   },
   {
     "id": "wasilla-the-grill",
@@ -107424,30 +105642,6 @@
     "community": false
   },
   {
-    "id": "wasilla-roadside-inn",
-    "name": "Roadside Inn",
-    "city": "Wasilla",
-    "zone": "Wasilla",
-    "address": "810 S Dandelion Circle, Wasilla, AK 99654",
-    "sports": [
-      "nfl",
-      "football"
-    ],
-    "lat": 61.5814,
-    "lng": -149.4394,
-    "maps": "https://maps.google.com/?q=Roadside+Inn+810+S+Dandelion+Circle,+Wasilla,+AK+99654",
-    "tags": [
-      "nfl",
-      "football",
-      "sports bar"
-    ],
-    "bestFor": "NFL and football",
-    "source": "OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false,
-    "approx": true
-  },
-  {
     "id": "anchorage-the-blue-fox",
     "name": "The Blue Fox",
     "city": "Anchorage",
@@ -107835,9 +106029,8 @@
       "nfl",
       "football"
     ],
-    "lat": 29.90455,
-    "lng": -95.58465,
-    "approx": true,
+    "lat": 29.92668,
+    "lng": -95.58502,
     "maps": "https://maps.google.com/?q=On+the+Rox+10535+Jones+Rd+Ste+300%2C+Houston%2C+TX+77065",
     "tags": [
       "nfl",
@@ -107883,9 +106076,8 @@
       "nfl",
       "football"
     ],
-    "lat": 30.08781,
-    "lng": -95.52775,
-    "approx": true,
+    "lat": 30.08496,
+    "lng": -95.52423,
     "maps": "https://maps.google.com/?q=Walk-On%27s+21930+Kuykendahl+Rd%2C+Spring%2C+TX+77389",
     "web": "https://locate.walk-ons.com/tx/spring/restaurants-36.html",
     "tags": [
@@ -108096,9 +106288,8 @@
       "nfl",
       "football"
     ],
-    "lat": 29.75368,
-    "lng": -95.77644,
-    "approx": true,
+    "lat": 29.77533,
+    "lng": -95.77854,
     "maps": "https://maps.google.com/?q=Stars+Sports+Bar+%26+Grill+414+W+Grand+Pkwy+S+%23190%2C+Katy%2C+TX+77494",
     "tags": [
       "nfl",
@@ -108120,9 +106311,8 @@
       "nfl",
       "football"
     ],
-    "lat": 29.74914,
-    "lng": -95.77463,
-    "approx": true,
+    "lat": 29.76069,
+    "lng": -95.77466,
     "maps": "https://maps.google.com/?q=The+Wellhead+Sports+Bar+1315+W+Grand+Pkwy+S+Ste+101%2C+Katy%2C+TX+77494",
     "tags": [
       "nfl",
@@ -109061,9 +107251,8 @@
       "nfl",
       "football"
     ],
-    "lat": 33.21873,
-    "lng": -96.78139,
-    "approx": true,
+    "lat": 33.21745,
+    "lng": -96.77015,
     "maps": "https://maps.google.com/?q=MVPs+Bar+%26+Grill+12255+E+University+Dr+Ste+300%2C+Frisco%2C+TX+75035",
     "web": "https://mvpbarandgrill.com",
     "tags": [
@@ -109960,9 +108149,8 @@
       "nfl",
       "football"
     ],
-    "lat": 29.59671,
-    "lng": -98.47253,
-    "approx": true,
+    "lat": 29.59734,
+    "lng": -98.47277,
     "maps": "https://maps.google.com/?q=Walk-On%27s+1400+Pantheon+Way%2C+San+Antonio%2C+TX+78232",
     "web": "https://locate.walk-ons.com/tx/sanantonio/restaurants-13.html",
     "tags": [
@@ -111017,9 +109205,8 @@
       "nfl",
       "football"
     ],
-    "lat": 36.00716,
-    "lng": -95.92432,
-    "approx": true,
+    "lat": 36.0078,
+    "lng": -95.88837,
     "maps": "https://maps.google.com/?q=Cave+Bar+%26+Grill+7891+E+108th+St+%2322%2C+Tulsa%2C+OK+74133",
     "web": "https://cavebargrilltulsa.com",
     "tags": [
@@ -112010,9 +110197,8 @@
       "nfl",
       "football"
     ],
-    "lat": 31.79356,
-    "lng": -102.36744,
-    "approx": true,
+    "lat": 31.82565,
+    "lng": -102.35426,
     "maps": "https://maps.google.com/?q=Cowboy+Sports+Bar+%26+Grill+1905+US-385%2C+Odessa%2C+TX+79766",
     "tags": [
       "nfl",
@@ -112201,9 +110387,8 @@
       "nfl",
       "football"
     ],
-    "lat": 30.26729,
-    "lng": -95.46451,
-    "approx": true,
+    "lat": 30.26633,
+    "lng": -95.45836,
     "maps": "https://maps.google.com/?q=Spectators+Bar+%26+Grill+1259+Grand+Central+Pkwy%2C+Conroe%2C+TX+77304",
     "web": "https://spectatorsbargrill.com/locations/conroe",
     "tags": [
@@ -112368,9 +110553,8 @@
       "nfl",
       "football"
     ],
-    "lat": 25.96687,
-    "lng": -97.51181,
-    "approx": true,
+    "lat": 25.96098,
+    "lng": -97.50837,
     "maps": "https://maps.google.com/?q=Ojos+Locos+3100+N+Expressway+83%2C+Brownsville%2C+TX+78526",
     "web": "https://ojoslocos.com/locations/brownsville",
     "tags": [
@@ -113969,30 +112153,6 @@
     "community": false
   },
   {
-    "id": "aguascalientes-gamebar-sports-sim-reality",
-    "name": "GameBar Sports · Sim · Reality",
-    "city": "Aguascalientes",
-    "zone": "Meridiam Park",
-    "address": "Av. Paseo San Gerardo, Meridiam Park, San Gerardo, 20342 Aguascalientes, Mexico",
-    "sports": [
-      "football",
-      "nfl"
-    ],
-    "lat": 21.8094,
-    "lng": -102.2858,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=GameBar+Sports+%C2%B7+Sim+%C2%B7+Reality+Av.+Paseo+San+Gerardo%2C+Meridiam+Park%2C+San+Gerardo%2C+20342+Aguascalientes",
-    "tags": [
-      "football",
-      "nfl",
-      "sports bar"
-    ],
-    "bestFor": "football and NFL",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "aguascalientes-york-pub",
     "name": "York Pub Aguascalientes",
     "city": "Aguascalientes",
@@ -114456,29 +112616,6 @@
       "bar"
     ],
     "bestFor": "football",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "tecate-mich-sports",
-    "name": "Mich Sports",
-    "city": "Tecate",
-    "address": "Calle Doctor Arturo Guerra, junto al Parque Los Encinos, 21507 Tecate, Baja California, Mexico",
-    "sports": [
-      "football",
-      "nfl"
-    ],
-    "lat": 32.56729,
-    "lng": -116.63237,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Mich+Sports+Calle+Doctor+Arturo+Guerra%2C+junto+al+Parque+Los+Encinos%2C+21507+Tecate%2C+Baja+California",
-    "tags": [
-      "football",
-      "nfl",
-      "sports bar"
-    ],
-    "bestFor": "football and NFL",
     "source": "Overture Maps; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
@@ -114985,50 +113122,6 @@
     "lat": 16.74478,
     "lng": -93.07493,
     "maps": "https://maps.google.com/?q=McCarthy%27s+Irish+Pub+Plaza+%C3%81mbar+Panamericana+615%2C+El+Retiro%2C+29040+Tuxtla+Guti%C3%A9rrez%2C+Chiapas",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "tuxtla-gutierrez-el-norteno-jr",
-    "name": "El Norteño JR",
-    "city": "Tuxtla Gutiérrez",
-    "zone": "San Francisco",
-    "address": "Av. 14.ª Sur Poniente 838, San Francisco, 29000 Tuxtla Gutiérrez, Chiapas, Mexico",
-    "sports": [
-      "football"
-    ],
-    "lat": 16.7432,
-    "lng": -93.1245,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=El+Norte%C3%B1o+JR+Av.+14.%C2%AA+Sur+Poniente+838%2C+San+Francisco%2C+29000+Tuxtla+Guti%C3%A9rrez%2C+Chiapas",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "tuxtla-gutierrez-la-jugadita",
-    "name": "La Jugadita",
-    "city": "Tuxtla Gutiérrez",
-    "zone": "Terán",
-    "address": "Nte. Ote. 125-1ra, Colonia Terán, 29050 Tuxtla Gutiérrez, Chiapas, Mexico",
-    "sports": [
-      "football"
-    ],
-    "lat": 16.75331,
-    "lng": -93.16434,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=La+Jugadita+Nte.+Ote.+125-1ra%2C+Colonia+Ter%C3%A1n%2C+29050+Tuxtla+Guti%C3%A9rrez%2C+Chiapas",
     "tags": [
       "football",
       "bar"
@@ -115828,9 +113921,8 @@
       "football",
       "nfl"
     ],
-    "lat": 19.44026,
-    "lng": -99.182,
-    "approx": true,
+    "lat": 19.44117,
+    "lng": -99.18163,
     "maps": "https://maps.google.com/?q=Pinche+Gringo+BBQ+Warehouse+Lago+Iseo+296%2C+An%C3%A1huac%2C+Miguel+Hidalgo%2C+11320+Ciudad+de+M%C3%A9xico%2C+CDMX",
     "web": "https://www.pgbbq.mx/",
     "instagram": "@pinchegringobbq",
@@ -116539,28 +114631,6 @@
     "community": false
   },
   {
-    "id": "cdmx-azur-steak-house",
-    "name": "Azur Steak House",
-    "city": "Mexico City",
-    "zone": "Lomas de Tepemecatl",
-    "address": "Carretera Picacho-Ajusco km 13.5, Lomas de Tepemecatl, Tlalpan, 14700, CDMX, Mexico",
-    "sports": [
-      "football"
-    ],
-    "lat": 19.2377,
-    "lng": -99.23534,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Azur+Steak+House+Carretera+Picacho-Ajusco+km+13.5%2C+Lomas+de+Tepemecatl%2C+Tlalpan%2C+14700%2C+CDMX",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "cdmx-alboa-artz-pedregal",
     "name": "Alboa Artz Pedregal",
     "city": "Mexico City",
@@ -116818,30 +114888,6 @@
     "community": false
   },
   {
-    "id": "saltillo-slw-sports-bar",
-    "name": "SLW Sports Bar",
-    "city": "Saltillo",
-    "zone": "Los González",
-    "address": "Boulevard Eulalio Gutiérrez Treviño 4393, Los González, 25204 Saltillo, Coahuila, Mexico",
-    "sports": [
-      "football",
-      "nfl"
-    ],
-    "lat": 25.4695,
-    "lng": -100.9505,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=SLW+Sports+Bar+Boulevard+Eulalio+Guti%C3%A9rrez+Trevi%C3%B1o+4393%2C+Los+Gonz%C3%A1lez%2C+25204+Saltillo%2C+Coahuila",
-    "tags": [
-      "football",
-      "nfl",
-      "sports bar"
-    ],
-    "bestFor": "football and NFL",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "saltillo-dublin-irish-pub",
     "name": "Dublín Irish Pub",
     "city": "Saltillo",
@@ -116902,28 +114948,6 @@
       "bar"
     ],
     "bestFor": "football and NFL",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "saltillo-daamburger",
-    "name": "Da'Amburger",
-    "city": "Saltillo",
-    "zone": "La Piazza",
-    "address": "Boulevard Eulalio Gutiérrez 5310, La Piazza, 25294 Saltillo, Coahuila, Mexico",
-    "sports": [
-      "football"
-    ],
-    "lat": 25.46663,
-    "lng": -100.95564,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Da%27Amburger+Boulevard+Eulalio+Guti%C3%A9rrez+5310%2C+La+Piazza%2C+25294+Saltillo%2C+Coahuila",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football",
     "source": "Overture Maps; OpenStreetMap; Match & Bars",
     "isPena": false,
     "community": false
@@ -117209,31 +115233,6 @@
       "football",
       "nfl",
       "sports bar"
-    ],
-    "bestFor": "football and NFL",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "piedras-negras-hot-rod-wings-guillen",
-    "name": "Hot Rod Wings Guillén",
-    "city": "Piedras Negras",
-    "zone": "Guillén",
-    "address": "Boulevard Armando Treviño 906, Colonia Guillén, Piedras Negras, 26080 Coahuila, Mexico",
-    "sports": [
-      "football",
-      "nfl"
-    ],
-    "lat": 28.6774,
-    "lng": -100.5645,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Hot+Rod+Wings+Guill%C3%A9n+Boulevard+Armando+Trevi%C3%B1o+906%2C+Colonia+Guill%C3%A9n%2C+Piedras+Negras%2C+26080+Coahuila",
-    "web": "https://hotrodwingsmx.com/",
-    "tags": [
-      "football",
-      "nfl",
-      "bar"
     ],
     "bestFor": "football and NFL",
     "source": "Overture Maps; OpenStreetMap; Match & Bars",
@@ -117907,30 +115906,6 @@
     "community": false
   },
   {
-    "id": "acapulco-brooklyns-sports-house-bar",
-    "name": "Brooklyn's Sports House & Bar",
-    "city": "Acapulco",
-    "zone": "Las Brisas",
-    "address": "Escénica 1A, Las Brisas, 39865 Acapulco de Juárez, Guerrero, Mexico",
-    "sports": [
-      "football",
-      "nfl"
-    ],
-    "lat": 16.8264,
-    "lng": -99.8627,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Brooklyn%27s+Sports+House+%26+Bar+Esc%C3%A9nica+1A%2C+Las+Brisas%2C+39865+Acapulco+de+Ju%C3%A1rez%2C+Guerrero",
-    "tags": [
-      "football",
-      "nfl",
-      "sports bar"
-    ],
-    "bestFor": "football and NFL",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "acapulco-tribu-sports-bar",
     "name": "Tribu Sports Bar",
     "city": "Acapulco",
@@ -118216,30 +116191,6 @@
       "football",
       "nfl",
       "bar"
-    ],
-    "bestFor": "football and NFL",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "playa-del-carmen-sport-bar-quinta",
-    "name": "Sport Bar Quinta",
-    "city": "Playa del Carmen",
-    "zone": "Gonzalo Guerrero",
-    "address": "Quinta Avenida, Gonzalo Guerrero, 77710 Playa del Carmen, Mexico",
-    "sports": [
-      "football",
-      "nfl"
-    ],
-    "lat": 20.63396,
-    "lng": -87.06689,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Sport+Bar+Quinta+Quinta+Avenida%2C+Gonzalo+Guerrero%2C+77710+Playa+del+Carmen",
-    "tags": [
-      "football",
-      "nfl",
-      "sports bar"
     ],
     "bestFor": "football and NFL",
     "source": "Overture Maps; OpenStreetMap; Match & Bars",
@@ -119248,28 +117199,6 @@
     "lat": 20.69805,
     "lng": -103.38369,
     "maps": "https://maps.google.com/?q=Mil+Amores+Sal%C3%B3n+Cantina+Av.+Pablo+Neruda+2828%2C+Providencia%2C+44630+Guadalajara%2C+Jalisco",
-    "tags": [
-      "football",
-      "bar"
-    ],
-    "bestFor": "football",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "zapopan-triple-play-cajas-de-bateo",
-    "name": "Triple Play Cajas de Bateo",
-    "city": "Zapopan",
-    "zone": "Don Bosco Vallarta",
-    "address": "Av. Ignacio L. Vallarta 4460, Don Bosco Vallarta, 45049 Zapopan, Jalisco, Mexico",
-    "sports": [
-      "football"
-    ],
-    "lat": 20.6763,
-    "lng": -103.4125,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Triple+Play+Cajas+de+Bateo+Av.+Ignacio+L.+Vallarta+4460%2C+Don+Bosco+Vallarta%2C+45049+Zapopan%2C+Jalisco",
     "tags": [
       "football",
       "bar"
@@ -121138,55 +119067,6 @@
     "community": false
   },
   {
-    "id": "cozumel-kelleys-sports-bar-grill",
-    "name": "Kelley's Sports Bar & Grill",
-    "city": "Cozumel",
-    "zone": "Centro",
-    "address": "Av. 10, entre Adolfo Rosado Salas y Calle 1 Sur, Centro, 77600 Cozumel, Quintana Roo, Mexico",
-    "sports": [
-      "football",
-      "nfl"
-    ],
-    "lat": 20.5087,
-    "lng": -86.9497,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Kelley%27s+Sports+Bar+%26+Grill+Av.+10%2C+entre+Adolfo+Rosado+Salas+y+Calle+1+Sur%2C+Centro%2C+77600+Cozumel%2C+Quintana+Roo",
-    "web": "https://cozumelradio.wixsite.com/kelleys",
-    "tags": [
-      "football",
-      "nfl",
-      "sports bar"
-    ],
-    "bestFor": "football and NFL",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
-    "id": "cozumel-the-red-zone-sports-bar",
-    "name": "The Red Zone Sports Bar",
-    "city": "Cozumel",
-    "address": "Av. 10 Norte, entre Calle 1 Sur y Adolfo Rosado Salas, 77600 Cozumel, Quintana Roo, Mexico",
-    "sports": [
-      "football",
-      "nfl"
-    ],
-    "lat": 20.5089,
-    "lng": -86.9495,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=The+Red+Zone+Sports+Bar+Av.+10+Norte%2C+entre+Calle+1+Sur+y+Adolfo+Rosado+Salas%2C+77600+Cozumel%2C+Quintana+Roo",
-    "instagram": "@redzonecozumel",
-    "tags": [
-      "football",
-      "nfl",
-      "sports bar"
-    ],
-    "bestFor": "football and NFL",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "cozumel-la-barra-sport-bar",
     "name": "La Barra Sport Bar Cozumel",
     "city": "Cozumel",
@@ -121785,30 +119665,6 @@
     "community": false
   },
   {
-    "id": "mazatlan-leyendas-sports-bar",
-    "name": "Leyendas Sports Bar",
-    "city": "Mazatlán",
-    "zone": "Ex-Laguna Las Gaviotas",
-    "address": "De Las Garzas 9, Ex-Laguna Las Gaviotas, 82110 Mazatlán, Sinaloa, Mexico",
-    "sports": [
-      "football",
-      "nfl"
-    ],
-    "lat": 23.2429,
-    "lng": -106.4512,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Leyendas+Sports+Bar+De+Las+Garzas+9%2C+Ex-Laguna+Las+Gaviotas%2C+82110+Mazatl%C3%A1n%2C+Sinaloa",
-    "tags": [
-      "football",
-      "nfl",
-      "sports bar"
-    ],
-    "bestFor": "football and NFL",
-    "source": "Overture Maps; OpenStreetMap; Match & Bars",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "nogales-toscanos-sports-bar",
     "name": "Toscanos Sports Bar",
     "city": "Nogales (Sonora)",
@@ -122040,9 +119896,8 @@
       "football",
       "nfl"
     ],
-    "lat": 23.763,
-    "lng": -99.1408,
-    "approx": true,
+    "lat": 23.75577,
+    "lng": -99.141,
     "maps": "https://maps.google.com/?q=Brooklyn+Sports+Bar+Boulevard+Tamaulipas+3252%2C+Plaza+San+Rafael%2C+Fraccionamiento+Las+Huertas%2C+87024+Ciudad+Victoria%2C+Tamaulipas",
     "tags": [
       "football",
@@ -125238,32 +123093,6 @@
     "community": false
   },
   {
-    "id": "milan-baretto-1957",
-    "name": "Baretto 1957",
-    "city": "Milan",
-    "zone": "San Siro",
-    "barrio": "San Siro",
-    "address": "Piazzale Angelo Moratti, 20151 Milano",
-    "sports": [
-      "football"
-    ],
-    "lat": 45.479485,
-    "lng": 9.1245915,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Baretto+1957+Piazzale+Angelo+Moratti%2C+20151+Milano",
-    "tags": [
-      "football",
-      "bar",
-      "pre_match_stadium"
-    ],
-    "bestFor": "pre-match drinks at San Siro",
-    "notes": "Bar with outdoor seating right outside San Siro stadium (Gate 1), a pre-match meeting point for both Inter and AC Milan fans. It gets very crowded before kick-off, and on derby days both sets of fans share the area. We have not confirmed that it shows matches on TV.",
-    "notesEs": "Bar con terraza justo delante del estadio de San Siro (puerta 1), punto de encuentro de aficionados del Inter y del AC Milan antes de los partidos. Se llena mucho en la previa y en los derbis coinciden las dos aficiones. No hemos confirmado que ponga partidos en la tele.",
-    "source": "Match & Bars; Tripadvisor; liberoguide.com",
-    "isPena": false,
-    "community": false
-  },
-  {
     "id": "milan-doppio-malto-san-siro",
     "name": "Doppio Malto Stadio San Siro",
     "city": "Milan",
@@ -125623,32 +123452,6 @@
     "notes": "Official Espanyol supporters club founded in 1983, with its own bar-restaurant.",
     "notesEs": "Peña oficial del Espanyol fundada en 1983, con bar-restaurante propio.",
     "source": "fcpe.cat; OpenStreetMap",
-    "isPena": true,
-    "team": "Espanyol",
-    "community": false
-  },
-  {
-    "id": "espanyol-sant-joan-despi",
-    "name": "Penya Blanc-Blava de Sant Joan Despí",
-    "city": "Sant Joan Despí",
-    "zone": "Baix Llobregat",
-    "address": "Carrer de Samontà, 33, 08970 Sant Joan Despí",
-    "sports": [
-      "football"
-    ],
-    "lat": 41.37471,
-    "lng": 2.06474,
-    "approx": true,
-    "maps": "https://maps.google.com/?q=Penya+Blanc-Blava+de+Sant+Joan+Desp%C3%AD+Carrer+de+Samont%C3%A0%2C+33%2C+08970+Sant+Joan+Desp%C3%AD",
-    "tags": [
-      "football",
-      "peña",
-      "fan club"
-    ],
-    "bestFor": "Espanyol matches",
-    "notes": "Official Espanyol supporters club founded in 1983, with its own premises.",
-    "notesEs": "Peña oficial del Espanyol fundada en 1983, con local propio.",
-    "source": "fcpe.cat; sjdespi.cat",
     "isPena": true,
     "team": "Espanyol",
     "community": false

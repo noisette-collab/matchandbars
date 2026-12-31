@@ -615,7 +615,7 @@ def faq_map(lang):
              " El resto sale en gris: es posible que lo pongan, pero aún no lo han confirmado, así que pregúntales antes de ir."),
             ("¿De dónde salen las direcciones?",
              "De fuentes públicas: las webs y redes de las propias peñas, guías de bares deportivos y los bares que confirman sus datos con nosotros."
-             " El pin se coloca con la dirección completa; cuando solo se conoce la calle, la ficha indica «ubicación aproximada»."),
+             " El pin se coloca en el edificio del local; si no podemos confirmar el punto, el local no sale en el mapa."),
             ("¿Cómo puede un bar aparecer o confirmar sus partidos?",
              "Desde la página Para bares (/es/for-bars), sin cuenta: nombre del local, WhatsApp o email y, si quieres, los partidos que pones."
              " Cada ficha tiene también el enlace «¿Gestionas este local? Confirma tus partidos». Una vez confirmado, el local sale en verde en esos partidos."
@@ -629,7 +629,7 @@ def faq_map(lang):
          " it may show the match but has not confirmed it yet, so ask before you go."),
         ("Where do the addresses come from?",
          "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm"
-         " their details with us. Pins are placed from the full street address; when only the street is known, the card says \"approximate location\"."),
+         " their details with us. Pins are placed on the venue's own building; a venue whose spot we cannot confirm is left off the map."),
         ("How can a bar get listed or confirm its matches?",
          "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows."
          " Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches."
@@ -1218,7 +1218,7 @@ def write_llms(bars, team_city, figures):
         "- When a match is selected, confirmed venues turn green: the supporters clubs of both teams (always, announced or not),"
         " the bars that announced the match or confirmed it on Match & Bars, and the weekly confirmations checked by Match & Bars."
         " Every other venue turns grey: possible but not confirmed yet, so ask before you go.",
-        "- Pins are placed from the full street address; when only the street is known, the card says \"approximate location\".",
+        "- Pins are placed on the venue's own building; a venue whose spot cannot be confirmed is left off the map.",
         f"- Bars confirm their venue and the matches they show at {SITE}/for-bars, with no account.",
         "",
         "## City guides",
