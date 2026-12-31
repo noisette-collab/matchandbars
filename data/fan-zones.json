@@ -194,5 +194,20 @@
     "notes": "Benfica fans meet in the fan zone and at the food trucks outside the stadium.",
     "notesEs": "La afición del Benfica se reúne en la fan zone y en las food trucks del exterior del estadio.",
     "source": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/televisores-e-mais-roulottes-dentro-do-recinto-benfica-prepara-enchente-na-fan-zone"
+  },
+  {
+    "id": "anfield-road",
+    "teams": [
+      "Liverpool"
+    ],
+    "city": "Liverpool",
+    "lat": 53.4325,
+    "lng": -2.9636,
+    "radius": 200,
+    "name": "Anfield Road",
+    "nameEs": "Anfield Road",
+    "notes": "Liverpool fans gather before kick-off at the bars on this road next to the stadium, such as Hotel Anfield (no. 23), with live music and street food, and Taggy's next door (no. 21).",
+    "notesEs": "La afición del Liverpool se reúne antes del partido en los bares de esta calle junto al estadio, como el Hotel Anfield (n.º 23), con música en directo y street food, y Taggy's, al lado (n.º 21).",
+    "source": "https://hotelanfield.com"
   }
 ]
