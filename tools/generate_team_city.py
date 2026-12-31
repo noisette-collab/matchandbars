@@ -27,12 +27,17 @@ from club_terms import club_word
 
 ROOT = Path(__file__).resolve().parent.parent
 MIN_CLUBS = 1
-MIN_INDEX_CLUBS = 2
+MIN_INDEX_CLUBS = 3  # with 2, 22 more pages per language and Google had not shown any (Search Console, Dec 2026)
 MIN_CITY_BARS = 10
 CREATE_NOINDEX = False
 # Exceptions to the rule above, decided with Search Console data (28 days to 22 Dec 2026). Review them with new data.
 FORCE_NOINDEX = {"realmadrid-in-new-york"}   # 1 impression at position 50, no clicks (asked by Alvar)
-FORCE_INDEX = {"arsenal-in-barcelona"}       # one club only, but already shown by Google at position 14.5
+FORCE_INDEX = {
+    "arsenal-in-barcelona",    # one club only, but already shown by Google at position 14.5; arsenalspain.es links to it
+    "barca-in-madrid",         # shown by Google (4 impressions)
+    "arsenal-in-houston",      # Houston Gooners are asked to link to it
+    "arsenal-in-los-angeles",  # people search for "arsenal bar los angeles"
+}
 
 
 def venue_key(b):
