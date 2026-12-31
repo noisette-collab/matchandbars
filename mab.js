@@ -120,7 +120,7 @@
     "River Plate": "river", "Liverpool": "liverpool", "Manchester United": "manutd", "Bayern": "bayern",
     "Arsenal": "arsenal", "Everton": "everton", "Manchester City": "manchester-city",
     "Chelsea": "chelsea", "Tottenham": "tottenham", "Leeds United": "leeds", "San Francisco 49ers": "49ers",
-    "Newcastle": "newcastle", "Benfica": "benfica", "Porto": "fc-porto", "Sporting CP": "sporting-cp"
+    "Newcastle": "newcastle", "Benfica": "benfica", "Porto": "fc-porto"
   };
 
   function esc(s) {

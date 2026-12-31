@@ -55,7 +55,7 @@ TEAMS = {
     "Manchester City": ("manchester-city", "Manchester City"), "Chelsea": ("chelsea", "Chelsea"),
     "Tottenham": ("tottenham", "Tottenham"), "Leeds United": ("leeds", "Leeds United"),
     "Newcastle": ("newcastle", "Newcastle United"), "Benfica": ("benfica", "SL Benfica"),
-    "Porto": ("fc-porto", "FC Porto"), "Sporting CP": ("sporting-cp", "Sporting CP"), "San Francisco 49ers": ("49ers", "San Francisco 49ers"),
+    "Porto": ("fc-porto", "FC Porto"), "San Francisco 49ers": ("49ers", "San Francisco 49ers"),
 }
 
 # Team pages whose file differs from the {prefix}-in-{city} prefix above (none at the moment)
