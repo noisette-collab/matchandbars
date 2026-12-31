@@ -111800,7 +111800,39 @@
     "source": "theorychicago.com",
     "isPena": false,
     "community": false,
-    "confirmedMatches": ["2026-12-31|Utah Utes|Miami Hurricanes", "2027-01-01|Notre Dame Fighting Irish|Iowa Hawkeyes", "2027-01-01|Georgia Bulldogs|BYU Cougars", "2027-01-02|Wake Forest Demon Deacons|Texas Longhorns"]
+    "confirmedMatches": ["2026-12-31|Utah Utes|Miami Hurricanes", "2027-01-01|Notre Dame Fighting Irish|Iowa Hawkeyes", "2027-01-01|Georgia Bulldogs|BYU Cougars", "2027-01-02|Wake Forest Demon Deacons|Texas Longhorns", "2027-01-02|Monza|AC Milan"]
+  },
+  {
+    "id": "acmilan-chicago-theory",
+    "name": "Milan Club Chicago (Theory)",
+    "venue": "chicago-theory",
+    "venueName": "Theory",
+    "city": "Chicago",
+    "zone": "River North",
+    "address": "9 W Hubbard St, Chicago, IL 60654",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.88991,
+    "lng": -87.62852,
+    "maps": "https://maps.google.com/?q=Theory+9+W+Hubbard+St%2C+Chicago%2C+IL+60654",
+    "instagram": "@acmilanchicago",
+    "tags": [
+      "football",
+      "ac milan",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "AC Milan matches",
+    "notes": "Milan Club Chicago, AC Milan supporters club founded in 2019. They meet at Theory, in River North, to watch the matches.",
+    "notesEs": "Milan Club Chicago, peña del AC Milan fundada en 2019. Se reúnen en Theory, en River North, para ver los partidos.",
+    "source": "Instagram @acmilanchicago",
+    "isPena": true,
+    "team": "AC Milan",
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-02|Monza|AC Milan"
+    ]
   },
   {
     "id": "seattle-toms-watch-bar-seattle-center",
