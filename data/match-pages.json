@@ -605,6 +605,22 @@
     "date": "2027-01-01",
     "time": "01:15",
     "competition": "NFL",
+    "city": "Mexico City",
+    "page": "cincinnati-bengals-vs-baltimore-ravens-in-mexico-city.html",
+    "venues": 12,
+    "confirmed": 11
+  },
+  {
+    "match": "2027-01-01|Cincinnati Bengals|Baltimore Ravens",
+    "home": "Cincinnati Bengals",
+    "away": "Baltimore Ravens",
+    "teams": [
+      "Cincinnati Bengals",
+      "Baltimore Ravens"
+    ],
+    "date": "2027-01-01",
+    "time": "01:15",
+    "competition": "NFL",
     "city": "Los Angeles",
     "page": "cincinnati-bengals-vs-baltimore-ravens-in-los-angeles.html",
     "venues": 5,
@@ -639,8 +655,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "leeds-vs-everton-in-london.html",
-    "venues": 14,
-    "confirmed": 13
+    "venues": 15,
+    "confirmed": 14
   },
   {
     "match": "2027-01-01|Leeds|Everton",
@@ -719,8 +735,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "brighton-vs-manchester-united-in-london.html",
-    "venues": 16,
-    "confirmed": 16
+    "venues": 17,
+    "confirmed": 17
   },
   {
     "match": "2027-01-02|Brighton|Manchester United",
@@ -963,6 +979,22 @@
     "confirmed": 1
   },
   {
+    "match": "2027-01-02|Saracens|Bath",
+    "home": "Saracens",
+    "away": "Bath",
+    "teams": [
+      "Saracens",
+      "Bath"
+    ],
+    "date": "2027-01-02",
+    "time": "15:05",
+    "competition": "Gallagher Premiership",
+    "city": "London",
+    "page": "saracens-vs-bath-in-london.html",
+    "venues": 5,
+    "confirmed": 5
+  },
+  {
     "match": "2027-01-02|Brest|Marseille",
     "home": "Brest",
     "away": "Marseille",
@@ -991,8 +1023,8 @@
     "competition": "Premier League",
     "city": "London",
     "page": "bournemouth-vs-aston-villa-in-london.html",
-    "venues": 6,
-    "confirmed": 6
+    "venues": 7,
+    "confirmed": 7
   },
   {
     "match": "2027-01-02|Bournemouth|Aston Villa",
@@ -1009,6 +1041,22 @@
     "page": "bournemouth-vs-aston-villa-in-barcelona.html",
     "venues": 5,
     "confirmed": 5
+  },
+  {
+    "match": "2027-01-02|Monza|AC Milan",
+    "home": "Monza",
+    "away": "AC Milan",
+    "teams": [
+      "Monza",
+      "AC Milan"
+    ],
+    "date": "2027-01-02",
+    "time": "19:45",
+    "competition": "Serie A",
+    "city": "Mexico City",
+    "page": "monza-vs-ac-milan-in-mexico-city.html",
+    "venues": 11,
+    "confirmed": 11
   },
   {
     "match": "2027-01-02|Monza|AC Milan",
@@ -1041,6 +1089,22 @@
     "page": "espanyol-vs-barcelona-in-barcelona.html",
     "venues": 19,
     "confirmed": 6
+  },
+  {
+    "match": "2027-01-02|Espanyol|Barcelona",
+    "home": "Espanyol",
+    "away": "Barcelona",
+    "teams": [
+      "Espanyol",
+      "Barcelona"
+    ],
+    "date": "2027-01-02",
+    "time": "20:00",
+    "competition": "La Liga",
+    "city": "Mexico City",
+    "page": "espanyol-vs-barcelona-in-mexico-city.html",
+    "venues": 11,
+    "confirmed": 11
   },
   {
     "match": "2027-01-02|Espanyol|Barcelona",
@@ -1091,6 +1155,38 @@
     "confirmed": 3
   },
   {
+    "match": "2027-01-02|Jacksonville Jaguars|Washington Commanders",
+    "home": "Jacksonville Jaguars",
+    "away": "Washington Commanders",
+    "teams": [
+      "Jacksonville Jaguars",
+      "Washington Commanders"
+    ],
+    "date": "2027-01-02",
+    "time": "21:30",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "jacksonville-jaguars-vs-washington-commanders-in-mexico-city.html",
+    "venues": 11,
+    "confirmed": 11
+  },
+  {
+    "match": "2027-01-03|Los Angeles Chargers|Kansas City Chiefs",
+    "home": "Los Angeles Chargers",
+    "away": "Kansas City Chiefs",
+    "teams": [
+      "Los Angeles Chargers",
+      "Kansas City Chiefs"
+    ],
+    "date": "2027-01-03",
+    "time": "01:00",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "los-angeles-chargers-vs-kansas-city-chiefs-in-mexico-city.html",
+    "venues": 11,
+    "confirmed": 11
+  },
+  {
     "match": "2027-01-03|Chelsea|Newcastle",
     "home": "Chelsea",
     "away": "Newcastle",
@@ -1105,6 +1201,22 @@
     "page": "chelsea-vs-newcastle-in-barcelona.html",
     "venues": 6,
     "confirmed": 5
+  },
+  {
+    "match": "2027-01-03|Chelsea|Newcastle",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "teams": [
+      "Chelsea",
+      "Newcastle"
+    ],
+    "date": "2027-01-03",
+    "time": "14:00",
+    "competition": "Premier League",
+    "city": "London",
+    "page": "chelsea-vs-newcastle-in-london.html",
+    "venues": 5,
+    "confirmed": 4
   },
   {
     "match": "2027-01-03|Real Madrid|Getafe",
@@ -1181,6 +1293,22 @@
     "date": "2027-01-03",
     "time": "16:30",
     "competition": "Premier League",
+    "city": "London",
+    "page": "manchester-city-vs-tottenham-in-london.html",
+    "venues": 5,
+    "confirmed": 4
+  },
+  {
+    "match": "2027-01-03|Manchester City|Tottenham",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "teams": [
+      "Manchester City",
+      "Tottenham"
+    ],
+    "date": "2027-01-03",
+    "time": "16:30",
+    "competition": "Premier League",
     "city": "Los Angeles",
     "page": "manchester-city-vs-tottenham-in-los-angeles.html",
     "venues": 5,
@@ -1201,6 +1329,54 @@
     "page": "manchester-city-vs-tottenham-in-paris.html",
     "venues": 5,
     "confirmed": 4
+  },
+  {
+    "match": "2027-01-03|Miami Dolphins|Buffalo Bills",
+    "home": "Miami Dolphins",
+    "away": "Buffalo Bills",
+    "teams": [
+      "Miami Dolphins",
+      "Buffalo Bills"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "miami-dolphins-vs-buffalo-bills-in-mexico-city.html",
+    "venues": 13,
+    "confirmed": 12
+  },
+  {
+    "match": "2027-01-03|Dallas Cowboys|New York Giants",
+    "home": "Dallas Cowboys",
+    "away": "New York Giants",
+    "teams": [
+      "Dallas Cowboys",
+      "New York Giants"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "dallas-cowboys-vs-new-york-giants-in-mexico-city.html",
+    "venues": 12,
+    "confirmed": 12
+  },
+  {
+    "match": "2027-01-03|Tennessee Titans|Pittsburgh Steelers",
+    "home": "Tennessee Titans",
+    "away": "Pittsburgh Steelers",
+    "teams": [
+      "Tennessee Titans",
+      "Pittsburgh Steelers"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "tennessee-titans-vs-pittsburgh-steelers-in-mexico-city.html",
+    "venues": 12,
+    "confirmed": 11
   },
   {
     "match": "2027-01-03|Dallas Cowboys|New York Giants",
@@ -1251,6 +1427,22 @@
     "confirmed": 4
   },
   {
+    "match": "2027-01-03|Bologna|Juventus",
+    "home": "Bologna",
+    "away": "Juventus",
+    "teams": [
+      "Bologna",
+      "Juventus"
+    ],
+    "date": "2027-01-03",
+    "time": "19:45",
+    "competition": "Serie A",
+    "city": "Mexico City",
+    "page": "bologna-vs-juventus-in-mexico-city.html",
+    "venues": 11,
+    "confirmed": 11
+  },
+  {
     "match": "2027-01-03|Lens|Paris Saint-Germain",
     "home": "Lens",
     "away": "Paris Saint-Germain",
@@ -1277,9 +1469,41 @@
     "date": "2027-01-03",
     "time": "21:25",
     "competition": "NFL",
+    "city": "Mexico City",
+    "page": "san-francisco-49ers-vs-philadelphia-eagles-in-mexico-city.html",
+    "venues": 13,
+    "confirmed": 11
+  },
+  {
+    "match": "2027-01-03|San Francisco 49ers|Philadelphia Eagles",
+    "home": "San Francisco 49ers",
+    "away": "Philadelphia Eagles",
+    "teams": [
+      "San Francisco 49ers",
+      "Philadelphia Eagles"
+    ],
+    "date": "2027-01-03",
+    "time": "21:25",
+    "competition": "NFL",
     "city": "Los Angeles",
     "page": "san-francisco-49ers-vs-philadelphia-eagles-in-los-angeles.html",
     "venues": 6,
     "confirmed": 5
+  },
+  {
+    "match": "2027-01-04|New England Patriots|Denver Broncos",
+    "home": "New England Patriots",
+    "away": "Denver Broncos",
+    "teams": [
+      "New England Patriots",
+      "Denver Broncos"
+    ],
+    "date": "2027-01-04",
+    "time": "01:20",
+    "competition": "NFL",
+    "city": "Mexico City",
+    "page": "new-england-patriots-vs-denver-broncos-in-mexico-city.html",
+    "venues": 15,
+    "confirmed": 12
   }
 ]
