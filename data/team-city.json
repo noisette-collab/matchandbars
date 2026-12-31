@@ -9,7 +9,7 @@
     "team": "Barcelona",
     "city": "Barcelona",
     "page": "barca-in-barcelona.html",
-    "clubs": 10
+    "clubs": 9
   },
   {
     "team": "Atlético Madrid",
@@ -36,12 +36,6 @@
     "clubs": 5
   },
   {
-    "team": "Everton",
-    "city": "Liverpool",
-    "page": "everton-in-liverpool.html",
-    "clubs": 5
-  },
-  {
     "team": "Liverpool",
     "city": "Liverpool",
     "page": "liverpool-in-liverpool.html",
@@ -51,6 +45,12 @@
     "team": "Barcelona",
     "city": "London",
     "page": "barca-in-london.html",
+    "clubs": 4
+  },
+  {
+    "team": "Everton",
+    "city": "Liverpool",
+    "page": "everton-in-liverpool.html",
     "clubs": 4
   },
   {
