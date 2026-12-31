@@ -37,7 +37,8 @@ TEAM_PAGES = {
     "Boca Juniors": "boca.html", "River Plate": "river.html", "Liverpool": "liverpool.html",
     "Manchester United": "manutd.html", "Bayern": "bayern.html", "Arsenal": "arsenal.html",
     "Everton": "everton.html", "Manchester City": "manchester-city.html",
-    "Chelsea": "chelsea.html", "Tottenham": "tottenham.html", "Leeds United": "leeds.html", "Newcastle": "newcastle.html", "San Francisco 49ers": "49ers.html",
+    "Chelsea": "chelsea.html", "Tottenham": "tottenham.html", "Leeds United": "leeds.html", "Newcastle": "newcastle.html", "Benfica": "benfica.html",
+    "Porto": "fc-porto.html", "Sporting CP": "sporting-cp.html", "San Francisco 49ers": "49ers.html",
 }
 
 # Other bars listed on a team-in-city page (the rest are on the city page)
@@ -79,6 +80,7 @@ TEAM_LEAGUE = {
                 "Manchester United": "Manchester United", "Chelsea": "Chelsea", "Tottenham": "Tottenham", "Leeds United": "Leeds United",
                 "Newcastle": "Newcastle United"},
     "bundesliga": {"Bayern": "Bayern"},
+    "portugal": {"Benfica": "Benfica", "Porto": "FC Porto", "Sporting CP": "Sporting CP"},
     "argentina": {"Boca Juniors": "Boca Juniors", "River Plate": "River Plate"},
     "nfl": {"San Francisco 49ers": "San Francisco 49ers"},
 }
@@ -87,6 +89,7 @@ LEAGUE_NAMES = {
     "laliga": {"en": "La Liga", "es": "La Liga"},
     "premier": {"en": "Premier League", "es": "Premier League"},
     "bundesliga": {"en": "Bundesliga", "es": "Bundesliga"},
+    "portugal": {"en": "Portuguese league", "es": "Liga portuguesa"},
     "argentina": {"en": "Argentine league", "es": "Liga argentina"},
     "nfl": {"en": "NFL", "es": "NFL"},
 }
@@ -664,7 +667,8 @@ def answer_city(city, venues, lang):
 
 
 def article(word):
-    return "an" if word[:1].lower() in "aeiou" else "a"
+    # "FC" and "SL" are read letter by letter: "an FC Porto match"
+    return "an" if word[:1].lower() in "aeiou" or word[:3] in ("FC ", "SL ") else "a"
 
 
 def answer_team(team, label, venues, lang):
@@ -751,12 +755,12 @@ MONTHS = {"en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", 
 DAYS = {"en": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "es": ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]}
 STATS_TX = {
     "en": {"all": "Match &amp; Bars in figures", "city": "Match &amp; Bars in {city}", "team": "{label} on Match &amp; Bars",
-           "data": "data of {date}", "venues": "venues", "cities": "cities", "countries": "countries", "clubs": "supporters clubs",
+           "data": "data of {date}", "venues": "venues", "cities": "cities", "countries": "countries", "country": "country", "clubs": "supporters clubs",
            "round": "This week ({range})", "nomatch": "no matches left in our calendar",
            "green": "{n} venue{s} confirmed in green for {of}", "ofOne": "its one remaining match", "ofMany": "at least one of its {m} remaining matches",
            "teamOff": "{label} has no match left in our calendar"},
     "es": {"all": "Match &amp; Bars en cifras", "city": "Match &amp; Bars en {city}", "team": "El {label} en Match &amp; Bars",
-           "data": "datos del {date}", "venues": "locales", "cities": "ciudades", "countries": "países", "clubs": "peñas",
+           "data": "datos del {date}", "venues": "locales", "cities": "ciudades", "countries": "países", "country": "país", "clubs": "peñas",
            "round": "Esta semana ({range})", "nomatch": "no quedan partidos en nuestro calendario",
            "green": "{n} local{es} confirmado{s} en verde para {of}", "ofOne": "el único partido por jugar", "ofMany": "al menos uno de sus {m} partidos por jugar",
            "teamOff": "el {label} no tiene partidos por jugar en nuestro calendario"},
@@ -819,7 +823,7 @@ def coverage(records, fixtures, lang, kind="all", city="", label="", team=""):
     if kind != "city":
         items.append(f"{fmt_n(n_cities, lang)} {t['cities']}")
     if n_countries and kind != "city":
-        items.append(f"{fmt_n(n_countries, lang)} {t['countries']}")
+        items.append(f"{fmt_n(n_countries, lang)} {t['country'] if n_countries == 1 else t['countries']}")
     if kind != "team":
         items.append(f"{fmt_n(n_clubs, lang)} {t['clubs']}")
     if not matches:

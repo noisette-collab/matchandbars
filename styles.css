@@ -49,6 +49,7 @@ a { color: inherit; }
 .city-pick:has([value="laliga"]:checked) .cont:not([data-cont="laliga"]),
 .city-pick:has([value="premier"]:checked) .cont:not([data-cont="premier"]),
 .city-pick:has([value="bundesliga"]:checked) .cont:not([data-cont="bundesliga"]),
+.city-pick:has([value="portugal"]:checked) .cont:not([data-cont="portugal"]),
 .city-pick:has([value="argentina"]:checked) .cont:not([data-cont="argentina"]),
 .city-pick:has([value="nfl"]:checked) .cont:not([data-cont="nfl"]) { display: none; }
 .cont-name { margin: 0 0 8px; color: var(--muted); font-size: .85rem; font-weight: 600; }
