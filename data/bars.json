@@ -22378,6 +22378,8 @@
   {
     "id": "spurs-boston-longcross-medford",
     "name": "Boston Spurs (LongCross Bar + Kitchen)",
+    "venue": "medford-longcross-bar-kitchen",
+    "venueName": "LongCross Bar + Kitchen",
     "city": "Boston",
     "zone": "Medford",
     "address": "LongCross Bar + Kitchen, 501 Fellsway, Medford, MA 02155",
@@ -22395,15 +22397,43 @@
       "tottenham"
     ],
     "bestFor": "Tottenham Hotspur matches",
-    "notes": "Boston Spurs (est. 2006), Tottenham Hotspur supporters club in Boston. Watch party at LongCross Bar + Kitchen in Medford for Liverpool vs Spurs on Sat 19 Dec 2026: doors 10:00 AM, kick-off 12:30 PM.",
-    "notesEs": "Boston Spurs (fundada en 2006), peña del Tottenham Hotspur en Boston. Quedada en LongCross Bar + Kitchen, en Medford, para el Liverpool - Tottenham del sábado 19 de diciembre de 2026: abre a las 10:00 y el partido empieza a las 12:30.",
+    "notes": "Boston Spurs (est. 2006), Tottenham Hotspur supporters club in Boston. They meet at LongCross Bar + Kitchen in Medford. Next watch party: Manchester City vs Spurs on Sun 3 Jan 2027, doors 10:00 AM, kick-off 11:30 AM.",
+    "notesEs": "Boston Spurs (fundada en 2006), peña del Tottenham Hotspur en Boston. Se reúnen en LongCross Bar + Kitchen, en Medford. Próxima quedada: Manchester City - Tottenham del domingo 3 de enero de 2027; abre a las 10:00 y el partido empieza a las 11:30.",
     "source": "Instagram flyer (@thfcboston); OpenStreetMap",
     "isPena": true,
     "team": "Tottenham",
     "community": true,
     "confirmedMatches": [
-      "2026-12-19|Liverpool|Tottenham"
+      "2026-12-19|Liverpool|Tottenham",
+      "2027-01-03|Manchester City|Tottenham"
     ]
+  },
+  {
+    "id": "medford-longcross-bar-kitchen",
+    "name": "LongCross Bar + Kitchen",
+    "venue": "medford-longcross-bar-kitchen",
+    "venueName": "LongCross Bar + Kitchen",
+    "city": "Boston",
+    "zone": "Medford",
+    "address": "LongCross Bar + Kitchen, 501 Fellsway, Medford, MA 02155",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.4035099,
+    "lng": -71.0816067,
+    "maps": "https://maps.google.com/?q=LongCross+Bar+Kitchen+501+Fellsway+Medford+MA",
+    "web": "https://longcrossbar.com",
+    "instagram": "@longcrossbar",
+    "tags": [
+      "football",
+      "bar"
+    ],
+    "bestFor": "Tottenham Hotspur matches",
+    "notes": "Bar and restaurant in Station Landing, Medford, with craft beer, cocktails, indoor and outdoor seating and weekend brunch. Home of Boston Spurs.",
+    "notesEs": "Bar restaurante en Station Landing (Medford), con cerveza artesana, cócteles, mesas dentro y fuera y brunch los fines de semana. Sede de los Boston Spurs.",
+    "source": "Instagram @longcrossbar; Premier League USA bar finder; meetboston.com",
+    "isPena": false,
+    "community": false
   },
   {
     "id": "arsenal-baghdad-cafe-ajwaa-mariam",
