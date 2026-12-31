@@ -78532,6 +78532,424 @@
     "confirmedMatches": ["2026-12-30|Manchester United|Sunderland"]
   },
   {
+    "id": "philadelphia-misconduct-tavern-logan-square",
+    "name": "Misconduct Tavern (Logan Square)",
+    "venue": "philadelphia-misconduct-tavern-logan-square",
+    "venueName": "Misconduct Tavern (Logan Square)",
+    "city": "Philadelphia",
+    "zone": "Logan Square",
+    "address": "1801 John F. Kennedy Blvd, Philadelphia, PA 19103",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.9544507,
+    "lng": -75.1699232,
+    "maps": "https://maps.google.com/?q=Misconduct+Tavern+1801+John+F.+Kennedy+Blvd,+Philadelphia,+PA+19103",
+    "web": "https://misconducttavern.com/logan-square/",
+    "phone": "+1 267-928-4297",
+    "instagram": "@misconductphl",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Tavern near City Hall, headquarters pub of Arsenal Philadelphia, Arsenal supporters club.",
+    "notesEs": "Taberna cerca del ayuntamiento, sede principal de Arsenal Philadelphia, peña del Arsenal.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); misconducttavern.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-02|Arsenal|Ipswich"
+    ]
+  },
+  {
+    "id": "arsenal-philadelphia-misconduct-tavern-logan-square",
+    "name": "Arsenal Philadelphia (Misconduct Tavern, Logan Square)",
+    "venue": "philadelphia-misconduct-tavern-logan-square",
+    "venueName": "Misconduct Tavern (Logan Square)",
+    "city": "Philadelphia",
+    "zone": "Logan Square",
+    "address": "1801 John F. Kennedy Blvd, Philadelphia, PA 19103",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.9544507,
+    "lng": -75.1699232,
+    "maps": "https://maps.google.com/?q=Misconduct+Tavern+1801+John+F.+Kennedy+Blvd,+Philadelphia,+PA+19103",
+    "web": "https://arsphl.com/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Philadelphia, official Arsenal supporters club. They watch the matches at Misconduct Tavern, Logan Square.",
+    "notesEs": "Arsenal Philadelphia, peña oficial del Arsenal. Ven los partidos en el Misconduct Tavern, Logan Square.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); arsenal.com (supporters clubs, North America)",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-02|Arsenal|Ipswich"
+    ]
+  },
+  {
+    "id": "philadelphia-misconduct-tavern-rittenhouse",
+    "name": "Misconduct Tavern (Rittenhouse)",
+    "venue": "philadelphia-misconduct-tavern-rittenhouse",
+    "venueName": "Misconduct Tavern (Rittenhouse)",
+    "city": "Philadelphia",
+    "zone": "Rittenhouse",
+    "address": "1511 Locust St, Philadelphia, PA 19102",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.9485895,
+    "lng": -75.1666436,
+    "maps": "https://maps.google.com/?q=Misconduct+Tavern+1511+Locust+St,+Philadelphia,+PA+19102",
+    "web": "https://misconducttavern.com/rittenhouse/",
+    "phone": "+1 215-732-5797",
+    "instagram": "@misconductphl",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Tavern in Center City, one of the two city pubs of Arsenal Philadelphia, Arsenal supporters club.",
+    "notesEs": "Taberna del centro, uno de los dos pubs de Arsenal Philadelphia, peña del Arsenal, en la ciudad.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); misconducttavern.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-02|Arsenal|Ipswich"
+    ]
+  },
+  {
+    "id": "arsenal-philadelphia-misconduct-tavern-rittenhouse",
+    "name": "Arsenal Philadelphia (Misconduct Tavern, Rittenhouse)",
+    "venue": "philadelphia-misconduct-tavern-rittenhouse",
+    "venueName": "Misconduct Tavern (Rittenhouse)",
+    "city": "Philadelphia",
+    "zone": "Rittenhouse",
+    "address": "1511 Locust St, Philadelphia, PA 19102",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.9485895,
+    "lng": -75.1666436,
+    "maps": "https://maps.google.com/?q=Misconduct+Tavern+1511+Locust+St,+Philadelphia,+PA+19102",
+    "web": "https://arsphl.com/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Arsenal Philadelphia, official Arsenal supporters club. They watch the matches at Misconduct Tavern, Rittenhouse.",
+    "notesEs": "Arsenal Philadelphia, peña oficial del Arsenal. Ven los partidos en el Misconduct Tavern, Rittenhouse.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); arsenal.com (supporters clubs, North America)",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-02|Arsenal|Ipswich"
+    ]
+  },
+  {
+    "id": "drexel-hill-artillery-brewing",
+    "name": "Artillery Brewing (Drexel Hill)",
+    "venue": "drexel-hill-artillery-brewing",
+    "venueName": "Artillery Brewing (Drexel Hill)",
+    "city": "Drexel Hill",
+    "zone": "Delaware County",
+    "address": "4221 Ferne Blvd, Drexel Hill, PA 19026",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.9484617,
+    "lng": -75.3068221,
+    "maps": "https://maps.google.com/?q=Artillery+Brewing+4221+Ferne+Blvd,+Drexel+Hill,+PA+19026",
+    "web": "https://artillerybrewing.com/drexel-hill/",
+    "phone": "+1 610-626-2937",
+    "instagram": "@artillerybrewing",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Craft brewery restaurant in Drexel Hill, home of the Delco Gooners, Arsenal supporters club.",
+    "notesEs": "Restaurante de una cervecera artesana en Drexel Hill, sede de los Delco Gooners, peña del Arsenal.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); artillerybrewing.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "arsenal-drexel-hill-artillery-brewing",
+    "name": "Delco Gooners (Artillery Brewing, Drexel Hill)",
+    "venue": "drexel-hill-artillery-brewing",
+    "venueName": "Artillery Brewing (Drexel Hill)",
+    "city": "Drexel Hill",
+    "zone": "Delaware County",
+    "address": "4221 Ferne Blvd, Drexel Hill, PA 19026",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.9484617,
+    "lng": -75.3068221,
+    "maps": "https://maps.google.com/?q=Artillery+Brewing+4221+Ferne+Blvd,+Drexel+Hill,+PA+19026",
+    "web": "https://arsphl.com/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Delco Gooners, a chapter of the Arsenal Philadelphia supporters club. They watch the matches at Artillery Brewing, Drexel Hill.",
+    "notesEs": "Delco Gooners, sección de Arsenal Philadelphia, peña oficial del Arsenal. Ven los partidos en el Artillery Brewing, Drexel Hill.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); arsenal.com (supporters clubs, North America)",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
+  },
+  {
+    "id": "west-chester-artillery-brewing",
+    "name": "Artillery Brewing (West Chester)",
+    "venue": "west-chester-artillery-brewing",
+    "venueName": "Artillery Brewing (West Chester)",
+    "city": "West Chester",
+    "zone": "Downtown",
+    "address": "333 Granite Alley, West Chester, PA 19380",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.9586701,
+    "lng": -75.6106121,
+    "maps": "https://maps.google.com/?q=Artillery+Brewing+333+Granite+Alley,+West+Chester,+PA+19380",
+    "web": "https://artillerybrewing.com/west-chester/",
+    "phone": "+1 484-999-5976",
+    "instagram": "@artillerybrewing",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Artillery Brewing's brewhouse and taproom in West Chester, home of the Brandywine Gooners, Arsenal supporters club. Check its opening hours before you go.",
+    "notesEs": "Fábrica y bar de la cervecera Artillery Brewing en West Chester, sede de los Brandywine Gooners, peña del Arsenal. Consulta el horario antes de ir.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); artillerybrewing.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "arsenal-west-chester-artillery-brewing",
+    "name": "Brandywine Gooners (Artillery Brewing, West Chester)",
+    "venue": "west-chester-artillery-brewing",
+    "venueName": "Artillery Brewing (West Chester)",
+    "city": "West Chester",
+    "zone": "Downtown",
+    "address": "333 Granite Alley, West Chester, PA 19380",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.9586701,
+    "lng": -75.6106121,
+    "maps": "https://maps.google.com/?q=Artillery+Brewing+333+Granite+Alley,+West+Chester,+PA+19380",
+    "web": "https://arsphl.com/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Brandywine Gooners, a chapter of the Arsenal Philadelphia supporters club. They watch the matches at Artillery Brewing, West Chester.",
+    "notesEs": "Brandywine Gooners, sección de Arsenal Philadelphia, peña oficial del Arsenal. Ven los partidos en el Artillery Brewing, West Chester.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); arsenal.com (supporters clubs, North America)",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false
+  },
+  {
+    "id": "reading-pennsylvania-trooper-thorns",
+    "name": "Trooper Thorn's Irish Beef House",
+    "venue": "reading-pennsylvania-trooper-thorns",
+    "venueName": "Trooper Thorn's Irish Beef House",
+    "city": "Reading (Pennsylvania)",
+    "zone": "Reading",
+    "address": "451 Morgantown Rd, Reading, PA 19611",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.3171784,
+    "lng": -75.9250709,
+    "maps": "https://maps.google.com/?q=Trooper+Thorn%27s+Irish+Beef+House+451+Morgantown+Rd,+Reading,+PA+19611",
+    "web": "https://trooperthorns.com/",
+    "phone": "+1 610-685-4944",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Irish pub in Reading, Pennsylvania, home of the Reading Gooners, Arsenal supporters club.",
+    "notesEs": "Pub irlandés de Reading (Pensilvania), sede de los Reading Gooners, peña del Arsenal.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); trooperthorns.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-02|Arsenal|Ipswich"
+    ]
+  },
+  {
+    "id": "arsenal-reading-pennsylvania-trooper-thorns",
+    "name": "Reading Gooners (Trooper Thorn's Irish Beef House)",
+    "venue": "reading-pennsylvania-trooper-thorns",
+    "venueName": "Trooper Thorn's Irish Beef House",
+    "city": "Reading (Pennsylvania)",
+    "zone": "Reading",
+    "address": "451 Morgantown Rd, Reading, PA 19611",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.3171784,
+    "lng": -75.9250709,
+    "maps": "https://maps.google.com/?q=Trooper+Thorn%27s+Irish+Beef+House+451+Morgantown+Rd,+Reading,+PA+19611",
+    "web": "https://arsphl.com/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Reading Gooners, a chapter of the Arsenal Philadelphia supporters club. They watch the matches at Trooper Thorn's Irish Beef House.",
+    "notesEs": "Reading Gooners, sección de Arsenal Philadelphia, peña oficial del Arsenal. Ven los partidos en el Trooper Thorn's Irish Beef House.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); arsenal.com (supporters clubs, North America)",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-02|Arsenal|Ipswich"
+    ]
+  },
+  {
+    "id": "bethlehem-pennsylvania-fa-grog-house",
+    "name": "F&A Grog House",
+    "venue": "bethlehem-pennsylvania-fa-grog-house",
+    "venueName": "F&A Grog House",
+    "city": "Bethlehem (Pennsylvania)",
+    "zone": "SouthSide",
+    "address": "117 E 3rd St, Bethlehem, PA 18015",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.6121882,
+    "lng": -75.3765822,
+    "maps": "https://maps.google.com/?q=F%26A+Grog+House+117+E+3rd+St,+Bethlehem,+PA+18015",
+    "web": "https://fandagroghouse.com/",
+    "phone": "+1 610-419-0040",
+    "tags": [
+      "football",
+      "pub"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Pub with 52 beers on tap in SouthSide Bethlehem, home of the Lehigh Valley Gooners, Arsenal supporters club.",
+    "notesEs": "Pub con 52 cervezas de barril en el sur de Bethlehem, sede de los Lehigh Valley Gooners, peña del Arsenal.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); fandagroghouse.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-02|Arsenal|Ipswich"
+    ]
+  },
+  {
+    "id": "arsenal-bethlehem-pennsylvania-fa-grog-house",
+    "name": "Lehigh Valley Gooners (F&A Grog House)",
+    "venue": "bethlehem-pennsylvania-fa-grog-house",
+    "venueName": "F&A Grog House",
+    "city": "Bethlehem (Pennsylvania)",
+    "zone": "SouthSide",
+    "address": "117 E 3rd St, Bethlehem, PA 18015",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.6121882,
+    "lng": -75.3765822,
+    "maps": "https://maps.google.com/?q=F%26A+Grog+House+117+E+3rd+St,+Bethlehem,+PA+18015",
+    "web": "https://arsphl.com/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Lehigh Valley Gooners, a chapter of the Arsenal Philadelphia supporters club. They watch the matches at F&A Grog House.",
+    "notesEs": "Lehigh Valley Gooners, sección de Arsenal Philadelphia, peña oficial del Arsenal. Ven los partidos en el F&A Grog House.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); arsenal.com (supporters clubs, North America)",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-02|Arsenal|Ipswich"
+    ]
+  },
+  {
+    "id": "doylestown-villa-capri",
+    "name": "Villa Capri",
+    "venue": "doylestown-villa-capri",
+    "venueName": "Villa Capri",
+    "city": "Doylestown",
+    "zone": "Downtown",
+    "address": "51 W Court St, Doylestown, PA 18901",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.310309,
+    "lng": -75.13189,
+    "maps": "https://maps.google.com/?q=Villa+Capri+51+W+Court+St,+Doylestown,+PA+18901",
+    "phone": "+1 215-348-9656",
+    "tags": [
+      "football",
+      "sports bar"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Sports bar and pizzeria in Doylestown with ten TVs, home of the Central Bucks Gooners, Arsenal supporters club.",
+    "notesEs": "Bar deportivo y pizzería de Doylestown con diez pantallas, sede de los Central Bucks Gooners, peña del Arsenal.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); visitbuckscounty.com; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-02|Arsenal|Ipswich"
+    ]
+  },
+  {
+    "id": "arsenal-doylestown-villa-capri",
+    "name": "Central Bucks Gooners (Villa Capri)",
+    "venue": "doylestown-villa-capri",
+    "venueName": "Villa Capri",
+    "city": "Doylestown",
+    "zone": "Downtown",
+    "address": "51 W Court St, Doylestown, PA 18901",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.310309,
+    "lng": -75.13189,
+    "maps": "https://maps.google.com/?q=Villa+Capri+51+W+Court+St,+Doylestown,+PA+18901",
+    "web": "https://arsphl.com/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Arsenal matches",
+    "notes": "Central Bucks Gooners, a chapter of the Arsenal Philadelphia supporters club. They watch the matches at Villa Capri.",
+    "notesEs": "Central Bucks Gooners, sección de Arsenal Philadelphia, peña oficial del Arsenal. Ven los partidos en el Villa Capri.",
+    "source": "arsphl.com (Arsenal Philadelphia, official pubs); arsenal.com (supporters clubs, North America)",
+    "isPena": true,
+    "team": "Arsenal",
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-02|Arsenal|Ipswich"
+    ]
+  },
+  {
     "id": "lancaster-pennsylvania-tellus360",
     "name": "Tellus360",
     "venue": "lancaster-pennsylvania-tellus360",
