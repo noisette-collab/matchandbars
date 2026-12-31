@@ -1,0 +1,198 @@
+[
+  {
+    "id": "san-siro",
+    "teams": [
+      "AC Milan",
+      "Inter"
+    ],
+    "city": "Milan",
+    "lat": 45.4783,
+    "lng": 9.1236,
+    "radius": 350,
+    "name": "Around San Siro",
+    "nameEs": "Entorno de San Siro",
+    "notes": "Fans of whichever of the two plays at home meet at the kiosks and bars around the stadium, such as Baretto 1957 and the Old Tenconi Pub.",
+    "notesEs": "La afición del que juega en casa se reúne en los quioscos y bares que rodean el estadio, como el Baretto 1957 y el Old Tenconi Pub.",
+    "source": "https://liberoguide.com/10-best-football-bars-in-milan/"
+  },
+  {
+    "id": "ponte-milvio",
+    "teams": [
+      "Lazio"
+    ],
+    "city": "Rome",
+    "lat": 41.9373,
+    "lng": 12.4662,
+    "radius": 250,
+    "name": "Ponte Milvio",
+    "nameEs": "Ponte Milvio",
+    "notes": "Lazio fans traditionally gather in this square before going to the Stadio Olimpico.",
+    "notesEs": "La afición de la Lazio se concentra tradicionalmente en esta plaza antes de ir al Stadio Olimpico.",
+    "source": "https://archivio.blitzquotidiano.it/sport/roma-lazio-tifosi-bottiglie-ponte-milvio-2789468"
+  },
+  {
+    "id": "fuorigrotta",
+    "teams": [
+      "Napoli"
+    ],
+    "city": "Naples",
+    "lat": 40.8262,
+    "lng": 14.1932,
+    "radius": 400,
+    "name": "Fuorigrotta, around the Stadio Maradona",
+    "nameEs": "Fuorigrotta, entorno del Stadio Maradona",
+    "notes": "The cafés and street stalls next to the stadium fill up before kick-off.",
+    "notesEs": "Los cafés y puestos callejeros junto al estadio se llenan antes del partido.",
+    "source": "https://www.matchdayguide.com/teams/napoli"
+  },
+  {
+    "id": "viale-giulio-cesare",
+    "teams": [
+      "Atalanta"
+    ],
+    "city": "Bergamo",
+    "lat": 45.7079,
+    "lng": 9.6811,
+    "radius": 250,
+    "name": "Viale Giulio Cesare",
+    "nameEs": "Viale Giulio Cesare",
+    "notes": "Atalanta fans meet in the bars closest to the stadium.",
+    "notesEs": "La afición de la Atalanta se reúne en los bares más cercanos al estadio.",
+    "source": "https://www.matchdayguide.com/teams/atalanta"
+  },
+  {
+    "id": "la-cartuja",
+    "teams": [
+      "Real Betis"
+    ],
+    "city": "Seville",
+    "lat": 37.418,
+    "lng": -6.001,
+    "radius": 450,
+    "name": "Parque del Alamillo and La Cartuja",
+    "nameEs": "Parque del Alamillo y La Cartuja",
+    "notes": "Betis play at La Cartuja while the Benito Villamarín is being rebuilt, so the pre-match has moved here from Heliópolis.",
+    "notesEs": "El Betis juega en La Cartuja mientras duran las obras del Benito Villamarín, y la previa se ha trasladado aquí desde Heliópolis.",
+    "source": "https://www.matchdayguide.com/es/teams/real-betis"
+  },
+  {
+    "id": "nervion",
+    "teams": [
+      "Sevilla"
+    ],
+    "city": "Seville",
+    "lat": 37.3845,
+    "lng": -5.9702,
+    "radius": 350,
+    "name": "Nervión, around the Sánchez-Pizjuán",
+    "nameEs": "Nervión, entorno del Sánchez-Pizjuán",
+    "notes": "The streets around the stadium are full of bars and restaurants.",
+    "notesEs": "Las calles que rodean el estadio están llenas de bares y restaurantes.",
+    "source": "https://theculturetrip.com/europe/spain/articles/how-to-attend-a-football-match-in-seville"
+  },
+  {
+    "id": "marceliano-santa-maria",
+    "teams": [
+      "Real Madrid"
+    ],
+    "city": "Madrid",
+    "lat": 40.451,
+    "lng": -3.6887,
+    "radius": 200,
+    "name": "Calle Marceliano Santa María",
+    "nameEs": "Calle Marceliano Santa María",
+    "notes": "A dozen or so pre-match bars between this street and Concha Espina, next to the Bernabéu.",
+    "notesEs": "Más de una docena de bares de previa entre esta calle y Concha Espina, junto al Bernabéu.",
+    "source": "https://www.vozpopuli.com/espana/madrid/calle-santiago-bernabeu-delitos-partidos-real-madrid.html"
+  },
+  {
+    "id": "metropolitano",
+    "teams": [
+      "Atlético Madrid"
+    ],
+    "city": "Madrid",
+    "lat": 40.436,
+    "lng": -3.5997,
+    "radius": 350,
+    "name": "Around the Metropolitano",
+    "nameEs": "Entorno del Metropolitano",
+    "notes": "The bars on the outside of the stadium, such as Brindis (gate 46), open on match days.",
+    "notesEs": "Los bares exteriores del estadio, como Brindis (puerta 46), abren los días de partido.",
+    "source": "https://www.matchdayguide.com/es/teams/atletico-madrid"
+  },
+  {
+    "id": "vallecas",
+    "teams": [
+      "Rayo Vallecano"
+    ],
+    "city": "Madrid",
+    "lat": 40.3918,
+    "lng": -3.6587,
+    "radius": 300,
+    "name": "Vallecas, around Calle Sierra de Gata",
+    "nameEs": "Vallecas, entorno de la calle Sierra de Gata",
+    "notes": "Rayo fans fill the neighbourhood bars and streets around the ground hours before kick-off.",
+    "notesEs": "La afición del Rayo llena los bares y las calles del barrio horas antes del partido.",
+    "source": "https://www.stadiumseeker.com/en/stadiums/vallecas/"
+  },
+  {
+    "id": "les-corts",
+    "teams": [
+      "Barcelona"
+    ],
+    "city": "Barcelona",
+    "lat": 41.381,
+    "lng": 2.1265,
+    "radius": 250,
+    "name": "Travessera de les Corts",
+    "nameEs": "Travessera de les Corts",
+    "notes": "The classic pre-match area next to Camp Nou, with Bar Estadio at number 140.",
+    "notesEs": "La zona clásica de previa junto al Camp Nou, con el Bar Estadio en el número 140.",
+    "source": "https://barcelonaurbana.com/ca/blog/bars-per-veure-el-barca-barcelona"
+  },
+  {
+    "id": "cornella",
+    "teams": [
+      "Espanyol"
+    ],
+    "city": "Barcelona",
+    "lat": 41.349,
+    "lng": 2.077,
+    "radius": 300,
+    "name": "Avinguda del Baix Llobregat, Cornellà",
+    "nameEs": "Avinguda del Baix Llobregat, Cornellà",
+    "notes": "Espanyol fans meet around the RCDE Stadium. Since November 2025 the town council has ordered the bars on this avenue to close two hours before home matches: check before you go.",
+    "notesEs": "La afición del Espanyol se reúne junto al RCDE Stadium. Desde noviembre de 2025 el Ayuntamiento obliga a los bares de esta avenida a cerrar dos horas antes de los partidos en casa: compruébalo antes de ir.",
+    "source": "https://www.tot-hospitalet.cat/cornella/cornella-cerrara-los-bares-dos-horas-antes-de-los-partidos-del-espanyol-despues-del-atropello-multiple/"
+  },
+  {
+    "id": "alvalade",
+    "teams": [
+      "Sporting CP"
+    ],
+    "city": "Lisbon",
+    "lat": 38.7615,
+    "lng": -9.162,
+    "radius": 350,
+    "name": "Around Alvalade",
+    "nameEs": "Entorno de Alvalade",
+    "notes": "Sporting fans meet at the food trucks next to the stadium.",
+    "notesEs": "La afición del Sporting se reúne en las food trucks que hay junto al estadio.",
+    "source": "https://www.flashscore.fr/actualites/futebol-liga-portugal-betclic-roulottes-que-operam-junto-ao-estadio-do-sporting-podem-ser-relocalizadas-devido-a-restricoes/p8bvRSBF/"
+  },
+  {
+    "id": "luz",
+    "teams": [
+      "Benfica"
+    ],
+    "city": "Lisbon",
+    "lat": 38.7527,
+    "lng": -9.1847,
+    "radius": 350,
+    "name": "Around the Estádio da Luz",
+    "nameEs": "Entorno del Estádio da Luz",
+    "notes": "Benfica fans meet in the fan zone and at the food trucks outside the stadium.",
+    "notesEs": "La afición del Benfica se reúne en la fan zone y en las food trucks del exterior del estadio.",
+    "source": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/televisores-e-mais-roulottes-dentro-do-recinto-benfica-prepara-enchente-na-fan-zone"
+  }
+]
