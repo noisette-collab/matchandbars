@@ -128,6 +128,9 @@ TX = {
         "legal": "Legal notice, privacy and cookies",
         "footGuides": "Guides", "otherFans": "Other fans in {city}: ",
         "approx": "approximate location",
+        "zones": "Where home fans meet before the match in {city}",
+        "zonesIntro": "On home match days, local fans gather near the stadium before kick-off. These pre-match areas are marked in purple 📣 on the map. They are street areas, not venues that show the match; if you support the visitors, follow your club's advice.",
+        "zoneNear": "On our map, less than 1 km away:", "zoneDirections": "🧭 Directions",
     },
     "es": {
         "badgePena": "🔵 Peña oficial", "badgeBar": "⚪ Bar deportivo", "badgeBarBlue": "🔵 Bar deportivo", "tagBar": "🍺 Bar deportivo", "clubsMeet": "Peñas que se reúnen aquí:", "map": "📍 Mapa",
@@ -149,6 +152,9 @@ TX = {
         "legal": "Aviso legal, privacidad y cookies",
         "footGuides": "Guías", "otherFans": "Otras aficiones en {city}: ",
         "approx": "ubicación aproximada",
+        "zones": "Dónde se reúne la afición local antes del partido en {city}",
+        "zonesIntro": "Los días de partido en casa, la afición local se reúne cerca del estadio antes de empezar. En el mapa, estas zonas de previa salen en lila 📣. Son zonas en la calle, no locales que pongan el partido; si vas con el equipo visitante, sigue las indicaciones de tu club.",
+        "zoneNear": "En nuestro mapa, a menos de 1 km:", "zoneDirections": "🧭 Cómo llegar",
     },
 }
 
@@ -605,6 +611,43 @@ def with_faq(text, qas, lang, table=""):
              + "\n  </section>")
     end = SECTION.search(text).end()
     return text[:end] + block + text[end:]
+
+
+# ---------- Pre-match areas (#mab-zones, city pages) ----------
+# The purple areas of the map (data/fan-zones.json) as text, so that search engines can read them.
+ZONES = re.compile(r'\n  <section class="wrap" id="mab-zones">.*?</section>', re.S)
+ZONE_NEAR_KM, ZONE_NEAR_SHOWN = 1, 4
+
+
+def zone_venues(z, venues):
+    """Nearest venues to an area: sports bars and the home team's clubs, never another team's club or pre-match bar."""
+    near = []
+    for v in venues:
+        teams = {c["team"] for c in v["clubs"]} | {b["homeTeam"] for b in v["records"] if b.get("homeTeam")}
+        if v["lat"] is None or v.get("approx") or (teams and not teams & set(z["teams"])):
+            continue
+        d = km(z["lat"], z["lng"], v["lat"], v["lng"])
+        if d < ZONE_NEAR_KM:
+            near.append((d, v))
+    return [v for _, v in sorted(near, key=lambda x: x[0])[:ZONE_NEAR_SHOWN]]
+
+
+def with_zones(text, zones, venues, city, lang):
+    """Writes the pre-match areas of the city right after #mab-places (and before the FAQ); nothing if it has none."""
+    text = ZONES.sub("", text)
+    if not zones:
+        return text
+    es = lang == "es"
+    block = (f'\n  <section class="wrap" id="mab-zones">\n    <h2>{esc(tx(lang, "zones", city=city_name(city, lang)))}</h2>'
+             f'\n    <p>{esc(tx(lang, "zonesIntro"))}</p>')
+    for z in zones:
+        near = zone_venues(z, venues)
+        block += (f'\n    <h3>{esc(" / ".join("FC Barcelona" if t == "Barcelona" else t for t in z["teams"]))}: {esc(z["nameEs"] if es else z["name"])}</h3>'
+                  f'\n    <p>{esc(z["notesEs"] if es else z["notes"])}'
+                  + (f' {esc(tx(lang, "zoneNear"))} {esc(join_names([place(v) for v in near], lang))}.' if near else "")
+                  + f' <a href="https://www.google.com/maps/dir/?api=1&amp;destination={z["lat"]},{z["lng"]}" target="_blank" rel="noopener">{tx(lang, "zoneDirections")}</a></p>')
+    end = SECTION.search(text).end()
+    return text[:end] + block + "\n  </section>" + text[end:]
 
 
 ANSWER = re.compile(r'\n  <section class="wrap" id="mab-answer">.*?</section>', re.S)
@@ -1079,6 +1122,8 @@ def main():
     mp_file = ROOT / "data" / "match-pages.json"
     match_pages = json.loads(mp_file.read_text(encoding="utf-8")) if mp_file.exists() else []
     fixtures = json.loads((ROOT / "data" / "fixtures.json").read_text(encoding="utf-8"))
+    fan_zones = json.loads((ROOT / "data" / "fan-zones.json").read_text(encoding="utf-8"))
+    all_venues = group_venues(bars)
     foot = {lang: footer_links(team_city, lang) for lang in ("en", "es")}
     totals = {lang: coverage(bars, fixtures, lang) for lang in ("en", "es")}
     pages = sorted(ROOT.glob("*.html")) + sorted((ROOT / "es").glob("*.html"))
@@ -1183,6 +1228,7 @@ def main():
         new = text[:m.start(3)] + inner + text[m.end(3):]
         if city_page:
             new = with_faq(new, faq_city(city, items, lang) + faq_map(lang), lang, city_guide(city, items, lang))
+            new = with_zones(new, [z for z in fan_zones if z["city"] == city], all_venues, city, lang)
             new = with_answer(new, answer_city(city, items, lang), lang, cta)
         else:
             new = with_faq(new, faq_team(team, label, items, links, lang) + faq_map(lang), lang)
