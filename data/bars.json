@@ -3176,6 +3176,8 @@
 },
   {
   "id": "arsenal-sd-bluefoot",
+  "venue": "san-diego-bluefoot",
+  "venueName": "Bluefoot Bar & Lounge",
   "name": "San Diego Gooners (Bluefoot Bar & Lounge)",
   "city": "San Diego",
   "zone": "North Park",
@@ -5767,6 +5769,8 @@
 },
   {
   "id": "everton-dc",
+  "venue": "washington-across-the-pond",
+  "venueName": "Across The Pond",
   "name": "DC Toffees (Across The Pond)",
   "city": "Washington",
   "zone": "USA",
@@ -41690,6 +41694,8 @@
   },
   {
     "id": "brn-goal-fussballbar",
+    "venue": "brn-goal-fussballbar",
+    "venueName": "GOAL – Die Berner Fussball Bar",
     "name": "GOAL – Die Berner Fussball Bar",
     "city": "Bern",
     "zone": "Old Town",
@@ -69100,6 +69106,8 @@
   },
   {
     "id": "oslo-lincoln-sports-bar",
+    "venue": "oslo-lincoln-sports-bar",
+    "venueName": "Lincoln Sports Bar",
     "name": "Lincoln Sports Bar",
     "city": "Oslo",
     "zone": "Torshov",
@@ -72509,6 +72517,8 @@
   },
   {
     "id": "new-york-banter",
+    "venue": "new-york-banter",
+    "venueName": "Banter",
     "name": "Banter",
     "city": "New York",
     "zone": "Brooklyn",
@@ -96065,6 +96075,8 @@
   },
   {
     "id": "durham-the-boot-room",
+    "venue": "durham-the-boot-room",
+    "venueName": "The Boot Room",
     "name": "The Boot Room",
     "city": "Durham",
     "zone": "Durham",
@@ -125794,5 +125806,695 @@
     "isPena": false,
     "venueRole": "pre_match_stadium",
     "homeTeam": "Sporting CP"
+  },
+  {
+    "id": "bvb-durham-borussen-triangle-boot-room",
+    "name": "Borussen Triangle (The Boot Room)",
+    "venue": "durham-the-boot-room",
+    "venueName": "The Boot Room",
+    "city": "Durham",
+    "zone": "Durham",
+    "address": "2501 University Dr, Durham, NC 27707",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.974216,
+    "lng": -78.92392,
+    "maps": "https://maps.google.com/?q=The+Boot+Room+2501+University+Dr%2C+Durham%2C+NC+27707",
+    "instagram": "@borussentriangle",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Borussen Triangle, official Borussia Dortmund fan club. They meet at The Boot Room to watch the matches.",
+    "notesEs": "Borussen Triangle, peña oficial del Borussia Dortmund. Se reúnen en The Boot Room para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-st-louis-borussia-stl-amsterdam-tavern",
+    "name": "Borussia STL (Amsterdam Tavern)",
+    "venue": "stlouis-amsterdam-tavern",
+    "venueName": "Amsterdam Tavern",
+    "city": "St. Louis",
+    "zone": "Tower Grove South",
+    "address": "3175 Morganford Rd, St. Louis, MO 63116",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.60193,
+    "lng": -90.2617,
+    "maps": "https://maps.google.com/?q=Amsterdam+Tavern+3175+Morganford+Rd%2C+St.+Louis%2C+MO+63116",
+    "instagram": "@BorussiaSTL",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Borussia STL, official Borussia Dortmund fan club. They meet at Amsterdam Tavern to watch the matches.",
+    "notesEs": "Borussia STL, peña oficial del Borussia Dortmund. Se reúnen en Amsterdam Tavern para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-san-francisco-borussia-von-bay-danny-coyles",
+    "name": "Borussia Von Bay (Danny Coyle's)",
+    "venue": "sf-danny-coyles",
+    "venueName": "Danny Coyle's",
+    "city": "San Francisco",
+    "zone": "Lower Haight",
+    "address": "668 Haight St, San Francisco, CA 94117",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.77186,
+    "lng": -122.43326,
+    "maps": "https://maps.google.com/?q=Danny+Coyle%27s+668+Haight+St%2C+San+Francisco%2C+CA+94117",
+    "instagram": "@BVBSF",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Borussia Von Bay, official Borussia Dortmund fan club. They meet at Danny Coyle's to watch the matches.",
+    "notesEs": "Borussia Von Bay, peña oficial del Borussia Dortmund. Se reúnen en Danny Coyle's para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-milwaukee-mke-highbury",
+    "name": "1. BVB MKE (The Highbury Pub)",
+    "venue": "milwaukee-highbury-pub",
+    "venueName": "The Highbury Pub",
+    "city": "Milwaukee",
+    "zone": "Bay View",
+    "address": "2322 S Kinnickinnic Ave, Milwaukee, WI 53207 (The Highbury Pub)",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.00254,
+    "lng": -87.90373,
+    "maps": "https://maps.google.com/?q=The+Highbury+Pub+2322+S+Kinnickinnic+Ave%2C+Milwaukee%2C+WI+53207+%28The+Highbury+Pub%29",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "1. BVB MKE, official Borussia Dortmund fan club. They meet at The Highbury Pub to watch the matches.",
+    "notesEs": "1. BVB MKE, peña oficial del Borussia Dortmund. Se reúnen en The Highbury Pub para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-boston-the-banshee",
+    "name": "BVB Boston (The Banshee)",
+    "venue": "boston-the-banshee",
+    "venueName": "The Banshee",
+    "city": "Boston",
+    "zone": "Boston",
+    "address": "934 Dorchester Avenue, Boston, MA 02125",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.31896,
+    "lng": -71.05648,
+    "maps": "https://maps.google.com/?q=The+Banshee+934+Dorchester+Avenue%2C+Boston%2C+MA+02125",
+    "instagram": "@officialbvbboston",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "BVB Boston, official Borussia Dortmund fan club. They meet at The Banshee to watch the matches. At least one screen shows Dortmund whenever a member turns up.",
+    "notesEs": "BVB Boston, peña oficial del Borussia Dortmund. Se reúnen en The Banshee para ver los partidos. Si viene algún socio, siempre hay una pantalla para el Dortmund.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-san-diego-supporters-bluefoot",
+    "name": "San Diego BVB Supporters (Bluefoot Bar & Lounge)",
+    "venue": "san-diego-bluefoot",
+    "venueName": "Bluefoot Bar & Lounge",
+    "city": "San Diego",
+    "zone": "North Park",
+    "address": "Bluefoot Bar & Lounge, 3404 30th St, San Diego, CA 92104",
+    "sports": [
+      "football"
+    ],
+    "lat": 32.74136,
+    "lng": -117.13037,
+    "maps": "https://maps.google.com/?q=Bluefoot+Bar+%26+Lounge+Bluefoot+Bar+%26+Lounge%2C+3404+30th+St%2C+San+Diego%2C+CA+92104",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "San Diego BVB Supporters, official Borussia Dortmund fan club. They meet at Bluefoot Bar & Lounge to watch the matches. Founded in 2016; over 21s only.",
+    "notesEs": "San Diego BVB Supporters, peña oficial del Borussia Dortmund. Se reúnen en Bluefoot Bar & Lounge para ver los partidos. Fundada en 2016; solo mayores de 21 años.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-new-york-brooklyn-borussen-banter",
+    "name": "Brooklyn Borussen (Banter)",
+    "venue": "new-york-banter",
+    "venueName": "Banter",
+    "city": "New York",
+    "zone": "Brooklyn",
+    "address": "132 Havemeyer Street, Brooklyn, NY 11211",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.71217,
+    "lng": -73.95733,
+    "maps": "https://maps.google.com/?q=Banter+132+Havemeyer+Street%2C+Brooklyn%2C+NY+11211",
+    "instagram": "@brooklynborussen",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Brooklyn Borussen, official Borussia Dortmund fan club. They meet at Banter to watch the matches.",
+    "notesEs": "Brooklyn Borussen, peña oficial del Borussia Dortmund. Se reúnen en Banter para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-bern-confoederatio-helvetica-goal",
+    "name": "Confoederatio Helvetica Borussia (GOAL – Die Berner Fussball Bar)",
+    "venue": "brn-goal-fussballbar",
+    "venueName": "GOAL – Die Berner Fussball Bar",
+    "city": "Bern",
+    "zone": "Old Town",
+    "address": "Junkerngasse 1, 3011 Bern",
+    "sports": [
+      "football"
+    ],
+    "lat": 46.94848,
+    "lng": 7.455949,
+    "maps": "https://maps.google.com/?q=GOAL+%E2%80%93+Die+Berner+Fussball+Bar+Junkerngasse+1%2C+3011+Bern",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Confoederatio Helvetica Borussia, official Borussia Dortmund fan club. They meet at GOAL – Die Berner Fussball Bar to watch the matches.",
+    "notesEs": "Confoederatio Helvetica Borussia, peña oficial del Borussia Dortmund. Se reúnen en GOAL – Die Berner Fussball Bar para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-washington-dc-across-the-pond",
+    "name": "Borussia Dortmund Supporters of Washington DC (Across The Pond)",
+    "venue": "washington-across-the-pond",
+    "venueName": "Across The Pond",
+    "city": "Washington",
+    "zone": "USA",
+    "address": "1732 Connecticut Ave NW, Washington, DC 20009 (Across The Pond)",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.91314,
+    "lng": -77.04535,
+    "maps": "https://maps.google.com/?q=Across+The+Pond+1732+Connecticut+Ave+NW%2C+Washington%2C+DC+20009+%28Across+The+Pond%29",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Borussia Dortmund Supporters of Washington DC, official Borussia Dortmund fan club. They meet at Across The Pond to watch the matches. Founded in 2017.",
+    "notesEs": "Borussia Dortmund Supporters of Washington DC, peña oficial del Borussia Dortmund. Se reúnen en Across The Pond para ver los partidos. Fundada en 2017.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-oslo-borussentrolle-lincoln",
+    "name": "BVB Norway – Borussentrolle (Lincoln Sports Bar)",
+    "venue": "oslo-lincoln-sports-bar",
+    "venueName": "Lincoln Sports Bar",
+    "city": "Oslo",
+    "zone": "Torshov",
+    "address": "Vogts gate 43, 0474 Oslo, Norway",
+    "sports": [
+      "football"
+    ],
+    "lat": 59.93349,
+    "lng": 10.76372,
+    "maps": "https://maps.google.com/?q=Lincoln+Sports+Bar+Vogts+gate+43%2C+0474+Oslo%2C+Norway",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "BVB Norway – Borussentrolle, official Borussia Dortmund fan club. They meet at Lincoln Sports Bar to watch the matches. The pub shows every Dortmund match.",
+    "notesEs": "BVB Norway – Borussentrolle, peña oficial del Borussia Dortmund. Se reúnen en Lincoln Sports Bar para ver los partidos. El pub pone todos los partidos del Dortmund.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false,
+    "barrio": "Torshov"
+  },
+  {
+    "id": "bvb-charlotte-royals-courtyard-hooligans",
+    "name": "BVB Royals (Courtyard Hooligans)",
+    "venue": "charlotte-courtyard-hooligans",
+    "venueName": "Courtyard Hooligans",
+    "city": "Charlotte",
+    "zone": "Uptown",
+    "address": "140 Brevard Court, Charlotte, NC 28202",
+    "sports": [
+      "football"
+    ],
+    "lat": 35.225988,
+    "lng": -80.846731,
+    "maps": "https://maps.google.com/?q=Courtyard+Hooligans+140+Brevard+Court%2C+Charlotte%2C+NC+28202",
+    "instagram": "@bvb.royals",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "BVB Royals, official Borussia Dortmund fan club. They meet at Courtyard Hooligans to watch the matches.",
+    "notesEs": "BVB Royals, peña oficial del Borussia Dortmund. Se reúnen en Courtyard Hooligans para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-erfurt-borussen-dubliner",
+    "name": "Erfurt Borussen (Dubliner Irish Pub)",
+    "city": "Erfurt",
+    "zone": "Erfurt",
+    "address": "Neuwerkstraße 47a, 99084 Erfurt",
+    "sports": [
+      "football"
+    ],
+    "lat": 50.973152,
+    "lng": 11.028194,
+    "maps": "https://maps.google.com/?q=Dubliner+Irish+Pub+Neuwerkstra%C3%9Fe+47a%2C+99084+Erfurt",
+    "web": "https://dublinererfurt.de/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Erfurt Borussen, official Borussia Dortmund fan club. They meet at Dubliner Irish Pub to watch the matches. On Bundesliga days the pub opens one hour before kick-off.",
+    "notesEs": "Erfurt Borussen, peña oficial del Borussia Dortmund. Se reúnen en Dubliner Irish Pub para ver los partidos. Los días de Bundesliga el pub abre una hora antes del partido.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-dortmund-sonnenkoenige-zur-sonne",
+    "name": "Sonnenkönige '93 (Zur Sonne)",
+    "city": "Dortmund",
+    "zone": "Dortmund",
+    "address": "Roseggerstraße 32, 44137 Dortmund",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.506462,
+    "lng": 7.447725,
+    "maps": "https://maps.google.com/?q=Zur+Sonne+Roseggerstra%C3%9Fe+32%2C+44137+Dortmund",
+    "web": "https://www.gaststaette-zur-sonne.de/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Sonnenkönige '93, official Borussia Dortmund fan club. They meet at Zur Sonne to watch the matches. The pub shows Dortmund matches on several TVs.",
+    "notesEs": "Sonnenkönige '93, peña oficial del Borussia Dortmund. Se reúnen en Zur Sonne para ver los partidos. El local pone los partidos del Dortmund en varias pantallas.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-dortmund-ratsschaenke",
+    "name": "Ratsschänke BVB Fanclub (Ratsschänke)",
+    "city": "Dortmund",
+    "zone": "Dortmund",
+    "address": "Prinzenstraße 7, 44135 Dortmund",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.511819,
+    "lng": 7.46553,
+    "maps": "https://maps.google.com/?q=Ratssch%C3%A4nke+Prinzenstra%C3%9Fe+7%2C+44135+Dortmund",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Ratsschänke BVB Fanclub, official Borussia Dortmund fan club. They meet at Ratsschänke to watch the matches.",
+    "notesEs": "Ratsschänke BVB Fanclub, peña oficial del Borussia Dortmund. Se reúnen en Ratsschänke para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-dortmund-ti-amo-briefkaestchen",
+    "name": "Ti amo Dortmund (Briefkästchen)",
+    "city": "Dortmund",
+    "zone": "Dortmund",
+    "address": "Landgrafenstraße 166, 44139 Dortmund",
+    "sports": [
+      "football"
+    ],
+    "lat": 51.502372,
+    "lng": 7.460067,
+    "maps": "https://maps.google.com/?q=Briefk%C3%A4stchen+Landgrafenstra%C3%9Fe+166%2C+44139+Dortmund",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Ti amo Dortmund, official Borussia Dortmund fan club. They meet at Briefkästchen to watch the matches.",
+    "notesEs": "Ti amo Dortmund, peña oficial del Borussia Dortmund. Se reúnen en Briefkästchen para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-oldenburg-nordlicht-borussen-3raumwohnung",
+    "name": "Nordlicht Borussen (3Raumwohnung)",
+    "city": "Oldenburg",
+    "zone": "Oldenburg",
+    "address": "Abraham 13, 26122 Oldenburg",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.13991,
+    "lng": 8.21133,
+    "maps": "https://maps.google.com/?q=3Raumwohnung+Abraham+13%2C+26122+Oldenburg",
+    "web": "https://www.3raumwohnung-ol.de",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Nordlicht Borussen, official Borussia Dortmund fan club. They meet at 3Raumwohnung to watch the matches. On Saturdays the bar opens at 15:00 for the Bundesliga.",
+    "notesEs": "Nordlicht Borussen, peña oficial del Borussia Dortmund. Se reúnen en 3Raumwohnung para ver los partidos. Los sábados el bar abre a las 15:00 para la Bundesliga.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-ingolstadt-unsernherrn-borussia-sport-treff",
+    "name": "1. BVB Fanclub Ingolstadt Unsernherrn Borussia (Sport-Treff)",
+    "city": "Ingolstadt",
+    "zone": "Ingolstadt",
+    "address": "Unterlettenweg 1, 85051 Ingolstadt",
+    "sports": [
+      "football"
+    ],
+    "lat": 48.729027,
+    "lng": 11.44496,
+    "maps": "https://maps.google.com/?q=Sport-Treff+Unterlettenweg+1%2C+85051+Ingolstadt",
+    "web": "https://sporttreff-in.de/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "1. BVB Fanclub Ingolstadt Unsernherrn Borussia, official Borussia Dortmund fan club. They meet at Sport-Treff to watch the matches. Football on TVs and big screens.",
+    "notesEs": "1. BVB Fanclub Ingolstadt Unsernherrn Borussia, peña oficial del Borussia Dortmund. Se reúnen en Sport-Treff para ver los partidos. Fútbol en televisores y pantallas gigantes.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-gothenburg-schwedische-borussen-pitchers-majorna",
+    "name": "Schwedische Borussen (Pitcher's Majorna)",
+    "city": "Gothenburg",
+    "zone": "Majorna",
+    "address": "Karl Johansgatan 92, 414 55 Göteborg",
+    "sports": [
+      "football"
+    ],
+    "lat": 57.693263,
+    "lng": 11.918301,
+    "maps": "https://maps.google.com/?q=Pitcher%27s+Majorna+Karl+Johansgatan+92%2C+414+55+G%C3%B6teborg",
+    "web": "https://www.pitchers.se/goteborg-majorna",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Schwedische Borussen, official Borussia Dortmund fan club. They meet at Pitcher's Majorna to watch the matches.",
+    "notesEs": "Schwedische Borussen, peña oficial del Borussia Dortmund. Se reúnen en Pitcher's Majorna para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-vienna-supporters-pointers",
+    "name": "BVB Supporters Vienna (Pointers)",
+    "city": "Vienna",
+    "zone": "Wieden",
+    "address": "Resselgasse 5, 1040 Wien",
+    "sports": [
+      "football"
+    ],
+    "lat": 48.198984,
+    "lng": 16.368401,
+    "maps": "https://maps.google.com/?q=Pointers+Resselgasse+5%2C+1040+Wien",
+    "web": "https://pointers.at/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "BVB Supporters Vienna, official Borussia Dortmund fan club. They meet at Pointers to watch the matches.",
+    "notesEs": "BVB Supporters Vienna, peña oficial del Borussia Dortmund. Se reúnen en Pointers para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-leer-leeraner-borussen-merlin",
+    "name": "Leeraner Borussen (In's Merlin)",
+    "city": "Leer",
+    "zone": "Leer",
+    "address": "Hajo-Unken-Straße 75, 26789 Leer (Ostfriesland)",
+    "sports": [
+      "football"
+    ],
+    "lat": 53.235591,
+    "lng": 7.447771,
+    "maps": "https://maps.google.com/?q=In%27s+Merlin+Hajo-Unken-Stra%C3%9Fe+75%2C+26789+Leer+%28Ostfriesland%29",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Leeraner Borussen, official Borussia Dortmund fan club. They meet at In's Merlin to watch the matches. The pub shows every Dortmund match live.",
+    "notesEs": "Leeraner Borussen, peña oficial del Borussia Dortmund. Se reúnen en In's Merlin para ver los partidos. El local pone en directo todos los partidos del Dortmund.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-buffalo-716-mes-que",
+    "name": "BVB Buffalo 716 (Més Que)",
+    "city": "Buffalo",
+    "zone": "North Buffalo",
+    "address": "1420 Hertel Ave, Buffalo, NY 14216",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.947901,
+    "lng": -78.855494,
+    "maps": "https://maps.google.com/?q=M%C3%A9s+Que+1420+Hertel+Ave%2C+Buffalo%2C+NY+14216",
+    "web": "https://mesque.com",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "BVB Buffalo 716, official Borussia Dortmund fan club. They meet at Més Que to watch the matches.",
+    "notesEs": "BVB Buffalo 716, peña oficial del Borussia Dortmund. Se reúnen en Més Que para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-ann-arbor-borussia-detroit-conor-oneills",
+    "name": "Borussia Detroit (Conor O'Neill's)",
+    "city": "Ann Arbor",
+    "zone": "Downtown",
+    "address": "318 S Main St, Ann Arbor, MI 48104",
+    "sports": [
+      "football"
+    ],
+    "lat": 42.278913,
+    "lng": -83.748838,
+    "maps": "https://maps.google.com/?q=Conor+O%27Neill%27s+318+S+Main+St%2C+Ann+Arbor%2C+MI+48104",
+    "web": "https://www.conoroneills.com/",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Borussia Detroit, official Borussia Dortmund fan club. They meet at Conor O'Neill's to watch the matches.",
+    "notesEs": "Borussia Detroit, peña oficial del Borussia Dortmund. Se reúnen en Conor O'Neill's para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-salt-lake-city-borussen-legends",
+    "name": "Salt Lake City Borussen (Legends Pub & Grill)",
+    "city": "Salt Lake City",
+    "zone": "Downtown",
+    "address": "677 S 200 W, Salt Lake City, UT 84101",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.754798,
+    "lng": -111.895984,
+    "maps": "https://maps.google.com/?q=Legends+Pub+%26+Grill+677+S+200+W%2C+Salt+Lake+City%2C+UT+84101",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Salt Lake City Borussen, official Borussia Dortmund fan club. They meet at Legends Pub & Grill to watch the matches.",
+    "notesEs": "Salt Lake City Borussen, peña oficial del Borussia Dortmund. Se reúnen en Legends Pub & Grill para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-altenberge-spoekenkieker",
+    "name": "BVB 09 Fan-Club Spökenkieker Altenberge (Spökenkieker)",
+    "city": "Altenberge",
+    "zone": "Altenberge",
+    "address": "Kirchstraße 16, 48341 Altenberge",
+    "sports": [
+      "football"
+    ],
+    "lat": 52.046223,
+    "lng": 7.467134,
+    "maps": "https://maps.google.com/?q=Sp%C3%B6kenkieker+Kirchstra%C3%9Fe+16%2C+48341+Altenberge",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "BVB 09 Fan-Club Spökenkieker Altenberge, official Borussia Dortmund fan club. They meet at Spökenkieker to watch the matches. Sports bar with two big screens and ten TVs.",
+    "notesEs": "BVB 09 Fan-Club Spökenkieker Altenberge, peña oficial del Borussia Dortmund. Se reúnen en Spökenkieker para ver los partidos. Bar deportivo con dos pantallas gigantes y diez televisores.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-charleston-irelands-own",
+    "name": "BVB Charleston (Ireland's Own)",
+    "city": "Charleston",
+    "zone": "West Ashley",
+    "address": "3025 Ashley Town Center Dr, Charleston, SC 29414",
+    "sports": [
+      "football"
+    ],
+    "lat": 32.79284,
+    "lng": -80.037703,
+    "maps": "https://maps.google.com/?q=Ireland%27s+Own+3025+Ashley+Town+Center+Dr%2C+Charleston%2C+SC+29414",
+    "instagram": "@bvb_charlestonsc",
+    "web": "https://irelandsownsc.com",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "BVB Charleston, official Borussia Dortmund fan club. They meet at Ireland's Own to watch the matches.",
+    "notesEs": "BVB Charleston, peña oficial del Borussia Dortmund. Se reúnen en Ireland's Own para ver los partidos.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "bvb-zweibruecken-borussen-helfen",
+    "name": "Borussen-Helfen e.V.",
+    "city": "Zweibrücken",
+    "zone": "Ixheim",
+    "address": "Lothringer Straße 12a, 66482 Zweibrücken",
+    "sports": [
+      "football"
+    ],
+    "lat": 49.231472,
+    "lng": 7.361694,
+    "maps": "https://maps.google.com/?q=Borussen-Helfen+Lothringer+Stra%C3%9Fe+12a%2C+66482+Zweibr%C3%BCcken",
+    "web": "https://www.borussen-helfen.de",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Borussia Dortmund matches",
+    "notes": "Clubhouse of Borussen-Helfen, official Borussia Dortmund fan club. It opens 30 minutes before every Dortmund match and everyone is welcome.",
+    "notesEs": "Local de la peña Borussen-Helfen, peña oficial del Borussia Dortmund. Abre 30 minutos antes de cada partido del Dortmund y todo el mundo es bienvenido.",
+    "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
+    "isPena": true,
+    "team": "Borussia Dortmund",
+    "community": false
   }
 ]
