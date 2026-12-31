@@ -54,14 +54,14 @@ CITY_PAGES = {
     "Istanbul": "istanbul.html", "Oslo": "oslo.html", "Stockholm": "stockholm.html", "Boston": "boston.html", "Copenhagen": "copenhagen.html", "Philadelphia": "philadelphia.html",
     "Benidorm": "benidorm.html", "Athens": "athens.html", "Tilburg": "tilburg.html", "Luxembourg": "luxembourg.html", "Pittsburgh": "pittsburgh.html", "Providence": "providence.html",
     "Galway": "galway.html", "Budapest": "budapest.html", "Cluj-Napoca": "cluj-napoca.html", "Tampere": "tampere.html",
-    "Atlanta": "atlanta.html", "Miami": "miami.html", "Jacksonville": "jacksonville.html", "Orlando": "orlando.html", "Tampa": "tampa.html", "Raleigh": "raleigh.html", "Nashville": "nashville.html", "Greenville": "greenville.html", "Houston": "houston.html", "Honolulu": "honolulu.html", "Anchorage": "anchorage.html", "Guadalajara (Mexico)": "guadalajara-mexico.html",
+    "Atlanta": "atlanta.html", "Miami": "miami.html", "Jacksonville": "jacksonville.html", "Orlando": "orlando.html", "Tampa": "tampa.html", "Raleigh": "raleigh.html", "Nashville": "nashville.html", "Greenville": "greenville.html", "Houston": "houston.html", "Honolulu": "honolulu.html", "Anchorage": "anchorage.html", "Guadalajara (Mexico)": "guadalajara-mexico.html", "Sevilla": "seville.html",
 }
 # Continent of each city page (header menu and home explorer); every city of CITY_PAGES must be here
 CITY_CONTINENT = {
     "europe": ["Barcelona", "London", "Paris", "Madrid", "Dublin", "Berlin", "Rome", "Amsterdam", "Munich", "Lisbon", "Liverpool",
                "Manchester", "Milan", "Zurich", "Bilbao", "Brussels", "Kraków", "Cork", "Cardiff", "Prague", "Ljubljana",
                "Istanbul", "Oslo", "Stockholm", "Copenhagen", "Benidorm", "Athens", "Tilburg",
-               "Luxembourg", "Galway", "Budapest", "Cluj-Napoca", "Tampere"],
+               "Luxembourg", "Galway", "Budapest", "Cluj-Napoca", "Tampere", "Sevilla"],
     "americas": ["New York", "Charlotte", "Los Angeles", "Mexico City", "Washington", "Boston", "Philadelphia", "Pittsburgh", "Providence",
                  "Atlanta", "Miami", "Jacksonville", "Orlando", "Tampa", "Raleigh", "Nashville", "Greenville", "Houston", "Honolulu", "Anchorage", "Guadalajara (Mexico)"],
     "asia": ["Tokyo"],
@@ -94,6 +94,7 @@ LEAGUE_NAMES = {
     "nfl": {"en": "NFL", "es": "NFL"},
 }
 CITY_MIN_VENUES = 15  # minimum of physical venues for a city to get its own page (see CLAUDE.md)
+CITY_EN = {"Sevilla": "Seville"}  # data/bars.json uses the Spanish name
 CITY_ES = {"London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
            "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Düsseldorf": "Düsseldorf",
            "Frankfurt": "Fráncfort", "Milan": "Milán", "Vienna": "Viena", "Florence": "Florencia", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia",
@@ -184,7 +185,7 @@ def tx(lang, key, **kw):
 
 
 def city_name(city, lang):
-    return CITY_ES.get(city, city) if lang == "es" else city
+    return (CITY_ES if lang == "es" else CITY_EN).get(city, city)
 
 
 def km(a, b, c, d):
@@ -642,7 +643,7 @@ def with_zones(text, zones, venues, city, lang):
              f'\n    <p>{esc(tx(lang, "zonesIntro"))}</p>')
     for z in zones:
         near = zone_venues(z, venues)
-        block += (f'\n    <h3>{esc(" / ".join("FC Barcelona" if t == "Barcelona" else t for t in z["teams"]))}: {esc(z["nameEs"] if es else z["name"])}</h3>'
+        block += (f'\n    <h3>{esc(" / ".join({"Barcelona": "FC Barcelona", "Sevilla": "Sevilla FC", "Valencia": "Valencia CF"}.get(t, t) for t in z["teams"]))}: {esc(z["nameEs"] if es else z["name"])}</h3>'
                   f'\n    <p>{esc(z["notesEs"] if es else z["notes"])}'
                   + (f' {esc(tx(lang, "zoneNear"))} {esc(join_names([place(v) for v in near], lang))}.' if near else "")
                   + f' <a href="https://www.google.com/maps/dir/?api=1&amp;destination={z["lat"]},{z["lng"]}" target="_blank" rel="noopener">{tx(lang, "zoneDirections")}</a></p>')
