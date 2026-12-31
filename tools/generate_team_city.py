@@ -49,7 +49,8 @@ TEAMS = {
     "Arsenal": ("arsenal", "Arsenal"), "Everton": ("everton", "Everton"),
     "Manchester City": ("manchester-city", "Manchester City"), "Chelsea": ("chelsea", "Chelsea"),
     "Tottenham": ("tottenham", "Tottenham"), "Leeds United": ("leeds", "Leeds United"),
-    "Newcastle": ("newcastle", "Newcastle United"), "San Francisco 49ers": ("49ers", "San Francisco 49ers"),
+    "Newcastle": ("newcastle", "Newcastle United"), "Benfica": ("benfica", "SL Benfica"),
+    "Porto": ("fc-porto", "FC Porto"), "Sporting CP": ("sporting-cp", "Sporting CP"), "San Francisco 49ers": ("49ers", "San Francisco 49ers"),
 }
 
 # Team pages whose file differs from the {prefix}-in-{city} prefix above (none at the moment)
@@ -68,7 +69,8 @@ HOME = {
     "Arsenal": ("England", "Europe/London", "15:00"), "Everton": ("England", "Europe/London", "15:00"),
     "Manchester City": ("England", "Europe/London", "15:00"), "Chelsea": ("England", "Europe/London", "15:00"),
     "Tottenham": ("England", "Europe/London", "15:00"), "Leeds United": ("England", "Europe/London", "15:00"),
-    "Newcastle": ("England", "Europe/London", "15:00"), "San Francisco 49ers": ("California", "America/Los_Angeles", "13:25"),
+    "Newcastle": ("England", "Europe/London", "15:00"), "Benfica": ("Portugal", "Europe/Lisbon", "20:15"),
+    "Porto": ("Portugal", "Europe/Lisbon", "20:15"), "Sporting CP": ("Portugal", "Europe/Lisbon", "20:15"), "San Francisco 49ers": ("California", "America/Los_Angeles", "13:25"),
 }
 
 CITY_TZ = {

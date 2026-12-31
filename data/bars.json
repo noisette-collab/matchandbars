@@ -130134,7 +130134,8 @@
     "notes": "Irish pub in the Ribeira with football and rugby on the big screens.",
     "notesEs": "Pub irlandés en la Ribeira con fútbol y rugby en pantallas grandes.",
     "source": "craicmap.ie; celticbars.com; OpenStreetMap",
-    "isPena": false
+    "isPena": false,
+    "venueRole": "tv_watch_party"
   },
   {
     "id": "porto-cafe-piolho",
@@ -130152,7 +130153,8 @@
     "notes": "Historic student café, open since 1909, that usually has football on its TVs.",
     "notesEs": "Café histórico de estudiantes, abierto desde 1909, que suele tener fútbol en las televisiones.",
     "source": "Time Out Porto; watchpartyradar.com; OpenStreetMap",
-    "isPena": false
+    "isPena": false,
+    "venueRole": "tv_watch_party"
   },
   {
     "id": "lisbon-cantinho-do-sa",
@@ -130168,10 +130170,12 @@
     "phone": "+351 963 137 548",
     "tags": ["football", "bar", "pre-match"],
     "bestFor": "football",
-    "notes": "Restaurant beside the Estádio José Alvalade and a usual meeting point for Sporting fans before home matches. It is not an official supporters' club.",
-    "notesEs": "Restaurante junto al Estádio José Alvalade y punto de encuentro habitual de la afición del Sporting antes de los partidos en casa. No es una peña oficial.",
+    "notes": "Restaurant beside the Estádio José Alvalade and a usual meeting point for Sporting fans before home matches. It is not an official supporters' club. In a derby it is a home-fans area.",
+    "notesEs": "Restaurante junto al Estádio José Alvalade y punto de encuentro habitual de la afición del Sporting antes de los partidos en casa. No es una peña oficial. En un derbi es zona de la afición local.",
     "source": "A Bola (May 2025); Observador (May 2025)",
-    "isPena": false
+    "isPena": false,
+    "venueRole": "pre_match_stadium",
+    "homeTeam": "Sporting CP"
   },
   {
     "id": "lisbon-restaurante-alameda",
@@ -130186,9 +130190,11 @@
     "maps": "https://maps.google.com/?q=Restaurante+Alameda+Alameda+das+Linhas+de+Torres+95%2C+Lisboa",
     "tags": ["football", "bar", "pre-match"],
     "bestFor": "football",
-    "notes": "Neighbourhood restaurant a short walk from the Estádio José Alvalade, for the pre-match. It is not an official supporters' club.",
-    "notesEs": "Restaurante de barrio a pocos minutos a pie del Estádio José Alvalade, para la previa. No es una peña oficial.",
+    "notes": "Neighbourhood restaurant a short walk from the Estádio José Alvalade, for the pre-match. It is not an official supporters' club. In a derby it is a home-fans area.",
+    "notesEs": "Restaurante de barrio a pocos minutos a pie del Estádio José Alvalade, para la previa. No es una peña oficial. En un derbi es zona de la afición local.",
     "source": "Observador (May 2025)",
-    "isPena": false
+    "isPena": false,
+    "venueRole": "pre_match_stadium",
+    "homeTeam": "Sporting CP"
   }
 ]
