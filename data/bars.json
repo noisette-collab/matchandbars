@@ -28295,12 +28295,20 @@
       "brewery"
     ],
     "bestFor": "Premier League matches",
-    "notes": "Brewery in Fort Collins, home of the FoCo Gooners (Arsenal) match days.",
-    "notesEs": "Cervecería en Fort Collins, donde los FoCo Gooners (Arsenal) ven los partidos.",
-    "source": "Instagram @foco_gooners; OpenStreetMap",
+    "notes": "Brewery in Fort Collins that shows Premier League matches. Home of the FoCo Gooners (Arsenal). On Sat 2 Jan 2027, Liverpool vs Coventry (8:00 AM, Fort Collins time) is in the Brewhouse Theater.",
+    "notesEs": "Cervecería en Fort Collins que pone partidos de la Premier League. Es la sede de los FoCo Gooners (Arsenal). El sábado 2 de enero de 2027, el Liverpool - Coventry (8:00, hora de Fort Collins) se ve en el Brewhouse Theater.",
+    "source": "Instagram @horsedragonbrew; Instagram @foco_gooners; OpenStreetMap",
+    "instagram": "@horsedragonbrew",
+    "web": "https://www.horseanddragonbrewing.com/",
     "isPena": false,
     "confirmedMatches": [
-      "2026-12-20|Arsenal|Manchester United"
+      "2026-12-20|Arsenal|Manchester United",
+      "2027-01-02|Brighton|Manchester United",
+      "2027-01-02|Arsenal|Ipswich",
+      "2027-01-02|Liverpool|Coventry",
+      "2027-01-02|Bournemouth|Aston Villa",
+      "2027-01-03|Chelsea|Newcastle",
+      "2027-01-03|Manchester City|Tottenham"
     ]
   },
   {
@@ -28324,8 +28332,8 @@
       "fan club"
     ],
     "bestFor": "Arsenal matches",
-    "notes": "FoCo Gooners, Arsenal supporters club in Fort Collins. Derby day at Horse & Dragon Brewing: Arsenal vs Manchester United on Sun 20 Dec 2026, kick-off 9:30 AM (Fort Collins time).",
-    "notesEs": "FoCo Gooners, peña del Arsenal en Fort Collins. Día de derbi en Horse & Dragon Brewing: Arsenal - Manchester United el domingo 20 de diciembre de 2026, a las 9:30 (hora de Fort Collins).",
+    "notes": "FoCo Gooners, Arsenal supporters club in Fort Collins. They watch the matches at Horse & Dragon Brewing.",
+    "notesEs": "FoCo Gooners, peña del Arsenal en Fort Collins. Ven los partidos en Horse & Dragon Brewing.",
     "source": "Instagram @foco_gooners",
     "isPena": true,
     "team": "Arsenal",
