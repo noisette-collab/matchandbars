@@ -3799,12 +3799,14 @@
   "web": "https://hotelanfield.com",
   "tags": ["football"],
   "bestFor": "Liverpool matches",
-  "notes": "Hotel bar on Anfield Road, next to the stadium. Liverpool vs Leeds on Sat 12 Dec 2026 at 15:00 with live music, street food and merchandise.",
-  "notesEs": "Bar de hotel en Anfield Road, junto al estadio. Liverpool - Leeds el sábado 12 de diciembre de 2026 a las 15:00, con música en directo, street food y merchandising.",
+  "notes": "Hotel bar on Anfield Road, next to the stadium, with a pre-match party on Liverpool home match days. Liverpool vs Coventry on Sat 2 Jan 2027 at 15:00: open from 11:00 with live music, street food and merchandise. We have not confirmed that it shows the match on TV.",
+  "notesEs": "Bar de hotel en Anfield Road, junto al estadio, con fiesta de previa los días de partido del Liverpool en casa. Liverpool - Coventry el sábado 2 de enero de 2027 a las 15:00: abre a las 11:00, con música en directo, street food y merchandising. No hemos confirmado que ponga el partido en la tele.",
   "source": "Instagram @wearehotelanfield",
   "isPena": false,
   "community": false,
-  "confirmedMatches": ["2026-12-12|Liverpool|Leeds"]
+  "venueRole": "pre_match_stadium",
+  "homeTeam": "Liverpool",
+  "confirmedMatches": ["2026-12-12|Liverpool|Leeds", "2027-01-02|Liverpool|Coventry"]
 },
   {
   "id": "lfc-hotel-tia",
