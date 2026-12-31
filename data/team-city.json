@@ -30,6 +30,12 @@
     "clubs": 6
   },
   {
+    "team": "Sevilla",
+    "city": "Sevilla",
+    "page": "sevilla-fc-in-sevilla.html",
+    "clubs": 6
+  },
+  {
     "team": "Arsenal",
     "city": "London",
     "page": "arsenal-in-london.html",
@@ -66,9 +72,27 @@
     "clubs": 4
   },
   {
+    "team": "Real Betis",
+    "city": "Sevilla",
+    "page": "real-betis-in-sevilla.html",
+    "clubs": 4
+  },
+  {
     "team": "Arsenal",
     "city": "Chicago",
     "page": "arsenal-in-chicago.html",
+    "clubs": 3
+  },
+  {
+    "team": "Athletic Club",
+    "city": "Bilbao",
+    "page": "athletic-club-in-bilbao.html",
+    "clubs": 3
+  },
+  {
+    "team": "Athletic Club",
+    "city": "Madrid",
+    "page": "athletic-club-in-madrid.html",
     "clubs": 3
   },
   {
@@ -1698,6 +1722,27 @@
     "noindex": true
   },
   {
+    "team": "Real Betis",
+    "city": "Madrid",
+    "page": "real-betis-in-madrid.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Betis",
+    "city": "Miami",
+    "page": "real-betis-in-miami.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Real Betis",
+    "city": "Málaga",
+    "page": "real-betis-in-malaga.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
     "team": "Real Madrid",
     "city": "Austin",
     "page": "realmadrid-in-austin.html",
@@ -1834,6 +1879,13 @@
     "team": "San Francisco 49ers",
     "city": "Washington",
     "page": "49ers-in-washington.html",
+    "clubs": 1,
+    "noindex": true
+  },
+  {
+    "team": "Sevilla",
+    "city": "Barcelona",
+    "page": "sevilla-fc-in-barcelona.html",
     "clubs": 1,
     "noindex": true
   },
