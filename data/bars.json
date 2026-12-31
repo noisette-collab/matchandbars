@@ -127553,5 +127553,479 @@
     "isPena": true,
     "team": "Valencia",
     "community": false
+  },
+  {
+    "id": "lon-mccaffertys-harrow",
+    "name": "McCafferty's Harrow",
+    "city": "London",
+    "zone": "North Harrow",
+    "address": "25 Pinner Road, Harrow HA2 6ED",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 51.5869784,
+    "lng": -0.3624568,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Harrow+25+Pinner+Road%2C+Harrow+HA2+6ED",
+    "web": "https://harrow.mccaffertysbars.com",
+    "instagram": "@mccaffertysbarharrow",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group in North Harrow. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en North Harrow. Pone deporte en directo.",
+    "source": "harrow.mccaffertysbars.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "epsom-mccaffertys",
+    "name": "McCafferty's Epsom",
+    "city": "Epsom",
+    "zone": "Epsom",
+    "address": "134 High Street, Epsom KT19 8BT",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 51.3327105,
+    "lng": -0.2706352,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Epsom+134+High+Street%2C+Epsom+KT19+8BT",
+    "web": "https://epsom.mccaffertysbars.com",
+    "instagram": "@mccaffertysbarepsom",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group on Epsom High Street. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en la High Street de Epsom. Pone deporte en directo.",
+    "source": "epsom.mccaffertysbars.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "bicester-mccaffertys",
+    "name": "McCafferty's Bicester",
+    "city": "Bicester",
+    "zone": "Bicester",
+    "address": "4 Sheep Street, Bicester OX26 6TB",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 51.8973222,
+    "lng": -1.150187,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Bicester+4+Sheep+Street%2C+Bicester+OX26+6TB",
+    "web": "https://bicester.mccaffertysbars.com",
+    "instagram": "@mccaffertysbarbicester",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group on Sheep Street, Bicester. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en Sheep Street, en Bicester. Pone deporte en directo.",
+    "source": "bicester.mccaffertysbars.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "reading-mccaffertys",
+    "name": "McCafferty's Reading",
+    "city": "Reading",
+    "zone": "Reading",
+    "address": "13-14 Friar Street, Reading RG1 1DB",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 51.4568183,
+    "lng": -0.9713371,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Reading+13-14+Friar+Street%2C+Reading+RG1+1DB",
+    "web": "https://reading.mccaffertysbars.com",
+    "instagram": "@mccaffertysreading",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group on Friar Street, Reading. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en Friar Street, en Reading. Pone deporte en directo.",
+    "source": "reading.mccaffertysbars.com; CAMRA; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "halifax-mccaffertys",
+    "name": "McCafferty's Halifax",
+    "city": "Halifax",
+    "zone": "Halifax",
+    "address": "Bull Green, Halifax HX1 2DZ",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 53.7213838,
+    "lng": -1.8631961,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Halifax+Bull+Green%2C+Halifax+HX1+2DZ",
+    "web": "https://halifax.mccaffertysbars.com",
+    "instagram": "@mccaffertysbarhalifax",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group at Bull Green, Halifax. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en Bull Green, en Halifax. Pone deporte en directo.",
+    "source": "halifax.mccaffertysbars.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "donegal-mccaffertys",
+    "name": "McCafferty's Donegal Town",
+    "city": "Donegal",
+    "zone": "Donegal Town",
+    "address": "The Diamond, Donegal Town, Co. Donegal, F94 E003",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 54.6533103,
+    "lng": -8.1106174,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Donegal+Town+The+Diamond%2C+Donegal+Town%2C+Co.+Donegal%2C+F94+E003",
+    "web": "https://mccaffertysdonegal.com",
+    "instagram": "@mccaffertysbardonegal",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group on the Diamond in Donegal Town, the first of the McCafferty's bars. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en The Diamond, en Donegal, el primero de los McCafferty's. Pone deporte en directo.",
+    "source": "mccaffertysdonegal.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "donegal-mccaffertys-at-the-pier",
+    "name": "McCafferty's at The Pier",
+    "city": "Donegal",
+    "zone": "Donegal Town",
+    "address": "Quay Street, Donegal Town, Co. Donegal, F94 XWV9",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 54.6529311,
+    "lng": -8.1112206,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+at+The+Pier+Quay+Street%2C+Donegal+Town%2C+Co.+Donegal%2C+F94+XWV9",
+    "web": "https://thepier.mccaffertysbars.com",
+    "instagram": "@mccaffertysatthepier",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group by the pier in Donegal Town. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's junto al muelle de Donegal. Pone deporte en directo.",
+    "source": "thepier.mccaffertysbars.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dungloe-mccaffertys",
+    "name": "McCafferty's Dungloe",
+    "city": "Dungloe",
+    "zone": "Dungloe",
+    "address": "Dungloe, Co. Donegal, F94 AN25",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 54.9511512,
+    "lng": -8.3607915,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Dungloe+Dungloe%2C+Co.+Donegal%2C+F94+AN25",
+    "web": "https://dungloe.mccaffertysbars.com",
+    "instagram": "@mccaffertysdungloe",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group in Dungloe, Co. Donegal. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en Dungloe, en el condado de Donegal. Pone deporte en directo.",
+    "source": "dungloe.mccaffertysbars.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "letterkenny-sonny-mcswines",
+    "name": "Sonny McSwine's by McCafferty's",
+    "city": "Letterkenny",
+    "zone": "Letterkenny",
+    "address": "46 Lower Main Street, Letterkenny, Co. Donegal, F92 K40K",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 54.9480808,
+    "lng": -7.7382711,
+    "maps": "https://maps.google.com/?q=Sonny+McSwine%27s+by+McCafferty%27s+46+Lower+Main+Street%2C+Letterkenny%2C+Co.+Donegal%2C+F92+K40K",
+    "web": "https://letterkenny.mccaffertysbars.com",
+    "instagram": "@sonnymcswineslk",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group on Main Street, Letterkenny, with widescreen TVs on the top floor. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en la calle principal de Letterkenny, con pantallas grandes en la planta de arriba. Pone deporte en directo.",
+    "source": "letterkenny.mccaffertysbars.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "lettermacaward-mccaffertys",
+    "name": "McCafferty's Lettermacaward",
+    "city": "Lettermacaward",
+    "zone": "Lettermacaward",
+    "address": "Meenagowan, Lettermacaward, Co. Donegal, F94 KW89",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 54.8498148,
+    "lng": -8.3156897,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Lettermacaward+Meenagowan%2C+Lettermacaward%2C+Co.+Donegal%2C+F94+KW89",
+    "web": "https://lettermacaward.mccaffertysbars.com",
+    "instagram": "@mccaffertysleitir",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group in Lettermacaward, Co. Donegal. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en Lettermacaward, en el condado de Donegal. Pone deporte en directo.",
+    "source": "lettermacaward.mccaffertysbars.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "ardara-mccaffertys-nesbitt-arms",
+    "name": "McCafferty's (Nesbitt Arms Hotel)",
+    "city": "Ardara",
+    "zone": "Ardara",
+    "address": "Nesbitt Arms Hotel, The Diamond, Ardara, Co. Donegal, F94 X0RN",
+    "sports": [
+      "football"
+    ],
+    "lat": 54.7623175,
+    "lng": -8.4136089,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+%28Nesbitt+Arms+Hotel%29+Nesbitt+Arms+Hotel%2C+The+Diamond%2C+Ardara%2C+Co.+Donegal%2C+F94+X0RN",
+    "web": "https://nesbittarms.mccaffertysbars.com",
+    "instagram": "@nesbittarmsardara",
+    "tags": [
+      "football",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group inside the Nesbitt Arms Hotel in Ardara, Co. Donegal. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's dentro del hotel Nesbitt Arms de Ardara, en el condado de Donegal. Pone deporte en directo.",
+    "source": "nesbittarms.mccaffertysbars.com; OpenStreetMap",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dubai-mccaffertys-jvc",
+    "name": "McCafferty's JVC",
+    "city": "Dubai",
+    "zone": "Jumeirah Village Circle",
+    "address": "Circle Mall, Jumeirah Village Circle, Dubai",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 25.0654045,
+    "lng": 55.2158885,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+JVC+Circle+Mall%2C+Jumeirah+Village+Circle%2C+Dubai",
+    "web": "https://mccaffertysjvc.com",
+    "instagram": "@mccaffertysjvc",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group on the rooftop of Circle Mall in Jumeirah Village Circle, Dubai, with giant LED screens. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en la azotea del Circle Mall, en Jumeirah Village Circle (Dubái), con pantallas LED gigantes. Pone deporte en directo.",
+    "source": "mccaffertysjvc.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dubai-mccaffertys-al-furjan",
+    "name": "McCafferty's Al Furjan",
+    "city": "Dubai",
+    "zone": "Al Furjan",
+    "address": "Al Furjan Clubhouse, The Pavilion, Al Furjan, Dubai",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 25.0259769,
+    "lng": 55.1531011,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Al+Furjan+Al+Furjan+Clubhouse%2C+The+Pavilion%2C+Al+Furjan%2C+Dubai",
+    "web": "https://mccaffertysalfurjan.com",
+    "instagram": "@mccaffertysalfurjan",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group at the Al Furjan Clubhouse in Dubai, with a giant LED screen in the beer garden. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en el Al Furjan Clubhouse de Dubái, con una pantalla LED gigante en la terraza. Pone deporte en directo.",
+    "source": "mccaffertysalfurjan.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "dubai-mccaffertys-wafi",
+    "name": "McCafferty's Wafi",
+    "city": "Dubai",
+    "zone": "Oud Metha",
+    "address": "Pyramids at Wafi, Oud Metha, Dubai",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 25.2299358,
+    "lng": 55.320259,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Wafi+Pyramids+at+Wafi%2C+Oud+Metha%2C+Dubai",
+    "web": "https://mccaffertyswafi.com",
+    "instagram": "@mccaffertyswafi",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group at the Pyramids in Wafi, Dubai. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en las Pyramids de Wafi, en Dubái. Pone deporte en directo.",
+    "source": "mccaffertyswafi.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "abu-dhabi-mccaffertys-yas-island",
+    "name": "McCafferty's Yas Island",
+    "city": "Abu Dhabi",
+    "zone": "Yas Island",
+    "address": "Hilton Abu Dhabi Yas Island, Yas Bay, Abu Dhabi",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 24.4595344,
+    "lng": 54.6011152,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Yas+Island+Hilton+Abu+Dhabi+Yas+Island%2C+Yas+Bay%2C+Abu+Dhabi",
+    "web": "https://mccaffertysyas.com",
+    "instagram": "@mccaffertysyas",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group inside the Hilton Abu Dhabi Yas Island, with giant LED screens. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's dentro del hotel Hilton de Yas Island, en Abu Dabi, con pantallas LED gigantes. Pone deporte en directo.",
+    "source": "mccaffertysyas.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "orihuela-mccaffertys-cabo-roig",
+    "name": "McCafferty's Cabo Roig",
+    "city": "Orihuela",
+    "zone": "Cabo Roig",
+    "address": "C. Cielo, 3, Bajo C (C.C. Aguamarina), 03189 Orihuela, Alicante",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 37.9142807,
+    "lng": -0.7371431,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+Cabo+Roig+C.+Cielo%2C+3%2C+Bajo+C+%28C.C.+Aguamarina%29%2C+03189+Orihuela%2C+Alicante",
+    "web": "https://caboroig.mccaffertysbars.com",
+    "instagram": "@mccaffertyscaboroig",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group in Cabo Roig, on the Orihuela Costa. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en Cabo Roig, en Orihuela Costa. Pone deporte en directo.",
+    "source": "caboroig.mccaffertysbars.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
+  },
+  {
+    "id": "orihuela-mccaffertys-la-zenia",
+    "name": "McCafferty's La Zenia",
+    "city": "Orihuela",
+    "zone": "La Zenia",
+    "address": "Calle de las Flores, local 17, 03189 Orihuela, Alicante",
+    "sports": [
+      "football",
+      "rugby"
+    ],
+    "lat": 37.9253287,
+    "lng": -0.729864,
+    "maps": "https://maps.google.com/?q=McCafferty%27s+La+Zenia+Calle+de+las+Flores%2C+local+17%2C+03189+Orihuela%2C+Alicante",
+    "web": "https://lazenia.mccaffertysbars.com",
+    "instagram": "@mccaffertyslazenia",
+    "tags": [
+      "football",
+      "rugby",
+      "irish pub",
+      "sports bar"
+    ],
+    "bestFor": "Live sport",
+    "notes": "Irish pub of the McCafferty's group in La Zenia, on the Orihuela Costa. It shows live sport.",
+    "notesEs": "Pub irlandés del grupo McCafferty's en La Zenia, en Orihuela Costa. Pone deporte en directo.",
+    "source": "lazenia.mccaffertysbars.com; Google Maps pin linked by the bar",
+    "isPena": false,
+    "community": false
   }
 ]
