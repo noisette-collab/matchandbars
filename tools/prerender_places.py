@@ -38,7 +38,7 @@ TEAM_PAGES = {
     "Manchester United": "manutd.html", "Bayern": "bayern.html", "Arsenal": "arsenal.html",
     "Everton": "everton.html", "Manchester City": "manchester-city.html",
     "Chelsea": "chelsea.html", "Tottenham": "tottenham.html", "Leeds United": "leeds.html", "Newcastle": "newcastle.html", "Benfica": "benfica.html",
-    "Porto": "fc-porto.html", "Borussia Dortmund": "borussia-dortmund.html", "San Francisco 49ers": "49ers.html",
+    "Porto": "fc-porto.html", "Borussia Dortmund": "borussia-dortmund.html", "Real Betis": "real-betis.html", "Sevilla": "sevilla-fc.html", "Athletic Club": "athletic-club.html", "San Francisco 49ers": "49ers.html",
 }
 
 # Other bars listed on a team-in-city page (the rest are on the city page)
@@ -75,7 +75,7 @@ CONTINENT_NAMES = {
 }
 # League of each team page (header menu and home explorer) with its short name for the menu; every team of TEAMS must be here
 TEAM_LEAGUE = {
-    "laliga": {"Barcelona": "Barça", "Atlético Madrid": "Atlético Madrid", "Real Madrid": "Real Madrid"},
+    "laliga": {"Barcelona": "Barça", "Atlético Madrid": "Atlético Madrid", "Real Madrid": "Real Madrid", "Athletic Club": "Athletic Club", "Sevilla": "Sevilla FC", "Real Betis": "Real Betis"},
     "premier": {"Arsenal": "Arsenal", "Everton": "Everton", "Liverpool": "Liverpool", "Manchester City": "Manchester City",
                 "Manchester United": "Manchester United", "Chelsea": "Chelsea", "Tottenham": "Tottenham", "Leeds United": "Leeds United",
                 "Newcastle": "Newcastle United"},

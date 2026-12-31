@@ -22833,6 +22833,8 @@
   {
     "id": "bilbao-covent-garden",
     "name": "Covent Garden",
+    "venue": "bilbao-covent-garden",
+    "venueName": "Covent Garden",
     "city": "Bilbao",
     "zone": "Indautxu",
     "barrio": "Indautxu",
@@ -126495,6 +126497,989 @@
     "source": "Official Borussia Dortmund fan map (placetobvb.bvb.de)",
     "isPena": true,
     "team": "Borussia Dortmund",
+    "community": false
+  },
+  {
+    "id": "betis-sevilla-los-remedios",
+    "name": "Peña Bética Los Remedios",
+    "city": "Sevilla",
+    "zone": "Los Remedios",
+    "address": "Av. Flota de Indias, 16, 41011 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.37163,
+    "lng": -6.00033,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+B%C3%A9tica+Los+Remedios+Av.+Flota+de+Indias%2C+16%2C+41011+Sevilla",
+    "instagram": "@penabeticalosremedios_",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Official Real Betis supporters club with its own bar in Los Remedios. It shows every Betis match.",
+    "notesEs": "Peña oficial del Real Betis con bar propio en Los Remedios. Pone todos los partidos del Betis.",
+    "source": "Real Betis official supporters club list 2025/26; CartoCiudad; watchpartyradar.com",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "betis-sevilla-puerta-de-la-carne",
+    "name": "Peña Bética Puerta de la Carne",
+    "city": "Sevilla",
+    "zone": "Santa Cruz",
+    "address": "C. Santa María la Blanca, 12, 41004 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.38629,
+    "lng": -5.98772,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+B%C3%A9tica+Puerta+de+la+Carne+C.+Santa+Mar%C3%ADa+la+Blanca%2C+12%2C+41004+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Historic Real Betis supporters club from 1927, in the old town next to Santa Cruz. It is one of the official bars for watching Betis.",
+    "notesEs": "Peña histórica del Real Betis, de 1927, en el centro, junto al barrio de Santa Cruz. Es uno de los bares oficiales para ver al Betis.",
+    "source": "Real Betis official supporters club list 2025/26; CartoCiudad; watchpartyradar.com; lavozdelsur.es",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "betis-sevilla-la-corza",
+    "name": "Peña Bética La Corza",
+    "city": "Sevilla",
+    "zone": "La Corza",
+    "address": "C. Rafael González Romero, 2, 41008 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.402,
+    "lng": -5.96892,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+B%C3%A9tica+La+Corza+C.+Rafael+Gonz%C3%A1lez+Romero%2C+2%2C+41008+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Official Real Betis supporters club with its own bar in La Corza. Regulars recommend it for watching Betis.",
+    "notesEs": "Peña oficial del Real Betis con bar propio en La Corza. Los habituales la recomiendan para ver al Betis.",
+    "source": "Real Betis official supporters club list 2025/26; CartoCiudad",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "betis-valencina-manuel-montilla",
+    "name": "Peña Bética Manuel Montilla Suárez",
+    "city": "Valencina de la Concepción",
+    "zone": "Valencina de la Concepción",
+    "address": "Av. de Andalucía, 15, 41907 Valencina de la Concepción, Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.41509,
+    "lng": -6.07418,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+B%C3%A9tica+Manuel+Montilla+Su%C3%A1rez+Av.+de+Andaluc%C3%ADa%2C+15%2C+41907+Valencina+de+la+Concepci%C3%B3n%2C+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Official Real Betis supporters club with its own bar in Valencina, liveliest on match days.",
+    "notesEs": "Peña oficial del Real Betis con bar propio en Valencina, con más ambiente los días de partido.",
+    "source": "Real Betis official supporters club list 2025/26; CartoCiudad",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "betis-cazalla-manuel-ruiz-de-lopera",
+    "name": "Peña Bética Manuel Ruiz de Lopera",
+    "city": "Cazalla de la Sierra",
+    "zone": "Cazalla de la Sierra",
+    "address": "C. Egido, 1, 41370 Cazalla de la Sierra, Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.93224,
+    "lng": -5.76055,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+B%C3%A9tica+Manuel+Ruiz+de+Lopera+C.+Egido%2C+1%2C+41370+Cazalla+de+la+Sierra%2C+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Official Real Betis supporters club with its own bar in Cazalla de la Sierra. It shows football; if you are not a member, ask at the door.",
+    "notesEs": "Peña oficial del Real Betis con bar propio en Cazalla de la Sierra. Pone fútbol; si no eres socio, pregunta al entrar.",
+    "source": "Real Betis official supporters club list 2025/26; CartoCiudad",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "betis-utrera-santa-ana",
+    "name": "Peña Bética de Utrera",
+    "city": "Utrera",
+    "zone": "Utrera",
+    "address": "Plaza Santa Ana, 1, 41710 Utrera, Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.18145,
+    "lng": -5.78457,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+B%C3%A9tica+de+Utrera+Plaza+Santa+Ana%2C+1%2C+41710+Utrera%2C+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Official Real Betis supporters club with its own bar on Plaza Santa Ana, where fans go for tapas and the football.",
+    "notesEs": "Peña oficial del Real Betis con bar propio en la plaza Santa Ana, donde la afición va de tapas y a ver el fútbol.",
+    "source": "Real Betis official supporters club list 2025/26; CartoCiudad",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "betis-el-coronil-coronilena",
+    "name": "Peña Bética Coronileña",
+    "city": "El Coronil",
+    "zone": "El Coronil",
+    "address": "C. San Roque, 17, 41760 El Coronil, Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.08021,
+    "lng": -5.63324,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+B%C3%A9tica+Coronile%C3%B1a+C.+San+Roque%2C+17%2C+41760+El+Coronil%2C+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Official Real Betis supporters club with its own bar in El Coronil, where local fans watch the team.",
+    "notesEs": "Peña oficial del Real Betis con bar propio en El Coronil, donde la afición del pueblo ve al equipo.",
+    "source": "Real Betis official supporters club list 2025/26; CartoCiudad",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "betis-mataro-roman-pacheco",
+    "name": "Peña Bética Román Pacheco",
+    "city": "Mataró",
+    "zone": "Mataró",
+    "address": "C. Boixa, 9, 08303 Mataró, Barcelona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.54694,
+    "lng": 2.42877,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+B%C3%A9tica+Rom%C3%A1n+Pacheco+C.+Boixa%2C+9%2C+08303+Matar%C3%B3%2C+Barcelona",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Official Real Betis supporters club with its own bar in Mataró, up the coast from Barcelona. Fans gather there for the matches.",
+    "notesEs": "Peña oficial del Real Betis con bar propio en Mataró, en la costa al norte de Barcelona. La afición se reúne allí para ver los partidos.",
+    "source": "Real Betis official supporters club list 2025/26; CartoCiudad",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "betis-torrejon-cafeteria-dean",
+    "name": "Peña Bética de Torrejón (Cafetería Dean)",
+    "city": "Torrejón de Ardoz",
+    "zone": "Torrejón de Ardoz",
+    "address": "C. Circunvalación, 6 (posterior), 28850 Torrejón de Ardoz, Madrid",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.44992,
+    "lng": -3.46267,
+    "maps": "https://maps.google.com/?q=Cafeter%C3%ADa+Dean+C.+Circunvalaci%C3%B3n%2C+6+%28posterior%29%2C+28850+Torrej%C3%B3n+de+Ardoz%2C+Madrid",
+    "instagram": "@betistorrejon",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Official Real Betis supporters club near Madrid. They watch Betis together at Cafetería Dean.",
+    "notesEs": "Peña oficial del Real Betis cerca de Madrid. Ven juntos al Betis en la Cafetería Dean.",
+    "source": "Real Betis official supporters club list 2025/26; CartoCiudad; fiestasdetorrejon.es",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "betis-fuentes-de-leon-el-pozito",
+    "name": "Peña Bética de Fuentes de León (Bar El Pozito)",
+    "city": "Fuentes de León",
+    "zone": "Fuentes de León",
+    "address": "Plaza Martínez Campos, 2, 06280 Fuentes de León, Badajoz",
+    "sports": [
+      "football"
+    ],
+    "lat": 38.06817,
+    "lng": -6.53667,
+    "maps": "https://maps.google.com/?q=Bar+El+Pozito+Plaza+Mart%C3%ADnez+Campos%2C+2%2C+06280+Fuentes+de+Le%C3%B3n%2C+Badajoz",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Official Real Betis supporters club in Badajoz province. Bar El Pozito has a giant screen for the matches.",
+    "notesEs": "Peña oficial del Real Betis en la provincia de Badajoz. El Bar El Pozito tiene pantalla gigante para los partidos.",
+    "source": "Real Betis official supporters club list 2025/26; CartoCiudad",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "betis-malaga-la-tribuna",
+    "name": "Peña Bética de Málaga (Bar La Tribuna)",
+    "city": "Málaga",
+    "zone": "Centro",
+    "address": "C. Carretería, 13, 29008 Málaga",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.72218,
+    "lng": -4.4247,
+    "maps": "https://maps.google.com/?q=Bar+La+Tribuna+C.+Carreter%C3%ADa%2C+13%2C+29008+M%C3%A1laga",
+    "web": "https://pbeticademalaga.es",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Real Betis matches",
+    "notes": "Official Real Betis supporters club no. 589. They meet at Bar La Tribuna, in the centre of Málaga, to watch the matches.",
+    "notesEs": "Peña oficial del Real Betis n.º 589. Se reúnen en el Bar La Tribuna, en el centro de Málaga, para ver los partidos.",
+    "source": "Real Betis official supporters club list 2025/26; CartoCiudad; pbeticademalaga.es",
+    "isPena": true,
+    "team": "Real Betis",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-macarena",
+    "name": "Peña Sevillista Macarena",
+    "city": "Sevilla",
+    "zone": "Macarena",
+    "address": "C. Feria, 152, 41002 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.4019,
+    "lng": -5.99172,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+Macarena+C.+Feria%2C+152%2C+41002+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar on Calle Feria. A small room full of club colours, recommended for the matches.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio en la calle Feria. Local pequeño, lleno de recuerdos del club y recomendado para ver los partidos.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-marcelo-campanal",
+    "name": "Peña Sevillista Marcelo Campanal",
+    "city": "Sevilla",
+    "zone": "Cerro-Amate",
+    "address": "C. Puerto de Piqueras, 4, 41006 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.37624,
+    "lng": -5.95379,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+Marcelo+Campanal+C.+Puerto+de+Piqueras%2C+4%2C+41006+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar, named after the great 1950s defender.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio, con el nombre del gran defensa de los años cincuenta.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-el-fontanal",
+    "name": "Peña Sevillista El Fontanal",
+    "city": "Sevilla",
+    "zone": "El Fontanal",
+    "address": "C. Pinta, 37, 41008 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.39909,
+    "lng": -5.97797,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+El+Fontanal+C.+Pinta%2C+37%2C+41008+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar. Non-members can come in to watch the match; it fills up, so arrive early.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio. También entra quien no es socio a ver el partido; se llena, así que llega pronto.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-la-oliva",
+    "name": "Peña Sevillista Ntra. Sra. de la Oliva",
+    "city": "Sevilla",
+    "zone": "La Oliva",
+    "address": "Bda. Ntra. Sra. de la Oliva, 33, 41013 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.36539,
+    "lng": -5.9713,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+Ntra.+Sra.+de+la+Oliva+Bda.+Ntra.+Sra.+de+la+Oliva%2C+33%2C+41013+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar in the south of the city, with live sport on screen.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio en el sur de la ciudad, con deporte en directo en pantalla.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-san-bernardo",
+    "name": "Peña Cultural Sevillista San Bernardo",
+    "city": "Sevilla",
+    "zone": "San Bernardo",
+    "address": "C. Ventura de la Vega, 2, local 2D, 41005 Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.38209,
+    "lng": -5.97163,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Cultural+Sevillista+San+Bernardo+C.+Ventura+de+la+Vega%2C+2%2C+local+2D%2C+41005+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar, a short walk from the Ramón Sánchez-Pizjuán.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio, a un paseo del Ramón Sánchez-Pizjuán.",
+    "source": "fpsevillistas.com; CartoCiudad; sanbernardosfc.com",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-la-algaba",
+    "name": "Peña Sevillista de La Algaba",
+    "city": "La Algaba",
+    "zone": "La Algaba",
+    "address": "C. Rodríguez de la Borbolla, 44, 41980 La Algaba, Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.46129,
+    "lng": -6.01568,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+de+La+Algaba+C.+Rodr%C3%ADguez+de+la+Borbolla%2C+44%2C+41980+La+Algaba%2C+Sevilla",
+    "instagram": "@barsevillista._",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar in La Algaba, where the town's Sevilla fans watch the matches.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio en La Algaba, donde los sevillistas del pueblo ven los partidos.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-salteras",
+    "name": "Peña Sevillista de Salteras",
+    "city": "Salteras",
+    "zone": "Salteras",
+    "address": "C. Juan Ramón Jiménez, 5, 41909 Salteras, Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.41783,
+    "lng": -6.10896,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+de+Salteras+C.+Juan+Ram%C3%B3n+Jim%C3%A9nez%2C+5%2C+41909+Salteras%2C+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar in Salteras, west of Seville.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio en Salteras, al oeste de Sevilla.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-villamanrique",
+    "name": "Peña Sevillista de Villamanrique",
+    "city": "Villamanrique de la Condesa",
+    "zone": "Villamanrique de la Condesa",
+    "address": "C. Pilas, 11, 41850 Villamanrique de la Condesa, Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.24702,
+    "lng": -6.30674,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+de+Villamanrique+C.+Pilas%2C+11%2C+41850+Villamanrique+de+la+Condesa%2C+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar in Villamanrique, on the edge of Doñana.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio en Villamanrique, junto a Doñana.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-carmona",
+    "name": "Peña Sevillista de Carmona",
+    "city": "Carmona",
+    "zone": "Carmona",
+    "address": "C. Cristóbal Colón, 1, 41410 Carmona, Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.46504,
+    "lng": -5.64861,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+de+Carmona+C.+Crist%C3%B3bal+Col%C3%B3n%2C+1%2C+41410+Carmona%2C+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar in Carmona. Loud and busy on match days.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio en Carmona. Ruidosa y llena los días de partido.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-puerto-real",
+    "name": "Peña Sevillista de Puerto Real",
+    "city": "Puerto Real",
+    "zone": "Puerto Real",
+    "address": "C. San Francisco, 30, 11510 Puerto Real, Cádiz",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.52806,
+    "lng": -6.18679,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+de+Puerto+Real+C.+San+Francisco%2C+30%2C+11510+Puerto+Real%2C+C%C3%A1diz",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar in the Bay of Cádiz, good value for food and football.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio en la bahía de Cádiz, económica para comer y ver el fútbol.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-almonte-antonio-puerta",
+    "name": "Peña Sevillista Antonio Puerta",
+    "city": "Almonte",
+    "zone": "Almonte",
+    "address": "C. Senda de los Tunos, 105, 21730 Almonte, Huelva",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.26102,
+    "lng": -6.52593,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+Antonio+Puerta+C.+Senda+de+los+Tunos%2C+105%2C+21730+Almonte%2C+Huelva",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar in Almonte, named after Antonio Puerta.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio en Almonte, con el nombre de Antonio Puerta.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-barcelona-1000-km-nervion",
+    "name": "Peña Sevillista A 1000 km de Nervión (Bar Tres Vilas)",
+    "city": "Barcelona",
+    "zone": "Les Corts",
+    "address": "C. Berlín, 22, 08014 Barcelona",
+    "sports": [
+      "football"
+    ],
+    "lat": 41.38266,
+    "lng": 2.13813,
+    "maps": "https://maps.google.com/?q=Bar+Tres+Vilas+C.+Berl%C3%ADn%2C+22%2C+08014+Barcelona",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club in Barcelona. They have met at Bar Tres Vilas since 2014.",
+    "notesEs": "Peña oficial del Sevilla FC en Barcelona. Se reúne en el Bar Tres Vilas desde 2014.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-bormujos",
+    "name": "Peña Cultural Sevillista de Bormujos",
+    "city": "Bormujos",
+    "zone": "Bormujos",
+    "address": "C. Daoiz, 20, 41930 Bormujos, Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.37146,
+    "lng": -6.07216,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Cultural+Sevillista+de+Bormujos+C.+Daoiz%2C+20%2C+41930+Bormujos%2C+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar in Bormujos, with a large room for watching football.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio en Bormujos, con una sala grande para ver el fútbol.",
+    "source": "fpsevillistas.com; CartoCiudad",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-ubrique",
+    "name": "Peña Sevillista de Ubrique",
+    "city": "Ubrique",
+    "zone": "Ubrique",
+    "address": "Plaza de Colón, 2, 11600 Ubrique, Cádiz",
+    "sports": [
+      "football"
+    ],
+    "lat": 36.676638,
+    "lng": -5.443479,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Sevillista+de+Ubrique+Plaza+de+Col%C3%B3n%2C+2%2C+11600+Ubrique%2C+C%C3%A1diz",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar in the Sierra de Cádiz, founded in 1982 and on Plaza de Colón since 2019.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio en la Sierra de Cádiz, fundada en 1982 y en la plaza de Colón desde 2019.",
+    "source": "fpsevillistas.com; CartoCiudad; elperiodicodeubrique.com",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "sevilla-pena-marchena",
+    "name": "Peña Cultural Sevillista de Marchena",
+    "city": "Marchena",
+    "zone": "Marchena",
+    "address": "C. Las Torres, 37, 41620 Marchena, Sevilla",
+    "sports": [
+      "football"
+    ],
+    "lat": 37.329233,
+    "lng": -5.415256,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Cultural+Sevillista+de+Marchena+C.+Las+Torres%2C+37%2C+41620+Marchena%2C+Sevilla",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Sevilla matches",
+    "notes": "Official Sevilla FC supporters club with its own bar, founded in 1964. For the 2023 Europa League final it put a giant screen in the street.",
+    "notesEs": "Peña oficial del Sevilla FC con bar propio, fundada en 1964. En la final de la Europa League de 2023 puso una pantalla gigante en la calle.",
+    "source": "fpsevillistas.com; CartoCiudad; marchenasecreta.com; diarioavanza.es",
+    "isPena": true,
+    "team": "Sevilla",
+    "community": false
+  },
+  {
+    "id": "athletic-bilbao-casco-viejo",
+    "name": "Peña Athletic Casco Viejo",
+    "city": "Bilbao",
+    "zone": "Casco Viejo",
+    "address": "Pilota kalea, 7, 48005 Bilbao",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.257535,
+    "lng": -2.925585,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Athletic+Casco+Viejo+Pilota+kalea%2C+7%2C+48005+Bilbao",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Official Athletic Club supporters club with its own bar in the old town, one of the official places to watch Athletic.",
+    "notesEs": "Peña oficial del Athletic Club con bar propio en el Casco Viejo, uno de los locales oficiales para ver al Athletic.",
+    "source": "aupaathletic.com; CartoCiudad; watchpartyradar.com",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
+  },
+  {
+    "id": "athletic-bilbao-covent-garden",
+    "name": "Peña Athletic Covent Garden (Covent Garden)",
+    "venue": "bilbao-covent-garden",
+    "venueName": "Covent Garden",
+    "city": "Bilbao",
+    "zone": "Indautxu",
+    "address": "Doktor Areilza Zumarkalea, 28, 48009 Bilbao",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.261793,
+    "lng": -2.942488,
+    "maps": "https://maps.google.com/?q=Covent+Garden+Doktor+Areilza+Zumarkalea%2C+28%2C+48009+Bilbao",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Official Athletic Club supporters club based at the Covent Garden pub in Indautxu.",
+    "notesEs": "Peña oficial del Athletic Club con sede en el pub Covent Garden, en Indautxu.",
+    "source": "aupaathletic.com; CartoCiudad",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
+  },
+  {
+    "id": "athletic-barakaldo-beurko-berria",
+    "name": "Peña Athletic Beurko Berria",
+    "city": "Barakaldo",
+    "zone": "Beurko",
+    "address": "Miranda etorbidea, 2, 48902 Barakaldo, Bizkaia",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.298904,
+    "lng": -2.993728,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Athletic+Beurko+Berria+Miranda+etorbidea%2C+2%2C+48902+Barakaldo%2C+Bizkaia",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Official Athletic Club supporters club in the Beurko area of Barakaldo, where members watch the matches together.",
+    "notesEs": "Peña oficial del Athletic Club en la zona de Beurko, en Barakaldo, donde los socios ven juntos los partidos.",
+    "source": "aupaathletic.com; CartoCiudad; watchpartyradar.com",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
+  },
+  {
+    "id": "athletic-basauri-javi-martinez-toison-de-oro",
+    "name": "Peña Athletic Javi Martínez (Toisón de Oro)",
+    "city": "Basauri",
+    "zone": "Basauri",
+    "address": "Bidearte kalea, 2, 48970 Basauri, Bizkaia",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.23739,
+    "lng": -2.89111,
+    "maps": "https://maps.google.com/?q=Tois%C3%B3n+de+Oro+Bidearte+kalea%2C+2%2C+48970+Basauri%2C+Bizkaia",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Official Athletic Club supporters club based at the Toisón de Oro bar in Basauri.",
+    "notesEs": "Peña oficial del Athletic Club con sede en el bar Toisón de Oro de Basauri.",
+    "source": "aupaathletic.com; CartoCiudad",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
+  },
+  {
+    "id": "athletic-sestao-valverde-txurruka",
+    "name": "Peña Athletic Valverde (Bar Txurruka)",
+    "city": "Sestao",
+    "zone": "Sestao",
+    "address": "Txabarri kalea, 14, 48910 Sestao, Bizkaia",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.311231,
+    "lng": -3.002778,
+    "maps": "https://maps.google.com/?q=Bar+Txurruka+Txabarri+kalea%2C+14%2C+48910+Sestao%2C+Bizkaia",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Official Athletic Club supporters club based at Bar Txurruka in Sestao, one of the official places to watch Athletic.",
+    "notesEs": "Peña oficial del Athletic Club con sede en el Bar Txurruka de Sestao, uno de los locales oficiales para ver al Athletic.",
+    "source": "aupaathletic.com; CartoCiudad; watchpartyradar.com",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
+  },
+  {
+    "id": "athletic-madrid-txanberiko-lehoiak-campiello",
+    "name": "Txanberiko Lehoiak (Campiello)",
+    "city": "Madrid",
+    "zone": "Chamberí",
+    "address": "Glorieta del General Álvarez de Castro, 3, 28010 Madrid",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.43727,
+    "lng": -3.70242,
+    "maps": "https://maps.google.com/?q=Campiello+Glorieta+del+General+%C3%81lvarez+de+Castro%2C+3%2C+28010+Madrid",
+    "instagram": "@txanberikolehoiakofiziala",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Official Athletic Club supporters club in Chamberí. They watch the matches at the Campiello bar-restaurant.",
+    "notesEs": "Peña oficial del Athletic Club en Chamberí. Ven los partidos en el bar restaurante Campiello.",
+    "source": "aupaathletic.com; CartoCiudad",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
+  },
+  {
+    "id": "athletic-madrid-pena-madrilena",
+    "name": "Peña Athletic Madrileña",
+    "city": "Madrid",
+    "zone": "Ciudad Lineal",
+    "address": "C. Gregorio Donas, 19, local K, 28017 Madrid",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.42922,
+    "lng": -3.63823,
+    "maps": "https://maps.google.com/?q=Pe%C3%B1a+Athletic+Madrile%C3%B1a+C.+Gregorio+Donas%2C+19%2C+local+K%2C+28017+Madrid",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Official Athletic Club supporters club with its own premises. Visiting fans are welcome to watch the match with them.",
+    "notesEs": "Peña oficial del Athletic Club con local propio. Invitan a quien esté de paso por Madrid a ver el partido con ellos.",
+    "source": "aupaathletic.com; CartoCiudad",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
+  },
+  {
+    "id": "athletic-caceres-lezama-maryand",
+    "name": "Peña Athletic Cacereña Lezama (Café Bar MarYand)",
+    "city": "Cáceres",
+    "zone": "Cáceres",
+    "address": "Avda. de Cervantes, 2, 10005 Cáceres",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.46049,
+    "lng": -6.37204,
+    "maps": "https://maps.google.com/?q=Caf%C3%A9+Bar+MarYand+Avda.+de+Cervantes%2C+2%2C+10005+C%C3%A1ceres",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Official Athletic Club supporters club in Cáceres. They meet at Café Bar MarYand to watch the matches.",
+    "notesEs": "Peña oficial del Athletic Club en Cáceres. Se reúnen en el Café Bar MarYand para ver los partidos.",
+    "source": "athletic-club.eus; CartoCiudad",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
+  },
+  {
+    "id": "athletic-bilbao-marcelo-bielsa-baserri",
+    "name": "Peña Athletic Marcelo Bielsa (Bar Baserri)",
+    "city": "Bilbao",
+    "zone": "La Peña",
+    "address": "Zamakola, 59, 48003 Bilbao",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.24143,
+    "lng": -2.92346,
+    "maps": "https://maps.google.com/?q=Bar+Baserri+Zamakola%2C+59%2C+48003+Bilbao",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Official Athletic Club supporters club named after the Argentine coach. Bar Baserri has TVs for the Athletic matches.",
+    "notesEs": "Peña oficial del Athletic Club con el nombre del entrenador argentino. El Bar Baserri tiene televisores para los partidos del Athletic.",
+    "source": "aupaathletic.com; CartoCiudad; infobae.com",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
+  },
+  {
+    "id": "athletic-boise-leku-ona",
+    "name": "Boiseko Athletic Club (Leku Ona)",
+    "city": "Boise",
+    "zone": "Downtown",
+    "address": "117 S 6th St, Boise, ID 83702",
+    "sports": [
+      "football"
+    ],
+    "lat": 43.61386,
+    "lng": -116.202,
+    "maps": "https://maps.google.com/?q=Leku+Ona+117+S+6th+St%2C+Boise%2C+ID+83702",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Athletic supporters club in Boise's Basque quarter. The club listed Leku Ona among its 2024 watch parties.",
+    "notesEs": "Peña del Athletic en el barrio vasco de Boise. El club incluyó Leku Ona en su lista de lugares para ver al equipo en 2024.",
+    "source": "athletic-club.eus; OpenStreetMap",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
+  },
+  {
+    "id": "athletic-alcorcon-la-catedral-bayona",
+    "name": "Peña La Catedral de Alcorcón (Bar Bayona)",
+    "city": "Alcorcón",
+    "zone": "Alcorcón",
+    "address": "C. Matadero, 5, 28921 Alcorcón, Madrid",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.34643,
+    "lng": -3.82589,
+    "maps": "https://maps.google.com/?q=Bar+Bayona+C.+Matadero%2C+5%2C+28921+Alcorc%C3%B3n%2C+Madrid",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Athletic Club matches",
+    "notes": "Official Athletic Club supporters club founded in 2015. They meet at Bar Bayona to watch the matches.",
+    "notesEs": "Peña oficial del Athletic Club fundada en 2015. Se reúnen en el Bar Bayona para ver los partidos.",
+    "source": "lacatedraldealcorcon.blogspot.com; CartoCiudad",
+    "isPena": true,
+    "team": "Athletic Club",
+    "community": false
+  },
+  {
+    "id": "valencia-madrid-18-de-marc-el-fresno",
+    "name": "Penya Valencianista 18 de Març (Restaurante El Fresno)",
+    "city": "Madrid",
+    "zone": "Salamanca",
+    "address": "C. Conde de Vilches, 12, 28028 Madrid",
+    "sports": [
+      "football"
+    ],
+    "lat": 40.43584,
+    "lng": -3.6691,
+    "maps": "https://maps.google.com/?q=Restaurante+El+Fresno+C.+Conde+de+Vilches%2C+12%2C+28028+Madrid",
+    "web": "https://18demarzo.com",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Valencia matches",
+    "notes": "Valencia CF supporters club in Madrid. Fans are welcome to watch the matches with them at El Fresno.",
+    "notesEs": "Peña del Valencia CF en Madrid. Invitan a ver los partidos con ellos en El Fresno.",
+    "source": "18demarzo.com; CartoCiudad",
+    "isPena": true,
+    "team": "Valencia",
+    "community": false
+  },
+  {
+    "id": "valencia-manises-el-pincha",
+    "name": "El Pincha",
+    "city": "Manises",
+    "zone": "Manises",
+    "address": "C. Torrente, 6, 46940 Manises, Valencia",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.48875,
+    "lng": -0.45873,
+    "maps": "https://maps.google.com/?q=El+Pincha+C.+Torrente%2C+6%2C+46940+Manises%2C+Valencia",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Valencia matches",
+    "notes": "Official Valencia CF bar in the LALIGA directory, close to the airport.",
+    "notesEs": "Bar oficial del Valencia CF en el directorio de LALIGA, cerca del aeropuerto.",
+    "source": "LALIGA official bars directory; watchpartyradar.com; CartoCiudad",
+    "isPena": true,
+    "team": "Valencia",
     "community": false
   }
 ]

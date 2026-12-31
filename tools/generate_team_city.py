@@ -56,6 +56,9 @@ TEAMS = {
     "Tottenham": ("tottenham", "Tottenham"), "Leeds United": ("leeds", "Leeds United"),
     "Newcastle": ("newcastle", "Newcastle United"), "Benfica": ("benfica", "SL Benfica"),
     "Porto": ("fc-porto", "FC Porto"), "Borussia Dortmund": ("borussia-dortmund", "Borussia Dortmund"),
+    "Real Betis": ("real-betis", "Real Betis"),
+    "Sevilla": ("sevilla-fc", "Sevilla FC"),
+    "Athletic Club": ("athletic-club", "Athletic Club"),
     "San Francisco 49ers": ("49ers", "San Francisco 49ers"),
 }
 
@@ -76,7 +79,7 @@ HOME = {
     "Manchester City": ("England", "Europe/London", "15:00"), "Chelsea": ("England", "Europe/London", "15:00"),
     "Tottenham": ("England", "Europe/London", "15:00"), "Leeds United": ("England", "Europe/London", "15:00"),
     "Newcastle": ("England", "Europe/London", "15:00"), "Benfica": ("Portugal", "Europe/Lisbon", "20:15"),
-    "Porto": ("Portugal", "Europe/Lisbon", "20:15"), "Sporting CP": ("Portugal", "Europe/Lisbon", "20:15"), "Borussia Dortmund": ("Germany", "Europe/Berlin", "15:30"), "San Francisco 49ers": ("California", "America/Los_Angeles", "13:25"),
+    "Porto": ("Portugal", "Europe/Lisbon", "20:15"), "Sporting CP": ("Portugal", "Europe/Lisbon", "20:15"), "Borussia Dortmund": ("Germany", "Europe/Berlin", "15:30"), "Real Betis": ("Spain", "Europe/Madrid", "21:00"), "Sevilla": ("Spain", "Europe/Madrid", "21:00"), "Athletic Club": ("Spain", "Europe/Madrid", "21:00"), "San Francisco 49ers": ("California", "America/Los_Angeles", "13:25"),
 }
 
 CITY_TZ = {
