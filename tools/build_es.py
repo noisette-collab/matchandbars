@@ -37,7 +37,7 @@ MEMORY = ROOT / "i18n" / "es.json"
 HAND = ["index", "barcelona", "london", "new-york", "paris", "madrid", "dublin", "berlin", "rome", "amsterdam",
         "munich", "lisbon", "liverpool-city", "manchester", "milan", "zurich", "bilbao", "brussels", "krakow", "cork", "cardiff", "prague", "ljubljana", "charlotte", "los-angeles", "mexico-city", "tokyo", "washington",
         "istanbul", "oslo", "stockholm", "boston", "copenhagen", "philadelphia", "benidorm", "athens", "tilburg", "luxembourg", "pittsburgh", "providence", "galway", "budapest", "cluj-napoca", "tampere",
-        "atlanta", "miami", "jacksonville", "orlando", "tampa", "raleigh", "nashville", "greenville", "houston", "honolulu", "anchorage", "guadalajara-mexico",
+        "atlanta", "miami", "jacksonville", "orlando", "tampa", "raleigh", "nashville", "greenville", "houston", "honolulu", "anchorage", "guadalajara-mexico", "seville",
         "barca", "realmadrid", "atletico", "boca", "river",
         "liverpool", "manutd", "manchester-city", "bayern", "arsenal", "everton", "chelsea", "tottenham", "leeds", "newcastle", "benfica", "fc-porto", "borussia-dortmund", "real-betis", "sevilla-fc", "athletic-club", "49ers", "nfl-spain", "nfl-france",
         "nfl-germany", "nfl-italy", "laliga-china", "india", "this-week", "fixtures", "for-bars", "legal"]
