@@ -65,7 +65,7 @@
     "teams": [
       "Real Betis"
     ],
-    "city": "Seville",
+    "city": "Sevilla",
     "lat": 37.418,
     "lng": -6.001,
     "radius": 450,
@@ -80,7 +80,7 @@
     "teams": [
       "Sevilla"
     ],
-    "city": "Seville",
+    "city": "Sevilla",
     "lat": 37.3845,
     "lng": -5.9702,
     "radius": 350,
@@ -209,5 +209,260 @@
     "notes": "Liverpool fans gather before kick-off at the bars on this road next to the stadium, such as Hotel Anfield (no. 23), with live music and street food, and Taggy's next door (no. 21).",
     "notesEs": "La afición del Liverpool se reúne antes del partido en los bares de esta calle junto al estadio, como el Hotel Anfield (n.º 23), con música en directo y street food, y Taggy's, al lado (n.º 21).",
     "source": "https://hotelanfield.com"
+  },
+  {
+    "id": "emirates",
+    "teams": [
+      "Arsenal"
+    ],
+    "city": "London",
+    "lat": 51.5555,
+    "lng": -0.107,
+    "radius": 450,
+    "name": "Around the Emirates, Holloway and Highbury",
+    "nameEs": "Entorno del Emirates, Holloway y Highbury",
+    "notes": "Arsenal fans fill the pubs of Holloway and Highbury from early on. On match days several of them are for Arsenal fans only and ask for a match ticket or membership card.",
+    "notesEs": "La afición del Arsenal llena desde temprano los pubs de Holloway y Highbury. Los días de partido varios son solo para aficionados del Arsenal y piden la entrada o el carné de socio.",
+    "source": "https://footballgroundguide.com/news/best-pubs-near-emirates-stadium"
+  },
+  {
+    "id": "fulham-broadway",
+    "teams": [
+      "Chelsea"
+    ],
+    "city": "London",
+    "lat": 51.4809,
+    "lng": -0.1935,
+    "radius": 300,
+    "name": "Fulham Broadway and Fulham Road",
+    "nameEs": "Fulham Broadway y Fulham Road",
+    "notes": "Chelsea fans gather along Fulham Road hours before kick-off, and the pubs by Fulham Broadway station fill up two or three hours before. For big matches many ask for a match ticket.",
+    "notesEs": "La afición del Chelsea se concentra en Fulham Road horas antes del partido, y los pubs junto a la estación de Fulham Broadway se llenan dos o tres horas antes. En los partidos grandes muchos piden la entrada.",
+    "source": "https://www.matchdayguide.com/teams/chelsea"
+  },
+  {
+    "id": "tottenham-high-road",
+    "teams": [
+      "Tottenham"
+    ],
+    "city": "London",
+    "lat": 51.604,
+    "lng": -0.0682,
+    "radius": 350,
+    "name": "Tottenham High Road",
+    "nameEs": "Tottenham High Road",
+    "notes": "Spurs fans meet at the pubs and food stalls along the High Road, next to the stadium, hours before kick-off.",
+    "notesEs": "La afición de los Spurs se reúne en los pubs y puestos de comida de High Road, junto al estadio, horas antes del partido.",
+    "source": "https://www.matchdayguide.com/teams/tottenham"
+  },
+  {
+    "id": "fulham-high-street",
+    "teams": [
+      "Fulham"
+    ],
+    "city": "London",
+    "lat": 51.4692,
+    "lng": -0.2102,
+    "radius": 250,
+    "name": "Fulham High Street, by Putney Bridge",
+    "nameEs": "Fulham High Street, junto a Putney Bridge",
+    "notes": "Fulham fans meet at pubs such as The Golden Lion and then walk to Craven Cottage through Bishop's Park, along the Thames.",
+    "notesEs": "La afición del Fulham se reúne en pubs como The Golden Lion y va andando hasta Craven Cottage por Bishop's Park, junto al Támesis.",
+    "source": "https://www.matchdayguide.com/teams/fulham"
+  },
+  {
+    "id": "riverside-east",
+    "teams": [
+      "West Ham"
+    ],
+    "city": "London",
+    "lat": 51.5386,
+    "lng": -0.0122,
+    "radius": 250,
+    "name": "Riverside East, Queen Elizabeth Olympic Park",
+    "nameEs": "Riverside East, Queen Elizabeth Olympic Park",
+    "notes": "The West Ham fan zone, next to the London Stadium: music, street food and a terrace. It is for home fans, with a match ticket.",
+    "notesEs": "La fan zone del West Ham, junto al London Stadium: música, street food y terraza. Es para la afición local, con entrada del partido.",
+    "source": "https://www.matchdayguide.com/teams/west-ham"
+  },
+  {
+    "id": "selhurst",
+    "teams": [
+      "Crystal Palace"
+    ],
+    "city": "London",
+    "lat": 51.3967,
+    "lng": -0.0861,
+    "radius": 300,
+    "name": "Selhurst, around Clifton Road",
+    "nameEs": "Selhurst, entorno de Clifton Road",
+    "notes": "There is no big fan zone at Selhurst Park: Palace fans meet at the local pubs, above all The Clifton Arms, the closest to the ground and for home fans only on match days.",
+    "notesEs": "En Selhurst Park no hay una gran fan zone: la afición del Palace se reúne en los pubs del barrio, sobre todo en The Clifton Arms, el más cercano al estadio y solo para la afición local los días de partido.",
+    "source": "https://www.matchdayguide.com/teams/crystal-palace"
+  },
+  {
+    "id": "kew-bridge",
+    "teams": [
+      "Brentford"
+    ],
+    "city": "London",
+    "lat": 51.4885,
+    "lng": -0.2882,
+    "radius": 250,
+    "name": "Kew Bridge",
+    "nameEs": "Kew Bridge",
+    "notes": "Brentford fans fill the pubs by Kew Bridge station and the Thames, such as the Express Tavern and One Over The Ait, a couple of hours before kick-off.",
+    "notesEs": "La afición del Brentford llena los pubs que hay junto a la estación de Kew Bridge y el Támesis, como el Express Tavern y One Over The Ait, un par de horas antes del partido.",
+    "source": "https://www.matchdayguide.com/teams/brentford"
+  },
+  {
+    "id": "loftus-road",
+    "teams": [
+      "QPR"
+    ],
+    "city": "London",
+    "lat": 51.5099,
+    "lng": -0.231,
+    "radius": 300,
+    "name": "South Africa Road, next to Loftus Road",
+    "nameEs": "South Africa Road, junto a Loftus Road",
+    "notes": "QPR fans meet at the Queens Tavern, next to the stadium and for home fans only, and at the Crown & Sceptre, about ten minutes away on foot.",
+    "notesEs": "La afición del QPR se reúne en el Queens Tavern, junto al estadio y solo para la afición local, y en el Crown & Sceptre, a unos diez minutos andando.",
+    "source": "https://footballgroundguide.com/news/best-pubs-for-fans-near-loftus-road-where-to-drink-queens-park-rangers.html"
+  },
+  {
+    "id": "bermondsey",
+    "teams": [
+      "Millwall"
+    ],
+    "city": "London",
+    "lat": 51.4924,
+    "lng": -0.0626,
+    "radius": 200,
+    "name": "Southwark Park Road, Bermondsey",
+    "nameEs": "Southwark Park Road, Bermondsey",
+    "notes": "Millwall fans meet at The Blue Anchor (no. 251), a long-standing supporters' pub 15-18 minutes on foot from The Den.",
+    "notesEs": "La afición del Millwall se reúne en The Blue Anchor (n.º 251), un pub de toda la vida de la afición, a 15-18 minutos andando de The Den.",
+    "source": "https://footballgroundguide.com/news/best-pubs-for-fans-near-the-den-where-to-drink-millwall.html"
+  },
+  {
+    "id": "the-valley",
+    "teams": [
+      "Charlton"
+    ],
+    "city": "London",
+    "lat": 51.4864,
+    "lng": 0.0362,
+    "radius": 250,
+    "name": "Around The Valley",
+    "nameEs": "Entorno de The Valley",
+    "notes": "The club opens the Fans' Bar and Bartram's at the stadium three hours before kick-off, for season-ticket holders and Charlton fans with a match ticket.",
+    "notesEs": "El club abre el Fans' Bar y Bartram's en el estadio tres horas antes del partido, para abonados y aficionados del Charlton con entrada.",
+    "source": "https://charltonafc.com/fans/fans-bar-bartrams"
+  },
+  {
+    "id": "brisbane-road",
+    "teams": [
+      "Leyton Orient"
+    ],
+    "city": "London",
+    "lat": 51.5606,
+    "lng": -0.0118,
+    "radius": 250,
+    "name": "Around Brisbane Road, Leyton",
+    "nameEs": "Entorno de Brisbane Road, Leyton",
+    "notes": "Orient fans meet at the Coach & Horses, on Leyton High Road and for home fans only, and at the Supporters Club bar, built into the stadium.",
+    "notesEs": "La afición del Orient se reúne en el Coach & Horses, en Leyton High Road y solo para la afición local, y en el bar del Supporters Club, dentro del propio estadio.",
+    "source": "https://liberoguide.com/leyton-orient/"
+  },
+  {
+    "id": "plough-lane",
+    "teams": [
+      "AFC Wimbledon"
+    ],
+    "city": "London",
+    "lat": 51.4309,
+    "lng": -0.1868,
+    "radius": 200,
+    "name": "Plough Lane, behind the South Stand",
+    "nameEs": "Plough Lane, detrás del South Stand",
+    "notes": "AFC Wimbledon fans gather at the Speedway Bar area of the stadium, with food trucks and drinks before the match.",
+    "notesEs": "La afición del AFC Wimbledon se reúne en la zona del Speedway Bar del estadio, con food trucks y bebida antes del partido.",
+    "source": "https://www.stadiumjourney.com/stadiums/cherry-red-records-stadium-afc-wimbledon"
+  },
+  {
+    "id": "old-trafford",
+    "teams": [
+      "Manchester United"
+    ],
+    "city": "Manchester",
+    "lat": 53.4617,
+    "lng": -2.2886,
+    "radius": 300,
+    "name": "Sir Matt Busby Way and Chester Road",
+    "nameEs": "Sir Matt Busby Way y Chester Road",
+    "notes": "United fans walk down Sir Matt Busby Way hours before kick-off, among scarf stalls, and fill The Trafford and the Bishop Blaize. For big matches these pubs ask for a match ticket.",
+    "notesEs": "La afición del United recorre Sir Matt Busby Way horas antes del partido, entre puestos de bufandas, y llena The Trafford y el Bishop Blaize. En los partidos grandes estos pubs piden la entrada.",
+    "source": "https://www.matchdayguide.com/teams/manchester-united"
+  },
+  {
+    "id": "etihad",
+    "teams": [
+      "Manchester City"
+    ],
+    "city": "Manchester",
+    "lat": 53.482,
+    "lng": -2.1992,
+    "radius": 350,
+    "name": "Medlock Square and Grey Mare Lane, by the Etihad",
+    "nameEs": "Medlock Square y Grey Mare Lane, junto al Etihad",
+    "notes": "City fans gather at Medlock Square, the fan zone next to the stadium opened for the 2026-27 season, and at pubs such as Mary D's.",
+    "notesEs": "La afición del City se reúne en Medlock Square, la fan zone junto al estadio estrenada en la temporada 2026-27, y en pubs como Mary D's.",
+    "source": "https://www.matchdayguide.com/teams/manchester-city"
+  },
+  {
+    "id": "regent-road",
+    "teams": [
+      "Everton"
+    ],
+    "city": "Liverpool",
+    "lat": 53.425,
+    "lng": -2.9994,
+    "radius": 300,
+    "name": "Regent Road, Bramley-Moore Dock",
+    "nameEs": "Regent Road, Bramley-Moore Dock",
+    "notes": "Everton fans meet at the bars opposite the Hill Dickinson Stadium, such as The Bramley-Moore, The Terrace and The Bluehouse.",
+    "notesEs": "La afición del Everton se reúne en los bares de enfrente del Hill Dickinson Stadium, como The Bramley-Moore, The Terrace y The Bluehouse.",
+    "source": "https://footballgroundguide.com/news/where-to-eat-and-drink-near-hill-dickinson-stadium-best-pubs-and-restaurants-for-fans.html"
+  },
+  {
+    "id": "pozas",
+    "teams": [
+      "Athletic Club"
+    ],
+    "city": "Bilbao",
+    "lat": 43.2625,
+    "lng": -2.9434,
+    "radius": 250,
+    "name": "Calle Licenciado Poza (Pozas)",
+    "nameEs": "Calle Licenciado Poza (Pozas)",
+    "notes": "The heart of the Athletic pre-match: a street lined with bars between the city centre and San Mamés, full of fans from noon on match days.",
+    "notesEs": "El corazón de la previa del Athletic: una calle llena de bares entre el centro y San Mamés, con aficionados desde el mediodía los días de partido.",
+    "source": "https://www.matchdayguide.com/teams/athletic-bilbao"
+  },
+  {
+    "id": "mestalla",
+    "teams": [
+      "Valencia"
+    ],
+    "city": "Valencia",
+    "lat": 39.4745,
+    "lng": -0.3595,
+    "radius": 200,
+    "name": "Avinguda de Suècia and Plaça del València CF",
+    "nameEs": "Avinguda de Suècia y Plaça del València CF",
+    "notes": "Valencia fans fill the bars and tapas places next to Mestalla, such as Bar Manolo el del Bombo.",
+    "notesEs": "La afición del Valencia llena los bares y sitios de tapas junto a Mestalla, como el Bar Manolo el del Bombo.",
+    "source": "https://www.matchdayguide.com/teams/valencia"
   }
 ]
