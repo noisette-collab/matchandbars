@@ -35,6 +35,7 @@ SECTIONS = [
     ("La Liga", "La Liga", "laliga-header"),
     ("Copa del Rey", "Copa del Rey", "laliga-header"),
     ("Supercopa de España", "Supercopa de España", "laliga-header"),
+    ("Liga Portugal", "Liga Portugal", "laliga-header"),
     ("Taça da Liga", "Taça da Liga", "laliga-header"),
     ("Serie A", "Serie A", "seriea-header"),
     ("Coppa Italia", "Coppa Italia", "seriea-header"),
