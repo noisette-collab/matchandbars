@@ -840,7 +840,24 @@ def parse_thon(page, today):
     return items
 
 
-PARSERS = {"flow": parse_flow, "flowafter": parse_flowafter, "frog": parse_frog, "splitteams": parse_splitteams, "thon": parse_thon, "daylist": parse_daylist, "semana": parse_semana, "mybar": parse_mybar, "blocks": parse_blocks, "wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+def parse_parrilla(page, today):
+    """Hooters Mexico: "NBA Destacado", "Suns", "VS", "Knicks", "jueves 31 de diciembre · 20:00 h". The list
+    is the one shown in all its restaurants in Mexico."""
+    lines, items = page_lines(page), []
+    for i, line in enumerate(lines):
+        m = re.match(r"^\w+ (\d{1,2} de \w+) · (\d{1,2}:\d{2}) h$", line)
+        d = flow_date(m.group(1), today)[0] if m else None
+        block = re.match(r"^(.+)\nVS\s(.+)$", "\n".join(lines[max(0, i - 3):i]).split(" Destacado\n")[-1])
+        if not (d and block):
+            continue
+        teams = [x.strip() for x in block.groups()]
+        if any(x.startswith("NBA") for x in lines[max(0, i - 4):i]):   # "Spurs" alone means Tottenham
+            teams = [re.sub(r"^(?:\w\w )?Spurs$", "San Antonio Spurs", x) for x in teams]
+        items.append((d, m.group(2).zfill(5), teams[0], teams[1], "%s v %s" % tuple(teams)))
+    return items
+
+
+PARSERS = {"parrilla": parse_parrilla, "flow": parse_flow, "flowafter": parse_flowafter, "frog": parse_frog, "splitteams": parse_splitteams, "thon": parse_thon, "daylist": parse_daylist, "semana": parse_semana, "mybar": parse_mybar, "blocks": parse_blocks, "wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
