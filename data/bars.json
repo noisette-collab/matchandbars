@@ -129167,5 +129167,67 @@
     "confirmedMatches": [
       "2026-12-22|Inter|Lazio"
     ]
+  },
+  {
+    "id": "carmel-sahms-ale-house",
+    "name": "Sahm's Ale House (Village of WestClay)",
+    "venue": "carmel-sahms-ale-house",
+    "venueName": "Sahm's Ale House",
+    "city": "Carmel",
+    "zone": "Village of WestClay",
+    "address": "Sahm's Ale House, 12819 E New Market St, Carmel, IN 46032",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.973261,
+    "lng": -86.196853,
+    "maps": "https://maps.google.com/?q=Sahm%27s+Ale+House+12819+E+New+Market+St+Carmel+IN+46032",
+    "instagram": "@sahms_alehouse",
+    "web": "https://www.sahmsalehouse.com",
+    "tags": [
+      "football",
+      "restaurant",
+      "patio"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Restaurant and bar with a patio in the Village of WestClay, Carmel, where Carmel Spurs hold their Tottenham watch parties. Opens at 10:00 AM on Saturdays and Sundays. Phone: +1 317-853-6278.",
+    "notesEs": "Restaurante y bar con terraza en el Village of WestClay, en Carmel, donde los Carmel Spurs organizan sus quedadas para ver al Tottenham. Abre a las 10:00 los sábados y domingos. Teléfono: +1 317-853-6278.",
+    "source": "sahmsalehouse.com; Instagram @carmelspurs; OpenStreetMap",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|Manchester City|Tottenham"
+    ]
+  },
+  {
+    "id": "tottenham-carmel-spurs-sahms-ale-house",
+    "name": "Carmel Spurs (Sahm's Ale House)",
+    "venue": "carmel-sahms-ale-house",
+    "venueName": "Sahm's Ale House",
+    "city": "Carmel",
+    "zone": "Village of WestClay",
+    "address": "Sahm's Ale House, 12819 E New Market St, Carmel, IN 46032",
+    "sports": [
+      "football"
+    ],
+    "lat": 39.973261,
+    "lng": -86.196853,
+    "maps": "https://maps.google.com/?q=Sahm%27s+Ale+House+12819+E+New+Market+St+Carmel+IN+46032",
+    "instagram": "@carmelspurs",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Tottenham matches",
+    "notes": "Carmel Spurs, Tottenham supporters club in Carmel, Indiana. First watch party at Sahm's Ale House: Manchester City vs Tottenham on Sunday 3 January 2027, 11:30 AM (Carmel time). Comment on their Instagram post to have a seat saved.",
+    "notesEs": "Carmel Spurs, peña del Tottenham en Carmel (Indiana). Primera quedada en Sahm's Ale House: Manchester City - Tottenham, el domingo 3 de enero de 2027 a las 11:30 (hora de Carmel). Comenta en su publicación de Instagram para que te guarden sitio.",
+    "source": "Instagram @carmelspurs",
+    "isPena": true,
+    "team": "Tottenham",
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|Manchester City|Tottenham"
+    ]
   }
 ]
