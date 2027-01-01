@@ -35297,7 +35297,9 @@
     "zone": "Malden Centre, Malden",
     "address": "Hugh O'Neill's Pub, 45 Pleasant St, Malden, MA 02148",
     "sports": [
-      "football"
+      "football",
+      "nba",
+      "ice hockey"
     ],
     "lat": 42.42686,
     "lng": -71.06834,
@@ -35309,10 +35311,33 @@
       "sports bar"
     ],
     "bestFor": "Sport at an Irish pub",
-    "notes": "Irish pub and grill in Malden Centre with a function room for parties.",
-    "notesEs": "Pub y grill irlandés en el centro de Malden, con sala para fiestas.",
-    "source": "Instagram @hughoneills; OpenStreetMap",
-    "isPena": false
+    "notes": "Irish pub and grill in Malden Centre with a function room for parties. Satellite bar of LFC Boston, the official Liverpool supporters club.",
+    "notesEs": "Pub y grill irlandés en el centro de Malden, con sala para fiestas. Bar satélite de LFC Boston, la peña oficial del Liverpool.",
+    "source": "Instagram @hughoneills; lfcboston.com/matchday; OpenStreetMap",
+    "isPena": false,
+    "confirmedMatches": ["2027-01-01|Leeds|Everton", "2027-01-02|Liverpool|Coventry", "2027-01-03|Manchester City|Tottenham"]
+  },
+  {
+    "id": "lfc-boston-malden",
+    "name": "LFC Boston (Hugh O'Neill's)",
+    "venue": "malden-hugh-oneills",
+    "venueName": "Hugh O'Neill's Pub",
+    "city": "Boston",
+    "zone": "Malden Centre, Malden",
+    "address": "45 Pleasant St, Malden, MA 02148 (Hugh O'Neill's)",
+    "sports": ["football"],
+    "lat": 42.42686,
+    "lng": -71.06834,
+    "maps": "https://maps.google.com/?q=Hugh+O'Neill's+45+Pleasant+St+Malden+MA",
+    "web": "https://www.lfcboston.com/matchday",
+    "tags": ["football", "liverpool", "peña"],
+    "bestFor": "Liverpool matches",
+    "notes": "Satellite bar of LFC Boston, the official Liverpool supporters club, in Malden. The club's main home is The Phoenix Landing in Cambridge.",
+    "notesEs": "Bar satélite en Malden de LFC Boston, la peña oficial del Liverpool. La sede principal es The Phoenix Landing, en Cambridge.",
+    "source": "lfcboston.com/matchday; Instagram @hughoneills",
+    "isPena": true,
+    "team": "Liverpool",
+    "confirmedMatches": ["2027-01-02|Liverpool|Coventry"]
   },
   {
     "id": "west-roxbury-boston-ale-house",
