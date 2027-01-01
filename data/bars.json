@@ -94792,7 +94792,10 @@
     "bestFor": "football matches",
     "source": "US Census Bureau (address); Match & Bars",
     "isPena": false,
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|Chelsea|Newcastle"
+    ]
   },
   {
     "id": "nashville-almost-friday-sporting-club",
@@ -111864,6 +111867,7 @@
     "sports": ["football"],
     "lat": 36.15077,
     "lng": -86.77773,
+    "instagram": "@music_city_magpies",
     "maps": "https://maps.google.com/?q=Fogg+Street+Lawn+Club+648+Fogg+St%2C+Nashville%2C+TN+37203",
     "tags": ["football", "peña", "fan club"],
     "bestFor": "Newcastle United matches",
@@ -111872,7 +111876,10 @@
     "source": "newcastleunited.com (official supporters clubs directory); OpenStreetMap",
     "isPena": true,
     "team": "Newcastle",
-    "community": false
+    "community": false,
+    "confirmedMatches": [
+      "2027-01-03|Chelsea|Newcastle"
+    ]
   },
   {
     "id": "newcastle-miami-auld-dubliner",
