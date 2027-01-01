@@ -811,12 +811,14 @@ STATS_TX = {
            "data": "data of {date}", "venues": "venues", "cities": "cities", "countries": "countries", "country": "country", "clubs": "supporters clubs",
            "round": "This week ({range})", "nomatch": "no matches left in our calendar",
            "green": "{n} venue{s} confirmed in green for {of}", "ofOne": "its one remaining match", "ofMany": "at least one of its {m} remaining matches",
-           "teamOff": "{label} has no match left in our calendar"},
+           "teamOff": "{label} has no match left in our calendar",
+           "pending": "{p} still to confirm", "see": "See the confirmed ones on the map"},
     "es": {"all": "Match &amp; Bars en cifras", "city": "Match &amp; Bars en {city}", "team": "El {label} en Match &amp; Bars",
            "data": "datos del {date}", "venues": "locales", "cities": "ciudades", "countries": "países", "country": "país", "clubs": "peñas",
            "round": "Esta semana ({range})", "nomatch": "no quedan partidos en nuestro calendario",
            "green": "{n} local{es} confirmado{s} en verde para {of}", "ofOne": "el único partido por jugar", "ofMany": "al menos uno de sus {m} partidos por jugar",
-           "teamOff": "el {label} no tiene partidos por jugar en nuestro calendario"},
+           "teamOff": "el {label} no tiene partidos por jugar en nuestro calendario",
+           "pending": "{p} por confirmar", "see": "Ver los confirmados en el mapa"},
 }
 
 
@@ -890,14 +892,21 @@ def coverage(records, fixtures, lang, kind="all", city="", label="", team=""):
     else:
         round_text = t["green"].format(n=fmt_n(green, lang), s="" if green == 1 else "s", es="" if green == 1 else "es",
                                        of=t["ofOne"] if len(matches) == 1 else t["ofMany"].format(m=len(matches)))
+    # City and team pages: confirmed against still to confirm, and the home map with both filters on (same text in mab.js › fillRound)
+    see = ""
+    if kind != "all" and green:
+        if kind == "city" and len(venues) > green:  # a team's own clubs are always green when it plays
+            round_text += ", " + t["pending"].format(p=fmt_n(len(venues) - green, lang))
+        query = f"city={quote(records[0]['city'])}" if kind == "city" else f"team={quote(team)}"
+        see = f' <a class="mab-seeround" href="{"/es" if lang == "es" else "/"}?{query}&amp;confirmed=week">{t["see"]}</a>.'
     head = t[kind].format(city=esc(city), label=esc(label))
     date_html = f'<time datetime="{today.isoformat()}">{fmt_day(today, lang)} {today.year}</time>'
     block = (f'\n  <section class="wrap" id="mab-stats">'
              f'\n    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5">'
              f'<strong>{head}</strong> ({t["data"].format(date=date_html)}): {" · ".join(items)}.'
-             f' <span class="mab-round">{t["round"].format(range=round_range(start, end, lang))}: {round_text}.</span></p>'
+             f' <span class="mab-round">{t["round"].format(range=round_range(start, end, lang))}: {round_text}.{see}</span></p>'
              f'\n  </section>')
-    plain = html.unescape(re.sub(r"<[^>]+>", "", block)).strip()
+    plain = html.unescape(re.sub(r"<[^>]+>", "", block.replace(see, "") if see else block)).strip()
     return block, plain
 
 
@@ -1035,9 +1044,14 @@ def plural_teams():
             page.write_text(new, encoding="utf-8")
 
 
+# Team-in-city pages with few supporters clubs that are linked from every footer as well
+FOOT_ALSO = {"barca-in-madrid.html"}
+
+
 def footer_links(team_city, lang):
     """Crawlable links to every city page, team page and the main team-in-city pages, written into each footer."""
-    popular = sorted([x for x in team_city if not x.get("noindex")], key=lambda x: (-x["clubs"], x["page"]))[:12]
+    popular = sorted([x for x in team_city if not x.get("noindex")], key=lambda x: (-x["clubs"], x["page"]))
+    popular = popular[:12] + [x for x in popular[12:] if x["page"] in FOOT_ALSO]
     labels = {t: lab for t, (_, lab) in TEAMS.items()}
     row = lambda title, links: (f'\n      <p><strong>{title}:</strong> '
                                 + " · ".join(f'<a href="{href}">{esc(text)}</a>' for href, text in links) + "</p>")

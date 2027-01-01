@@ -41,6 +41,7 @@
       roundWhy: "✅ Confirmed this week:", roundAny: "✅ Confirmed by Match & Bars for this week.", roundMore: (n) => `and ${n} more`,
       statsRound: (r) => `This week (${r})`, statsNone: "no matches left in our calendar", statsOff: (l) => `${l} has no match left in our calendar`,
       statsGreen: (n, m) => `${n} ${n === "1" ? "venue" : "venues"} confirmed in green for ${m === 1 ? "its one remaining match" : `at least one of its ${m} remaining matches`}`,
+      statsPending: (p) => `${p} still to confirm`, statsSee: "See the confirmed ones on the map",
       typeLabel: "Type", sportLabel: "Sport", areaLabel: "Neighbourhood", searchLabel: "Search",
       web: "Website", screens: (n) => n === 1 ? "1 screen" : n + " screens", approx: "approximate location",
       closedDay: "🚫 This venue is closed on the day of this match.",
@@ -81,6 +82,7 @@
       roundWhy: "✅ Confirmado esta semana:", roundAny: "✅ Confirmado por Match & Bars para esta semana.", roundMore: (n) => `y ${n} más`,
       statsRound: (r) => `Esta semana (${r})`, statsNone: "no quedan partidos en nuestro calendario", statsOff: (l) => `el ${l} no tiene partidos por jugar en nuestro calendario`,
       statsGreen: (n, m) => `${n} ${n === "1" ? "local confirmado" : "locales confirmados"} en verde para ${m === 1 ? "el único partido por jugar" : `al menos uno de sus ${m} partidos por jugar`}`,
+      statsPending: (p) => `${p} por confirmar`, statsSee: "Ver los confirmados en el mapa",
       typeLabel: "Tipo", sportLabel: "Deporte", areaLabel: "Barrio", searchLabel: "Buscar",
       web: "Web", screens: (n) => n === 1 ? "1 pantalla" : n + " pantallas", approx: "ubicación aproximada",
       closedDay: "🚫 Este local está cerrado el día de este partido.",
@@ -330,7 +332,7 @@
   const roundGreen = (v, round) => !!round && (roundMatches(v, round).length > 0 || roundFor(v, null).some((r) => !r.match_key));
   // Coverage counter (#mab-stats): the round sentence written by tools/prerender_places.py › coverage(), counted again
   // with the matches left and the live confirmations, so it always equals the "Confirmed this week" filter
-  function fillRound(venues, round, label) {
+  function fillRound(venues, round, label, params) {
     const el = document.querySelector("#mab-stats .mab-round");
     if (!el || !round || !venues.length) return;
     const days = LANG === "es" ? ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"] : ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
@@ -342,9 +344,16 @@
     };
     const range = round.from === round.to ? day(round.to, true) : day(round.from, round.from.slice(0, 7) !== round.to.slice(0, 7)) + " – " + day(round.to, true);
     const n = venues.filter((v) => roundGreen(v, round)).length;
-    const num = LANG === "es" && n < 10000 ? String(n) : n.toLocaleString(LANG === "es" ? "es-ES" : "en-GB");
-    const text = !round.matches.length ? t("statsNone") : label && !n ? t("statsOff", esc(label)) : t("statsGreen", num, round.matches.length);
-    el.innerHTML = t("statsRound", range) + ": " + text + ".";
+    const fmt = (x) => LANG === "es" && x < 10000 ? String(x) : x.toLocaleString(LANG === "es" ? "es-ES" : "en-GB");
+    const num = fmt(n);
+    let text = !round.matches.length ? t("statsNone") : label && !n ? t("statsOff", esc(label)) : t("statsGreen", num, round.matches.length);
+    // City and team pages (params = { city } or { team }): what is still to confirm (cities) and the home map with both filters on
+    let see = "";
+    if (params && n) {
+      if (params.city && venues.length > n) text += ", " + t("statsPending", fmt(venues.length - n));
+      see = ` <a class="mab-seeround" href="${esc(mapHref(Object.assign({}, params, { confirmed: "week" })))}">${t("statsSee")}</a>.`;
+    }
+    el.innerHTML = t("statsRound", range) + ": " + text + "." + see;
   }
   function matchWhen(m) {
     const d = new Date(m.date + "T" + (m.time || "12:00") + ":00Z");
