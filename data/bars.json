@@ -129108,5 +129108,64 @@
     "source": "Instagram @dugout_boatquay; watchpartyradar.com; OpenStreetMap",
     "isPena": false,
     "community": false
+  },
+  {
+    "id": "denpasar-berrys-beer-house",
+    "name": "Berry's Beer House",
+    "venue": "denpasar-berrys-beer-house",
+    "venueName": "Berry's Beer House",
+    "city": "Denpasar",
+    "zone": "Denpasar Barat",
+    "address": "Berry's Beer House, Jl. Teuku Umar Barat No. 110, Pemecutan Klod, Denpasar Barat, Denpasar, Bali 80119, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -8.681977,
+    "lng": 115.191984,
+    "maps": "https://maps.google.com/?q=Berry%27s+Beer+House+Jl.+Teuku+Umar+Barat+No.+110%2C+Denpasar%2C+Bali",
+    "instagram": "@berrysbeerhouse.id",
+    "tags": [
+      "football",
+      "beer garden"
+    ],
+    "bestFor": "Football",
+    "notes": "Open-air beer house in Denpasar with live music that hosts nonton bareng (watch parties), such as Inter matches with Interisti Bali. Over-21s only. Table bookings: +62 361 8451265 or WhatsApp +62 895-2810-9578.",
+    "notesEs": "Cervecería al aire libre en Denpasar, con música en directo, que organiza nonton bareng (quedadas para ver partidos), como los del Inter con Interisti Bali. Solo para mayores de 21 años. Reservas: +62 361 8451265 o WhatsApp +62 895-2810-9578.",
+    "source": "Instagram @berrysbeerhouse.id; Facebook berrysbeerhouse.id; wanderlog.com",
+    "isPena": false,
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-22|Inter|Lazio"
+    ]
+  },
+  {
+    "id": "inter-bali-interisti-berrys-beer-house",
+    "name": "Interisti Bali (Berry's Beer House)",
+    "venue": "denpasar-berrys-beer-house",
+    "venueName": "Berry's Beer House",
+    "city": "Denpasar",
+    "zone": "Denpasar Barat",
+    "address": "Berry's Beer House, Jl. Teuku Umar Barat No. 110, Pemecutan Klod, Denpasar Barat, Denpasar, Bali 80119, Indonesia",
+    "sports": [
+      "football"
+    ],
+    "lat": -8.681977,
+    "lng": 115.191984,
+    "maps": "https://maps.google.com/?q=Berry%27s+Beer+House+Jl.+Teuku+Umar+Barat+No.+110%2C+Denpasar%2C+Bali",
+    "tags": [
+      "football",
+      "peña",
+      "fan club"
+    ],
+    "bestFor": "Inter matches",
+    "notes": "Interisti Bali, Inter fans in Bali. They watched the Supercoppa Italiana final Inter vs Lazio at Berry's Beer House on 23 December 2026 (04:00 WITA).",
+    "notesEs": "Interisti Bali, afición del Inter en Bali. Vieron la final de la Supercoppa Italiana, Inter - Lazio, en Berry's Beer House el 23 de diciembre de 2026 (4:00 WITA).",
+    "source": "Instagram @berrysbeerhouse.id",
+    "isPena": true,
+    "team": "Inter",
+    "community": false,
+    "confirmedMatches": [
+      "2026-12-22|Inter|Lazio"
+    ]
   }
 ]
