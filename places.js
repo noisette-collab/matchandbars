@@ -25,13 +25,13 @@
     "Liverpool": "liverpool-city", "Manchester": "manchester",
     "Milan": "milan", "Zurich": "zurich", "Bilbao": "bilbao", "Brussels": "brussels", "Kraków": "krakow",
     "Cork": "cork", "Cardiff": "cardiff", "Prague": "prague", "Ljubljana": "ljubljana",
-    "Charlotte": "charlotte", "Los Angeles": "los-angeles", "Mexico City": "mexico-city", "Tokyo": "tokyo", "Washington": "washington",
+    "Charlotte": "charlotte", "Los Angeles": "los-angeles", "Mexico City": "mexico-city", "Tokyo": "tokyo", "Singapore": "singapore", "Washington": "washington",
     "Istanbul": "istanbul", "Oslo": "oslo", "Stockholm": "stockholm", "Boston": "boston", "Copenhagen": "copenhagen", "Philadelphia": "philadelphia",
     "Benidorm": "benidorm", "Athens": "athens", "Tilburg": "tilburg", "Luxembourg": "luxembourg", "Pittsburgh": "pittsburgh", "Providence": "providence",
     "Galway": "galway", "Budapest": "budapest", "Cluj-Napoca": "cluj-napoca", "Tampere": "tampere",
     "Atlanta": "atlanta", "Miami": "miami", "Jacksonville": "jacksonville", "Orlando": "orlando", "Tampa": "tampa", "Raleigh": "raleigh", "Nashville": "nashville", "Greenville": "greenville", "Houston": "houston", "Dallas": "dallas", "Honolulu": "honolulu", "Anchorage": "anchorage", "Guadalajara (Mexico)": "guadalajara-mexico", "Sevilla": "seville"
   };
-  const CITY_ES = { "Guadalajara (Mexico)": "Guadalajara (México)", "London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia", "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio", "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo" };
+  const CITY_ES = { "Guadalajara (Mexico)": "Guadalajara (México)", "London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma", "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Milan": "Milán", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia", "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Tokyo": "Tokio", "Singapore": "Singapur", "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo" };
   const CITY_EN = { "Sevilla": "Seville" };
   const cityName = (c) => (LANG === "es" ? CITY_ES : CITY_EN)[c] || c;
 
