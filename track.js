@@ -7,7 +7,7 @@
 //   click_for_bars_cta    any link to /for-bars (cta_location: venue_card, zero_green, nav, home_banner, footer,
 //                         page; venue_state when it comes from a venue card). Not the EN/ES links nor links inside /for-bars
 //   select_match          link to the map with a match already chosen (source match_link, match_key)
-//   click_map_cta         "see it on the map" buttons of city, team and guide pages
+//   click_map_cta         "see it on the map" buttons of city, team and guide pages, and the link of their coverage line
 // venue_state is the colour the visitor saw: green (confirmed), grey (not confirmed for the chosen match) or blue
 // (no match chosen). Product events sent by the pages themselves: select_match (app.js; source selector),
 // match_preselected (app.js; the page was opened with ?match=), select_venue (mab.js; source map_pin, once per venue), search,
@@ -53,7 +53,7 @@
       const where = ctaLocation(a);
       send("click_for_bars_cta", Object.assign({ cta_location: where }, where === "venue_card" ? { venue_state: venueOf(a).venue_state } : {}));
     }
-    else if (a.classList.contains("map-cta")) send("click_map_cta", { link_url: href.slice(0, 120) });
+    else if (a.matches(".map-cta, .mab-seeround")) send("click_map_cta", { link_url: href.slice(0, 120) });
     else if (matchOf(href)) send("select_match", { source: "match_link", match_key: matchOf(href) });
     else if (/^https:\/\//.test(href) && a.closest("article, .card, .mab-pop") && !/matchandbars\.com/.test(href)) send("click_venue_website", venueOf(a));
   }, true);

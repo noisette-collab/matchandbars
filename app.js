@@ -67,7 +67,7 @@
   let featured = new Set();   // venues written in the HTML by tools/prerender_places.py (#home-featured)
   let ctx = {};               // { match: { key, teams, date, competition, label } } or { round } (no match: filter "Confirmed this week")
   let round = null;           // current round from data/fixtures.json (mab.js › roundOf)
-  let listType = "all";       // type filter of the list ("round", "confirmed"), kept when the list is mounted again
+  let listType = params.get("confirmed") ? "round" : "all"; // type filter of the list ("round", "confirmed"), kept when the list is mounted again; ?confirmed=week starts with "Confirmed this week" on
   let scope = { kind: "all" }; // all | city {city} | near {pos, city?, approx?} | text {q}
   let userPos = null;
   let list = null;
