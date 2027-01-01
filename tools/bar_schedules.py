@@ -857,7 +857,38 @@ def parse_parrilla(page, today):
     return items
 
 
-PARSERS = {"parrilla": parse_parrilla, "flow": parse_flow, "flowafter": parse_flowafter, "frog": parse_frog, "splitteams": parse_splitteams, "thon": parse_thon, "daylist": parse_daylist, "semana": parse_semana, "mybar": parse_mybar, "blocks": parse_blocks, "wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+TOM_TEAM = r"(?:the )?((?:76ers|49ers|[A-Z][\w&.'’]*)(?: [A-Z][\w&.'’]*)*)"
+TOM_MATCH = re.compile(TOM_TEAM + r" (?:at|visits?|hosts?|plays?|vs\.?|and) " + TOM_TEAM + r"( meet\b)?")
+
+
+def parse_tomswatch(page, today):
+    """Tom's Watch Bar, one page per restaurant with the week in sentences, in local time: "Sat., Jan. 2: The Lakers
+    visit the Bulls at 5 p.m., the Chargers host the Chiefs at the same time, and...". A match takes the first
+    time after it in its sentence, or the one that opens it ("At 7 p.m., the Lightning visit...")."""
+    items = []
+    for line in page_lines(page):
+        m = re.match(r"^(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\w*\.?, (\w{3,9})\.? (\d{1,2}): (.+)$", line)
+        d = flow_date("%s %s" % (m.group(2), m.group(1)), today)[0] if m else None
+        if not d:
+            continue
+        text = re.sub(r"\bnoon\b", "12 p.m.", m.group(3))
+        for sent in re.split(r"(?<=[ap]\.m\.) (?=[A-Z])|(?<=[a-z]\.)(?<!vs\.) (?=[A-Z])|: ", text):
+            times, last = [], None
+            for t in re.finditer(r"(\d{1,2})(?::(\d\d))? ([ap])\.m\b|at the same time", sent):
+                if t.group(1):
+                    last = "%02d:%s" % (int(t.group(1)) % 12 + (12 if t.group(3) == "p" else 0), t.group(2) or "00")
+                times.append((t.start(), last))
+            opening = times[0][1] if times and re.match(r"At \d", sent) else None
+            for g in TOM_MATCH.finditer(re.sub(r"\bThe (?=[A-Z0-9])", "the ", sent)):
+                if (" and " in g.group(0)) != bool(g.group(3)):   # "Baylor and Missouri meet", not "the Magic and the Lightning"
+                    continue
+                t = opening or next((x for pos, x in times if pos >= g.end(2)), None)
+                if t:
+                    items.append((d, t, g.group(1), g.group(2).strip("."), g.group(0)))
+    return items
+
+
+PARSERS = {"tomswatch": parse_tomswatch, "parrilla": parse_parrilla, "flow": parse_flow, "flowafter": parse_flowafter, "frog": parse_frog, "splitteams": parse_splitteams, "thon": parse_thon, "daylist": parse_daylist, "semana": parse_semana, "mybar": parse_mybar, "blocks": parse_blocks, "wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 

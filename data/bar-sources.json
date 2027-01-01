@@ -2957,5 +2957,69 @@
     "urls": [
       "https://www.oneovertheait.co.uk/live-sport"
     ]
+  },
+  {
+    "id": "los-angeles-toms-watch-bar",
+    "parser": "tomswatch",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://tomswatchbar.com/los-angeles/game-day/"
+    ]
+  },
+  {
+    "id": "indianapolis-toms-watch-bar",
+    "parser": "tomswatch",
+    "tz": "America/New_York",
+    "urls": [
+      "https://tomswatchbar.com/indianapolis/game-day/"
+    ]
+  },
+  {
+    "id": "dc-toms-watch-bar-navy-yard",
+    "parser": "tomswatch",
+    "tz": "America/New_York",
+    "urls": [
+      "https://tomswatchbar.com/navy-yard/game-day/"
+    ]
+  },
+  {
+    "id": "pittsburgh-toms-watch-bar",
+    "parser": "tomswatch",
+    "tz": "America/New_York",
+    "urls": [
+      "https://tomswatchbar.com/pittsburgh/game-day/"
+    ]
+  },
+  {
+    "id": "orlando-toms-watch-bar",
+    "parser": "tomswatch",
+    "tz": "America/New_York",
+    "urls": [
+      "https://tomswatchbar.com/orlando/game-day/"
+    ]
+  },
+  {
+    "id": "houston-toms-watch-bar",
+    "parser": "tomswatch",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://tomswatchbar.com/houston/game-day/"
+    ]
+  },
+  {
+    "id": "seattle-toms-watch-bar-seattle-center",
+    "parser": "tomswatch",
+    "tz": "America/Los_Angeles",
+    "urls": [
+      "https://tomswatchbar.com/seattle-climate-pledge/game-day/"
+    ]
+  },
+  {
+    "id": "nashville-fogg-street-lawn-club",
+    "parser": "flow",
+    "tz": "America/Chicago",
+    "urls": [
+      "https://www.foggstreet.com/soccer-games"
+    ]
   }
 ]
