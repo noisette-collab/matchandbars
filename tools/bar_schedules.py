@@ -62,6 +62,7 @@ Parsers:
             "Arsenal" (Mr Pickwick), "19:30 Fulham", "Arsenal" (Ölver).
   thon      Sports calendar of the Thon pubs in Norway (O'Connor's, Scotsman...): "Leeds", "21:00",
             "21:00 FRE 1 JAN", "Everton", and in the group's list the pubs that show it ("venue").
+  hhmm      Like flow, with times without a colon: "SAT, JAN 2", "2030 BRIGHTON VS MAN UTD" (Molly Malone's, Singapore).
 
 Usage, from the repo root:
     python3 tools/bar_schedules.py              # updates data/bars.json
@@ -783,6 +784,11 @@ def parse_flow(page, today):
     return items
 
 
+def parse_hhmm(page, today):
+    """Molly Malone's (Singapore): "2030 BRIGHTON VS MAN UTD" is read as "20:30 BRIGHTON VS MAN UTD"."""
+    return parse_flow(re.sub(r"(?<=>)\s*([01]\d|2[0-3])([0-5]\d)(?= [A-Z])", r"\1:\2", page), today)
+
+
 def parse_flowafter(page, today):
     """Teams before the time. The date may come before the teams or between them and the time."""
     items, current, pending = [], None, None
@@ -888,7 +894,7 @@ def parse_tomswatch(page, today):
     return items
 
 
-PARSERS = {"tomswatch": parse_tomswatch, "parrilla": parse_parrilla, "flow": parse_flow, "flowafter": parse_flowafter, "frog": parse_frog, "splitteams": parse_splitteams, "thon": parse_thon, "daylist": parse_daylist, "semana": parse_semana, "mybar": parse_mybar, "blocks": parse_blocks, "wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
+PARSERS = {"tomswatch": parse_tomswatch, "parrilla": parse_parrilla, "flow": parse_flow, "flowafter": parse_flowafter, "hhmm": parse_hhmm, "frog": parse_frog, "splitteams": parse_splitteams, "thon": parse_thon, "daylist": parse_daylist, "semana": parse_semana, "mybar": parse_mybar, "blocks": parse_blocks, "wildrover": parse_wildrover, "spielplan": parse_spielplan, "jsonld": parse_jsonld, "datetable": parse_datetable, "fanzofeed": parse_fanzofeed, "ics": parse_ics, "startingat": parse_startingat, "goal": parse_goal, "germanlist": parse_germanlist, "triples": parse_triples, "mycalendar": parse_mycalendar, "sportsyear": parse_sportsyear, "matchpint": parse_matchpint, "dnb": parse_dnb, "fanzo": parse_fanzo, "text": parse_text, "belushis": parse_belushis, "cards": parse_cards, "events_array": parse_events_array}
 _PAGES = {}
 
 
