@@ -50,7 +50,7 @@ CITY_PAGES = {
     "Liverpool": "liverpool-city.html", "Manchester": "manchester.html",
     "Milan": "milan.html", "Zurich": "zurich.html", "Bilbao": "bilbao.html", "Brussels": "brussels.html", "Kraków": "krakow.html",
     "Cork": "cork.html", "Cardiff": "cardiff.html", "Prague": "prague.html", "Ljubljana": "ljubljana.html",
-    "Charlotte": "charlotte.html", "Los Angeles": "los-angeles.html", "Mexico City": "mexico-city.html", "Tokyo": "tokyo.html", "Washington": "washington.html",
+    "Charlotte": "charlotte.html", "Los Angeles": "los-angeles.html", "Mexico City": "mexico-city.html", "Tokyo": "tokyo.html", "Singapore": "singapore.html", "Washington": "washington.html",
     "Istanbul": "istanbul.html", "Oslo": "oslo.html", "Stockholm": "stockholm.html", "Boston": "boston.html", "Copenhagen": "copenhagen.html", "Philadelphia": "philadelphia.html",
     "Benidorm": "benidorm.html", "Athens": "athens.html", "Tilburg": "tilburg.html", "Luxembourg": "luxembourg.html", "Pittsburgh": "pittsburgh.html", "Providence": "providence.html",
     "Galway": "galway.html", "Budapest": "budapest.html", "Cluj-Napoca": "cluj-napoca.html", "Tampere": "tampere.html",
@@ -64,7 +64,7 @@ CITY_CONTINENT = {
                "Luxembourg", "Galway", "Budapest", "Cluj-Napoca", "Tampere", "Sevilla"],
     "americas": ["New York", "Charlotte", "Los Angeles", "Mexico City", "Washington", "Boston", "Philadelphia", "Pittsburgh", "Providence",
                  "Atlanta", "Miami", "Jacksonville", "Orlando", "Tampa", "Raleigh", "Nashville", "Greenville", "Houston", "Dallas", "Honolulu", "Anchorage", "Guadalajara (Mexico)"],
-    "asia": ["Tokyo"],
+    "asia": ["Tokyo", "Singapore"],
 }
 CONTINENT_NAMES = {
     "europe": {"en": "Europe", "es": "Europa"},
@@ -98,7 +98,7 @@ CITY_EN = {"Sevilla": "Seville"}  # data/bars.json uses the Spanish name
 CITY_ES = {"London": "Londres", "Dublin": "Dublín", "New York": "Nueva York", "Paris": "París", "Berlin": "Berlín", "Rome": "Roma",
            "Munich": "Múnich", "Prague": "Praga", "Belgrade": "Belgrado", "Ljubljana": "Liubliana", "Athens": "Atenas", "Bucharest": "Bucarest", "Lisbon": "Lisboa", "Amsterdam": "Ámsterdam", "Düsseldorf": "Düsseldorf",
            "Frankfurt": "Fráncfort", "Milan": "Milán", "Vienna": "Viena", "Florence": "Florencia", "Zurich": "Zúrich", "Brussels": "Bruselas", "Kraków": "Cracovia",
-           "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Guadalajara (Mexico)": "Guadalajara (México)", "Tokyo": "Tokio",
+           "Los Angeles": "Los Ángeles", "Mexico City": "Ciudad de México", "Guadalajara (Mexico)": "Guadalajara (México)", "Tokyo": "Tokio", "Singapore": "Singapur",
            "Istanbul": "Estambul", "Stockholm": "Estocolmo", "Copenhagen": "Copenhague", "Philadelphia": "Filadelfia", "Luxembourg": "Luxemburgo"}
 SECTION = re.compile(r'(<section class="wrap" id="mab-places" (data-[^>]*)>)(.*?)(</section>)', re.S)
 SPORT_NAMES = {

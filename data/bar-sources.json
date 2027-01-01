@@ -3021,5 +3021,13 @@
     "urls": [
       "https://www.foggstreet.com/soccer-games"
     ]
+  },
+  {
+    "id": "singapore-molly-malones",
+    "parser": "hhmm",
+    "tz": "Asia/Singapore",
+    "urls": [
+      "https://www.molly-malone.com/sports"
+    ]
   }
 ]

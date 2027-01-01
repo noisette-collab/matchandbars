@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports Bars in Singapore: Where to Watch the Match | Match & Bars</title>
+  <meta name="description" content="Where to watch the Premier League, rugby, AFL and the Super Bowl in Singapore: sports bars by area, kick-off times in Singapore and where supporters clubs meet." />
+  <link rel="canonical" href="https://www.matchandbars.com/singapore" />
+  <link rel="alternate" hreflang="en" href="https://www.matchandbars.com/singapore" />
+  <link rel="alternate" hreflang="es" href="https://www.matchandbars.com/es/singapore" />
+  <link rel="alternate" hreflang="x-default" href="https://www.matchandbars.com/singapore" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sports Bars in Singapore: Where to Watch the Match | Match &amp; Bars" />
+  <meta property="og:description" content="Where to watch the Premier League, rugby, AFL and the Super Bowl in Singapore: sports bars by area, kick-off times in Singapore and where supporters clubs meet." />
+  <meta property="og:url" content="https://www.matchandbars.com/singapore" />
+  <meta property="og:image" content="https://www.matchandbars.com/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <script src="/consent.js" defer></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());try{var q=location.search;if(/[?&]mab_internal=1/.test(q))localStorage.setItem('mab_internal','1');if(/[?&]mab_internal=0/.test(q))localStorage.removeItem('mab_internal');if(localStorage.getItem('mab_internal'))window['ga-disable-G-ZQZB8737SY']=true;}catch(e){}gtag('config','G-ZQZB8737SY');</script>
+  <style>
+    .hero-city { background: linear-gradient(135deg, #111, #1d3b2a); color: white; padding: 100px 20px 80px; text-align: center; }
+    .hero-city h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    .hero-city .lead { color: #fff; max-width: 680px; margin: 0 auto 20px; }
+    .intro { background: #f8f9fa; padding: 32px; border-radius: 16px; margin: 40px 0; max-width: 800px; }
+    .bar-card.highlight { border-left: 4px solid #2ecc40; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="logo" href="/"><img src="/logo-mab.svg" alt="Match &amp; Bars" width="270" height="60" /></a><nav>
+        <a class="nav-bars" href="/for-bars">Got a bar?</a>
+        <a href="/">Directory</a>
+        <a href="/fixtures">Fixtures</a>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Cities ▾</button>
+          <div class="team-menu city-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Continent">
+              <label><input type="radio" name="menu-continent" value="all" checked />All (58)</label>
+              <label><input type="radio" name="menu-continent" value="europe" />Europe (34)</label>
+              <label><input type="radio" name="menu-continent" value="americas" />Americas (22)</label>
+              <label><input type="radio" name="menu-continent" value="asia" />Asia (2)</label>
+            </div>
+            <div class="cont" data-cont="europe">
+              <p class="cont-name">Europe</p>
+              <div class="cont-list">
+                <a href="/amsterdam">Amsterdam</a>
+                <a href="/athens">Athens</a>
+                <a href="/barcelona">Barcelona</a>
+                <a href="/benidorm">Benidorm</a>
+                <a href="/berlin">Berlin</a>
+                <a href="/bilbao">Bilbao</a>
+                <a href="/brussels">Brussels</a>
+                <a href="/budapest">Budapest</a>
+                <a href="/cardiff">Cardiff</a>
+                <a href="/cluj-napoca">Cluj-Napoca</a>
+                <a href="/copenhagen">Copenhagen</a>
+                <a href="/cork">Cork</a>
+                <a href="/dublin">Dublin</a>
+                <a href="/galway">Galway</a>
+                <a href="/istanbul">Istanbul</a>
+                <a href="/krakow">Kraków</a>
+                <a href="/lisbon">Lisbon</a>
+                <a href="/liverpool-city">Liverpool</a>
+                <a href="/ljubljana">Ljubljana</a>
+                <a href="/london">London</a>
+                <a href="/luxembourg">Luxembourg</a>
+                <a href="/madrid">Madrid</a>
+                <a href="/manchester">Manchester</a>
+                <a href="/milan">Milan</a>
+                <a href="/munich">Munich</a>
+                <a href="/oslo">Oslo</a>
+                <a href="/paris">Paris</a>
+                <a href="/prague">Prague</a>
+                <a href="/rome">Rome</a>
+                <a href="/seville">Seville</a>
+                <a href="/stockholm">Stockholm</a>
+                <a href="/tampere">Tampere</a>
+                <a href="/tilburg">Tilburg</a>
+                <a href="/zurich">Zurich</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="americas">
+              <p class="cont-name">Americas</p>
+              <div class="cont-list">
+                <a href="/anchorage">Anchorage</a>
+                <a href="/atlanta">Atlanta</a>
+                <a href="/boston">Boston</a>
+                <a href="/charlotte">Charlotte</a>
+                <a href="/dallas">Dallas</a>
+                <a href="/greenville">Greenville</a>
+                <a href="/guadalajara-mexico">Guadalajara (Mexico)</a>
+                <a href="/honolulu">Honolulu</a>
+                <a href="/houston">Houston</a>
+                <a href="/jacksonville">Jacksonville</a>
+                <a href="/los-angeles">Los Angeles</a>
+                <a href="/mexico-city">Mexico City</a>
+                <a href="/miami">Miami</a>
+                <a href="/nashville">Nashville</a>
+                <a href="/new-york">New York</a>
+                <a href="/orlando">Orlando</a>
+                <a href="/philadelphia">Philadelphia</a>
+                <a href="/pittsburgh">Pittsburgh</a>
+                <a href="/providence">Providence</a>
+                <a href="/raleigh">Raleigh</a>
+                <a href="/tampa">Tampa</a>
+                <a href="/washington">Washington</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="asia">
+              <p class="cont-name">Asia</p>
+              <div class="cont-list">
+                <a href="/singapore">Singapore</a>
+                <a href="/tokyo">Tokyo</a>
+              </div>
+            </div>
+            <p class="city-note">These are the cities with their own guide: each one has at least 15 places on our map to watch football and other sports. <a href="/">See every city on the map</a></p>
+          </div><!-- /city-menu -->
+        </div>
+        <div class="team-drop">
+          <button type="button" class="team-btn">Your team ▾</button>
+          <div class="team-menu city-menu club-menu city-pick">
+            <div class="cont-tabs" role="radiogroup" aria-label="Competition">
+              <label><input type="radio" name="menu-league" value="all" checked />All (22)</label>
+              <label><input type="radio" name="menu-league" value="laliga" />La Liga (6)</label>
+              <label><input type="radio" name="menu-league" value="premier" />Premier League (9)</label>
+              <label><input type="radio" name="menu-league" value="bundesliga" />Bundesliga (2)</label>
+              <label><input type="radio" name="menu-league" value="portugal" />Portuguese league (2)</label>
+              <label><input type="radio" name="menu-league" value="argentina" />Argentine league (2)</label>
+              <label><input type="radio" name="menu-league" value="nfl" />NFL (1)</label>
+            </div>
+            <div class="cont" data-cont="laliga">
+              <p class="cont-name">La Liga</p>
+              <div class="cont-list">
+                <a href="/athletic-club">Athletic Club</a>
+                <a href="/atletico">Atlético Madrid</a>
+                <a href="/barca">Barça</a>
+                <a href="/real-betis">Real Betis</a>
+                <a href="/realmadrid">Real Madrid</a>
+                <a href="/sevilla-fc">Sevilla FC</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="premier">
+              <p class="cont-name">Premier League</p>
+              <div class="cont-list">
+                <a href="/arsenal">Arsenal</a>
+                <a href="/chelsea">Chelsea</a>
+                <a href="/everton">Everton</a>
+                <a href="/leeds">Leeds United</a>
+                <a href="/liverpool">Liverpool</a>
+                <a href="/manchester-city">Manchester City</a>
+                <a href="/manutd">Manchester United</a>
+                <a href="/newcastle">Newcastle United</a>
+                <a href="/tottenham">Tottenham</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="bundesliga">
+              <p class="cont-name">Bundesliga</p>
+              <div class="cont-list">
+                <a href="/bayern">Bayern</a>
+                <a href="/borussia-dortmund">Borussia Dortmund</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="portugal">
+              <p class="cont-name">Portuguese league</p>
+              <div class="cont-list">
+                <a href="/benfica">Benfica</a>
+                <a href="/fc-porto">FC Porto</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="argentina">
+              <p class="cont-name">Argentine league</p>
+              <div class="cont-list">
+                <a href="/boca">Boca Juniors</a>
+                <a href="/river">River Plate</a>
+              </div>
+            </div>
+            <div class="cont" data-cont="nfl">
+              <p class="cont-name">NFL</p>
+              <div class="cont-list">
+                <a href="/49ers">San Francisco 49ers</a>
+              </div>
+            </div>
+          </div><!-- /club-menu -->
+        </div>
+        <div class="langs" aria-label="Language"><a href="/singapore" hreflang="en" lang="en" class="active" aria-current="true">EN</a><a href="/es/singapore" hreflang="es" lang="es">ES</a></div>
+      </nav></div></header>
+  <div class="hero-city"><div class="wrap"><h1>Sports Bars in Singapore</h1><p class="lead">Where to watch the Premier League, rugby, the AFL and the Super Bowl</p><p><a class="maps" href="/?city=Singapore" style="color:white;border-color:white;">Open Singapore on the map</a></p></div></div>
+  <section class="wrap" id="mab-answer">
+    <p class="mab-answer"><strong>In short:</strong> Match &amp; Bars lists 25 places to watch live sport in Singapore: 19 sports bars and 6 supporters club venues. On the map every venue is blue until you pick a match: then the supporters clubs of both teams and the bars that have confirmed it turn green, and the rest turn grey because they have not confirmed it yet (ask before you go).</p>
+    <a class="map-cta" href="/?city=Singapore" data-cta="map"><span class="map-cta-icon" aria-hidden="true">🗺️</span><span><strong>Pick a match and see who&#x27;s showing it in Singapore</strong><small>Interactive map: choose a match and confirmed venues turn green</small></span><span class="map-cta-go" aria-hidden="true">→</span></a>
+  </section>
+  <section class="wrap">
+    <div class="intro">
+      <h2>Where to watch the match in Singapore, area by area</h2>
+      <p>The largest group of pubs with live sport is along the river at Boat Quay, where they are within a few minutes of each other. The rest are spread out, from Orchard Road to the beach, so it pays to choose by area.</p>
+      <ul>
+        <li><strong>Boat Quay and Circular Road:</strong> BQ Bar, Harry's, The Penny Black, Dallas and Sahara face the river. Molly Malone's, Mogambo, Crazy Monkeys and Dugout, which is a cricket bar, are in the streets just behind.</li>
+        <li><strong>Robertson Quay:</strong> further up the river and quieter, with the Australian bar Boomarang and Hannibal, which has projector screens and a courtyard.</li>
+        <li><strong>Chinatown and Club Street:</strong> Lion Brewery Co Taproom for craft beer and several sports, and Terra Southbridge for weekend Premier League matches.</li>
+        <li><strong>Orchard Road:</strong> the Irish pub Muddy Murphy's in Claymore Connect and, a short walk away, Hard Rock Cafe.</li>
+        <li><strong>Marina Centre, Kallang and Jalan Besar:</strong> Paulaner Bräuhaus for the Bundesliga, Al Capone's in the mall next to the National Stadium, and BistrOne36 on Tyrwhitt Road.</li>
+        <li><strong>East coast and Changi:</strong> Patro's by the beach in East Coast Park, and the open-air Cosford Container Park near the airport, with a big screen for the Premier League.</li>
+        <li><strong>North and west:</strong> ARFC beside a futsal pitch in Woodleigh, Brew House near Springleaf, The Jolly Roger in Hillview and Barrels in Buona Vista. They are neighbourhood pubs, far from the tourist areas.</li>
+      </ul>
+      <p>The map and the list below show every sports bar and supporters club we have in the city, nearest first when you share your location. Pick a match and the venues confirmed for it turn green: the supporters clubs of both teams and the bars that announced it. The ones in grey have not confirmed it yet, so ask before you go.</p>
+    </div>
+  </section>
+  <section class="wrap" id="kick-off-times">
+    <div class="intro">
+      <h2>What time do matches kick off in Singapore?</h2>
+      <p>Singapore does not change its clocks, but Europe does. It is eight hours ahead of London in winter and seven in summer, so the same kick-off slot moves by an hour at the end of March and again at the end of October.</p>
+      <div style="overflow-x:auto;"><table class="glance"><thead><tr><th>Match slot</th><th>Local kick-off</th><th>Singapore, winter</th><th>Singapore, summer</th></tr></thead><tbody><tr><td>Premier League, Saturday early match</td><td>12:30</td><td>20:30</td><td>19:30</td></tr><tr><td>Premier League, Saturday afternoon</td><td>15:00</td><td>23:00</td><td>22:00</td></tr><tr><td>Premier League, Saturday late match</td><td>17:30</td><td>01:30, Sunday</td><td>00:30, Sunday</td></tr><tr><td>Premier League, Sunday</td><td>14:00</td><td>22:00</td><td>21:00</td></tr><tr><td>Premier League, Sunday late match</td><td>16:30</td><td>00:30, Monday</td><td>23:30</td></tr><tr><td>Champions League, early matches</td><td>18:45</td><td>01:45, next day</td><td>00:45, next day</td></tr><tr><td>Champions League, late matches</td><td>21:00</td><td>04:00, next day</td><td>03:00, next day</td></tr></tbody></table></div>
+      <p>Champions League times are Central European. The comfortable slots are Saturday and Sunday evening. For a 3 or 4 AM match, check that the bar will be open: many close at midnight or 1 AM and only extend their hours for the biggest games. Boomarang, in Robertson Quay, normally opens until 3 AM.</p>
+      <p>The Super Bowl is on Monday morning in Singapore. In February 2026 BQ Bar opened at 6:30 AM for a 7:30 AM kick-off and sold tickets in advance.</p>
+    </div>
+  </section>
+  <section class="wrap" id="best-sports-bars">
+    <div class="intro">
+      <h2>Which sports bar in Singapore should you choose?</h2>
+      <ul>
+        <li><strong>To know the schedule before you go:</strong> Molly Malone's lists its Premier League matches and Australian cricket on its website, with Singapore times. Cosford Container Park and Harry's also publish theirs.</li>
+        <li><strong>For rugby and the AFL:</strong> BQ Bar and Boomarang show both, and Mogambo and Dallas follow the AFL. Australian afternoon games are on at midday in Singapore.</li>
+        <li><strong>For several matches at once:</strong> BQ Bar spreads different sports over its screens, and Muddy Murphy's has six big ones.</li>
+        <li><strong>With children or a group:</strong> Patro's has the beach next door, Hannibal has a courtyard and Cosford Container Park is outdoors.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="wrap" id="supporters-clubs">
+    <div class="intro">
+      <h2>Where do supporters clubs meet in Singapore?</h2>
+      <p>Several clubs have a fixed pub, and on match nights that pub belongs to them. These are the ones whose venue we have been able to trace to a public source.</p>
+      <ul>
+        <li><strong>Arsenal:</strong> Arsenal Singapore, formed in 2004, meets at Molly Malone's and uses BQ Bar as its second venue. Everyone is welcome except fans wearing the other team's colours, who are turned away on Arsenal nights.</li>
+        <li><strong>Manchester United:</strong> the official supporters club watches at Harry's Boat Quay.</li>
+        <li><strong>Liverpool:</strong> the official club invites all fans to its live gatherings at the Four Points by Sheraton hotel on Havelock Road.</li>
+        <li><strong>Newcastle United:</strong> NUSC Singapore meets at The Penny Black.</li>
+        <li><strong>Celtic and Rangers:</strong> the SingTims, founded in 1999, watch Celtic at Muddy Murphy's. The Singapore Loyal follow Rangers at Sahara.</li>
+      </ul>
+      <p>Everton, Tottenham, Manchester City and West Ham also have official supporters clubs in Singapore, but we could not confirm where they watch the matches now, so they are not on the map. If you run one, tell us and we will add it.</p>
+    </div>
+  </section>
+  <section class="wrap" id="before-you-go">
+    <div class="intro">
+      <h2>Before you go: prices, bookings and late nights</h2>
+      <ul>
+        <li><strong>Prices with "++":</strong> menus often leave out the service charge and the goods and services tax, so the bill is higher than the price you read.</li>
+        <li><strong>Minimum spend:</strong> some bars set one for big matches. During the 2026 World Cup, Harry's Boat Quay asked for 15 to 50 Singapore dollars per person, depending on the time and the round.</li>
+        <li><strong>Drinking outside:</strong> alcohol is not allowed in public places from 10:30 PM to 7 AM. Inside a licensed bar or on its terrace there is no problem.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="wrap" id="mab-stats">
+    <p class="mab-stats" style="margin:0 0 12px;font-size:.95rem;line-height:1.5"><strong>Match &amp; Bars in Singapore</strong> (data of <time datetime="2027-01-01">1 Jan 2027</time>): 25 venues · 6 supporters clubs. <span class="mab-round">This week (<time datetime="2027-01-01">Fri 1</time> – <time datetime="2027-01-03">Sun 3 Jan</time>): 6 venues confirmed in green for at least one of its 78 remaining matches, 19 still to confirm. <a class="mab-seeround" href="/?city=Singapore&amp;confirmed=week">See the confirmed ones on the map</a>.</span></p>
+  </section>
+  <section class="wrap" id="mab-places" data-city="Singapore">
+    <div class="section-head"><h2>All sports bars and supporters clubs in Singapore</h2><p>25</p></div>
+    <div class="grid">
+    <article class="card mab-card st-blue" data-venue="singapore-crazy-monkeys">
+      <div class="mab-head"><h3>Crazy Monkeys</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">79 Circular Road, #01-01, Singapore 049433 · <a class="mab-maplink" href="https://maps.google.com/?q=Crazy+Monkeys+79+Circular+Road%2C+%2301-01%2C+Singapore+049433" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Bar on Circular Road that shows the Premier League live on a big screen.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/crazymonkeys_sg/" target="_blank" rel="noopener">@crazymonkeys_sg</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-crazy-monkeys">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-dugout-boat-quay">
+      <div class="mab-head"><h3>Dugout</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">35 Circular Road, #01-01, Singapore 049391 · <a class="mab-maplink" href="https://maps.google.com/?q=Dugout+35+Circular+Road%2C+%2301-01%2C+Singapore+049391" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Cricket</span></div>
+      <p class="mab-note">Sports bar in Boat Quay that shows cricket live on big screens.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/dugout_boatquay/" target="_blank" rel="noopener">@dugout_boatquay</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-dugout-boat-quay">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-bq-bar">
+      <div class="mab-head"><h3>BQ Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">39 Boat Quay, Singapore 049828 · <a class="mab-maplink" href="https://maps.google.com/?q=BQ+Bar+39+Boat+Quay%2C+Singapore+049828" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">NFL</span><span class="tag">Cricket</span><span class="tag">afl</span><span class="tag">F1</span><span class="tag">Tennis</span></div>
+      <p class="mab-note">Riverside sports bar with several screens, so it can show more than one sport at once. It is the second venue of Arsenal Singapore and showed the Super Bowl live in February 2026. Phone: +65 6536 1571.</p>
+      <p class="mab-ig"><a href="https://www.bqbar.com/live-sports" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/bqbarsingapore/" target="_blank" rel="noopener">@bqbarsingapore</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-bq-bar">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-mogambo">
+      <div class="mab-head"><h3>Mogambo Bar &amp; Restaurant</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">3 Canton Street, #01-01, Singapore 049745 · <a class="mab-maplink" href="https://maps.google.com/?q=Mogambo+Bar+%26+Restaurant+3+Canton+Street%2C+%2301-01%2C+Singapore+049745" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">afl</span><span class="tag">F1</span></div>
+      <p class="mab-note">Boat Quay bar open since 2011 that shows the AFL, NRL, Premier League and Formula 1. Closed on Sundays.</p>
+      <p class="mab-ig"><a href="https://www.mogambo.sg/" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/mogambosg/" target="_blank" rel="noopener">@mogambosg</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-mogambo">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-dallas-boat-quay">
+      <div class="mab-head"><h3>Dallas Restaurant &amp; Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">31 Boat Quay, Singapore 049820 · <a class="mab-maplink" href="https://maps.google.com/?q=Dallas+Restaurant+%26+Bar+31+Boat+Quay%2C+Singapore+049820" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">afl</span><span class="tag">F1</span></div>
+      <p class="mab-note">American-style bar and restaurant with big screens for the AFL, Formula 1 and other sport. It showed 2026 World Cup matches. Phone: +65 6532 2131.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/dallassingapore/" target="_blank" rel="noopener">@dallassingapore</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-dallas-boat-quay">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-terra-southbridge">
+      <div class="mab-head"><h3>Terra Southbridge</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">210 South Bridge Road, Singapore 058759 · <a class="mab-maplink" href="https://maps.google.com/?q=Terra+Southbridge+210+South+Bridge+Road%2C+Singapore+058759" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Bar and restaurant in Chinatown that shows weekend Premier League matches live, sometimes several at once.</p>
+      <p class="mab-ig"><a href="https://www.terracafegroup.com/" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/terra_210/" target="_blank" rel="noopener">@terra_210</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-terra-southbridge">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-lion-brewery-co-taproom">
+      <div class="mab-head"><h3>Lion Brewery Co Taproom</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">36 Club Street, Singapore 069469 · <a class="mab-maplink" href="https://maps.google.com/?q=Lion+Brewery+Co+Taproom+36+Club+Street%2C+Singapore+069469" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">Cricket</span><span class="tag">Tennis</span><span class="tag">F1</span></div>
+      <p class="mab-note">Taproom of a Singapore brewery, with football, rugby and other sport on its screens every day of the week. Phone: +65 9366 5815.</p>
+      <p class="mab-ig"><a href="https://lionbreweryco.com/" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/lionbreweryco/" target="_blank" rel="noopener">@lionbreweryco</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-lion-brewery-co-taproom">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-hannibal">
+      <div class="mab-head"><h3>Hannibal</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">80 Mohamed Sultan Road, #01-03/04 The Pier, Singapore 239013 · <a class="mab-maplink" href="https://maps.google.com/?q=Hannibal+80+Mohamed+Sultan+Road%2C+%2301-03%2F04+The+Pier%2C+Singapore+239013" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">European grill and bar with projector screens for live sport, English football above all, and a courtyard. Phone: +65 6732 7550.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-hannibal">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-paulaner-brauhaus">
+      <div class="mab-head"><h3>Paulaner Bräuhaus Singapore</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">9 Raffles Boulevard, #01-01 Millenia Walk, Singapore 039596 · <a class="mab-maplink" href="https://maps.google.com/?q=Paulaner+Bräuhaus+Singapore+9+Raffles+Boulevard,+#01-01+Millenia+Walk,+Singapore+039596" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">German brewhouse for watching Bundesliga matches. Phone: +65 6592 7912.</p>
+      <p class="mab-ig"><a href="https://www.paulaner-brauhaus-singapore.com" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-paulaner-brauhaus">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-boomarang-robertson-quay">
+      <div class="mab-head"><h3>Boomarang Bistro &amp; Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">60 Robertson Quay, #01-15 The Quayside, Singapore 238252 · <a class="mab-maplink" href="https://maps.google.com/?q=Boomarang+Bistro+%26+Bar+60+Robertson+Quay%2C+%2301-15+The+Quayside%2C+Singapore+238252" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">afl</span><span class="tag">Cricket</span><span class="tag">NBA</span><span class="tag">ufc</span></div>
+      <p class="mab-note">Australian bar by the river, with big screens indoors and outside. It shows the Premier League, AFL, rugby and cricket and opens every day from 6 AM to 3 AM. Phone: +65 6738 1077.</p>
+      <p class="mab-ig"><a href="https://www.boomarang.com.sg/" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/boomarangbistro/" target="_blank" rel="noopener">@boomarangbistro</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-boomarang-robertson-quay">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-bistrone36-tyrwhitt">
+      <div class="mab-head"><h3>BistrOne36</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">121 Tyrwhitt Road, Singapore 207548 · <a class="mab-maplink" href="https://maps.google.com/?q=BistrOne36+121+Tyrwhitt+Road%2C+Singapore+207548" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Bistro that shows the Premier League at this outlet, on Tyrwhitt Road.</p>
+      <p class="mab-ig"><a href="https://bistrone36.com/" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/bistrone36/" target="_blank" rel="noopener">@bistrone36</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-bistrone36-tyrwhitt">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-hard-rock-cafe">
+      <div class="mab-head"><h3>Hard Rock Cafe Singapore</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">50 Cuscaden Road, #02-01 HPL House, Singapore 249724 · <a class="mab-maplink" href="https://maps.google.com/?q=Hard+Rock+Cafe+Singapore+50+Cuscaden+Road%2C+%2302-01+HPL+House%2C+Singapore+249724" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">F1</span></div>
+      <p class="mab-note">Restaurant and bar off Orchard Road with big screens for live football and Formula 1.</p>
+      <p class="mab-ig"><a href="https://cafe.hardrock.com/singapore/" target="_blank" rel="noopener">🌐 Website</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-hard-rock-cafe">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-al-capones-kallang">
+      <div class="mab-head"><h3>Al Capone&#x27;s Sports Bar &amp; Dining (Kallang Wave Mall)</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">1 Stadium Place, #01-15 Kallang Wave Mall, Singapore 397628 · <a class="mab-maplink" href="https://maps.google.com/?q=Al+Capone%27s+Sports+Bar+%26+Dining+1+Stadium+Place%2C+%2301-15+Kallang+Wave+Mall%2C+Singapore+397628" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">F1</span></div>
+      <p class="mab-note">Sports bar next to the National Stadium, one of the 14 that Al Capone&#x27;s has in Singapore. Phone: +65 6282 5926.</p>
+      <p class="mab-ig"><a href="https://alcaponesg.com/" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/alcaponesg/" target="_blank" rel="noopener">@alcaponesg</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-al-capones-kallang">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-arfc-woodleigh">
+      <div class="mab-head"><h3>ARFC Woodleigh</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">48 Woodleigh Park, #01-07 PUB Recreation Club, Singapore 357844 · <a class="mab-maplink" href="https://maps.google.com/?q=ARFC+Woodleigh+48+Woodleigh+Park%2C+%2301-07+PUB+Recreation+Club%2C+Singapore+357844" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Football pub next to a futsal pitch, decorated with shirts and formerly called Cafe Football. It showed the 2026 World Cup live. Phone: +65 8820 8814.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-arfc-woodleigh">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-patros">
+      <div class="mab-head"><h3>Patro&#x27;s Sports Bar &amp; Restaurant</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">920 East Coast Parkway, Singapore 449875 · <a class="mab-maplink" href="https://maps.google.com/?q=Patro%27s+Sports+Bar+%26+Restaurant+920+East+Coast+Parkway%2C+Singapore+449875" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Sports bar and restaurant by the beach in East Coast Park, with Mexican and North Indian food. Phone: +65 6440 9372.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-patros">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-barrels-buona-vista">
+      <div class="mab-head"><h3>Barrels Buona Vista</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">34 South Buona Vista Road, Singapore 118162 · <a class="mab-maplink" href="https://maps.google.com/?q=Barrels+Buona+Vista+34+South+Buona+Vista+Road%2C+Singapore+118162" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">F1</span></div>
+      <p class="mab-note">British-Indian neighbourhood pub that shows selected Premier League matches and Formula 1 on big screens.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/barrelssbv/" target="_blank" rel="noopener">@barrelssbv</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-barrels-buona-vista">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-sahara-boat-quay">
+      <div class="mab-head"><h3>Sahara Bar &amp; Restaurant</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">58 Boat Quay, Singapore 049847 · <a class="mab-maplink" href="https://maps.google.com/?q=Sahara+Bar+%26+Restaurant+58+Boat+Quay%2C+Singapore+049847" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: Singapore Loyal Rangers Supporters Club</p>
+      <p class="mab-note">Riverside bar and restaurant with Balkan and Mediterranean food and outdoor tables. It showed the 2026 World Cup live.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-sahara-boat-quay">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-molly-malones">
+      <div class="mab-head"><h3>Molly Malone&#x27;s Irish Pub</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">56 Circular Road, Singapore 049411 · <a class="mab-maplink" href="https://maps.google.com/?q=Molly+Malone%27s+Irish+Pub+56+Circular+Road%2C+Singapore+049411" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><span class="tag">Football</span><span class="tag">Cricket</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/arsenal">Arsenal Singapore</a></p>
+      <p class="mab-note">Official Arsenal Singapore Supporters Club. Main venue is Molly Malone&#x27;s Irish Pub.</p>
+      <p class="mab-ig"><a href="https://www.molly-malone.com/sports" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/mollymalonesingapore/" target="_blank" rel="noopener">@mollymalonesingapore</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-molly-malones">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-harrys-boat-quay">
+      <div class="mab-head"><h3>Harry&#x27;s Boat Quay</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">28 Boat Quay, Singapore 049818 · <a class="mab-maplink" href="https://maps.google.com/?q=Harry%27s+Boat+Quay+28+Boat+Quay%2C+Singapore+049818" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">F1</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/manutd">MUSC Singapore (Manchester United)</a></p>
+      <p class="mab-note">Manchester United supporters club Singapore.</p>
+      <p class="mab-ig"><a href="https://www.harrys.com.sg/boatquay" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/harryssingapore/" target="_blank" rel="noopener">@harryssingapore</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-harrys-boat-quay">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-the-penny-black">
+      <div class="mab-head"><h3>The Penny Black</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">26-27 Boat Quay, Singapore 049817 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Penny+Black+26-27+Boat+Quay%2C+Singapore+049817" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">F1</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/newcastle">NUSC Singapore (Newcastle)</a></p>
+      <p class="mab-note">NUSC Singapore, official Newcastle United supporters club. It meets at The Penny Black, the venue given in the club&#x27;s own directory.</p>
+      <p class="mab-ig"><a href="https://www.instagram.com/pennyblack.sg/" target="_blank" rel="noopener">@pennyblack.sg</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-the-penny-black">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="lfc-singapore">
+      <div class="mab-head"><h3>OLSC Singapore (Four Points by Sheraton Riverview)</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">382 Havelock Road, Singapore 169629 (Four Points by Sheraton Riverview) · <a class="mab-maplink" href="https://maps.google.com/?q=382+Havelock+Road,+Singapore+169629" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: <a href="/liverpool">Liverpool</a></p>
+      <p class="mab-note">Official LFC Supporters Club Singapore.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=lfc-singapore">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-muddy-murphys">
+      <div class="mab-head"><h3>Muddy Murphy&#x27;s Irish Pub</h3><span class="mab-badge st-blue">🔵 Official club</span></div>
+      <p class="meta">442 Orchard Road, #01-02 to 05 Claymore Connect, Singapore 238879 · <a class="mab-maplink" href="https://maps.google.com/?q=Muddy+Murphy%27s+Irish+Pub+442+Orchard+Road%2C+%2301-02+to+05+Claymore+Connect%2C+Singapore+238879" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="mab-tag bar">🍺 Sports bar</span><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">F1</span></div>
+      <p class="mab-clubs">🛡️ Supporters clubs that meet here: Singapore CSC – SingTims (Celtic)</p>
+      <p class="mab-note">Irish pub on Orchard Road, open since 1996, with six big screens for football, rugby and Formula 1. Phone: +65 8894 0805.</p>
+      <p class="mab-ig"><a href="https://muddymurphys.com" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/muddymurphys.sg/" target="_blank" rel="noopener">@muddymurphys.sg</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-muddy-murphys">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-the-jolly-roger">
+      <div class="mab-head"><h3>The Jolly Roger</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">15 Chu Lin Road, Singapore 669907 · <a class="mab-maplink" href="https://maps.google.com/?q=The+Jolly+Roger+15+Chu+Lin+Road%2C+Singapore+669907" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span><span class="tag">Rugby</span><span class="tag">F1</span><span class="tag">Tennis</span></div>
+      <p class="mab-note">Neighbourhood pub in Hillview that shows the Premier League, rugby, Formula 1 and tennis.</p>
+      <p class="mab-ig"><a href="https://www.thejollyroger.org/" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/thejollyrogersg/" target="_blank" rel="noopener">@thejollyrogersg</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-the-jolly-roger">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-brew-house-sembawang">
+      <div class="mab-head"><h3>Brew House Sports Bar</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">56 Sembawang Road, #01-01/02 Hong Heng Mansions, Singapore 779086 · <a class="mab-maplink" href="https://maps.google.com/?q=Brew+House+Sports+Bar+56+Sembawang+Road%2C+%2301-01%2F02+Hong+Heng+Mansions%2C+Singapore+779086" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Neighbourhood sports bar in the north, ten minutes on foot from Springleaf MRT. It posts its screening schedule on Instagram. Phone: +65 8328 1845.</p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-brew-house-sembawang">Run this venue? Confirm your matches →</a></p>
+    </article>
+    <article class="card mab-card st-blue" data-venue="singapore-cosford-container-park">
+      <div class="mab-head"><h3>Cosford Container Park</h3><span class="mab-badge st-blue">🔵 Sports bar</span></div>
+      <p class="meta">30 Cosford Road, Singapore 499550 · <a class="mab-maplink" href="https://maps.google.com/?q=Cosford+Container+Park+30+Cosford+Road%2C+Singapore+499550" target="_blank" rel="noopener">📍 Map</a></p>
+      <div class="tags"><span class="tag">Football</span></div>
+      <p class="mab-note">Open-air food and drink park near the airport. It shows a Premier League match on a big screen most weekends and publishes the schedule on its website.</p>
+      <p class="mab-ig"><a href="https://cosfordcontainerpark.com/live-screening/" target="_blank" rel="noopener">🌐 Website</a> · <a href="https://www.instagram.com/cosfordcontainerpark/" target="_blank" rel="noopener">@cosfordcontainerpark</a></p>
+      <p class="mab-claim"><a href="/for-bars?venue=singapore-cosford-container-park">Run this venue? Confirm your matches →</a></p>
+    </article>
+    </div>
+    <p>Where to watch your team in Singapore: <a href="/arsenal-in-singapore">Arsenal</a> · <a href="/liverpool-in-singapore">Liverpool</a> · <a href="/manutd-in-singapore">Manchester United</a> · <a href="/newcastle-in-singapore">Newcastle</a></p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Sports bars in Singapore", "description": "Match & Bars in Singapore (data of 1 Jan 2027): 25 venues · 6 supporters clubs. This week (Fri 1 – Sun 3 Jan): 6 venues confirmed in green for at least one of its 78 remaining matches, 19 still to confirm.", "numberOfItems": 25, "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BarOrPub", "name": "Crazy Monkeys", "address": {"@type": "PostalAddress", "streetAddress": "79 Circular Road, #01-01, Singapore 049433", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.286933, "longitude": 103.848853}, "hasMap": "https://maps.google.com/?q=Crazy+Monkeys+79+Circular+Road%2C+%2301-01%2C+Singapore+049433", "sameAs": "https://www.instagram.com/crazymonkeys_sg/"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BarOrPub", "name": "Dugout", "address": {"@type": "PostalAddress", "streetAddress": "35 Circular Road, #01-01, Singapore 049391", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.286652, "longitude": 103.849185}, "hasMap": "https://maps.google.com/?q=Dugout+35+Circular+Road%2C+%2301-01%2C+Singapore+049391", "sameAs": "https://www.instagram.com/dugout_boatquay/"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BarOrPub", "name": "BQ Bar", "address": {"@type": "PostalAddress", "streetAddress": "39 Boat Quay, Singapore 049828", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.286507, "longitude": 103.849584}, "url": "https://www.bqbar.com/live-sports", "hasMap": "https://maps.google.com/?q=BQ+Bar+39+Boat+Quay%2C+Singapore+049828", "sameAs": "https://www.instagram.com/bqbarsingapore/"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BarOrPub", "name": "Mogambo Bar & Restaurant", "address": {"@type": "PostalAddress", "streetAddress": "3 Canton Street, #01-01, Singapore 049745", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.286207, "longitude": 103.849424}, "url": "https://www.mogambo.sg/", "hasMap": "https://maps.google.com/?q=Mogambo+Bar+%26+Restaurant+3+Canton+Street%2C+%2301-01%2C+Singapore+049745", "sameAs": "https://www.instagram.com/mogambosg/"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BarOrPub", "name": "Dallas Restaurant & Bar", "address": {"@type": "PostalAddress", "streetAddress": "31 Boat Quay, Singapore 049820", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.28613, "longitude": 103.849865}, "hasMap": "https://maps.google.com/?q=Dallas+Restaurant+%26+Bar+31+Boat+Quay%2C+Singapore+049820", "sameAs": "https://www.instagram.com/dallassingapore/"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BarOrPub", "name": "Terra Southbridge", "address": {"@type": "PostalAddress", "streetAddress": "210 South Bridge Road, Singapore 058759", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.283474, "longitude": 103.845757}, "url": "https://www.terracafegroup.com/", "hasMap": "https://maps.google.com/?q=Terra+Southbridge+210+South+Bridge+Road%2C+Singapore+058759", "sameAs": "https://www.instagram.com/terra_210/"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BarOrPub", "name": "Lion Brewery Co Taproom", "address": {"@type": "PostalAddress", "streetAddress": "36 Club Street, Singapore 069469", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.282552, "longitude": 103.846105}, "url": "https://lionbreweryco.com/", "hasMap": "https://maps.google.com/?q=Lion+Brewery+Co+Taproom+36+Club+Street%2C+Singapore+069469", "sameAs": "https://www.instagram.com/lionbreweryco/"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BarOrPub", "name": "Hannibal", "address": {"@type": "PostalAddress", "streetAddress": "80 Mohamed Sultan Road, #01-03/04 The Pier, Singapore 239013", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.291309, "longitude": 103.840486}, "hasMap": "https://maps.google.com/?q=Hannibal+80+Mohamed+Sultan+Road%2C+%2301-03%2F04+The+Pier%2C+Singapore+239013"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BarOrPub", "name": "Paulaner Bräuhaus Singapore", "address": {"@type": "PostalAddress", "streetAddress": "9 Raffles Boulevard, #01-01 Millenia Walk, Singapore 039596", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.29308, "longitude": 103.85829}, "url": "https://www.paulaner-brauhaus-singapore.com", "hasMap": "https://maps.google.com/?q=Paulaner+Bräuhaus+Singapore+9+Raffles+Boulevard,+#01-01+Millenia+Walk,+Singapore+039596"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BarOrPub", "name": "Boomarang Bistro & Bar", "address": {"@type": "PostalAddress", "streetAddress": "60 Robertson Quay, #01-15 The Quayside, Singapore 238252", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.289599, "longitude": 103.838777}, "url": "https://www.boomarang.com.sg/", "hasMap": "https://maps.google.com/?q=Boomarang+Bistro+%26+Bar+60+Robertson+Quay%2C+%2301-15+The+Quayside%2C+Singapore+238252", "sameAs": "https://www.instagram.com/boomarangbistro/"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BarOrPub", "name": "BistrOne36", "address": {"@type": "PostalAddress", "streetAddress": "121 Tyrwhitt Road, Singapore 207548", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.311214, "longitude": 103.859678}, "url": "https://bistrone36.com/", "hasMap": "https://maps.google.com/?q=BistrOne36+121+Tyrwhitt+Road%2C+Singapore+207548", "sameAs": "https://www.instagram.com/bistrone36/"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "BarOrPub", "name": "Hard Rock Cafe Singapore", "address": {"@type": "PostalAddress", "streetAddress": "50 Cuscaden Road, #02-01 HPL House, Singapore 249724", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.305887, "longitude": 103.828177}, "url": "https://cafe.hardrock.com/singapore/", "hasMap": "https://maps.google.com/?q=Hard+Rock+Cafe+Singapore+50+Cuscaden+Road%2C+%2302-01+HPL+House%2C+Singapore+249724"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "BarOrPub", "name": "Al Capone's Sports Bar & Dining (Kallang Wave Mall)", "address": {"@type": "PostalAddress", "streetAddress": "1 Stadium Place, #01-15 Kallang Wave Mall, Singapore 397628", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.302769, "longitude": 103.872942}, "url": "https://alcaponesg.com/", "hasMap": "https://maps.google.com/?q=Al+Capone%27s+Sports+Bar+%26+Dining+1+Stadium+Place%2C+%2301-15+Kallang+Wave+Mall%2C+Singapore+397628", "sameAs": "https://www.instagram.com/alcaponesg/"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "BarOrPub", "name": "ARFC Woodleigh", "address": {"@type": "PostalAddress", "streetAddress": "48 Woodleigh Park, #01-07 PUB Recreation Club, Singapore 357844", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.342609, "longitude": 103.867774}, "hasMap": "https://maps.google.com/?q=ARFC+Woodleigh+48+Woodleigh+Park%2C+%2301-07+PUB+Recreation+Club%2C+Singapore+357844"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "BarOrPub", "name": "Patro's Sports Bar & Restaurant", "address": {"@type": "PostalAddress", "streetAddress": "920 East Coast Parkway, Singapore 449875", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.298875, "longitude": 103.906596}, "hasMap": "https://maps.google.com/?q=Patro%27s+Sports+Bar+%26+Restaurant+920+East+Coast+Parkway%2C+Singapore+449875"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "BarOrPub", "name": "Barrels Buona Vista", "address": {"@type": "PostalAddress", "streetAddress": "34 South Buona Vista Road, Singapore 118162", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.280692, "longitude": 103.786971}, "hasMap": "https://maps.google.com/?q=Barrels+Buona+Vista+34+South+Buona+Vista+Road%2C+Singapore+118162", "sameAs": "https://www.instagram.com/barrelssbv/"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "BarOrPub", "name": "Sahara Bar & Restaurant", "address": {"@type": "PostalAddress", "streetAddress": "58 Boat Quay, Singapore 049847", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.287386, "longitude": 103.849293}, "hasMap": "https://maps.google.com/?q=Sahara+Bar+%26+Restaurant+58+Boat+Quay%2C+Singapore+049847"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "BarOrPub", "name": "Molly Malone's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "56 Circular Road, Singapore 049411", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.28588, "longitude": 103.84937}, "url": "https://www.molly-malone.com/sports", "hasMap": "https://maps.google.com/?q=Molly+Malone%27s+Irish+Pub+56+Circular+Road%2C+Singapore+049411", "sameAs": "https://www.instagram.com/mollymalonesingapore/", "event": [{"@type": "SportsEvent", "name": "Arsenal vs Ipswich", "startDate": "2027-01-02", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Molly Malone's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "56 Circular Road, Singapore 049411", "addressLocality": "Singapore"}}, "homeTeam": {"@type": "SportsTeam", "name": "Arsenal"}, "awayTeam": {"@type": "SportsTeam", "name": "Ipswich"}}, {"@type": "SportsEvent", "name": "Bournemouth vs Aston Villa", "startDate": "2027-01-02", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Molly Malone's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "56 Circular Road, Singapore 049411", "addressLocality": "Singapore"}}, "homeTeam": {"@type": "SportsTeam", "name": "Bournemouth"}, "awayTeam": {"@type": "SportsTeam", "name": "Aston Villa"}}, {"@type": "SportsEvent", "name": "Brentford vs Crystal Palace", "startDate": "2027-01-02", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Molly Malone's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "56 Circular Road, Singapore 049411", "addressLocality": "Singapore"}}, "homeTeam": {"@type": "SportsTeam", "name": "Brentford"}, "awayTeam": {"@type": "SportsTeam", "name": "Crystal Palace"}}, {"@type": "SportsEvent", "name": "Brighton vs Manchester United", "startDate": "2027-01-02", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Molly Malone's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "56 Circular Road, Singapore 049411", "addressLocality": "Singapore"}}, "homeTeam": {"@type": "SportsTeam", "name": "Brighton"}, "awayTeam": {"@type": "SportsTeam", "name": "Manchester United"}}, {"@type": "SportsEvent", "name": "Liverpool vs Coventry", "startDate": "2027-01-02", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Molly Malone's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "56 Circular Road, Singapore 049411", "addressLocality": "Singapore"}}, "homeTeam": {"@type": "SportsTeam", "name": "Liverpool"}, "awayTeam": {"@type": "SportsTeam", "name": "Coventry"}}, {"@type": "SportsEvent", "name": "Nottingham Forest vs Fulham", "startDate": "2027-01-02", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Molly Malone's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "56 Circular Road, Singapore 049411", "addressLocality": "Singapore"}}, "homeTeam": {"@type": "SportsTeam", "name": "Nottingham Forest"}, "awayTeam": {"@type": "SportsTeam", "name": "Fulham"}}, {"@type": "SportsEvent", "name": "Sunderland vs Hull", "startDate": "2027-01-02", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Molly Malone's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "56 Circular Road, Singapore 049411", "addressLocality": "Singapore"}}, "homeTeam": {"@type": "SportsTeam", "name": "Sunderland"}, "awayTeam": {"@type": "SportsTeam", "name": "Hull"}}, {"@type": "SportsEvent", "name": "Chelsea vs Newcastle", "startDate": "2027-01-03", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Molly Malone's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "56 Circular Road, Singapore 049411", "addressLocality": "Singapore"}}, "homeTeam": {"@type": "SportsTeam", "name": "Chelsea"}, "awayTeam": {"@type": "SportsTeam", "name": "Newcastle"}}, {"@type": "SportsEvent", "name": "Manchester City vs Tottenham", "startDate": "2027-01-03", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Molly Malone's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "56 Circular Road, Singapore 049411", "addressLocality": "Singapore"}}, "homeTeam": {"@type": "SportsTeam", "name": "Manchester City"}, "awayTeam": {"@type": "SportsTeam", "name": "Tottenham"}}, {"@type": "SportsEvent", "name": "Manchester City vs Nottingham Forest", "startDate": "2027-01-16", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "BarOrPub", "name": "Molly Malone's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "56 Circular Road, Singapore 049411", "addressLocality": "Singapore"}}, "homeTeam": {"@type": "SportsTeam", "name": "Manchester City"}, "awayTeam": {"@type": "SportsTeam", "name": "Nottingham Forest"}}]}}, {"@type": "ListItem", "position": 19, "item": {"@type": "BarOrPub", "name": "Harry's Boat Quay", "address": {"@type": "PostalAddress", "streetAddress": "28 Boat Quay, Singapore 049818", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.285924, "longitude": 103.849889}, "url": "https://www.harrys.com.sg/boatquay", "hasMap": "https://maps.google.com/?q=Harry%27s+Boat+Quay+28+Boat+Quay%2C+Singapore+049818", "sameAs": "https://www.instagram.com/harryssingapore/"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "BarOrPub", "name": "The Penny Black", "address": {"@type": "PostalAddress", "streetAddress": "26-27 Boat Quay, Singapore 049817", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.285933, "longitude": 103.850031}, "hasMap": "https://maps.google.com/?q=The+Penny+Black+26-27+Boat+Quay%2C+Singapore+049817", "sameAs": "https://www.instagram.com/pennyblack.sg/"}}, {"@type": "ListItem", "position": 21, "item": {"@type": "BarOrPub", "name": "OLSC Singapore (Four Points by Sheraton Riverview)", "address": {"@type": "PostalAddress", "streetAddress": "382 Havelock Road, Singapore 169629 (Four Points by Sheraton Riverview)", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.289386, "longitude": 103.836602}, "hasMap": "https://maps.google.com/?q=382+Havelock+Road,+Singapore+169629"}}, {"@type": "ListItem", "position": 22, "item": {"@type": "BarOrPub", "name": "Muddy Murphy's Irish Pub", "address": {"@type": "PostalAddress", "streetAddress": "442 Orchard Road, #01-02 to 05 Claymore Connect, Singapore 238879", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.307456, "longitude": 103.828064}, "url": "https://muddymurphys.com", "hasMap": "https://maps.google.com/?q=Muddy+Murphy%27s+Irish+Pub+442+Orchard+Road%2C+%2301-02+to+05+Claymore+Connect%2C+Singapore+238879", "sameAs": "https://www.instagram.com/muddymurphys.sg/"}}, {"@type": "ListItem", "position": 23, "item": {"@type": "BarOrPub", "name": "The Jolly Roger", "address": {"@type": "PostalAddress", "streetAddress": "15 Chu Lin Road, Singapore 669907", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.357528, "longitude": 103.760356}, "url": "https://www.thejollyroger.org/", "hasMap": "https://maps.google.com/?q=The+Jolly+Roger+15+Chu+Lin+Road%2C+Singapore+669907", "sameAs": "https://www.instagram.com/thejollyrogersg/"}}, {"@type": "ListItem", "position": 24, "item": {"@type": "BarOrPub", "name": "Brew House Sports Bar", "address": {"@type": "PostalAddress", "streetAddress": "56 Sembawang Road, #01-01/02 Hong Heng Mansions, Singapore 779086", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.402958, "longitude": 103.818341}, "hasMap": "https://maps.google.com/?q=Brew+House+Sports+Bar+56+Sembawang+Road%2C+%2301-01%2F02+Hong+Heng+Mansions%2C+Singapore+779086"}}, {"@type": "ListItem", "position": 25, "item": {"@type": "BarOrPub", "name": "Cosford Container Park", "address": {"@type": "PostalAddress", "streetAddress": "30 Cosford Road, Singapore 499550", "addressLocality": "Singapore"}, "geo": {"@type": "GeoCoordinates", "latitude": 1.365247, "longitude": 103.981125}, "url": "https://cosfordcontainerpark.com/live-screening/", "hasMap": "https://maps.google.com/?q=Cosford+Container+Park+30+Cosford+Road%2C+Singapore+499550", "sameAs": "https://www.instagram.com/cosfordcontainerpark/"}}]}</script>
+  </section>
+  <section class="wrap" id="mab-faq">
+    <h2>Singapore sports bars: quick guide</h2>
+    <div style="overflow-x:auto;"><table class="glance guide"><thead><tr><th>Bar</th><th>Neighbourhood</th><th>Sports / atmosphere</th><th>Ideal for</th></tr></thead><tbody><tr><td>BQ Bar</td><td>39 Boat Quay</td><td>Football, Rugby, NFL</td><td>Premier League, rugby and AFL</td></tr><tr><td>Boomarang Bistro &amp; Bar</td><td>60 Robertson Quay</td><td>Football, Rugby, afl</td><td>AFL, rugby and Premier League</td></tr><tr><td>Harry&#x27;s Boat Quay</td><td>28 Boat Quay</td><td>Football, Rugby, F1 · Manchester United fans</td><td>Manchester United matches</td></tr><tr><td>The Penny Black</td><td>26-27 Boat Quay</td><td>Football, Rugby, F1 · Newcastle fans</td><td>Newcastle matches</td></tr><tr><td>Lion Brewery Co Taproom</td><td>36 Club Street</td><td>Football, Rugby, Cricket</td><td>Football and rugby</td></tr><tr><td>Muddy Murphy&#x27;s Irish Pub</td><td>442 Orchard Road</td><td>Football, Rugby, F1 · Celtic fans</td><td>Celtic matches</td></tr><tr><td>Molly Malone&#x27;s Irish Pub</td><td>56 Circular Road</td><td>Football, Cricket · Arsenal fans</td><td>Arsenal matches</td></tr><tr><td>The Jolly Roger</td><td>15 Chu Lin Road</td><td>Football, Rugby, F1</td><td>Premier League and rugby</td></tr><tr><td>Sahara Bar &amp; Restaurant</td><td>58 Boat Quay</td><td>Football · Rangers fans</td><td>Rangers matches</td></tr><tr><td>Mogambo Bar &amp; Restaurant</td><td>3 Canton Street</td><td>Football, afl, F1</td><td>AFL and Premier League</td></tr></tbody></table></div>
+    <h2>Frequently asked questions</h2>
+    <h3>How many sports bars in Singapore are on Match &amp; Bars?</h3>
+    <p>Match &amp; Bars lists 25 venues in Singapore: 19 sports bars and 6 supporters club venues (6 supporters clubs in all; 5 of those venues are also sports bars open to everyone).</p>
+    <h3>Which teams have supporters clubs in Singapore?</h3>
+    <p>In Singapore there are supporters clubs of Rangers (1), Arsenal (1), Manchester United (1), Newcastle (1), Liverpool (1) and Celtic (1). Each one meets at a bar to watch the matches.</p>
+    <h3>Which areas of Singapore have the most sports bars?</h3>
+    <p>The areas with the most venues on Match &amp; Bars are Boat Quay (9), Robertson Quay (2) and Orchard (2).</p>
+    <h3>What do the green, blue and grey pins on the map mean?</h3>
+    <p>With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match &amp; Bars and the weekly confirmations checked by Match &amp; Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go.</p>
+    <h3>Where do the addresses come from?</h3>
+    <p>From public sources: the supporters clubs&#x27; own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed on the venue&#x27;s own building; a venue whose spot we cannot confirm is left off the map.</p>
+    <h3>How can a bar get listed or confirm its matches?</h3>
+    <p>On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to &quot;Run this venue? Confirm your matches&quot;. Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com.</p>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How many sports bars in Singapore are on Match & Bars?", "acceptedAnswer": {"@type": "Answer", "text": "Match & Bars lists 25 venues in Singapore: 19 sports bars and 6 supporters club venues (6 supporters clubs in all; 5 of those venues are also sports bars open to everyone)."}}, {"@type": "Question", "name": "Which teams have supporters clubs in Singapore?", "acceptedAnswer": {"@type": "Answer", "text": "In Singapore there are supporters clubs of Rangers (1), Arsenal (1), Manchester United (1), Newcastle (1), Liverpool (1) and Celtic (1). Each one meets at a bar to watch the matches."}}, {"@type": "Question", "name": "Which areas of Singapore have the most sports bars?", "acceptedAnswer": {"@type": "Answer", "text": "The areas with the most venues on Match & Bars are Boat Quay (9), Robertson Quay (2) and Orchard (2)."}}, {"@type": "Question", "name": "What do the green, blue and grey pins on the map mean?", "acceptedAnswer": {"@type": "Answer", "text": "With no match selected, every venue is blue. When you pick a match, the venues confirmed for it turn green: the supporters clubs of both teams (always, announced or not), the bars that announced it on their website or social media, the ones that confirmed it on Match & Bars and the weekly confirmations checked by Match & Bars. Every other venue turns grey: it may show the match but has not confirmed it yet, so ask before you go."}}, {"@type": "Question", "name": "Where do the addresses come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: the supporters clubs' own websites and social profiles, sports bar guides and the bars that confirm their details with us. Pins are placed on the venue's own building; a venue whose spot we cannot confirm is left off the map."}}, {"@type": "Question", "name": "How can a bar get listed or confirm its matches?", "acceptedAnswer": {"@type": "Answer", "text": "On the For bars page (/for-bars), with no account: venue name, WhatsApp or email and, optionally, the matches it shows. Every card also links to \"Run this venue? Confirm your matches\". Once confirmed, the venue shows in green for those matches. To correct or remove a listing, write to hello@matchandbars.com."}}]}</script>
+  </section>
+  <footer>
+    <nav class="wrap foot-links" id="mab-links" aria-label="Browse Match &amp; Bars">
+      <p><strong>Sports bars by city:</strong> <a href="/amsterdam">Amsterdam</a> · <a href="/anchorage">Anchorage</a> · <a href="/athens">Athens</a> · <a href="/atlanta">Atlanta</a> · <a href="/barcelona">Barcelona</a> · <a href="/benidorm">Benidorm</a> · <a href="/berlin">Berlin</a> · <a href="/bilbao">Bilbao</a> · <a href="/boston">Boston</a> · <a href="/brussels">Brussels</a> · <a href="/budapest">Budapest</a> · <a href="/cardiff">Cardiff</a> · <a href="/charlotte">Charlotte</a> · <a href="/cluj-napoca">Cluj-Napoca</a> · <a href="/copenhagen">Copenhagen</a> · <a href="/cork">Cork</a> · <a href="/dallas">Dallas</a> · <a href="/dublin">Dublin</a> · <a href="/galway">Galway</a> · <a href="/greenville">Greenville</a> · <a href="/guadalajara-mexico">Guadalajara (Mexico)</a> · <a href="/honolulu">Honolulu</a> · <a href="/houston">Houston</a> · <a href="/istanbul">Istanbul</a> · <a href="/jacksonville">Jacksonville</a> · <a href="/krakow">Kraków</a> · <a href="/lisbon">Lisbon</a> · <a href="/liverpool-city">Liverpool</a> · <a href="/ljubljana">Ljubljana</a> · <a href="/london">London</a> · <a href="/los-angeles">Los Angeles</a> · <a href="/luxembourg">Luxembourg</a> · <a href="/madrid">Madrid</a> · <a href="/manchester">Manchester</a> · <a href="/mexico-city">Mexico City</a> · <a href="/miami">Miami</a> · <a href="/milan">Milan</a> · <a href="/munich">Munich</a> · <a href="/nashville">Nashville</a> · <a href="/new-york">New York</a> · <a href="/orlando">Orlando</a> · <a href="/oslo">Oslo</a> · <a href="/paris">Paris</a> · <a href="/philadelphia">Philadelphia</a> · <a href="/pittsburgh">Pittsburgh</a> · <a href="/prague">Prague</a> · <a href="/providence">Providence</a> · <a href="/raleigh">Raleigh</a> · <a href="/rome">Rome</a> · <a href="/seville">Seville</a> · <a href="/singapore">Singapore</a> · <a href="/stockholm">Stockholm</a> · <a href="/tampa">Tampa</a> · <a href="/tampere">Tampere</a> · <a href="/tilburg">Tilburg</a> · <a href="/tokyo">Tokyo</a> · <a href="/washington">Washington</a> · <a href="/zurich">Zurich</a></p>
+      <p><strong>Supporters clubs by team:</strong> <a href="/barca">FC Barcelona</a> · <a href="/atletico">Atlético de Madrid</a> · <a href="/realmadrid">Real Madrid</a> · <a href="/boca">Boca Juniors</a> · <a href="/river">River Plate</a> · <a href="/liverpool">Liverpool FC</a> · <a href="/manutd">Manchester United</a> · <a href="/bayern">Bayern Munich</a> · <a href="/arsenal">Arsenal</a> · <a href="/everton">Everton</a> · <a href="/manchester-city">Manchester City</a> · <a href="/chelsea">Chelsea</a> · <a href="/tottenham">Tottenham</a> · <a href="/leeds">Leeds United</a> · <a href="/newcastle">Newcastle United</a> · <a href="/benfica">SL Benfica</a> · <a href="/fc-porto">FC Porto</a> · <a href="/borussia-dortmund">Borussia Dortmund</a> · <a href="/real-betis">Real Betis</a> · <a href="/sevilla-fc">Sevilla FC</a> · <a href="/athletic-club">Athletic Club</a> · <a href="/49ers">San Francisco 49ers</a></p>
+      <p><strong>Where to watch your team:</strong> <a href="/realmadrid-in-madrid">Real Madrid in Madrid</a> · <a href="/barca-in-barcelona">FC Barcelona in Barcelona</a> · <a href="/atletico-in-london">Atlético de Madrid in London</a> · <a href="/atletico-in-madrid">Atlético de Madrid in Madrid</a> · <a href="/atletico-in-paris">Atlético de Madrid in Paris</a> · <a href="/sevilla-fc-in-sevilla">Sevilla FC in Seville</a> · <a href="/arsenal-in-london">Arsenal in London</a> · <a href="/liverpool-in-liverpool">Liverpool FC in Liverpool</a> · <a href="/barca-in-london">FC Barcelona in London</a> · <a href="/everton-in-liverpool">Everton in Liverpool</a> · <a href="/liverpool-in-new-york">Liverpool FC in New York</a> · <a href="/liverpool-in-paris">Liverpool FC in Paris</a> · <a href="/barca-in-madrid">FC Barcelona in Madrid</a></p>
+      <p><strong>Guides:</strong> <a href="/fixtures">This week&#x27;s fixtures</a> · <a href="/this-week">This week&#x27;s big matches</a> · <a href="/nfl-spain">NFL in Spain</a> · <a href="/nfl-france">NFL in France</a> · <a href="/nfl-germany">NFL in Germany</a> · <a href="/nfl-italy">NFL in Italy</a> · <a href="/laliga-china">LaLiga in China</a> · <a href="/india">Football in India</a></p>
+      <p><a href="/legal">Legal notice, privacy and cookies</a></p>
+    </nav><div class="wrap foot"><span>© 2026 Match & Bars. All rights reserved. · Project made in 2026 · Made in Barcelona</span><span>Created in Barcelona in 2026 to help people find the best place to watch their match and enjoy sport in good company.</span></div></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/mab.js"></script>
+  <script src="/places.js"></script>
+  <script src="/nav.js" defer></script>
+  <script src="/track.js" defer></script>
+</body>
+</html>
