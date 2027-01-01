@@ -133,6 +133,9 @@ TX = {
         "zonesIntro": "On home match days, local fans gather near the stadium before kick-off. These pre-match areas are marked in purple 📣 on the map. They are meeting areas, not venues that show the match; if you support the visitors, follow your club's advice.",
         "zonesRivals": "⚠️ Home fans only: {city} has several teams. If you support a rival, please stay away from the other team's area on match days.",
         "zoneNear": "On our map, less than 1 km away:", "zoneDirections": "🧭 Directions",
+        "zonesTeam": "Where {label} fans meet before a home match",
+        "zonesTeamIntro": "On home match days, {label} fans gather near the stadium before kick-off. It is a meeting area, not a venue that shows the match: to watch it on TV, use the venues on the map. Supporting the visitors? Follow your club's advice.",
+        "zoneSee": "📣 See the area on the map", "zoneCity": "All the pre-match areas and sports bars in {city}",
     },
     "es": {
         "badgePena": "🔵 Peña oficial", "badgeBar": "⚪ Bar deportivo", "badgeBarBlue": "🔵 Bar deportivo", "tagBar": "🍺 Bar deportivo", "clubsMeet": "Peñas que se reúnen aquí:", "map": "📍 Mapa",
@@ -158,6 +161,9 @@ TX = {
         "zonesIntro": "Los días de partido en casa, la afición local se reúne cerca del estadio antes de empezar. En el mapa, estas zonas de previa salen en lila 📣. Son zonas de encuentro, no locales que pongan el partido; si vas con el equipo visitante, sigue las indicaciones de tu club.",
         "zonesRivals": "⚠️ Solo para la afición local: en {city} hay varios equipos. Si eres de una afición rival, abstente de ir a la zona del otro equipo los días de partido.",
         "zoneNear": "En nuestro mapa, a menos de 1 km:", "zoneDirections": "🧭 Cómo llegar",
+        "zonesTeam": "Dónde se reúne la afición antes de un partido en casa: {label}",
+        "zonesTeamIntro": "Cuando el equipo juega en casa, su afición se reúne cerca del estadio antes de empezar. Es una zona de encuentro, no un local que ponga el partido: para verlo por la tele, usa los locales del mapa. ¿Vas con el equipo visitante? Sigue las indicaciones de tu club.",
+        "zoneSee": "📣 Ver la zona en el mapa", "zoneCity": "Todas las zonas de previa y bares deportivos de {city}",
     },
 }
 
@@ -616,7 +622,7 @@ def with_faq(text, qas, lang, table=""):
     return text[:end] + block + text[end:]
 
 
-# ---------- Pre-match areas (#mab-zones, city pages) ----------
+# ---------- Pre-match areas (#mab-zones, city and team pages) ----------
 # The purple areas of the map (data/fan-zones.json) as text, so that search engines can read them.
 ZONES = re.compile(r'\n  <section class="wrap" id="mab-zones">.*?</section>', re.S)
 ZONE_NEAR_KM, ZONE_NEAR_SHOWN = 1, 4
@@ -652,6 +658,29 @@ def with_zones(text, zones, venues, city, lang):
                   + f' <a href="https://www.google.com/maps/dir/?api=1&amp;destination={z["lat"]},{z["lng"]}" target="_blank" rel="noopener">{tx(lang, "zoneDirections")}</a></p>')
     end = SECTION.search(text).end()
     return text[:end] + block + "\n  </section>" + text[end:]
+
+
+def with_team_zones(text, zones, venues, label, lang):
+    """Team pages: the team's own pre-match area, before #mab-places, with a link that zooms the page's map to it
+    (places.js › mapAndList(), data-zone); nothing if it has none."""
+    text = ZONES.sub("", text)
+    if not zones:
+        return text
+    es = lang == "es"
+    block = (f'\n  <section class="wrap" id="mab-zones">\n    <h2>{esc(tx(lang, "zonesTeam", label=label))}</h2>'
+             f'\n    <p>{esc(tx(lang, "zonesTeamIntro", label=label))}</p>')
+    for z in zones:
+        near, city = zone_venues(z, venues), city_name(z["city"], lang)
+        block += (f'\n    <h3>{esc(z["nameEs"] if es else z["name"])}</h3>'
+                  f'\n    <p>{esc(z["notesEs"] if es else z["notes"])}'
+                  + (f' {esc(tx(lang, "zoneNear"))} {esc(join_names([place(v) for v in near], lang))}.' if near else "") + "</p>"
+                  + (f'\n    <p><strong>{esc(tx(lang, "zonesRivals", city=city))}</strong></p>' if z.get("rivals") else "")
+                  + f'\n    <p><a href="#mab-places" data-zone="{esc(z["id"])}">{tx(lang, "zoneSee")}</a>'
+                  f' · <a href="https://www.google.com/maps/dir/?api=1&amp;destination={z["lat"]},{z["lng"]}" target="_blank" rel="noopener">{tx(lang, "zoneDirections")}</a>'
+                  + (f' · <a href="{CITY_PAGES[z["city"]]}">{esc(tx(lang, "zoneCity", city=city))}</a>' if z["city"] in CITY_PAGES else "") + "</p>")
+    start = SECTION.search(text).start()
+    start = text.rindex("\n", 0, start + 1)
+    return text[:start] + block + "\n  </section>" + text[start:]
 
 
 ANSWER = re.compile(r'\n  <section class="wrap" id="mab-answer">.*?</section>', re.S)
@@ -1250,6 +1279,7 @@ def main():
             new = with_answer(new, answer_city(city, items, lang), lang, cta)
         else:
             new = with_faq(new, faq_team(team, label, items, links, lang) + faq_map(lang), lang)
+            new = with_team_zones(new, [z for z in fan_zones if team in z["teams"]], all_venues, label, lang)
             new = with_answer(new, answer_team(team, label, items, lang), lang, cta)
         new = with_stats(new, stats[0], SECTION)
         if new != text:
