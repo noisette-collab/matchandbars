@@ -296,6 +296,13 @@
   },
   {
     "team": "Liverpool",
+    "city": "Boston",
+    "page": "liverpool-in-boston.html",
+    "clubs": 2,
+    "noindex": true
+  },
+  {
+    "team": "Liverpool",
     "city": "Philadelphia",
     "page": "liverpool-in-philadelphia.html",
     "clubs": 2,
@@ -1186,13 +1193,6 @@
     "team": "Liverpool",
     "city": "Bordeaux",
     "page": "liverpool-in-bordeaux.html",
-    "clubs": 1,
-    "noindex": true
-  },
-  {
-    "team": "Liverpool",
-    "city": "Boston",
-    "page": "liverpool-in-boston.html",
     "clubs": 1,
     "noindex": true
   },
