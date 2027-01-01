@@ -237,6 +237,12 @@
     M.loadCluster().then(() => {
       mapApi = M.drawMap(mapEl, venues, ctx);
       list.redraw();
+      // Team pages: "See the area on the map" (#mab-zones, written by prerender_places.py › with_team_zones())
+      if (mapApi) document.querySelectorAll("#mab-zones [data-zone]").forEach((a) => a.addEventListener("click", (e) => {
+        e.preventDefault();
+        mapEl.scrollIntoView({ block: "center" });
+        mapApi.zone(a.dataset.zone);
+      }));
     });
     return list;
   }
