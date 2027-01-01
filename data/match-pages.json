@@ -774,6 +774,22 @@
     "confirmed": 4
   },
   {
+    "match": "2027-01-02|Brighton|Manchester United",
+    "home": "Brighton",
+    "away": "Manchester United",
+    "teams": [
+      "Brighton",
+      "Manchester United"
+    ],
+    "date": "2027-01-02",
+    "time": "12:30",
+    "competition": "Premier League",
+    "city": "Prague",
+    "page": "brighton-vs-manchester-united-in-prague.html",
+    "venues": 5,
+    "confirmed": 5
+  },
+  {
     "match": "2027-01-02|Rayo Vallecano|Atlético Madrid",
     "home": "Rayo Vallecano",
     "away": "Atlético Madrid",
@@ -950,6 +966,22 @@
     "confirmed": 4
   },
   {
+    "match": "2027-01-02|Arsenal|Ipswich",
+    "home": "Arsenal",
+    "away": "Ipswich",
+    "teams": [
+      "Arsenal",
+      "Ipswich"
+    ],
+    "date": "2027-01-02",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "Prague",
+    "page": "arsenal-vs-ipswich-in-prague.html",
+    "venues": 5,
+    "confirmed": 5
+  },
+  {
     "match": "2027-01-02|Liverpool|Coventry",
     "home": "Liverpool",
     "away": "Coventry",
@@ -980,6 +1012,22 @@
     "page": "liverpool-vs-coventry-in-paris.html",
     "venues": 5,
     "confirmed": 1
+  },
+  {
+    "match": "2027-01-02|Liverpool|Coventry",
+    "home": "Liverpool",
+    "away": "Coventry",
+    "teams": [
+      "Liverpool",
+      "Coventry"
+    ],
+    "date": "2027-01-02",
+    "time": "15:00",
+    "competition": "Premier League",
+    "city": "Prague",
+    "page": "liverpool-vs-coventry-in-prague.html",
+    "venues": 5,
+    "confirmed": 5
   },
   {
     "match": "2027-01-02|Saracens|Bath",
@@ -1446,6 +1494,22 @@
     "confirmed": 11
   },
   {
+    "match": "2027-01-03|Tampa Bay Buccaneers|Los Angeles Rams",
+    "home": "Tampa Bay Buccaneers",
+    "away": "Los Angeles Rams",
+    "teams": [
+      "Tampa Bay Buccaneers",
+      "Los Angeles Rams"
+    ],
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "tampa-bay-buccaneers-vs-los-angeles-rams-in-los-angeles.html",
+    "venues": 6,
+    "confirmed": 5
+  },
+  {
     "match": "2027-01-03|Dallas Cowboys|New York Giants",
     "home": "Dallas Cowboys",
     "away": "New York Giants",
@@ -1476,22 +1540,6 @@
     "page": "new-york-jets-vs-minnesota-vikings-in-new-york.html",
     "venues": 5,
     "confirmed": 5
-  },
-  {
-    "match": "2027-01-03|Tampa Bay Buccaneers|Los Angeles Rams",
-    "home": "Tampa Bay Buccaneers",
-    "away": "Los Angeles Rams",
-    "teams": [
-      "Tampa Bay Buccaneers",
-      "Los Angeles Rams"
-    ],
-    "date": "2027-01-03",
-    "time": "18:00",
-    "competition": "NFL",
-    "city": "Los Angeles",
-    "page": "tampa-bay-buccaneers-vs-los-angeles-rams-in-los-angeles.html",
-    "venues": 5,
-    "confirmed": 4
   },
   {
     "match": "2027-01-03|Bologna|Juventus",
@@ -1572,6 +1620,22 @@
     "page": "new-england-patriots-vs-denver-broncos-in-mexico-city.html",
     "venues": 15,
     "confirmed": 12
+  },
+  {
+    "match": "2027-01-04|New England Patriots|Denver Broncos",
+    "home": "New England Patriots",
+    "away": "Denver Broncos",
+    "teams": [
+      "New England Patriots",
+      "Denver Broncos"
+    ],
+    "date": "2027-01-04",
+    "time": "01:20",
+    "competition": "NFL",
+    "city": "Los Angeles",
+    "page": "new-england-patriots-vs-denver-broncos-in-los-angeles.html",
+    "venues": 5,
+    "confirmed": 5
   },
   {
     "match": "2027-01-05|Arsenal|Brentford",
