@@ -660,6 +660,7 @@
       + `<p class="mab-actions"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=${z.lat},${z.lng}" target="_blank" rel="noopener" data-act="directions">${t("directions")}</a></p></div>`;
   }
   // Adds the areas to a map from zoom 11 (city level), with a key on the map only while one is in view
+  // show(id) (link of the team pages): zooms to one area and keeps it on the map whatever the match selected
   function zoneLayer(map) {
     const layer = L.layerGroup();
     const key = L.control({ position: "bottomleft" });
@@ -668,7 +669,7 @@
       d.innerHTML = `<span class="mab-dot" style="background:${ZONE_COLOR}"></span> ${esc(t("zoneKey"))}`;
       return d;
     };
-    let shown = [], last = null, sig = null;
+    let shown = [], last = null, sig = null, pinned = null;
     function sync() {
       if (!map._loaded) return;
       const on = map.getZoom() >= ZONE_MIN_ZOOM, b = on && map.getBounds();
@@ -677,11 +678,12 @@
       if (inView && !key._map) key.addTo(map); else if (!inView && key._map) key.remove();
     }
     map.on("moveend", sync);
-    return (ctx) => {
+    function draw(ctx) {
       last = ctx;
-      loadZones().then((zones) => {
+      return loadZones().then((zones) => {
         if (last !== ctx) return;
         shown = zonesFor(zones, ctx);
+        if (pinned && !shown.includes(pinned)) shown = shown.concat(pinned);
         const now = shown.map((z) => z.id).join();
         if (now !== sig) {
           sig = now;
@@ -694,10 +696,17 @@
         }
         sync();
       });
-    };
+    }
+    draw.show = (id) => loadZones().then((zones) => {
+      pinned = zones.find((z) => z.id === id) || null;
+      if (!pinned) return;
+      map.setView([pinned.lat, pinned.lng], 15, { animate: false });
+      return draw(last);
+    });
+    return draw;
   }
 
-  // Draws the venues; returns { map, update(venues, ctx), you(lat, lng) }
+  // Draws the venues; returns { map, update(venues, ctx), you(lat, lng), refit(venues), zone(id) }
   function drawMap(el, venues, ctx, opts) {
     if (typeof L === "undefined" || !el) return null;
     opts = opts || {};
@@ -746,7 +755,8 @@
       refit(list) {
         const pts = list.filter((v) => v.lat != null);
         if (pts.length) map.fitBounds(L.latLngBounds(pts.map((v) => [v.lat, v.lng])).pad(0.1), { maxZoom: opts.maxZoom || 14 });
-      }
+      },
+      zone: drawZones.show
     };
   }
 
